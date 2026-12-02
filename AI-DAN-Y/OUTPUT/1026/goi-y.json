@@ -1,0 +1,661 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "1026",
+ "celebrationCode": "1026",
+ "ten_le": "Thứ Bảy tuần II Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 21 bài của thư mục (20 bài độc lập) và bộ bài đọc ngày thường Mùa Vọng (DailySeason 1026: Hc 48,1-4.9-11; Mt 17,10-13), dùng chung cho mọi năm. Chưa được người phụ trách duyệt."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "1026/011.md",
+   "ly_do": "Trùng 86% với 1026/052.md (bản chính)"
+  },
+  {
+   "duong_dan": "1026/051.md",
+   "dong": [
+    33,
+    54
+   ],
+   "ly_do": "Suy niệm Thứ Hai tuần III Mùa Vọng (Ds 24), ngày khác"
+  },
+  {
+   "duong_dan": "1026/052.md",
+   "dong": [
+    12,
+    13
+   ],
+   "ly_do": "Dẫn nhầm bản văn Mt 11,16-19 của ngày khác"
+  },
+  {
+   "duong_dan": "1026/052.md",
+   "dong": [
+    32,
+    32
+   ],
+   "ly_do": "Tiêu đề tuần III Mùa Vọng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Con Người cũng sẽ phải đau khổ”: Gioan đi trước cả trong cái chết",
+   "chu_de": "Êlia đã đến nơi Gioan và bị đối xử như ý người ta; Đức Giêsu thấy nơi đó điềm báo cuộc thương khó của chính Người — Đấng Mêsia là Người Tôi Tớ đi qua thập giá để tới vinh quang.",
+   "loi_chua_nen": {
+    "ref": "Mt 17,12",
+    "doan": "gospel",
+    "trich": "Cũng vậy, Con Người sẽ phải đau khổ bởi họ"
+   },
+   "luan_de": "Vừa xuống núi Biến Hình, các môn đệ hỏi về Êlia. Đức Giêsu trả lời bằng cách hướng họ về thập giá: Gioan đã đi trước Người không chỉ trong lời rao giảng mà cả trong cái chết. Mùa Vọng chuẩn bị đón một Đấng Cứu Thế khác hẳn mong đợi quyền lực của con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gioan làm chứng cả bằng cái chết",
+     "giai_thich": "Gioan dọn đường cho Đức Giêsu cả trong cái chết của mình: Đấng Cứu Thế cũng sẽ chết bi thảm như vị Tiền Hô. Cái chết bị bêu nhục trong một bữa tiệc lại là dấu báo trước cuộc khổ nạn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Gioan làm chứng cho Đức Giêsu ngay cả trong cái chết của ông : Đấng Cứu Thế cũng sẽ chết bi thảm như vị Tiền Hô của mình.",
+       "sha256": "df296d7815b4e7909ae94bdb319329cbb858d336b4448cfba3c782b8adc6debb",
+       "bam_dong": "bf3ae3d21d8c17e55f0ae562b2ee38d0127f26ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/051.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Ở đó, và nhất là tại đó, Gioan Tẩy giả đã đi trước và chuẩn bị cho Đấng Cứu Thế.",
+       "sha256": "b08037da57923506814a9ddcaa92e5e1df926355c6fee02207a978daf09cddd5",
+       "bam_dong": "ca13b47b7616d084c6c581b4838a46d729f9b388"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải vua chiến thắng mà là Người Tôi Tớ",
+     "giai_thich": "Người ta chờ một Êlia cải cách bằng quyền lực và một Mêsia chiến thắng. Quan niệm ấy phải đổi tận gốc: Đấng Mêsia là Người Tôi Tớ đau khổ chết trên thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "For he was not to be an all-conquering warrior-king, but the Suffering Servant who would die on a cross.",
+       "sha256": "260ca3d1717dbc13f1684fff72650a97929f1f5f03ad9cc5850a7a1faddceccc",
+       "bam_dong": "841472df08d4f081123f8a9d009be004c982fde0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Toàn thể quan niệm của họ về người dọn đường và về Đấng Cứu Thế phải thay đổi tận gốc rễ.",
+       "sha256": "bb59466872ccaffb44c7b77a5c5a61a55f6301b37ff1015ad78a9b0b2813d20c",
+       "bam_dong": "8c1e3fb946feb266358d58555aad37a6812e3cb6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Học thập giá trước khi rao giảng",
+     "giai_thich": "Kim Chỉ Nam xin đọc các bài đọc dưới ánh sáng cái chết và sự phục sinh của Chúa. Các môn đệ phải học sự cần yếu của thập giá trước khi rao giảng; con đường đau khổ là để vượt qua, không phải để dừng lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/053.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Trước khi rao giảng về Chúa Cứu Thế, họ phải học biết về sự cần yếu của thập giá.",
+       "sha256": "bb59466872ccaffb44c7b77a5c5a61a55f6301b37ff1015ad78a9b0b2813d20c",
+       "bam_dong": "db2726f65b7b24c1a581c12f8180a8f953244122"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/006.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nhớ là vượt qua chứ không phải dừng lại ở đó.",
+       "sha256": "9fd241516b280b18d27d908fde129ca24c3d3d7b69161be6b80733376650b017",
+       "bam_dong": "e680706bcb2848c6ac66164011200fe946164407"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón Chúa trong Thánh Thể",
+     "giai_thich": "Đấng đi qua thập giá đến với ta trong Thánh Thể; ta chuẩn bị bằng cách chấn hưng tâm hồn. Bài giảng ngày thường Mùa Vọng được khuyến khích để giúp cộng đoàn mang điều ấy vào đời thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/003.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "để chuẩn bị đón rước Chúa, Đấng sẽ đến chúng ta qua Bí Tích Thánh Thể mà chúng ta sắp cử hành đây",
+       "sha256": "101e6e98dbeb27d91599852e4c2a16ff4c00debc144d35405c357d29f3f535ee",
+       "bam_dong": "c86218ea6610b130002eaaa9af768ed54a37680f"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "151",
+       "trich": "A homily at daily Mass is encouraged particularly in the liturgical seasons of Advent/Christmas and Lent/Easter."
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hc 48 ca ngợi Êlia, người mà Malakhi nói sẽ trở lại; Mt 17,10-13 cho biết Êlia ấy là Gioan, và số phận của ông báo trước cuộc khổ nạn của Đức Giêsu. Ngày thường không có mục Phụ lục I.",
+   "su_diep": "Đấng ta chờ trong Mùa Vọng là Đấng sẽ yêu đến cùng trên thập giá; dọn đường cho Người là học yêu như thế.",
+   "ap_dung": [
+    "Đón nhận một khó khăn trong tuần như một phần của con đường “vượt qua” với Chúa.",
+    "Rước lễ với ý thức mình đón Đấng đã đi qua thập giá vì mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Ngày thường không có mục Phụ lục I; gợi ý theo nguyên tắc chung của Kim Chỉ Nam (§12, §14, §151), KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Họ không nhận biết ông”: tập đọc dấu chỉ Chúa đến",
+   "chu_de": "Các luật sĩ chờ Êlia theo mặt chữ nên không nhận ra Gioan; thảm kịch ấy lặp lại mỗi khi ta phán đoán qua bề ngoài và không thấy Chúa đến nơi người anh em.",
+   "loi_chua_nen": {
+    "ref": "Mt 17,12",
+    "doan": "gospel",
+    "trich": "Ê-li-a đã đến rồi, và họ không nhận biết ông"
+   },
+   "luan_de": "Lời Kinh Thánh đúng, nhưng cách hiểu cứng nhắc đã khiến người ta lấy chính lời ấy để phủ nhận Đức Giêsu. Mùa Vọng là thời tập nhìn sâu hơn: nhận ra Thiên Chúa trong biến cố, và nhất là nơi người bé mọn gõ cửa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu nệ chữ nghĩa",
+     "giai_thich": "Các luật sĩ hiểu Ml 3,23 theo nghĩa vật chất: chưa thấy Êlia thì Giêsu không phải Đấng Cứu Thế. Đức Giêsu không chối bỏ bản văn, nhưng mời nhìn theo tinh thần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/051.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Và họ sử dụng chứng cớ câu nệ hình thức này để phủ nhận Chúa Giêsu",
+       "sha256": "b08037da57923506814a9ddcaa92e5e1df926355c6fee02207a978daf09cddd5",
+       "bam_dong": "1003d8c3ba6d7926fd9d8eac76077282daa356db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/012.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nên nhìn theo tinh thần hơn là quá cứng rắn theo chữ nghĩa.",
+       "sha256": "98fd5b88599b6c8bacf4fb75c734998435dbbbe571062aa9fc79fecd90fe1360",
+       "bam_dong": "c877b7907e6e7827acba4e93a23648ae2e4bf3aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thảm kịch của mọi thời",
+     "giai_thich": "Người ta phán đoán qua bề ngoài và không nhận ra dấu chỉ Thiên Chúa thực hiện. Không nhận ra ngôn sứ đích thực vẫn gây hậu quả lớn đến hôm nay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/051.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đó là thảm kịch lớn lao của mọi thời. Người ta phán đoán qua bề ngoài.",
+       "sha256": "b08037da57923506814a9ddcaa92e5e1df926355c6fee02207a978daf09cddd5",
+       "bam_dong": "d6fbb585672dae6c46c0cb51117716033ec7b116"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The inability to detect authentic prophecy causes enormous problems to this day.",
+       "sha256": "a9fad7030e7db180dac447ff11a741a33dfc56e0e51eb87e9a39e65e02577210",
+       "bam_dong": "2312809311e6982b3d230f1e68e587f8ea080f34"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn – phán đoán – hành động",
+     "giai_thich": "Thiên Chúa vẫn hành động quanh ta và trong đời ta. Tập quan sát một biến cố, nhận ra Chúa trong đó, rồi hành động theo hướng Người muốn: đó là một thực tập thiêng liêng thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/051.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hôm nay, cũng như luôn mãi, Thiên Chúa vẫn hành động chung quanh ta, trong đời sống của ta",
+       "sha256": "b08037da57923506814a9ddcaa92e5e1df926355c6fee02207a978daf09cddd5",
+       "bam_dong": "ad82d9f88ef32ecd4f00e18bc5f8f9250cb3dc74"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/051.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Việc nhìn lại đời sống là một thực tập đích thực của đời sống thiêng liêng.",
+       "sha256": "b08037da57923506814a9ddcaa92e5e1df926355c6fee02207a978daf09cddd5",
+       "bam_dong": "769eb73704c5506a8c7ff3ceba85a0da79bffc53"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người thợ giày chờ Chúa",
+     "giai_thich": "Anh thợ giày chờ Chúa cả ngày, chỉ gặp người phát thư lạnh cóng, em bé lạc, bà mẹ đói; đêm đó Chúa cám ơn anh vì đã tiếp đón Người. Bao nhiêu nghĩa cử là bấy nhiêu lễ Giáng Sinh; ngược lại, khước từ một người bé mọn là không nhận ra Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/012.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "mỗi lần chúng ta tiếp đón một trong các người anh em là chúng ta tiếp đón Chúa",
+       "sha256": "98fd5b88599b6c8bacf4fb75c734998435dbbbe571062aa9fc79fecd90fe1360",
+       "bam_dong": "f022d1503126ca080dfe39b0f801fcb7517db6eb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/012.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Bao nhiêu nghĩa cử là bấy nhiêu lễ giáng sinh.",
+       "sha256": "98fd5b88599b6c8bacf4fb75c734998435dbbbe571062aa9fc79fecd90fe1360",
+       "bam_dong": "2de0a8561b0ee9fedecbe07af5596d4c7ca05568"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/052.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "con đã không nhận ra Người khi thản nhiên khước từ một người bé mọn",
+       "sha256": "89cb91637a2e99f33a5dbc54a26afc3406710d494af79f19846c94922e671ea7",
+       "bam_dong": "60b02c38edae1647ee18c29d5bdb52a99996c77e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mt 17,10-13; Hc 48,11 “Phúc cho những ai thấy ngài” — phúc cho người biết nhận ra sứ giả của Thiên Chúa.",
+   "su_diep": "Chúa không đến theo cách ta tưởng; Người đến trong dáng vẻ của người cần ta giúp hôm nay.",
+   "ap_dung": [
+    "Tối nay nhìn lại một biến cố trong ngày và hỏi: Chúa ở đâu trong đó?",
+    "Đừng từ chối người đầu tiên nhờ mình giúp trong ngày mai."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Êlia như lửa hồng: lửa ngôn sứ, lửa Thánh Thần",
+   "chu_de": "Lửa nơi Êlia là biểu tượng của Thiên Chúa và lòng nhiệt thành; lửa ấy truyền qua Gioan đến Đức Giêsu, Đấng mang lửa Thánh Thần, và nay được trao cho Hội Thánh để giao hòa và nhóm lại niềm trông đợi.",
+   "loi_chua_nen": {
+    "ref": "Hc 48,1",
+    "doan": "firstReading",
+    "trich": "Bấy giờ Ê-li-a như lửa hồng xuất hiện. Lời ông nóng bỏng như ngọn đuốc cháy phừng."
+   },
+   "luan_de": "Sách Huấn Ca vẽ Êlia bằng hình ảnh lửa. Lửa ấy không phải để thiêu hủy mà để thanh tẩy và giao hòa. Mùa Vọng hỏi: lửa nhiệt thành trông đợi Chúa trong ta còn cháy không?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lửa là dấu chỉ Thiên Chúa",
+     "giai_thich": "Kinh Thánh thường dùng lửa để chỉ Thiên Chúa, như ở Sinai; người mang ý Thiên Chúa cũng có khuôn mặt lửa. Êlia nổi tiếng vì lòng nhiệt thành phục vụ Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/054.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thánh Kinh thường dùng lửa làm hình ảnh biểu trưng Thiên Chúa.",
+       "sha256": "c3acc2067751a369e3f0ef3b7c053374138cd63a46d9e497e4bf84c374746336",
+       "bam_dong": "78adc2933a8ed26b5eaa668a7952ed1fc380d8d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "famed for his zeal in the service of the Lord",
+       "sha256": "076da23d55cb36e92747a2b31cc2bf8912dd52db23f0f889565507b49656b7a1",
+       "bam_dong": "f71800dca25971afd50b2d83495d64f307409529"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ lửa báo thù đến lửa Thánh Linh",
+     "giai_thich": "Êlia khiến lửa từ trời xuống; Đức Giêsu đem một ngọn lửa mới là lửa Thánh Thần. Xin lửa ấy đến thiêu đốt và thanh tẩy ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Còn Chúa Giêsu đã đến đem ngọn lửa mới là ngọn lửa của Thánh linh (Lc 12,49).",
+       "sha256": "9fd241516b280b18d27d908fde129ca24c3d3d7b69161be6b80733376650b017",
+       "bam_dong": "f2aea8351ae4bca9f75ba85315948116550914f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/054.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Lạy Chúa, xin hãy đến thiêu đốt chúng con, thanh tẩy chúng con.",
+       "sha256": "c3acc2067751a369e3f0ef3b7c053374138cd63a46d9e497e4bf84c374746336",
+       "bam_dong": "c3249b7f5229246607343e785d9ec1c326efb7f2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giao hòa cha với con",
+     "giai_thich": "Sứ mạng của Êlia là làm nguôi cơn thịnh nộ và giao hòa cha với con. Đó là sứ điệp hòa bình triệt để, phá đổ những rào cản bất công giữa người với người.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 48,10",
+       "doan": "firstReading",
+       "trich": "để làm nguôi cơn thịnh nộ Chúa, để giao hoà cha với con, và chấn hưng lại những chi họ Gia-cóp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/003.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Elia là người đến để làm nguôi cơn thịnh nộ của Thiên Chúa, để giao hoà cha với con",
+       "sha256": "101e6e98dbeb27d91599852e4c2a16ff4c00debc144d35405c357d29f3f535ee",
+       "bam_dong": "561d366e49b5d832ebc26ea452f16cd55e394d52"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "a passionate message of radical peace that will break down unjust barriers between people",
+       "sha256": "6849bbaf3c5864cd5a7e4d51e85fc06cdc674b4ad2de98b9a02c4101e95c51c2",
+       "bam_dong": "fadb619ba99eae7a049cb24a15a47e6e1ff5d199"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phận vụ trao cho Hội Thánh",
+     "giai_thich": "Nhờ lửa Thánh Thần ngày Ngũ Tuần, Hội Thánh và mỗi Kitô hữu nhận phận vụ làm dấu chỉ Chúa đến trong thế gian. Mùa Vọng hỏi: tôi có nhiệt tình trông đợi không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/054.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Phận vụ này lại chẳng được ủy thác cho Giáo hội và các Kitô hữu sao",
+       "sha256": "c3acc2067751a369e3f0ef3b7c053374138cd63a46d9e497e4bf84c374746336",
+       "bam_dong": "bb13274a1207e573833ab27d67b4d0baa7823054"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/054.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Tôi có nhiệt tình trông đợi không?",
+       "sha256": "c3acc2067751a369e3f0ef3b7c053374138cd63a46d9e497e4bf84c374746336",
+       "bam_dong": "6793399b89a4f4399321b9f4336930b142e0312c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Hc 48,1-4.9-11 (dùng chung mọi năm ở ngày thường Mùa Vọng); Đáp ca Tv 79 “xin cho chúng con được phục hồi”; Mt 17,11 “Ê-li-a phải đến để chấn hưng mọi sự”.",
+   "su_diep": "Lửa của Thiên Chúa không đến để thiêu hủy mà để thanh tẩy và hòa giải; xin cho lửa ấy cháy lại trong ta.",
+   "ap_dung": [
+    "Làm một bước hòa giải trong gia đình (cha mẹ – con cái) trong tuần này.",
+    "Cầu xin Chúa Thánh Thần nhóm lại lòng nhiệt thành đã nguội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Những Êlia của hôm nay: chấn hưng và chấp nhận bị khước từ",
+   "chu_de": "Như Êlia và Gioan, những người dọn đường cho Chúa hôm nay chấn hưng tâm hồn, lên tiếng cho công bằng và phẩm giá con người, và thường không được nhận ra; mỗi Kitô hữu được mời trở thành một dấu chỉ như thế.",
+   "loi_chua_nen": {
+    "ref": "Mt 17,11",
+    "doan": "gospel",
+    "trich": "Thật Ê-li-a phải đến để chấn hưng mọi sự"
+   },
+   "luan_de": "Số phận của Êlia và Gioan là số phận của mọi tiền hô: bị khước từ. Nhưng thế giới vẫn cần những người chấn hưng tâm hồn và bênh vực phẩm giá con người. Ta có đang là dấu chỉ đưa người khác đến với Chúa, hay đang nhốt Lời Chúa lại?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chấn hưng các tâm hồn",
+     "giai_thich": "Gioan đến để chấn hưng tâm hồn như Êlia; và như Êlia xưa, Êlia của Tân Ước và của hôm nay cũng chịu chung số phận bị khước từ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngài đã đến để chấn hưng các tâm hồn.",
+       "sha256": "101e6e98dbeb27d91599852e4c2a16ff4c00debc144d35405c357d29f3f535ee",
+       "bam_dong": "84c1be5a72ae7983169253f8e13232aa29222bd0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "thì Elia của thời Tân Ước cũng đã phải chịu cùng một số phận và những Elia của thời đại hôm nay cũng thế",
+       "sha256": "101e6e98dbeb27d91599852e4c2a16ff4c00debc144d35405c357d29f3f535ee",
+       "bam_dong": "8ff8cd7ff92f589675c53a533f8087f7accf3acc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những tiền hô không được nhận ra",
+     "giai_thich": "Bài nguồn nhắc hai nữ tu dòng Augustinô bị sát hại tại Algiers năm 1994 như những tiền hô của thời nay (theo bài nguồn). Hôm nay nhiều người dọn đường cho Chúa vẫn không được nhận ra, có khi bị thù ghét.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "lại không phải là những tiền hô tại Algers hay sao ?",
+       "sha256": "101e6e98dbeb27d91599852e4c2a16ff4c00debc144d35405c357d29f3f535ee",
+       "bam_dong": "790dd9a93cdd9f0455e1d5ba377b0d57b77e7228"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/052.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngày nay cũng có nhiều kẻ đang dọn đường cho Chúa nhưng người ta cũng không nhận ra, có khi còn thù ghét.",
+       "sha256": "89cb91637a2e99f33a5dbc54a26afc3406710d494af79f19846c94922e671ea7",
+       "bam_dong": "86daa0f5461f72371793e03c240f96c3c04d7978"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lên tiếng cho phẩm giá con người",
+     "giai_thich": "Êlia mở ra một dòng ngôn sứ tranh đấu cho công bằng; Gioan cảnh cáo bất công; Đức Giêsu tỏ phẩm giá con người ngay trong cái chết bất công của Người. Con người cao cả đến độ Thiên Chúa ban Con Một.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Êlia là hiện thân của một cuộc tranh đấu không nghỉ ngơi cho công bằng và quyền con người.",
+       "sha256": "2e4a518ceda17549782f88ca0cfd2cf03b460e28e5f90133242bf4dcd1987ca0",
+       "bam_dong": "8d1c81d83a90fd4375ef6259025effd61888c8b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Con người cao cả đến độ Thiên Chúa đã thí ban người Con Một của Ngài.",
+       "sha256": "2e4a518ceda17549782f88ca0cfd2cf03b460e28e5f90133242bf4dcd1987ca0",
+       "bam_dong": "c23d184afdd49ee971cb66987544af483a886093"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng nhốt Lời Chúa",
+     "giai_thich": "Ta thuộc số người hiểu Lời Chúa nhưng lại nhốt Lời như nhốt tù. Mỗi người được mời trở thành một dấu chỉ đưa anh chị em đến với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/009.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "nhưng lại nhốt lời Chúa như nhốt tù, không lo sống và rao giảng lời Chúa",
+       "sha256": "d20cebd50328e1a41edc5068381e3250a3d9dafb5c16d94611ef819c94a47ed8",
+       "bam_dong": "cc6738e22997e99c5fd45e9dd26434bdc14b2373"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1026/052.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tôi có là một dấu chỉ, một thời điềm để đưa anh chị em tôi tới với Chúa ?",
+       "sha256": "89cb91637a2e99f33a5dbc54a26afc3406710d494af79f19846c94922e671ea7",
+       "bam_dong": "7a1a1b1265c6a7d2d4097fc1139281c5db3b8160"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hc 48,2-3 cho thấy Êlia đứng lên khi dân bỏ giới răn; Mt 17,11-12 cho biết số phận của người chấn hưng là bị đối xử “như ý họ”.",
+   "su_diep": "Thế giới vẫn cần những Êlia; có thể Chúa đang chờ ta là một trong số đó.",
+   "ap_dung": [
+    "Cầu nguyện cho những người đang bị bách hại vì Tin Mừng hoặc vì bênh vực người yếu.",
+    "Chia sẻ một câu Lời Chúa đã chạm đến mình với một người khác trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/1026/loi-chua.json",
+  "sha256": "0db3f0d920cf3e3b3c7d02ed5025092cb7decd1291ea02c350fc5c3c9510e450",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 20,
+  "van_tay": "5689aebcee603572922d0140dd7228e5434c6d74ac55688d24698a2e0137baee"
+ },
+ "van_tay_nguon": "4e624921b019b7af4b6a5330f9570ce7b73606ce3ea49804e606b7e73a5333f3",
+ "ghi_luc": "2026-12-02T13:16:20.861Z"
+}
