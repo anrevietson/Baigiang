@@ -1,0 +1,681 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "1023",
+ "celebrationCode": "1023",
+ "ten_le": "Thứ Tư tuần II Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 18 bài của thư mục (16 bài độc lập) và bộ bài đọc ngày thường Mùa Vọng (DailySeason 1023: Is 40,25-31; Mt 11,28-30), dùng chung cho mọi năm. Chưa được người phụ trách duyệt."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "1023/035.md",
+   "ly_do": "Trùng 88% với 1023/018.md (bản chính)"
+  },
+  {
+   "duong_dan": "1023/039.md",
+   "ly_do": "Trùng 91% với 1023/018.md (bản chính)"
+  },
+  {
+   "duong_dan": "1023/036.md",
+   "ly_do": "Phần suy niệm nói về Gioan Tẩy Giả (Mt 11,11-15), Tin Mừng của ngày khác"
+  },
+  {
+   "duong_dan": "1023/032.md",
+   "dong": [
+    36,
+    61
+   ],
+   "ly_do": "Suy niệm Thứ Năm tuần II Mùa Vọng (Is 41), ngày khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Hãy đến với Ta”: Đấng ban sức cho kẻ rã rời",
+   "chu_de": "Thiên Chúa mà Isaia nói “ban sức mạnh cho kẻ rã rời” nay đứng trước ta trong Đức Giêsu và mời gọi: hãy đến với Ta; Người bổ sức ta bằng lòng thương xót, bằng Lời và Thánh Thể.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,28",
+    "doan": "gospel",
+    "trich": "Hãy đến với Ta tất cả, hỡi những ai khó nhọc và gánh nặng, Ta sẽ nâng đỡ bổ sức cho các ngươi."
+   },
+   "luan_de": "Không ai trong loài người dám nói “hãy đến với Ta, Ta sẽ bổ sức” cho mọi kẻ mệt mỏi; chỉ Thiên Chúa mới nói được. Lời hứa của Is 40 thành người nơi Đức Giêsu. Mùa Vọng là thời gian đáp lại lời mời ấy, nhất là nơi bàn thờ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời mời chỉ Thiên Chúa mới dám nói",
+     "giai_thich": "Ai hứa cho mọi người mệt mỏi được nghỉ ngơi, nếu không phải là Thiên Chúa thì là kẻ điên. Isaia đã nói Thiên Chúa ban sức cho kẻ rã rời; Đức Giêsu làm ứng nghiệm điều đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,29",
+       "doan": "firstReading",
+       "trich": "Người ban sức mạnh cho kẻ rã rời và thêm sức cho người mệt mỏi."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/006.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Lời kêu gọi ấy nếu phát ra từ con người thường của nhân loại, thì đó là người dại hay điên.",
+       "sha256": "6db784c6199c1d6696b5b8116af5e2407b8fcaefc4fe051b1db6e251660e527c",
+       "bam_dong": "e62dbd40b990da8d2f59fe6090557cd67612ecaa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/018.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ý này được Chúa Giêsu làm ứng nghiệm trong bài Tin Mừng hôm nay.",
+       "sha256": "2ee687c5e8f20525ac60bcf9a0bf23f08f3756b5c477442c19146a8d99a44358",
+       "bam_dong": "a743c4586a6c54dbdfdba04bbdae7f49f55d8660"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người mời ta trước",
+     "giai_thich": "Lẽ ra ta phải tìm đến Chúa, nhưng chính Người lên tiếng trước — vì bao lần khốn khổ ta đã chạy đến nơi khác, hay thôi cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/037.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lẽ ra tôi phải tìm đến Ngài trước, thế mà Ngài lại kêu mời tôi trước.",
+       "sha256": "e0e3152f3ce22c6a969fbb8e9b869e2c046a1d422f40fd427922a33c02037b9b",
+       "bam_dong": "dd97c55013168b1159c36d1684ae730797e73e61"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/037.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tôi chạy đến với ai khác, tôi ngã lòng không muốn cầu nguyện nữa",
+       "sha256": "e0e3152f3ce22c6a969fbb8e9b869e2c046a1d422f40fd427922a33c02037b9b",
+       "bam_dong": "05a8a63ab5716f7f1e6f0f337f59e0673d7905c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghỉ ngơi trong lòng thương xót",
+     "giai_thich": "Kim Chỉ Nam xin đọc các bài đọc dưới ánh sáng Mầu nhiệm Vượt Qua. Sự nghỉ ngơi Đức Giêsu ban trước hết là được tha thứ và yêu thương: Đáp ca hát “Người đã thứ tha mọi tội lỗi ngươi”. Mang ách Người là cảm nghiệm trước hết lòng thương xót của Chúa Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 103,3",
+       "doan": "psalms",
+       "trich": "Người đã thứ tha mọi tội lỗi ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "phải cảm nghiệm được niềm vui ơn cứu độ và lòng thương xót của Chúa Cha",
+       "sha256": "a49b4cf8435ebcc1e6e808b593e99dafbedff94dbad9530ef0f37fc9f79a9e22",
+       "bam_dong": "1e4e209e1edb22a3ceef086ddc9eb317e6b6a430"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được bổ sức nơi Lời và Thánh Thể",
+     "giai_thich": "Bài giảng ngày thường Mùa Vọng được khuyến khích để giúp tín hữu đón nhận Lời và cho Lời sinh hoa trái. Lời Chúa và Mình Máu Thánh Chúa là nơi Người “nâng đỡ bổ sức” hôm nay; từ đó ta mang Tin Mừng vào đời thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chúng ta có thấy được sự bổ dưỡng của Lời Chúa và Mình Máu Thánh Chúa không ?",
+       "sha256": "6db784c6199c1d6696b5b8116af5e2407b8fcaefc4fe051b1db6e251660e527c",
+       "bam_dong": "d466b52e176de6aa6549dc30d1bb7ab491b9130a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "151",
+       "trich": "A homily at daily Mass is encouraged particularly in the liturgical seasons of Advent/Christmas and Lent/Easter."
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 40,29-31 (Thiên Chúa ban sức cho kẻ rã rời) được Đức Giêsu thực hiện trong Mt 11,28. Đáp ca Tv 103: “Hồn tôi ơi, hãy chúc tụng Chúa”. Ngày thường không có mục Phụ lục I.",
+   "su_diep": "Đừng mang gánh nặng đi tìm nơi khác; Đấng duy nhất có thể nói “Ta sẽ bổ sức” đang chờ ta.",
+   "ap_dung": [
+    "Mang một gánh nặng cụ thể của mình đến trước Thánh Thể và trao cho Chúa.",
+    "Rước lễ hôm nay với ý thức đó là lời đáp “con đến với Chúa”."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Ngày thường không có mục Phụ lục I; gợi ý theo nguyên tắc chung của Kim Chỉ Nam (§12, §14, §151), KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ách vừa vặn, gánh mang trong tình yêu",
+   "chu_de": "Ách của Đức Giêsu “êm ái” vì được đo vừa với từng người, và gánh của Người “nhẹ” vì được mang trong tình yêu.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,30",
+    "doan": "gospel",
+    "trich": "Vì ách của Ta thì êm ái và gánh của Ta thì nhẹ nhàng."
+   },
+   "luan_de": "Đức Giêsu không hứa một đời không gánh nặng, nhưng một cái ách vừa vặn và một cách mang khác: bằng tình yêu. Khi yêu, nặng mấy cũng thành nhẹ; khi không yêu, nhẹ mấy cũng thành nặng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mang ách là làm môn đệ",
+     "giai_thich": "Trong ngôn ngữ Do Thái, “ách” chỉ luật lệ và giáo huấn; mang ách của ai là theo học người đó. Lời mời của Đức Giêsu giống lời mời đến học Khôn Ngoan trong sách Huấn Ca.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "“Mang lấy ách” hoặc “Mang lấy gánh” của ai nghĩa là làm đệ tử người đó",
+       "sha256": "d2b99aa2b2cc2ab920f6467151bc89f1ef3349b5d0d91f732c57904c9a41a55b",
+       "bam_dong": "1c11b34c225c05a291cb0389d0d984efec174b99"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Các câu này giống như lời mời gọi của Ben sira đến học Khôn ngoan và tuân phục ách của Khôn ngoan (Hc 51,23-26).",
+       "sha256": "7361aba5996ec535479cf8e2eaa8a490d4655f356f7bab6727087654b4486fd3",
+       "bam_dong": "fac70537a1815a3f5b52ab52197940600e8e49fa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ách được bào cho vừa",
+     "giai_thich": "Chữ “êm ái” (chrestos) nghĩa là vừa vặn: người thợ đo cổ con bò để bào cái ách khỏi làm trầy. Có truyền thuyết rằng tiệm mộc Nadarét treo bảng “ách của tôi rất vừa” (theo bài nguồn). Điều Chúa trao cho mỗi người đều được đo vừa sức người ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/001.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Từ ách trong tiếng Hi lạp “Chrestoi” có nghĩa là vừa vặn, sít sao.",
+       "sha256": "d2b99aa2b2cc2ab920f6467151bc89f1ef3349b5d0d91f732c57904c9a41a55b",
+       "bam_dong": "5fcb5fe3984e20635d15001e8719430ee208f1dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/040.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "ách của tôi rất vừa",
+       "sha256": "a50ff6183b14a8e599c067e63f84cf4910b39463022fb50cff7f4e7fafa818b7",
+       "bam_dong": "d18b5faf869332dde2fdba988f5c025396195fb6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/040.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa có công tác cho mỗi người chúng ta, tất cả đã được đo sẵn vừa vặn với chúng ta.",
+       "sha256": "a50ff6183b14a8e599c067e63f84cf4910b39463022fb50cff7f4e7fafa818b7",
+       "bam_dong": "e150417576551f3141806390f7fef324c601b0ba"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "“Nó là em của cháu mà!”",
+     "giai_thich": "Cậu bé cõng em què không thấy đó là gánh nặng, vì đó là em mình. Một rabbi nói gánh của ông đã thành bài ca. Gánh được trao trong tình yêu và mang trong tình yêu thì nhẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nó đâu phải là gánh nặng, nó là em của cháu mà !",
+       "sha256": "a50ff6183b14a8e599c067e63f84cf4910b39463022fb50cff7f4e7fafa818b7",
+       "bam_dong": "ba6bebbea292f6b1563cf7bd99572c83e363e3ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/001.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Gánh của tôi đã trở thành một bài ca",
+       "sha256": "d2b99aa2b2cc2ab920f6467151bc89f1ef3349b5d0d91f732c57904c9a41a55b",
+       "bam_dong": "a547a2710cc05faefb47d5564e0d078fda21d2c0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khi không còn yêu",
+     "giai_thich": "Người chồng xưa đạp xe chở vợ lên dốc không thấy mệt, nay lại gắt gỏng. Giữ luật mà không yêu Chúa thì nặng nề; sống chung mà không yêu thì làm người khác khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/001.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Vâng khi yêu thì nặng mấy cũng thành nhẹ.",
+       "sha256": "d2b99aa2b2cc2ab920f6467151bc89f1ef3349b5d0d91f732c57904c9a41a55b",
+       "bam_dong": "2f9703fb30ff023417b998a1c4d996623802287c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/037.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nếu tôi không yêu Chúa thì việc tôi giữ luật sẽ trở thành nặng nề.",
+       "sha256": "e0e3152f3ce22c6a969fbb8e9b869e2c046a1d422f40fd427922a33c02037b9b",
+       "bam_dong": "45fcdbccb01c4026ca4dc6eff12c87e0e8c53ffa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mt 11,28-30; Is 40,31 (“họ chạy mà không mệt, họ đi mà không mỏi”) cho thấy sức mạnh ấy đến từ Thiên Chúa.",
+   "su_diep": "Gánh của ta có thể không nhẹ đi, nhưng tình yêu làm cho ta mang được nó — và có khi hát được khi mang.",
+   "ap_dung": [
+    "Gọi tên một bổn phận đang thấy nặng (chăm người bệnh, công việc) và làm nó hôm nay “vì yêu”.",
+    "Xin Chúa cho tình yêu ban đầu với người thân được nhóm lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Hãy học cùng Ta”: hiền lành và khiêm nhường",
+   "chu_de": "Đức Giêsu chọn hai nét để tự mô tả: hiền lành và khiêm nhường; người môn đệ học Người bằng cách thôi chất gánh nặng lên vai người khác và trở thành nơi người khác được nghỉ ngơi.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,29",
+    "doan": "gospel",
+    "trich": "hãy học cùng Ta, vì Ta dịu hiền và khiêm nhượng trong lòng"
+   },
+   "luan_de": "Người bé mọn thời Đức Giêsu kiệt sức vì một rừng luật lệ mà họ không hiểu. Đức Giêsu không lập tôn giáo mới mà trả lại cốt lõi: tình yêu. Ta học Người không chỉ để được nhẹ gánh, mà để làm nhẹ gánh cho người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lần duy nhất Đức Giêsu tự mô tả",
+     "giai_thich": "Trong Tin Mừng, đây có lẽ là lần duy nhất Đức Giêsu nói về chính mình như vậy; Người chọn hiền lành và khiêm nhường. Hiền lành là thái độ với tha nhân, khiêm nhường là thái độ với Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/018.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Trong Tân Ước có lẽ đây là lần duy nhất Chúa Giêsu tự mô tả, “tự khoe” mình.",
+       "sha256": "2ee687c5e8f20525ac60bcf9a0bf23f08f3756b5c477442c19146a8d99a44358",
+       "bam_dong": "e0f1fbb5ef3032fc44f8b7c040dde0cad4e2df8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Hiền lành : thái độ đối với tha nhân.",
+       "sha256": "51185c7c8e33f753860c1e063bf4e897d8cfb9e70fd70c3c9d1e8ce048d17d0a",
+       "bam_dong": "ca19080dbdbb815432047ab8785845cd4fe77b64"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ rừng luật lệ đến luật tình thương",
+     "giai_thich": "Khi luật lệ thành một rừng quy tắc không ai hiểu ý nghĩa, tôn giáo trở thành cầm buộc thay vì giải thoát. Đức Giêsu chỉ ra cốt lõi của luật là yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/040.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Họ sống giữa một rừng nguyên tắc và luật lệ.",
+       "sha256": "a50ff6183b14a8e599c067e63f84cf4910b39463022fb50cff7f4e7fafa818b7",
+       "bam_dong": "697b02b974b1be7948e5705472310d7f4916f133"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Tôn giáo như thế không phải là một giải thoát, nhưng chỉ là một cầm buộc",
+       "sha256": "ea08ecba34d9b1e78799990b543b7ac277268f56e2f93d4aabd99da283987444",
+       "bam_dong": "4c95f8d5c0e5fd4ac646ce6b42fa1dc8c24fada0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Cái cốt lõi ấy chính là tình yêu thương.",
+       "sha256": "ea08ecba34d9b1e78799990b543b7ac277268f56e2f93d4aabd99da283987444",
+       "bam_dong": "29291330d7d3cb10e44e6caeb9ea542bbcfeb75b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đệ tử thật: người khác đến gần mình thì được nghỉ ngơi",
+     "giai_thich": "Chỉ ai hiền lành khiêm tốn, khiến người khác thấy nhẹ nhõm khi đến gần, mới là đệ tử thật. Điều đó khó, vì đời cho hiền lành là ngu và khiêm nhường là nhu nhược.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/018.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chỉ những ai khi người khác đến gần họ mà cảm thấy “tâm hồn được nghỉ ngơi, bồi dưỡng”",
+       "sha256": "2ee687c5e8f20525ac60bcf9a0bf23f08f3756b5c477442c19146a8d99a44358",
+       "bam_dong": "55a28a41dfd4c82b09bf8f70916ecac4ffe77f50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/018.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "bởi dư luận vẫn cho rằng hiền lành là ngu xuẩn và khiêm nhường là nhu nhược",
+       "sha256": "2ee687c5e8f20525ac60bcf9a0bf23f08f3756b5c477442c19146a8d99a44358",
+       "bam_dong": "c8cf1cb1124a2290fe4411f27e15a613eaf943ff"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng thắt gánh nặng trên vai người khác",
+     "giai_thich": "Mang chung ách với Chúa như hai con bò cùng kéo một cày: làm việc của Người là nâng đỡ. Mỗi người tự hỏi: tôi có đang chất gánh lên vai ai không, và hôm nay tôi có thể làm nhẹ gánh nào?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/032.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Tôi có thuộc loại người mà hôm nay vẫn còn thắt buộc những gánh nặng trên vai kẻ khác không ?",
+       "sha256": "80fc53ccce11aa14e2353b972d10c766f3fc7011ad2b2736c60dc7532dc95b01",
+       "bam_dong": "4ea26c1884dec77225f7136277c907ed6636231e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/032.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Gánh nặng và sự đè nén mà hôm nay tôi có thể làm giảm nhẹ là gì ?",
+       "sha256": "80fc53ccce11aa14e2353b972d10c766f3fc7011ad2b2736c60dc7532dc95b01",
+       "bam_dong": "d1b321c9539cb7556618f17be9701b0b063fdbce"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mt 11,29; Tv 103,8 (“Chúa là Đấng thương xót nhân ái, chậm oán hờn”) cho thấy sự hiền lành của Đức Giêsu là chính dung mạo Thiên Chúa.",
+   "su_diep": "Học Đức Giêsu là trở thành một người mà ai đến gần cũng thấy nhẹ lòng hơn.",
+   "ap_dung": [
+    "Hôm nay đáp lại một lời khó chịu bằng sự hiền lành.",
+    "Bớt một đòi hỏi không cần thiết mình đang đặt lên người trong gia đình hay cộng đoàn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Chúa không biết đến số phận tôi?”: Thiên Chúa không mỏi mệt",
+   "chu_de": "Đấng gọi tên từng vì sao không quên số phận của ta; Thiên Chúa cao cả lại quan tâm kẻ bé mọn nhất, và ai trông cậy Người sẽ được thêm sức mới.",
+   "loi_chua_nen": {
+    "ref": "Is 40,31",
+    "doan": "firstReading",
+    "trich": "Những ai trông cậy Chúa, sẽ được thêm sức mới, cất cánh bay cao như phượng hoàng"
+   },
+   "luan_de": "Dân lưu đày nản lòng nghĩ Thiên Chúa đã quên họ; ta cũng có những ngày như thế. Isaia trả lời bằng cách mời ngước mắt nhìn trời sao: Đấng làm chủ vũ trụ không mỏi mệt, và chính Người cúi xuống trên kẻ yếu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu hỏi của mọi thời",
+     "giai_thich": "“Chúa không biết đến số phận tôi” không chỉ là lời của dân lưu đày; đó cũng là cảm nghĩ của ta những khi thấy Chúa im lặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,27",
+       "doan": "firstReading",
+       "trich": "Chúa không biết đến số phận tôi, Người không biết đến quyền lợi của tôi?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/041.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Tôi lại không hay có cảm nghĩ rằng Chúa không lo gì đến tôi",
+       "sha256": "7770812ea1dfecc55579b3c6b16a0c06a50e588c0152f6c83b32774988429939",
+       "bam_dong": "1cf0ab61cef9255900aeddc4601925d5ac1fd580"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngước mắt nhìn trời sao",
+     "giai_thich": "Ta khâm phục trí tuệ con người, sao lại mù trước công trình của Thiên Chúa? Đấng dựng nên các vì sao mà Babylon thờ làm thần không thể bỏ quên dân Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,26",
+       "doan": "firstReading",
+       "trich": "Hãy ngước mắt lên cao mà xem, ai đã dựng nên muôn loài này?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/041.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nếu chúng ta có thể khâm phục khả năng thông thái của con người, tại sao lại đui mù trước công trình của Thiên Chúa?",
+       "sha256": "7770812ea1dfecc55579b3c6b16a0c06a50e588c0152f6c83b32774988429939",
+       "bam_dong": "9c1e7dde186068a7444fdddad77b0a81ab37c397"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/022.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "It is impossible that such a God has disregarded his people",
+       "sha256": "0ed9020b5da4af0cb3d88c96ab78dd6570552ed1fbab1e73d99d2705fff7c584",
+       "bam_dong": "dde9e47ebe6712a5cead39ce1c044c01da1547cd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cao cả mà cúi xuống kẻ bé mọn",
+     "giai_thich": "Thiên Chúa cao cả có một “khuynh hướng lạ lùng”: quan tâm người yếu nhất, như trong gia đình tình yêu lo cho đứa yếu hơn cả. Quyền năng vũ trụ đi đôi với dịu dàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,28",
+       "doan": "firstReading",
+       "trich": "Người không mỏi không mệt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/041.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Vị ngôn sứ nói Thiên Chúa cao cả này có khuynh hướng lạ lùng, là người quan tâm đến những người bé mọn và yếu đuối nhất !",
+       "sha256": "7770812ea1dfecc55579b3c6b16a0c06a50e588c0152f6c83b32774988429939",
+       "bam_dong": "248fe145c49ba4dacb0ead95a251ffcc2ab04a4b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "a God who couples cosmic power with gentleness and understanding towards the weak and the weary",
+       "sha256": "1a7b57f59ccf8a27efe3bdfa9b7a301c29845815dd7b5461e56726a33ba77196",
+       "bam_dong": "2ec118b6fb56e0f2df3ed243dbf9c6061011f80e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mỗi sáng được thêm sức mới",
+     "giai_thich": "Quyền năng Thiên Chúa vẫn đang tạo dựng, đang bổ sức người yếu và làm mới người tuyệt vọng. Xin Người mỗi sáng ban can đảm để bắt đầu lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Right now God's power is still creating the universe, still strengthening the weak and renewing the hopeless.",
+       "sha256": "614e53e0db939cad1cc73c088c63f78bd85a801db845f3c91f397dea34571134",
+       "bam_dong": "d67ff478e12037a3debd132ab0ba7db25e6fd79e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/041.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "cho họ khả năng để thắng vuợt nỗi thất vọng",
+       "sha256": "7770812ea1dfecc55579b3c6b16a0c06a50e588c0152f6c83b32774988429939",
+       "bam_dong": "d49c2b5464978c76a4e719730199abc008129d06"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1023/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "renew our strength and never succumb to spiritual weariness",
+       "sha256": "0ed9020b5da4af0cb3d88c96ab78dd6570552ed1fbab1e73d99d2705fff7c584",
+       "bam_dong": "1af6dda5e093da550c9e52eb3f3c33f6075c10ac"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Is 40,25-31 (dùng chung mọi năm ở ngày thường Mùa Vọng); Mt 11,28 cho thấy Đấng “ban sức mạnh cho kẻ rã rời” đến gần trong Đức Giêsu.",
+   "su_diep": "Thiên Chúa không quên ai: Đấng gọi tên từng vì sao cũng biết tên ta.",
+   "ap_dung": [
+    "Tối nay ra ngoài nhìn trời một phút và thưa: “Chúa biết con.”",
+    "Mỗi sáng tuần này, xin Chúa “sức mới” cho một việc mình đang nản."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/1023/loi-chua.json",
+  "sha256": "9292b58668cd8d9d6858e0cbf9df4cea3f56dd540824a10f05e5a267cd84d5d8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "43a671f61ab67e9cfb5557dcbbad226588df9c656782124df3ffd620710e6bf4"
+ },
+ "van_tay_nguon": "16cd8bf2c5a0f236a7cc48e1653a1bc6181d24bc79676d083259a53ea309218a",
+ "ghi_luc": "2026-12-02T13:05:10.072Z"
+}
