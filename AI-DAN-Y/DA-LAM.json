@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-03T09:48:25.219Z",
+ "cap_nhat": "2026-12-03T09:49:30.551Z",
  "tong_thu_muc": 593,
  "dem": {
   "chua": 545,
-  "xong": 45,
-  "dang-lam": 3
+  "xong": 46,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -412,11 +412,15 @@
   },
   {
    "thu_muc": "23112",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh)",
+   "so_goi_y": 5,
+   "so_luan_diem": 24,
+   "so_bai_da_doc": 8,
+   "ghi_luc": "2026-12-03T09:49:29.796Z",
+   "van_tay_nguon": "7b14da916168877d2e5a9abb9b8dcc70cf76704b276c276ccec250e74a2e3867",
+   "duyet": {
+    "draft": 5
    }
   },
   {
