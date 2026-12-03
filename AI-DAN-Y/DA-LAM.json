@@ -1,10 +1,9 @@
 {
- "cap_nhat": "2026-12-03T09:19:20.363Z",
+ "cap_nhat": "2026-12-03T09:20:27.428Z",
  "tong_thu_muc": 593,
  "dem": {
   "chua": 555,
-  "xong": 37,
-  "dang-lam": 1
+  "xong": 38
  },
  "da_lam": [
   {
@@ -334,11 +333,15 @@
   },
   {
    "thu_muc": "22312",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Ngày 23 tháng 12 (Tuần IV Mùa Vọng)",
+   "so_goi_y": 5,
+   "so_luan_diem": 18,
+   "so_bai_da_doc": 26,
+   "ghi_luc": "2026-12-03T09:20:26.794Z",
+   "van_tay_nguon": "cae4160b8810b41918f0307b230d4350e0a1564ce7fadc01f7601b5525bcfe0b",
+   "duyet": {
+    "draft": 5
    }
   },
   {
