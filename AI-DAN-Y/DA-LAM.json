@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-03T09:38:40.367Z",
+ "cap_nhat": "2026-12-03T09:48:25.219Z",
  "tong_thu_muc": 593,
  "dem": {
-  "chua": 549,
-  "xong": 44
+  "chua": 545,
+  "xong": 45,
+  "dang-lam": 3
  },
  "da_lam": [
   {
@@ -397,6 +398,28 @@
    }
   },
   {
+   "thu_muc": "23012",
+   "trang_thai": "xong",
+   "ten_le": "Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh)",
+   "so_goi_y": 4,
+   "so_luan_diem": 20,
+   "so_bai_da_doc": 21,
+   "ghi_luc": "2026-12-03T09:48:24.484Z",
+   "van_tay_nguon": "b775de4b1cd4b921e82d688d3739c7ae5af049b95eedbb4d61c33342baa8e44f",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
+   "thu_muc": "23112",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
@@ -501,6 +524,15 @@
    }
   },
   {
+   "thu_muc": "80101",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 8,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "80312",
    "trang_thai": "xong",
    "ten_le": "Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12)",
@@ -563,6 +595,15 @@
    "van_tay_nguon": "771dd718863252d5bbb8d48a6f9104a86c56cfde2f1727f54dbe53cdec478afb",
    "duyet": {
     "draft": 4
+   }
+  },
+  {
+   "thu_muc": "82912",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
