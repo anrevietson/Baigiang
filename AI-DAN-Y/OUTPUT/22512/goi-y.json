@@ -1,0 +1,769 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "22512",
+ "celebrationCode": "22512",
+ "ten_le": "Lễ Giáng Sinh — Thánh lễ Rạng Đông",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code, theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-03",
+  "ghi_chu": "Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (mục Lễ Giáng Sinh). Số GLHTCG ghi theo Phụ lục, không trích nguyên văn. Phần về các thiên thần và ảnh tượng trong Phụ lục chỉ có ít bài nguồn."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Lời làm người nằm trong máng cỏ",
+   "chu_de": "Ánh sáng rạng đông cho thấy Hài Nhi trong máng cỏ chính là Lời Thiên Chúa làm người thật để cứu độ chúng ta.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,16",
+    "doan": "gospel",
+    "trich": "gặp thấy Maria, Giuse và Hài Nhi mới sinh nằm trong máng cỏ"
+   },
+   "luan_de": "Điều mục đồng nhìn thấy rất đơn sơ, nhưng nơi đó Thiên Chúa tỏ trọn lòng nhân ái của Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Làm người để cứu và nâng con người lên",
+     "giai_thich": "Nhập Thể không phải một cuộc ghé thăm: Con Thiên Chúa xuống đến tận cùng thân phận để đưa ta lên với Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Tt 3,5",
+       "doan": "secondReading",
+       "trich": "do lòng từ bi của Người, mà Người đã cứu độ chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/063.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ngài đã xuống tới mức zero",
+       "sha256": "26559407ec5591228b902348798cedba9f0ab24daaf10eed2fe875d4eb6306d3",
+       "bam_dong": "072e688ede7ca0b1f672d848c8f3452fe49d42ef"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "456-460, 466",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con người thật, chia sẻ phận người thật",
+     "giai_thich": "Đức Giêsu không mượn tạm hình dáng con người; Người nhận lấy cả những yếu đuối và đau khổ của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/003.md",
+       "dong": [
+        119,
+        119
+       ],
+       "trich": "Ngài thực sự thành người và cùng chia xẻ mọi yếu đuối khổ đau của loài người.",
+       "sha256": "4e100e5df3cd23343c65c510572522cbe4e337f96faa392b421b427d84c706a3",
+       "bam_dong": "a62805d52c528d3495cd1682a3f6eb7d193b4013"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "461-463, 470-478",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mầu nhiệm của Con vua Đavít",
+     "giai_thich": "Bêlem, thành Đavít, nối Hài Nhi với lời hứa; nhưng nơi người ta gặp Vị được hứa lại là một máng cỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-20.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu là con cháu (c.4) Đavít",
+       "sha256": "75996ecadadba1df60a6aba65232ca746a70c722dbd998f70deec68cda6257a3",
+       "bam_dong": "9fb09b29b4b4e4091be4d366440b0e570eb62481"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "439, 496, 559, 2616",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "437, 525-526",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa nói bằng một trẻ thơ chưa biết nói",
+     "giai_thich": "Lời trọn vẹn của Chúa Cha đến trong yếu đuối và thinh lặng; muốn nghe phải đến gần và lắng lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-21.md",
+       "dong": [
+        105,
+        105
+       ],
+       "trich": "Người nói trong yếu đuối và thinh lặng.",
+       "sha256": "2901279ddc641e017e4c8ee2019874ba509a405e685efc69ac1ce9b891aab9c4",
+       "bam_dong": "28a38adb7dc5ae30d0d407d28ad21b2665c0a013"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-05.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Con Một Thiên Chúa chính là Lời của Chúa ngỏ với nhân loại.",
+       "sha256": "a8cef60a9faf0b2628770652f0436888330e00c4a1c8f458d726050951c31e8d",
+       "bam_dong": "8cdb861b5945fd3987247a28b877b4593983c386"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "65, 102",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chiêm ngắm dấu chỉ cùng các thiên thần",
+     "giai_thich": "Trời đã ca hát, mục đồng đã nhìn; hang đá hôm nay giúp mắt ta dừng lại nơi Đấng đã mang một khuôn mặt và đáng được thờ lạy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-19.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "đoàn ca sĩ trên trời thay thế các ca sĩ dưới đất",
+       "sha256": "d3ba9548ccc5e6477fcc0482b078813e4ce423f9cc763fd6b07f87001807b2a5",
+       "bam_dong": "49e051f502306d1dd18b160e050a9efbbd7d9bb4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-20.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Hài Nhi ấy được đặt trong một máng cỏ chứ không phải là trong một chiếc nôi ở một đền đài đế vương nào đó",
+       "sha256": "75996ecadadba1df60a6aba65232ca746a70c722dbd998f70deec68cda6257a3",
+       "bam_dong": "6b1cafabb23e394b90b064e622b91900ca311c59"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "333",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1159-1162, 2131, 2502",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia báo Đấng Cứu Độ đến; thư Titô gọi biến cố ấy là lòng nhân ái tỏ hiện; mục đồng gặp thấy Người trong máng cỏ.",
+   "su_diep": "Hãy dừng lại trước máng cỏ và để Lời làm người nói với bạn.",
+   "ap_dung": [
+    "Ở lại vài phút thinh lặng trước hang đá sau Thánh lễ.",
+    "Đọc lại bài Tin Mừng này với gia đình trước bữa ăn mừng lễ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nào ta sang Bêlem",
+   "chu_de": "Tin vui chỉ trở thành của mình khi người nghe đứng dậy đi đến, gặp gỡ rồi kể lại như các mục đồng.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,15",
+    "doan": "gospel",
+    "trich": "Chúng ta sang Bêlem và coi xem sự việc đã xảy ra"
+   },
+   "luan_de": "Mục đồng không bàn thêm: họ rủ nhau đi, thấy tận mắt rồi trở về ca ngợi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe và đi ngay",
+     "giai_thich": "Sự mau mắn của mục đồng giống Đức Maria khi đi thăm bà Êlisabét: đức tin đơn sơ không trì hoãn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "cũng một thái độ vội vã, nhanh nhẹn thi hành Ý Chúa",
+       "sha256": "b834e4b518fe263da2cdc9084cdaca3360201035315c03a5ce43759a7f1266da",
+       "bam_dong": "27b6dda113ced79b6e260fb7c924b5e6f4a46ac4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/024.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "muốn gặp Chúa trong cuộc sống, chúng ta cũng phải ra đi",
+       "sha256": "b0bd79176369b24bc24493249257ae569d0a2465c29eaf8e563699059f5a63ad",
+       "bam_dong": "3aba8e420cbe32e617b1334bd3cd4796d3c1ac05"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bỏ lại sự níu kéo",
+     "giai_thich": "Họ rời đàn vật và giấc ngủ giữa đêm; ta cũng cần thắng sự lười biếng và ham mê để đến với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/010.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "từ bỏ cả đoàn xúc vật và giấc ngủ êm ấm",
+       "sha256": "09da8f0e9c606fc10d484929b7523317b61b3fb2a8b0aa008a921308e2f8e3b3",
+       "bam_dong": "7e648a288cdbe6c345fea3dfbc09f3fd917b67bc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đi đến đúng nơi",
+     "giai_thich": "Đèn sao và nghi lễ huy hoàng không phải đích đến; đích đến là chính Đấng Em-ma-nu-en.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chỉ có Hài Nhi Giê-su và Ngài là Đấng Em-ma-nu-en, Thiên Chúa ở cùng chúng ta.",
+       "sha256": "f26894519014b00c760418ee5602d9f798779fee595bce4fba07a35ea4dc5b0e",
+       "bam_dong": "19fe02fbc9de6e3eec08a5484e975cece428ad23"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gặp rồi thì kể lại",
+     "giai_thich": "Người chăn chiên thành chứng nhân đầu tiên: chia sẻ điều mình đã trải nghiệm là cách loan báo gần nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,18",
+       "doan": "gospel",
+       "trich": "đều ngạc nhiên về điều các mục tử thuật lại cho họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/006.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Gặp được Chúa và rồi loan báo Chúa, đó là việc các người chăn chiên đã làm",
+       "sha256": "f26894519014b00c760418ee5602d9f798779fee595bce4fba07a35ea4dc5b0e",
+       "bam_dong": "91312e70202ced263f463aa156726cdc9bc678d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/056.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The shepherds model the telling and praising which are components of evangelizing.",
+       "sha256": "ec0fa409857c14a0b1995c6a9fb4861452648b7cda3c8745b48d2084fa39e835",
+       "bam_dong": "6f475d4ee9401d77be78ff7b389d9b5938d64ad3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Trở về đời thường với con tim khác",
+     "giai_thich": "Hoàn cảnh của mục đồng không đổi; điều đổi thay là bên trong, và họ ra về trong lời ca tụng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,20",
+       "doan": "gospel",
+       "trich": "họ tung hô ca ngợi Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-02.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "nhưng là sự biến đổi sâu xa trong lòng",
+       "sha256": "dacdbababc88574b006dbe3fd75c825859dbdbf0c82730ea28694d6852416fff",
+       "bam_dong": "8755fa9473faac068b411899b1df4cfea3ac7871"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia truyền loan báo đến tận cùng cõi đất; mục đồng là những người đầu tiên mang tin ấy đi.",
+   "su_diep": "Đứng dậy, đi gặp Chúa và nói cho người khác điều bạn đã thấy.",
+   "ap_dung": [
+    "Chọn một việc đạo đức hay hoà giải đã trì hoãn và làm ngay hôm nay.",
+    "Kể cho một người thân nghe một điều Chúa đã làm cho mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Giữ lại và suy đi nghĩ lại",
+   "chu_de": "Đức Maria dạy ta đón Giáng Sinh bằng sự ghi nhớ và suy niệm để niềm vui không qua mau.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,19",
+    "doan": "gospel",
+    "trich": "Còn Maria thì ghi nhớ tất cả những sự việc đó, và suy niệm trong lòng."
+   },
+   "luan_de": "Giữa bao người ngạc nhiên và nói năng, Đức Maria lặng lẽ giữ lấy biến cố để hiểu ý Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sâu hơn sự ngạc nhiên",
+     "giai_thich": "Xúc động là tốt nhưng chóng qua; người tin còn tiếp tục tìm hiểu kế hoạch chưa tỏ hết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "thái độ ngạc nhiên, bỡ ngỡ trên hãy còn hời hợt và mau qua",
+       "sha256": "b834e4b518fe263da2cdc9084cdaca3360201035315c03a5ce43759a7f1266da",
+       "bam_dong": "e5ed87b1d88723fcbb78aed34494c4ca8cb8be27"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thinh lặng giữa mùa lễ ồn ào",
+     "giai_thich": "Trang hoàng và vui chơi có thể làm ta quên nơi phải tìm Chúa; cần dành một khoảng lặng cho Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "phải tìm Chúa trong sự thinh lặng, âm thầm",
+       "sha256": "2f710a7ee09cc5559abdf6ce8cec51354476c09da82ba48ff7f7b528b7b3bd7f",
+       "bam_dong": "1f89727482f89de2e712d1c25e70eb9c779aad1f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-18.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "nếu chúng ta đón nhận sự yên lặng thánh của đêm này vào trong trái tim mình",
+       "sha256": "614f6d08e560a54d6c349d9e6db1ebaddd58d19a858317df04fe55b5f9e5afdc",
+       "bam_dong": "05bf63a3a81b0b36e4b5d3c143ae348a17c30dcb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nuôi sự suy niệm bằng Lời Chúa",
+     "giai_thich": "Muốn nghĩ về Chúa như Mẹ, ta cần học hỏi Thánh Kinh và có lòng tin, để nhìn sâu hơn bề mặt câu chuyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "phải đọc Thánh Kinh nhiều",
+       "sha256": "b834e4b518fe263da2cdc9084cdaca3360201035315c03a5ce43759a7f1266da",
+       "bam_dong": "1b92138811fed58e301a0fc00f9c5d5f16cd5647"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the true Christian is challenged to look beyond the surface and seek the mystery that lies hidden within",
+       "sha256": "4156fad6056ae453d1c75607b5033011c514d711068e3368be49dc4ed008e676",
+       "bam_dong": "4f14922e451b5378b215a40c3eaccffb5edf9e70"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng để lễ chìm vào quên lãng",
+     "giai_thich": "Bao điều đã nghe đã thấy mỗi Giáng Sinh dễ tan trong một ngày; hãy chọn một điều để mang theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/003.md",
+       "dong": [
+        135,
+        135
+       ],
+       "trich": "chúng ta hãy noi gương Đức Mẹ",
+       "sha256": "4e100e5df3cd23343c65c510572522cbe4e337f96faa392b421b427d84c706a3",
+       "bam_dong": "1a1218f0954b860da9b19a544326f4e66f090e6f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca nói ánh sáng bừng lên cho người lòng ngay; Đức Maria để ánh sáng ấy thấm dần vào lòng.",
+   "su_diep": "Giáng Sinh lớn lên trong trái tim biết giữ và suy.",
+   "ap_dung": [
+    "Mỗi tối trong tuần Bát Nhật đọc lại một câu Tin Mừng Giáng Sinh.",
+    "Tắt điện thoại một khoảng thời gian trong ngày lễ để cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Dấu chỉ của người bé nhỏ",
+   "chu_de": "Thiên Chúa đến trong nghèo hèn, nên ai đón Người cũng được mời đến gần những người bé nhỏ.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,16",
+    "doan": "gospel",
+    "trich": "Hài Nhi mới sinh nằm trong máng cỏ"
+   },
+   "luan_de": "Người được báo tin đầu tiên và dấu chỉ họ nhận được đều cho thấy Thiên Chúa đứng về phía người bé nhỏ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người bị coi thường được nghe trước",
+     "giai_thich": "Không phải kẻ quyền thế mà là mục đồng bị khinh được đến thờ lạy trước tiên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "nhưng là những mục đồng hèn hạ",
+       "sha256": "236a673f3479c360eab8e9fc208a40c99553fc543b88f17f736619bd13b1ad10",
+       "bam_dong": "3ee80f4d1d1677e49b97b1517d2a0eb7504b7ea6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/004.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Kẻ nghèo được nghe Tin Mừng.",
+       "sha256": "e7d4ecc5e2699beab4252d12e9aca5274fcf5dce30988309ef74754c408252ef",
+       "bam_dong": "e2d64f397e8e59cc117118950dca722cf4ed575c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ tầm thường",
+     "giai_thich": "Sứ thần không đưa một điều lạ lùng mà chỉ một trẻ sơ sinh; ta cần tập nhận ra Chúa nơi cái bình thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/063.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "sự nghèo nàn chính là đặc tính của Đức Giêsu",
+       "sha256": "26559407ec5591228b902348798cedba9f0ab24daaf10eed2fe875d4eb6306d3",
+       "bam_dong": "a01026e2281f97897d46f5da81d8128f07151515"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-22.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tình yêu trở nên yếu ớt trước kẻ mà Người yêu mến",
+       "sha256": "d53dd99d1827fbe5f1c21ca78a76f4152d59442a88b5a9c5eede3fc2ff9f449d",
+       "bam_dong": "bcffeb315f935855ee09ecfe592b3abab804e4b4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ở với, cho và như người nghèo",
+     "giai_thich": "Chúa không cứu giúp từ xa: Người chia sẻ cảnh sống của người bị gạt ra bên lề.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/008.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nhưng là hiện diện với người nghèo, cho người nghèo và như người nghèo.",
+       "sha256": "829a6d2ef4443d03bc42eeed1baaf4deb8069bcef118123005d4fe0fa96f5822",
+       "bam_dong": "7c32d977dad8e31710c6bb26e42bdab6e34d7f22"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ hang đá đến mái nhà người nghèo",
+     "giai_thich": "Viếng hang đá cần nối dài thành việc viếng thăm trẻ bị bỏ rơi và người thiếu thốn quanh mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-04.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chỉ đến viếng Chúa Giêsu bé thơ thôi chưa đủ.",
+       "sha256": "5167fc6ff85f2ce080e57c9b4644eb232f93da29a9d72685184a0b7a8040d68d",
+       "bam_dong": "cc878f0213b82888f8caf0080f89fb7e5e132c3c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/003.md",
+       "dong": [
+        149,
+        149
+       ],
+       "trich": "Người thợ giầy không nỡ để nhân viên bưu điện run lẩy bẩy ngoài cửa.",
+       "sha256": "4e100e5df3cd23343c65c510572522cbe4e337f96faa392b421b427d84c706a3",
+       "bam_dong": "97f82b67dbcca65029f28ed5209803c65cdcac06"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia gọi dân được cứu là thành không bị bỏ rơi; nơi máng cỏ, Chúa đến với chính những người tưởng mình bị quên.",
+   "su_diep": "Muốn gặp Chúa, hãy đến gần người bé nhỏ.",
+   "ap_dung": [
+    "Mời hoặc thăm một người cô đơn trong ngày Giáng Sinh.",
+    "Dành một phần chi tiêu mừng lễ cho một gia đình khó khăn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Được cứu vì Người thương",
+   "chu_de": "Giáng Sinh là món quà nhưng không của lòng thương xót, được đón nhận trong phép rửa và đáp lại bằng đời sống mới.",
+   "loi_chua_nen": {
+    "ref": "Tt 3,5",
+    "doan": "secondReading",
+    "trich": "không phải do những việc công chính chúng ta thực hiện, nhưng do lòng từ bi của Người"
+   },
+   "luan_de": "Trước khi ta làm được gì, Thiên Chúa đã đến vì lòng nhân ái của Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn không mua được",
+     "giai_thich": "Không công trạng nào đổi lấy được tình Chúa; thái độ xứng hợp là khiêm tốn tạ ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/009.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "là một ơn huệ nhưng không, hoàn toàn bởi Thiên Chúa",
+       "sha256": "7a5de41c7dd9823caa3eddd2de5504ed76709a48bd2fe99365dccf769e290cd3",
+       "bam_dong": "e518c1d282e2f71730d8d81d5f0f59b32e9e563b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "There is absolutely nothing we can do in advance to earn God's love.",
+       "sha256": "ad1119fa83e4c8c3d3ab81850195c242676f3808e0ea462df73cb204392d76f0",
+       "bam_dong": "68a9d258eaf29c5ba632f0a231255b17b06db57d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đi tìm con người trước",
+     "giai_thich": "Con người không tự lên tới Chúa, nên Người xuống tìm ta và mở đường cho ta làm con của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/007-tach-14.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Con người không thể lên tới Thiên Chúa, nên Thiên Chúa đã xuống với con người.",
+       "sha256": "6a7becdbf2bd4c42b01816521446aa53acf6f966fe81ac439b507058df3b78a4",
+       "bam_dong": "9d44e9f5f64309a334264f1777d459fd7c17301c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tái sinh nhờ phép rửa và Thánh Thần",
+     "giai_thich": "Điều Con Thiên Chúa sinh ra hứa ban, ta nhận lấy khi được sinh lại trong phép rửa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tt 3,6",
+       "doan": "secondReading",
+       "trich": "Ðấng mà Người đã đổ xuống tràn đầy trên chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/055.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "his birth held out the promise which is laid hold of in our rebirth",
+       "sha256": "c1c2c284e8d7fde943de72d63ed737e34b63245d9d5903eccffefef6cd85d4f3",
+       "bam_dong": "35d17e6c4b90643618e85baabad4a0274055ecd0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cánh cửa hy vọng cho cả tội nhân",
+     "giai_thich": "Vì ơn cứu độ không dựa trên thành tích, người yếu đuối và tội lỗi nhất vẫn có quyền hy vọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/010.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "tội lỗi nhất cũng đều có quyền hy vọng",
+       "sha256": "09da8f0e9c606fc10d484929b7523317b61b3fb2a8b0aa008a921308e2f8e3b3",
+       "bam_dong": "d07bca6ad1b1ba8cc102ec920d95d7e79d06e5c1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đáp lại bằng trách nhiệm với nhau",
+     "giai_thich": "Quà tặng đã nhận trở thành lối sống: chăm lo cho nhau như người thừa kế sự sống đời đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Tt 3,7",
+       "doan": "secondReading",
+       "trich": "trong hy vọng, chúng ta được thừa kế sự sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22512/047.md",
+       "dong": [
+        11,
+        12
+       ],
+       "trich": "respond to this God of love by the way we take responsibility for one another",
+       "sha256": "2e44df1757860853122928a1ea4bf61f5bb0358e4c55f8b03c76a9226f1b7b55",
+       "bam_dong": "d0827ca67bf131931684d3c5e332f8b7d103a90c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia gọi những người được Chúa cứu chuộc là dân thánh; thư Titô cho biết họ được như thế là nhờ lòng từ bi.",
+   "su_diep": "Hãy nhận quà của Chúa với lòng biết ơn và sống như người đã được tái sinh.",
+   "ap_dung": [
+    "Tạ ơn Chúa vì ngày mình chịu phép rửa và tìm lại ngày ấy.",
+    "Lãnh bí tích Hoà Giải trong mùa Giáng Sinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/22512/loi-chua.json",
+  "sha256": "7458cb711bdc6703504a5ff00481ed48a7fb701681f724f40a09a1d42ccf1d0c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 61,
+  "so_doc_lap": 60,
+  "van_tay": "f95a58db0c75e51c017f3ab94de22946b9d5bf8a029c326e70a637decc86b71c"
+ },
+ "van_tay_nguon": "b9793ce16a51077ccbcc00887f1232b76222ff02b4f7171f9732422e35c7e39d",
+ "ghi_luc": "2026-12-03T09:32:04.832Z"
+}
