@@ -1,0 +1,532 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "21712",
+ "celebrationCode": "21712",
+ "ten_le": "Ngày 17 tháng 12",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code, theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-03",
+  "ghi_chu": "Biên soạn từ 25 bài của thư mục (23 bài độc lập) và bộ bài đọc 21712. Không có mục Phụ lục I: gợi ý 01 theo nguyên tắc chung của Kim Chỉ Nam. Chú giải lịch sử, con số tượng trưng và dữ kiện trong bài nguồn chưa được kiểm chứng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "21712/028.md",
+   "ly_do": "Trùng 86% với 21712/025.md"
+  },
+  {
+   "duong_dan": "21712/047.md",
+   "ly_do": "Trùng 96% với 21712/048.md"
+  },
+  {
+   "duong_dan": "21712/044.md",
+   "dong": [
+    40,
+    65
+   ],
+   "ly_do": "Phần này thuộc ngày 18 tháng 12 (Gr 23,5-8)"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đấng chư dân đợi trông đã đến trong dòng Giuđa",
+   "chu_de": "Gia phả loan báo Thiên Chúa giữ lời đã hứa qua bao thế hệ và còn dẫn lịch sử tới chỗ hoàn tất.",
+   "loi_chua_nen": {
+    "ref": "St 49,10",
+    "doan": "firstReading",
+    "trich": "Phủ việt sẽ không cất khỏi Giu-đa"
+   },
+   "luan_de": "Ngày 17 tháng 12 mở đầu những ngày chuẩn bị gần cho lễ Giáng Sinh. Lời chúc của Giacóp và bản gia phả cùng nói: Đấng được hứa đã đến, và ta còn mong Người đến trọn vẹn. Đây là gợi ý theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức cho ngày này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa vương quyền cho Giuđa",
+     "giai_thich": "Lời chúc trên đầu Giuđa được hiểu là hứa một vương quyền vượt quá triều đại Đavít và Salômôn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/021.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it certainly promises kingship to a member of the tribe",
+       "sha256": "ae8e3d9055b9dfec8ee380a73257fafb823a44648741cc589f4b4b0dc67ce6e9",
+       "bam_dong": "2d468c593acfd4cc38f529b014efe182ca78586b"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "81",
+       "trich": "the reading from the prophet can be understood as pointing both toward the Lord’s final coming in glory and his first coming"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa tự do chọn lựa",
+     "giai_thich": "Người thừa tự lời hứa không phải con cả mà là Giuđa, người con thứ tư. Lịch sử không chỉ do con người làm nên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/050.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Thiên Chúa can thiệp với sự tự do hoàn toàn của Người.",
+       "sha256": "83ffbee20783aa95fd4f24453e8a7bfeb84c036de2488880288ed2902013dbde",
+       "bam_dong": "38ea222185920e1cc3f2ac3db5232db693d77dbf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con Đavít, Đấng hoàn tất",
+     "giai_thich": "Cách xếp ba lần mười bốn đời mang tính biểu tượng, nói rằng Đức Giêsu hoàn tất nhà Đavít. Người là con Đavít qua việc thánh Giuse đón nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 1,1",
+       "doan": "gospel",
+       "trich": "con vua Ða-vít, con của Áp-ra-ham"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The message is that Jesus is the perfection of David",
+       "sha256": "15678c75084e81749075b5dac1eb88c623480835cb819d9bb722412a530d1de5",
+       "bam_dong": "577f5f3bd860c89aa07ce4c04d7b6779b51abf47"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/022.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus is son of David because he was, through divine decree, adopted by Joseph",
+       "sha256": "abd605e479c8632bacf0cebb7248a1d0e38d49954f39a224c252de7655c046ef",
+       "bam_dong": "4618f090e7f150036d9c7bbc31fb0ebff51e0d51"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dân của niềm hy vọng",
+     "giai_thich": "Dân biết Thiên Chúa góp phần vào lịch sử nên không coi nhân loại đi vào ngõ cụt. Chúa đã đến, nhưng Nước Người còn đang được mong đợi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/050.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Nhận loại có một điều “phải tới”.",
+       "sha256": "83ffbee20783aa95fd4f24453e8a7bfeb84c036de2488880288ed2902013dbde",
+       "bam_dong": "f19b74a3b6554730907f649b289244dab5cb6265"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/050.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "niềm hy vọng sâu xa còn ở trong ta vì Nước Người chưa cùng",
+       "sha256": "83ffbee20783aa95fd4f24453e8a7bfeb84c036de2488880288ed2902013dbde",
+       "bam_dong": "e99cd4ef75e4beac4fd8e4ba1db0976cf509d6a7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca ca ngợi vị vua công chính, bênh người nghèo, là chân dung của Đấng được hứa trong dòng Giuđa.",
+   "su_diep": "Thiên Chúa giữ lời; hãy sống như người đang chờ điều chắc chắn sẽ đến.",
+   "ap_dung": [
+    "Trong tuần bát nhật, mỗi ngày đọc lại một lời hứa trong phụng vụ.",
+    "Gieo một lời hy vọng cho người đang thấy đời bế tắc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thiên Chúa viết thẳng qua những đường cong",
+   "chu_de": "Tội lỗi và đổ vỡ trong gia phả không ngăn được lòng trung thành nhưng không của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,6",
+    "doan": "gospel",
+    "trich": "Ða-vít sinh Sa-lô-môn do bà vợ của U-ri-a"
+   },
+   "luan_de": "Matthêu không giấu những trang tối của dòng dõi Đức Giêsu. Chính ở đó lộ ra rằng ơn cứu độ là quà tặng, và quá khứ không khóa được tương lai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một dòng dõi không toàn hảo",
+     "giai_thich": "Tổ tiên của Chúa có những tội nhân, cho thấy Người đến cứu cả nhân loại tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/007.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa đến cứu chuộc cả nhân loại tội lỗi nữa",
+       "sha256": "2a314413efccd0426be70e8f7626078853335f75238663ef13197d19a64b1a95",
+       "bam_dong": "c7a46e3bacf6b489c7067db3764086916d149d98"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tất cả là nhưng không",
+     "giai_thich": "Không phải dòng dõi sinh ra phẩm giá cho Đức Giêsu; chính dòng dõi được phúc nhận Người, do tình thương đi trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "diễm phúc đó hoàn toàn do tình thương nhưng không của Thiên Chúa",
+       "sha256": "7fb50beb44cb396bf7ed27d740590b7280091ac2b224984b6ae912f4d3f1775e",
+       "bam_dong": "6b05e4b50dc016ec18bf4627fb6281d8a154fb46"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung thành lớn hơn bất trung",
+     "giai_thich": "Dù dòng tộc nhiều lần bất trung, Thiên Chúa vẫn giữ lời; tội lỗi không phá được kế hoạch yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/005.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "tình yêu của Thiên Chúa luôn luôn lớn hơn tội lỗi loài người",
+       "sha256": "02d2cb4831150d08ddc58ed4a64c6957b4019613a8eae0819c59e2a6941ff315",
+       "bam_dong": "a3aaca67d071ffafde9711faca515033a1b8c2b3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kẻ lỡ phạm tội vẫn có chỗ",
+     "giai_thich": "Trong kế hoạch cứu độ, người tội lỗi không bị coi là đã mất hẳn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/048.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "kẻ tội lỗi vẫn có chỗ đứng trong kế hoạch cứu độ của Thiên Chúa",
+       "sha256": "a89c301dddd95bc0145aaf4522f45402971adf43d3b6a5d0a602bd0590e78969",
+       "bam_dong": "cb102d7a08dbd90fc79e759ebc61832b7010c660"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng mặc cảm, hãy dâng đời mình",
+     "giai_thich": "Quá khứ đen tối hay sự bất toàn không cản được ý Chúa. Trong Đức Kitô, điều hèn hạ được nâng lên, điều nhơ uế được thanh tẩy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/005.md",
+       "dong": [
+        101,
+        101
+       ],
+       "trich": "Chúng ta đừng mặc cảm về những yếu hèn của mình",
+       "sha256": "02d2cb4831150d08ddc58ed4a64c6957b4019613a8eae0819c59e2a6941ff315",
+       "bam_dong": "76aa064e6b9768acdaca753185aaaca2081409a8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giuđa được chúc trong bài đọc I cũng có tên trong gia phả với chuyện đời không sạch; Thiên Chúa vẫn dùng ông.",
+   "su_diep": "Không đời nào quá cong để Chúa không viết tiếp được.",
+   "ap_dung": [
+    "Dâng cho Chúa một chuyện cũ mình vẫn xấu hổ, trong bí tích Hòa giải.",
+    "Thôi nhắc lại lỗi cũ của người thân."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đấng Cứu Thế có tổ có tông",
+   "chu_de": "Con Thiên Chúa đi vào lịch sử thật của loài người và nhận lấy cả gia sản của nó để cứu nó.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,16",
+    "doan": "gospel",
+    "trich": "mẹ của Chúa Giê-su gọi là Ðức Ki-tô"
+   },
+   "luan_de": "Bản danh sách khô khan nói điều lớn lao: Thiên Chúa không cứu từ xa. Người bước vào một gia đình, một dân, một chuỗi thế hệ, trong đó có cả đời ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một con người thật",
+     "giai_thich": "Đức Giêsu không từ đâu rơi xuống; Người có nền tảng nơi những tổ tiên cụ thể và chia sẻ trọn thân phận con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/044.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu không phải là kết quả của một, ngẫu nhiên",
+       "sha256": "90d85709bc2c5f8f5686198362fc5da60b069d8466da299e1f121e6a263bb033",
+       "bam_dong": "6dd4645f7c899315622ef7ebfba574f4f9ec37a9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhảy xuống nước để cứu",
+     "giai_thich": "Ném phao từ bờ không bằng chính mình nhảy xuống kéo người đang chìm. Nhập thể là cách Thiên Chúa cứu ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/048.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chính mình nhảy xuống nước kéo người đó lên",
+       "sha256": "a89c301dddd95bc0145aaf4522f45402971adf43d3b6a5d0a602bd0590e78969",
+       "bam_dong": "751eee30f8283ce283c84d82d8c5ad530aa5d82c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mang lấy cả vinh quang lẫn tối tăm",
+     "giai_thich": "Người nhận lấy lịch sử pha trộn quyền thế, tội lỗi và bóng tối để chịu trách nhiệm trước Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/049.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "vinh quang quyền thế, nhưng cũng pha trộn tội lỗi và tối tăm",
+       "sha256": "323c94a92872fec1d12ec6aeea6e5a0a4aaea161bb183cc0472f22a28e62e0ed",
+       "bam_dong": "7da7cb7d1e4ff0744a91cced0e3a6c99ae229061"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đây cũng là gia sản của ta",
+     "giai_thich": "Trong gia phả này ta không phải người ngoài: nó chứa câu chuyện về phần gia nghiệp của chính mình, đưa tới Đức Giêsu là anh của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "this genealogy harbours the story of our own inheritance",
+       "sha256": "f9e9b67766305c459792ebbf91dddd646276dc0cb6c37f1b077a255cf7b674d1",
+       "bam_dong": "ac5b781f63959f9815a53f335021ee7dfa3783c4"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Gốc rễ của tôi là gì?",
+     "giai_thich": "Mỗi người được mời xét mình cần tiếp nối điều gì và cần làm mới điều gì trong chính gia đình mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/044.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Phần tôi, gốc rễ của tôi là gì ?",
+       "sha256": "90d85709bc2c5f8f5686198362fc5da60b069d8466da299e1f121e6a263bb033",
+       "bam_dong": "3e7b7ba272fd35d8bd58d0f914ac18c2735ea050"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho thấy Thiên Chúa hứa qua lời một người cha trăn trối với con; Tin Mừng cho thấy lời ấy đi qua nhiều đời người đến Đức Kitô.",
+   "su_diep": "Chúa đã vào lịch sử, hãy để Người vào chuyện nhà mình.",
+   "ap_dung": [
+    "Cầu nguyện cho ông bà tổ tiên, cả người đã làm gia đình đau lòng.",
+    "Kể cho con cháu một chuyện đức tin nhận được từ đời trước."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Một dân mới mở cửa cho mọi dân",
+   "chu_de": "Những người phụ nữ bất ngờ trong gia phả báo trước một dân không còn dựa vào huyết thống mà vào ân sủng Thánh Thần.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,5",
+    "doan": "gospel",
+    "trich": "Ô-vết do bà Rút"
+   },
+   "luan_de": "Matthêu nhắc đến những phụ nữ mà người ta tưởng nên bỏ qua. Qua họ, Tin Mừng ngay trang đầu đã mở biên giới và chuẩn bị cho việc lạ lùng ở câu 16.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Những cái tên gây ngạc nhiên",
+     "giai_thich": "Tama, Rakháp, Rút và vợ ông Uria xuất hiện trong một danh sách vốn đề cao nam giới. Họ không được chọn vì danh giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/044.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "bản gia phả chủ yếu đề cao phái nam",
+       "sha256": "90d85709bc2c5f8f5686198362fc5da60b069d8466da299e1f121e6a263bb033",
+       "bam_dong": "4f31df7155c6b7c906a874d836ee8fe836b0e0df"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ơn cứu độ cho mọi dân",
+     "giai_thich": "Việc nêu những người gốc ngoại dạy rằng dân Chúa không đóng trong một dân tộc nào.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/005.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "dân Chúa không hạn định vào nột dân tộc nào ở trần thế",
+       "sha256": "02d2cb4831150d08ddc58ed4a64c6957b4019613a8eae0819c59e2a6941ff315",
+       "bam_dong": "1471aaee0a755b3fd1a575cfda73d76bcd2e9dd1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chuỗi “sinh ra” bị đứt ở câu 16",
+     "giai_thich": "Mẫu lặp lại được phá để làm nổi bật điều khác thường: Đức Giêsu sinh bởi Đức Maria. Các bà đi trước hướng mắt người đọc tới vai trò của Mẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus is introduced as the son, not of Joseph, but of Mary",
+       "sha256": "23d0560b9c6ccd7076f031a0ab33ee9d1126b26d089684255ee059fd0ad88365",
+       "bam_dong": "66f91e444631ec7c7b6becd0dfe9e460936fb0b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/031.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "orientates the reader towards the role of the Virgin Mary",
+       "sha256": "8ade5e0f8a5042a4c22379d718edf8637eef8e888fb5591a3c85d2343eaa2d3f",
+       "bam_dong": "ad0bfb845be1c073cc3a043ed01bcbc4154d213b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sinh bởi Thánh Thần, sống bằng ân sủng",
+     "giai_thich": "Thuộc về dân mới không nhờ dòng họ. Người công dân Nước ấy phải cậy vào ơn Thánh Thần để sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "21712/005.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Dân Thiên Chúa được sinh ra bởi Thánh Thần",
+       "sha256": "02d2cb4831150d08ddc58ed4a64c6957b4019613a8eae0819c59e2a6941ff315",
+       "bam_dong": "5fe207959f6682eace9d7e01427b763097105010"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời chúc cho Giuđa nói tới Đấng chư dân đợi trông; gia phả cho thấy chư dân đã có mặt ngay trong tổ tiên của Người.",
+   "su_diep": "Trong nhà Chúa không ai là người ngoài chỉ vì gốc gác.",
+   "ap_dung": [
+    "Đón tiếp một người mới đến trong giáo xứ hay khu xóm.",
+    "Xét lại một thành kiến về nguồn gốc hay hoàn cảnh của người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/21712/loi-chua.json",
+  "sha256": "4b4428de82402a9fe10060d43adcd4c04fa111c5ac6fae91275e6bb7f2ef6095",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 23,
+  "van_tay": "fab4294c9de57db2842f9f1959570b9a9993d5c4af508285540e72fa66821312"
+ },
+ "van_tay_nguon": "51db890777eb1d882f29fd014f06169dd941c8245e9490258e59b3264fa39187",
+ "ghi_luc": "2026-12-03T07:35:42.352Z"
+}
