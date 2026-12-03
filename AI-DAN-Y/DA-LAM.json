@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-03T09:49:30.551Z",
+ "cap_nhat": "2026-12-03T09:54:01.744Z",
  "tong_thu_muc": 593,
  "dem": {
   "chua": 545,
-  "xong": 46,
-  "dang-lam": 2
+  "xong": 47,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -529,11 +529,15 @@
   },
   {
    "thu_muc": "80101",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 8,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1)",
+   "so_goi_y": 5,
+   "so_luan_diem": 21,
+   "so_bai_da_doc": 90,
+   "ghi_luc": "2026-12-03T09:54:01.000Z",
+   "van_tay_nguon": "fd2753b74801053e381114afb94efe3ebbd4d4cc13f83b3959f1364f735cb068",
+   "duyet": {
+    "draft": 5
    }
   },
   {
@@ -605,9 +609,9 @@
    "thu_muc": "82912",
    "trang_thai": "dang-lam",
    "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
