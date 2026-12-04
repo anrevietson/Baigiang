@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-04T02:15:10.833Z",
+ "cap_nhat": "2026-12-04T02:15:11.900Z",
  "tong_thu_muc": 593,
  "dem": {
   "chua": 537,
-  "xong": 54,
-  "dang-lam": 2
+  "xong": 55,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -594,11 +594,15 @@
   },
   {
    "thu_muc": "6004",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": true,
-    "ban_nhap": true
+   "trang_thai": "xong",
+   "ten_le": "Thứ Năm sau lễ Hiển Linh",
+   "so_goi_y": 3,
+   "so_luan_diem": 12,
+   "so_bai_da_doc": 13,
+   "ghi_luc": "2026-12-04T02:15:11.123Z",
+   "van_tay_nguon": "783c5f4e4af9cf4fb23f5111bd0c49d0b09b1189efce9d34147ff313df6b4103",
+   "duyet": {
+    "draft": 3
    }
   },
   {
