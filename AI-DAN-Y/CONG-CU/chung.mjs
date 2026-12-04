@@ -98,7 +98,14 @@ export function doiChieuThuMuc(tm) {
   if (!p) return { thu_muc: tm, loi: 'Tên thư mục không đúng dạng mã lễ' };
   const e = maTrongLich().get(p.ma);
   let readingCodes, cach, ghiChu = null;
-  if (e && e.reading.size) {
+  // người phụ trách chỉ định bài đọc cho lễ nhớ không có bài đọc riêng (vd 82112 → 22112)
+  const fChiDinh = join(LIB_ROOT, 'AI-DAN-Y', 'HUONG-DAN', 'ma-bai-doc.json');
+  const chiDinh = existsSync(fChiDinh) ? docJson(fChiDinh)[p.ma] : undefined;
+  if (chiDinh) {
+    readingCodes = [chiDinh];
+    cach = 'lich-ngay';
+    ghiChu = `Lễ nhớ không có bài đọc riêng: dùng bài đọc ${chiDinh} (HUONG-DAN/ma-bai-doc.json).`;
+  } else if (e && e.reading.size) {
     readingCodes = [...e.reading];
     cach = readingCodes.length === 1 && readingCodes[0] === p.ma ? 'trung-ma' : 'lich-ngay';
     if (cach === 'lich-ngay') ghiChu = `celebrationCode ${p.ma} → readingCode ${readingCodes.join(', ')} (theo TRA-CUU/lich-ngay.json)`;
