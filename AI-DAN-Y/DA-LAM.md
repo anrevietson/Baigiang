@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T02:15:11.900Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-04T02:15:59.253Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 593 thư mục mã lễ: ⬜ Chưa làm 537 · ✅ Xong 55 · 🛠️ Đang làm 1.
+Tổng 593 thư mục mã lễ: ⬜ Chưa làm 535 · ✅ Xong 56 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -54,6 +54,8 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6002 | Thứ Ba sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
 | 6003 | Thứ Tư sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
 | 6004 | Thứ Năm sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 13 | draft: 3 | 2026-12-04 |
+| 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
+| 6006 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | draft: 4 | 2026-12-02 |
