@@ -8,6 +8,7 @@ import { readFileSync, writeFileSync, mkdirSync, existsSync } from "node:fs";
 import { join } from "node:path";
 import { gzipSync } from "node:zlib";
 import { moCsdl, DB_PATH, TOOL_DIR, LIB_ROOT, thongTin } from "./lib/csdl.mjs";
+import { maThuMuc } from "./lib/tim-kiem.mjs";
 
 export function taoDuLieu(db, libRoot = LIB_ROOT, { goiY = false } = {}) {
   const bai = db
@@ -71,7 +72,7 @@ export function taoDuLieu(db, libRoot = LIB_ROOT, { goiY = false } = {}) {
       lich[ngay] = d.le
         .filter((l) => l.celebrationCode || l.readingCode)
         .map((l) => {
-          let ma = l.celebrationCode ?? l.readingCode;
+          let ma = maThuMuc(l);
           if (ma === "95002") ma = "5340";
           return [ma, d.nam ?? (l.celebrationCode ? null : y % 2 ? "I" : "II")];
         });

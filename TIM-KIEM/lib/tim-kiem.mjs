@@ -13,6 +13,12 @@ const UNG_VIEN = 400;          // số đoạn lấy từ mỗi nguồn trước
 const MA_TUONG_DUONG = { '95002': '5340' }; // lịch phụng vụ phát 95002 cho lễ Chúa Kitô Vua
 
 // ---------- bộ lọc ----------
+// Mã thư mục bài giảng của một lễ trong lịch. Thường là celebrationCode; riêng ngày thường trước Hiển Linh,
+// lịch dùng celebrationCode 600x (lời nguyện theo thứ) còn bài đọc theo ngày (readingCode 2xx01) → thư mục 2xx01.
+export function maThuMuc(le) {
+  if (/^600[1-6]$/.test(le.celebrationCode) && /^20[1-7]01$/.test(le.readingCode)) return le.readingCode;
+  return le.celebrationCode ?? le.readingCode;
+}
 let LICH = null;
 export function maTheoNgay(ngay, root = LIB_ROOT) {
   if (!LICH) {
@@ -24,7 +30,7 @@ export function maTheoNgay(ngay, root = LIB_ROOT) {
   const y = +ngay.slice(0, 4);
   const out = [];
   for (const le of d.le) {
-    let ma = le.celebrationCode ?? le.readingCode;
+    let ma = maThuMuc(le);
     if (!ma) continue;
     ma = MA_TUONG_DUONG[ma] ?? ma;
     out.push({ ma, nam: d.nam ?? (le.celebrationCode ? null : (y % 2 ? 'I' : 'II')), ten: le.ten });
