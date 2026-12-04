@@ -11,7 +11,7 @@
  "bien_soan": {
   "boi": "Claude Code, theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
   "luc": "2026-12-04",
-  "ghi_chu": "Biên soạn từ 19 bài của ngày. Tin Mừng Mc 1,21-28 chung; Bài đọc I: năm I Dt 2,5-12, năm II 1 Sm 1,9-20. Bài đọc I của hai ngày khác trong 024 không dùng."
+  "ghi_chu": "Biên soạn từ 20 bài của ngày. Tin Mừng Mc 1,21-28 chung; Bài đọc I: năm I Dt 2,5-12, năm II 1 Sm 1,9-20."
  },
  "khong_dung": [
   {
@@ -125,7 +125,7 @@
      ]
     }
    ],
-   "lien_he_bai_doc": "Năm I: Dt 2,8 đặt mọi sự dưới quyền Người. Năm II: kho chưa có bài giảng về 1 Sm 1,9-20.",
+   "lien_he_bai_doc": "Năm I: Dt 2,8 đặt mọi sự dưới quyền Người. Năm II: xem gợi ý riêng về bà An-na.",
    "su_diep": "Hãy để Lời Chúa ra lệnh cho điều đang trói mình.",
    "ap_dung": [
     "Chọn một câu Tin Mừng để nhẩm khi nóng giận.",
@@ -357,6 +357,108 @@
     "luc": null,
     "ghi_chu": null
    }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Trút nỗi lòng trước nhan Chúa",
+   "chu_de": "Bà An-na đem cả nỗi đắng cay vào lời cầu nguyện.",
+   "loi_chua_nen": {
+    "ref": "1 Sm 1,10",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "An-na sầu khổ, khóc lóc thảm thiết cầu nguyện với Chúa"
+   },
+   "luan_de": "Lời cầu nguyện chân thành đổi mới người cầu nguyện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trút gánh nơi Chúa",
+     "giai_thich": "Đừng chỉ giữ đắng cay trong lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5012-I-II/035.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "con có thể trút bỏ nó nơi Chúa",
+       "sha256": "2133012c90a101f1006f90f25f83d11b49b6c77c05f8adbd3574388596cf03ab",
+       "bam_dong": "c134b52706bb668a34769150847b6ff52016f1cd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Để mình được biến đổi",
+     "giai_thich": "Cầu nguyện chuẩn bị ta đón ý Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5012-I-II/035.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Nó thay đổi chính chúng ta.",
+       "sha256": "2133012c90a101f1006f90f25f83d11b49b6c77c05f8adbd3574388596cf03ab",
+       "bam_dong": "abe710b4fe4ab26421452e3615478154493cc79c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu xong vẫn hành động",
+     "giai_thich": "Lời cầu nguyện không phải là bỏ cuộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5012-I-II/035.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "đòi buộc ta tìm tòi hơn, hành động hơn",
+       "sha256": "2133012c90a101f1006f90f25f83d11b49b6c77c05f8adbd3574388596cf03ab",
+       "bam_dong": "4a4608ea86a8d93a834148a866957ddc869920e3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận ra tay Chúa",
+     "giai_thich": "Chúa thường hành động âm thầm qua việc đời thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5012-I-II/035.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Hành động của Thiên Chúa không có tính cách vang động",
+       "sha256": "2133012c90a101f1006f90f25f83d11b49b6c77c05f8adbd3574388596cf03ab",
+       "bam_dong": "6243151d1ac92fcc01a42ffbd8cf4cd2b5370212"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 1,21-28: Đấng có uy quyền cũng là Đấng nghe tiếng kêu thầm thĩ của người đau khổ.",
+   "su_diep": "Mang nước mắt đến cho Chúa, và đứng dậy với lòng nhẹ hơn.",
+   "ap_dung": [
+    "Nói thật với Chúa một nỗi buồn đang giữ.",
+    "Tạ ơn vì một ơn đến cách âm thầm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
   }
  ],
  "loi_chua": {
@@ -365,10 +467,10 @@
   "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
  },
  "nguon_bai_giang": {
-  "so_bai": 19,
-  "so_doc_lap": 18,
-  "van_tay": "d213abbea796c859b5a92aa82292ff43dff5a717fc6f3b2afe2e3e85618f0008"
+  "so_bai": 20,
+  "so_doc_lap": 19,
+  "van_tay": "4eb4fe77e062172591117f103d39b4bf8fac5397723b2f70536004d198d74849"
  },
- "van_tay_nguon": "ce8c3a831fc6383342f12b60d7dce0d1ecc093ee1167c2cf7f3bf59d4fbaa341",
- "ghi_luc": "2026-12-04T02:56:45.266Z"
+ "van_tay_nguon": "b1ece17967077d4e7af21fdcf440a015844638a74c2cef4619002841c440c672",
+ "ghi_luc": "2026-12-04T04:03:38.914Z"
 }
