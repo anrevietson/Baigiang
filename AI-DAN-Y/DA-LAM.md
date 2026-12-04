@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T02:57:45.561Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-04T02:59:05.062Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 530 · ✅ Xong 61 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 530 · ✅ Xong 62.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -45,7 +45,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | draft: 3 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 17 | draft: 4 | 2026-12-04 |
 | 5014-I-II | Thứ Năm Tuần I Mùa Thường Niên | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
-| 5015-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5015-I-II | Thứ Sáu Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 15 | draft: 4 | 2026-12-04 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-11-13 |
