@@ -30,22 +30,13 @@ export function chongLap(a, b) {
   return c / nho.size;
 }
 
-const sachChuong = (t) => String(t).replace(/s+/g, '').match(/^[^,]+/)?.[0] ?? '';
-
 /** → danh sách bài của thư mục (đã gom trùng). Dùng được từ module khác. */
 export function thuThap(tm, db) {
   const p = phanTichThuMuc(tm);
   const rows = db.prepare(`SELECT DISTINCT b.id, b.duong_dan, b.sha256, b.ma_le, b.nam, b.ten_le, b.tin_mung, b.tac_gia, b.chu_de
     FROM bai_ma m JOIN bai b ON b.id=m.bai_id WHERE m.ma=? ORDER BY b.duong_dan`).all(p.ma);
   const bai = [];
-  // 6001–6006 (ngày thường sau Hiển Linh): nhiều bài gắn chung cả sáu mã → chỉ nhận bài có Tin Mừng đúng chương của ngày
-  let chuongNgay = null;
-  if (/^600[1-6]$/.test(p.ma)) {
-    const lc = JSON.parse(readFileSync(join(LIB_ROOT, 'AI-DAN-Y', 'OUTPUT', tm, 'loi-chua.json'), 'utf8'));
-    chuongNgay = sachChuong(lc.bo[0].doan.gospel.excerpt);
-  }
   for (const r of rows) {
-    if (chuongNgay && !JSON.parse(r.tin_mung).some((t) => sachChuong(t) === chuongNgay)) continue;
     const nam = JSON.parse(r.nam);
     // Chu kỳ: thư mục năm A chỉ lấy bài năm A (hoặc bài không ghi năm); thư mục I-II lấy I, II hoặc không ghi
     if (p.chuKy[0] !== null && nam.length && !nam.some((n) => p.chuKy.includes(n))) continue;
