@@ -118,6 +118,8 @@ export function doiChieuThuMuc(tm) {
     cach = 'khong-co-trong-lich';
     ghiChu = 'Mã không xuất hiện trong lich-ngay.json 2025–2040; thử khóa trùng mã trong các file bài đọc.';
   }
+  // 6001–6006 là ngày SAU Hiển Linh: có năm lịch gán nhầm mã này cho ngày trước Hiển Linh (readingCode 2xx01) → bỏ
+  if (/^600[1-6]$/.test(p.ma)) { readingCodes = [p.ma]; cach = 'trung-ma'; ghiChu = null; }
   const bo = [];
   for (const cy of p.chuKy) for (const rc of readingCodes) {
     const nguon = resolveReadingSource(rc, cy);
