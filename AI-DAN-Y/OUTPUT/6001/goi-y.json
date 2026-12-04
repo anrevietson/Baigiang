@@ -1,0 +1,384 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "6001",
+ "celebrationCode": "6001",
+ "ten_le": "Thứ Hai sau lễ Hiển Linh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code, theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-04",
+  "ghi_chu": "Biên soạn từ các bài có Tin Mừng đúng ngày (18 bài); bài gắn chung mã 6001–6006 nhưng thuộc đoạn Tin Mừng khác không được gom."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "6001/030.md",
+   "ly_do": "Chỉ chép bản văn"
+  },
+  {
+   "duong_dan": "6001/031.md",
+   "ly_do": "Chỉ chép bản văn"
+  },
+  {
+   "duong_dan": "6001/032.md",
+   "ly_do": "Chỉ chép bản văn"
+  },
+  {
+   "duong_dan": "6001/033.md",
+   "ly_do": "Chỉ chép bản văn"
+  },
+  {
+   "duong_dan": "6001/034.md",
+   "ly_do": "Chỉ chép bản văn"
+  },
+  {
+   "duong_dan": "6001/047.md",
+   "ly_do": "Phần các ngày khác",
+   "dong": [
+    27,
+    66
+   ]
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ánh sáng bừng lên nơi vùng ngoại biên",
+   "chu_de": "Hiển Linh tiếp diễn: Đức Giêsu tỏ mình tại Galilê như ánh sáng cho mọi dân.",
+   "loi_chua_nen": {
+    "ref": "Mt 4,16",
+    "doan": "gospel",
+    "trich": "Dân ngồi trong tối tăm, đã thấy ánh sáng huy hoàng"
+   },
+   "luan_de": "Chúa bắt đầu sứ vụ ở nơi pha trộn dân ngoại, bằng lời giảng và việc chữa lành. Đây không phải dàn ý chính thức cho ngày này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khởi đầu ở Galilê",
+     "giai_thich": "Miền đất giáp ranh dân ngoại được chọn làm địa bàn: ơn cứu độ phát xuất từ Israel nhưng thu nhận muôn dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,15",
+       "doan": "gospel",
+       "trich": "Ga-li-lê-a của ngoại bang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/016.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Though the Kingdom arises in Israel, it draws in the lands of the Gentiles.",
+       "sha256": "81421ca33c5e7d0067c3f152cf2d6995ac1582e1ee62ae69813771c0b09d22f8",
+       "bam_dong": "5f0774cc39c7c5a9551e34289dec4a2add8d8f65"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời ngôn sứ ứng nghiệm",
+     "giai_thich": "Ánh sáng Isaia loan báo nay hiện diện nơi chính Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,16",
+       "doan": "gospel",
+       "trich": "ánh sáng đã xuất hiện cho người ngồi trong bóng sự chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/018.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Matthew sees it fulfil a prophecy of Isaiah on a great light that was to shine in Galilee.",
+       "sha256": "0f8032514c42882e66e1d5757fe2f4435cc506ef6084ce380e15bbd760259aaa",
+       "bam_dong": "293b7b8df92418cf380d4d0e34dd77a8d13b678f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ánh sáng giảng dạy và chữa lành",
+     "giai_thich": "Người đến chữa lành và cứu độ; muốn đón nhận, ta khiêm tốn quay về và tin. Ơn ấy được hiểu trọn trong cái chết và phục sinh của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,23",
+       "doan": "gospel",
+       "trich": "rao giảng tin mừng nước trời, chữa lành mọi bệnh hoạn tật nguyền trong dân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/020.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "To avail of this we must turn to him in humility.",
+       "sha256": "fade11752d4a2322af225476a8b72acbb96000b80c38540018f604698ae7544e",
+       "bam_dong": "f9dc2fff00d6a4fbc2691783b45ecfac430a1d4c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được gọi làm ánh sáng",
+     "giai_thich": "Ai nhận ánh sáng thì chiếu lại bằng đời sống Kitô hữu chân thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/017.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "He has called all of us to be the light of the world through genuine Christian lives.",
+       "sha256": "af2201778c711cbfa8ee551b510ae17c423bb42f943c1cd0b69499399608c316",
+       "bam_dong": "d4e20512a64f538a717c5424025dc39690a354d9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "1 Ga: tuyên xưng Chúa đã đến trong xác phàm; Tin Mừng cho thấy Người đến thật giữa đau khổ của con người.",
+   "su_diep": "Chúa đem ánh sáng đến chính nơi còn tối.",
+   "ap_dung": [
+    "Đến với một người ở bên lề cộng đoàn.",
+    "Mang một nỗi tối của mình đến trước Chúa trong cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Sám hối vì Nước Trời đã đến gần",
+   "chu_de": "Sám hối là quay về đầy hy vọng, mở đường cho Nước Trời đến giữa mọi người.",
+   "loi_chua_nen": {
+    "ref": "Mt 4,17",
+    "doan": "gospel",
+    "trich": "Hãy hối cải, vì nước trời đã gần đến"
+   },
+   "luan_de": "Lời giảng đầu tiên của Chúa không đẩy ai vào thất vọng nhưng trao sức đứng lên.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhận ra mình lạc đường và quay lại",
+     "giai_thich": "Sám hối gồm ý thức mình đi lệch và quyết tâm trở về, nên Hội Thánh mời sám hối đầu mỗi Thánh lễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/047.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sám hối là ý thức mình đang đi lệch đường và quyết tâm quay về đường chính",
+       "sha256": "b608bcf2d448e0f593865b8c6d62edd379fd669b6a23c488b9fc56b3f62828de",
+       "bam_dong": "26388a68df6cfa45990b64e297817bf1d3dd4acc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải tiếng khóc thất vọng",
+     "giai_thich": "Sám hối là sức mới giúp con người vươn lên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sám hối không phải là tiếng khóc của thất vọng",
+       "sha256": "d0cbac325950bc3ca605efd530c5cf0c141a4de5f5e0a21a3df650ae1abd5064",
+       "bam_dong": "be646a4499aa9abf71d312edd8ade14401371404"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hướng về Nước Trời",
+     "giai_thich": "Động lực là Nước Trời, nên hoa trái là yêu thương, quảng đại, tha thứ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/009.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "sống yêu thương, quảng đại, tha thứ",
+       "sha256": "d0cbac325950bc3ca605efd530c5cf0c141a4de5f5e0a21a3df650ae1abd5064",
+       "bam_dong": "8fa7c0556ded2fc40610f74a8ada0cfc3ce5b0cf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng khóa cửa ơn tha thứ",
+     "giai_thich": "Chuyện kể về vị ẩn sĩ khinh tên cướp hối lỗi: kẻ kiêu hãnh khó được tha hơn người biết quay về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một người tội lỗi biết hối cải được tha thứ dễ dàng hơn một kẻ kiêu hãnh",
+       "sha256": "d0cbac325950bc3ca605efd530c5cf0c141a4de5f5e0a21a3df650ae1abd5064",
+       "bam_dong": "2c459a6b4f609ee8308aa1c1f58a2a35c4bb2582"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "1 Ga: giữ giới răn tin và yêu là đời sống của người đã quay về.",
+   "su_diep": "Quay về, vì Chúa đã đến gần.",
+   "ap_dung": [
+    "Xét mình mỗi tối và chọn một điều cụ thể để đổi.",
+    "Không kết án một người đang tìm cách làm lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hãy nghiệm xét các thần trí",
+   "chu_de": "Người môn đệ phân định bằng đức tin vào Đức Kitô đã đến trong xác phàm và bằng tình yêu thương.",
+   "loi_chua_nen": {
+    "ref": "1 Ga 4,1",
+    "doan": "firstReading",
+    "trich": "hãy nghiệm xét các thần trí, coi có phải bởi Thiên Chúa hay không"
+   },
+   "luan_de": "Không phải tiếng nói nào cũng từ Thiên Chúa; thước đo là đức tin và đức mến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai điều cốt lõi",
+     "giai_thich": "Tin Đức Giêsu là Con Thiên Chúa và yêu thương nhau là chuẩn không đổi của đời Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,23",
+       "doan": "firstReading",
+       "trich": "phải tin vào thánh danh Con của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/027.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The central commandments are to believe in Jesus Christ, the Son of God and to love one another.",
+       "sha256": "06604cf5e4791bd0da28ea05826bd655577cd9a6db13a23375b40d6a0e00629a",
+       "bam_dong": "5c626eeb6d983c1b54bb095b200240e2e541d887"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thần giúp phân định",
+     "giai_thich": "Thánh Thần làm đức tin, đức mến sống động và giúp nhận ra kẻ chối bỏ việc Chúa đến trong xác phàm.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 4,2",
+       "doan": "firstReading",
+       "trich": "Thần trí nào tuyên xưng Chúa Giê-su Ki-tô đã đến trong xác phàm thì là bởi Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/024.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This holy Spirit gives us our divine standard",
+       "sha256": "834bc7757835f2532482dbd953f6a4418eae304943ff07b0e3453c0af688c60f",
+       "bam_dong": "24623dab758932af11f67df0a3ae804a9cb46e2f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cảnh giác từ trong nếp sống",
+     "giai_thich": "Khi để những giá trị trái Tin Mừng điều khiển mình, ta dễ hiểu sai đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6001/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "allowing our lives to be governed by values which are not in accord with the teaching of the Gospel",
+       "sha256": "98050184c3672933da77d5f37e218cd8bfe1d5430e4e81bcd3b4914a636cc290",
+       "bam_dong": "dfb24724f59640588d5a8159aa93e29c88d14469"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nối với Tin Mừng: Đấng đi rao giảng và chữa lành chính là Chúa đã đến trong xác phàm.",
+   "su_diep": "Tin cho đúng và yêu cho thật.",
+   "ap_dung": [
+    "Trước một lời khuyên hay trào lưu, hỏi: điều này có dẫn đến Chúa Kitô và yêu thương không?",
+    "Đọc lại 1 Ga 4,1-6 trong giờ cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/6001/loi-chua.json",
+  "sha256": "5be67bd6fd66f2e1202dee184a90b7957126900bb509f70bbc107d9035cf3efc",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 17,
+  "van_tay": "4d5c801cf82e395911f6d03a78e178ae4c5c43a86feff0e1f1b313983be4ee4e"
+ },
+ "van_tay_nguon": "759b211efd37c105431f9fff5dc169ace82d965b59d13e9ba3e8118efc455bca",
+ "ghi_luc": "2026-12-04T00:03:52.087Z"
+}
