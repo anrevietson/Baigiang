@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-04T04:15:08.806Z",
+ "cap_nhat": "2026-12-04T04:23:13.192Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 521,
-  "xong": 71
+  "chua": 519,
+  "xong": 72,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -290,6 +291,28 @@
    "van_tay_nguon": "6cb4d36084707273de434a1b59d39a88a26c1990fb41b5bdbf5df872c13727c5",
    "duyet": {
     "draft": 4
+   }
+  },
+  {
+   "thu_muc": "20301",
+   "trang_thai": "xong",
+   "ten_le": "Ngày 3 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 18,
+   "ghi_luc": "2026-12-04T04:23:12.287Z",
+   "van_tay_nguon": "b970a5b1049c5bdad7bf2c0a61498df0d5a2c1730481f30f14075fd2248b18d7",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
+   "thu_muc": "20401",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -611,11 +634,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-04T04:15:08.435Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 4,
-    "da-duyet": 1
+    "draft": 5
    }
   },
   {
