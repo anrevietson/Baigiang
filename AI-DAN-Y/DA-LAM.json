@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-04T02:25:11.708Z",
+ "cap_nhat": "2026-12-04T02:56:10.921Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 535,
-  "xong": 57
+  "chua": 530,
+  "xong": 58,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -436,17 +437,65 @@
    }
   },
   {
+   "thu_muc": "5011-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Hai Tuần I Mùa Thường Niên",
+   "so_goi_y": 4,
+   "so_luan_diem": 16,
+   "so_bai_da_doc": 13,
+   "ghi_luc": "2026-12-04T02:56:10.130Z",
+   "van_tay_nguon": "5c4934217eb28be47923016158d116728d97766a60a79a7b3d4390eb14f601cd",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
+   "thu_muc": "5012-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5013-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5014-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5015-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-04T02:25:11.385Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 4,
-    "da-duyet": 1
+    "draft": 5
    }
   },
   {
