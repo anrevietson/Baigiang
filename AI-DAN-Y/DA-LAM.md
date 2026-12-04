@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T04:25:19.447Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-04T04:25:57.096Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 518 · ✅ Xong 74.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 517 · ✅ Xong 75.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -33,6 +33,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 20301 | Ngày 3 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 18 | draft: 4 | 2026-12-04 |
 | 20401 | Ngày 4 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 16 | 23 | draft: 5 | 2026-12-04 |
 | 20501 | Ngày 5 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 15 | 25 | draft: 5 | 2026-12-04 |
+| 20601 | Ngày 6 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 13 | 8 | draft: 4 | 2026-12-04 |
 | 21712 | Ngày 17 tháng 12 | ✅ Xong | 4 | 18 | 25 | draft: 4 | 2026-12-03 |
 | 21812 | Ngày 18 tháng 12 | ✅ Xong | 4 | 19 | 19 | draft: 4 | 2026-12-03 |
 | 21912 | Ngày 19 tháng 12 | ✅ Xong | 4 | 18 | 17 | draft: 4 | 2026-12-03 |
