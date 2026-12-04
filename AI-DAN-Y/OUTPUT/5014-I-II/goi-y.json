@@ -11,7 +11,7 @@
  "bien_soan": {
   "boi": "Claude Code, theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
   "luc": "2026-12-04",
-  "ghi_chu": "Biên soạn từ 14 bài của ngày. Tin Mừng Mc 1,40-45 chung. Kho gần như chỉ có bài về Tin Mừng: Dt 3,7-14 chỉ có một câu, 1 Sm 4,1-11 chưa có bài trong thư mục này."
+  "ghi_chu": "Biên soạn từ 15 bài của ngày. Tin Mừng Mc 1,40-45 chung; Bài đọc I: năm I Dt 3,7-14, năm II 1 Sm 4,1-11."
  },
  "khong_dung": [],
  "goi_y": [
@@ -116,7 +116,7 @@
      ]
     }
    ],
-   "lien_he_bai_doc": "Năm I: kho chỉ có một câu ngắn về Dt 3,7-14, chưa đủ cho gợi ý riêng. Năm II: kho chưa có bài giảng về 1 Sm 4,1-11.",
+   "lien_he_bai_doc": "Mỗi năm có thêm gợi ý riêng cho bài đọc I.",
    "su_diep": "Không vết nhơ nào đẩy được bàn tay Chúa ra.",
    "ap_dung": [
     "Đến chào một người ít ai trò chuyện.",
@@ -339,6 +339,210 @@
     "luc": null,
     "ghi_chu": null
    }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Hôm nay đừng cứng lòng",
+   "chu_de": "Tiếng Chúa vang lên trong ngày hôm nay.",
+   "loi_chua_nen": {
+    "ref": "Dt 3,7-8",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Hôm nay nếu các ngươi nghe tiếng Chúa, các ngươi đừng cứng lòng"
+   },
+   "luan_de": "Lòng tin được giữ bằng việc lắng nghe mỗi ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhận mình hay cứng lòng",
+     "giai_thich": "Bắt đầu bằng lời xin tha thứ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Thường chúng con không biết nghe và thường cứng lòng.",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "9e71c38eb47f548173f66723c0961c93b057a8a0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khuyên bảo nhau mỗi ngày",
+     "giai_thich": "Giúp nhau khỏi chai đá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "để không ai trong anh em bị tội lỗi, mê hoặc trở nên chai đá",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "2d003a6a3d4eeb3133cdd68fbe7df431ca7697a9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gặp Chúa trong hôm nay",
+     "giai_thich": "Lời Chúa không phải tài liệu cũ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thiên Chúa là người đương thời của chúng ta",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "4b39f016cb08890a6188491f82328363af9ad8ea"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giữ lòng tin ban đầu",
+     "giai_thich": "Đừng tháo lui.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "hãy giữ vững lòng tin thuở ban đầu",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "2968a085d81b474c32c2efc78308fad43f8c611b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 1,40: người phong hôm ấy không chần chừ nhưng đến với Chúa.",
+   "su_diep": "Đừng hẹn ngày mai điều Chúa nói hôm nay.",
+   "ap_dung": [
+    "Làm ngay một việc tốt đã hoãn.",
+    "Hỏi thăm một người đang nguội lạnh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Hòm bia không phải bùa hộ mệnh",
+   "chu_de": "Ít-ra-en rước hòm bia mà không hoán cải, và bại trận.",
+   "loi_chua_nen": {
+    "ref": "1 Sm 4,3",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Chúng ta hãy đem hòm bia Thiên Chúa từ Si-lô đến giữa chúng ta"
+   },
+   "luan_de": "Kêu cầu Chúa không thay được việc đổi đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không sống ỷ lại",
+     "giai_thich": "Chúa không làm thay phần của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Thiên Chúa không đảm nhận vai trò thay ta trong cuộc chiến đấu.",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "94eb270ab63e0f9b1c328e2b2d64f2be19c567f9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xét lại đời sống",
+     "giai_thich": "Đọc biến cố với con mắt của Chúa để hoán cải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "để tự hoán cải",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "c347b3e9db3f4d9838fda17ff5dedb103d598fd9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tránh lòng đạo ma thuật",
+     "giai_thich": "Bí tích không phải bảo hiểm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "như một thứ bảo hiểm",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "fae8a7e3c0eb3504d5dd0c73d7e8436905dea135"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gặp Chúa nơi Đức Giê-su",
+     "giai_thich": "Sự hiện diện của Thiên Chúa nay ở nơi Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5014-I-II/035.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "ngoài nhân tính của Đức Giêsu",
+       "sha256": "5d0ab9ba7a61afd8b245727aeedcb5be51c56c44ff7c27df9b67870d03ff2e94",
+       "bam_dong": "88600e7e500fa98b4f621977942e3f7c28832cd8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 1,40: người phong không đòi phép lạ như quyền lợi, chỉ thưa “nếu Ngài muốn”.",
+   "su_diep": "Có Chúa bên mình là để mình đổi mới, không phải để khỏi cố gắng.",
+   "ap_dung": [
+    "Xét mình về một việc đạo đang làm theo thói quen.",
+    "Gánh lấy phần trách nhiệm đang né tránh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
   }
  ],
  "loi_chua": {
@@ -347,10 +551,10 @@
   "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
  },
  "nguon_bai_giang": {
-  "so_bai": 14,
-  "so_doc_lap": 12,
-  "van_tay": "b4243c5adc3693d50444d7b2f9c04b3f6cb6156e32945205664d2d4cabd25d91"
+  "so_bai": 15,
+  "so_doc_lap": 13,
+  "van_tay": "aca9d935a2276aab6dd67ae1ee29aa3d2da2926b69437fa8c6c04eee50a698e5"
  },
- "van_tay_nguon": "be6ca5ab8c97b8cb73c1ce50dff543390cf49da71f6e8a01c2b5e486c2a0e1c7",
- "ghi_luc": "2026-12-04T02:57:43.983Z"
+ "van_tay_nguon": "0d41220e5f7820eb726d0f88d4a48c14399b1052645efbf5aeb62c5433cdb756",
+ "ghi_luc": "2026-12-04T04:03:41.407Z"
 }
