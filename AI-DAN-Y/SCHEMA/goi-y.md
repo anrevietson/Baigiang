@@ -52,4 +52,6 @@ Bản nháp tác giả viết: `LAM-VIEC/<tm>/goi-y.nhap.json`. Các trường �
 }
 ```
 
+Lễ không có bài đọc riêng, dùng bài đọc của ngày trong mùa (vd 81412): `loi_chua_nen: { "theo_ngay": true, "ref": "Bài đọc của ngày trong Mùa Vọng" }`.
+
 Mỗi nguồn `bai-giang` được gắn tự động `sha256` (cả file) và `bam_dong` (sha1 của các dòng được trích) để phát hiện thay đổi đúng chỗ.

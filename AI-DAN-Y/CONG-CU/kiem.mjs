@@ -132,6 +132,13 @@ export function kiemTra(data) {
     if (!g.ap_dung?.length) L(`${n}: thiếu ap_dung`);
     if (!TRANG_THAI.includes(g.duyet?.trang_thai)) L(`${n}: duyet.trang_thai không hợp lệ`);
     if (!g.loi_chua_nen) L(`${n}: thiếu loi_chua_nen`);
+    else if (g.loi_chua_nen.theo_ngay) {
+      // lễ không có bài đọc riêng: dùng bài đọc của ngày trong mùa (đổi theo năm) → không chép câu nào
+      const k = g.loi_chua_nen, nn = `${n} · Lời Chúa nền tảng`;
+      if (lc.bo.length || lc.cach !== 'bai-doc-chung') L(`${nn}: "theo_ngay" chỉ dùng cho lễ không có bài đọc riêng`);
+      if (!String(k.ref ?? '').trim()) L(`${nn}: "theo_ngay" cần "ref" mô tả (vd "Bài đọc của ngày trong Mùa Vọng")`);
+      if (k.trich || k.doan || k.qua) L(`${nn}: "theo_ngay" không đi kèm trich / doan / qua`);
+    }
     else if (g.loi_chua_nen.qua) {
       // lịch không có bộ bài đọc (bai-doc-chung / không có trong lịch): Lời Chúa nền tảng dẫn qua bài giảng nêu nó
       const k = g.loi_chua_nen, nn = `${n} · Lời Chúa nền tảng`;

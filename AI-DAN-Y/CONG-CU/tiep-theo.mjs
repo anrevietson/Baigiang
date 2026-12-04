@@ -19,6 +19,8 @@ import { kiemTra } from './kiem.mjs';
 import { kiemTrichY } from './kiem-trich-y.mjs';
 
 const GIU_CHO_GIO = 6;
+// mã người phụ trách bảo không soạn riêng
+const KHONG_LAM = new Set(Object.keys(docJson(join(LIB_ROOT, 'AI-DAN-Y', 'HUONG-DAN', 'ma-khong-lam.json'))));
 const args = process.argv.slice(2);
 const lay = (k) => (args.includes(k) ? args[args.indexOf(k) + 1] : undefined);
 const fileGiu = (tm) => join(LAM_VIEC, tm, '.nhan.json');
@@ -91,6 +93,7 @@ function thuMucTheoLich(tu, soNgay = 400) {
 if (import.meta.url.endsWith(process.argv[1]?.split(/[\\/]/).pop())) {
   const nhan = lay('--nhan'), tra = lay('--tra'), xem = lay('--xem');
   if (nhan) {
+    if (KHONG_LAM.has(nhan)) { console.log(`${nhan} không soạn riêng (HUONG-DAN/ma-khong-lam.json).`); process.exit(1); }
     const tt = trangThai(nhan);
     if (tt.trang_thai === 'xong') { console.log(`${nhan} đã XONG — không nhận.`); process.exit(1); }
     const g = giuCho(nhan);
@@ -113,7 +116,7 @@ if (import.meta.url.endsWith(process.argv[1]?.split(/[\\/]/).pop())) {
   if (xem) { console.log(JSON.stringify(choDung(xem), null, 1)); process.exit(0); }
 
   const tu = lay('--tu') ?? homNay(), so = +(lay('--so') ?? 5);
-  const dangLam = dsThuMuc().filter((tm) => existsSync(join(LAM_VIEC, tm))).map(choDung)
+  const dangLam = dsThuMuc().filter((tm) => !KHONG_LAM.has(tm) && existsSync(join(LAM_VIEC, tm))).map(choDung)
     .filter((c) => c.trang_thai === 'dang-lam' || c.trang_thai === 'can-kiem-tra');
   const roi = dangLam.filter((c) => !c.giu_cho), bi = dangLam.filter((c) => c.giu_cho);
   if (roi.length) {
@@ -128,7 +131,7 @@ if (import.meta.url.endsWith(process.argv[1]?.split(/[\\/]/).pop())) {
   let n = 0;
   for (const x of thuMucTheoLich(tu)) {
     if (n >= so) break;
-    if (trangThai(x.tm).trang_thai !== 'chua') continue;
+    if (KHONG_LAM.has(x.tm) || trangThai(x.tm).trang_thai !== 'chua') continue;
     console.log(`  ${x.tm.padEnd(10)} ${x.ngay}  ${x.ten}${x.vai === 'main' ? '' : ' (lễ tùy chọn)'}`);
     n++;
   }
