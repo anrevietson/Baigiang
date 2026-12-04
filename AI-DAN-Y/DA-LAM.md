@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T07:40:34.070Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-04T07:40:35.353Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 510 · ✅ Xong 80 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 510 · ✅ Xong 81 · 🛠️ Đang làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -85,7 +85,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-04 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | draft: 4 | 2026-12-04 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-11-13 |
-| 82701 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | draft: 1 | 2026-12-04 |
 | 82801 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | draft: 4 | 2026-12-03 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | draft: 3 | 2026-12-03 |

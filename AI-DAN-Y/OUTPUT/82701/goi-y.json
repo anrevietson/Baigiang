@@ -1,0 +1,125 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "82701",
+ "celebrationCode": "82701",
+ "ten_le": "Thánh Angêla Mêrici, trinh nữ",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-04",
+  "ghi_chu": "Kho chỉ có một bài tiểu sử; lịch không gán bài đọc riêng."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Canh tân bắt đầu từ trong nhà",
+   "chu_de": "Thánh Angêla nối cầu nguyện với việc dạy dỗ và chăm lo gia đình.",
+   "loi_chua_nen": {
+    "theo_ngay": true,
+    "ref": "Bài đọc của ngày trong Tuần III Thường Niên"
+   },
+   "luan_de": "Người được Chúa chiếm lấy trong cầu nguyện thì đem Tin Mừng đến tận từng mái nhà.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đạo đức trở thành bác ái",
+     "giai_thich": "Mồ côi từ nhỏ, thánh nữ vào dòng ba Phanxicô và hiến mình cho việc bác ái, nhất là dạy trẻ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82701/001.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "hiến mình làm việc bác ái, nhất là việc giáo dục trẻ em",
+       "sha256": "49eefbb875b3bb0a81c38430ee17ee017612d3a8eb9acc71d27ed4893dc56a73",
+       "bam_dong": "abca032a9a002451ed46240e611ed19715ce8410"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it leads the assembly to the Eucharistic celebration"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chiêm niệm và phục vụ đi đôi",
+     "giai_thich": "Một lối sống mới nối kết cầu nguyện với việc dạy trẻ, tận tụy với người nghèo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82701/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "một cuộc sống nối kết sự chiêm niệm với việc dạy dỗ trẻ em",
+       "sha256": "49eefbb875b3bb0a81c38430ee17ee017612d3a8eb9acc71d27ed4893dc56a73",
+       "bam_dong": "8a926c9ab9dd5ec73a7630fb9885ef42cd035c20"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giáo dục để canh tân gia đình",
+     "giai_thich": "Thánh nữ xác tín rằng xã hội đổi mới từ gia đình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82701/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "người ta chỉ có thể canh tân phong hóa tự gia đình",
+       "sha256": "49eefbb875b3bb0a81c38430ee17ee017612d3a8eb9acc71d27ed4893dc56a73",
+       "bam_dong": "abab91c318faada783eda53ea87126d5cc844adf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dùng bài đọc của ngày; liên hệ qua chứng tá của thánh nữ, không suy diễn Kinh Thánh.",
+   "su_diep": "Muốn đổi thế giới, hãy bắt đầu yêu thương và dạy dỗ trong nhà mình.",
+   "ap_dung": [
+    "Cùng con em đọc kinh hay một đoạn Tin Mừng.",
+    "Giúp một trẻ em thiếu điều kiện học hành."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/82701/loi-chua.json",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 1,
+  "so_doc_lap": 1,
+  "van_tay": "1f6c703e3cfaa515b43ad956ec81c6d4792b05b7e471c35e26175e92b3368f13"
+ },
+ "van_tay_nguon": "e24416da29f7fee676f913cf75dc46776daf60fb8313e6cd3d9c8c79a5514b74",
+ "ghi_luc": "2026-12-04T07:40:34.356Z"
+}
