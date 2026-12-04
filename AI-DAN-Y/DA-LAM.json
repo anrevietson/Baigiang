@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-04T00:17:40.175Z",
+ "cap_nhat": "2026-12-04T02:15:10.833Z",
  "tong_thu_muc": 593,
  "dem": {
-  "chua": 539,
-  "xong": 53,
-  "dang-lam": 1
+  "chua": 537,
+  "xong": 54,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -281,6 +281,19 @@
    }
   },
   {
+   "thu_muc": "20201",
+   "trang_thai": "xong",
+   "ten_le": "Ngày 2 tháng 1 (trước lễ Hiển Linh)",
+   "so_goi_y": 4,
+   "so_luan_diem": 16,
+   "so_bai_da_doc": 23,
+   "ghi_luc": "2026-12-04T02:15:10.046Z",
+   "van_tay_nguon": "6cb4d36084707273de434a1b59d39a88a26c1990fb41b5bdbf5df872c13727c5",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
    "thu_muc": "21712",
    "trang_thai": "xong",
    "ten_le": "Ngày 17 tháng 12",
@@ -430,11 +443,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-04T00:17:39.885Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 4,
-    "da-duyet": 1
+    "draft": 5
    }
   },
   {
@@ -578,6 +590,15 @@
    "van_tay_nguon": "031bfc2c465e6cffa4103dccfd9cc9914b7dfe0173754023c2ce74703ce5c450",
    "duyet": {
     "draft": 3
+   }
+  },
+  {
+   "thu_muc": "6004",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {

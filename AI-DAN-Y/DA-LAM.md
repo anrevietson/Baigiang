@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T00:17:40.175Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-04T02:15:10.833Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 593 thư mục mã lễ: ⬜ Chưa làm 539 · ✅ Xong 53 · 🛠️ Đang làm 1.
+Tổng 593 thư mục mã lễ: ⬜ Chưa làm 537 · ✅ Xong 54 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -29,6 +29,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 1033 | Thứ Tư Tuần III Mùa Vọng | ✅ Xong | 4 | 18 | 15 | draft: 4 | 2026-12-03 |
 | 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | draft: 5 | 2026-12-03 |
 | 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | draft: 5 | 2026-12-03 |
+| 20201 | Ngày 2 tháng 1 (trước lễ Hiển Linh) | ✅ Xong | 4 | 16 | 23 | draft: 4 | 2026-12-04 |
 | 21712 | Ngày 17 tháng 12 | ✅ Xong | 4 | 18 | 25 | draft: 4 | 2026-12-03 |
 | 21812 | Ngày 18 tháng 12 | ✅ Xong | 4 | 19 | 19 | draft: 4 | 2026-12-03 |
 | 21912 | Ngày 19 tháng 12 | ✅ Xong | 4 | 18 | 17 | draft: 4 | 2026-12-03 |
@@ -40,7 +41,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 22912 | Ngày 29 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 20 | draft: 4 | 2026-12-03 |
 | 23012 | Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 21 | draft: 4 | 2026-12-03 |
 | 23112 | Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 5 | 24 | 8 | draft: 5 | 2026-12-03 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 4, da-duyet: 1 | 2026-12-04 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-11-13 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | draft: 5 | 2026-11-13 |
@@ -52,6 +53,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6001 | Thứ Hai sau lễ Hiển Linh | ✅ Xong | 3 | 11 | 18 | draft: 3 | 2026-12-04 |
 | 6002 | Thứ Ba sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
 | 6003 | Thứ Tư sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
+| 6004 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | draft: 4 | 2026-12-02 |
