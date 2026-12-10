@@ -1,0 +1,731 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5044-I-II",
+ "celebrationCode": "5044",
+ "ten_le": "Thứ Năm Tuần IV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5044-I-II/027.md",
+   "ly_do": "Trùng 99% với 031"
+  },
+  {
+   "duong_dan": "5044-I-II/030.md",
+   "ly_do": "Chỉ có lời dẫn, không có nội dung"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-10",
+  "ghi_chu": "Bản nháp do AI biên soạn từ bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt. Tin Mừng (Mc 6,7-13) chung cho năm I và II; Bài đọc I khác nhau."
+ },
+ "goi_y": [
+  {
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Người gọi mười hai tông đồ”: từ bàn tiệc Lời Chúa được sai đi",
+   "chu_de": "Chúa muốn cần đến con người: Người gọi, trao quyền và sai đi, cả hôm nay.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,7",
+    "doan": "gospel",
+    "trich": "Chúa Giê-su gọi mười hai tông đồ và sai từng hai người đi"
+   },
+   "luan_de": "Người nghe Tin Mừng không chỉ là khán giả của chuyến sai đi: chính họ cũng được mời cộng tác, được Thánh Thể nuôi dưỡng và sai về đời sống.",
+   "luan_diem": [
+    {
+     "tieu_de": "Chúa chọn con người làm cộng tác viên",
+     "giai_thich": "Đức Kitô có thể đến thẳng với mọi người, nhưng Người muốn gửi một số người đến với những người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,7",
+       "doan": "gospel",
+       "trich": "Người ban cho các ông có quyền trên các thần ô uế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/028.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Người không muốn như thế. Người tự chọn lấy các Tông đồ.",
+       "sha256": "f09ad5c8225b16407cfe60ec52ccf67d5945cee5daf88d9321b5375960fb1f56",
+       "bam_dong": "b468fcc893c0cb540e28a00a7d560eaa0b8a7a99"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/023.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "họ sẽ thi hành sứ mạng không phải bằng sức riêng của họ, mà bằng ơn Chúa",
+       "sha256": "fce147644c114cd4b28763634f11127b51bfd66781f1fd7162b1261060e70a97",
+       "bam_dong": "200bdf890019eac4e086c53b8be0a3e39da6d3f8"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Không chỉ là việc của giáo sĩ",
+     "giai_thich": "Chúng ta đã lãnh nhận ơn gọi này; e ngại chia sẻ hay gánh trách nhiệm đều là tính theo sức người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/023.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nhiều giáo dân cũng e ngại không dám gánh trách nhiệm trong Giáo Hội",
+       "sha256": "fce147644c114cd4b28763634f11127b51bfd66781f1fd7162b1261060e70a97",
+       "bam_dong": "fb345c405249ca0b448824071dca1ae498da4af2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Mỗi người chúng ta cũng kêu gọi vào sứ mệnh tông đồ",
+       "sha256": "f23878fb3f58208f41fd61d68af5cbc0adaa1acd8ac30121235f9e8a668690ba",
+       "bam_dong": "5ba15211a2a0a4ba6fa847f95b86653a40b45ef6"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Gắn với Chúa rồi mới ra đi",
+     "giai_thich": "Hoạt động tông đồ bắt nguồn từ việc ở với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "sống với Đức Kitô, đi vào thế giới mang theo Người",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "0f78f7922c1ed618dfecce26de0a9f885515286f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tất cả hoặt động của chúng ta sẽ chẳng có giá trị gì, nếu không bắt nguồn từ tình yêu Thiên Chúa.",
+       "sha256": "f23878fb3f58208f41fd61d68af5cbc0adaa1acd8ac30121235f9e8a668690ba",
+       "bam_dong": "cf4ed49d622785eb05ec2c227c5b003fa2a2888d"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Từ Lời Chúa đến bàn thờ rồi ra cửa",
+     "giai_thich": "Theo Kim Chỉ Nam, phần sau bài giảng dọn cộng đoàn vào Thánh Thể; cuối lễ họ được sai đi. Ngày thường nên ngắn gọn.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục, dùng cho cả hai năm; Tung hô (Ga 6) nhắc lời Chúa ban sự sống. Bài đọc I không cần nối ép.",
+   "su_diep": "Chúa cần đến đôi tay bạn.",
+   "ap_dung": [
+    "Nhận một việc nhỏ trong giáo xứ hay khu xóm tuần này.",
+    "Cầu nguyện ít phút trước khi đi làm một việc cho người khác."
+   ],
+   "so": 1,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày thường; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Đừng mang gì”: hành trang nhẹ của người tin vào Chúa quan phòng",
+   "chu_de": "Bớt cồng kềnh để tự do và cậy dựa vào Chúa; phó thác không phải là buông xuôi.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,8",
+    "doan": "gospel",
+    "trich": "Người truyền các ông đi đường đừng mang gì, ngoài cây gậy"
+   },
+   "luan_de": "Chúa dặn người được sai bỏ bớt bảo đảm để sống nhờ Người và nhờ lòng tốt của anh em.",
+   "luan_diem": [
+    {
+     "tieu_de": "Nghèo như chính Chúa",
+     "giai_thich": "Sự khó nghèo là điều Chúa đã chọn và là một phần của sứ điệp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đó chính là hành trang của Chúa khi được Chúa Cha sai đến thế gian",
+       "sha256": "4d5954c852fe26864a2b9dbba87dea588391b3d280b45b6760a49d51a9d5dc6e",
+       "bam_dong": "291c85ae8b2f95b21fd7592f5ba1bda60e86ff85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chính Ngài đã chọn lựa sống khó nghèo.",
+       "sha256": "aa78b4a0864c5aa7b227a66ada7352f73a9c3333977b3e65c524c30ac5516674",
+       "bam_dong": "5fd5de8ae408ca22f1f5b669c6fce145f39637af"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Từ bỏ để bám vào Chúa",
+     "giai_thich": "Ra đi thảnh thơi, dám chấp nhận bấp bênh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,8-9",
+       "doan": "gospel",
+       "trich": "không mang tiền trong túi, nhưng chân đi dép, và đừng mặc hai áo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ra đi thảnh thơi, không bon chen bối rối bịn rịn",
+       "sha256": "6fccacd2315610db1f0dcb6e5abaf1fc7af30606eab82385db93f10fdfb69c4c",
+       "bam_dong": "74a1346525148c88f7eda3afcdbb181918f6e5a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        142,
+        142
+       ],
+       "trich": "phải là đoàn người nhẹ nhàng không mang hành lý cồng kềnh",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "4eb95c06353719a387928219efd197f8acafecb6"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Chúa vẫn lo cho người của Người",
+     "giai_thich": "Sự chăm sóc của Chúa đến qua những người và biến cố rất thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài đã lo liệu cho các ông tất cả những thứ đó rồi",
+       "sha256": "c6e1e6245db5cc15b28e58d36f73bd711494e7e767b44e4bd5f8e8323af223b8",
+       "bam_dong": "9e247eddd935bd8beeafd263c4740ddfaf8e239e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "đó là là một sự chăm sóc quan phòng của Chúa",
+       "sha256": "c6e1e6245db5cc15b28e58d36f73bd711494e7e767b44e4bd5f8e8323af223b8",
+       "bam_dong": "5a42caa3cdfc0a66cac3ea214c8ac282e92883a0"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Phó thác đúng nghĩa",
+     "giai_thich": "Không lười biếng, cũng không ỷ sức mình: làm hết sức và cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/023.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "một mặt mình không được lười biếng buông trôi",
+       "sha256": "fce147644c114cd4b28763634f11127b51bfd66781f1fd7162b1261060e70a97",
+       "bam_dong": "93a6e2becf85dd792521f32aa16e4b44e6ba3674"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/023.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "nếu ta quá lo lắng cậy dựa vào khả năng riêng của mình để giải quyết thì cũng là thiếu phó thác",
+       "sha256": "fce147644c114cd4b28763634f11127b51bfd66781f1fd7162b1261060e70a97",
+       "bam_dong": "4a77312b263eee65bc0d557a0026343910d60f3e"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mc 6,8-9; dùng cho cả hai năm.",
+   "su_diep": "Nhẹ tay thì dễ nắm lấy tay Chúa.",
+   "ap_dung": [
+    "Bớt một thứ không cần thiết và chia cho người đang cần.",
+    "Làm hết việc của mình rồi trao kết quả cho Chúa."
+   ],
+   "so": 2,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Từng hai người một: làm chứng cùng nhau, cả khi bị từ chối",
+   "chu_de": "Lời rao giảng sám hối thuyết phục nhất khi đi cùng đời sống huynh đệ và lòng kiên trì.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,12",
+    "doan": "gospel",
+    "trich": "Các ông ra đi rao giảng sự thống hối"
+   },
+   "luan_de": "Chúa sai đi từng đôi để họ nâng đỡ nhau, nói bằng chính đời sống và không nản khi cửa đóng.",
+   "luan_diem": [
+    {
+     "tieu_de": "Không làm việc một mình",
+     "giai_thich": "Tông đồ là việc chung; chủ nghĩa anh hùng cá nhân làm hỏng chứng tá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/031.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "việc truyền giáo là việc của tập thể",
+       "sha256": "e13e7a03c588afa770f4896505b0c75cc30c8cbef202e26f784b49e0ee7033ed",
+       "bam_dong": "3485f9aee6c818d2d91ef41de84ebdbdd755485b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "là để giúp đỡ nhau, biểu lộ tinh thần liên đới và hiệp nhất",
+       "sha256": "a5cd62a29a7f2e2479079009ea0ba25aa4b721ecac03504e1f501c057f5a958f",
+       "bam_dong": "6a1e36fcedd4e0aca484a613edf10af9d029857b"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Đời sống là bài giảng đầu tiên",
+     "giai_thich": "Người ta đọc thấy Tin Mừng nơi cách chúng ta sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/031.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúng ta đã giảng đạo rồi đó",
+       "sha256": "e13e7a03c588afa770f4896505b0c75cc30c8cbef202e26f784b49e0ee7033ed",
+       "bam_dong": "869dd121b7efe7b10e223b0161482e845e31bf9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "sống sao thì dạy vậy, và dạy sao thì sống vậy",
+       "sha256": "e4a20f61ab74a163b085cba62e73d83bd006b40625bfa2852911091f03bc9d51",
+       "bam_dong": "fdacfffe535bf1fef4ad947343e78825bc431f83"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Bị khước từ không phải là hết",
+     "giai_thich": "Thầy đã gặp từ chối; môn đệ cũng vậy và cứ tiếp tục đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,11",
+       "doan": "gospel",
+       "trich": "Ai không đón tiếp các con, cũng không nghe lời các con, thì hãy ra khỏi đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ra đi không nhất thiết là luôn luôn thành công",
+       "sha256": "4d5954c852fe26864a2b9dbba87dea588391b3d280b45b6760a49d51a9d5dc6e",
+       "bam_dong": "3979623249a339fa9965f677fbfdc09067d1d7a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        148,
+        148
+       ],
+       "trich": "các môn đệ sẽ gặp phải sự từ chối",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "c398a91033c55536978895edbffb00b126fa7da3"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Hỏi lại: tôi có đón tiếp không?",
+     "giai_thich": "Người được sai cũng phải là người biết nghe và mở cửa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Có khi nào tôi là người không tiếp nhận lời Chúa không?",
+       "sha256": "4d5954c852fe26864a2b9dbba87dea588391b3d280b45b6760a49d51a9d5dc6e",
+       "bam_dong": "8f79c911d16b94359789f69c6f2f442b37355892"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/031.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "xin cho con biết nhận ra Chúa nơi tất cả mọi người",
+       "sha256": "e13e7a03c588afa770f4896505b0c75cc30c8cbef202e26f784b49e0ee7033ed",
+       "bam_dong": "5466977aae9683ae575f188ea7cd6d6b24fcbfc6"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mc 6,7-12; dùng cho cả hai năm.",
+   "su_diep": "Đi cùng nhau, nói bằng đời sống.",
+   "ap_dung": [
+    "Rủ một người cùng đi thăm một bệnh nhân.",
+    "Giữ lòng hòa nhã với người đã từ chối mình."
+   ],
+   "so": 3,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Không phải Sinai nhưng là Sion",
+   "chu_de": "Giao ước mới mời ta đến gần Thiên Chúa trong tin tưởng, giữa một cộng đoàn mừng lễ.",
+   "loi_chua_nen": {
+    "ref": "Dt 12,22",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "anh em tiến đến núi Si-on và thành trì của Thiên Chúa hằng sống"
+   },
+   "luan_de": "Thư Do Thái đặt nỗi kinh hãi ở Sinai bên cạnh niềm tin cậy nhờ Đức Giêsu, Đấng trung gian của giao ước mới.",
+   "luan_diem": [
+    {
+     "tieu_de": "Đạo của tin yêu, không phải sợ hãi",
+     "giai_thich": "Thiên Chúa tỏ mình trong Đức Giêsu gần gũi và tự hạ.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 12,21",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Tôi đã kinh khiếp và run sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Khi Người đã tự hạ ngần ấy để đến với chúng ta",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "7ba57699b2baaa670d239f958e44b2709f440b0f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Our religion should have at its core love and trust in God.",
+       "sha256": "c4496fbf787cde20cb075f4f1c4add8e6fdb4cac2997f7ebb93accf1d77fbb85",
+       "bam_dong": "17ba2759dfd29a376707fbbbebd5f4ce75c521b7"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Cửa đã mở nhờ Đức Giêsu",
+     "giai_thich": "Ta được tự do tiến vào thành của Thiên Chúa; máu Người nói tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 12,24",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "đến cùng Ðấng trung gian của giao ước mới là Ðức Giê-su"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the freedom to approach the heavenly city whither there is free access through Jesus",
+       "sha256": "f3d13113cb0b93f7141d6cc3df0d9eb0d6a0757d797870e34ff22b0660e51c72",
+       "bam_dong": "bb818c04fbb9b0416865ade058da1b82d318e2bd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Người nói với chúng ta tình yêu vô tận.",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "ded4a55a6376d094d1401b703a3bcee23463435c"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Hội Thánh là cộng đoàn mừng lễ",
+     "giai_thich": "Không ai đến Sion một mình: đó là cộng đoàn huynh đệ quy tụ quanh Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "cộng đoàn huynh đệ, trong đó người ta sống thân tình với Chúa",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "a69369cae4db9d61c88aa8e251db1083643ff112"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "cộng đoàn quy tụ quanh Chúa Giêsu Phục sinh để mừng lễ",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "c3a1742fc1c88b55aaee3997041aea048c60a2f4"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I năm I; Đáp ca (Tv 47) ca ngợi thành trì của Thiên Chúa.",
+   "su_diep": "Hãy đến với Chúa bằng lòng tin cậy.",
+   "ap_dung": [
+    "Đi lễ như đi dự một ngày hội, chào hỏi người bên cạnh.",
+    "Thưa với Chúa điều mình vẫn sợ."
+   ],
+   "so": 4,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm I."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Lời trối của Đavít: can đảm và trung tín",
+   "chu_de": "Trước cái chết, điều đáng trao lại nhất là lòng trung thành với đường lối Chúa.",
+   "loi_chua_nen": {
+    "ref": "1 V 2,2-3",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Con hãy can đảm, và ăn ở xứng danh nam nhi"
+   },
+   "luan_de": "Đavít không hoàn hảo, nhưng đã sống trước nhan Chúa và dặn con đi trong đường lối Người.",
+   "luan_diem": [
+    {
+     "tieu_de": "Nhìn thẳng vào “con đường chung”",
+     "giai_thich": "Nghĩ đến cái chết để sống đời mình cho đáng.",
+     "kinh_thanh": [
+      {
+       "ref": "1 V 2,2",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Cha sắp bước vào con đường chung của thiên hạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "dành trọn cuộc đời để chuẩn bị cho giờ phút đó",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "626f7063e60ad7ba3d573b4ca28643a439b842fd"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Trung tín nhờ cầu nguyện hằng ngày",
+     "giai_thich": "Giữ lời Chúa bắt đầu từ việc lắng nghe ý Người.",
+     "kinh_thanh": [
+      {
+       "ref": "1 V 2,3",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "hãy đi trong đường lối của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Đó là một thời gian đặc biệt để nghe biết ý Chúa",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "4221a0e72eadeb35e6be64d751ce31bee034dd58"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Thành công theo ý Chúa",
+     "giai_thich": "Không hẳn là rực rỡ bên ngoài, mà là đạt tới điều Chúa mong nơi ta, giữa khó khăn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Theo ý Chúa là đạt được thành công trên đời.",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "c17bb597d417bd8c1526999a8b0e2fdc8005823a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5044-I-II/005.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Thành công không thể thực hiện được nếu không có khó khăn",
+       "sha256": "6b0314ab4ab27b00207f187cc22f59779958851812d663782aa6ac9b8319bb26",
+       "bam_dong": "82898683e72d4db1326d413b95572e29eac820e4"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I năm II; Đáp ca (1 Sb 29) quy mọi quyền bính, vinh quang về Chúa. Tin Mừng gợi cùng một ý: Thầy trao sứ mạng cho người đi sau.",
+   "su_diep": "Điều đáng để lại là một đời trung tín.",
+   "ap_dung": [
+    "Viết hoặc nói với con cháu một điều về đức tin của mình.",
+    "Dành ít phút mỗi ngày hỏi ý Chúa."
+   ],
+   "so": 5,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm II. Kho chỉ có một bài chú giải cho 1 V 2 — cần duyệt kỹ."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5044-I-II/loi-chua.json",
+  "sha256": "0998a8b8dc73f8a2e1bdd22a63a3c6f0da7acd16997d2a965946a625db66c798",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 16,
+  "van_tay": "0135c06b13cb02d62f7d626a9c124f63edab1889ee8333ff186a77e8bcc63375"
+ },
+ "van_tay_nguon": "96c3fb87df80a1b7cab0f1c79b4df44baf0bcf23c56e74d7344d5ad0e9b43ece",
+ "ghi_luc": "2026-12-10T04:11:20.392Z"
+}
