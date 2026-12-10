@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-10T04:11:21.495Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-10T04:14:38.868Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 502 · ✅ Xong 90.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 497 · ✅ Xong 91 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -69,6 +69,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | draft: 4 | 2026-12-10 |
 | 5043-I-II | Thứ Tư Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-10 |
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | draft: 5 | 2026-12-10 |
+| 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | draft: 5 | 2026-12-10 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-11-13 |
@@ -84,6 +85,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6004 | Thứ Năm sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 13 | draft: 3 | 2026-12-04 |
 | 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
 | 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
+| 70001 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 70002 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 70003 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80001 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-10 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
