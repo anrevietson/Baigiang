@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-10T04:15:41.140Z",
+ "cap_nhat": "2026-12-10T04:20:57.474Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 497,
-  "xong": 92,
-  "dang-lam": 3
+  "xong": 93,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -1010,29 +1010,33 @@
   },
   {
    "thu_muc": "70001",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Mồng Một Tết – Cầu Bình An Năm Mới",
+   "so_goi_y": 5,
+   "so_luan_diem": 16,
+   "so_bai_da_doc": 16,
+   "ghi_luc": "2026-12-10T04:20:56.548Z",
+   "van_tay_nguon": "1540f103d001dcbdfef0ef6564803c311e25ab9882f36fd4d430e200fd77b297",
+   "duyet": {
+    "draft": 5
    }
   },
   {
    "thu_muc": "70002",
    "trang_thai": "dang-lam",
    "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
    "thu_muc": "70003",
    "trang_thai": "dang-lam",
    "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
