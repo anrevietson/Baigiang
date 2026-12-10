@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-10T04:07:00.060Z",
+ "cap_nhat": "2026-12-10T04:08:09.444Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 502,
-  "xong": 87,
-  "dang-lam": 3
+  "xong": 88,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -778,7 +778,7 @@
    "thu_muc": "5043-I-II",
    "trang_thai": "dang-lam",
    "co": {
-    "goi_doc": 0,
+    "goi_doc": 2,
     "trich_y": false,
     "ban_nhap": false
    }
@@ -787,7 +787,7 @@
    "thu_muc": "5044-I-II",
    "trang_thai": "dang-lam",
    "co": {
-    "goi_doc": 0,
+    "goi_doc": 2,
     "trich_y": false,
     "ban_nhap": false
    }
@@ -1002,11 +1002,15 @@
   },
   {
    "thu_muc": "80202",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 0,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến)",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 20,
+   "ghi_luc": "2026-12-10T04:08:08.340Z",
+   "van_tay_nguon": "94ec9ee10a9d66d36d272f6630e0a4ae461e44b63d6145ed0875ce5ca8b1ec58",
+   "duyet": {
+    "draft": 4
    }
   },
   {
