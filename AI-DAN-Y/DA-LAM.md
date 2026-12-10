@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-10T04:14:38.868Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-10T04:15:41.140Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 497 · ✅ Xong 91 · 🛠️ Đang làm 4.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 497 · ✅ Xong 92 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -88,7 +88,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 70001 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 70002 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 70003 |  | 🛠️ Đang làm |  |  |  |  |  |
-| 80001 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | draft: 5 | 2026-12-10 |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-10 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |

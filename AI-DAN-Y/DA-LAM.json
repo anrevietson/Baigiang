@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-10T04:14:38.868Z",
+ "cap_nhat": "2026-12-10T04:15:41.140Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 497,
-  "xong": 91,
-  "dang-lam": 4
+  "xong": 92,
+  "dang-lam": 3
  },
  "da_lam": [
   {
@@ -1037,11 +1037,15 @@
   },
   {
    "thu_muc": "80001",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa)",
+   "so_goi_y": 5,
+   "so_luan_diem": 16,
+   "so_bai_da_doc": 21,
+   "ghi_luc": "2026-12-10T04:15:40.681Z",
+   "van_tay_nguon": "9f45300e9ddc2d6f420d3d0d506d34dd7df32ce620746e6238464592f0ba64c9",
+   "duyet": {
+    "draft": 5
    }
   },
   {
