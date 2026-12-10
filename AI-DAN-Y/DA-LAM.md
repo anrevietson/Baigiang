@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-04T07:44:40.632Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-10T04:06:00.018Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 505 · ✅ Xong 85 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 502 · ✅ Xong 86 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -65,8 +65,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | draft: 5 | 2026-12-04 |
 | 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | draft: 5 | 2026-12-04 |
 | 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | draft: 5 | 2026-12-04 |
-| 5040-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | draft: 4 | 2026-12-10 |
 | 5041-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5043-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5044-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-11-13 |
@@ -83,6 +85,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
 | 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
+| 80202 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | draft: 4 | 2026-12-02 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-03 |

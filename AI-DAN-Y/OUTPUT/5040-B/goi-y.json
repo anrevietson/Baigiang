@@ -1,0 +1,669 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5040-B",
+ "celebrationCode": "5040",
+ "ten_le": "Chúa Nhật IV Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5040-B/038.md",
+   "ly_do": "Mảnh dẫn nhập về các cuộc tranh luận Mc 2–3, không phải bài giảng Chúa Nhật này"
+  },
+  {
+   "duong_dan": "5040-B/055.md",
+   "ly_do": "Bản trùng 97% với 028"
+  },
+  {
+   "duong_dan": "5040-B/056.md",
+   "ly_do": "Chú giải Mc 1,29-39 (Chúa Nhật V), không thuộc ngày này"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-10",
+  "ghi_chu": "Bản nháp do AI biên soạn từ bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vị Ngôn Sứ Môsê loan báo: lời đầy uy quyền giải thoát con người",
+   "chu_de": "Nơi Đức Giêsu, lời hứa về một ngôn sứ như Môsê được thực hiện: Lời Người giảng dạy cũng là Lời giải thoát.",
+   "loi_chua_nen": {
+    "ref": "Mc 1,27",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Người dùng uy quyền mà truyền lệnh cho cả thần ô uế và chúng vâng lệnh Người"
+   },
+   "luan_de": "Trong hội đường Ca-phác-na-um, người ta kinh ngạc vì lời giảng và vì quỷ phải vâng lệnh. Hai điều ấy là một: Đức Kitô, Ngôn Sứ của Thiên Chúa, nói và lời Người thực hiện điều Người nói.",
+   "luan_diem": [
+    {
+     "tieu_de": "Thiên Chúa hứa ban một ngôn sứ đặt lời Người vào miệng",
+     "giai_thich": "Môsê trấn an dân: Thiên Chúa không bỏ họ mà không có tiếng của Người. Vị Ngôn Sứ ấy là Đức Giêsu, tiếng nói tuyệt vời nhất của Thiên Chúa vì Người là Ngôi Lời nhập thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 18,18",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Ta sẽ đặt vào miệng người những lời của Ta"
+      },
+      {
+       "ref": "Tv 94,7-8",
+       "doan": "psalms",
+       "nam": "B",
+       "trich": "Ước chi hôm nay các bạn nghe tiếng Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/019.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Giêsu Kitơ là tiếng nói hảo hạng",
+       "sha256": "4716ed1b1574b492936be1bebf6b57f906e25f9eee9caae609437790d9408b14",
+       "bam_dong": "88d4d3011befde61e7af4161fc1d9a6fbbe568e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/007.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Đức Giêsu chính là Vị Ngôn Sứ ưu việt mà Môsê tiên báo.",
+       "sha256": "bcdd5bd338c5257b86b09a10eb26ca910234ec63c7cb7802626b31c548d30b74",
+       "bam_dong": "8a769b97ad5ac541aa70f86726dc6b7a6f0e3d94"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "64, 762, 2595",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Giảng dạy với uy quyền: không dựa vào thế giá người khác",
+     "giai_thich": "Các kinh sư dẫn lời thầy mình; Đức Giêsu nói bằng uy quyền của chính Người. Việc làm kèm theo lời nói cho thấy lời ấy không chỉ là kiến thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1,22",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người giảng dạy người ta như Ðấng có uy quyền, chứ không như các luật sĩ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/007.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "Có uy quyền vì Người dùng quyền mình mà giảng dạy chứ không lệ thuộc vào thế giá của người khác.",
+       "sha256": "bcdd5bd338c5257b86b09a10eb26ca910234ec63c7cb7802626b31c548d30b74",
+       "bam_dong": "57c9993c346622d1d1ab35285f81b994c4b92dbc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/049.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài giảng dạy với uy quyền đến từ Thiên Chúa",
+       "sha256": "47cdaee8d598b1f4e2b137c24b98a92d6f845c47fe9214d57cbd13e3a1d8c4ea",
+       "bam_dong": "dd80db217d00d0c1e329fb9569b121156694edef"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "547-550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Quyền trên thần ô uế: Nước Thiên Chúa đã đến, nước đã đổi chủ",
+     "giai_thich": "Chỉ một lời là đủ: thần ô uế phải ra. Đây không phải một màn ma thuật nhưng là dấu chỉ Thiên Chúa đang thiết lập Vương quyền của Người. Căn tính trọn vẹn của Đức Giêsu chỉ rõ nơi thập giá, nên Người truyền cho quỷ im.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1,25",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Hãy im đi và ra khỏi người này!"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/054.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nước đã đổi chủ. Nước Thiên Chúa đã đến.",
+       "sha256": "c9573c6e155600c76838e4fb36d1b72277c0cb73230f0163ccd750d70cdcff39",
+       "bam_dong": "638e25bbf76dcd29d7bc5d41b9a04468509aaf96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/049.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chỉ có cuộc tử nạn và Phục Sinh của Chúa Giêsu mới mạc khải được dung mạo đích thực của Đấng Mêsia",
+       "sha256": "47cdaee8d598b1f4e2b137c24b98a92d6f845c47fe9214d57cbd13e3a1d8c4ea",
+       "bam_dong": "1cfd91d7d56c29fcd6f4f20e10aa5dc75012870d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "447, 438, 550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Một dấu chỉ của Nước Trời: lòng không chia sẻ",
+     "giai_thich": "Thánh Phaolô nói về người sống độc thân vì việc Chúa. Cả hai bậc sống đều tốt; điều cốt yếu là gắn bó với Chúa mà không bị giằng co. Bậc trinh khiết là dấu chỉ làm chứng cho điều mọi Kitô hữu được gọi tới.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 7,35",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "để hướng dẫn anh em đến đời sống đoan chính và hoàn toàn khắng khít với Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/020.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "để anh em sống đoan chính, và được khăng khít với Chúa không hề ngơi",
+       "sha256": "c72537bd37db908ed5fa03ce7fe7bcf14729881336a9da895dc1f2b191481c8d",
+       "bam_dong": "aa621ac1048a69bd1c3cc71eb7bb06eddd4b07f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/018.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cả hai bậc đều tốt lành",
+       "sha256": "2d459912bc565e613568154b789bbafbde6ef9cba1b806509e88a189ee598879",
+       "bam_dong": "a00ec119c94cb0be110669cf17d8ec5724aa92d4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "922, 1618-1620",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I loan báo ngôn sứ, Tin Mừng cho thấy Đấng ấy; Tv 94 xin đừng cứng lòng; Bài đọc II (đọc bán liên tục) đi theo mạch riêng: trái tim dành trọn cho Chúa để nghe Lời.",
+   "su_diep": "Đức Kitô vẫn nói và lời Người còn giải thoát: hôm nay đừng cứng lòng.",
+   "ap_dung": [
+    "Đọc lại Mc 1,21-28 và hỏi: lời nào của Chúa tôi đang nghe mà chưa để nó thay đổi mình?",
+    "Trước giờ lễ, thinh lặng vài phút xin được nghe Lời như tiếng Chúa nói với mình hôm nay."
+   ],
+   "so": 1,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I Kim Chỉ Nam, CN IV Thường Niên năm B."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "“Hãy ra khỏi người này”: điều gì đang ám tôi?",
+   "chu_de": "Đức Giêsu đến giải thoát con người khỏi mọi thứ làm họ mất tự do, kể cả điều họ không muốn buông.",
+   "loi_chua_nen": {
+    "ref": "Mc 1,25",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Hãy im đi và ra khỏi người này!"
+   },
+   "luan_de": "Người bị ám hôm nay không chỉ là người trong hội đường: mỗi người đều có những “ông chủ” trói buộc. Bước đầu của giải thoát là nhận ra và để Chúa đụng đến.",
+   "luan_diem": [
+    {
+     "tieu_de": "“Hãy để tôi yên”: sợ phải thay đổi",
+     "giai_thich": "Tiếng kêu của người bị ám cũng là tiếng kêu của chúng ta khi không muốn ai quấy rầy cái tôi cũ. Đức Giêsu nghe đó như tiếng kêu cứu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/045.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "“Hãy để mặc tôi! Tôi không phải là người tốt lành",
+       "sha256": "e9998e0c601db2bccef15ab8abcec6effa51ad6264cda4d3da139109e7473981",
+       "bam_dong": "e1ae91b3ca4f1f381cd5cbc5fb965e6cd58dbda2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/007.md",
+       "dong": [
+        138,
+        138
+       ],
+       "trich": "nhiều người không muốn được chữa trị, vì chữa trị thì phải thay đổi, mà thay đổi thì đau đớn",
+       "sha256": "bcdd5bd338c5257b86b09a10eb26ca910234ec63c7cb7802626b31c548d30b74",
+       "bam_dong": "e21625a310a7828090157e7668a2141369cc28e1"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Những thứ ám hôm nay",
+     "giai_thich": "Tham vọng, hận thù, ích kỷ, tiền bạc, tiện nghi: có điều vốn không xấu cũng thành ngẫu tượng khi trở thành tuyệt đối và lấy mất tự do.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/040.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Có những điều vốn không xấu cũng trở thành ngẫu tượng",
+       "sha256": "dd6c1e8cc9372459b70ba5ac473a73147b6c5aa8c6299752b9e88d4e1d0559d6",
+       "bam_dong": "b43e91e28a7837b53665ccdf87c7780add797613"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/047.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "nô lệ của rất nhiều ông chủ",
+       "sha256": "42c49042964e81175e552b94bf99eadc2c9d369284cb8d9d2a6d7814f7ff920b",
+       "bam_dong": "8806a691a8fa155461b08ec8042083f535b73cf0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/041.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "nhiều lúc con người không nhận ra",
+       "sha256": "ad0adcd622c7c1457f5732b883a162eda8221cbab9f8836ce53862131d99b87b",
+       "bam_dong": "04d2c17277583caf5a7eeb1edb94f8f04303326f"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Nhận mình yếu để đón nhận ơn giải thoát",
+     "giai_thich": "Chúng ta không đủ sức tự thắng. Khiêm tốn nhận thương tích và để Chúa chạm vào là chỗ ơn chữa lành bắt đầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 6,10-17",
+       "qua": {
+        "duong_dan": "5040-B/028.md",
+        "dong": [
+         98,
+         98
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/045.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính trong sự đổ vỡ của chúng ta, trong vết thương của chúng ta, mà Thiên Chúa chữa lành cho chúng ta",
+       "sha256": "e9998e0c601db2bccef15ab8abcec6effa51ad6264cda4d3da139109e7473981",
+       "bam_dong": "ec547d318bba57a451343905dc97fabd1d8d3184"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/041.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Đức Kitô còn là người mạnh mẻ hơn nó nhiều",
+       "sha256": "ad0adcd622c7c1457f5732b883a162eda8221cbab9f8836ce53862131d99b87b",
+       "bam_dong": "7423656e787fdd7946eff5892c74f568d05cae13"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Bí tích: nơi Chúa vẫn trừ quỷ",
+     "giai_thich": "Rửa Tội đã là cuộc từ bỏ ma quỷ; Hoà Giải và Thánh Thể tiếp tục công việc giải thoát ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/050.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "qua bí tích hòa giải, Chúa vẫn trừ quỷ cho chúng con",
+       "sha256": "8fd66ea230e0add51eca5ed9a88a48ce2d6de7b570206ddabc57ff6cf0ac7c9d",
+       "bam_dong": "05497dc2dad3814098b6d433dfefdb6116e48b02"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/051.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "trong bí tích Rửa tội, chính chúng ta đã được Chúa Giêsu \"trừ quỷ",
+       "sha256": "9c966030cef1c5eeac088c4baf079b0751d240ad92edcbe0a51ba7af09e9e39b",
+       "bam_dong": "fee893ba8ea30d724eee65522827353f86981d94"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Tv 94: “đừng cứng lòng” — cứng lòng là cách nói “hãy để tôi yên”. Bài đọc II: bị “chia sẻ” cũng là một mất tự do.",
+   "su_diep": "Đừng sợ để Chúa đụng đến chỗ đang bị trói: Người đến không để tiêu diệt bạn mà để trả bạn về cho chính bạn.",
+   "ap_dung": [
+    "Gọi tên một điều đang trói mình và đem đến toà giải tội.",
+    "Giúp một người đang vướng nghiện ngập hay sợ hãi tìm đến trợ giúp."
+   ],
+   "so": 2,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Kinh sư hay chứng nhân? Lời nói có uy quyền",
+   "chu_de": "Người được Rửa Tội được tham dự sứ vụ ngôn sứ; lời nói của họ có sức khi đời sống bảo chứng.",
+   "loi_chua_nen": {
+    "ref": "Mc 1,22",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Người giảng dạy người ta như Đấng có uy quyền"
+   },
+   "luan_de": "Đức Giêsu nói bằng điều Người sống. Cha mẹ, giáo lý viên, linh mục chỉ thuyết phục được khi đã gặp Chúa và sống Lời mình nói.",
+   "luan_diem": [
+    {
+     "tieu_de": "Uy quyền đến từ chỗ nói từ bên trong",
+     "giai_thich": "Không phải chức vụ hay trích dẫn, nhưng sự trung thực giữa lời và đời mới làm nên sức mạnh của lời nói.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/043.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "người duy nhất nói với quyền năng, chính là người đã sống với điều đang nói đến",
+       "sha256": "5b07c90743444a64968e2c079aceeb9852c59ff68c0d6e49a2864b1bec5db866",
+       "bam_dong": "c9494a2f50f08ec2ba95438276dc9b7e02ff40d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/044.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "khi người nói không sống theo những lời nói của bản thân mình",
+       "sha256": "13754e44f1cb8959c1839c27bb6d51fc724fe05418a29c329a419add8aa9cc38",
+       "bam_dong": "190848c3e7a49997739063361d63bef280b9c2c9"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Gặp Chúa trước khi nói về Chúa",
+     "giai_thich": "Chức thánh, lời khấn hay hôn phối chỉ là dấu chọn gọi; uy tín thật cần được nuôi bằng việc thường xuyên gặp gỡ Thiên Chúa như Môsê và Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 18,18",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "người sẽ nói cho họ biết tất cả những điều Ta sẽ truyền cho người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/018.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Mỗi người chúng ta còn cần phải thường xuyên gặp gỡ và tham khảo với Thiên Chúa",
+       "sha256": "2d459912bc565e613568154b789bbafbde6ef9cba1b806509e88a189ee598879",
+       "bam_dong": "2461176aebc80c698c08b765a0f8b238eb0fc066"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/019.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "ngơn sứ phải có một đời sống kết hiệp mật thiết với Người",
+       "sha256": "4716ed1b1574b492936be1bebf6b57f906e25f9eee9caae609437790d9408b14",
+       "bam_dong": "4fbb6200b622bb189982644f8f913f36623e3d92"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Câu hỏi cho tôi: lặp lại bài học hay nói điều mình tin?",
+     "giai_thich": "Người kinh sư thuộc bài; chứng nhân để Lời thành máu thịt mình. Việc đi trước, lời đi sau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/051.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Còn tôi, khi nói về Thiên Chúa, về Giáo hội, tôi có làm cho người ta cảm thấy tôi tin như thế không?",
+       "sha256": "9c966030cef1c5eeac088c4baf079b0751d240ad92edcbe0a51ba7af09e9e39b",
+       "bam_dong": "1340bd0aebf0a81a945ad9d004b4233f3a70fde9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/044.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "hành động nên đến trước lời nói",
+       "sha256": "13754e44f1cb8959c1839c27bb6d51fc724fe05418a29c329a419add8aa9cc38",
+       "bam_dong": "1cf65e17f1a37fd410dc5627168cf938dfee1e50"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cảnh báo ngôn sứ tự phụ nói điều Chúa không truyền; đó cũng là lời tự vấn cho mọi người có trách nhiệm dạy dỗ.",
+   "su_diep": "Đời sống là bài giảng đầu tiên.",
+   "ap_dung": [
+    "Chọn một điều vẫn khuyên con cái hay học sinh và tự làm trước trong tuần này.",
+    "Mỗi ngày đọc một đoạn Tin Mừng trước khi nói về Chúa với ai."
+   ],
+   "so": 3,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nước đã đổi chủ nhưng cuộc chiến còn dài",
+   "chu_de": "Đức Kitô đã toàn thắng; Người trao cho chúng ta cộng tác để Nước Chúa lớn lên.",
+   "loi_chua_nen": {
+    "ref": "Mc 1,27",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ðấy là một giáo lý mới ư?"
+   },
+   "luan_de": "Sự dữ còn hoạt động nên người môn đệ không được ngủ quên, cũng không được đổ hết mọi lỗi cho ma quỷ.",
+   "luan_diem": [
+    {
+     "tieu_de": "Nước Thiên Chúa như cây non được trao cho ta vun trồng",
+     "giai_thich": "Đức Giêsu đã khai mạc Nước, còn việc hoàn tất được giao cho Hội Thánh; chậm trễ một phần là vì ta chểnh mảng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/054.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa Giêsu trồng cây ấy, nhưng Ngài giao cho chúng ta nhiệm vụ vun xới",
+       "sha256": "c9573c6e155600c76838e4fb36d1b72277c0cb73230f0163ccd750d70cdcff39",
+       "bam_dong": "0a4ca174dd796a9e1643b83c6e0167b171f31c8a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/054.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta đã không thực hiện trách nhiệm làm hoàn tất Vương quốc ấy đúng như chúng ta đã có thể làm.",
+       "sha256": "c9573c6e155600c76838e4fb36d1b72277c0cb73230f0163ccd750d70cdcff39",
+       "bam_dong": "8fbeda0dbaf4cd659ed582206a8e44a873cade6f"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Đừng đổ hết cho quỷ: sự ác cũng từ lòng mình",
+     "giai_thich": "Thánh Phêrô cũng bị gọi là Satan khi cản đường thập giá. Ta có thể là kẻ cám dỗ người khác, nên trước hết đừng xúi giục ai làm điều ác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/042.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "sự ác, sự xấu và tội lỗi, không phải là những món hàng hoàn toàn do Satan và bè lũ lén lút nhập cảng vào trần thế",
+       "sha256": "5b598e306ad08d7f0170d0158335e7c281fa1dd9240a5dfd17f649783fecec15",
+       "bam_dong": "d6ee41eec01c5e0108c0dfa7b51099ed6dc7c143"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/042.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "mỗi người phải dứt khoát chọn sự thiện",
+       "sha256": "5b598e306ad08d7f0170d0158335e7c281fa1dd9240a5dfd17f649783fecec15",
+       "bam_dong": "fe120bdf42f80680bc6668d50701389e661ab482"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Tỉnh thức và cậy vào Chúa Kitô Phục Sinh",
+     "giai_thich": "Ma quỷ xuất hiện dưới hình dạng hấp dẫn. Thắng được nó là nhờ ơn Chúa, cầu nguyện, ăn chay và vâng phục thánh ý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/048.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "ma quỷ rất tinh khôn nên thường xuất hiện dưới những hình dáng bên ngoài xinh đẹp, hấp dẫn",
+       "sha256": "033bd86b132bbf3a2f459c65a903632356f212473e6786b1c3a4a20f5b2a6037",
+       "bam_dong": "6b29d5cf2a12884911359f658a7d87cea456cb4f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/048.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Muốn chiến thắng ma quỷ, ta phải nhờ ơn Chúa giúp.",
+       "sha256": "033bd86b132bbf3a2f459c65a903632356f212473e6786b1c3a4a20f5b2a6037",
+       "bam_dong": "c34f8b575b17679c8dc9f8ca235ed1927c6b8e9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5040-B/039.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "một sự chiến thắng trọn vẹn và mãi mãi qua mầu nhiệm Phục sinh của Ngài",
+       "sha256": "0fc1df2b5a70efa05edb18eb0b293f600e71f3ae6bfe7e41d5772756a99aa022",
+       "bam_dong": "5835d511d92de52b9fac51cfda8ce9a6cefa740c"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca (Tv 94) nhắc dân đã thử thách Chúa ở Mê-ri-ba: lời cảnh giác cho dân đang trên đường.",
+   "su_diep": "Chiến thắng đã được ban; phần còn lại là trung thành hằng ngày.",
+   "ap_dung": [
+    "Xét mình xem có lời nói, thói quen nào của mình đang xúi người khác làm điều xấu.",
+    "Đọc chậm kinh Lạy Cha, dừng ở “xin cứu chúng con cho khỏi sự dữ”."
+   ],
+   "so": 4,
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5040-B/loi-chua.json",
+  "sha256": "bc736f4605e786f08fdacfc58d5653e436a16be2c5eb33079ee8cdbaabb5c2c5",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 30,
+  "so_doc_lap": 28,
+  "van_tay": "1786ef7a519039c173cea85673b351aedbe839602120ef38b091af8bd05f2313"
+ },
+ "van_tay_nguon": "9a18d0166aebb04a042af6821a3b7144ca96997ec8aa0e184dc23ea69de59d55",
+ "ghi_luc": "2026-12-10T04:05:58.939Z"
+}

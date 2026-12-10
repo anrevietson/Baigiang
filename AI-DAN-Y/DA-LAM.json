@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-04T07:44:40.632Z",
+ "cap_nhat": "2026-12-10T04:06:00.018Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 505,
-  "xong": 85,
-  "dang-lam": 2
+  "chua": 502,
+  "xong": 86,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -750,11 +750,15 @@
   },
   {
    "thu_muc": "5040-B",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 4,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật IV Thường Niên",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 30,
+   "ghi_luc": "2026-12-10T04:05:58.939Z",
+   "van_tay_nguon": "9a18d0166aebb04a042af6821a3b7144ca96997ec8aa0e184dc23ea69de59d55",
+   "duyet": {
+    "draft": 4
    }
   },
   {
@@ -762,6 +766,24 @@
    "trang_thai": "dang-lam",
    "co": {
     "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5043-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 0,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5044-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 0,
     "trich_y": false,
     "ban_nhap": false
    }
@@ -972,6 +994,15 @@
    "van_tay_nguon": "fd2753b74801053e381114afb94efe3ebbd4d4cc13f83b3959f1364f735cb068",
    "duyet": {
     "draft": 5
+   }
+  },
+  {
+   "thu_muc": "80202",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 0,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
