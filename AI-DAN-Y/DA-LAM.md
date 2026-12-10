@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-10T04:20:58.763Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-10T04:21:00.114Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 497 · ✅ Xong 94 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 497 · ✅ Xong 95.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -87,7 +87,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
 | 70001 | Mồng Một Tết – Cầu Bình An Năm Mới | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-10 |
 | 70002 | Mồng Hai Tết – Kính Nhớ Ông Bà Tổ Tiên | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-10 |
-| 70003 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 70003 | Mồng Ba Tết – Thánh Hóa Công Ăn Việc Làm | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-10 |
 | 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | draft: 5 | 2026-12-10 |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-10 |
