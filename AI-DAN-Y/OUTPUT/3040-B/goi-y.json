@@ -1,0 +1,764 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3040-B",
+ "celebrationCode": "3040",
+ "ten_le": "Chúa Nhật IV Mùa Chay — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3040-B/035.md",
+   "ly_do": "Chỉ có lời dẫn phụng vụ"
+  },
+  {
+   "duong_dan": "3040-B/064.md",
+   "ly_do": "Cùng tác giả và nội dung với 007"
+  },
+  {
+   "duong_dan": "3040-B/065.md",
+   "ly_do": "Bản trùng của 011"
+  },
+  {
+   "duong_dan": "3040-B/066.md",
+   "ly_do": "Bản trùng của 049"
+  },
+  {
+   "duong_dan": "3040-B/075.md",
+   "ly_do": "Cùng nội dung chú giải với 062"
+  },
+  {
+   "duong_dan": "3040-B/076.md",
+   "ly_do": "Bản trùng của 061"
+  },
+  {
+   "duong_dan": "3040-B/078.md",
+   "ly_do": "Bài giảng lễ Truyền Tin, không bàn bài đọc hôm nay"
+  },
+  {
+   "duong_dan": "3040-B/088.md",
+   "ly_do": "Bản trùng của 005"
+  },
+  {
+   "duong_dan": "3040-B/089.md",
+   "ly_do": "Bản trùng của 005"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 60 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Con Người phải được giương cao",
+   "chu_de": "Đức Ki-tô là Đấng Cứu Thế: bị treo trên thập giá để ai tin vào Người được sống đời đời.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,14",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Con Người cũng sẽ phải treo lên như vậy"
+   },
+   "luan_de": "Chúa Nhật này đặt cạnh nhau cảnh lưu đày, ơn cứu rỗi và con rắn đồng để cùng chỉ về một Đấng: Thiên Chúa muốn ban sự sống, và ban qua Con Một bị giương cao.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhìn lên với đức tin",
+     "giai_thich": "Con rắn đồng không phải bùa chú: cái nhìn có giá trị vì là lòng quay về. Đứng trước thập giá cũng vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,15",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "để tất cả những ai tin ở Người, sẽ không bị huỷ diệt, nhưng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/049.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "với điều kiện họ \"nhìn lên nó\", không phải cách nào cũng được nhưng với niềm tin",
+       "sha256": "6072fd0f7dc4e9c2ff8f87d20b0c6890a56f355ff1b6938141a59c7335b6ee46",
+       "bam_dong": "f59bd227be87e3b2157825b251900b544c146a15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/052.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Nhìn lên Thánh giá, chúng ta sẽ thấy gì ?",
+       "sha256": "a87cc8fee0a994ff032c9ef5ff7574f5f5ff07771b84c2f17caec42b1b7ffcbd",
+       "bam_dong": "db0ce86cd248ed152686619b1051bc28011c2533"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "389, 457-458, 846, 1019, 1507",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giương cao là tử nạn và tôn vinh",
+     "giai_thich": "Cùng một chữ nói cả việc bị treo lên lẫn việc được đưa vào vinh quang. Với Chúa, thập giá là đường tới vinh quang.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/062.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Với Chúa Giêsu, thập giá là con đường tiến đến vinh quang",
+       "sha256": "7954d73312307e409417547e97704a15314efbab22874dcc7119ea3ebf57572c",
+       "bam_dong": "8d3be9b93e07988d5b220f630054dd36d7d14c88"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/069.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "thập giá chính là đỉnh cao trong tiến trình trở về với Chúa Cha",
+       "sha256": "861a7a0721fcb55401fcb03010357f8266581eb9b6e6aa0cb2a6fe54499f608a",
+       "bam_dong": "8bb474cfd097223b9002e6bbb2b53a400f2ba106"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "679",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sự sống đời đời bắt đầu hôm nay",
+     "giai_thich": "Thiên Chúa dựng nên con người để chia sẻ sự sống của Người; sự sống ấy khởi sự ngay khi ta tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/069.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "sự sống đời đời đã được bắt đầu ngay từ bây giờ",
+       "sha256": "861a7a0721fcb55401fcb03010357f8266581eb9b6e6aa0cb2a6fe54499f608a",
+       "bam_dong": "74baf736b8079ef66ce0648f0474b1081bb283cb"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "55",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cuộc lưu đày báo trước cuộc khổ nạn",
+     "giai_thich": "Dân mất đền thờ rồi được cho hồi hương; Đức Ki-tô đi qua cái chết rồi sống lại. Từ chỗ tưởng đã hết, Thiên Chúa mở lại tương lai.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sb 36,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Thiên Chúa sẽ ở với nó, và nó hãy tiến lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/083.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "God's promises are not nullified by his . people's sins; his mercy overcomes his wrath.",
+       "sha256": "c9c84547e900a47b5c967c37b9f24f9a24cd176f1b01a6fdf5692ead64861489",
+       "bam_dong": "9a2bcf0d3731b55d83dbdc9e0402b453eb71e680"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "710",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ thập giá tới bàn thờ",
+     "giai_thich": "Đấng đã được giương cao nay trao chính mình trong hy lễ cộng đoàn đang cử hành.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "69",
+       "trich": "for Year B, a text from John about Christ’s coming glorification through his Cross and Resurrection"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sử Biên Niên cho thấy lòng thương xót mở đường hồi hương; thư Ê-phê-xô gọi đó là ân sủng; Gioan chỉ nguồn của ân sủng ấy nơi Con Người bị treo lên.",
+   "su_diep": "Hãy ngước nhìn Đấng chịu đóng đinh với lòng tin: nơi Người có sự sống.",
+   "ap_dung": [
+    "Dành mười phút trong tuần ngồi yên trước thánh giá.",
+    "Làm dấu thánh giá chậm rãi và ý thức mỗi ngày."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Yêu đến nỗi ban Con Một",
+   "chu_de": "Ơn cứu độ phát xuất từ tình yêu đi bước trước của Thiên Chúa, được ban nhưng không và đòi một lời đáp.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,16",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Thiên Chúa đã yêu thế gian đến nỗi đã ban Con Một mình"
+   },
+   "luan_de": "Không phải ta thuyết phục Thiên Chúa thương mình. Người đã thương trước, khi ta còn chết trong tội; phần ta là đón lấy và sống theo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa đi bước trước",
+     "giai_thich": "Mọi sự do Người khởi đầu; thập giá không đổi một Thiên Chúa giận dữ thành hiền lành mà bày tỏ tình yêu đã có sẵn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/062.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "mọi sự là do Chúa khởi đầu",
+       "sha256": "7954d73312307e409417547e97704a15314efbab22874dcc7119ea3ebf57572c",
+       "bam_dong": "0d28d8776e230c9063a83ed16fe7730e93dfd40e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/070.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chính Thiên Chúa là Đấng đi bước trước.",
+       "sha256": "57c0fc629c1d6603817e3fe8c92a05a8d453d798ac586da47586d7739f46d587",
+       "bam_dong": "ebdb4405fd5831c45bfbf34ecb5d945297db4a9f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/063.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Nơi đây Chúa Con và Chúa Cha thông hiệp cùng một tình yêu dành cho nhân loại.",
+       "sha256": "c309a54a287eff852f76f4eb4d06770d8b2afbb67200905f15d82f8a965ac15e",
+       "bam_dong": "4012fb71be97ebd549158b686d2767e0a6691f0d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ân huệ chứ không phải công trạng",
+     "giai_thich": "Phao-lô cắt đường tự phụ: được cứu bởi ơn, đón bằng đức tin, như đưa hai tay nhận quà.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 2,8",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "bởi ơn Chúa, anh em được cứu rỗi nhờ đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/054.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thiên Chúa chỉ muốn chúng ta giơ hai tay để đón nhận ân sủng của Người.",
+       "sha256": "b02c17d3ed72be5e0929c3309c32fe5ccdb7c9add334de176e3c97a7c5a3cea5",
+       "bam_dong": "47b736a5acd83f3354f761a36287f1781774ac05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We can only accept the gift in faith and live accordingly.",
+       "sha256": "4f0c277198a92734f00477a834d7e2a98686818faab1853004d40c7b3f342f91",
+       "bam_dong": "39389ce2b2d5b1adcd2e419445ccf3656eb82dfa"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu cả thế gian, yêu từng người",
+     "giai_thich": "Tình yêu ấy không chừa người khó thương; thấy đời đầy bạo lực, dối trá, Người vẫn không bỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/060.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tuy nhiên Người vẫn yêu thương trần gian.",
+       "sha256": "b730f198b8004e7d20e2a214ca8bf9b60d37b9dad1b25436300bfc764a57e660",
+       "bam_dong": "cfe79f250836282316c01036fa33bc6fdbe75e9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/062.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Chiều rộng của tình yêu Chúa là cả thế gian.",
+       "sha256": "7954d73312307e409417547e97704a15314efbab22874dcc7119ea3ebf57572c",
+       "bam_dong": "be925b80a09201d493f9dcae7c9d64fe73891264"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được yêu thì yêu lại",
+     "giai_thich": "Lời đáp cụ thể: tha thứ và phục vụ anh em như chính mình đã được tha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/086.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tình yêu chúng ta đối với tha nhân không phát xuất từ đâu khác hơn là tình yêu Thiên Chúa đối với chúng ta.",
+       "sha256": "cae03427eb021056e14a22e2d0da5b6fca675fec1f2b63f25be7c5e9200ae30c",
+       "bam_dong": "3f9805bc23708a68179c1c0aefd84d0d7df74f40"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/059.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta càng được mời gọi yêu thương tha thứ cho anh em nhiều hơn",
+       "sha256": "cf7dcee569f538e3e92a1594c6e61c2bb8235ad32528b43d1cf8035e730aff5e",
+       "bam_dong": "750135a413d67baec90531324eae3aced8e57c71"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câu đáp “Thiên Chúa giàu lòng từ bi” của thư Ê-phê-xô là cách Phao-lô nói điều Gioan nói bằng việc ban Con Một.",
+   "su_diep": "Bạn đã được yêu trước khi làm được gì; hãy đón lấy và trao lại.",
+   "ap_dung": [
+    "Mỗi tối kể ra một ơn đã nhận mà không do công mình.",
+    "Làm một việc tốt cho người mình khó thương."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ra khỏi bóng tối",
+   "chu_de": "Chúa không đến để lên án; việc phán xét diễn ra ngay trong lúc mỗi người đón nhận hay khước từ ánh sáng.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,19",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "sự sáng đã đến thế gian, và người đời đã yêu sự tối tăm hơn sự sáng"
+   },
+   "luan_de": "Thiên Chúa sai Con đến để cứu. Cái làm người ta hư đi là cố ở lại trong tối; Mùa Chay là lúc bước ra.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đấng đến để cứu",
+     "giai_thich": "Người không tìm cớ kết tội; tình yêu chỉ nhắm cứu vớt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,17",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Thiên Chúa không sai Con của Ngài giáng trần để luận phạt thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/005.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Tình Yêu thì chỉ có thể cứu vớt chứ không thể kết án",
+       "sha256": "dc8fcf9d22e325d933aeba0de6e28d47ed86030061630c3eca995fd3940dbf4c",
+       "bam_dong": "6b49bc2d6469001be1d5929f34b01de3ea6ae918"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/008.md",
+       "dong": [
+        114,
+        114
+       ],
+       "trich": "chỉ những ai không chịu cho Ngài cứu là tự phạt mình mà thôi",
+       "sha256": "f753a176a1095d5cbb1a1f3f12df78c122947ea1b9d9e2842a790c5817f4602e",
+       "bam_dong": "d8dd2c61e638e5b22fb87b7b66d2bbca50490cd6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chọn lựa ngay bây giờ",
+     "giai_thich": "Trước Đức Ki-tô không ai đứng giữa mãi được; tình yêu không ép buộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/063.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "chính bây giờ mà việc xét xử được thực hiện",
+       "sha256": "c309a54a287eff852f76f4eb4d06770d8b2afbb67200905f15d82f8a965ac15e",
+       "bam_dong": "281a333ce0220c4a423278c61271c7167bf6fa57"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/002.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Tình thương không bao giờ cưỡng bách, nhưng đòi hỏi một thái độ rõ rệt đón nhận hay khước từ.",
+       "sha256": "1b8c485eb49dfca74405fdad07c547a3706630c0e53577df552305e16ba8f185",
+       "bam_dong": "70cbb8b729fb2dda678fe52b9f90045f4fa41496"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vì sao người ta tránh ánh sáng",
+     "giai_thich": "Lý lẽ để không tin thường đến sau khi đã chọn một nếp sống; sợ bị lộ nên lẩn đi như A-đam.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,20",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "ai hành động xấu xa thì ghét sự sáng, và không đến cùng sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/057.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Những lý do biện minh cho sự từ chối này thường đến sau khi đã chọn lựa.",
+       "sha256": "41366d3ad78f649a3dbdfc2a28295d5eee466eb19bf2ccad65a9038eecf85a53",
+       "bam_dong": "e275a7cb53e016c3504e84c328d59f02990f4cd0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/057.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đừng trốn chạy ánh sáng như Ađam, Evà.",
+       "sha256": "41366d3ad78f649a3dbdfc2a28295d5eee466eb19bf2ccad65a9038eecf85a53",
+       "bam_dong": "86ab63e2967ff1fd0c57ba6f6124a8bb7713c2b7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận mình cần được cứu",
+     "giai_thich": "Không nhận mình bệnh thì không tìm thầy. Xét mình và hoà giải là cách đến cùng sự sáng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/071.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Biết mình tội lỗi, đó là điều kiện để hối cải",
+       "sha256": "b841184cc38e67ed544bfb18f8ba1eb2fba1cf24d6a12d4bfe1fc56de39b4c07",
+       "bam_dong": "a41c6e61e57f465a9fd5fcb6d8423a2d2d30bb98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/067.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chúng ta thấy rõ tâm hồn của mình, nhận biết các tội đã phạm",
+       "sha256": "a39bf55e09b068afe350d1d28ce4df135c055fce2ce8b60aecd598def235d3c0",
+       "bam_dong": "84de8d736fa60e4d6c18596ae3cc2ced424fc2ee"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng thành quan toà của nhau",
+     "giai_thich": "Cộng đoàn của Đấng không đến để lên án phải tìm đưa người lỡ bước trở về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/079.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "những người còn đang lầm lạc, lỡ bước, được tin tưởng trở về",
+       "sha256": "7cd50c3d7596877601d94e356992fa28f74b688ea80d071fb343a70b7fe5051b",
+       "bam_dong": "e8349798c181c6a4497b220861cef6be97372339"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/081.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Chúng ta có khắt khe xét đoán, loại trừ, xa lánh những người còn lầm lạc u tối",
+       "sha256": "2e709615875e345f515ab4bffec499929791132b56857f329765229adf1a0d34",
+       "bam_dong": "9ed13407f5bba5e5a85b324d5800317166694ac6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân trong Sử Biên Niên khinh thường các sứ giả cũng là khước từ ánh sáng; thư Ê-phê-xô cho thấy người đã chết vì tội vẫn được làm cho sống lại.",
+   "su_diep": "Đừng sợ ánh sáng: ánh sáng ấy soi để chữa, không để làm nhục.",
+   "ap_dung": [
+    "Xét mình mỗi tối trong tuần này.",
+    "Đi xưng tội trước Tuần Thánh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Từ lưu đày trở về",
+   "chu_de": "Giữa bất trung của con người, Thiên Chúa vẫn trung tín: sửa dạy để chữa lành, cứu bằng ân sủng, rồi sai đi làm việc lành.",
+   "loi_chua_nen": {
+    "ref": "2 Sb 36,15",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "vì Người thương xót dân Người và đền thờ của Người"
+   },
+   "luan_de": "Sụp đổ không phải trang cuối. Đấng đã mở đường về cho dân lưu đày cũng làm cho kẻ chết vì tội được sống lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bao lần được nhắc mà không nghe",
+     "giai_thich": "Tai hoạ đến sau một chuỗi khinh thường lời nhắc; chính lúc ấy Chúa vẫn gọi.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sb 36,16",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "họ nhạo báng các sứ giả Chúa, coi thường lời Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/086.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ngay trong những giờ phút đen tối nhất của cuộc lưu đầy, Thiên Chúa vẫn không bỏ rơi dân Ngài",
+       "sha256": "cae03427eb021056e14a22e2d0da5b6fca675fec1f2b63f25be7c5e9200ae30c",
+       "bam_dong": "3648e746ea5915389cbaae86c8c4fa9573c48c61"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sửa phạt để chữa lành",
+     "giai_thich": "Mất mát giúp dân tìm lại điều đã coi thường; Chúa không báo thù.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/090.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "mà là cách thế để luyện lọc, thanh tẩy và chữa trị họ",
+       "sha256": "199b15087e9622ae44f4b3478561cd9ec291fa3dac426222b5387930268129d1",
+       "bam_dong": "b1ca0e2ec31ea3559a326a6f1b101a1d320196ed"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/002.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "để từ đó họ khám phá lại những hồng ân lớn lao của Thiên Chúa",
+       "sha256": "1b8c485eb49dfca74405fdad07c547a3706630c0e53577df552305e16ba8f185",
+       "bam_dong": "c5570b3af7703acd6efb55c65106fc39ad5925d6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống sót nhờ ân sủng",
+     "giai_thich": "Cuộc hồi hương không do sức dân; ơn cứu rỗi trong Đức Ki-tô cũng vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 2,4",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "Thiên Chúa là Ðấng giàu lòng từ bi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/039.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "the very survival of God's covenanted people was due solely to a free act of divine grace",
+       "sha256": "b613a0f1b7cd3239b2ba2a873e36fe4517965ea57d1f60d44fde05570b5d1675",
+       "bam_dong": "ed9de27d9142e62a75a1d1d2b646147ba43cf951"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/054.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta được cứu độ không phải vì chúng ta có công trạng gì",
+       "sha256": "b02c17d3ed72be5e0929c3309c32fe5ccdb7c9add334de176e3c97a7c5a3cea5",
+       "bam_dong": "5aff613814c787e1028f532a988d92fdd1aad816"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được cứu để làm việc lành",
+     "giai_thich": "Về lại nhà là để xây lại: đức tin thật tỏ ra bằng đời sống, bắt đầu từ một tật xấu chịu bỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 2,10",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "để làm các việc lành mà Chúa đã dự liệu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/092.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "tin thật, bằng hành động, bằng đời sống dấn thân thật sự",
+       "sha256": "5f73ea08391e7084c74c6b32f5e5fd869952567039d07695f232da738b289fda",
+       "bam_dong": "0fb118444aeb330f9fef170977c9f1ebb9d3dce5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3040-B/087.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Tôi quyết bỏ một tính xấu mà gia đình hay cộng đoàn đang kêu trách",
+       "sha256": "9f8bf33903e7684076018a6f010757ebe5c29be73ea10304c4cf6d75c721cedf",
+       "bam_dong": "a615e4c981f2dc9b6661c8f96ed7cff9ab9cbd58"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chiếu chỉ của Ky-rô cho dân tiến lên; Phao-lô nói ta được cùng sống lại; Tin Mừng gọi người ta bước vào sự sáng.",
+   "su_diep": "Chưa quá muộn để trở về: Chúa vẫn mở đường.",
+   "ap_dung": [
+    "Làm hoà với một người trong nhà.",
+    "Mời một người đã lâu xa nhà thờ cùng đi lễ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3040-B/loi-chua.json",
+  "sha256": "ab2420330882b84506a69a036ed19c1d3dd5610d7fb8dd7db92d1278e6fe2b33",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 60,
+  "so_doc_lap": 53,
+  "van_tay": "a4eaf99b2d8e33bbf9035ba59ac8f1d785ef47c617beb1b8647acc14bf50b439"
+ },
+ "van_tay_nguon": "33cb5d3c929e2551893748e67fe735c1c952d77b1b7d82a0bcfe884873ff8a68",
+ "ghi_luc": "2026-12-11T02:50:55.020Z"
+}
