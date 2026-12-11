@@ -1,0 +1,450 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3036",
+ "celebrationCode": "3036",
+ "ten_le": "Thứ Bảy tuần III Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3036/002.md",
+   "ly_do": "Bản trùng của 022"
+  },
+  {
+   "duong_dan": "3036/019.md",
+   "ly_do": "Giải theo một Tin Mừng khác, không khớp bài đọc hôm nay"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 12 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tình yêu chứ không phải hy lễ",
+   "chu_de": "Thiên Chúa tìm lòng mến và sự hiểu biết Người, không tìm thành tích đạo đức.",
+   "loi_chua_nen": {
+    "ref": "Hs 6,6",
+    "doan": "firstReading",
+    "trich": "Ta muốn tình yêu, chớ không muốn hy lễ"
+   },
+   "luan_de": "Người biệt phái có đủ việc đạo mà thiếu tình yêu; Mùa Chay đặt lại câu hỏi vì ai ta làm những việc ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình thương như sương sớm",
+     "giai_thich": "Lòng sốt sắng chóng tan là điều Chúa than phiền; Người đợi một tình yêu thấm vào việc thường ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Hs 6,4",
+       "doan": "firstReading",
+       "trich": "Tình thương các ngươi như đám mây ban sáng, như sương sớm tan đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Một tình yêu biến đổi mọi hành vi trong đời sống chúng ta",
+       "sha256": "644ecbf992060f4e5fe9c60f53da48ff3079851aec9d3a29ca31c0022bf139d2",
+       "bam_dong": "6424479c98ab54e01de0bfd7520d747b1496315b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lễ mà không gặp",
+     "giai_thich": "Đi lễ đủ mà không biết Chúa hơn, không yêu Người hơn thì còn thiếu điều cốt yếu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/024.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "người ta ra về mà không thực sự gặp Chúa",
+       "sha256": "644ecbf992060f4e5fe9c60f53da48ff3079851aec9d3a29ca31c0022bf139d2",
+       "bam_dong": "4fb7960c48bec73ad4aa1ae2cf142fe27f5db3a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/024.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Những suy niệm lời Chúa, thuờng xuyên và kiên trì",
+       "sha256": "644ecbf992060f4e5fe9c60f53da48ff3079851aec9d3a29ca31c0022bf139d2",
+       "bam_dong": "b857408424109556d750f06f1662a1311843fd26"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xét động lực",
+     "giai_thich": "Việc tốt làm để phô trương hay để buộc Chúa thưởng thì đã lệch từ gốc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "sự công chính không hệ tại các việc làm, mà là ở chính động lực thúc đẩy làm",
+       "sha256": "1a5cf00b4d25ba8af04a09be10ba2641f20ae156525009d3cb51aabb95cd6c1a",
+       "bam_dong": "d67bb544405ee7e2809022b577055be5c6a525ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/022.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "anh giữ luật và làm nhiều việc lành chỉ để chứng tỏ cho Chúa biết",
+       "sha256": "1689b6d3c364256633b71665e36522b97a91277cb1949318f23efe53eada2a89",
+       "bam_dong": "b71a91151d25ad82347ac9dd2329b350594865f3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe Lời rồi đến bàn tiệc",
+     "giai_thich": "Bài giảng ngắn giúp cộng đoàn từ Lời Chúa bước vào hy tế của tình yêu.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hôsê mời trở về và nhận biết Chúa; người thu thuế là một người đang trở về như thế.",
+   "su_diep": "Chúa cần trái tim hơn bảng công trạng.",
+   "ap_dung": [
+    "Đến nhà thờ sớm vài phút để đặt mình trước mặt Chúa.",
+    "Làm một việc lành không cho ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cầu nguyện trong sự thật",
+   "chu_de": "Người cầu nguyện thật thôi so sánh, thôi bào chữa và đứng như mình là.",
+   "loi_chua_nen": {
+    "ref": "Lc 18,13",
+    "doan": "gospel",
+    "trich": "Lạy Chúa, xin thương xót con là kẻ có tội"
+   },
+   "luan_de": "Hai người cùng vào đền thờ; một người nói với mình, một người nói với Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Độc thoại trước bàn thờ",
+     "giai_thich": "Kể công thì không xin gì, nên cũng không nhận gì.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 18,11",
+       "doan": "gospel",
+       "trich": "tôi cảm tạ Chúa vì tôi không như các người khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/023.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chỉ cầu nguyện với chính mình",
+       "sha256": "97f7ba704a95133e97c2ed8e65dd48ab87bbc6f0c5a5fdbe969d143ff8601d7f",
+       "bam_dong": "91743abd986cb05beb1d04f400ac155724db9aed"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ông lên đền thờ để nói chuyện khoe mẽ chứ không cầu nguyện",
+       "sha256": "c3123bc7b32a9f4ef7b173027baf3afa3f128eb5b1ccb56028a37414255ce348",
+       "bam_dong": "40b0e9498a176c8246dc2ada4d8e0f6921c91209"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng so với người, hãy đặt bên Chúa",
+     "giai_thich": "Đứng cạnh người khác ta luôn tìm được kẻ kém hơn; đứng trước sự thánh thiện chỉ còn lời xin thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/023.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "tôi có tốt như Chúa không ?",
+       "sha256": "97f7ba704a95133e97c2ed8e65dd48ab87bbc6f0c5a5fdbe969d143ff8601d7f",
+       "bam_dong": "2ad08882083b3b51dcf7c47fdc023404e87b3f13"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/023.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Người nào khinh dể anh em mình thì không thể cầu nguyện",
+       "sha256": "97f7ba704a95133e97c2ed8e65dd48ab87bbc6f0c5a5fdbe969d143ff8601d7f",
+       "bam_dong": "88b09ecbbcea624835ecaebaa86304ebc39c558d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chê biệt phái cũng là biệt phái",
+     "giai_thich": "Câu \"tôi không giả hình như họ\" lặp lại đúng giọng ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đó cũng là cách nói như hạng biệt phái",
+       "sha256": "7803ebd0384caf980b4dae9bb20dc790821834e363d222dbc5cc3337791a186c",
+       "bam_dong": "b2043acea8c96def755c0f2b9d5aeaa5a8f0bc5f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/017.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Không nên áp dụng những lời của Chúa trên đây cho kẻ khác, nhưng cho chính tôi",
+       "sha256": "0b30ace83670c0373551b350a52f235a63802cf27f5a126899a8f24227da33de",
+       "bam_dong": "aaf8c201442aad553ee3bdd62d8eaff7a1e6dafb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bỏ lời bào chữa",
+     "giai_thich": "Chúa không cần ta giảm tội cho mình; Người cần ta để Người yêu và tha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/021.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Cha là tình yêu và Cha yêu con",
+       "sha256": "cdcaa0332eae39a1970fc4d7d8304f9ecb959b814c7d2ab67d24f942da010176",
+       "bam_dong": "2fa998fd55648fd76c2d3ff443a40b78ed222f9f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/022.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ta muốn con dâng cho Ta tội lỗi của con để Ta có thể tha thứ cho con",
+       "sha256": "1689b6d3c364256633b71665e36522b97a91277cb1949318f23efe53eada2a89",
+       "bam_dong": "e00cba55d8430ac30c6837958bc1f0591dc73843"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân trong Hôsê \"chỗi dậy từ ban mai\" tìm Chúa; điều quyết định là tìm với tấm lòng nào.",
+   "su_diep": "Cúi xuống thì Chúa nghe.",
+   "ap_dung": [
+    "Mỗi tối lặp lại chậm lời của người thu thuế.",
+    "Khi thấy mình hơn ai, cầu nguyện cho người đó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ra về được nên công chính",
+   "chu_de": "Công chính là ơn Chúa ban cho người tay trắng, không phải lương trả cho người giỏi.",
+   "loi_chua_nen": {
+    "ref": "Lc 18,14",
+    "doan": "gospel",
+    "trich": "người này ra về được khỏi tội, còn người kia thì không"
+   },
+   "luan_de": "Người đổi đời người thu thuế là Thiên Chúa, nhân vật chính của dụ ngôn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa làm điều đó",
+     "giai_thich": "Không ai tự công chính hóa; ta đón nhận từ Đấng khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/018.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Nhân vật trung tâm của dụ ngôn: chính Thiên Chúa",
+       "sha256": "5d10e9bd1e6146c447bec79eda9606826c44606090d750c5a6c4aaaa8b597b5a",
+       "bam_dong": "aa7874697b06c01718f36257cfef723d475dc307"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/017.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Con người không tự mình công chính hóa được",
+       "sha256": "0b30ace83670c0373551b350a52f235a63802cf27f5a126899a8f24227da33de",
+       "bam_dong": "88ae38e654a09e9119cd13324b91be4c5cbfb1b6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha trước khi kịp đền",
+     "giai_thich": "Lòng nhân hậu đi trước; việc đền bù và làm hòa là hoa trái theo sau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/018.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Người thu thuế được tha trước khi đền bù những tệ hại",
+       "sha256": "5d10e9bd1e6146c447bec79eda9606826c44606090d750c5a6c4aaaa8b597b5a",
+       "bam_dong": "3645ea5cbe528dcc55ec37e2e3c4276c3c0ae219"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không có đường cùng",
+     "giai_thich": "Người bị xã hội coi là hết hy vọng vẫn có cơ may; đừng ai thất vọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/017.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thiên Chúa cũng là Thiên Chúa của những kẻ tuyệt vọng",
+       "sha256": "0b30ace83670c0373551b350a52f235a63802cf27f5a126899a8f24227da33de",
+       "bam_dong": "50021d2648c0aa5395f0cafe9b7244c234fe0995"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "những kẻ tội lỗi đừng bao giờ thất vọng",
+       "sha256": "7803ebd0384caf980b4dae9bb20dc790821834e363d222dbc5cc3337791a186c",
+       "bam_dong": "8d5f0f33f7475a270ff69c5eb3d3c8ab7d84c7be"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hạ mình để được nâng lên",
+     "giai_thich": "Điều gì mình làm được cũng là ơn, nên không còn chỗ cho khoe khoang.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 18,14",
+       "doan": "gospel",
+       "trich": "ai hạ mình xuống, sẽ được nâng lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3036/008.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "tất cả là ơn thánh, là của Chúa nên không có gì đáng phải khoe khoang cả",
+       "sha256": "c3123bc7b32a9f4ef7b173027baf3afa3f128eb5b1ccb56028a37414255ce348",
+       "bam_dong": "ac3ba3b704b58e49aa6b582a50b4036daadd7c81"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "\"Đến ngày thứ ba, Người đỡ chúng ta đứng lên\": Chúa nâng kẻ biết cúi mình trở về.",
+   "su_diep": "Đến tay không, về đầy tràn.",
+   "ap_dung": [
+    "Xưng tội trong tinh thần tín thác.",
+    "Tạ ơn vì một điều tốt mà trước đây mình tự nhận là công mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3036/loi-chua.json",
+  "sha256": "e717af31b829a50a49da1732b3b0908e0385ff65694eae49be138080ad239198",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 12,
+  "so_doc_lap": 11,
+  "van_tay": "f8e329f660a197c0d2aa28c0135485373108511d738c46329154872c29303c7d"
+ },
+ "van_tay_nguon": "25b991d9568488287045df0ff57ae63f717826a54849c2ef363f840c874225be",
+ "ghi_luc": "2026-12-11T02:48:03.148Z"
+}
