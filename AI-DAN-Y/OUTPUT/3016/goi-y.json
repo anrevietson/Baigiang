@@ -1,0 +1,469 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3016",
+ "celebrationCode": "3016",
+ "ten_le": "Thứ Bảy tuần I Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3016/017.md",
+   "ly_do": "Bản trùng của 024"
+  },
+  {
+   "duong_dan": "3016/021.md",
+   "ly_do": "Bản trùng của 019"
+  },
+  {
+   "duong_dan": "3016/015.md",
+   "dong": [
+    30,
+    59
+   ],
+   "ly_do": "Phần sau là bài đọc của ngày khác"
+  },
+  {
+   "duong_dan": "3016/016.md",
+   "dong": [
+    39,
+    70
+   ],
+   "ly_do": "Phần sau là bài đọc của ngày khác"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 15 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Con thì giống Cha",
+   "chu_de": "Yêu cả kẻ thù là nét nhận ra con cái của Cha trên trời.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,45",
+    "doan": "gospel",
+    "trich": "để như vậy các con nên con cái của Cha các con, Ðấng ngự trên trời"
+   },
+   "luan_de": "Chúa Giêsu không đặt thêm một luật khó cho đủ; Người cho thấy tấm lòng của Cha và mời con cái sống theo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mặt trời mọc trên người lành kẻ dữ",
+     "giai_thich": "Cha ban nắng mưa không chọn lựa. Chính ta cũng đã được thương khi còn chống lại Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,45",
+       "doan": "gospel",
+       "trich": "Người khiến mặt trời mọc lên cho người lành kẻ dữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "trước mặt Chúa, chúng ta đã nhiều lần là kẻ thù của Ngài",
+       "sha256": "132993ff1ad81eaf451cbe5853abe28f51b111aca3a89f7dac593a0db1c66d7c",
+       "bam_dong": "8cfb7177665439bf69d8677db9f9942e0d6bc7fc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/016.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Kẻ thù của tôi cũng được Thiên Chúa yêu quý",
+       "sha256": "1a16f5e64e06c1771bdbe7b0230077c6525da70aa709a05d40c5348e783606c5",
+       "bam_dong": "a51866316393b0ab01827eea5d78389326ef6e1e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu không phải là thích",
+     "giai_thich": "Không ai buộc ta có cảm tình với người làm mình đau. Yêu là muốn và làm điều tốt cho họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,44",
+       "doan": "gospel",
+       "trich": "Hãy yêu thương thù địch và làm ơn cho những kẻ ghét các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thích là một phản ứng tự nhiên của tình cảm, người ta có thể yêu mà không thích.",
+       "sha256": "6288165ba918541fc886c04701caec99d38b483dca066a796e07011358fe7b4f",
+       "bam_dong": "5c75d4d78b7c752e5443a7949c6547cfe5f55fd5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/025.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "thương yêu không phải chỉ là điều thuộc về tấm lòng mà còn thuộc về ý chí",
+       "sha256": "1db5a46d98744bf351dc2c410df4ea39875389e98efa5e13ed3a0f7d3964639d",
+       "bam_dong": "eb212aff8fb41ff9726f1321a0ce1f1bc248d58b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nên trọn là yêu không trừ ai",
+     "giai_thich": "Hoàn hảo như Cha không có nghĩa là không bao giờ lầm lỗi mà là có lòng yêu trọn vẹn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,48",
+       "doan": "gospel",
+       "trich": "Vậy các con hãy nên hoàn hảo như Cha các con trên trời là Ðấng hoàn hảo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/022.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "phải có một tình yêu hoàn toàn, trọn vẹn, không phân biệt đối với hết mọi người",
+       "sha256": "ecd0bee53529b01c08e91e5777c899d6106aeba6c3671aac495f1dc3fd0881a3",
+       "bam_dong": "28bf08e67cb04b7e3959e6503ba2062c2c1ef879"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/015.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "tôi cũng không thể có một tình yêu hoàn hảo được",
+       "sha256": "1415d7baae745184e7986dc252228623d0408e9ac063ea0e8f2ff759b988630e",
+       "bam_dong": "670ac22a4f0b2f32a3b901c32ac534eba90e99bd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận lấy sức từ bàn tiệc",
+     "giai_thich": "Điều quá sức tự nhiên cần ơn Chúa; bài giảng ngày thường ngắn gọn dẫn cộng đoàn đến Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môsê mời Israel thành dân thánh của Chúa; Tin Mừng cho thấy sự thánh thiện ấy là lòng yêu giống Cha.",
+   "su_diep": "Muốn nhận ra con của Cha, hãy xem cách người ấy đối xử với người không ưa mình.",
+   "ap_dung": [
+    "Nghĩ đến một người mình khó chịu và kể ra một điều tốt nơi họ.",
+    "Chào hỏi trước một người lâu nay mình tránh mặt."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Gỡ hận thù từ trong lòng",
+   "chu_de": "Bắt đầu bằng lời cầu nguyện, đi đến việc làm ơn.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,44",
+    "doan": "gospel",
+    "trich": "hãy cầu nguyện cho những ai bắt bớ và nguyền rủa các con"
+   },
+   "luan_de": "Hận thù giam người mang nó. Chúa chỉ một lối ra mà ai cũng có thể bắt đầu ngay hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kẻ thù nguy nhất ở trong lòng",
+     "giai_thich": "Ôm mối hận là tự làm hại mình, như người chết mòn vì đi tìm kẻ đã làm nhục mình trong mơ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/007.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Kẻ thù khủng khiếp nhất, kẻ thù tiếp cận với con người nhất là cõi lòng tích chứa thù hận.",
+       "sha256": "f0b45b78269348bb0b94cc5b36dda5e1c39834c1af668e85a6e88ad5394ee260",
+       "bam_dong": "c6a43d3351b968317b0c828b39a6f3b82d6a2e0b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu nguyện trước đã",
+     "giai_thich": "Chưa yêu nổi thì ít ra đem người ấy đến trước mặt Chúa; ở đó cay đắng khó đứng vững.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/025.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Không ai có thể cầu nguyện cho người khác mà vẫn còn ghét người ấy.",
+       "sha256": "1db5a46d98744bf351dc2c410df4ea39875389e98efa5e13ed3a0f7d3964639d",
+       "bam_dong": "26eb208258223e3b69a4ee0617569a312e5622f8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/015.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hãy điểm tên và cầu nguyện cho những kẻ đang oán giận bạn",
+       "sha256": "1415d7baae745184e7986dc252228623d0408e9ac063ea0e8f2ff759b988630e",
+       "bam_dong": "6a2ba3121f5e3c79adac5e107c2710e38bd92c3b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bước từng bậc",
+     "giai_thich": "Yêu thương, làm ơn, cầu nguyện: ai chưa lên được bậc cao thì đừng đứng yên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nếu như tôi chưa thể yêu thương thì hãy cố gắng lấy ơn để báo oán.",
+       "sha256": "cf7a1765b5dc2527d4c587f6bbffa4e2f2cef7c1068becfa735d680e3b2842cd",
+       "bam_dong": "0e43c9f7f01850b6ef143807b8ea8850820cd23e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sự tha thứ làm chứng cho Đức Kitô",
+     "giai_thich": "Người trên thập giá cầu xin cho kẻ giết mình. Một cái đánh được tha có thể mở đường cho một người tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/024.md",
+       "dong": [
+        24,
+        25
+       ],
+       "trich": "vì chính ngài đã dậy cho tôi biết đức Kitô là ai khi tôi đánh ngài.",
+       "sha256": "cf7a1765b5dc2527d4c587f6bbffa4e2f2cef7c1068becfa735d680e3b2842cd",
+       "bam_dong": "20daf6f5ab75e1917ddeb9bd9903eb6c02d2f78b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/020.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Đức Kitô đã thắng vì Người đã dùng tình thương để xua đuổi sự độc ác.",
+       "sha256": "7566fc55c398fe60b43d88f64db89d4775168201ea19d9260e1a318aa120253b",
+       "bam_dong": "acbb4484299ddb5c667bc9b28636cf071838c5d7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca xin cho đường lối mình vững để giữ huấn lệnh: giữ lệnh yêu thương cần xin ơn bền bỉ.",
+   "su_diep": "Đừng đợi hết đau mới cầu nguyện; cầu nguyện để bớt đau.",
+   "ap_dung": [
+    "Mỗi tối đọc một kinh Lạy Cha cho một người đã làm mình buồn.",
+    "Không kể lại lần nữa lời công kích mình đã nghe."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hôm nay chọn Chúa",
+   "chu_de": "Giao ước là chọn lựa hai chiều, được làm mới trong từng việc nhỏ.",
+   "loi_chua_nen": {
+    "ref": "Ðnl 26,17",
+    "doan": "firstReading",
+    "trich": "Hôm nay ngươi đã chọn Chúa làm Thiên Chúa, thì hãy bước đi trong đường lối Người"
+   },
+   "luan_de": "Giữ luật Chúa là đáp lại Đấng đã chọn ta trước; Mùa Chay là lúc nói lại tiếng \"xin vâng\" của ngày chịu phép Rửa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn đi trước, luật đi sau",
+     "giai_thich": "Israel được cứu rồi mới nhận giới răn. Nhớ mình đã được giải thoát thì mới giữ luật với lòng biết ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Giới luật theo sau sự ban ơn cứu thoát",
+       "sha256": "8a487abff3d2b0b46a99d8d1a068abe3f52765bfa5865a9933f3c4ff68c8fd6a",
+       "bam_dong": "7da96a02f747553c79daba7f6f5da201b33c62d8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phép Rửa là chọn Chúa",
+     "giai_thich": "Phần đông chịu phép Rửa khi còn nhỏ; lớn lên cần tự mình nhận lấy chọn lựa ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 26,18",
+       "doan": "firstReading",
+       "trich": "Hôm nay Chúa đã chọn ngươi làm dân riêng Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/026.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Tôi có thừa nhận sự chọn lựa này không ?",
+       "sha256": "40e8d349b78305780b11eb2d1b71f960b0d5f64a6d61399a5d386ea0ef38e288",
+       "bam_dong": "618991bb5b16d367344e0050d853e12f062740b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/026.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Con chọn Chúa, Chúa chọn con.",
+       "sha256": "40e8d349b78305780b11eb2d1b71f960b0d5f64a6d61399a5d386ea0ef38e288",
+       "bam_dong": "a3a7c3880fa1f96a66d9b3679e312ef7f0822777"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chọn trong những việc nhỏ",
+     "giai_thich": "Đặt bước chân theo bước Người từ sáng đến tối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/026.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Vô số những chọn lựa nhỏ cụ thể. Suốt ngày sống.",
+       "sha256": "40e8d349b78305780b11eb2d1b71f960b0d5f64a6d61399a5d386ea0ef38e288",
+       "bam_dong": "fb5ed8525cfeeaab1280dbc5ce2c9f810452c6da"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dân thánh được nhận ra qua tình yêu",
+     "giai_thich": "Thuộc về Chúa thì nhìn người khác bằng cái nhìn của Chúa, không dừng ở người cùng nhóm với mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 26,19",
+       "doan": "firstReading",
+       "trich": "để ngươi trở thành dân thánh của Chúa là Thiên Chúa ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/026.md",
+       "dong": [
+        101,
+        101
+       ],
+       "trich": "Thiên Chúa đòi hỏi ta tiến xa hơn.",
+       "sha256": "40e8d349b78305780b11eb2d1b71f960b0d5f64a6d61399a5d386ea0ef38e288",
+       "bam_dong": "355954e71b4082021551ffc5f111746a967e88a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3016/024.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Biên giới của tình thương là không biên giới.",
+       "sha256": "cf7a1765b5dc2527d4c587f6bbffa4e2f2cef7c1068becfa735d680e3b2842cd",
+       "bam_dong": "6c5f879eb10bd879076f0681eb526cf182220b95"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng nói rõ đường lối Chúa mà dân giao ước được mời bước đi: yêu cả người không yêu mình.",
+   "su_diep": "Chúa đã chọn bạn; hôm nay hãy chọn Người.",
+   "ap_dung": [
+    "Đọc lại lời hứa Rửa tội và nói lời \"con tin\" cách ý thức.",
+    "Chọn một việc nhỏ trong ngày để làm theo cách Chúa muốn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3016/loi-chua.json",
+  "sha256": "121c68c38be85ce19451e2907126d9eaaf699169b5bbc6144e10f9287a8233ea",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 13,
+  "van_tay": "9559d40e0c781dc5b3b0984e29517f484f8f4a60956be71978e66a118b0fbf44"
+ },
+ "van_tay_nguon": "cbc4b9617bce1a99d596ecc2eae3895f9019c223300500e6d51b603bbbb5a22e",
+ "ghi_luc": "2026-12-11T02:25:55.756Z"
+}
