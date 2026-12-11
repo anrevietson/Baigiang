@@ -1,0 +1,457 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3033",
+ "celebrationCode": "3033",
+ "ten_le": "Thứ Tư tuần III Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3033/023.md",
+   "ly_do": "Bản trùng của 001"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 13 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Không hủy bỏ nhưng kiện toàn",
+   "chu_de": "Lề luật và các ngôn sứ đạt tới ý nghĩa trọn vẹn nơi Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,17",
+    "doan": "gospel",
+    "trich": "Ta không đến để huỷ bỏ, nhưng để kiện toàn"
+   },
+   "luan_de": "Chúa Giêsu không xóa điều Thiên Chúa đã nói; Người đem nó tới đích bằng lời dạy và bằng chính đời mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Giêsu hơn một Môsê",
+     "giai_thich": "Người ban luật cho dân mới và tự mình thi hành đến tận cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/017.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "tác giả giới thiệu Đức Giê-su như một Mô-sê mới",
+       "sha256": "dd276050bbdf789fc7d206b37e8d63c0c85afde1c2d8492a62371da267f1d739",
+       "bam_dong": "09ae50d1eeaeb2b7bd7cacfb7e4330b526dc9b68"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "mà còn bằng chính bản thân Người, bằng chính đời sống Người",
+       "sha256": "49a32cecb05aba7f1a5293787656e46db076e79e9b20ee616c631e16e8e91193",
+       "bam_dong": "66c8e81b030707a0120e4ae7ca79061251bf350b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cũ và mới không loại nhau",
+     "giai_thich": "Không giữ khư khư mọi cái xưa, cũng không bỏ hết; trung thành mà dám đổi mới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/015.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "không có vấn đề: “bảo thủ cứng ngắc”",
+       "sha256": "01cc79ebc24fa0841169496a0d4752951a6de98a747dceaf24129803a74b53b6",
+       "bam_dong": "9232eb933570601e08934997b79d994dec06d727"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/015.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "một đàng trung thành với truyền thống đàng khác vẫn mạnh dạn đổi mới",
+       "sha256": "01cc79ebc24fa0841169496a0d4752951a6de98a747dceaf24129803a74b53b6",
+       "bam_dong": "b8ac26175717d196aeb332e52b399d3d2e70a8b1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người chính là điều được loan báo",
+     "giai_thich": "Cựu Ước mang sự hiện diện còn ẩn giấu của Đấng Cứu Thế; nay Người đã đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,18",
+       "doan": "gospel",
+       "trich": "một chấm, một phẩy trong bộ luật cũng không bỏ sót, cho đến khi mọi sự hoàn thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Người tự xưng là Đấng mà các tiên tri đã ấp úng báo trước",
+       "sha256": "447cced3fa941352b26e2b68f8f4520146ed701b7e401db07657f002338414b4",
+       "bam_dong": "e986931533923d7ba3ced000bd47be3106120436"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/005.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "chỉ một mình Ngài mới có thể hoàn thành được những lời tiên tri kia",
+       "sha256": "1ab6ed9c153e3b2cdab4d5a69dd3a14ca249db6492d35d3aaa62e702baa90617",
+       "bam_dong": "938091de77a7df274fdc17abc38c6abd9505c9ab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe Lời rồi đến bàn tiệc",
+     "giai_thich": "Bài giảng ngắn giúp cộng đoàn đón Lời đang được kiện toàn nơi Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môsê gọi lề luật là sự khôn ngoan và là dấu Chúa ở gần; nơi Đức Kitô, sự gần gũi ấy nên trọn.",
+   "su_diep": "Đọc luật Chúa với khuôn mặt Đức Kitô trước mắt.",
+   "ap_dung": [
+    "Đọc một đoạn Cựu Ước và hỏi nó dẫn đến Chúa Giêsu thế nào.",
+    "Bỏ một thành kiến rằng đạo cũ không còn gì để học."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Linh hồn của lề luật",
+   "chu_de": "Luật Chúa chỉ sống khi có tình yêu ở trong.",
+   "loi_chua_nen": {
+    "ref": "Ðnl 4,6",
+    "doan": "firstReading",
+    "trich": "đó là sự khôn ngoan và sáng suốt của các ngươi"
+   },
+   "luan_de": "Giữ luật mà không yêu thì hoặc thành nô lệ, hoặc tìm cách né; yêu thì luật thành đường đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe như được gọi tên",
+     "giai_thich": "Lời \"Hỡi Ít-ra-en\" là lời người yêu nói với người mình yêu; hãy đặt tên mình vào đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 4,1",
+       "doan": "firstReading",
+       "trich": "giờ đây hãy nghe các lề luật và huấn lệnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tôi đặt tên mình vào chỗ có tên “Israel”",
+       "sha256": "5d2920a59ace1335406c18080cd8203c9539f63e9ba2ba89b32640923fd5b578",
+       "bam_dong": "bebe527f77d0670b41d12f18a539b03b95c7aa65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/024.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "như một nhu cầu nội tâm được vui lòng chấp nhận",
+       "sha256": "5d2920a59ace1335406c18080cd8203c9539f63e9ba2ba89b32640923fd5b578",
+       "bam_dong": "c9b326c796a4a6701827ee2031e689d86c482cd7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình thương đặt vào khoản luật",
+     "giai_thich": "Gặp điều luật khó chịu, tìm hiểu ý nghĩa của nó thay vì đòi bỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/018.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "kiện toàn bằng cách đặt vào đó một tình thương",
+       "sha256": "d8a349e6a0f78e89e0989be74aa5ddc74ce667c165669cf2e9f7fa952191c196",
+       "bam_dong": "8c454932ddcc591e559709b6c2feef6c1654eae9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/018.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Giá trị và quy luật ấy chính là tình yêu",
+       "sha256": "d8a349e6a0f78e89e0989be74aa5ddc74ce667c165669cf2e9f7fa952191c196",
+       "bam_dong": "14cd9c59c1c7bb3ca1a37e7419920410085601b1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu thì không thấy nhọc",
+     "giai_thich": "Thánh Augustinô đã nếm điều ấy; thiếu lòng mến, người ta khéo tự chuẩn miễn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "khi ta yêu thì ta không cảm thấy nhọc nhằn",
+       "sha256": "190e05388a437aaaa1b8d55502f49748b386fb9e4e4bf9fd2aeabd293861bade",
+       "bam_dong": "60006eb4efa58a7f3e47740fdb1e183bfefd0e6e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chúng ta sẽ dễ tạo ra những cách để tự an ủi và chuẩn miễn",
+       "sha256": "a530130418dbc665e3e3368cff403f35c25ea32505540e32f30f4e402ae0985a",
+       "bam_dong": "f34e05f67e217eff401e51e1c774c60475af09c9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tinh thần con cái",
+     "giai_thich": "Mỗi khoản luật là ý Cha; giữ luật là sống tình Cha con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/018.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "phải sống những khoản luật đó trong tinh thần Cha - con",
+       "sha256": "d8a349e6a0f78e89e0989be74aa5ddc74ce667c165669cf2e9f7fa952191c196",
+       "bam_dong": "c0e9f1dd600bdd93893426b89338589a09c54eff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môsê bảo dân đừng để lòng xao lãng: luật phải ở trong lòng chứ không chỉ trên bia đá.",
+   "su_diep": "Giữ điều răn vì yêu Đấng truyền dạy.",
+   "ap_dung": [
+    "Chọn một bổn phận đang làm chiếu lệ và làm lại vì lòng mến.",
+    "Xét mình xem tôi hay viện cớ ở điều nào."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Trung tín trong điều nhỏ",
+   "chu_de": "Nước Trời đo bằng sự trung thành khiêm tốn mỗi ngày, được làm và được dạy.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,19",
+    "doan": "gospel",
+    "trich": "ai giữ và dạy người ta giữ những điều đó, sẽ được kể là người cao cả"
+   },
+   "luan_de": "Chúa kéo ta khỏi những mộng lớn và lời hay để trở về với việc nhỏ trong tầm tay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không có bổn phận nhỏ",
+     "giai_thich": "Việc vụn vặt lớn hay nhỏ tùy tấm lòng đặt vào đó, như thánh Têrêxa đã sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/016.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "không có gì là bé nhỏ trước Thiên Chúa",
+       "sha256": "ac5d3239d9ded4459128337dcc74d5df831f471942762a94c8b27ec0e9169337",
+       "bam_dong": "7b7cb1d607d6ac092f79ce111b521726c5e7b546"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/016.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "không để lỡ một hy sinh nhỏ bé nào",
+       "sha256": "ac5d3239d9ded4459128337dcc74d5df831f471942762a94c8b27ec0e9169337",
+       "bam_dong": "df3893868679cde2cc87cbac3435495f4d4a853f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm chứ không chỉ nói",
+     "giai_thich": "Bàn giỏi về đạo chưa phải là sống đạo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/016.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Người ta tưởng mình là tốt, vì có khả năng nói hay về “linh đạo”",
+       "sha256": "ac5d3239d9ded4459128337dcc74d5df831f471942762a94c8b27ec0e9169337",
+       "bam_dong": "3035a2181fb9f5f7150444a443f263eaec6f029d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/008.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "người giữ luật là người nghe và đem ra thực hành lời Chúa",
+       "sha256": "63000f50536e9747f9d931bc2744e00aa8a8ce70f23676214afbcb440a2c59a3",
+       "bam_dong": "9dc02349a2f7ca0bf6256ac05e94064697ae21a4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không nửa vời",
+     "giai_thich": "Điều nhỏ giữ cho lòng khỏi kiêu và khỏi thứ đạo chỉ ở trong đầu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "giải thoát chúng ta khỏi mọi kiêu căng của lòng trí",
+       "sha256": "49a32cecb05aba7f1a5293787656e46db076e79e9b20ee616c631e16e8e91193",
+       "bam_dong": "6b8d329d7c08748fecd5ebc1bf0e523bca5167b1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa không chấp nhận lối theo Chúa lừng khừng",
+       "sha256": "63000f50536e9747f9d931bc2744e00aa8a8ce70f23676214afbcb440a2c59a3",
+       "bam_dong": "85e9b734790cd9a395ecc609b7d72c4633fef0cd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dạy lại cho con cháu",
+     "giai_thich": "Giữ luật gắn với truyền lại; xét lại trong Mùa Chay cách mình giữ luật Chúa và luật Hội Thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 4,9",
+       "doan": "firstReading",
+       "trich": "Hãy dạy cho con cháu các ngươi biết các điều ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3033/020.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "xét lại cách mình giữ luật : luật Chúa, luật Hội Thánh",
+       "sha256": "03ee31db642e5f335809fcaa74322eaf8b0a247e08323260e1ac01bb85a71e26",
+       "bam_dong": "191edbedc51c8f288b656ecdeff2564a59cfacc4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môsê dặn đừng quên những điều đã thấy; trí nhớ ấy được giữ bằng việc làm hằng ngày.",
+   "su_diep": "Việc nhỏ làm trọn là một lời giảng.",
+   "ap_dung": [
+    "Làm cẩn thận một việc không ai để ý.",
+    "Dạy con cháu một thói quen đạo đức bằng cách làm cùng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3033/loi-chua.json",
+  "sha256": "9226f6d0cc6c371f648013b6271d153e3c3882e8aa483edbe90af561b7fd62c1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 12,
+  "van_tay": "58c10021d2a727bb15c2bd26776924d628f8fb931be14474fda6a444e19b18e6"
+ },
+ "van_tay_nguon": "8291b445b8541293a027db3ba66a6c7596d5d7cbc6781c22d73b2c92eef55b1c",
+ "ghi_luc": "2026-12-11T02:45:04.553Z"
+}
