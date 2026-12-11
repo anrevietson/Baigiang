@@ -1,0 +1,484 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3031",
+ "celebrationCode": "3031",
+ "ten_le": "Thứ Hai tuần III Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3031/002.md",
+   "ly_do": "Bản trùng của 046"
+  },
+  {
+   "duong_dan": "3031/021.md",
+   "ly_do": "Chỉ nhắc ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "3031/028.md",
+   "ly_do": "Một câu tóm bài đọc"
+  },
+  {
+   "duong_dan": "3031/034.md",
+   "ly_do": "Trùng ý bài 032"
+  },
+  {
+   "duong_dan": "3031/044.md",
+   "ly_do": "Chỉ tóm lại bài đọc"
+  },
+  {
+   "duong_dan": "3031/046.md",
+   "ly_do": "Cùng nội dung bài 001"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 22 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ơn cứu độ không của riêng ai",
+   "chu_de": "Thiên Chúa không thiên vị; ơn Người là quà tặng cho mọi người biết đón nhận.",
+   "loi_chua_nen": {
+    "ref": "Lc 4,24-30",
+    "doan": "gospel",
+    "trich": "chỉ có Na-a-man, người Sy-ri-a"
+   },
+   "luan_de": "Nhắc đến bà góa Xa-rép-ta và ông Na-a-man, Chúa Giêsu phá bỏ ý nghĩ rằng ai đó nắm sẵn phần ơn của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quà tặng, không phải quyền đòi",
+     "giai_thich": "Không công lao nào buộc được Chúa; ta chỉ có thể tin, đón nhận và tạ ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "ơn cứu độ là một ân huệ chứ không do công lao mình làm",
+       "sha256": "c065d7c1751e5dbc64aaae9c8e97a135edb012c42e0cf838cf4e6597101d1e80",
+       "bam_dong": "dac5e01a82e637feb7ed8afcb7fa9e09e3056643"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều làm Nadarét phẫn nộ",
+     "giai_thich": "Họ không chịu nổi việc người ngoại cũng được thương, còn mình cũng phải cần đến ân sủng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 4,28",
+       "doan": "gospel",
+       "trich": "Vừa nghe đến đó, mọi người trong hội đường đều đầy phẫn nộ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ân sủng của Thiên Chúa cũng dành cho dân ngoại",
+       "sha256": "20c75cd1c7fa6c370333c0e9e8c3663ed8e6218e0fc546e2be492711e715ed2d",
+       "bam_dong": "b0b06ccba962b50938a8d8284b6a057d59f4dfab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/049.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Họ thích sự thật khi sự thật tán tụng họ, nhưng họ căm ghét sự thật khi sự thật lên án họ",
+       "sha256": "20c75cd1c7fa6c370333c0e9e8c3663ed8e6218e0fc546e2be492711e715ed2d",
+       "bam_dong": "1f20d4576dc08c743460fe79ca1a78da18490110"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người có đạo coi chừng",
+     "giai_thich": "Tự hào suông về danh hiệu Kitô hữu có thể khiến Chúa đi ngang qua mà ta không giữ được Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 4,30",
+       "doan": "gospel",
+       "trich": "Nhưng Người tiến qua giữa họ mà đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Còn những người có đạo tự hào mình là người có đạo coi chừng",
+       "sha256": "b066b6c52868124a3c158a62c02d7147d4e7f036136b6e0b676737750c6e8592",
+       "bam_dong": "f67962fc70e63f49a5328b4cb35a5ae26b3527ff"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/050.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Ý tưởng kiêu ngạo vì được thuộc về “dân Chúa \" đôi khi có thể trở thành một ngăn trở",
+       "sha256": "c06887fd110d021d9792ab291b255a36017ffb5b8305f1645e58e1e150aeff42",
+       "bam_dong": "15dfeae3e4f5e8a9639dfa953a960c2b286bed5e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe Lời rồi đến bàn tiệc",
+     "giai_thich": "Bài giảng ngắn giúp cộng đoàn đón Lời và mang hoa trái từ bàn thờ ra cho những người ở ngoài.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người được sạch trong bài đọc I là một tướng quân ngoại bang, và ông trở thành kẻ tuyên xưng Thiên Chúa của Ít-ra-en.",
+   "su_diep": "Chúa rộng hơn hàng rào ta dựng.",
+   "ap_dung": [
+    "Cầu nguyện cho một người ngoài Công giáo mà mình quen.",
+    "Bỏ một lối nói phân biệt \"bên đạo, bên đời\" đầy khinh thị."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chỉ là tắm ở sông Gio-đan",
+   "chu_de": "Ơn chữa lành đến khi ta hạ mình làm theo lời, kể cả trong việc rất tầm thường.",
+   "loi_chua_nen": {
+    "ref": "2 V 5,14",
+    "doan": "firstReading",
+    "trich": "Na-a-man xuống tắm bảy lần ở sông Gio-đan như lời tiên tri"
+   },
+   "luan_de": "Na-a-man chờ một nghi thức lớn lao; Thiên Chúa chỉ đòi một cử chỉ nhỏ làm với lòng tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một cô bé chỉ đường",
+     "giai_thich": "Chứng từ đơn sơ của người ở địa vị thấp nhất mở ra cả cuộc hành trình đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 5,3",
+       "doan": "firstReading",
+       "trich": "chắc chắn vị tiên tri ấy sẽ chữa ông khỏi phong cùi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/050.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Cô cho ông một chỉ dẫn tốt",
+       "sha256": "c06887fd110d021d9792ab291b255a36017ffb5b8305f1645e58e1e150aeff42",
+       "bam_dong": "b31bd59b29387e7f2f79ca039b48cf2170fc105f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "He goes to see Elisha because of the witness of a slave girl",
+       "sha256": "7d675df62230385361f5f9dc2f537aea5f300acee631e3af30fc5ae897a4f65b",
+       "bam_dong": "bcfa67a4f42f4a143d273a6240e2c1e69b8daada"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiêu căng suýt làm mất ơn",
+     "giai_thich": "Cơn giận suýt đưa ông về tay không; nghe lời đầy tớ, ông được sạch.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 5,12",
+       "doan": "firstReading",
+       "trich": "Ông trở về lòng đầy tức giận"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "nhờ khiêm tốn nghe theo lời khuyên của những người đầy tớ",
+       "sha256": "b066b6c52868124a3c158a62c02d7147d4e7f036136b6e0b676737750c6e8592",
+       "bam_dong": "c5c7b504d6507a263769a56eed07d761904de936"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "all he was asked to do was to bathe in the river seven times",
+       "sha256": "012fd156f5edd007bffef7da0ff37b94135bdf701439a7b1c100b6c978ef3bf5",
+       "bam_dong": "b1c85d2382f87e1262587c80ceef5d098df71113"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin bày tỏ bằng việc làm",
+     "giai_thich": "Không thách Chúa làm phép lạ, chỉ cần làm điều Người bảo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/004.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ông đã làm một việc để bầy tỏ niềm tin của ông",
+       "sha256": "b22af531c2c56fbc4c649565f418c48cf7da6d194dc249ac216509e07faab7fe",
+       "bam_dong": "a49645b9ff4838319b86d42358a432d0e7e9526e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/004.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "mà chỉ cần bầy tỏ niềm tin của chúng ta",
+       "sha256": "b22af531c2c56fbc4c649565f418c48cf7da6d194dc249ac216509e07faab7fe",
+       "bam_dong": "f4a3f16fc4f0fa33f6f34404d25f9a0df67e6347"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nước nhỏ, ơn lớn",
+     "giai_thich": "Mùa Chay nhắc đến nước Rửa Tội và bí tích Hòa Giải: dấu chỉ khiêm tốn, hiệu quả khi lãnh nhận với đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "A greater wonder is worked in baptismal waters.",
+       "sha256": "7d675df62230385361f5f9dc2f537aea5f300acee631e3af30fc5ae897a4f65b",
+       "bam_dong": "bcfa67a4f42f4a143d273a6240e2c1e69b8daada"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/050.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "với điều kiện phải thực sự cử hành với đức tin",
+       "sha256": "c06887fd110d021d9792ab291b255a36017ffb5b8305f1645e58e1e150aeff42",
+       "bam_dong": "ee83ee312ee85f53ff6158982521fdbafada3238"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân Nadarét đòi phép lạ nơi quê nhà mà không tin; Na-a-man tin và làm theo nên được sạch.",
+   "su_diep": "Đừng khinh việc nhỏ Chúa bảo làm.",
+   "ap_dung": [
+    "Đi xưng tội mà không viện cớ.",
+    "Lắng nghe một lời khuyên đến từ người mình ít coi trọng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Quen quá hóa không nhận ra",
+   "chu_de": "Thiên Chúa đến trong dáng vẻ bình thường; người tưởng mình biết rõ lại dễ bỏ lỡ.",
+   "loi_chua_nen": {
+    "ref": "Lc 4,24",
+    "doan": "gospel",
+    "trich": "chẳng có một tiên tri nào được tiếp đón tử tế ở quê hương mình"
+   },
+   "luan_de": "Bi kịch Nadarét là nghĩ mình đã biết hết về Chúa. Mùa Chay mời ta nhìn lại những gì quá quen.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết bề ngoài",
+     "giai_thich": "Họ biết nghề, biết họ hàng, và dừng ở đó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/045.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ta không luôn biết vượt qua những vẻ bề ngoài",
+       "sha256": "316c05782bfc745658b5335a2368f81fef2625a40d9b781cb0ceeaedb95390c5",
+       "bam_dong": "fac7a0d59041a1b598be751211d1f1ab091a6a28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/027.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "His neighbours thought they knew him through and through",
+       "sha256": "871795f9eef55abb65c24a3db85614c812b7650459940ba28d145d0af81e5f71",
+       "bam_dong": "e4d44d3c48f7c4e35ec9c882ee97dc04507e301b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thấy bảng chỉ đường mà không đi",
+     "giai_thich": "Ngạc nhiên trước sự khôn ngoan của Người nhưng không muốn tìm hiểu thêm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Họ cũng biết nhìn cái bảng hiệu bên đường. Nhưng lại không đi theo bảng hiệu đã chỉ.",
+       "sha256": "9b26c3eb635a7d222b05d7631ab227fc737685c14975694e5207546d16dd74c7",
+       "bam_dong": "9bc6db8b98433d6e81d86be0f89e172c588ecdf4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa đến qua người bên cạnh",
+     "giai_thich": "Người thân cận, linh mục, người nghèo, con cái đều có thể là bàn tay Chúa đưa ra.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/020.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Our self-sufficiency makes it hard for us to accept one of our own people as a carrier of God to us.",
+       "sha256": "19bfe99e2affd51b6d2f188aeba11d3f8e703291c7a997afca7e417f57b33468",
+       "bam_dong": "7971ba6ec8836ccdbed72eb0897331c5e4157c96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/045.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một quả phụ đáng thương đang mong chờ sự giúp đỡ",
+       "sha256": "316c05782bfc745658b5335a2368f81fef2625a40d9b781cb0ceeaedb95390c5",
+       "bam_dong": "4c4c461927f1c650aa94fcbad8b9f0ba0d18781e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ thói quen đến đức tin sống",
+     "giai_thich": "Giữ lễ nghi mà lòng đóng kín thì đức tin khô cằn; tin là mở ra cho Chúa yêu và biến đổi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/006.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "niềm tin trong chúng ta chỉ còn là ngọn đèn leo lét",
+       "sha256": "f70c2f33417801ab5a03895001cdf1e6b1787b70f26bb5bdb68ea8afa58e59f2",
+       "bam_dong": "57f59d4c9e3d669e0a6817f61b0a3bf0d2203a22"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3031/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa là Đấng mà con người phải để cho Ngài yêu  thương vô hạn",
+       "sha256": "f70c2f33417801ab5a03895001cdf1e6b1787b70f26bb5bdb68ea8afa58e59f2",
+       "bam_dong": "c002b9ddc3f2d63dadc180858624abeaf1690281"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Na-a-man cũng suýt từ chối vì lời ngôn sứ quá đơn giản so với điều ông tưởng.",
+   "su_diep": "Hôm nay Chúa nói với tôi qua một người quen.",
+   "ap_dung": [
+    "Nghe người nhà nói hết câu trước khi đáp.",
+    "Đọc lại một đoạn Tin Mừng quen thuộc như mới nghe lần đầu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3031/loi-chua.json",
+  "sha256": "445e58e155c56a06fc1d0fe439f2691f8956c7c4da1886c5ddd0ba62cd5f9b45",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 22,
+  "so_doc_lap": 21,
+  "van_tay": "fedca610eddd95bdc07ff69e494b191e98932f033b235c256b36798444a18e4b"
+ },
+ "van_tay_nguon": "073501244217f3975d0bdac4b587f61a6adc091e01ba67a31f4376c445ede956",
+ "ghi_luc": "2026-12-11T02:43:51.832Z"
+}
