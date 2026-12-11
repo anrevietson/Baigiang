@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:14:25.754Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:18:32.466Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 486 · ✅ Xong 105 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 486 · ✅ Xong 106.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -50,7 +50,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3005 | Thứ Năm sau lễ Tro | ✅ Xong | 3 | 11 | 21 | draft: 3 | 2026-12-11 |
 | 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | draft: 3 | 2026-12-11 |
 | 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | draft: 3 | 2026-12-11 |
-| 3010-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3010-B | Chúa Nhật I Mùa Chay — Năm B | ✅ Xong | 4 | 15 | 64 | draft: 4 | 2026-12-11 |
 | 3011 | Thứ Hai tuần I Mùa Chay | ✅ Xong | 3 | 10 | 17 | draft: 3 | 2026-12-11 |
 | 3012 | Thứ Ba tuần I Mùa Chay | ✅ Xong | 3 | 10 | 13 | draft: 3 | 2026-12-11 |
 | 3013 | Thứ Tư tuần I Mùa Chay | ✅ Xong | 3 | 10 | 16 | draft: 3 | 2026-12-11 |
