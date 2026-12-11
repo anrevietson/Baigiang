@@ -75,4 +75,7 @@ node AI-DAN-Y/CONG-CU/kiem-thu-html.mjs baigiang.html          # phải đạt h
 Commit `baigiang.html` một lần. Trả mã đã nhận mà chưa làm: `tiep-theo.mjs --tra <tm>`. Báo lại người dùng: mã đã xong, số gợi ý, cảnh báo còn lại và lý do.
 
 ## Không được
-Sửa Markdown bài giảng · sửa tay `baigiang.html` · đổi `duyet.trang_thai` · push · dùng cờ `--khong-kiem-trich-y` (chỉ cho kiểm thử) · dùng nhãn "bản nháp AI".
+Sửa Markdown bài giảng · sửa tay `baigiang.html` · đổi `duyet.trang_thai` bằng tay (chỉ dùng `duyet.mjs`, xem dưới) · push · dùng cờ `--khong-kiem-trich-y` (chỉ cho kiểm thử) · dùng nhãn "bản nháp AI".
+
+## Duyệt (chỉ đạo của người phụ trách, 2026-12-11)
+Người phụ trách không phản hồi tức là đã duyệt. Cuối phiên chạy `node AI-DAN-Y/CONG-CU/duyet.mjs <các mã vừa làm>` trước khi đóng gói. Mã người phụ trách báo cần sửa hoặc từ chối thì đặt `can-sua` / `tu-choi`; công cụ không đổi hai trạng thái này.

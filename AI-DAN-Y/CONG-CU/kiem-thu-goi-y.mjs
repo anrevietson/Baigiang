@@ -55,7 +55,7 @@ for (const tm of ['1010-A', '5321-I-II', '82612']) {
   const moiLd = d.goi_y.every((g) => g.luan_diem.every((x) => x.nguon.length));
   thu(`${tm}: ${d.goi_y.length} gợi ý hợp lệ, mọi luận điểm có nguồn`, !r.loi.length && moiLd && d.goi_y.length >= 1 && d.goi_y.length <= 5, r.loi[0] ?? '');
   thu(`${tm}: các gợi ý khác nhau (độ giống từ khóa ≤ 0.35)`, r.thong_ke.do_giong.every(([, , s]) => s <= 0.35), 'max ' + Math.max(...r.thong_ke.do_giong.map((x) => x[2])));
-  thu(`${tm}: tất cả ở trạng thái draft`, d.goi_y.every((g) => g.duyet.trang_thai === 'draft'));
+  thu(`${tm}: trạng thái duyệt hợp lệ`, d.goi_y.every((g) => ['draft', 'da-duyet', 'can-sua', 'tu-choi'].includes(g.duyet.trang_thai)));
 }
 const d1010 = doc(join(OUTPUT, '1010-A', 'goi-y.json'));
 const ccc = d1010.goi_y[0].luan_diem.flatMap((x) => x.nguon).filter((s) => s.loai === 'glhtcg').map((s) => s.so);
@@ -114,6 +114,7 @@ try {
   const d = JSON.parse(goc);
   d.goi_y[1].duyet = { trang_thai: 'da-duyet', nguoi: 'Kiểm thử', luc: '2026-11-13', ghi_chu: null };
   d.goi_y[1].tieu_de = 'TIÊU ĐỀ ĐÃ DUYỆT (kiểm thử)';
+  d.goi_y[0].duyet = { trang_thai: 'draft', nguoi: null, luc: null, ghi_chu: null };
   writeFileSync(outP, JSON.stringify(d));
   execFileSync(process.execPath, [join(CONG_CU, 'ghi-goi-y.mjs'), '5321-I-II', '--khong-kiem-trich-y'], { stdio: 'pipe' });
   const sau = doc(outP);
@@ -140,7 +141,7 @@ try {
   thu('Server: ngày 08/11/2027 (năm I) → 5321 gợi ý 01-04', tom(goiYTheoNgay(db, '2027-11-08')) === '5321-I-II:1,2,3,4');
   thu('Server: ngày 05/12/2025 → 1015', tom(goiYTheoNgay(db, '2025-12-05')) === '1015:1,2,3');
   thu('Server: mã 1010 năm B → chỉ 1010-B', tom(goiYTheoMa(db, '1010', 'B')) === '1010-B:1,2,3');
-  thu('Trạng thái nguồn tách khỏi trạng thái duyệt', q(`SELECT DISTINCT trang_thai_nguon t FROM goi_y_bo`).map((r) => r.t).join() === 'khop' && q(`SELECT DISTINCT trang_thai_duyet t FROM goi_y`).map((r) => r.t).join() === 'draft');
+  thu('Trạng thái nguồn tách khỏi trạng thái duyệt', q(`SELECT DISTINCT trang_thai_nguon t FROM goi_y_bo`).map((r) => r.t).join() === 'khop' && q(`SELECT DISTINCT trang_thai_duyet t FROM goi_y`).every((r) => ['draft', 'da-duyet', 'can-sua', 'tu-choi'].includes(r.t)));
   db.close();
 } finally { rmSync(tmp, { recursive: true, force: true }); }
 

@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:30:32.226Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:35:42.350Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 481 · ✅ Xong 111.
 
@@ -8,114 +8,114 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 
 | Mã lễ | Tên lễ | Trạng thái | Gợi ý | Luận điểm | Bài đã đọc | Duyệt | Ghi lúc |
 |---|---|---|---|---|---|---|---|
-| 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | draft: 5 | 2026-12-11 |
-| 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | draft: 3 | 2026-12-11 |
-| 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | draft: 4 | 2026-12-11 |
-| 1011 | Thứ Hai Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | draft: 3 | 2026-11-13 |
-| 1012 | Thứ Ba Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 26 | draft: 3 | 2026-11-13 |
-| 1013 | Thứ Tư Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | draft: 3 | 2026-11-13 |
-| 1014 | Thứ Năm Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 26 | draft: 3 | 2026-11-13 |
-| 1015 | Thứ Sáu Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 20 | draft: 3 | 2026-11-13 |
-| 1016 | Thứ Bảy Tuần I Mùa Vọng | ✅ Xong | 3 | 11 | 17 | draft: 3 | 2026-11-13 |
-| 1020-B | Chúa Nhật II Mùa Vọng năm B | ✅ Xong | 5 | 21 | 62 | draft: 5 | 2026-12-11 |
-| 1021 | Thứ Hai tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 24 | draft: 4 | 2026-12-02 |
-| 1023 | Thứ Tư tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 18 | draft: 4 | 2026-12-02 |
-| 1024 | Thứ Năm tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 22 | draft: 4 | 2026-12-02 |
-| 1025 | Thứ Sáu tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 23 | draft: 4 | 2026-12-02 |
-| 1026 | Thứ Bảy tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 21 | draft: 4 | 2026-12-02 |
-| 1030-B | Chúa Nhật III Mùa Vọng — Năm B | ✅ Xong | 5 | 15 | 75 | draft: 5 | 2026-12-11 |
-| 1031 | Thứ Hai Tuần III Mùa Vọng | ✅ Xong | 5 | 20 | 23 | draft: 5 | 2026-12-03 |
-| 1032 | Thứ Ba Tuần III Mùa Vọng | ✅ Xong | 4 | 17 | 18 | draft: 4 | 2026-12-03 |
-| 1033 | Thứ Tư Tuần III Mùa Vọng | ✅ Xong | 4 | 18 | 15 | draft: 4 | 2026-12-03 |
-| 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | draft: 5 | 2026-12-11 |
-| 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | draft: 5 | 2026-12-11 |
-| 20201 | Ngày 2 tháng 1 (trước lễ Hiển Linh) | ✅ Xong | 4 | 16 | 23 | draft: 4 | 2026-12-04 |
-| 20301 | Ngày 3 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 18 | draft: 4 | 2026-12-04 |
-| 20401 | Ngày 4 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 16 | 23 | draft: 5 | 2026-12-04 |
-| 20501 | Ngày 5 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 15 | 25 | draft: 5 | 2026-12-04 |
-| 20601 | Ngày 6 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 13 | 8 | draft: 4 | 2026-12-04 |
-| 20701 | Ngày 7 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 11 | draft: 4 | 2026-12-04 |
-| 21712 | Ngày 17 tháng 12 | ✅ Xong | 4 | 18 | 25 | draft: 4 | 2026-12-03 |
-| 21812 | Ngày 18 tháng 12 | ✅ Xong | 4 | 19 | 19 | draft: 4 | 2026-12-03 |
-| 21912 | Ngày 19 tháng 12 | ✅ Xong | 4 | 18 | 17 | draft: 4 | 2026-12-03 |
-| 22112 | Ngày 21 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 4 | 16 | 19 | draft: 4 | 2026-12-03 |
-| 22212 | Ngày 22 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | draft: 5 | 2026-12-03 |
-| 22312 | Ngày 23 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | draft: 5 | 2026-12-03 |
-| 22412 | Ngày 24 tháng 12 — Thánh lễ ban sáng | ✅ Xong | 5 | 18 | 24 | draft: 5 | 2026-12-03 |
-| 22512 | Lễ Giáng Sinh — Thánh lễ Rạng Đông | ✅ Xong | 5 | 23 | 61 | draft: 5 | 2026-12-11 |
-| 22912 | Ngày 29 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 20 | draft: 4 | 2026-12-03 |
-| 23012 | Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 21 | draft: 4 | 2026-12-03 |
-| 23112 | Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 5 | 24 | 8 | draft: 5 | 2026-12-03 |
-| 3004 | Thứ Tư Lễ Tro | ✅ Xong | 4 | 16 | 80 | draft: 4 | 2026-12-11 |
-| 3005 | Thứ Năm sau lễ Tro | ✅ Xong | 3 | 11 | 21 | draft: 3 | 2026-12-11 |
-| 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | draft: 3 | 2026-12-11 |
-| 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | draft: 3 | 2026-12-11 |
-| 3010-B | Chúa Nhật I Mùa Chay — Năm B | ✅ Xong | 4 | 15 | 64 | draft: 4 | 2026-12-11 |
-| 3011 | Thứ Hai tuần I Mùa Chay | ✅ Xong | 3 | 10 | 17 | draft: 3 | 2026-12-11 |
-| 3012 | Thứ Ba tuần I Mùa Chay | ✅ Xong | 3 | 10 | 13 | draft: 3 | 2026-12-11 |
-| 3013 | Thứ Tư tuần I Mùa Chay | ✅ Xong | 3 | 10 | 16 | draft: 3 | 2026-12-11 |
-| 3014 | Thứ Năm tuần I Mùa Chay | ✅ Xong | 3 | 10 | 18 | draft: 3 | 2026-12-11 |
-| 3015 | Thứ Sáu tuần I Mùa Chay | ✅ Xong | 3 | 12 | 18 | draft: 3 | 2026-12-11 |
-| 3016 | Thứ Bảy tuần I Mùa Chay | ✅ Xong | 3 | 12 | 15 | draft: 3 | 2026-12-11 |
-| 3020-B | Chúa Nhật II Mùa Chay — Năm B | ✅ Xong | 5 | 21 | 55 | draft: 5 | 2026-12-11 |
-| 3022 | Thứ Ba tuần II Mùa Chay | ✅ Xong | 3 | 12 | 18 | draft: 3 | 2026-12-11 |
-| 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | draft: 4 | 2026-12-04 |
-| 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | draft: 4 | 2026-12-04 |
-| 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-12-04 |
-| 5014-I-II | Thứ Năm Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 15 | draft: 5 | 2026-12-04 |
-| 5015-I-II | Thứ Sáu Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 15 | draft: 4 | 2026-12-04 |
-| 5016-I-II | Thứ Bảy Tuần I Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | draft: 3 | 2026-12-04 |
-| 5020-B | Chúa Nhật II Mùa Thường Niên — Năm B | ✅ Xong | 4 | 19 | 39 | draft: 4 | 2026-12-04 |
-| 5021-I-II | Thứ Hai Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
-| 5022-I-II | Thứ Ba Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 13 | draft: 3 | 2026-12-04 |
-| 5023-I-II | Thứ Tư Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 23 | draft: 3 | 2026-12-04 |
-| 5024-I-II | Thứ Năm Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | draft: 3 | 2026-12-04 |
-| 5025-I-II | Thứ Sáu Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 17 | draft: 3 | 2026-12-04 |
-| 5026-I-II | Thứ Bảy Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 20 | draft: 3 | 2026-12-04 |
-| 5030-B | Chúa Nhật III Thường Niên — Năm B (Chúa Nhật Lời Chúa) | ✅ Xong | 5 | 16 | 43 | draft: 5 | 2026-12-04 |
-| 5032-I-II | Thứ Ba Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 16 | draft: 5 | 2026-12-04 |
-| 5033-I-II | Thứ Tư Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 17 | draft: 5 | 2026-12-04 |
-| 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | draft: 5 | 2026-12-04 |
-| 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | draft: 5 | 2026-12-04 |
-| 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | draft: 5 | 2026-12-04 |
-| 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | draft: 4 | 2026-12-11 |
-| 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | draft: 4 | 2026-12-10 |
-| 5043-I-II | Thứ Tư Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-10 |
-| 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | draft: 5 | 2026-12-10 |
-| 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | draft: 5 | 2026-12-10 |
-| 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | draft: 4 | 2026-12-11 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
-| 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
-| 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-12-11 |
-| 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | draft: 5 | 2026-11-13 |
-| 5332-I-II | Thứ Ba Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-11-13 |
-| 5333-I-II | Thứ Tư Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 20 | draft: 5 | 2026-11-13 |
-| 5334-I-II | Thứ Năm Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 21 | 17 | draft: 5 | 2026-11-14 |
-| 5335-I-II | Thứ Sáu Tuần XXXIII Mùa Thường Niên | ✅ Xong | 3 | 9 | 16 | draft: 3 | 2026-11-14 |
-| 6000-B | Lễ Chúa Hiển Linh — năm B | ✅ Xong | 5 | 21 | 42 | draft: 5 | 2026-12-03 |
-| 6001 | Thứ Hai sau lễ Hiển Linh | ✅ Xong | 3 | 11 | 18 | draft: 3 | 2026-12-04 |
-| 6002 | Thứ Ba sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
-| 6003 | Thứ Tư sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | draft: 3 | 2026-12-04 |
-| 6004 | Thứ Năm sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 13 | draft: 3 | 2026-12-04 |
-| 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
-| 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
-| 70001 | Mồng Một Tết – Cầu Bình An Năm Mới | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-11 |
-| 70002 | Mồng Hai Tết – Kính Nhớ Ông Bà Tổ Tiên | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-11 |
-| 70003 | Mồng Ba Tết – Thánh Hóa Công Ăn Việc Làm | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-10 |
-| 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | draft: 5 | 2026-12-11 |
-| 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-11 |
-| 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-11 |
-| 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
-| 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | draft: 4 | 2026-12-02 |
-| 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | draft: 1 | 2026-12-11 |
-| 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-03 |
-| 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | draft: 3 | 2026-11-13 |
-| 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-04 |
-| 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | draft: 3 | 2026-12-11 |
-| 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | draft: 4 | 2026-12-04 |
-| 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-11-13 |
-| 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | draft: 1 | 2026-12-04 |
-| 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-04 |
-| 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | draft: 4 | 2026-12-03 |
-| 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | draft: 3 | 2026-12-03 |
-| 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | draft: 4 | 2026-12-11 |
+| 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | da-duyet: 5 | 2026-12-11 |
+| 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | da-duyet: 3 | 2026-12-11 |
+| 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | da-duyet: 4 | 2026-12-11 |
+| 1011 | Thứ Hai Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | da-duyet: 3 | 2026-11-13 |
+| 1012 | Thứ Ba Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 26 | da-duyet: 3 | 2026-11-13 |
+| 1013 | Thứ Tư Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | da-duyet: 3 | 2026-11-13 |
+| 1014 | Thứ Năm Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 26 | da-duyet: 3 | 2026-11-13 |
+| 1015 | Thứ Sáu Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 20 | da-duyet: 3 | 2026-11-13 |
+| 1016 | Thứ Bảy Tuần I Mùa Vọng | ✅ Xong | 3 | 11 | 17 | da-duyet: 3 | 2026-11-13 |
+| 1020-B | Chúa Nhật II Mùa Vọng năm B | ✅ Xong | 5 | 21 | 62 | da-duyet: 5 | 2026-12-11 |
+| 1021 | Thứ Hai tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 24 | da-duyet: 4 | 2026-12-02 |
+| 1023 | Thứ Tư tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 18 | da-duyet: 4 | 2026-12-02 |
+| 1024 | Thứ Năm tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 22 | da-duyet: 4 | 2026-12-02 |
+| 1025 | Thứ Sáu tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 23 | da-duyet: 4 | 2026-12-02 |
+| 1026 | Thứ Bảy tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 21 | da-duyet: 4 | 2026-12-02 |
+| 1030-B | Chúa Nhật III Mùa Vọng — Năm B | ✅ Xong | 5 | 15 | 75 | da-duyet: 5 | 2026-12-11 |
+| 1031 | Thứ Hai Tuần III Mùa Vọng | ✅ Xong | 5 | 20 | 23 | da-duyet: 5 | 2026-12-03 |
+| 1032 | Thứ Ba Tuần III Mùa Vọng | ✅ Xong | 4 | 17 | 18 | da-duyet: 4 | 2026-12-03 |
+| 1033 | Thứ Tư Tuần III Mùa Vọng | ✅ Xong | 4 | 18 | 15 | da-duyet: 4 | 2026-12-03 |
+| 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | da-duyet: 5 | 2026-12-11 |
+| 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | da-duyet: 5 | 2026-12-11 |
+| 20201 | Ngày 2 tháng 1 (trước lễ Hiển Linh) | ✅ Xong | 4 | 16 | 23 | da-duyet: 4 | 2026-12-04 |
+| 20301 | Ngày 3 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 18 | da-duyet: 4 | 2026-12-04 |
+| 20401 | Ngày 4 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 16 | 23 | da-duyet: 5 | 2026-12-04 |
+| 20501 | Ngày 5 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 15 | 25 | da-duyet: 5 | 2026-12-04 |
+| 20601 | Ngày 6 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 13 | 8 | da-duyet: 4 | 2026-12-04 |
+| 20701 | Ngày 7 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 11 | da-duyet: 4 | 2026-12-04 |
+| 21712 | Ngày 17 tháng 12 | ✅ Xong | 4 | 18 | 25 | da-duyet: 4 | 2026-12-03 |
+| 21812 | Ngày 18 tháng 12 | ✅ Xong | 4 | 19 | 19 | da-duyet: 4 | 2026-12-03 |
+| 21912 | Ngày 19 tháng 12 | ✅ Xong | 4 | 18 | 17 | da-duyet: 4 | 2026-12-03 |
+| 22112 | Ngày 21 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 4 | 16 | 19 | da-duyet: 4 | 2026-12-03 |
+| 22212 | Ngày 22 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | da-duyet: 5 | 2026-12-03 |
+| 22312 | Ngày 23 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | da-duyet: 5 | 2026-12-03 |
+| 22412 | Ngày 24 tháng 12 — Thánh lễ ban sáng | ✅ Xong | 5 | 18 | 24 | da-duyet: 5 | 2026-12-03 |
+| 22512 | Lễ Giáng Sinh — Thánh lễ Rạng Đông | ✅ Xong | 5 | 23 | 61 | da-duyet: 5 | 2026-12-11 |
+| 22912 | Ngày 29 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 20 | da-duyet: 4 | 2026-12-03 |
+| 23012 | Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 21 | da-duyet: 4 | 2026-12-03 |
+| 23112 | Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 5 | 24 | 8 | da-duyet: 5 | 2026-12-03 |
+| 3004 | Thứ Tư Lễ Tro | ✅ Xong | 4 | 16 | 80 | da-duyet: 4 | 2026-12-11 |
+| 3005 | Thứ Năm sau lễ Tro | ✅ Xong | 3 | 11 | 21 | da-duyet: 3 | 2026-12-11 |
+| 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | da-duyet: 3 | 2026-12-11 |
+| 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | da-duyet: 3 | 2026-12-11 |
+| 3010-B | Chúa Nhật I Mùa Chay — Năm B | ✅ Xong | 4 | 15 | 64 | da-duyet: 4 | 2026-12-11 |
+| 3011 | Thứ Hai tuần I Mùa Chay | ✅ Xong | 3 | 10 | 17 | da-duyet: 3 | 2026-12-11 |
+| 3012 | Thứ Ba tuần I Mùa Chay | ✅ Xong | 3 | 10 | 13 | da-duyet: 3 | 2026-12-11 |
+| 3013 | Thứ Tư tuần I Mùa Chay | ✅ Xong | 3 | 10 | 16 | da-duyet: 3 | 2026-12-11 |
+| 3014 | Thứ Năm tuần I Mùa Chay | ✅ Xong | 3 | 10 | 18 | da-duyet: 3 | 2026-12-11 |
+| 3015 | Thứ Sáu tuần I Mùa Chay | ✅ Xong | 3 | 12 | 18 | da-duyet: 3 | 2026-12-11 |
+| 3016 | Thứ Bảy tuần I Mùa Chay | ✅ Xong | 3 | 12 | 15 | da-duyet: 3 | 2026-12-11 |
+| 3020-B | Chúa Nhật II Mùa Chay — Năm B | ✅ Xong | 5 | 21 | 55 | da-duyet: 5 | 2026-12-11 |
+| 3022 | Thứ Ba tuần II Mùa Chay | ✅ Xong | 3 | 12 | 18 | da-duyet: 3 | 2026-12-11 |
+| 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
+| 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
+| 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
+| 5014-I-II | Thứ Năm Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 15 | da-duyet: 5 | 2026-12-04 |
+| 5015-I-II | Thứ Sáu Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-04 |
+| 5016-I-II | Thứ Bảy Tuần I Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-04 |
+| 5020-B | Chúa Nhật II Mùa Thường Niên — Năm B | ✅ Xong | 4 | 19 | 39 | da-duyet: 4 | 2026-12-04 |
+| 5021-I-II | Thứ Hai Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
+| 5022-I-II | Thứ Ba Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-04 |
+| 5023-I-II | Thứ Tư Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 23 | da-duyet: 3 | 2026-12-04 |
+| 5024-I-II | Thứ Năm Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-04 |
+| 5025-I-II | Thứ Sáu Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 17 | da-duyet: 3 | 2026-12-04 |
+| 5026-I-II | Thứ Bảy Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 20 | da-duyet: 3 | 2026-12-04 |
+| 5030-B | Chúa Nhật III Thường Niên — Năm B (Chúa Nhật Lời Chúa) | ✅ Xong | 5 | 16 | 43 | da-duyet: 5 | 2026-12-04 |
+| 5032-I-II | Thứ Ba Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 16 | da-duyet: 5 | 2026-12-04 |
+| 5033-I-II | Thứ Tư Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 17 | da-duyet: 5 | 2026-12-04 |
+| 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | da-duyet: 5 | 2026-12-04 |
+| 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-04 |
+| 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-04 |
+| 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | da-duyet: 4 | 2026-12-11 |
+| 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | da-duyet: 4 | 2026-12-10 |
+| 5043-I-II | Thứ Tư Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | da-duyet: 5 | 2026-12-10 |
+| 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
+| 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
+| 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-11 |
+| 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
+| 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
+| 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
+| 5332-I-II | Thứ Ba Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | da-duyet: 5 | 2026-11-13 |
+| 5333-I-II | Thứ Tư Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5334-I-II | Thứ Năm Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-11-14 |
+| 5335-I-II | Thứ Sáu Tuần XXXIII Mùa Thường Niên | ✅ Xong | 3 | 9 | 16 | da-duyet: 3 | 2026-11-14 |
+| 6000-B | Lễ Chúa Hiển Linh — năm B | ✅ Xong | 5 | 21 | 42 | da-duyet: 5 | 2026-12-03 |
+| 6001 | Thứ Hai sau lễ Hiển Linh | ✅ Xong | 3 | 11 | 18 | da-duyet: 3 | 2026-12-04 |
+| 6002 | Thứ Ba sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
+| 6003 | Thứ Tư sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
+| 6004 | Thứ Năm sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-04 |
+| 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | da-duyet: 3 | 2026-12-04 |
+| 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | da-duyet: 3 | 2026-12-04 |
+| 70001 | Mồng Một Tết – Cầu Bình An Năm Mới | ✅ Xong | 5 | 16 | 16 | da-duyet: 5 | 2026-12-11 |
+| 70002 | Mồng Hai Tết – Kính Nhớ Ông Bà Tổ Tiên | ✅ Xong | 5 | 16 | 10 | da-duyet: 5 | 2026-12-11 |
+| 70003 | Mồng Ba Tết – Thánh Hóa Công Ăn Việc Làm | ✅ Xong | 5 | 16 | 10 | da-duyet: 5 | 2026-12-10 |
+| 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | da-duyet: 5 | 2026-12-11 |
+| 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-11 |
+| 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
+| 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
+| 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
+| 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
+| 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
+| 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
+| 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
+| 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
+| 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
+| 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
+| 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
+| 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
+| 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | da-duyet: 4 | 2026-12-03 |
+| 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
+| 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |
