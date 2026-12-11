@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T03:11:29.894Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T03:12:02.611Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 456 · ✅ Xong 136.
 
@@ -78,10 +78,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3045 | Thứ Sáu tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 25 | da-duyet: 3 | 2026-12-11 |
 | 3046 | Thứ Bảy tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 23 | da-duyet: 3 | 2026-12-11 |
 | 3050-B | Chúa Nhật V Mùa Chay — Năm B | ✅ Xong | 5 | 22 | 60 | da-duyet: 5 | 2026-12-11 |
-| 3051 | Thứ Hai tuần V Mùa Chay | ✅ Xong | 3 | 11 | 7 | draft: 3 | 2026-12-11 |
-| 3052 | Thứ Ba tuần V Mùa Chay | ✅ Xong | 4 | 15 | 25 | draft: 4 | 2026-12-11 |
-| 3053 | Thứ Tư tuần V Mùa Chay | ✅ Xong | 5 | 16 | 25 | draft: 5 | 2026-12-11 |
-| 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | draft: 5 | 2026-12-11 |
+| 3051 | Thứ Hai tuần V Mùa Chay | ✅ Xong | 3 | 11 | 7 | da-duyet: 3 | 2026-12-11 |
+| 3052 | Thứ Ba tuần V Mùa Chay | ✅ Xong | 4 | 15 | 25 | da-duyet: 4 | 2026-12-11 |
+| 3053 | Thứ Tư tuần V Mùa Chay | ✅ Xong | 5 | 16 | 25 | da-duyet: 5 | 2026-12-11 |
+| 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | da-duyet: 5 | 2026-12-11 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -134,7 +134,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
-| 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | draft: 5 | 2026-12-11 |
+| 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
