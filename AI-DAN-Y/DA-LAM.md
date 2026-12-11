@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:51:37.688Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:52:25.647Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 468 · ✅ Xong 124.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 467 · ✅ Xong 125.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -119,6 +119,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-11 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
+| 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
