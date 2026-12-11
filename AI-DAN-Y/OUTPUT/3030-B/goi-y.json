@@ -1,0 +1,856 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3030-B",
+ "celebrationCode": "3030",
+ "ten_le": "Chúa Nhật III Mùa Chay — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3030-B/010.md",
+   "ly_do": "Bản trùng của 059"
+  },
+  {
+   "duong_dan": "3030-B/014.md",
+   "ly_do": "Bản trùng của 007"
+  },
+  {
+   "duong_dan": "3030-B/051.md",
+   "ly_do": "Bản trùng của 008"
+  },
+  {
+   "duong_dan": "3030-B/060.md",
+   "ly_do": "Bản trùng của 042"
+  },
+  {
+   "duong_dan": "3030-B/065.md",
+   "ly_do": "Bản trùng của 077"
+  },
+  {
+   "duong_dan": "3030-B/067.md",
+   "ly_do": "Bản trùng của 058"
+  },
+  {
+   "duong_dan": "3030-B/075.md",
+   "ly_do": "Bản trùng của 008"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn sau khi đọc đủ 6 gói và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đền Thờ là Thân Thể Người",
+   "chu_de": "Đức Giêsu thanh tẩy đền thờ và tự mình trở nên nơi gặp Thiên Chúa, qua thập giá và phục sinh.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,21",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Người có ý nói đền thờ là thân thể Người"
+   },
+   "luan_de": "Chúa Nhật này Lề Luật, Đền Thờ và Thập Giá cùng quy về một Đấng: Người kiện toàn điều đã ban ở Sinai và dựng lại đền thờ trong ba ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Giêsu và Lề Luật",
+     "giai_thich": "Người không đến để phế bỏ mà để cho thấy trái tim của luật là yêu mến; chính vì nhiệt thành giữ luật ấy mà Người ra tay.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 20,2",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Ðấng đã dẫn dắt ngươi ra khỏi vùng Ai-cập, khỏi nhà nô lệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/007.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Ngài kiện toàn luật thế nào ?",
+       "sha256": "61f6faf21d013b0a624298d4dc2e6ea95c33f1185fb0aef7e1bdef4a143211d0",
+       "bam_dong": "041b6a247e30545bc665336dd188f3eb6ff83bd2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "459, 577-582",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đền thờ cũ chỉ là hình bóng",
+     "giai_thich": "Nơi Thiên Chúa hiện diện không còn là một chỗ mà là một Đấng, thân thể đã chết và sống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,19",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Các ông cứ phá huỷ đền thờ này đi, nội trong ba ngày Ta sẽ dựng lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/027.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "The centre of God's presence among his people would no longer be a place; it would henceforth be a person.",
+       "sha256": "55d210284d9dae309606c35a47ecab9c5286d861593bc02b49ebcaebf958f66b",
+       "bam_dong": "bc0cb86ef08dc65ebaeb6ae5a0580f94297eab98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/056.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "nơi Thiên Chúa hiện diện không còn là một lâu đài nữa, mà là một Đấng nào đó",
+       "sha256": "5560efef939002bb60bf280b747db714046235845f81b1546e610c9ed9dbbbdf",
+       "bam_dong": "266d15a2275ed24eb03bc649f917b2820d67c0bb"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "593, 583-586",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Luật mới kiện toàn luật cũ",
+     "giai_thich": "Giới răn Sinai được đưa tới chỗ trọn: đáp lại tình yêu không còn với lòng sợ của nô lệ mà với lòng hiếu thảo của con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/048.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không phải với tâm tình sợ hãi của đứa nô lệ, nhưng với tâm tình yêu mến, tuân phục và hiếu thảo",
+       "sha256": "73c53112e0ff3c542778650d7eb024b67fba311aa82b0fc29652f393fa81a4c3",
+       "bam_dong": "ce0014e6e2889a30c83ef18915896c3c9a74b08a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1967-1968",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Quyền năng tỏ ra nơi thập giá",
+     "giai_thich": "Người ta đòi dấu lạ, tìm khôn ngoan; Thiên Chúa đáp bằng một Đấng bị đóng đinh. Nhiệt tâm thiêu đốt Người đưa Người tới đó.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 1,23",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "chúng tôi rao giảng Chúa Kitô chịu đóng đinh trên thập giá"
+      },
+      {
+       "ref": "Ga 2,17",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Sự nhiệt thành vì nhà Chúa sẽ thiêu đốt tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/036.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Only the cross of Christ would tell that.",
+       "sha256": "0ac22841b59704153babafe034421bfb803b39498180f501db8c34fb7b0246d8",
+       "bam_dong": "39be1b44a690a5bf8dc483c81df8a630e1415338"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/042.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "sẽ nung nấu toàn thân Người trong dịp lễ Vượt qua cuối cùng",
+       "sha256": "c7c1de3aea9946022016d8c2b1a6d56335435c7fa499f8d40bc3f5f32f1cd922",
+       "bam_dong": "d8cdfab1f009b784db21d2a7c4b2fb68e595cd26"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "272, 550, 853",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ Lời đến Thánh Thể",
+     "giai_thich": "Đền thờ mới đang ở giữa cộng đoàn: bàn thờ đưa ta vào chính hy lễ của Đấng đã sống lại.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "69",
+       "trich": "for Year B, a text from John about Christ’s coming glorification through his Cross and Resurrection"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/047.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi chúng ta chịu lễ, chúng ta hãy ý thức là chúng ta được kết hiệp với Đức Giêsu",
+       "sha256": "742f4a88b836f1de4cc2cc73cccefc21459fc6b17eb149d76415b916bf5f70b8",
+       "bam_dong": "e1cff45b22eef784e0ebda0b1f59c45037c0f8a6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xuất Hành trao Lề Luật của giao ước; Phaolô rao giảng thập giá; Gioan cho thấy cả hai được trọn nơi thân thể phục sinh.",
+   "su_diep": "Muốn gặp Thiên Chúa, hãy đến với Đức Kitô chịu đóng đinh và sống lại.",
+   "ap_dung": [
+    "Trong lễ hôm nay, ý thức mình được kết hợp vào Thân Thể Chúa.",
+    "Dành một giờ trong tuần chiêm ngắm thánh giá."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Giới răn của người được giải thoát",
+   "chu_de": "Mười điều răn là lời đáp tự do của một dân đã được yêu và được cứu.",
+   "loi_chua_nen": {
+    "ref": "Xh 20,2",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "Ta là Thiên Chúa ngươi"
+   },
+   "luan_de": "Trước khi ra lệnh, Chúa nhắc điều Người đã làm. Giữ luật không phải để được yêu, mà vì đã được yêu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn đi trước lệnh",
+     "giai_thich": "Giao ước nảy từ tình thương; mười lời là những nẻo đường đưa tới hạnh phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/015.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "nền tảng và động lực của mười điều răn là Giao Ước",
+       "sha256": "703751f8de155b3f46b5326224cff931a8916ca8496e54a9f9be0ad36f3c580c",
+       "bam_dong": "cf7ce57e697c7c11de3b9c8bc61ff9d8f9a1e4a5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/079.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "trước khi ban Mười Điều Răn cho Israel, TC mạc khải Người là ai",
+       "sha256": "5dc8f63c05b6d4b91932c161ca8640e22119aba947a6597ca7cda6cc1c4f5b13",
+       "bam_dong": "e0cb549027f39a39adfd9c13c4c0b03738ae618b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người cha dạy con",
+     "giai_thich": "Dân vừa ra khỏi ách nô lệ cần được dạy từng bước để lớn thành con trong tự do.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/048.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "là một người cha luôn luôn quan tâm giáo dục con cái mình",
+       "sha256": "73c53112e0ff3c542778650d7eb024b67fba311aa82b0fc29652f393fa81a4c3",
+       "bam_dong": "700622f027eb516578dfd9610db9986ee9c1cbe3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/035.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "They are declarations of willing loyalty offered to God by his people.",
+       "sha256": "7ea42afb34258cd12144a1d49c2343610e32c91f5cf95d662c01dbf9241d816d",
+       "bam_dong": "465ff381dd06019bdd7f8537245a54bb2b9ff71a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Những ách nô lệ hôm nay",
+     "giai_thich": "Tiền, dư luận, dục vọng vẫn trói người; giới răn đứng ra giữ tự do cho ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/048.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nô lệ tiền bạc, nô lệ dư luận, và nhất là nô lệ các bản năng",
+       "sha256": "73c53112e0ff3c542778650d7eb024b67fba311aa82b0fc29652f393fa81a4c3",
+       "bam_dong": "969f895408887fbadade10cfbceac39bb270554a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/061.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Muốn độc lập với tội lỗi chúng ta phải đến với Chúa Giêsu",
+       "sha256": "8665eed6590e12290ac12f1430c7cee73c2bc793a0cfbd8725dfde1ef01d603e",
+       "bam_dong": "83184567fa9ff6c191ee57d55af2f9de0a9d7de6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không chỉ tránh mà còn làm",
+     "giai_thich": "Xét mình Mùa Chay hỏi cả điều tốt luật dạy: tôn kính, yêu thương, chia sẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/007.md",
+       "dong": [
+        148,
+        148
+       ],
+       "trich": "không chỉ cố tránh vi phạm luật, mà còn phải làm những việc tốt mà luật chỉ dạy",
+       "sha256": "61f6faf21d013b0a624298d4dc2e6ea95c33f1185fb0aef7e1bdef4a143211d0",
+       "bam_dong": "b3b2b9fd932b99157414eac066ca69db3dc2106a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/007.md",
+       "dong": [
+        154,
+        154
+       ],
+       "trich": "chúng ta giữ luật bởi vì Chúa đã yêu ta",
+       "sha256": "61f6faf21d013b0a624298d4dc2e6ea95c33f1185fb0aef7e1bdef4a143211d0",
+       "bam_dong": "ebc56aa4d48f02985a5680ab9b594a54f609110f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca ca ngợi luật Chúa toàn thiện; Đức Giêsu giữ trọn luật ấy bằng cả mạng sống.",
+   "su_diep": "Giữ giới răn là sống như người đã được tự do.",
+   "ap_dung": [
+    "Đọc lại mười điều răn, mỗi điều tìm một việc tốt để làm.",
+    "Chọn một điều đang trói mình và bỏ nó trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đừng mặc cả với Cha",
+   "chu_de": "Chúa lật đổ lối thờ phượng biến việc đạo thành mua bán.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,16",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "đừng làm nhà Cha Ta thành nơi buôn bán"
+   },
+   "luan_de": "Những người đổi tiền, bán vật tế cũng có phần việc cần thiết. Điều hư là khi phụ thành chính và người ta tưởng đã trả xong nợ cho Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thờ Chúa hay thờ lợi mình",
+     "giai_thich": "Có thể dâng lễ, đọc kinh để mua Chúa đứng về phía quyền lợi của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/045.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "không phải là thờ Thiên Chúa, mà là thờ quyền lợi của mình",
+       "sha256": "df722e427c0621cbc48b2a7a7179b3efe2841354087aced7983aee1801dc9c9a",
+       "bam_dong": "dd1aa40a6a49615bc47c7328f432ff1c43aa7a1c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "họ có cảm tưởng như là đã trả nợ cho Thiên Chúa",
+       "sha256": "f1114bc102732c95cae53f60ebc4ceacf535cbf0bad9e454da6f157824793daf",
+       "bam_dong": "8b309ca83028c3e6e35f3a87abeab6b3cd319888"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hy sinh là tạ ơn",
+     "giai_thich": "Ơn cứu độ không mua được; việc lành, dâng cúng chỉ có nghĩa khi đáp lại tình yêu đã nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/008.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "chỉ có ý nghĩa và giá trị khi chúng là những hành động tạ ơn",
+       "sha256": "b09eb1cb5f65a9d06939d056bd779be0c920eaf9c5c6770e774d306827752974",
+       "bam_dong": "68999da94bc10a9f58563cb7f8971b6599ef77ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/072.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "cầu nguyện không phải là chuyện thương mại",
+       "sha256": "23e4a61545f12d055305c44575a58fdcea5c019679a6d166bbc6e77c0d972b06",
+       "bam_dong": "2e1f00d52bf3082c8647e2d025f546e9a147d901"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện là mở cửa",
+     "giai_thich": "Ta không đổi được Chúa bằng điều kiện; ta mở lòng để Người hành động.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/072.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "không phải chúng ta thay đổi Chúa, nhưng để Chúa hành động trong tâm hồn",
+       "sha256": "23e4a61545f12d055305c44575a58fdcea5c019679a6d166bbc6e77c0d972b06",
+       "bam_dong": "3c789819feb2649a0c073710054a5a6d49f30821"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời khớp với đời",
+     "giai_thich": "Thờ phượng trong sự thật đòi điều thưa trên môi đúng với cách mình sống; lễ vật khó dâng nhất là ý riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,25",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người biết rõ mọi điều trong lòng người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/077.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "những gì mình nói với Thiên Chúa phải phản ảnh đúng những tâm tình",
+       "sha256": "c03ae40a386b4b1217d0044f7175dd28cbd2b12ec8e86cc58eb4608b68baab34",
+       "bam_dong": "3b793c47562a760396d6981f3c43335fb43f7239"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/077.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "là ý riêng của chúng ta",
+       "sha256": "c03ae40a386b4b1217d0044f7175dd28cbd2b12ec8e86cc58eb4608b68baab34",
+       "bam_dong": "d059e5929437c53d1523478edd460b324596283d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tiền chiếm chỗ",
+     "giai_thich": "Đồng tiền là đầy tớ tốt nhưng chủ xấu, trong nhà cũng như trong nhà thờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/071.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Tiền của sẽ là một đầy tớ tốt, nhưng lại là một ông chủ xấu",
+       "sha256": "8f79f6fd94212e2c9f6421ea00b6909788173f1bbd7ba5e85a1d9e3c442a28cc",
+       "bam_dong": "22feb123676d9c8ac46b46992913ceda7db2a6a3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/057.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "những thứ tùy phụ đó lại trở thành chính cốt",
+       "sha256": "122edfce1cf8453b8ea9311c8d9defafeaedf69dada5d93390c3d86fff0542dc",
+       "bam_dong": "aaa68e8c4b4e1fb3b13f7f20b8e7e2cea5d87b2f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô cho thấy Thiên Chúa không theo lối tính toán của người đời: khôn ngoan của Người là thập giá cho không.",
+   "su_diep": "Với Cha, người con không trả giá mà dâng lời tạ ơn.",
+   "ap_dung": [
+    "Cầu nguyện mười phút chỉ để cám ơn, không xin.",
+    "Làm một việc bác ái mà không kèm điều kiện nào."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nhà Cha mở cửa",
+   "chu_de": "Chúa không để người nghèo bị bóc lột và người tìm Chúa bị chắn lối.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,16",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Hãy đem những thứ này đi khỏi đây"
+   },
+   "luan_de": "Chợ họp ngay nơi duy nhất người ngoại được đến cầu nguyện, còn người nghèo trả giá đắt cho lễ vật. Thanh tẩy đền thờ là trả chỗ cho họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhân danh đạo mà trục lợi",
+     "giai_thich": "Cơn giận của Chúa bênh những người hành hương nghèo bị ép giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/054.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Khách hành hương nghèo bị bóc lột trắng trợn khi muốn dâng lễ vật",
+       "sha256": "98059b5afa94c79ef4d37eae602f86d810aec3e76043592cea83298ec92f3c75",
+       "bam_dong": "17b32874ae485e046876cc70dd651e1159a0bc95"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/056.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đức Giêsu chứng tỏ thái độ ưu ái đối với những người nghèo",
+       "sha256": "5560efef939002bb60bf280b747db714046235845f81b1546e610c9ed9dbbbdf",
+       "bam_dong": "c9f011d1077cf5da4235217a30bfade8d9dcc413"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chắn lối người tìm Chúa",
+     "giai_thich": "Lạnh lùng, phân biệt, cộng đoàn khép kín cũng đẩy người ta ra ngoài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/054.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "khuynh hướng biến cộng đoàn thành một câu lạc bộ khép kín",
+       "sha256": "98059b5afa94c79ef4d37eae602f86d810aec3e76043592cea83298ec92f3c75",
+       "bam_dong": "df8d56c21dd2bac6002c42f67f5fcb28328d757a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/071.md",
+       "dong": [
+        98,
+        98
+       ],
+       "trich": "trở thành một chướng ngại vật , ngăn cản anh chị em lương dân tìm đến gặp Chúa",
+       "sha256": "8f79f6fd94212e2c9f6421ea00b6909788173f1bbd7ba5e85a1d9e3c442a28cc",
+       "bam_dong": "acff0d4dc6694ba0464383eb120aaf8e994686fd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người đến rồi không trở lại",
+     "giai_thich": "Chuyện Gandhi bị chặn ở cửa nhà thờ vì màu da còn đáng để từng giáo xứ xét mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/007.md",
+       "dong": [
+        170,
+        170
+       ],
+       "trich": "Ông ra đi và không bao giờ trở lại",
+       "sha256": "61f6faf21d013b0a624298d4dc2e6ea95c33f1185fb0aef7e1bdef4a143211d0",
+       "bam_dong": "566fcbf5c8c0727a8a89c36194ed2b280e88f200"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón tiếp ngay từ cửa",
+     "giai_thich": "Vào nhà thờ phải thấy mình được chào đón; người nghèo được đón như mọi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/026.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Giáo dân phải cảm thấy được chào đón khi họ đến nhà thờ",
+       "sha256": "b5ac5384761b6304e8aff592905783b0705fc844d1d90aac8f3e2c62d50b06e8",
+       "bam_dong": "5f22568cf473c81a47a68e435b933f194333898b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/026.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "người nghèo và những người tận cùng của xã hội là những người có nhiều ơn phước nơi bàn tiệc Chúa",
+       "sha256": "b5ac5384761b6304e8aff592905783b0705fc844d1d90aac8f3e2c62d50b06e8",
+       "bam_dong": "3c2cfeef29cf541b67df6b5ee3b682e0b1cc15da"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ngày sa-bát trong Xuất Hành dành sự nghỉ ngơi cả cho tôi tớ và ngoại kiều: giao ước có chỗ cho người bên lề.",
+   "su_diep": "Nhà của Cha phải là nơi người yếu thế nhất cũng vào được.",
+   "ap_dung": [
+    "Chào và nhường chỗ cho một người lạ khi đi lễ.",
+    "Xét lại một thái độ của mình đã làm ai ngại đến nhà thờ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Dọn đền thờ sống",
+   "chu_de": "Người đã chịu phép Rửa là đền thờ: cần dọn mình và kính trọng đền thờ nơi người khác.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,16",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Hãy đem những thứ này đi khỏi đây, và đừng làm nhà Cha Ta thành nơi buôn bán"
+   },
+   "luan_de": "Chiếc roi hôm ấy nay hướng vào cõi lòng. Chúa không để ta dọn một mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhường dần thì mất nhà",
+     "giai_thich": "Sự dữ ít khi chiếm một lúc; nó vào từng chút khi ta không phản ứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/005.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "nếu chúng ta nhường bước cho ma quỷ, thì lần hồi nó sẽ chiếm trọn tâm hồn ta",
+       "sha256": "607b1b15e62e50db3e13f7c867bdf3cfe733d6d7f92ce8a79f86c6ed7daa9f73",
+       "bam_dong": "df36e5c85ef77decf201ffda1af1e7c3053b12a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa cùng dọn với ta",
+     "giai_thich": "Mùa Chay không phải việc tự sức: Người ở bên nâng đỡ, ta góp phần cộng tác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/005.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Nhưng Chúa không để chúng ta dọn dẹp một mình",
+       "sha256": "607b1b15e62e50db3e13f7c867bdf3cfe733d6d7f92ce8a79f86c6ed7daa9f73",
+       "bam_dong": "daa8c083758383792f249434f641db0c2367b632"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/061.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "với tư thế của một Đấng Thiên Sai",
+       "sha256": "8665eed6590e12290ac12f1430c7cee73c2bc793a0cfbd8725dfde1ef01d603e",
+       "bam_dong": "fd759a1e3c0f4a7ab363e0d553426aec51132a64"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gia đình là đền thờ",
+     "giai_thich": "Hỏi xem trong nhà có tha thứ, yêu thương, hay chỉ là chỗ trọ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/063.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "hay ngôi đền thờ đã trở thành quán trọ mạnh ai nấy sống",
+       "sha256": "6e6c2a718e4cb7f17328f811af02f321bc56abd39118114cb0a1de93e5722b96",
+       "bam_dong": "c8d4af92d277bb6ab57170d76fa1173a12bf6a52"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người anh em là đền thờ",
+     "giai_thich": "Xúc phạm, bóc lột hay bỏ mặc một người là chạm đến nơi Thiên Chúa ngự.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/008.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Những thờ ơ không quan tâm, không cứu giúp những người yếu kém, nghèo đói, hoạn nạn cũng là những xúc phạm đến Đền Thờ của Thiên Chúa",
+       "sha256": "b09eb1cb5f65a9d06939d056bd779be0c920eaf9c5c6770e774d306827752974",
+       "bam_dong": "e3dc37d9b241b854486dd5ee017354c64b77e777"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/050.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tha nhân quanh ta cũng là những đền thờ",
+       "sha256": "31bac411b96699e0e7766ec293f9e46bcc07379f9e6c0cf9426746c99add8e46",
+       "bam_dong": "b0555313c97aa1b03166c8acb8f99b80cec01ae9"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ngôi thánh đường giữa đời",
+     "giai_thich": "Chúa Nhật đến nhà thờ, ngày thường mang đền thờ vào xã hội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3030-B/073.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "còn ngày thường trong suốt tuần lễ chúng ta cũng được kêu gọi trở nên ngôi thánh đường",
+       "sha256": "5b076b665bde58731f7ddcc969949c1231ee5b2b888a9c3dc54493ba7a207e5f",
+       "bam_dong": "4701322552959b6f72062fafa487d05a8796c87b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giới răn trong Xuất Hành chỉ ra những thứ phải đem khỏi đền thờ lòng: thần giả, gian dối, tham lam.",
+   "su_diep": "Dọn một góc lòng và nâng một người dậy đều là xây Nhà Chúa.",
+   "ap_dung": [
+    "Xưng tội trước Tuần Thánh.",
+    "Chăm sóc một người đau yếu hay túng thiếu gần mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3030-B/loi-chua.json",
+  "sha256": "55c713c8ec956df4c784e33ce9449ae92cc2f7a63a640fa5ea42b54ed0348a9b",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 51,
+  "so_doc_lap": 44,
+  "van_tay": "1c2a74476c47a95720876ca3db75485417a6a8f5ca540d89af4550446f37e1f3"
+ },
+ "van_tay_nguon": "7b2f5d02eef1c745fa9d3b8ad05b82dd1500599703b6f7e5d2d20d6055109ad3",
+ "ghi_luc": "2026-12-11T02:41:17.977Z"
+}
