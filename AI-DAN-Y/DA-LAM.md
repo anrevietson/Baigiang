@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:29:04.739Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:29:50.597Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 483 · ✅ Xong 109.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 482 · ✅ Xong 110.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -110,6 +110,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-03 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | draft: 3 | 2026-11-13 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-04 |
+| 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | draft: 3 | 2026-12-11 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | draft: 4 | 2026-12-04 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | draft: 1 | 2026-12-04 |

@@ -1,0 +1,425 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "82202",
+ "celebrationCode": "82202",
+ "ten_le": "Lập Tông Tòa thánh Phêrô (22/02)",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "82202/002.md",
+   "ly_do": "Bản trùng của 009"
+  },
+  {
+   "duong_dan": "82202/005.md",
+   "ly_do": "Bản trùng của 004"
+  },
+  {
+   "duong_dan": "82202/007.md",
+   "ly_do": "Bản trùng của 003"
+  },
+  {
+   "duong_dan": "82202/004.md",
+   "ly_do": "Trùng phần lớn với 009"
+  },
+  {
+   "duong_dan": "82202/008.md",
+   "ly_do": "Chỉ nói lịch sử lễ 29/6"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 9 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chiếc ghế để dạy đức tin",
+   "chu_de": "Mừng ngai toà là mừng nhiệm vụ Chúa trao: giữ và truyền đức tin cho cả Hội Thánh.",
+   "loi_chua_nen": {
+    "ref": "Mt 16,18",
+    "doan": "gospel",
+    "trich": "Con là Ðá, trên đá này Thầy sẽ xây Hội Thánh của Thầy"
+   },
+   "luan_de": "Chúa Giêsu xây Hội Thánh trên một lời tuyên xưng được Cha ban và trên con người đã nói lời ấy; điều ta mừng không phải đồ vật mà là việc phục vụ đức tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ghế trống trở thành ghế dạy",
+     "giai_thich": "Từ tục tưởng nhớ người quá cố, cộng đoàn Rôma nhớ người cha đức tin; rồi chiếc ghế được hiểu là dấu của việc giáo huấn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/003.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "để tưởng nhớ Thánh Phê-rô, người cha niềm tin của họ",
+       "sha256": "fc03db555edad94a2ccdbb6b9b6a4649a4337e3e8cdffbd2b4e41ccee9d83c03",
+       "bam_dong": "4f246c274408c3a98a83f24d7bc48f1a5d24a132"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "việc Chúa gọi Phê-rô cầm giữ chức vụ giáo huấn trên toàn Hội Thánh",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "3e267877b474ea5b832171c9d8074623a52a5bd6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin được Cha mạc khải",
+     "giai_thich": "Dân chúng chỉ thấy một ngôn sứ; Phêrô nhờ ơn soi sáng nhận ra Con Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 16,17",
+       "doan": "gospel",
+       "trich": "chẳng phải xác thịt máu huyết mạc khải cho con, nhưng là Cha Thầy, Ðấng ngự trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "được ơn Chúa soi sáng, Phêrô hiểu Chúa Giêsu là Đức Kitô Con Thiên Chúa",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "20d75e17969d4192d709556ac7b777d75487f96e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đá yếu, nhà vẫn vững",
+     "giai_thich": "Người được chọn là một ngư phủ từng chối Thầy. Hội Thánh đứng vững vì Chúa muốn và gìn giữ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Giáo Hội vẫn đứng vững. Hẳn không phải vì Giáo Hội là một tổ chức ưu việt nhưng chỉ vì Chúa muốn thế",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "b3aa2de50dbb9b8a0e6b653813374a41a3591125"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/001.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Phê-rô lãnh đạo cộng đoàn tại Giêrusalem",
+       "sha256": "315a80ccdadc612a974325ecdb72d8975cbabfb50b7a9470b44aeddb473dfa68",
+       "bam_dong": "9317074119ef207efab5c1390d05ef8a21b5b789"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời được nghe dẫn đến bàn thờ",
+     "giai_thich": "Giảng dạy đức tin chuẩn bị cộng đoàn cử hành Thánh Thể, trong hiệp thông với người kế vị Phêrô.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "cầu nguyện cho Đức Giáo Hoàng và cho Giáo Hội",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "90249d9f446fac7b1eecbf4b8b467589bc702bd3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho nghe chính thánh Phêrô khuyên các kỳ lão chăn dắt đoàn chiên; Tin Mừng cho thấy nguồn của trách nhiệm ấy.",
+   "su_diep": "Hội Thánh đứng trên đức tin được ban, không trên tài sức người.",
+   "ap_dung": [
+    "Đọc chậm kinh Tin Kính trong Thánh lễ hôm nay.",
+    "Cầu nguyện cho Đức Giáo Hoàng.",
+    "Học thêm một điểm giáo lý trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho lễ này; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Còn bạn, Thầy là ai?",
+   "chu_de": "Câu hỏi không dành để trả lời bằng sách vở mà bằng việc đi theo.",
+   "loi_chua_nen": {
+    "ref": "Mt 16,15",
+    "doan": "gospel",
+    "trich": "Phần các con, các con bảo Thầy là ai?"
+   },
+   "luan_de": "Sau khi nghe ý kiến người khác, Chúa hỏi thẳng từng người. Lời tuyên xưng chỉ trọn khi kéo theo từ bỏ và hành động.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không dừng ở lời người ta nói",
+     "giai_thich": "Muốn nói về Chúa cho người khác, trước hết phải tự mình tìm hiểu, suy niệm và xác tín.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/006.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "còn phải học hỏi, tìm hiểu và suy niệm về Chúa để xác tín về Chúa cách rõ ràng",
+       "sha256": "c292f5e399203121ea837d0257636210ecdbf8330151d8a9b7bf0984168768e0",
+       "bam_dong": "9c51b61f489e41e558a5110df7ada7a7f2a0f872"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết thì đi theo",
+     "giai_thich": "Hiểu đúng về Chúa mà ngại thập giá thì vẫn có thể cản đường Người, như chính Phêrô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "hiểu biết Chúa Giêsu cộng thêm sự từ bỏ và vác thập giá đi theo Ngài",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "a7ce90030922f617bfabe2e2567dbc4a762f7618"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "khi bán đứng lương tâm vì chút lợi lộc vật chất",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "e4322cde0a66f4161f4d53d4509cf5807e2ff2a8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tuyên xưng bằng việc làm",
+     "giai_thich": "Giữ kỷ luật, hoà giải một cuộc cãi, giúp người nghèo: đó là lúc đức tin thành hành động.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "dàn hoà một cuộc cãi nhau hay một xích mích, giúp đỡ kẻ nghèo",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "941925ae541959e1668e015e9f8e364e837b35a6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để khuôn mặt Chúa hiện ra",
+     "giai_thich": "Như bức tường được đánh bóng soi lại chân dung nhà vua, đời ta cần gỡ những gì sần sùi để Chúa được nhận ra.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "loại bỏ đi những gì còn sần sùi, thừa thãi",
+       "sha256": "fc03db555edad94a2ccdbb6b9b6a4649a4337e3e8cdffbd2b4e41ccee9d83c03",
+       "bam_dong": "4bab9b295b2e81e5e8fc89b3e1bb1eedc42b8628"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phêrô sau này tự xưng là nhân chứng cuộc khổ hình: lời tuyên xưng đã được sống đến cùng.",
+   "su_diep": "Trả lời Chúa bằng một việc làm hôm nay.",
+   "ap_dung": [
+    "Viết một câu trả lời của riêng mình cho câu \"Thầy là ai\".",
+    "Làm một việc hoà giải hay giúp đỡ cụ thể.",
+    "Chọn một thói xấu để \"đánh bóng\" trong Mùa Chay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chăn dắt vì tự nguyện",
+   "chu_de": "Quyền trong Hội Thánh là phục vụ, làm gương và biết cảm thông.",
+   "loi_chua_nen": {
+    "ref": "1 Pr 5,3",
+    "doan": "firstReading",
+    "trich": "không phải như người chuyên chế lộng hành, nhưng phải nên gương sáng cho đoàn chiên"
+   },
+   "luan_de": "Người được trao chìa khoá lại nói với các kỳ lão như một người ngang hàng. Ai có trách nhiệm với người khác đều được mời chăn dắt kiểu ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người thừa hành, không phải chủ",
+     "giai_thich": "Mục tử làm việc nhân danh Đấng sai mình và chỉ là quản lý các mầu nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 5,2",
+       "doan": "firstReading",
+       "trich": "Hãy chăn dắt đoàn chiên Chúa nơi anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Họ chỉ là quản lý các mầu nhiệm",
+       "sha256": "c292f5e399203121ea837d0257636210ecdbf8330151d8a9b7bf0984168768e0",
+       "bam_dong": "fd5e6c86faaa79d1d442f72b56bc77481b8530e6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yếu đuối giúp cảm thông",
+     "giai_thich": "Người từng ngã dễ hiểu người đang ngã. Ký ức về lỗi mình làm mềm cách đối xử.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "khía cạnh yếu đuối của họ giúp họ dễ cảm thông",
+       "sha256": "c292f5e399203121ea837d0257636210ecdbf8330151d8a9b7bf0984168768e0",
+       "bam_dong": "032fcd904bc029d5a922f8832b56ee123f7ef0b3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khác nhau mà cùng xây",
+     "giai_thich": "Phêrô và Phaolô khác tính, khác khuynh hướng nhưng chung một Đấng gọi và một mối bận tâm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/006.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "thống nhất giữa những cái đa dạng và hiệp nhất giữa những cái khác biệt",
+       "sha256": "c292f5e399203121ea837d0257636210ecdbf8330151d8a9b7bf0984168768e0",
+       "bam_dong": "548574c4a14f2475e8ce81648e75308dff7308e0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yên tâm khi thấy bất toàn",
+     "giai_thich": "Gương xấu trong những người hướng dẫn không làm ta bỏ Hội Thánh, vì Hội Thánh là của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta cũng vẫn yên tâm và tin chắc rằng Hội Thánh là của Chúa",
+       "sha256": "c292f5e399203121ea837d0257636210ecdbf8330151d8a9b7bf0984168768e0",
+       "bam_dong": "047eec8621d393cd07e094aefa4b071637b63c6d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82202/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Tôi yêu mến Chúa và yêu mến Giáo Hội của Ngài",
+       "sha256": "13be0fa566e305b7c66b1d87563018fdf268b19745318cce79c4ecee15e27820",
+       "bam_dong": "eb6a5cd16a4097b9461b3576fce1ec322eaa3238"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng trao cho Phêrô vai trò đá tảng; bài đọc I cho biết ngài hiểu vai trò ấy là chăn dắt khiêm tốn.",
+   "su_diep": "Ai được trao người khác thì được trao để phục vụ.",
+   "ap_dung": [
+    "Trong gia đình hay đoàn thể, lắng nghe trước khi quyết định.",
+    "Cầu nguyện cho cha xứ và các mục tử.",
+    "Bớt chỉ trích, thêm một lời nâng đỡ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/82202/loi-chua.json",
+  "sha256": "761340afa79ff65378979161ad8252b4bb0c5405078278c7e27fbad60180b05e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 9,
+  "so_doc_lap": 6,
+  "van_tay": "9432c9ea774ad967cca917ec6583a12bfa78ee61a4a88a4396c32523ed6628b8"
+ },
+ "van_tay_nguon": "2dacc8cebb36d055e0782234280b9dc99a162bbd97f83b29788f4d0c13e1a292",
+ "ghi_luc": "2026-12-11T02:29:49.312Z"
+}
