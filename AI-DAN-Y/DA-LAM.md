@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:18:32.466Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:24:22.803Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 486 · ✅ Xong 106.
 
@@ -8,27 +8,27 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 
 | Mã lễ | Tên lễ | Trạng thái | Gợi ý | Luận điểm | Bài đã đọc | Duyệt | Ghi lúc |
 |---|---|---|---|---|---|---|---|
-| 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | draft: 5 | 2026-11-13 |
-| 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | draft: 3 | 2026-11-13 |
-| 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | draft: 4 | 2026-11-13 |
+| 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | draft: 5 | 2026-12-11 |
+| 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | draft: 3 | 2026-12-11 |
+| 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | draft: 4 | 2026-12-11 |
 | 1011 | Thứ Hai Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | draft: 3 | 2026-11-13 |
 | 1012 | Thứ Ba Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 26 | draft: 3 | 2026-11-13 |
 | 1013 | Thứ Tư Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 20 | draft: 3 | 2026-11-13 |
 | 1014 | Thứ Năm Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 26 | draft: 3 | 2026-11-13 |
 | 1015 | Thứ Sáu Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 20 | draft: 3 | 2026-11-13 |
 | 1016 | Thứ Bảy Tuần I Mùa Vọng | ✅ Xong | 3 | 11 | 17 | draft: 3 | 2026-11-13 |
-| 1020-B | Chúa Nhật II Mùa Vọng năm B | ✅ Xong | 5 | 21 | 62 | draft: 5 | 2026-12-02 |
+| 1020-B | Chúa Nhật II Mùa Vọng năm B | ✅ Xong | 5 | 21 | 62 | draft: 5 | 2026-12-11 |
 | 1021 | Thứ Hai tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 24 | draft: 4 | 2026-12-02 |
 | 1023 | Thứ Tư tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 18 | draft: 4 | 2026-12-02 |
 | 1024 | Thứ Năm tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 22 | draft: 4 | 2026-12-02 |
 | 1025 | Thứ Sáu tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 23 | draft: 4 | 2026-12-02 |
 | 1026 | Thứ Bảy tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 21 | draft: 4 | 2026-12-02 |
-| 1030-B | Chúa Nhật III Mùa Vọng — Năm B | ✅ Xong | 5 | 15 | 75 | draft: 5 | 2026-12-03 |
+| 1030-B | Chúa Nhật III Mùa Vọng — Năm B | ✅ Xong | 5 | 15 | 75 | draft: 5 | 2026-12-11 |
 | 1031 | Thứ Hai Tuần III Mùa Vọng | ✅ Xong | 5 | 20 | 23 | draft: 5 | 2026-12-03 |
 | 1032 | Thứ Ba Tuần III Mùa Vọng | ✅ Xong | 4 | 17 | 18 | draft: 4 | 2026-12-03 |
 | 1033 | Thứ Tư Tuần III Mùa Vọng | ✅ Xong | 4 | 18 | 15 | draft: 4 | 2026-12-03 |
-| 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | draft: 5 | 2026-12-03 |
-| 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | draft: 5 | 2026-12-03 |
+| 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | draft: 5 | 2026-12-11 |
+| 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | draft: 5 | 2026-12-11 |
 | 20201 | Ngày 2 tháng 1 (trước lễ Hiển Linh) | ✅ Xong | 4 | 16 | 23 | draft: 4 | 2026-12-04 |
 | 20301 | Ngày 3 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 4 | 14 | 18 | draft: 4 | 2026-12-04 |
 | 20401 | Ngày 4 tháng 1 — Mùa Giáng Sinh, trước lễ Hiển Linh | ✅ Xong | 5 | 16 | 23 | draft: 5 | 2026-12-04 |
@@ -42,7 +42,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 22212 | Ngày 22 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | draft: 5 | 2026-12-03 |
 | 22312 | Ngày 23 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | draft: 5 | 2026-12-03 |
 | 22412 | Ngày 24 tháng 12 — Thánh lễ ban sáng | ✅ Xong | 5 | 18 | 24 | draft: 5 | 2026-12-03 |
-| 22512 | Lễ Giáng Sinh — Thánh lễ Rạng Đông | ✅ Xong | 5 | 23 | 61 | draft: 5 | 2026-12-03 |
+| 22512 | Lễ Giáng Sinh — Thánh lễ Rạng Đông | ✅ Xong | 5 | 23 | 61 | draft: 5 | 2026-12-11 |
 | 22912 | Ngày 29 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 20 | draft: 4 | 2026-12-03 |
 | 23012 | Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 21 | draft: 4 | 2026-12-03 |
 | 23112 | Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 5 | 24 | 8 | draft: 5 | 2026-12-03 |
@@ -74,7 +74,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | draft: 5 | 2026-12-04 |
 | 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | draft: 5 | 2026-12-04 |
 | 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | draft: 5 | 2026-12-04 |
-| 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | draft: 4 | 2026-12-10 |
+| 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | draft: 4 | 2026-12-11 |
 | 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | draft: 4 | 2026-12-10 |
 | 5043-I-II | Thứ Tư Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-10 |
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | draft: 5 | 2026-12-10 |
@@ -82,7 +82,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | draft: 4 | 2026-12-11 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | draft: 1 | 2026-11-13 |
-| 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-11-13 |
+| 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | draft: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | draft: 5 | 2026-11-13 |
 | 5332-I-II | Thứ Ba Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-11-13 |
 | 5333-I-II | Thứ Tư Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 20 | draft: 5 | 2026-11-13 |
@@ -95,12 +95,12 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 6004 | Thứ Năm sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 13 | draft: 3 | 2026-12-04 |
 | 6005 | Thứ Sáu sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
 | 6006 | Thứ Bảy sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 16 | draft: 3 | 2026-12-04 |
-| 70001 | Mồng Một Tết – Cầu Bình An Năm Mới | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-10 |
-| 70002 | Mồng Hai Tết – Kính Nhớ Ông Bà Tổ Tiên | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-10 |
+| 70001 | Mồng Một Tết – Cầu Bình An Năm Mới | ✅ Xong | 5 | 16 | 16 | draft: 5 | 2026-12-11 |
+| 70002 | Mồng Hai Tết – Kính Nhớ Ông Bà Tổ Tiên | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-11 |
 | 70003 | Mồng Ba Tết – Thánh Hóa Công Ăn Việc Làm | ✅ Xong | 5 | 16 | 10 | draft: 5 | 2026-12-10 |
-| 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | draft: 5 | 2026-12-10 |
-| 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-03 |
-| 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-10 |
+| 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | draft: 5 | 2026-12-11 |
+| 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-11 |
+| 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | draft: 4 | 2026-12-11 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | draft: 4 | 2026-12-02 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | draft: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | draft: 1 | 2026-12-11 |
@@ -113,4 +113,4 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-04 |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | draft: 4 | 2026-12-03 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | draft: 3 | 2026-12-03 |
-| 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | draft: 4 | 2026-12-04 |
+| 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | draft: 4 | 2026-12-11 |
