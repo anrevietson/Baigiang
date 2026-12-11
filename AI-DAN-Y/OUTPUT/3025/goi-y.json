@@ -1,0 +1,587 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3025",
+ "celebrationCode": "3025",
+ "ten_le": "Thứ Sáu tuần II Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3025/019.md",
+   "ly_do": "Bản trùng của 022"
+  },
+  {
+   "duong_dan": "3025/028.md",
+   "ly_do": "Bản trùng của 001"
+  },
+  {
+   "duong_dan": "3025/024.md",
+   "ly_do": "Cùng ý với 020"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 15 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người Con được sai đến",
+   "chu_de": "Giuse đi tìm anh em báo trước Người Con đến tận vườn nho của kẻ chống mình.",
+   "loi_chua_nen": {
+    "ref": "Mt 21,37",
+    "doan": "gospel",
+    "trich": "Sau cùng chủ sai chính con trai mình đến với họ"
+   },
+   "luan_de": "Hai bài đọc đặt trước ta một người con bị loại bỏ. Mùa Chay dẫn ta nhận ra Đức Kitô trong đó, và nhận ra chỗ của mình trong câu chuyện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giuse, hình bóng của Đấng vô tội",
+     "giai_thich": "Được cha yêu, bị anh em ganh ghét, bị bán: những nét ấy hướng về Con yêu dấu.",
+     "kinh_thanh": [
+      {
+       "ref": "St 37,4",
+       "doan": "firstReading",
+       "trich": "nên sinh lòng ghen ghét"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/017.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We can see in him a figure of Christ, the beloved Son of God",
+       "sha256": "57e1f24e7eec760a349bc37dc93cdf2bdf55a230c5d2caffd96043fba785129d",
+       "bam_dong": "9bedd76d410aac3cf56e1694a1351cbb4d4519ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/022.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "nearly murdered because of the jealousy of his brothers",
+       "sha256": "bb905695bfe6a77ec42318aba272c1ec26dab3fe0d79f19c3b06bf9e88e28dca",
+       "bam_dong": "dc64f4794d5789a5dc59a94bfe034357c8a8e44c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đi vào cuộc khổ nạn với mắt mở",
+     "giai_thich": "Dụ ngôn nói ngay tại Giêrusalem, trước mặt những người sẽ nộp Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/018.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus was aware that he would suffer a violent death",
+       "sha256": "ad6cd07ab5e6c8fe7f02ef3ed7b74d99156d2d98a9c32dc00cfa90038a0365ba",
+       "bam_dong": "d90a25c85e90387f1665a5a11e26c7640ba07d34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/023.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it is spoken only a few days before his death",
+       "sha256": "de3ae53c20f413b6abd99e2a280723cfa5054237dc62305d06c16b06d660ffca",
+       "bam_dong": "24ffdf741bd4970f88e5d0567e3c661315dd3865"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sự kiên trì của chủ vườn",
+     "giai_thich": "Hết đầy tớ này đến đầy tớ khác, rồi đến chính Con: Thiên Chúa đi đến cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21,36",
+       "doan": "gospel",
+       "trich": "Chủ lại sai một số đầy tớ khác đông hơn trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/030.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Đó là thái độ kiên trì của Thiên Chúa. Người đi đến tận cùng.",
+       "sha256": "15b65f270095ebe39451ab937d39f56e3b19edce6f6fe0a595c451a9eb056936",
+       "bam_dong": "c9079fb5a7f7c63ff03497079a12018419054517"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời đến bàn thờ",
+     "giai_thich": "Bài giảng ngày thường ngắn gọn dẫn cộng đoàn đến Thánh Thể, nơi Người Con bị loại trao mình.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca nhắc lại chuyện Giuse bị bán làm nô lệ, trong kế hoạch Thiên Chúa dùng để cứu dân.",
+   "su_diep": "Người Con vẫn đến; hôm nay đừng đẩy Người ra khỏi vườn.",
+   "ap_dung": [
+    "Đọc chậm dụ ngôn và hỏi mình đang đứng ở vai nào.",
+    "Dành một lúc cám ơn Chúa vì đã kiên trì với mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Con rắn ganh tị",
+   "chu_de": "Điều đẩy anh em Giuse và đám tá điền vào tội cũng có thể đang ở trong ta.",
+   "loi_chua_nen": {
+    "ref": "Mt 21,38",
+    "doan": "gospel",
+    "trich": "Chúng ta hãy giết nó đi và chiếm lấy gia tài của nó"
+   },
+   "luan_de": "Dễ kết án bọn làm vườn mà không ngờ mình đang tự tuyên án. Lời Chúa là tấm gương trước khi là bản cáo trạng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ghen tị và tham lam gặm lòng",
+     "giai_thich": "Anh em ghét vì cha yêu em hơn; tá điền giết vì muốn chiếm gia tài.",
+     "kinh_thanh": [
+      {
+       "ref": "St 37,18",
+       "doan": "firstReading",
+       "trich": "họ liền âm mưu tìm cách giết Giu-se"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/026.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "jealousy and envy gnawed away at the hearts of Joseph's brothers",
+       "sha256": "66fbbf2080aa328de0e1cf1a2703b92a29577dff72b37996b02f50fb377ef464",
+       "bam_dong": "76e7c95e3dc7f33457d41a074d98c853ece079d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/026.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "How do we react when someone close to us is enjoying some success",
+       "sha256": "66fbbf2080aa328de0e1cf1a2703b92a29577dff72b37996b02f50fb377ef464",
+       "bam_dong": "76e7c95e3dc7f33457d41a074d98c853ece079d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vết xe cũ",
+     "giai_thich": "Chuyện không dừng ở người xưa; mỗi lần ganh ghét là một lần đi lại con đường ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Dù chiếc xe đã ngã, nhưng vết xe cũ vẫn luôn có người theo.",
+       "sha256": "9fa3ca77f4395144eacec9efb2ace1089087af5494af09ca8658d35815808f46",
+       "bam_dong": "f8c5228cbc7336116761701e0371ca3880351478"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tự tuyên án mà không hay",
+     "giai_thich": "Người nghe vội phạt kẻ ác rồi mới biết kẻ ấy là mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21,45",
+       "doan": "gospel",
+       "trich": "thì hiểu Người ám chỉ về mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "người ta thấy rõ tội lỗi của người khác hơn là tội lỗi của chính mình",
+       "sha256": "14c0284b8ee6abcc79a2f2f4e70795ab79d0dd49ab4e40988b2facc6a04ecde9",
+       "bam_dong": "0b431575dc0ec488bb9dbc621ba5b31f4b8ce98b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khinh khước sứ giả",
+     "giai_thich": "Không giết ai, nhưng gạt đi người Chúa sai và lời Người nhắc trong lòng cũng là chối từ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/004.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Sứ giả đó cũng có thể là tiếng nói hầm kín trong lòng chúng ta",
+       "sha256": "14c0284b8ee6abcc79a2f2f4e70795ab79d0dd49ab4e40988b2facc6a04ecde9",
+       "bam_dong": "40f493248932734ed1d9eef911bbb094b8b80785"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/030.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "Thiên Chúa là một kẻ quấy rầy.",
+       "sha256": "15b65f270095ebe39451ab937d39f56e3b19edce6f6fe0a595c451a9eb056936",
+       "bam_dong": "1dd93df905d7d4a5961470c9d484b568e5b70087"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rưu-vên và Giu-đa chỉ muốn khỏi vấy máu: né phần nặng nhất chưa phải là yêu em.",
+   "su_diep": "Trước khi chỉ vào ai, hãy để Lời Chúa chỉ cho ta thấy mình.",
+   "ap_dung": [
+    "Nói một lời mừng thật lòng cho người vừa thành công.",
+    "Xét lại một lần đã gạt đi lời góp ý đúng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Vườn nho không phải của ta",
+   "chu_de": "Ta là người được giao coi sóc; Chúa đợi hoa trái và hỏi về trách nhiệm.",
+   "loi_chua_nen": {
+    "ref": "Mt 21,43",
+    "doan": "gospel",
+    "trich": "trao cho dân tộc khác biết làm cho trổ sinh hoa trái"
+   },
+   "luan_de": "Chủ vườn lo đủ mọi thứ rồi đi xa: tin cậy lớn đi kèm câu hỏi về mùa hái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được trao cả việc lẫn phương tiện",
+     "giai_thich": "Rào giậu, hầm ép, tháp canh đã sẵn; không ai làm tay không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21,33",
+       "doan": "gospel",
+       "trich": "Ông rào dậu chung quanh, đào hầm ép rượu và xây tháp canh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/029.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Thiên Chúa không những giao phó cho chúng ta công tác để làm mà còn ban phương tiện để làm nữa.",
+       "sha256": "1339fdbca78edfe5f59f6f761606186beecc7e9c5f19185a2a68fa490be4e4d5",
+       "bam_dong": "e3c6e0acff0a11466d4115c7a948cd3f5726063b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quản lý chứ không làm chủ",
+     "giai_thich": "Phần đời, gia đình, việc phục vụ đều là gia sản của Người, sẽ phải trình lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21,34",
+       "doan": "gospel",
+       "trich": "ông sai đầy tớ đến nhà tá điền để thu phần hoa lợi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/030.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Con người là “quản lý\" công trình của Thiên Chúa.",
+       "sha256": "15b65f270095ebe39451ab937d39f56e3b19edce6f6fe0a595c451a9eb056936",
+       "bam_dong": "cdcdeab86e1e39186cbe45777989a7743ddf6db7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/029.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Chúng ta phải trả lời Thiên Chúa về cách chúng ta thi hành công tác Ngài trao cho.",
+       "sha256": "1339fdbca78edfe5f59f6f761606186beecc7e9c5f19185a2a68fa490be4e4d5",
+       "bam_dong": "2573efc9ccfacf3f63524e9424063531ee785316"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhẫn nại không phải bỏ qua",
+     "giai_thich": "Chúa cho hết cơ hội này đến cơ hội khác để ta đổi thay, và Mùa Chay là một cơ hội ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/029.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa nín chịu mọi tội lỗi của con người và cho con người cơ hội để ăn năn.",
+       "sha256": "1339fdbca78edfe5f59f6f761606186beecc7e9c5f19185a2a68fa490be4e4d5",
+       "bam_dong": "fcb84f0d2bfb8d0439ff093603720cfee8b314a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/004.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "chính là một cơ hội để chúng ta tiếp nhận lời mời gọi ăn năn sám hối",
+       "sha256": "14c0284b8ee6abcc79a2f2f4e70795ab79d0dd49ab4e40988b2facc6a04ecde9",
+       "bam_dong": "c1055d24272447155657826b279563df4b6b2e37"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc của Chúa không dừng",
+     "giai_thich": "Người quản lý bất xứng bị thay, còn vườn nho vẫn sinh trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa không bao giờ chịu thất bại do sự quản lý đồi tệ của con người.",
+       "sha256": "80db4699631214d9ecca8e4cf21e30d15914179d9a7c6454836b2fda7f0c3bfe",
+       "bam_dong": "80685933865680c236604be7e8f61eee5957e1fd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/030.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "Chương trình của Thiên Chúa không thể thất bại. Nhưng chúng ta có thể bị loại ra rìa.",
+       "sha256": "15b65f270095ebe39451ab937d39f56e3b19edce6f6fe0a595c451a9eb056936",
+       "bam_dong": "31d6554a0507b07b16546d36cad4dc2b005b36a8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giuse bị bán sang xứ lạ vẫn trở thành người coi sóc và nuôi sống người khác.",
+   "su_diep": "Hỏi hôm nay: Chúa đang đợi trái nào nơi phần đất của tôi?",
+   "ap_dung": [
+    "Hoàn tất một trách nhiệm đang bỏ dở.",
+    "Dùng một khả năng của mình cho giáo xứ hoặc gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Viên đá bị loại",
+   "chu_de": "Điều người ta ném đi, Chúa đặt làm góc tường: dữ không có lời cuối.",
+   "loi_chua_nen": {
+    "ref": "Mt 21,42",
+    "doan": "gospel",
+    "trich": "Chính viên đá bọn thợ loại ra, đã trở nên viên đá góc"
+   },
+   "luan_de": "Giuse bị bán lại thành người cứu anh em; Đức Kitô bị giết thành ơn cứu độ. Người bị phản bội được mời tin như thế.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa viết thẳng trên đường cong",
+     "giai_thich": "Kẻ hại người tưởng mình đã xong việc, mà không biết Chúa đang dẫn tới chỗ khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/030.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Thiên Chúa viết thẳng trên các hàng cong.",
+       "sha256": "15b65f270095ebe39451ab937d39f56e3b19edce6f6fe0a595c451a9eb056936",
+       "bam_dong": "ac82b9c5a84d9ba84cb2a9e33302aa3b8f31f2c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/023.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The evil you planned to do me has by God's design been turned to good",
+       "sha256": "de3ae53c20f413b6abd99e2a280723cfa5054237dc62305d06c16b06d660ffca",
+       "bam_dong": "24ffdf741bd4970f88e5d0567e3c661315dd3865"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lấy ơn trả oán",
+     "giai_thich": "Giuse và Chúa Giêsu không đáp bằng báo thù mà bằng cứu sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu đã lấy cái chết để cứu chuộc cả những người hành hạ Ngài.",
+       "sha256": "9fa3ca77f4395144eacec9efb2ace1089087af5494af09ca8658d35815808f46",
+       "bam_dong": "1f850adc87b1c08071fc4b0e09621f804e56baa2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng ngã lòng về mình hay người",
+     "giai_thich": "Phêrô, Phaolô, Augustinô đều là đá đã từng vứt đi được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/002.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ngay cả tôi cũng có thể là như thế, nên tôi hãy trông cậy.",
+       "sha256": "62d2fef64d163499e51d9a25c33263717d8fff935b67cdadf49c99612b4fddde",
+       "bam_dong": "e7042110f6952832c910e607e779aa9cf8ff84df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/001.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Hãy luôn tin tưởng vào tình thương của Thiên Chúa.",
+       "sha256": "9fa3ca77f4395144eacec9efb2ace1089087af5494af09ca8658d35815808f46",
+       "bam_dong": "f03354da54fa3b00882ba992e5cc96f0ac3df396"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xây trên viên đá ấy",
+     "giai_thich": "Đón nhận Người là đặt đời mình lên nền, gạt Người đi là tự làm hại mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3025/029.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Khước từ đường lối của Ngài là tự đập đầu vào luật pháp của Thiên chúa",
+       "sha256": "1339fdbca78edfe5f59f6f761606186beecc7e9c5f19185a2a68fa490be4e4d5",
+       "bam_dong": "abed6684bc6009ac011fb214b15dbb41527e641c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hai bài đọc ngày thứ Sáu tuần II dọn lòng cho Tuần Thánh đang tới.",
+   "su_diep": "Chỗ ta bị gạt đi có thể là chỗ Chúa bắt đầu xây.",
+   "ap_dung": [
+    "Trao cho Chúa một chuyện bị đối xử bất công.",
+    "Cho một người đã làm mình thất vọng thêm một cơ hội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3025/loi-chua.json",
+  "sha256": "e47f4f88acd6cdd2e4d4187852909f1eb199fd0ba0c79eb7ec5f1434126bb264",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 13,
+  "van_tay": "271889f7cb74327bef466b0963d54496ebfa22c75abf38d4ccbf4cd92dc88ebf"
+ },
+ "van_tay_nguon": "7aaf703e6464d424daad4fd0d8ae9848a7d3178fe30fbd1d243d010d668a6de0",
+ "ghi_luc": "2026-12-11T02:38:43.994Z"
+}
