@@ -1,0 +1,669 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3044",
+ "celebrationCode": "3044",
+ "ten_le": "Thứ Năm tuần IV Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3044/028.md",
+   "ly_do": "Gần trùng 024"
+  },
+  {
+   "duong_dan": "3044/030.md",
+   "ly_do": "Bản trùng của 026"
+  },
+  {
+   "duong_dan": "3044/035.md",
+   "ly_do": "Bản trùng của 027"
+  },
+  {
+   "duong_dan": "3044/046.md",
+   "ly_do": "Bản trùng của 050"
+  },
+  {
+   "duong_dan": "3044/053.md",
+   "ly_do": "Phần lớn trùng 050"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 29 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đứng ra xin cho nhau",
+   "chu_de": "Mô-sê không bỏ mặc dân tội lỗi; người tin được mời chuyển cầu cho anh em.",
+   "loi_chua_nen": {
+    "ref": "Xh 32,11",
+    "doan": "firstReading",
+    "trich": "Mô-sê van xin Chúa là Thiên Chúa của ông"
+   },
+   "luan_de": "Khi dân quay lưng thờ bò vàng, một người đứng giữa họ và Chúa mà kêu xin, và Chúa đã thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quên đường rất nhanh",
+     "giai_thich": "Điều tốt Chúa ban có thể dần dần chiếm chỗ của chính Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 32,8",
+       "doan": "firstReading",
+       "trich": "Chúng đã sớm bỏ đường lối Ta đã chỉ dạy cho chúng, chúng đã đúc tượng bò con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the people have fallen into the worship of false gods",
+       "sha256": "0905b8b863cd365aa8928fa1a6bc041c0e12ba8494dc75a0693f50ec7381b026",
+       "bam_dong": "c3a50c254d4adb6bce18a94227e78a93daa0e65f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/051.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Các ân huệ này không được dành chỗ của Chúa.",
+       "sha256": "6da971e35a48c730ba59fda24dd06b5c6a7881933d72be74545e334cab78316b",
+       "bam_dong": "cd5d2b5cdefbc3b3be5fd196282bd767e7545ed3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không tách mình khỏi kẻ có tội",
+     "giai_thich": "Mô-sê coi tội của dân là chuyện của mình, nên ông cầu cho họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/051.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Ông không tách mình khỏi anh em tội lỗi của mình. Ông cầu xin cho họ.",
+       "sha256": "6da971e35a48c730ba59fda24dd06b5c6a7881933d72be74545e334cab78316b",
+       "bam_dong": "57f3f6c13e6604ea524399a66f2e79a23c3232a1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/025.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Moses acts as mediator",
+       "sha256": "dc16fd90159c20e82f0696532859ae925a1499f280640f1a42d1cfb738e8b51a",
+       "bam_dong": "db84968ce2a04d09321027db40c961e5f3120597"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dựa vào lời hứa của Chúa",
+     "giai_thich": "Ông không kể công của dân, chỉ nhắc lòng trung tín và thanh danh của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 32,14",
+       "doan": "firstReading",
+       "trich": "Chúa đã nguôi cơn giận, không thực hiện điều dữ mà Người đe dọa phạt dân Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/027.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "asking him to remember the promises he made to their forefathers",
+       "sha256": "01175f2f9add79d1c5ad63736019aa5343c5f4eaf69bc97a6c753a28feceacd4",
+       "bam_dong": "f1ed4d17ece365b53329691ba9e90a4c218aba1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/055.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "appealing to the Lord's reputation before the pagan nations",
+       "sha256": "20fca037e9c62bc8c868ab5ff01c058c7c09756434f3b8c1ef5c46727e166989",
+       "bam_dong": "be80cf26b02464b5e851750c76d3c322eedd74dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Moses's prayer for his people saves them",
+       "sha256": "4072be3e109c03127fc26e1a93a91418a9f5e3e48f593c0a99c07d213eae9fd1",
+       "bam_dong": "bcbff248d1b01b3c79f3a9280632f86036feb08b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "He calls on God to remember his promises",
+       "sha256": "c3211e5589624a84ca85e1f0a237f953fa412d72226b608b2c94b67c1df5b90d",
+       "bam_dong": "b8d509b40f1f220848c4f3d380b1ba5a3e949358"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu cho người đang làm ta khổ",
+     "giai_thich": "Lời chuyển cầu khó nhất dành cho người làm ta đau và người ta cho là đáng trách.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/051.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Tôi có cầu xin cho những người quanh tôi mà tôi thấy họ gây tội ác không ?",
+       "sha256": "6da971e35a48c730ba59fda24dd06b5c6a7881933d72be74545e334cab78316b",
+       "bam_dong": "90c86466adfeaeecf4691abe02099cfb3714e959"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he will remain faithful to us in our everyday journey",
+       "sha256": "16551a0c617d070edda893cddb85c3167904b8ef81c31b9493b07e54fdf0e40f",
+       "bam_dong": "bc50e54243decdb9827ce5b7b295a5afb2635384"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng Trung gian nơi bàn thờ",
+     "giai_thich": "Hơn Mô-sê, Đức Kitô dâng chính mình; lời đã nghe dẫn vào hy lễ.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/056.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "not only through the mediation of Moses and the witness of John the Baptist",
+       "sha256": "bc3d97636725b447e7afe9119fc1e4b2f7aff1747cf58e42e1e1fad2462de68a",
+       "bam_dong": "a04132913a9ff8f8d6941d9e79a1ef669319754c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng nhắc đến Mô-sê, người mà dân tin cậy: Đấng ông viết về nay đang đứng trước họ.",
+   "su_diep": "Đừng chỉ trách người lầm lỗi; hãy cầu cho họ.",
+   "ap_dung": [
+    "Mỗi ngày trong tuần này cầu cho một người đã làm mình buồn.",
+    "Xét xem điều gì đang chiếm chỗ của Chúa trong đời mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ai làm chứng cho Người?",
+   "chu_de": "Gio-an, các việc làm, Chúa Cha và Sách Thánh cùng dẫn đến Đức Giêsu.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,36",
+    "doan": "gospel",
+    "trich": "công việc Chúa Cha đã giao cho Ta hoàn thành, là chính công việc Ta đang làm"
+   },
+   "luan_de": "Đức Giêsu không đòi người ta tin suông: Người đưa ra những chứng nhân và mời họ cân nhắc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngọn đèn mượn lửa",
+     "giai_thich": "Gio-an soi đường rồi lùi lại; người làm chứng không giữ ánh sáng cho mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,35",
+       "doan": "gospel",
+       "trich": "Gio-an là cây đèn cháy sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ngọn đèn chiếu sáng bằng loại ánh sáng vay mượn",
+       "sha256": "f65941504562e4580dcd3c5e9d48c9ae434fd8e6bc611495c6c8078bb6ecc5fb",
+       "bam_dong": "ed24fd16d7bd9d70d30f2015196689474ed8deea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "đã làm chứng cho Chúa bằng sự nhỏ đi",
+       "sha256": "0615f09d1677f7fe6413d7b7f9f7b1542527e78452e53ed05f683f1e3a5d46a6",
+       "bam_dong": "a14a031a36dc0a6b239a9314fcec98cff3941629"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/054.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "one person cannot give witness to himself.",
+       "sha256": "61c667253721cf60c2ac1f1e2f301a26d3f1cb4f0d93fedfc762aca700060197",
+       "bam_dong": "a94624462cd6b0bbf046ba264a68723094e017d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Việc làm lên tiếng",
+     "giai_thich": "Người bại liệt đứng dậy là lời chứng thấy được rằng Chúa Cha đã sai Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/006.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "cứ xem quả thì biết cây",
+       "sha256": "c5a908671a3dc7fd6bcb3fa7f5ba4446317ae4494c403142c36581cfb83521c4",
+       "bam_dong": "5582552f2362c5be9923f91db966b15f123d0f21"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/024.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "bore witness to the fact that the Father had sent Jesus",
+       "sha256": "b86bd94aeefc29721b00aeb620bf524f6fd037f907312b4b0aca7af3d6e5ad75",
+       "bam_dong": "062bd6b71637979ebd2080e1a7701a12848d8578"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/026.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "A confirmatory testimony comes from the miracles Jesus worked in public.",
+       "sha256": "430055816d9d8ed4e78c4685132389133a112bd048c39c2ba049506782363bbd",
+       "bam_dong": "a6f879f33c59dd13f5c71c4194c4c74031acfe16"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cả Sách Thánh hướng về Người",
+     "giai_thich": "Sự sống không nằm ở con chữ, nhưng ở Đấng mà con chữ chỉ đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,39",
+       "doan": "gospel",
+       "trich": "chính Sách Thánh lại làm chứng về Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/002.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "mọi điều trong đó đều qui hướng về Chúa Giêsu",
+       "sha256": "f65941504562e4580dcd3c5e9d48c9ae434fd8e6bc611495c6c8078bb6ecc5fb",
+       "bam_dong": "03be6a1031e39f1bae5d4f5a93717470af48c49c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/047.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "nhưng là nhờ lòng tin vào Đức Giêsu",
+       "sha256": "55d97d4f27d0fc6d37623c18c64c8547adfd07b2d2654a204827f8e3c4b3aa33",
+       "bam_dong": "b06b3a8e45fa2f76a0827ae2dc1c938f2811a2cc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The rejection of Jesus is in effect a rejection of Moses.",
+       "sha256": "7149f7ba2a089f23cfc37904b2c80e23c65e6bceb5abf643d392be46d3e7e63d",
+       "bam_dong": "571c80a475d0cae8af422849f4ae1e0efcd1643d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời ở lại trong lòng",
+     "giai_thich": "Chúa Cha còn làm chứng từ bên trong, nơi ai dành chỗ cho Lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/047.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "hoạt động trong lòng con người như một sức mạnh",
+       "sha256": "55d97d4f27d0fc6d37623c18c64c8547adfd07b2d2654a204827f8e3c4b3aa33",
+       "bam_dong": "d32dd282cfeaffbde40833bbaced978d7956b23d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/051.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "làm cho Lời Chúa cư ngụ dồi dào hơn",
+       "sha256": "6da971e35a48c730ba59fda24dd06b5c6a7881933d72be74545e334cab78316b",
+       "bam_dong": "ee3f33e2864ffe03ebe2820f2a48bc34378b9d47"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đến lượt mình làm chứng",
+     "giai_thich": "Tin Đức Giêsu thì đời sống phải nói thay cho lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/004.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "phải thể hiện niềm tin đó ra trong cuộc sống",
+       "sha256": "95728a5604483951de410eab6e5dfa67bba3f4ac958fd73d3a4c0497665f36b0",
+       "bam_dong": "29c3c170ae296e6f57cd553b281b42e63358c368"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/008.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "nếu chúng ta không sống theo Đức Ki-tô",
+       "sha256": "d7658b8832b56f5108a20022d4b223fb2db3ba55cb709bd3df1c177b5c35fbc2",
+       "bam_dong": "ff38956ba62138a8cd44b2c4a4e97a846373ff0f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "giving witness is a necessary part of faith",
+       "sha256": "23714f2e558b9395b7c3af3661eae834861909dd6b6f38b7fb71cef2da567fc9",
+       "bam_dong": "bb529a3cd20677a9fd3f9fed05ec17d7f5818560"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mô-sê chuyển cầu trong bài đọc I cũng là người đã viết về Đấng mà bài Tin Mừng đang làm chứng.",
+   "su_diep": "Chứng cứ đã đủ; còn thiếu là một tấm lòng chịu đến với Người.",
+   "ap_dung": [
+    "Đọc chậm một đoạn Tin Mừng mỗi ngày.",
+    "Làm một việc cụ thể để người khác nhận ra mình là người tin."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đọc nhiều mà không nghe",
+   "chu_de": "Thành kiến, háo danh và thiếu yêu mến có thể bịt tai người đạo đức.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,44",
+    "doan": "gospel",
+    "trich": "Các ngươi là những người nhận vinh quang lẫn nhau mà không tìm vinh quang do một Thiên Chúa"
+   },
+   "luan_de": "Những người nghiên cứu Sách Thánh kỹ nhất lại không nhận ra Đấng Sách Thánh nói đến; nguy cơ ấy vẫn còn với ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bắt Lời đi theo hướng mình",
+     "giai_thich": "Đọc để tìm chứng cớ cho ý riêng thì chỉ gặp lại chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/050.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nhiều người mong Thánh Kinh chỉ hướng họ muốn đi, hơn là hướng Thánh Kinh muốn họ đi.",
+       "sha256": "a3867f4a82d9d6fda0ab1563b01226473752c6c786de6dd82035250684f67ae2",
+       "bam_dong": "8ffd562403b9e9a00c3b7d4309f568286fda2fab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/002.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "họ chỉ sử dụng Kinh thánh để bảo vệ thứ thần học do họ tạo ra",
+       "sha256": "f65941504562e4580dcd3c5e9d48c9ae434fd8e6bc611495c6c8078bb6ecc5fb",
+       "bam_dong": "0ffde7437e77ea5fd14e87b48e3cc0fe5d48375c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Háo danh làm lãng tai",
+     "giai_thich": "Còn đo mình bằng lời khen và bằng người khác thì dễ tự mãn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/002.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Bao lâu một người còn tự đo mình bằng cách so sánh mình với người khác",
+       "sha256": "f65941504562e4580dcd3c5e9d48c9ae434fd8e6bc611495c6c8078bb6ecc5fb",
+       "bam_dong": "b1a02149c9cc987c44a3c99ad18239746335a957"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "những kẻ cầu vinh nơi nhau không thể tin vào Người",
+       "sha256": "9f0159928d3de9d0404bcab177ca8ce6486e7090bec1c9035a797d38945594b4",
+       "bam_dong": "5a2c24b47e5c739183953e1604314ae804b7be38"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thành kiến phe phái",
+     "giai_thich": "Đã định kiến thì sự thật đứng trước mặt cũng không được đón.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/003.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Định kiến phe phái, ấn tượng đã giết chết con người, giết chết sự thật",
+       "sha256": "52da28f86924d7c76a44f8702ced17c73b1727ed98e36acc85a083da50c2063e",
+       "bam_dong": "008beca0d97cbf5e44c04f20d678ab59897e9a2c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/049.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "một lòng trí đã cởi bỏ mọi thành kiến",
+       "sha256": "9f0159928d3de9d0404bcab177ca8ce6486e7090bec1c9035a797d38945594b4",
+       "bam_dong": "1fbff9a77ba02ab989c5abd9d221f22df8ecb446"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu mới nhận ra",
+     "giai_thich": "Gốc của việc không tin mà Đức Giêsu chỉ ra là lòng không yêu mến Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,40",
+       "doan": "gospel",
+       "trich": "vậy mà các ngươi vẫn không chịu đến với Ta để được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/051.md",
+       "dong": [
+        101,
+        101
+       ],
+       "trich": "Kẻ nào không yêu mến cũng không biết được Thiên Chúa.",
+       "sha256": "6da971e35a48c730ba59fda24dd06b5c6a7881933d72be74545e334cab78316b",
+       "bam_dong": "b1f8aa035d7268551ba878d5760e4a819d401324"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Để Lời tra vấn mình",
+     "giai_thich": "Cách chữa là khiêm tốn nghe, dám bỏ và kiên trì làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,46",
+       "doan": "gospel",
+       "trich": "nếu các ngươi tin Mô-sê, thì có lẽ các ngươi cũng đã tin Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/050.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "phải khiêm tốn để cho lời Chúa tra vấn mình",
+       "sha256": "a3867f4a82d9d6fda0ab1563b01226473752c6c786de6dd82035250684f67ae2",
+       "bam_dong": "1e0bf7d3317106cfd5eae77f5e2e208275a69612"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3044/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Moses will become their accuser",
+       "sha256": "9bd8d6176ff13c2ae699d94a8e862ffa15fad0c259a54179b1f1ace6798fbb0c",
+       "bam_dong": "7d7a49018327d9e3676b1a11bbe20dd19503686c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân thờ bò vàng và người nghe Đức Giêsu giống nhau ở chỗ chọn một hình ảnh vừa ý mình thay cho Thiên Chúa thật.",
+   "su_diep": "Hãy để Lời Chúa xét mình trước khi mình dùng Lời để xét người.",
+   "ap_dung": [
+    "Trước khi đọc Lời Chúa, xin ơn bỏ một thành kiến.",
+    "Làm một việc tốt kín đáo, không cần ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3044/loi-chua.json",
+  "sha256": "99fc1cd372cc4e850f8fb99827318198476fbddd7648eb1acb096c01d814df7a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 26,
+  "van_tay": "647a7b660f297cdd2218564972f3271f4d870345f323942029ad72f78c05fef6"
+ },
+ "van_tay_nguon": "fc1bd20a12765f1426266c412b39d4e52788f0a8e688877456b2dda543185648",
+ "ghi_luc": "2026-12-11T02:57:11.832Z"
+}
