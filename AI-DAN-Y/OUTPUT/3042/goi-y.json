@@ -1,0 +1,490 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3042",
+ "celebrationCode": "3042",
+ "ten_le": "Thứ Ba tuần IV Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3042/020.md",
+   "ly_do": "Cùng nội dung với 054 và 010"
+  },
+  {
+   "duong_dan": "3042/030.md",
+   "ly_do": "Chỉ tóm tắt Tin Mừng"
+  },
+  {
+   "duong_dan": "3042/052.md",
+   "ly_do": "Bản trùng của 054"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 22 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Anh muốn được lành không?",
+   "chu_de": "Chúa đến với người đã hết hy vọng, hỏi điều anh thật sự muốn và nâng anh đứng dậy.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,6",
+    "doan": "gospel",
+    "trich": "Anh muốn được lành bệnh không?"
+   },
+   "luan_de": "Ba mươi tám năm chờ nước động vô ích; một lời của Đức Giêsu đủ làm anh đi. Mùa Chay đặt câu hỏi ấy cho từng người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa hỏi, không ép",
+     "giai_thich": "Người mở lời trước và chờ câu trả lời; lòng thương xót tôn trọng tự do.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/053.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thiên Chúa không bao giờ bắt ép.",
+       "sha256": "c87281acc92e4d77ce49c0131fbab98d198e7af0db28101eb574cefb8247e691",
+       "bam_dong": "aea852d80bd39c13b1103f335e0b5a5c87f7fc7e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/002.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Để được thay đổi hay cứu chữa chúng ta phải thật tâm mong muốn.",
+       "sha256": "4cefa3af0744da4a8c9b10ac373015cd6012f4aeedc3193cc58f808f215c4036",
+       "bam_dong": "39ae3745dc0d836f0e3440581bc63c8348367bc9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đứng dậy cùng với ơn",
+     "giai_thich": "Lệnh “vác chõng” đòi người bệnh làm điều tưởng không làm được; ơn Chúa không thay thế cố gắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,8",
+       "doan": "gospel",
+       "trich": "Anh hãy đứng dậy vác chõng mà về"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Quyền phép của Thiên Chúa chẳng bao giờ loại bỏ nỗ lực của con người.",
+       "sha256": "4cefa3af0744da4a8c9b10ac373015cd6012f4aeedc3193cc58f808f215c4036",
+       "bam_dong": "66b7c1ba2bf37a0b79bd21671d4e78e5373a5bea"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gặp Chúa hơn là chờ chuyện lạ",
+     "giai_thich": "Anh trông vào mặt nước, nhưng ơn đến từ Đấng đứng bên cạnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chỉ khi người tàn tật này gặp gỡ Chúa Giêsu, xưng thú nỗi bất lực của mình, và tin tưởng ở lời Ngài",
+       "sha256": "d4edf1967453e13d7513ba58e2839f7a2cdb09969f4298ee8338bf12d245f564",
+       "bam_dong": "01ae3105347632f4bc5f694286ce15845e3b40f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chính sự gặp gỡ thân tình với Chúa Giêsu",
+       "sha256": "d4edf1967453e13d7513ba58e2839f7a2cdb09969f4298ee8338bf12d245f564",
+       "bam_dong": "c0fcce8444bf5c0bc8f21c80eea89a7586cc7c60"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng nằm lại",
+     "giai_thich": "Gặp lại trong Đền Thờ, Chúa dặn một điều: ơn chữa lành mở ra đời sống mới, đừng quay về chỗ tê liệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,14",
+       "doan": "gospel",
+       "trich": "đừng phạm tội nữa, kẻo phải khốn khổ hơn trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/055.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Hãy dứt khoát từ bỏ tình trạng tội lỗi của mình",
+       "sha256": "854efa3bed1a8f28e65eb957d8e68c989d3b34f643a729ab3ff1eb2fff10a439",
+       "bam_dong": "b8e0ea598aaec3cc9ca688b23262fb158b754807"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Through his power over the body Jesus asserts that he is master of spiritual health too.",
+       "sha256": "d2f8d72629a8fe5d80b87e23f8a3ae6014e996421751b3ee7cbf33b1fa4008a8",
+       "bam_dong": "7f7ab1be97760772bf6eca12c50c816045434a28"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đứng dậy đến bàn tiệc",
+     "giai_thich": "Lời vừa nghe dẫn cộng đoàn vào Thánh Thể, nơi Đức Ki-tô tiếp sức cho bước đi mới.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Êdêkien thấy dòng nước đến đâu đem sự sống đến đó; Tin Mừng cho thấy dòng sống ấy chạm một người đã tê liệt.",
+   "su_diep": "Đừng quen với chỗ nằm của mình: Chúa đang hỏi bạn có muốn khỏi không.",
+   "ap_dung": [
+    "Gọi tên một tật xấu đã lâu và xin ơn chữa.",
+    "Đi xưng tội trong Mùa Chay này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Dòng nước từ Đền Thờ",
+   "chu_de": "Nguồn sống Êdêkien thấy nay tuôn ra từ Đức Ki-tô và đến với ta qua phép Rửa.",
+   "loi_chua_nen": {
+    "ref": "Ed 47,9",
+    "doan": "firstReading",
+    "trich": "Tất cả những sinh vật sống động, nhờ suối nước chảy qua, đều được sống"
+   },
+   "luan_de": "Từ mắt cá tới chỗ phải bơi, dòng nước cứ lớn dần: ơn Chúa không nhỏ giọt. Đức Giêsu là Đền Thờ mới, nơi dòng ấy phát xuất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa cho dân đã tan tác",
+     "giai_thich": "Thị kiến đến giữa lưu đày: không còn gì trong tay, dân được hứa một nguồn sống từ nhà Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 47,12",
+       "doan": "firstReading",
+       "trich": "vì dòng nước này phát xuất từ đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/042.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "all the more that they are dependent on God since they are shattered as a people.",
+       "sha256": "e1a2e29d54996ed1c799e8fabad6aa60c656bead7a1c5cb63f072bb14b2ea12c",
+       "bam_dong": "a5dfed034533aafa150d24f46b773d0e2230537f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/056.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "flowing water, in the biblical regions, is the source of all fruitfulness",
+       "sha256": "66e512d1b5a97ae3636731449f8495b750aca0e233b5a3f172903771d9970bb0",
+       "bam_dong": "2d344ee9a1485f0bafa15eb3e6331c78fe680dd1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tới cả nơi chết khô",
+     "giai_thich": "Nước làm sạch cả biển mặn, sa mạc có cây trái: không vùng nào trong đời bị coi là hết thuốc chữa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/059.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "bringing life even to the most barren areas",
+       "sha256": "1cc35e819ca7f5f6aac0ebca868508017bc7d0f424c699dd9087fddaeeecfe7c",
+       "bam_dong": "d70d5df6c1f2aef0622b9ac65ff54ded2f8744a4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức Ki-tô là Đền Thờ mới",
+     "giai_thich": "Điều ngôn sứ thấy được trọn nơi Người; Thánh Thần và các bí tích là dòng chảy ấy trong Hội Thánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/067.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The water in question is the Holy Spirit and the sacraments he has given to the Church.",
+       "sha256": "271ef17ad4dd759b916be2e4634395d3e6d58e8c62c540cad63aa3b46413fc42",
+       "bam_dong": "abe42e94f34f0cd01d9189968506603ba870be34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus will say that living water will flow from the temple of his body.",
+       "sha256": "155e8e8b848440a8a9cf90f63de9016b034370fd9b6160597199781f20dd042f",
+       "bam_dong": "03df1f718973fc38aba2a5aa6f40cb2de764baf2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hướng về đêm Vượt Qua",
+     "giai_thich": "Dự tòng chờ được dìm vào nước; người đã chịu phép Rửa chuẩn bị tuyên lại lời hứa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/060.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christians under instruction eagerly anticipated their own immersion in the saving waters of the paschal vigil.",
+       "sha256": "e435e3ad2192940be2d0a05146a72bc5cd8f187a4f11539e867378180f7463b9",
+       "bam_dong": "d6a2f40549c3d891070f86b63c6c66a31d2c6a87"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giêsu chính là nguồn nước cứu rỗi ấy.",
+       "sha256": "8e12b681d674b410966f99037e88b03f93aee22c6131514ced16efa08431fcd6",
+       "bam_dong": "aabf025ab1cdfea152060bc16257410f8cc28259"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hồ Bết-đa-tha chỉ chữa được người xuống trước; nguồn nước là Đức Ki-tô thì đến với cả người xuống không nổi. Đáp ca ca dòng sông làm thành Chúa vui.",
+   "su_diep": "Hãy đến nguồn: sự sống không cạn và không dành riêng cho người nhanh chân.",
+   "ap_dung": [
+    "Làm dấu thánh giá với nước thánh và nhớ mình đã được rửa.",
+    "Chuẩn bị tuyên lại lời hứa Rửa Tội dịp Phục Sinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Không ai đem tôi xuống",
+   "chu_de": "Lời than của người bất toại là lời gọi cộng đoàn đến với người đơn độc và đưa họ đến cùng Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,7",
+    "doan": "gospel",
+    "trich": "tôi không được ai đem xuống hồ"
+   },
+   "luan_de": "Giữa đám đông chen nhau xuống nước, có một người chẳng ai nhìn tới. Đức Giêsu thấy anh; môn đệ cũng phải học thấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đến với người không ai giúp",
+     "giai_thich": "Người phá cảnh cô độc bằng một cuộc trò chuyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giêsu luôn luôn là bạn của những người cô đơn không bạn hữu",
+       "sha256": "4cefa3af0744da4a8c9b10ac373015cd6012f4aeedc3193cc58f808f215c4036",
+       "bam_dong": "b6174b9eb7383b9ab5938e6a8166a64395a9fed3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/053.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đã phá tan cảnh đơn độc ấy",
+       "sha256": "c87281acc92e4d77ce49c0131fbab98d198e7af0db28101eb574cefb8247e691",
+       "bam_dong": "aea852d80bd39c13b1103f335e0b5a5c87f7fc7e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đến tận nơi",
+     "giai_thich": "Muốn đưa người ta đến với Chúa thì phải đến chỗ họ đang nằm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/054.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa muốn tôi thay mặt Chúa để đến những nơi đó",
+       "sha256": "167735e0d9dcf5758c18ae6ae7a0878c456f484292b748c7dc09611d63679298",
+       "bam_dong": "aece36350b2bf4eb87f163719c1a98e4b1aac623"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/054.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Họ không được ai đem họ đến với Chúa là nguồn nước trị mọi bệnh tật hồn xác.",
+       "sha256": "167735e0d9dcf5758c18ae6ae7a0878c456f484292b748c7dc09611d63679298",
+       "bam_dong": "ec569c8ccc8eae50b03cfa14e193d223fba24792"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chăm lo cả người lẫn đức tin",
+     "giai_thich": "Việc xã hội và việc loan báo Tin Mừng đi chung một đường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "phát triển xã hội và loan truyền ơn cứu rỗi phãi là những việc đi song song với nhau",
+       "sha256": "5bc27639f6d90d4a6e355a7fc3cf250bb2482c895aa5f43e7b11c94b6f5b06ed",
+       "bam_dong": "65cc7e30239deb2d92d82d5e321882126c578d8e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng để luật che mất người",
+     "giai_thich": "Người ta chỉ thấy cái chõng ngày sa-bát mà không thấy một người đã đi được.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,10",
+       "doan": "gospel",
+       "trich": "Hôm nay là ngày Sa-bat, anh không được phép vác chõng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Sự gắn bó với những điều phụ thuộc làm cho chúng ta mù quáng về những điều cốt yếu.",
+       "sha256": "eaff255030d4f4d37ceaba4ff420dd442d9cee59696a88289c1a7d8dcc733e4f",
+       "bam_dong": "99a0300ec2ebdace820a44c4beac8b531d94c2ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3042/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tại sao không dùng ngày Chúa nhật để thực hiện tình bác ái",
+       "sha256": "eaff255030d4f4d37ceaba4ff420dd442d9cee59696a88289c1a7d8dcc733e4f",
+       "bam_dong": "c5b14f0d85400e778972533bf6de3df29512a95e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dòng nước của Êdêkien chảy ra khỏi đền thờ tới hoang địa: ơn Chúa đi ra, và người đón nhận ơn cũng đi ra.",
+   "su_diep": "Quanh bạn có người đang chờ một đôi tay đưa họ đến nguồn.",
+   "ap_dung": [
+    "Thăm một người già hay bệnh đang sống một mình.",
+    "Đề nghị chở hoặc dẫn một người đi lễ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3042/loi-chua.json",
+  "sha256": "9c1680c5558392500271e063577bbd00536d993db2bbd7045b57083c73bb0ec5",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 22,
+  "so_doc_lap": 21,
+  "van_tay": "200c158b2f11bce4f10e0f1a6e8cc9473493ea964203ea36fa7b9d30a870d7bb"
+ },
+ "van_tay_nguon": "2c4814addef0308dba00e0070af52c1b4738b1e6fa1b947203dffb64d42bb6d0",
+ "ghi_luc": "2026-12-11T02:53:04.810Z"
+}
