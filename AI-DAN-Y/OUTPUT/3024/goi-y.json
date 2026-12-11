@@ -1,0 +1,563 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3024",
+ "celebrationCode": "3024",
+ "ten_le": "Thứ Năm tuần II Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3024/028.md",
+   "ly_do": "Bản trùng của 030"
+  },
+  {
+   "duong_dan": "3024/018.md",
+   "ly_do": "Cùng ý với 019"
+  },
+  {
+   "duong_dan": "3024/025.md",
+   "dong": [
+    49,
+    55
+   ],
+   "ly_do": "Phần sau là bài giảng Chúa nhật XXVII Thường niên"
+  },
+  {
+   "duong_dan": "3024/026.md",
+   "dong": [
+    35,
+    64
+   ],
+   "ly_do": "Phần sau là bài đọc của ngày khác"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 15 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người nằm trước cổng",
+   "chu_de": "Mùa Chay mở mắt cho ta thấy người đang ở ngay ngưỡng cửa mình.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,20",
+    "doan": "gospel",
+    "trich": "Lại có một người hành khất tên là La-da-rô, nằm bên cổng nhà ông đó"
+   },
+   "luan_de": "Phú hộ không bị trách vì giàu mà vì sống bên cạnh một con người mà như không có ai. Hoán cải bắt đầu từ việc thấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một người có tên, một người không",
+     "giai_thich": "Giữa mọi dụ ngôn, người nghèo này được gọi bằng tên: Thiên Chúa phù trợ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/025.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Kẻ thứ hai thì lại có một cái tên gọi",
+       "sha256": "9ebd840f348c2a7d11c2afb2fc2b6f5d50baaa2b67b9c24fc5eff2d658e20c20",
+       "bam_dong": "b81f7b7a5e73afe5fe680bac030c5d963051817c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai nẻo của lòng tin cậy",
+     "giai_thich": "Bài đọc đặt trước mắt ta kẻ nương vào sức người và người nương vào Chúa; dụ ngôn cho thấy hai nẻo ấy đi tới đâu.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 17,7",
+       "doan": "firstReading",
+       "trich": "Phúc thay cho người tin tưởng vào Thiên Chúa, và Chúa sẽ là niềm cậy trông của họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/030.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Bài trích sách Giêrêmia nói đến hai hạng người",
+       "sha256": "1d4584bdfb1693c9659f7c0d581805ae7c30a4a8405b61b578f155b8074744b3",
+       "bam_dong": "88ae474435f4ab690d73696645a4834c99c8dac8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hoán cải ngay lúc này",
+     "giai_thich": "Dụ ngôn không để thỏa tò mò về đời sau, nhưng để ta đổi lối sống khi còn kịp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/027.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Phải hoán cải ngay",
+       "sha256": "46470e392af7374f5346dafcf09147e17fde6c64531f420241fc9cc4549807af",
+       "bam_dong": "0e8dc1e354d9782f6c295e875c29f44b5f7a6771"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời đến bàn thờ",
+     "giai_thich": "Bài giảng ngày thường ngắn gọn dẫn cộng đoàn đến bàn tiệc Thánh Thể, nơi không ai bị để ngoài cửa.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca khen người đặt tin cậy vào Chúa, như cây trồng bên suối.",
+   "su_diep": "Trước khi hỏi mình cho được gì, hãy xem mình đã thấy ai.",
+   "ap_dung": [
+    "Hỏi tên và chào một người mình vẫn đi ngang qua.",
+    "Dành một phần chi tiêu hôm nay cho người thiếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tội không làm gì",
+   "chu_de": "Dửng dưng đào một vực thẳm mà cái chết làm cho vĩnh viễn.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,26",
+    "doan": "gospel",
+    "trich": "giữa các ngươi và chúng tôi đây đã có sẵn một vực thẳm"
+   },
+   "luan_de": "Ông nhà giàu không đánh đuổi La-da-rô. Ông chỉ để mặc, và khoảng cách nơi ngưỡng cửa lớn dần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ác mà vẫn mất",
+     "giai_thich": "Điều thiếu là việc lành đã có thể làm. Xét mình Mùa Chay cần hỏi cả điều mình bỏ qua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/031.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tội của ông ta là không để ý đến Lazarô, là chấp nhận Lazarô như một phần của cảnh đời",
+       "sha256": "6aafdb80942692802cb15cc71db876e1cd061db712aa713b3667fd0dd0f276f0",
+       "bam_dong": "09f93bb167473fc7bdc38271c72fd4fbb7964631"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/005.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Dửng dưng trước khổ đau của người khác là một tội.",
+       "sha256": "b47608618127f543f9969a7816e9ee9ba748d6f55639c3f39217f45ed41c7ac9",
+       "bam_dong": "19db6f178c7495f3cd595b9ff5df86a8d311de08"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vực thẳm do tay người",
+     "giai_thich": "Chúa không dựng ngăn cách; ta đào nó bằng từng lần quay mặt đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/030.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chính con người tự đào vực thẳm ấy",
+       "sha256": "1d4584bdfb1693c9659f7c0d581805ae7c30a4a8405b61b578f155b8074744b3",
+       "bam_dong": "4fbec54db97e97c708dc398693927014300b8b01"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/025.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "sự nối dài của vực thẳm đã được đào sâu giữa cổng nhà nơi Ladarô đã nằm và bàn tiệc",
+       "sha256": "9ebd840f348c2a7d11c2afb2fc2b6f5d50baaa2b67b9c24fc5eff2d658e20c20",
+       "bam_dong": "f5ce1097c8097428b125ecbbf16a0ae0b0a71009"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Em ngươi đâu?",
+     "giai_thich": "Người cùng khổ là anh em một Cha, nên số phận người anh em không bao giờ là chuyện riêng của họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/005.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "người cùng khổ như người anh em con cùng một cha",
+       "sha256": "b47608618127f543f9969a7816e9ee9ba748d6f55639c3f39217f45ed41c7ac9",
+       "bam_dong": "358f19311f027c028f013c9e75db46b1948bb743"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hơn cả của bố thí",
+     "giai_thich": "Chia sẻ Mùa Chay đụng đến công bằng và liên đới; mỗi người góp theo ơn và phương tiện của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/026.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đúng ra, đó là vấn đề công bằng",
+       "sha256": "3d7cad09196e3f3804a029bb5bff0295d247a96103d8321897891b4a4414579e",
+       "bam_dong": "a1fb425ff5b35280d69985d55204965100171688"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/025.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Điều nào cũng phải làm, mỗi thứ một chút!",
+       "sha256": "9ebd840f348c2a7d11c2afb2fc2b6f5d50baaa2b67b9c24fc5eff2d658e20c20",
+       "bam_dong": "6bb8d88124ab650124b3f89b771a4e57aa97261b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia nói Chúa trả công tùy cách sống và hành vi; điều không làm cũng là một cách sống.",
+   "su_diep": "Cửa nhà còn mở được hôm nay; đừng đợi đến lúc thành vực thẳm.",
+   "ap_dung": [
+    "Chủ động giúp một người gần mình đang túng.",
+    "Tham gia quỹ bác ái Mùa Chay của giáo xứ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cây trồng bên suối",
+   "chu_de": "Của cải và sức người khô đi; ai cắm rễ vào Chúa thì còn xanh.",
+   "loi_chua_nen": {
+    "ref": "Gr 17,8",
+    "doan": "firstReading",
+    "trich": "Họ sẽ như cây trồng nơi bờ suối"
+   },
+   "luan_de": "Điều làm phú hộ khép lòng là chỗ ông đặt niềm tin. Đổi chỗ cậy dựa thì tay cũng mở ra được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hoang địa của lòng tự đủ",
+     "giai_thich": "Nương vào người đời đến mức rời Chúa khiến đời sống cằn đi dù bàn tiệc đầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 17,5",
+       "doan": "firstReading",
+       "trich": "Khốn thay cho kẻ tin tưởng người đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/032.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ai dựa vào “người đời\" đến nỗi xa lìa Thiên Chúa",
+       "sha256": "15b42a819300424281d4c1f394e987edb292482e9438698c2fec368538458566",
+       "bam_dong": "33c3d9146c0df4ca06f5e8892e4deaf0a9f8eb38"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ông có tất cả rồi, còn cần chi đến Thiên Chúa ?",
+       "sha256": "83ba5603294620a302792ee3c9d7c662be65e4eefd1afc2ddef6f5a3de112d26",
+       "bam_dong": "2dd46785d270d95fdcf124a0b3e4fe99ad53db40"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai lần khép cửa",
+     "giai_thich": "Sung túc dễ đóng lòng trước Chúa rồi đóng luôn trước người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/026.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Sự giàu có dễ khiến ta “khép chặt tâm hồn” đối với Thiên Chúa.",
+       "sha256": "3d7cad09196e3f3804a029bb5bff0295d247a96103d8321897891b4a4414579e",
+       "bam_dong": "a2ad5be8f0b012104f660af9eaa2a085d17809b5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Rễ trong lòng tín thác",
+     "giai_thich": "Tin cậy Chúa không làm hết nắng hạn nhưng cho sức đứng vững và sinh trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/023.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "places one's trust and hope in the ultimate ground of existence",
+       "sha256": "f47f2c228077d1ea9add8f52ae8f21da3ab478ea610fe9def1471deccc7cddde",
+       "bam_dong": "072dcb642e3c7b71c4e10d439ca5388d5315b9c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/019.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "only this confidence can bring lasting peace to one's life",
+       "sha256": "0e0f38f5df89104fc9402d8db55101b13e77dde753651bd53d3e89e474e588a5",
+       "bam_dong": "20b4457e9f44fdc98887120bb0f19eaecae4ba22"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để Chúa dò lòng",
+     "giai_thich": "Không ai che được Người. Xin Người chỉ cho thấy điều mình đang bám víu.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 17,10",
+       "doan": "firstReading",
+       "trich": "Ta là Chúa, Ta thấu suốt tâm hồn và dò xét tâm can"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/032.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "xin hãy thẩm xét lòng con",
+       "sha256": "15b42a819300424281d4c1f394e987edb292482e9438698c2fec368538458566",
+       "bam_dong": "0432b4ab8d0033fa11fcbf87f80dd1bc507b5840"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "La-da-rô mang tên của người được Thiên Chúa phù trợ: kẻ không còn gì lại cắm rễ đúng chỗ.",
+   "su_diep": "Xem mình cậy vào đâu thì biết vì sao tay mình nắm chặt.",
+   "ap_dung": [
+    "Dành mười phút đọc Tv 1 và thưa với Chúa điều mình đang lo giữ.",
+    "Bớt một khoản hưởng thụ để trao đi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nghe trước khi quá muộn",
+   "chu_de": "Lời Chúa đang ở trong tầm tay đủ để đổi lòng; phép lạ không thay được việc lắng nghe.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,29",
+    "doan": "gospel",
+    "trich": "Chúng đã có Mô-sê và các tiên tri, chúng hãy nghe các Ngài"
+   },
+   "luan_de": "Xin cho người chết hiện về là hoãn lại việc phải làm ngay. Điều cần đã được ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu lạ không cưỡng được lòng",
+     "giai_thich": "Kẻ không muốn nghe vẫn tìm được lý do, dù thấy điều phi thường.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,31",
+       "doan": "gospel",
+       "trich": "thì cho dù kẻ chết sống lại đi nữa, chúng cũng chẳng chịu nghe đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/025.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Một phép lạ, cho dù là phép lạ người chết sống lại, cũng không thể thay lòng đổi dạ được những kẻ cứng lòng",
+       "sha256": "9ebd840f348c2a7d11c2afb2fc2b6f5d50baaa2b67b9c24fc5eff2d658e20c20",
+       "bam_dong": "e81f8553ffae72997c9ae41cb3e6f609319f3861"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/029.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "một đức tin không do phép lạ gây nên",
+       "sha256": "2691eaab5797b7148a8b17c2e405d99f7020bb242507dddf6118eddb6a881889",
+       "bam_dong": "a88c6a72abe1ac72b2b371b779659092c9683f7a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghe với lòng rảnh rang",
+     "giai_thich": "Muốn nghe phải thôi coi thế gian là tuyệt đối và mở ra trước người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/029.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "bằng cách sẵn sàng nghe theo lời Chúa",
+       "sha256": "2691eaab5797b7148a8b17c2e405d99f7020bb242507dddf6118eddb6a881889",
+       "bam_dong": "4ddc9d06e3765be1faae96f36c2aee3de13cbabd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúng ta có nhiều hơn thế",
+     "giai_thich": "Không chỉ Mô-sê và các ngôn sứ: ta có Tin Mừng và Đấng đã sống lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/007.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ai biết nghe và sống theo lời đức Giê-su",
+       "sha256": "83ba5603294620a302792ee3c9d7c662be65e4eefd1afc2ddef6f5a3de112d26",
+       "bam_dong": "db5341b46cee65d06851136d733d47d4f79a4af7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đến nơi người xin ăn",
+     "giai_thich": "Chờ một cuộc gặp lạ thường mà đuổi người đang gõ cửa thì lỡ chính Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/030.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hôm nay Ta đã đến với con 3 lần và cả 3 lần con đều đuổi Ta",
+       "sha256": "1d4584bdfb1693c9659f7c0d581805ae7c30a4a8405b61b578f155b8074744b3",
+       "bam_dong": "825cccc757d3f986d1a330135311d2fb9c0f35e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3024/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "làm cho những người bé mọn nhất trong chúng ta, là làm cho chính Ngài",
+       "sha256": "76e4c64213efaac9ad80d75043b3097bbea95d395b3ac37b561beaa904e8fb1f",
+       "bam_dong": "8e7b5389944abf7f5944b73607ef178a62cae8b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia công bố điều Chúa phán; người nghe được chọn tin vào đâu.",
+   "su_diep": "Đừng chờ biến cố lay động mới chịu nghe.",
+   "ap_dung": [
+    "Đọc lại Tin Mừng hôm nay và chọn một việc làm ngay.",
+    "Không hoãn một lời xin giúp đỡ hợp lý."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3024/loi-chua.json",
+  "sha256": "1e550b78d4365a051ee68705483b5d6fabee74bfb265048be164507951f97695",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 14,
+  "van_tay": "0bcfef6365a0a11414a8260605e6b3fd38ac6aa34775dacbf36e637790371664"
+ },
+ "van_tay_nguon": "1f03856690b3fab682a5c46884903e34bd04f39729f22c5cca14da867c9c50c6",
+ "ghi_luc": "2026-12-11T02:38:04.002Z"
+}
