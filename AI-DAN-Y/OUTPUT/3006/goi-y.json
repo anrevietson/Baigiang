@@ -1,0 +1,435 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3006",
+ "celebrationCode": "3006",
+ "ten_le": "Thứ Sáu sau lễ Tro",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3006/039.md",
+   "ly_do": "Bản trùng của 001"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 14 bài của thư mục (13 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Khi chàng rể còn ở với họ",
+   "chu_de": "Đức Giêsu là chàng rể: sự hiện diện của Người đem niềm vui, và chay tịnh Kitô giáo là lòng khao khát được ở với Người.",
+   "loi_chua_nen": {
+    "ref": "Mt 9,15",
+    "doan": "gospel",
+    "trich": "Làm sao các khách dự tiệc cưới có thể buồn rầu khi tân lang đang còn ở với họ?"
+   },
+   "luan_de": "Câu hỏi về ăn chay mở ra câu hỏi lớn hơn: Đức Giêsu là ai. Mọi việc đạo Mùa Chay phải quy về Người và tương quan với Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một lời tự mạc khải trong câu trả lời",
+     "giai_thich": "Đức Giêsu không bác bỏ việc ăn chay truyền thống, nhưng nhận mình là chàng rể mở thời Mêsia, đồng thời báo trước cái chết của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9,15",
+       "doan": "gospel",
+       "trich": "Rồi sẽ có ngày tân lang ra đi, bấy giờ họ mới giữ chay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/015.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he implies that he is the Messiah and that he has begun a new age",
+       "sha256": "b77e7cde792d201733464be841bd1a6a2460fce906b32e32de937420d12eb834",
+       "bam_dong": "c555ae616e718a0c8748f25a1624bc4e65027470"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "mục đích chính của việc ăn chay trong thời Cựu ước là để chờ đón Đấng Mê-si-a",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "eeba98f653382b80300c5e61697d5a8136960b6a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui không mất đi trong Mùa Chay",
+     "giai_thich": "Ở với Đức Giêsu là niềm vui. Chay tịnh nhận mình tội lỗi nhưng không thể tách khỏi niềm vui về ân huệ của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/031.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it can never he divorced from the joy of Jesus's gifts.",
+       "sha256": "af94ec11c11b9edbac1f7b7506d5e7368d9b67a012e0750da00407c0448777f8",
+       "bam_dong": "7c14a0ac92c8da58545f06709ae25de3358dc091"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/088.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "ở với Chúa Giêsu là một niềm vui",
+       "sha256": "c93ba5b47e51cdf57a5165d95a7f7c9e64ac2cc570151c941fdce484df6922bd",
+       "bam_dong": "76d31386ed8c43eff4b0fb218421eb59b30b45d1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chay để được trở lại với Người",
+     "giai_thich": "Khi tội lỗi làm ta xa Chúa, ăn chay sám hối là đường quay về. Hãy hỏi mình còn đang sống trong tình thân ấy không.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/001.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "tôi phải ăn chay sám hối để được trở lại với tình Ngài",
+       "sha256": "e578a3b45db5cc6cb3da2a44eace6cfefe47d18b7a70bc624967a3a9791d182f",
+       "bam_dong": "d5b15f6d216431b1d180b51e0b7dd097f05c0cee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "bấy giờ họ sẽ phải hãm mình khổ chế nếu họ muốn nhìn thấy Ngài bằng đôi mắt của linh hồn",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "87d31f2eef6710cd7f0f1c1eb6ded566c1751661"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời Chúa đến bàn thờ",
+     "giai_thich": "Theo Kim Chỉ Nam, bài giảng ngày thường ngắn gọn, dẫn vào Thánh Thể: nơi đây cộng đoàn được ở với chàng rể và nếm trước tiệc cưới Nước Trời.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng cho thấy lý do sâu xa của chay tịnh; Bài đọc I cho thấy chay tịnh thật được nhận ra qua cách đối xử với người khác.",
+   "su_diep": "Ta ăn chay vì nhớ và mong Đấng mà không có Người, mọi sự đều đói khát.",
+   "ap_dung": [
+    "Khi cảm thấy đói trong ngày chay, thưa một câu: Lạy Chúa, con cần Chúa.",
+    "Dành thời gian Chầu Thánh Thể hoặc đọc Tin Mừng thay cho một giờ giải trí."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cách ăn chay Chúa ưa thích",
+   "chu_de": "Việc hãm mình chỉ đẹp lòng Chúa khi đi cùng công bằng và lòng thương người cụ thể.",
+   "loi_chua_nen": {
+    "ref": "Is 58,6-7",
+    "doan": "firstReading",
+    "trich": "hãy chia cơm bánh cho kẻ đói, tiếp rước những kẻ phiêu bạt không nhà"
+   },
+   "luan_de": "Dân hỏi vì sao Chúa không thấy họ ăn chay. Câu trả lời chuyển ánh mắt từ cái bụng đói của mình sang những người đang bị đè nặng bên cạnh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lòng đạo che giấu bất công",
+     "giai_thich": "Người sau lưu đày thất vọng vì việc đạo không đem lại thịnh vượng; trong đó có kẻ lợi dụng cảnh nghèo của anh em mà vẫn giữ vẻ đạo đức.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,3",
+       "doan": "firstReading",
+       "trich": "trong ngày ăn chay, các ngươi lo dàn xếp công việc làm ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The prophet points out that zeal for pious practices that is not coupled with a genuine solicitude for the well-being of man is not true devotion.",
+       "sha256": "58dbe962f35de5583705d71c0d5e45507d23d57178bf3d0fa990fb5be5a30d27",
+       "bam_dong": "297bb0eb328f998fc5b63c9934a9bd0f1167a187"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The prophet points out their lack of concern for those in need.",
+       "sha256": "b3cecf7881f8d73564a76ebad3890aebbf0e443d3cfe2f652cf24b9b4002654a",
+       "bam_dong": "4a66af8dfcd2b9d2f703ec8598379b9978568d4b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chay tịnh giải thoát",
+     "giai_thich": "Tháo xiềng, bỏ ách, chia cơm: sám hối thật làm cho mình và người khác được tự do, và phải thành hành động bền bỉ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,6",
+       "doan": "firstReading",
+       "trich": "huỷ bỏ xiềng xích bất công, tháo gỡ ách nặng, trả tự do cho kẻ bị áp bức"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Our fasting and penance must be a liberating and a freeing one, helping us to free others.",
+       "sha256": "7cd1a517ec6452db73c237180331e48eb26bb69f962e2248830a3f574d7068c6",
+       "bam_dong": "7d4b41d5fd34551bd0a992ec59f46fb040b98ffb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/018.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Acts of kindness to our neighbours are more pleasing to God",
+       "sha256": "d782d4336bad461118a399e8bb7d8b01c4e01dbcb6968f270311a9df1c7c443c",
+       "bam_dong": "c39bb426601267bdd4f0f6f0c5f5610ecf56c7fd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xét mình ngay trong nhà và cộng đoàn",
+     "giai_thich": "Câu hỏi cụ thể: tôi có đang bất công, chèn ép ai? Tôi có cơ hội chia sẻ mà bỏ qua không? Tôi có đang làm khổ người sống cạnh mình?",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,9",
+       "doan": "firstReading",
+       "trich": "khi ngươi kêu cầu, Chúa sẽ trả lời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tôi có đang cố ý hay vô tình bất công, chèn ép ai đó không",
+       "sha256": "e578a3b45db5cc6cb3da2a44eace6cfefe47d18b7a70bc624967a3a9791d182f",
+       "bam_dong": "d814794d771a17fb1d54d643311d921d21717e4b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/001.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nếu tôi đang là hoả ngục cho anh chị em tôi, tôi phải sửa đổi chính bản thân tôi.",
+       "sha256": "e578a3b45db5cc6cb3da2a44eace6cfefe47d18b7a70bc624967a3a9791d182f",
+       "bam_dong": "d6b2814f7f8dc613239620a6cb1076b1e5f84ee5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đặt trên Bài đọc I; nối với Tin Mừng: người được ở với chàng rể thì nhận ra Người nơi người đói khổ.",
+   "su_diep": "Cái Chúa chờ không phải là gương mặt ủ rũ mà là đôi tay mở ra.",
+   "ap_dung": [
+    "Số tiền tiết kiệm từ bữa chay hôm nay trao cho một người đang cần.",
+    "Giảm một gánh nặng cho người làm việc dưới quyền hay người trong nhà."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Một tấm lòng khiêm cung",
+   "chu_de": "Sám hối bắt đầu trong lòng, được nuôi bằng cầu nguyện và rèn bằng những hy sinh nhỏ hằng ngày.",
+   "loi_chua_nen": {
+    "ref": "Tv 50,19",
+    "doan": "psalms",
+    "trich": "Của lễ con dâng, lạy Chúa, là tâm hồn tan nát"
+   },
+   "luan_de": "Đáp ca đặt đúng nguồn mạch của mọi việc chay: quả tim biết mình tội lỗi và lệ thuộc vào Chúa, rồi để điều ấy thành nếp sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc bên ngoài lấy ý nghĩa từ bên trong",
+     "giai_thich": "Chay tịnh chỉ có nghĩa khi xuất phát từ một nội tâm hợp với Chúa, và nội tâm ấy biết quan tâm đến người khốn khó.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 50,3",
+       "doan": "psalms",
+       "trich": "Lạy Chúa, nguyện thương con theo lòng nhân hậu Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/092.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "All these have a meaning only when they come from a heart, from an inner being, in tune with God.",
+       "sha256": "c0698a689872a8e85224ccbfd01754a28b4abdcb99e3003eb2d9fade4557ef18",
+       "bam_dong": "f4a1cb4159581879b21d31bd806bb02e1e92fc9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/092.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "we pray once again, as we do regularly, for this new, contrite, and understanding heart",
+       "sha256": "c0698a689872a8e85224ccbfd01754a28b4abdcb99e3003eb2d9fade4557ef18",
+       "bam_dong": "fe69ee7803ae9f94b785d5aa1be4b18cfd20d14c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chay là cử chỉ khiêm nhường",
+     "giai_thich": "Đi cùng cầu nguyện, chay tịnh nói lên sự phó thác. Nó cũng giúp con người tập trung để nhận ra hình ảnh Thiên Chúa nơi mình và nơi tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Người ăn chay hướng về Thiên Chúa trong tâm tình hoàn toàn lệ thuộc và phó thác vào Người.",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "31ac241f0b017b6044fcd08a5b1621a8c40b436d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "khám phá hình ảnh Thiên Chúa trong chúng ta và trong lòng mọi người",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "94e32f26b137cda84e9586f8663200b7d2ee6d0b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy sinh có sẵn trong ngày thường",
+     "giai_thich": "Dậy đúng giờ, làm việc đến nơi đến chốn, mỉm cười khi mệt, bỏ ý riêng, trung thành giờ cầu nguyện: những việc nhỏ làm cho sám hối thành thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "nở một nụ cười thật tươi ngay cả khi mệt nhọc hay khi lòng không muốn",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "6b996c6dd43ba4951f540a053eace6aa1e8ac74b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3006/093.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "tránh tham gia xét đoán người khác để sống khiêm tốn và bác ái tốt hơn",
+       "sha256": "b3ba1f9927df77967c73ab13ddf12276c0d1c5b97492715c697fe61b44785125",
+       "bam_dong": "f55aecf1509b72c5c74edba31b4f771ac4828ac4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đặt trên Đáp ca Tv 50, nối Bài đọc I và Tin Mừng: lòng thống hối đưa ta ra khỏi hình thức và trở về với chàng rể.",
+   "su_diep": "Chúa không chê một tấm lòng tan nát khiêm cung.",
+   "ap_dung": [
+    "Chậm rãi đọc Tv 50 vào buổi tối.",
+    "Chọn một hy sinh âm thầm mà không ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3006/loi-chua.json",
+  "sha256": "c1722c5c7c626785f44addf0a370db15f7bc5bfd3a1d0212803d9d7fe143f810",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 14,
+  "so_doc_lap": 13,
+  "van_tay": "c7263cd7391ec9b490fabc023ba5d93bf40249deaffee31c72406d5f2c1be9a3"
+ },
+ "van_tay_nguon": "f23775612f0758722b60f0ff6038edf9cf2fac45e8f83f209553728d47110bad",
+ "ghi_luc": "2026-12-11T01:44:53.175Z"
+}
