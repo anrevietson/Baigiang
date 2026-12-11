@@ -1,0 +1,487 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3034",
+ "celebrationCode": "3034",
+ "ten_le": "Thứ Năm tuần III Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3034/031.md",
+   "ly_do": "Bản trùng của 023"
+  },
+  {
+   "duong_dan": "3034/039.md",
+   "ly_do": "Chỉ tóm lại Tin Mừng"
+  },
+  {
+   "duong_dan": "3034/043.md",
+   "ly_do": "Bản trùng của 048"
+  },
+  {
+   "duong_dan": "3034/052.md",
+   "ly_do": "Chỉ tóm bài đọc"
+  },
+  {
+   "duong_dan": "3034/054.md",
+   "ly_do": "Trùng ý bài 052"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 19 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hôm nay nếu nghe tiếng Chúa",
+   "chu_de": "Giao ước sống bằng việc lắng nghe; lòng chai cứng là bệnh nguy nhất.",
+   "loi_chua_nen": {
+    "ref": "Gr 7,23",
+    "doan": "firstReading",
+    "trich": "Các ngươi hãy nghe lời Ta, thì Ta sẽ là Thiên Chúa các ngươi"
+   },
+   "luan_de": "Dân thời Giêrêmia ngoảnh mặt đi, kẻ chống đối Chúa Giêsu cố tình hiểu sai; Mùa Chay mời ta quay mặt lại mà nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thuộc về nhau",
+     "giai_thich": "Lời \"hãy nghe\" là lời của tình giao ước: Chúa nhận dân làm của mình để họ được hạnh phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/050.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tôi thuộc về anh, anh thuộc về tôi",
+       "sha256": "7161bc79e98e08572d6e1114cfa10a296308f501b6f5fdb20f337897d728ad97",
+       "bam_dong": "243513e67f40e39c1cdd7aa1d5de804b2adf9753"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngoảnh mặt đi",
+     "giai_thich": "Từ chối nghe không phải chuyện xưa; lễ nghi bên ngoài vô ích nếu luật Chúa không ở trong lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 7,24",
+       "doan": "firstReading",
+       "trich": "Nhưng họ không nghe, họ không chịu lắng tai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/050.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Và tôi ngoảnh mặt đi. Như những người không yêu nhau.",
+       "sha256": "7161bc79e98e08572d6e1114cfa10a296308f501b6f5fdb20f337897d728ad97",
+       "bam_dong": "ac42f6993bd1e89a1ec42ce876bbe30d40729032"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/023.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "What we offer in church must reflect our obedient will.",
+       "sha256": "d02d0e64ff049d3251663aaf7271e7c9985823760c81087878de8b9df816c871",
+       "bam_dong": "3946ab7486c3a0b4abd86a66df6a90c414790f8b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thấy sự thật mà cố tình khước từ",
+     "giai_thich": "Yếu đuối thì được tha; cứng lòng không chịu sửa mới đóng cửa trước ơn tha.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,15",
+       "doan": "gospel",
+       "trich": "Ông ta nhờ tướng quỷ Bê-en-dê-bun mà trừ quỷ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/048.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "họ không được tha vì họ không muốn được tha",
+       "sha256": "bc043cca3d41e7ec69c90ba471859e88e5dfcf70db9a3a6d2577c979bfaf4e0a",
+       "bam_dong": "d98a505aaed1527f7c1c99bda4fd81e58f423c95"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/048.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "quan trọng hơn nữa là con người có nghe theo ơn soi sáng đó hay không",
+       "sha256": "bc043cca3d41e7ec69c90ba471859e88e5dfcf70db9a3a6d2577c979bfaf4e0a",
+       "bam_dong": "798c28378ba9e59da4dd93ad5a8d7659b9802054"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe Lời rồi đến bàn tiệc",
+     "giai_thich": "Bài giảng ngắn giúp cộng đoàn đón Lời và để Lời sinh hoa trái sau khi rời bàn thờ.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câm trong Tin Mừng được nói lại; lòng điếc trong bài đọc I cũng cần được mở.",
+   "su_diep": "Đừng để lòng trung tín tắt trên môi.",
+   "ap_dung": [
+    "Dành vài phút thinh lặng sau khi đọc Lời Chúa.",
+    "Làm ngay một điều lương tâm đã nhắc nhiều lần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đấng mạnh hơn đã đến",
+   "chu_de": "Chúa Giêsu bẻ gãy quyền lực sự dữ và trả lại cho con người tiếng nói.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,20",
+    "doan": "gospel",
+    "trich": "nếu Ta nhờ ngón tay Thiên Chúa mà trừ quỷ"
+   },
+   "luan_de": "Việc người câm nói được là dấu Nước Thiên Chúa đang ở giữa chúng ta và mạnh hơn mọi sự dữ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự dữ lớn hơn sức ta",
+     "giai_thich": "Có những ràng buộc cá nhân và tập thể mà ý chí con người không tự gỡ nổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,21",
+       "doan": "gospel",
+       "trich": "Khi có người khỏe mạnh và võ trang đầy đủ canh giữ nhà mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/044.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Chúng ta tự thấy mình là một -nạn nhân cho các thế lực mạnh hơn ý chí của ta",
+       "sha256": "b740941249b0a394f21dda639209fe2f1afe21ae54eab593d19c09749773bf22",
+       "bam_dong": "cc5da73d9fa545b5966eb4210889910e077bbf3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/008.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "giải thoát chúng ta khỏi thế lực quỷ dữ mà con người không thể tự giải thoát được",
+       "sha256": "7bdc49781ce764cf74a4dd6e9ca1b715ebfb9ee44f6c430c48b808597533bec6",
+       "bam_dong": "7a6e1bcb714c18b3aa5ceadd6f51ce09a066a132"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người đoạt lại con người",
+     "giai_thich": "Chúa cứu toàn vẹn con người, phục hồi công trình tạo dựng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,14",
+       "doan": "gospel",
+       "trich": "Khi quỷ ra khỏi, người câm liền nói được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/044.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Công cuộc tạo thành của Thiên Chúa được phục hồi",
+       "sha256": "b740941249b0a394f21dda639209fe2f1afe21ae54eab593d19c09749773bf22",
+       "bam_dong": "7316108f96bc294638d59c4c2d9184fc54e274b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/049.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "không chỉ là cứu linh hồn, nhưng là cứu toàn vẹn con người",
+       "sha256": "f1021517946406ee0d917872a30729fe7ebb1c2da8cdc4b1cd1ecebd60b959c6",
+       "bam_dong": "20d137113a43c3f00db3f8d75bd669403188331e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng giữa thời xấu",
+     "giai_thich": "Dù sự dữ có vẻ thắng thế, nơi Chúa vẫn có sức lớn hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/036.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "in Jesus we have a power greater than any apparent evil",
+       "sha256": "b7057ffa2a33702df2eae9a8050db518bab9237f34a540485e7cce58f134c830",
+       "bam_dong": "a6c02526d4458660fbf84d6a6ebacbbbe7f38bca"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chiến đấu cùng Người",
+     "giai_thich": "Cầu nguyện, chay tịnh và xin Người giao chiến với mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/007.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "muốn thắng được cám dỗ phải “ăn chay cầu nguyện”",
+       "sha256": "78ae8f7cd867ad8a68152897de09c9cf0aed623a33ebc649e0df78deb00cf7e6",
+       "bam_dong": "7e8e009f9da044ed06278da2fe365710062218fc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/044.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lạy Chúa Giêsu, xin hãy đến và cùng con giao chiến",
+       "sha256": "b740941249b0a394f21dda639209fe2f1afe21ae54eab593d19c09749773bf22",
+       "bam_dong": "d821a8b9d25b9c51693f9f09c3047eece17131f6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân không còn miệng nói lời trung tín; Chúa Giêsu chữa cái câm ấy.",
+   "su_diep": "Không có xiềng nào chắc hơn ngón tay Thiên Chúa.",
+   "ap_dung": [
+    "Gọi đúng tên một thói xấu đang trói mình và đem đến tòa giải tội.",
+    "Cầu nguyện cho một người đang nghiện ngập."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Không có chỗ đứng giữa",
+   "chu_de": "Hoặc thu góp với Chúa, hoặc làm phân tán.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,23",
+    "doan": "gospel",
+    "trich": "Ai không thuận với Ta là nghịch cùng Ta"
+   },
+   "luan_de": "Lời quyết liệt của Chúa chấm dứt lối sống nửa vời và đặt ta vào việc gây dựng hiệp nhất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chọn phe",
+     "giai_thich": "Không thể nửa theo Chúa nửa theo sự dữ; đứng ngoài việc thiện cũng là tiếp tay cho việc ác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Không thể có thái độ trung lập trong phương diện tâm linh được",
+       "sha256": "54adc33552e3463caee55c70fcd89dc81ce907b572c4dede664f3c04867b7f29",
+       "bam_dong": "358fd06d13ed221e523e85f13b523274769b6ea7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/049.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "kẻ nào đứng ngoài việc thiện, đương nhiên đã tiếp tay cho việc ác rồi",
+       "sha256": "f1021517946406ee0d917872a30729fe7ebb1c2da8cdc4b1cd1ecebd60b959c6",
+       "bam_dong": "2815db0456c52277b03e182dd8ba49befaa9f012"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chia rẽ mang dấu của ai",
+     "giai_thich": "Bất hòa trong nhà, trong nhóm, trong Hội Thánh là điều ma quỷ mong.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,17",
+       "doan": "gospel",
+       "trich": "Nước nào tự chia rẽ, sẽ diệt vong"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/047.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "mục tiêu chính của nó là đem sự chia rẽ vào trong cộng đoàn môn đệ",
+       "sha256": "fa2ceff349077d18d057362e139ff0644f3fd760015f391ca68f5efcf890cafc",
+       "bam_dong": "e178576a64ed25b26ae81c1d1042fc8563db80e1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/044.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Một trong những dấu chỉ của Xa-tan, không phải là sự chia rẽ, là mối bất hòa sao ?",
+       "sha256": "b740941249b0a394f21dda639209fe2f1afe21ae54eab593d19c09749773bf22",
+       "bam_dong": "9d3ed3b74ff6444073a99c6002cc4b19cdb6ca1a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái lưỡi xuyên tạc",
+     "giai_thich": "Gán ý xấu cho việc tốt của người khác là lặp lại lời vu khống Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Biết bao lần chúng ta cố ý ghép ý xấu cho kẻ mình không ưa",
+       "sha256": "f1021517946406ee0d917872a30729fe7ebb1c2da8cdc4b1cd1ecebd60b959c6",
+       "bam_dong": "a4c2f0293164bbdafcf3f71b2f33e72152e5878c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/047.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "biến những việc thiện thành những việc ác",
+       "sha256": "fa2ceff349077d18d057362e139ff0644f3fd760015f391ca68f5efcf890cafc",
+       "bam_dong": "f7c3307eff4fbdd719e36cfd6dc687cd0221ec86"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dứt khoát trong Mùa Chay",
+     "giai_thich": "Quyết định ấy lộ ra bằng việc đoạn tuyệt với tội và dấn thân xây Nước Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/004.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "đoạn tuyệt với quá khứ tội lỗi của chúng ta",
+       "sha256": "54adc33552e3463caee55c70fcd89dc81ce907b572c4dede664f3c04867b7f29",
+       "bam_dong": "6ef9719d1b27dca0d163e768318ff707cf1efdd0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3034/053.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We continue the work of Christ by obedience to him.",
+       "sha256": "8fe2dce3dba8548052321acf961aa79a0b1dcc48a22a6fd479292ec7f244b78b",
+       "bam_dong": "7755b7ec9a4046e81459bfaf2f93f38269b7d41d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia than lòng trung tín đã mất; chọn Chúa là lấy lại lòng trung tín ấy.",
+   "su_diep": "Hôm nay tôi đang thu góp hay đang làm tan?",
+   "ap_dung": [
+    "Ngưng truyền một lời đồn.",
+    "Làm người nối lại hai người đang bất hòa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3034/loi-chua.json",
+  "sha256": "6da44280ec7eb04b24d188ff0838541374aba41135cd5af30e1351552ff5bdea",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 17,
+  "van_tay": "f384ea198d483ab6ed41935fd64b4688968bf34c0e5464f34821dfbc6fa101af"
+ },
+ "van_tay_nguon": "0b24801908a011ba9cb7cd674926040078a33276b58ee29aa76ef9ef7c3e9822",
+ "ghi_luc": "2026-12-11T02:45:37.840Z"
+}
