@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:53:13.271Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:53:32.420Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 466 · ✅ Xong 126.
 
@@ -69,10 +69,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3033 | Thứ Tư tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
 | 3034 | Thứ Năm tuần III Mùa Chay | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-11 |
 | 3035 | Thứ Sáu tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
-| 3036 | Thứ Bảy tuần III Mùa Chay | ✅ Xong | 3 | 12 | 12 | draft: 3 | 2026-12-11 |
-| 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | draft: 4 | 2026-12-11 |
-| 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | draft: 3 | 2026-12-11 |
-| 3042 | Thứ Ba tuần IV Mùa Chay | ✅ Xong | 3 | 13 | 22 | draft: 3 | 2026-12-11 |
+| 3036 | Thứ Bảy tuần III Mùa Chay | ✅ Xong | 3 | 12 | 12 | da-duyet: 3 | 2026-12-11 |
+| 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | da-duyet: 4 | 2026-12-11 |
+| 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | da-duyet: 3 | 2026-12-11 |
+| 3042 | Thứ Ba tuần IV Mùa Chay | ✅ Xong | 3 | 13 | 22 | da-duyet: 3 | 2026-12-11 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -120,7 +120,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-11 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
-| 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-11 |
+| 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
