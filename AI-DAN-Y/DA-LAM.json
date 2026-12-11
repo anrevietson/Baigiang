@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-11T01:44:54.349Z",
+ "cap_nhat": "2026-12-11T01:45:37.687Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 492,
-  "xong": 98,
-  "dang-lam": 2
+  "xong": 99,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -1162,11 +1162,15 @@
   },
   {
    "thu_muc": "81102",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn)",
+   "so_goi_y": 1,
+   "so_luan_diem": 3,
+   "so_bai_da_doc": 8,
+   "ghi_luc": "2026-12-11T01:45:36.501Z",
+   "van_tay_nguon": "edb4fff9bf0f27d2aa10b6a5d5719823d7bec08da745ba216ee564d4c22246f5",
+   "duyet": {
+    "draft": 1
    }
   },
   {
