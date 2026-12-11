@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:35:42.350Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:36:32.778Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 481 · ✅ Xong 111.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 480 · ✅ Xong 112.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -59,6 +59,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3016 | Thứ Bảy tuần I Mùa Chay | ✅ Xong | 3 | 12 | 15 | da-duyet: 3 | 2026-12-11 |
 | 3020-B | Chúa Nhật II Mùa Chay — Năm B | ✅ Xong | 5 | 21 | 55 | da-duyet: 5 | 2026-12-11 |
 | 3022 | Thứ Ba tuần II Mùa Chay | ✅ Xong | 3 | 12 | 18 | da-duyet: 3 | 2026-12-11 |
+| 3023 | Thứ Tư tuần II Mùa Chay | ✅ Xong | 3 | 12 | 23 | draft: 3 | 2026-12-11 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -84,7 +85,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-11 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |

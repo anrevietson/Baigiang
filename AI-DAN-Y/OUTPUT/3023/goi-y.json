@@ -1,0 +1,459 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3023",
+ "celebrationCode": "3023",
+ "ten_le": "Thứ Tư tuần II Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3023/031.md",
+   "ly_do": "Bản trùng của 027"
+  },
+  {
+   "duong_dan": "3023/045.md",
+   "ly_do": "Bản trùng của 050"
+  },
+  {
+   "duong_dan": "3023/027.md",
+   "ly_do": "Cùng ý với 026"
+  },
+  {
+   "duong_dan": "3023/029.md",
+   "ly_do": "Cùng ý với 025"
+  },
+  {
+   "duong_dan": "3023/047.md",
+   "dong": [
+    14,
+    31
+   ],
+   "ly_do": "Phần giảng là bài đọc của ngày khác"
+  },
+  {
+   "duong_dan": "3023/046.md",
+   "dong": [
+    38,
+    61
+   ],
+   "ly_do": "Phần sau là bài đọc của ngày khác"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Bản nháp biên soạn từ 23 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Chưa được người phụ trách duyệt."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Uống chén của Thầy",
+   "chu_de": "Theo Chúa lên Giêrusalem là chia sẻ chén của Người, không phải giành chỗ bên cạnh.",
+   "loi_chua_nen": {
+    "ref": "Mt 20,22",
+    "doan": "gospel",
+    "trich": "Các ngươi có thể uống chén mà ít nữa đây Ta sắp uống chăng?"
+   },
+   "luan_de": "Vừa nghe loan báo thập giá, hai môn đệ xin chỗ nhất. Chúa không gạt họ đi mà đổi câu hỏi: không phải ngồi đâu, mà có dám đi cùng không.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không muốn nhìn thập giá",
+     "giai_thich": "Dễ nghe đến phục sinh mà bỏ qua đoạn nộp và đóng đinh. Mùa Chay đưa mắt ta trở lại con đường ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 20,19",
+       "doan": "gospel",
+       "trich": "nhưng đến ngày thứ ba, Người sẽ sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/004.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Không muốn nhìn vào Thập Giá và muốn quên hẳn nó đi",
+       "sha256": "58518ef5a52121568edf3722883114203c3ba2da4446643e0d6ec3ee22ca28d2",
+       "bam_dong": "a01a4c1b2bdd7dc780b822cf50d092b5c3ccae64"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chén của mỗi ngày",
+     "giai_thich": "Không phải ai cũng tử đạo; chén thường là hy sinh, phiền nhiễu và nước mắt trong bổn phận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/051.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chén đó có thể là những công việc bình thường của đời sống người tín hữu",
+       "sha256": "c62be522fe880cac403db83bf29ac5639af34c03cc8777ff123c027e0de0a235",
+       "bam_dong": "03ac3294d15c00d90de943ca9b64cca9730b6037"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/046.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "đặt môi mình vào cùng một chén của Đức Giêsu",
+       "sha256": "41900bbb4da8e929a84c25ff9c92108cf0f8917a4ec0240299a16a7e0c6ace1c",
+       "bam_dong": "582a088c1ef36eb929b5651a498eb38551d91de8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tập uống từ việc nhỏ",
+     "giai_thich": "Chúa không đòi chứng tỏ ngay mà dạy dần qua phục vụ khiêm tốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/008.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "các ông sẽ uống dần dần bằng việc phục vụ rất khiêm tốn trước đã",
+       "sha256": "714ebe1204f6cffc7ea32028060ebd1c067854b93dfd0371761f4f000da978e3",
+       "bam_dong": "5113483f71dfd9bec91a0a6ed2e62617abf1c3a7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời đến bàn thờ",
+     "giai_thich": "Bài giảng ngày thường ngắn gọn dẫn cộng đoàn đến Chén Thánh Thể, nơi ta nhận sức để uống chén đời mình.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia bị mưu hại vì lời mình rao giảng, báo trước Con Người sắp bị nộp.",
+   "su_diep": "Đừng hỏi mình được chỗ nào; hãy hỏi mình đi được với Chúa đến đâu.",
+   "ap_dung": [
+    "Dâng một việc khó trong ngày như một ngụm chén của Chúa.",
+    "Bỏ một lời than về bổn phận."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Làm lớn là cúi xuống",
+   "chu_de": "Chúa đảo lại thước đo: lớn là người phục vụ được nhiều.",
+   "loi_chua_nen": {
+    "ref": "Mt 20,26",
+    "doan": "gospel",
+    "trich": "Trong các con, ai muốn làm lớn, thì hãy phục vụ các con"
+   },
+   "luan_de": "Mười người bực vì cũng muốn điều hai người xin. Chúa gọi cả nhóm lại và đặt mình làm mẫu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tính toán ẩn sau việc phục vụ",
+     "giai_thich": "Có thể làm việc tốt để được nhắc tên, được trả lại. Cần xét xem mình tìm ai trong việc mình làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "điều con người tìm kiếm trong mọi phục vụ vẫn là cái tôi của mình",
+       "sha256": "2747bb107b395e736f488b8f988d05ea1c889ae88fed30002f6f058f60d77f3b",
+       "bam_dong": "a53c2e99bca2284acbc59008e64711a93fd8c529"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta chỉ nghĩ đến nhận mà không nghĩ đến cho",
+       "sha256": "ff5660dbbc4aab71131c9a1c7629ce39c9c729df2fdca424819e6f6a9d5ccc85",
+       "bam_dong": "4aeab635fe5342d4094bc44522af931ff9cbf8f2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quyền để phục vụ",
+     "giai_thich": "Ai coi sóc người khác được trao để lo cho họ, không để áp đặt; cả trong Hội Thánh cũng phải thanh luyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 20,25",
+       "doan": "gospel",
+       "trich": "thủ lãnh của các dân tộc thì thống trị họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "they should live to serve people, not to dominate",
+       "sha256": "1cf3322fd6310cdc3a4ade26e1a7c1f429bdcc862c896277f64059bc192d3a00",
+       "bam_dong": "a587334fc9e42c54e08535b8c88811505f2e4c16"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/006.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Quyền binh, danh vọng vẫn luôn là cám dỗ đối với Giáo Hội",
+       "sha256": "2747bb107b395e736f488b8f988d05ea1c889ae88fed30002f6f058f60d77f3b",
+       "bam_dong": "073bd5686089a40ecca31bc737705ad1ec65b907"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thầy đã sống điều Thầy dạy",
+     "giai_thich": "Lời dạy không phải chuyện nói cho hay: Chúa rửa chân và phó mạng sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 20,28",
+       "doan": "gospel",
+       "trich": "Con Người đến không phải để được người ta phục vụ, nhưng để phục vụ và phó mạng sống làm giá chuộc cho nhiều người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Người không đến để cai trị nhưng đến để phục vụ",
+       "sha256": "714ebe1204f6cffc7ea32028060ebd1c067854b93dfd0371761f4f000da978e3",
+       "bam_dong": "f37025ccd0c3166a8da297422d5e09afd3a143eb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Câu hỏi để tự xét",
+     "giai_thich": "Không đo bằng chức, của hay bằng cấp, mà bằng số người đã được mình giúp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/051.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "anh đã phục vụ, giúp đỡ được bao nhiêu người ?",
+       "sha256": "c62be522fe880cac403db83bf29ac5639af34c03cc8777ff123c027e0de0a235",
+       "bam_dong": "d09810910285cd58d0c4b5ec63fbb4060e095067"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca phó thác trong tay Chúa: người phục vụ không cần tự giữ danh cho mình.",
+   "su_diep": "Chỗ cao nhất của môn đệ là chỗ rửa chân.",
+   "ap_dung": [
+    "Làm một việc trong nhà mà thường để người khác làm.",
+    "Thăm hoặc giúp một người không thể đáp lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Làm lành mà gặp dữ",
+   "chu_de": "Giêrêmia đem nỗi oan đến với Chúa; Đức Giêsu đi xa hơn, xin tha cho kẻ hại mình.",
+   "loi_chua_nen": {
+    "ref": "Gr 18,20",
+    "doan": "firstReading",
+    "trich": "Xin Chúa hãy nhớ lại con đã đứng trước nhan thánh Chúa để biện hộ cho họ"
+   },
+   "luan_de": "Ai nói và sống lời Chúa có thể bị hiểu lầm, nói xấu. Câu hỏi là đem vết thương ấy đi đâu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời Chúa có lúc đắng",
+     "giai_thich": "Chống đối không có nghĩa là mình đã sai đường; ngôn sứ nào cũng từng gặp.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 18,18",
+       "doan": "firstReading",
+       "trich": "Các ngươi hãy đến và chúng ta tìm cách chống lại Giê-rê-mi-a"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/025.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the task of preaching God's word can at times be bitter indeed",
+       "sha256": "6030a833e1621484b481e73b8585bfa0d15ccf8a1f48171de15266e4255c8782",
+       "bam_dong": "2ba546805ca7faf4b7a03bf7bbd84b3673822f32"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Suffering can send us into the hands of God our refuge.",
+       "sha256": "cd4931366562128b7cf7200ac14c14ec2c7b2734d479e696c1e807fae2500dcc",
+       "bam_dong": "7d7bce52dce59d684dda2801db3492a0b5ffee27"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Canh giữ miệng lưỡi",
+     "giai_thich": "Người ta định hại Giêrêmia bằng lời nói. Ta cũng cần xét xem lời mình đã làm ai bị thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/052.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Quyền lực kinh khủng của miệng lưỡi có thể hủy diệt một người.",
+       "sha256": "7433a7f1aaf7db230b14930f6926b78d5903ff0f171c3528680dd260dde07a56",
+       "bam_dong": "4d2e5caea92f1ac4122bc9ef2bc09ab3d2475adc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/052.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Lại không có người bị tai hại vì lời nói của tôi sao ?",
+       "sha256": "7433a7f1aaf7db230b14930f6926b78d5903ff0f171c3528680dd260dde07a56",
+       "bam_dong": "1c39a61ba71240bd588c64bce1c9b68843b91c7a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dốc nỗi bất bình cho Chúa",
+     "giai_thich": "Tiếng kêu của người bị hại còn lẫn ước muốn báo thù; thưa với Chúa là bước đầu để khỏi tự trả đũa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/052.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "quay về cùng Chúa và dốc đổ vào người nỗi bất bình của ông",
+       "sha256": "7433a7f1aaf7db230b14930f6926b78d5903ff0f171c3528680dd260dde07a56",
+       "bam_dong": "0adbd0555090e5175da39a1934b9834e8796e59b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đứng ra biện hộ",
+     "giai_thich": "Giêrêmia từng cầu thay cho chính những người chống ông, hình bóng của Đấng trên thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "standing in God's presence to plead on their behalf",
+       "sha256": "83cc6b29f05c6b4928f91798751260174f011897a526f87df95a5adabebf6565",
+       "bam_dong": "69d1c2cf3a59673f80bbe7f90a8309aa075f7f15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3023/052.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "cầu nguyện cho các hung thủ",
+       "sha256": "7433a7f1aaf7db230b14930f6926b78d5903ff0f171c3528680dd260dde07a56",
+       "bam_dong": "136bfe9765f97925de3536a3f9e2e0b415c76643"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng cho thấy Con Người bị nộp và kết án, rồi biến cái chết thành giá chuộc.",
+   "su_diep": "Bị đối xử bất công, hãy cầu nguyện trước khi đáp trả.",
+   "ap_dung": [
+    "Cầu nguyện cho một người đã nói xấu mình.",
+    "Không chuyển tiếp một lời đàm tiếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3023/loi-chua.json",
+  "sha256": "7fabf56e9e669b5eea0bba16afc876ce92341e092b5cab6427af4611c4802993",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 21,
+  "van_tay": "d62416b766360c282f1b84cf39ba7e5873bcdfddb3e1f5bf407a73de1853ae03"
+ },
+ "van_tay_nguon": "15ae6057d7cee44d702f352e5635661183b84e1a30f9f7e24d46b8f6185e979c",
+ "ghi_luc": "2026-12-11T02:36:31.427Z"
+}
