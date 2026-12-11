@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:06:34.727Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:11:14.668Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 491 · ✅ Xong 101.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 486 · ✅ Xong 102 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -50,6 +50,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3005 | Thứ Năm sau lễ Tro | ✅ Xong | 3 | 11 | 21 | draft: 3 | 2026-12-11 |
 | 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | draft: 3 | 2026-12-11 |
 | 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | draft: 3 | 2026-12-11 |
+| 3010-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3011 | Thứ Hai tuần I Mùa Chay | ✅ Xong | 3 | 10 | 17 | draft: 3 | 2026-12-11 |
+| 3012 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3013 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3014 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | draft: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | draft: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-12-04 |
