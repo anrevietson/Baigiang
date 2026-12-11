@@ -1,10 +1,9 @@
 {
- "cap_nhat": "2026-12-11T02:06:28.005Z",
+ "cap_nhat": "2026-12-11T02:06:34.727Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 491,
-  "xong": 100,
-  "can-kiem-tra": 1
+  "xong": 101
  },
  "da_lam": [
   {
@@ -503,30 +502,16 @@
   },
   {
    "thu_muc": "3004",
-   "trang_thai": "can-kiem-tra",
+   "trang_thai": "xong",
    "ten_le": "Thứ Tư Lễ Tro",
    "so_goi_y": 4,
    "so_luan_diem": 16,
    "so_bai_da_doc": 80,
-   "ghi_luc": "2026-12-11T01:49:16.527Z",
-   "van_tay_nguon": "dcfb48a1f16423cb2c602507a703d9d7b8c9a5d5e6ed84fda77ffe4583d930eb",
+   "ghi_luc": "2026-12-11T02:06:33.521Z",
+   "van_tay_nguon": "4c046db156e8469a2be0ffe592216b40b725edea25d1e18222ccb1e0c9d20377",
    "duyet": {
     "draft": 4
-   },
-   "nguon_da_doi": [
-    {
-     "goi_y": 4,
-     "luan_diem": 1,
-     "duong_dan": "3004/131.md",
-     "ly_do": "các dòng được trích đã đổi"
-    },
-    {
-     "goi_y": 4,
-     "luan_diem": 2,
-     "duong_dan": "3004/131.md",
-     "ly_do": "các dòng được trích đã đổi"
-    }
-   ]
+   }
   },
   {
    "thu_muc": "3005",

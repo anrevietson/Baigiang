@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T02:06:28.005Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T02:06:34.727Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 491 · ✅ Xong 100 · ⚠️ Cần kiểm tra 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 491 · ✅ Xong 101.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -46,7 +46,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 22912 | Ngày 29 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 20 | draft: 4 | 2026-12-03 |
 | 23012 | Ngày 30 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 4 | 20 | 21 | draft: 4 | 2026-12-03 |
 | 23112 | Ngày 31 tháng 12 (Tuần bát nhật Giáng Sinh) | ✅ Xong | 5 | 24 | 8 | draft: 5 | 2026-12-03 |
-| 3004 | Thứ Tư Lễ Tro | ⚠️ Cần kiểm tra | 4 | 16 | 80 | draft: 4 | 2026-12-11 |
+| 3004 | Thứ Tư Lễ Tro | ✅ Xong | 4 | 16 | 80 | draft: 4 | 2026-12-11 |
 | 3005 | Thứ Năm sau lễ Tro | ✅ Xong | 3 | 11 | 21 | draft: 3 | 2026-12-11 |
 | 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | draft: 3 | 2026-12-11 |
 | 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | draft: 3 | 2026-12-11 |
