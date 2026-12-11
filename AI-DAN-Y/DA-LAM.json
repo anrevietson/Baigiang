@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-11T02:53:32.420Z",
+ "cap_nhat": "2026-12-11T02:55:28.304Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 466,
-  "xong": 126
+  "chua": 461,
+  "xong": 127,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -849,6 +850,55 @@
    "van_tay_nguon": "2c4814addef0308dba00e0070af52c1b4738b1e6fa1b947203dffb64d42bb6d0",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "3043",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Tư tuần IV Mùa Chay",
+   "so_goi_y": 3,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 29,
+   "ghi_luc": "2026-12-11T02:55:26.848Z",
+   "van_tay_nguon": "ee302e0955e61c4dd221c17ee9a0c434bb304d7bad7bac368bd6a4522742c159",
+   "duyet": {
+    "draft": 3
+   }
+  },
+  {
+   "thu_muc": "3044",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "3045",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "3046",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "3050-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 8,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
