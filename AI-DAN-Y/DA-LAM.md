@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-11T03:02:10.842Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-11T03:02:34.821Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 461 · ✅ Xong 131.
 
@@ -73,11 +73,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | da-duyet: 4 | 2026-12-11 |
 | 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | da-duyet: 3 | 2026-12-11 |
 | 3042 | Thứ Ba tuần IV Mùa Chay | ✅ Xong | 3 | 13 | 22 | da-duyet: 3 | 2026-12-11 |
-| 3043 | Thứ Tư tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 29 | draft: 3 | 2026-12-11 |
-| 3044 | Thứ Năm tuần IV Mùa Chay | ✅ Xong | 3 | 15 | 29 | draft: 3 | 2026-12-11 |
-| 3045 | Thứ Sáu tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 25 | draft: 3 | 2026-12-11 |
-| 3046 | Thứ Bảy tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 23 | draft: 3 | 2026-12-11 |
-| 3050-B | Chúa Nhật V Mùa Chay — Năm B | ✅ Xong | 5 | 22 | 60 | draft: 5 | 2026-12-11 |
+| 3043 | Thứ Tư tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 29 | da-duyet: 3 | 2026-12-11 |
+| 3044 | Thứ Năm tuần IV Mùa Chay | ✅ Xong | 3 | 15 | 29 | da-duyet: 3 | 2026-12-11 |
+| 3045 | Thứ Sáu tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 25 | da-duyet: 3 | 2026-12-11 |
+| 3046 | Thứ Bảy tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 23 | da-duyet: 3 | 2026-12-11 |
+| 3050-B | Chúa Nhật V Mùa Chay — Năm B | ✅ Xong | 5 | 22 | 60 | da-duyet: 5 | 2026-12-11 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
