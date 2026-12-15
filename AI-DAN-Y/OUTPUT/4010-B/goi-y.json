@@ -1,0 +1,967 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4010-B",
+ "celebrationCode": "4010",
+ "ten_le": "Chúa nhật Phục Sinh",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4010-B/026.md",
+   "ly_do": "Trùng 100% với 054.md"
+  },
+  {
+   "duong_dan": "4010-B/049.md",
+   "ly_do": "Trùng 92% với 054.md"
+  },
+  {
+   "duong_dan": "4010-B/032.md",
+   "ly_do": "Bản Mc 16 của Vọng Phục Sinh, không phải Tin Mừng ngày này"
+  },
+  {
+   "duong_dan": "4010-B/038.md",
+   "ly_do": "Bản Mc 16 của Vọng Phục Sinh"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 38 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Phục Sinh: Ngày của Chúa, ngày ta sống lại với Người",
+   "chu_de": "Đức Kitô sống lại thì ta cũng sống lại; ngày thứ nhất trong tuần là Chúa nhật; Rửa tội, Thần Khí và Thánh Thể đưa ta vào chính sự sống ấy.",
+   "loi_chua_nen": {
+    "ref": "Cv 10,40",
+    "doan": "firstReading",
+    "trich": "Nhưng ngày thứ ba, Thiên Chúa đã cho Người sống lại"
+   },
+   "luan_de": "Phục Sinh không chỉ là biến cố của Chúa mà là quà tặng cho ta: Người sống lại để ta cũng được sống lại, và các bí tích khai tâm đưa ta vào ngày ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người sống lại thì ta cũng sống lại",
+     "giai_thich": "Phục Sinh không chỉ cho Chúa mà cho cả ta; ai tin sẽ được thông phần sự sống lại ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/048.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đức Kitô đã sống lại thế nào, thì chúng ta cũng sẽ được sống lại như vậy.",
+       "sha256": "54f577fbfd8570140cd5918b9558093c539e3937bee9409856d67d5603aa8ad4",
+       "bam_dong": "31fa62b33a16fff0c6f30b2bfb06a92fa3e78a70"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/050.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "điều đáng ngạc nhiên và là quà tặng của lễ Phục sinh chính là sự sống lại cũng cho cả chúng ta nữa",
+       "sha256": "5e898c9179e824cc17e45718e69631bf2a748a918cca88b540c991814f28f661",
+       "bam_dong": "4befbaae13f9ce58df74c8c7f412babfb33bf5cb"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "638-655, 989, 1001-1002",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngày đầu tuần là ngày của Chúa",
+     "giai_thich": "Ngày thứ nhất trong tuần mở ra một thời điểm và một công trình tạo dựng mới; ta gọi đó là Chúa nhật.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,1",
+       "doan": "gospel",
+       "trich": "Ngày đầu tuần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/042.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "của một công trình tạo dựng mới",
+       "sha256": "64c6ea4ee6914bfb3de078ea59746eff979d25521d5ba245f9570444b8b2dfc0",
+       "bam_dong": "78baaedbfd98142ec1ab443b0c1f4ac3254d65a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/043.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "thế giới đã khởi sự bước vào một thời điểm mới",
+       "sha256": "6117522f34851c45b4905d392dcbabf37e63beeeb303d3ad71c7820c56129103",
+       "bam_dong": "81a794da9c0d5aa3ed8d40c1523630436a4d6384"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "647, 1167-1170, 1243, 1287",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Rửa tội: chết và sống lại với Đức Kitô",
+     "giai_thich": "Người chịu Rửa tội cùng chết và cùng sống lại với Chúa; Rửa tội cam kết một đời sống mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,1",
+       "doan": "secondReading",
+       "trich": "anh em hãy tìm những sự trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/056.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "baptism commits one to the new life of resurrection",
+       "sha256": "bf0bd21ee12e593564c823d1ee878e5253f5a9001fca3383fa357bcbf933d9c9",
+       "bam_dong": "17a889d1d87149142e8061c044a6695483b87648"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1212",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1214-1222, 1226-1228, 1234-1245, 1254",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thần Khí đã xức dầu cho Người",
+     "giai_thich": "Cũng chính Thần Khí làm Chúa sống lại và xức dầu cho Người nay đổi mới ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 10,38",
+       "doan": "firstReading",
+       "trich": "Thiên Chúa đã dùng Thánh Thần và quyền năng mà xức dầu cho Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/052.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thần Khí làm cho Đức Giêsu sống lại, cũng chính Thần Khí ấy sẽ biến cải chúng ta nên con người mới",
+       "sha256": "3267288a0c351b0fec0de1af3d591cbed5053c156251f45e92961d722dc73203",
+       "bam_dong": "f314fadb785c5d333922ed9b438300d03e66ee2c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/044.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Các con hãy nhận lấy Chúa Thánh Thần",
+       "sha256": "81c849ba48f985994cba2d2dcbb43569b04eb22d905e07f0f4ed218a40e3f3a6",
+       "bam_dong": "f090ef06eb45ac82d244be62134ca3874e99b990"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1286-1289",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ăn uống với Chúa Phục Sinh",
+     "giai_thich": "Các chứng nhân đã ăn uống với Người sau khi sống lại; ta tiếp tục gặp Người trong Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 10,41",
+       "doan": "firstReading",
+       "trich": "chính chúng tôi đã ăn uống với Người sau khi Người từ cõi chết sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/019.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "as he ate and drank with them",
+       "sha256": "1d12826b3e57c2656778e25df498807bdc90727e7b9842ae00bd76eecdf0c544",
+       "bam_dong": "779bf29b1fb034d5d83b6413ac6b2ae491b5cc56"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/055.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Peter himself and others had actually shared a meal with the Risen One",
+       "sha256": "e701372a2e3efafa1bc1ac1fb92f131d244a7f2b637767c051e8e63d867291c7",
+       "bam_dong": "1c29525e7917fc5ed9305ad755b33aa1631d12e6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1322-1323",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv cho kerygma và chứng nhân, Cl cho đời sống người đã sống lại với Đức Kitô, Ga cho ngôi mộ trống và đức tin đầu tiên.",
+   "su_diep": "Chúa đã sống lại để ta cũng sống lại, bắt đầu ngay hôm nay.",
+   "ap_dung": [
+    "Nhớ lại ngày chịu Rửa tội và lặp lại lời hứa khi tuyên xưng đức tin.",
+    "Rước lễ với lòng biết ơn trong Chúa nhật Phục Sinh.",
+    "Chào nhau \"Chúa đã sống lại\" suốt tuần bát nhật."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hai cái nhìn trước ngôi mộ trống: tình yêu giúp thấy",
+   "chu_de": "Cùng một ngôi mộ, Maria, Phêrô và môn đệ được yêu thấy khác nhau; chỉ ai nhìn bằng tình yêu và Lời Chúa mới nhận ra Chúa sống lại.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,8",
+    "doan": "gospel",
+    "trich": "Ông thấy và ông tin"
+   },
+   "luan_de": "Mồ trống chưa phải bằng chứng: Maria thấy mất xác, Phêrô lo đối phó, còn môn đệ được yêu thấy dấu chỉ và tin. Tình yêu cho ta con mắt đọc được dấu chỉ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái nhìn của tình cảm",
+     "giai_thich": "Maria đến mồ để tìm xác chết nên chỉ nghĩ đến điều xấu nhất; cái nhìn ấy làm bà buồn rầu lo lắng chứ không thấy sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,1",
+       "doan": "gospel",
+       "trich": "bà thấy tảng đá đã được lăn ra khỏi mồ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Cái nhìn tình cảm này không giúp thấy được sự thật mà chỉ làm cho bà buồn rầu, lo lắng, khóc lóc.",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "d9741fd9a09073969f5dcd9aceade8f8d099f55a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/051.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "bà đến mồ để tìm xác chết",
+       "sha256": "d5ec5fb339467b19ff02c58e5d1dbea238833880dd6b3fdfa31fd0855a4b0861",
+       "bam_dong": "e0d9748326e1c59268cc79a0cb3e31dccf77f0a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phêrô còn đang lo",
+     "giai_thich": "Phêrô vẫn là người đứng đầu nhưng đầu óc đầy lo âu nên chưa nhận ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,6",
+       "doan": "gospel",
+       "trich": "ông vào trong mồ và thấy những dây băng nhỏ để đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/051.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Với tâm trạng đó, Phêrô khó có thể nhận ra Chúa Giêsu đã sống lại.",
+       "sha256": "d5ec5fb339467b19ff02c58e5d1dbea238833880dd6b3fdfa31fd0855a4b0861",
+       "bam_dong": "9b893a15360d88e48d27265183e9a5630630abb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/039.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Phêrô vẫn là người đứng đầu.",
+       "sha256": "5e7e6409e7e5c363bf3299c4990ca09a63cd7c44f89a21b2271937885c35cfc8",
+       "bam_dong": "5954445007ca78fbee6e49780677eab23cd487fe"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Môn đệ yêu tin vì yêu",
+     "giai_thich": "Tình yêu cho môn đệ con mắt để đọc dấu hiệu và hiểu sự việc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/039.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tình yêu đã cho cặp mắt ông đọc được các dấu hiệu, và tâm trí ông thấu hiểu sự việc.",
+       "sha256": "5e7e6409e7e5c363bf3299c4990ca09a63cd7c44f89a21b2271937885c35cfc8",
+       "bam_dong": "a15a5bf47932fc558851f2822ca1b36f1cbfd949"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/051.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chỉ có tình yêu đích thực từ đáy tâm hồn mới làm cho người ta dễ nhận ra Chúa Kitô Phục sinh",
+       "sha256": "d5ec5fb339467b19ff02c58e5d1dbea238833880dd6b3fdfa31fd0855a4b0861",
+       "bam_dong": "78f18557a2ab10b353f7fe7b298ab2dfb3be7fb8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khăn liệm là dấu chỉ",
+     "giai_thich": "Khăn xếp riêng loại bỏ giả thuyết trộm xác và là dấu chỉ của một trật tự mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,7",
+       "doan": "gospel",
+       "trich": "khăn này không để lẫn với dây băng, nhưng cuộn lại để riêng một chỗ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/025.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "chính cách xếp đặt cái vải liệm xem ra là dấu chỉ của một thực tại vô hình mới",
+       "sha256": "a90d330edee73243e27b42736564d0cd7e45b97996c9b43392aa37ac51c36963",
+       "bam_dong": "cf1893436eea1da71a63031818c86fd2bcb98d98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/043.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "kẻ trộm sẽ chẳng lợi gì mà lấy băng vải",
+       "sha256": "6117522f34851c45b4905d392dcbabf37e63beeeb303d3ad71c7820c56129103",
+       "bam_dong": "cff77d2a0a2a485b68da8db2784768ab9bfc94ff"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mồ trống chỉ là dấu, Lời Chúa mới soi sáng",
+     "giai_thich": "Mồ trống tự nó không chứng minh Phục Sinh; thấy theo nghĩa tin là bắt đầu hiểu Thánh Kinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,9",
+       "doan": "gospel",
+       "trich": "các ông còn chưa hiểu rằng, theo Kinh Thánh, thì Người phải sống lại từ cõi chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/014.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Of itself it does not prove the Resurrection but raises the question about the body of Jesus.",
+       "sha256": "df4872b02f42893e797c6817865e2d1f37c908e224207458939de2b104b3f6da",
+       "bam_dong": "c4508f6024bd1eb324f5158a15382757dd246f6c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/025.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Thánh sử xác định rằng thấy, theo nghĩa tin, chính là bắt đầu hiểu Thánh kinh.",
+       "sha256": "a90d330edee73243e27b42736564d0cd7e45b97996c9b43392aa37ac51c36963",
+       "bam_dong": "3c5deb9e956cafad2e760c62669a6ae9932b24d4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga cho cảnh ngôi mộ, Cv cho lời chứng sau Phục Sinh, Cl cho đời sống người đã tin.",
+   "su_diep": "Tình yêu giúp ta thấy; xin cho ta yêu Chúa như môn đệ được yêu.",
+   "ap_dung": [
+    "Xin ơn nhìn biến cố trong đời bằng đức tin.",
+    "Đọc Ga 20 chậm rãi với câu hỏi: tôi giống Maria, Phêrô hay Gioan?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chúng tôi là chứng nhân: lời rao giảng của Phêrô",
+   "chu_de": "Phêrô tóm tắt đời Chúa và kêu gọi tin; các tông đồ làm chứng bằng cả mạng sống, còn ta làm chứng bằng cuộc sống mới.",
+   "loi_chua_nen": {
+    "ref": "Cv 10,39",
+    "doan": "firstReading",
+    "trich": "chúng tôi là chứng nhân tất cả những gì Người đã làm"
+   },
+   "luan_de": "Bài giảng của Phêrô là mẫu của mọi lời rao giảng: kể việc Chúa, báo Người sống lại, mời tin. Sau các tông đồ, Hội Thánh và từng người được mời làm chứng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kerygma của Phêrô",
+     "giai_thich": "Bài giảng truyền giáo tóm đời Chúa, cái chết, sự sống lại và lời mời tin; tin vào đó là bước đầu làm Kitô hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Lời rao giảng này của Phêrô được các nhà Thánh Kinh gọi là Kerygma, tức là bài giảng truyền giáo.",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "bd5d8940097dc6334f544f3ea70ac89dce33c659"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Tin vào nội dung Kerygma là bước đầu tiên và là điều quan trọng cơ bản để trở thành Kitô hữu.",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "52adc6863dc273454de1d3ba3c0fdf1edf70cbcf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Các tông đồ làm chứng bằng mạng sống",
+     "giai_thich": "Chỉ các tông đồ là chứng nhân đúng nghĩa vì đã thấy Chúa chết và sống lại; các ngài lấy mạng sống bảo đảm cho lời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 10,42",
+       "doan": "firstReading",
+       "trich": "Người đã truyền cho chúng tôi rao giảng cho toàn dân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/053.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Các Tông đồ đã làm chứng về sự kiện đặc biệt ấy và các ngài đã lấy mạng sống mình làm bảo chứng",
+       "sha256": "825a09662fe0c52e3a70324b81f2fc43cf566fbd8c936ffee7b7ceff7a392740",
+       "bam_dong": "045e2352a224951d6cb0d9d980e743d1eed8531d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "các ngài đã cùng sống với Đức Giêsu, đã thấy Ngài chết và thấy Ngài sống lại",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "adef415893c7edbe8178c8c3392d18c79c63c50f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ta làm chứng bằng cuộc sống mới",
+     "giai_thich": "Làm chứng bằng cảm nghiệm: sống hạnh phúc, tự do, tràn hy vọng; đừng hài lòng với đức tin lý thuyết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "sống làm sao cho người ta biết chúng ta đang sống một cuộc sống mới, chúng ta hạnh phúc, chúng ta tự do",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "15430b43205bfd8253a6fa53fabc1ec43675aa08"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/045.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đừng bao giờ hài lòng với một đức tin lý thuyết và hình thức",
+       "sha256": "7e1ca9d340a5c2aa3b84b822c9a701f9162593d73af9665e423cc4c910a7a3f5",
+       "bam_dong": "3874e4292f519029345a4629571bb8ce633e487e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hội Thánh là chứng cớ",
+     "giai_thich": "Sự hiện hữu của Hội Thánh và của Kitô giáo là bằng chứng mạnh nhất cho Chúa sống lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/040.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chứng cớ mạnh mẽ nhất cho sự sống lại của Chúa Giêsu là sự hiện hữu của Hội Thánh",
+       "sha256": "72d3e39533ba7ff795b275d00e01bef62b1d1bc215b562754df0cd3abe3a24ef",
+       "bam_dong": "a1bd59cffb34cd2c8420bbdfa1db7348286ed1d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/045.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Kitô giáo chính là bằng chứng lịch sử cho sự kiện Phục sinh của Chúa Kitô",
+       "sha256": "7e1ca9d340a5c2aa3b84b822c9a701f9162593d73af9665e423cc4c910a7a3f5",
+       "bam_dong": "6049a27d3132faa964be3056ec756bae5016bb7e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Làm chứng mà không kiêu căng",
+     "giai_thich": "Chắc chắn chỗ dựa là Chúa Phục Sinh nhưng không được khinh chê người chưa có niềm tin ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "chúng ta không nên kiêu căng, cũng không nên khinh chê những người khác",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "c57614197c06b8b1a4b7fba7aa60b05a47f5073f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv là lời giảng; Cl cho căn bản đời sống; Ga cho chứng nhân đầu tiên trước mồ trống.",
+   "su_diep": "Ta là chứng nhân khi sống như người đã sống lại.",
+   "ap_dung": [
+    "Kể cho một người thân một điều Chúa đã làm trong đời mình.",
+    "Sống tuần này với một việc tốt cụ thể làm chứng cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Những ngôi mộ trong đời ta",
+   "chu_de": "Có những ngôi mộ chôn ước mơ, hy vọng; Chúa Phục Sinh lăn tảng đá ra và mời ta dám chôn đi điều phải chôn để sống mới.",
+   "loi_chua_nen": {
+    "ref": "Cl 3,3",
+    "doan": "secondReading",
+    "trich": "Vì anh em đã chết, và sự sống anh em được ẩn giấu với"
+   },
+   "luan_de": "Mỗi người có những tảng đá và ngôi mộ riêng. Phục Sinh không xóa chúng mà làm cho chúng mở ra thành khởi đầu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Những ngôi mộ chôn ước mơ",
+     "giai_thich": "Đời ta có những ngôi mộ chôn vùi ước mơ và hy vọng; Chúa bảo đừng sợ chúng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/047.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Những ngôi mộ chôn vùi bao ước mơ, hy vọng",
+       "sha256": "51132958931ec00b9da242ce89ff0890096849816934849a476bcd4a5ca6a807",
+       "bam_dong": "4c37e71e1d6468359b6daf62b31e3722574e0693"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/035.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đừng sợ những ngôi mộ.",
+       "sha256": "5040e1712ac98d9cbb7278918b218bbcf93045fc81ac9b603c0ef8606812e76f",
+       "bam_dong": "24f6579b8274670e84818d8e0d16644274d1d19b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tảng đá được lăn đi",
+     "giai_thich": "Tảng đá che mộ và tâm trí ta chỉ Thiên Chúa dỡ được; Người lăn nó để chuẩn bị ta sống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,1",
+       "doan": "gospel",
+       "trich": "bà thấy tảng đá đã được lăn ra khỏi mồ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/036.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa vần sang một bên tảng đá nó đóng kín tâm trí chúng ta",
+       "sha256": "e47842305da6af02aa18d52bbd958a2a7c8c50e2a9b2cfdcf522662d52310d64",
+       "bam_dong": "f607e52479c1800c6e61badd57348d08a0b40ec4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/041.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chỉ mình Thiên Chúa mới có thể hủy bỏ được sức nặng ghê gớm của cái chết đang đè nặng trên nhân loại.",
+       "sha256": "82a06f9fa1d36d0d58b7a7b0a3d311dd48c074a744f17ece85330b986311c64e",
+       "bam_dong": "a4fddca40b589af2aef0221b2db59f803cbe4356"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dám chôn điều phải chôn",
+     "giai_thich": "Muốn sống mới phải để con người cũ chết đi, như Chúa chỉ sống lại sau khi đã chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/047.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "dám chôn đi điều phải chôn, mất đi điều phải mất",
+       "sha256": "51132958931ec00b9da242ce89ff0890096849816934849a476bcd4a5ca6a807",
+       "bam_dong": "4bcd536a6170b3e5a36b748a1fc0a21493782346"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/052.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ta chỉ có được sự sống mới sau khi chết đi con người cũ",
+       "sha256": "3267288a0c351b0fec0de1af3d591cbed5053c156251f45e92961d722dc73203",
+       "bam_dong": "f8ec04a74f128266255450c5ef6a24181c704405"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đã chiến thắng, hãy lau nước mắt",
+     "giai_thich": "Chiến thắng đã giành được; Chúa giúp ta lau khô nước mắt sau thất bại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng ta đã giành được chiến thắng rồi",
+       "sha256": "5e898c9179e824cc17e45718e69631bf2a748a918cca88b540c991814f28f661",
+       "bam_dong": "bbb0aebf79da5a29810baa70bfa33d77e7a93fc8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/031.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "lễ Phục sinh kêu mời chúng ta hãy để cho Đức Kitô giúp chúng ta lau khô những giọt nước mắt",
+       "sha256": "231a90060d099a1aa0a40dd65eb862c4677ca82a6f61ea3cd49d62c86af50aba",
+       "bam_dong": "b7b2f2f6f757e0353421eb46989d5f5937c5867d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ánh sáng thắng bóng tối",
+     "giai_thich": "Cây nến Phục Sinh tiêu hao mình để chiếu sáng; ta cũng chết cho tội để sống đời mới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/034.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức Kitô Phục Sinh là sự sống mới đã chiến thắng sự chết.",
+       "sha256": "11ebde9e2180e63822ca2bba2858fcbc18bb7e8b3e5b3bb708011e38d9a76f6f",
+       "bam_dong": "461539899908e4d4cfccc703ff12927cdd063d34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/034.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chịu chết cho tội lỗi, để ta sống một đời sống mới",
+       "sha256": "11ebde9e2180e63822ca2bba2858fcbc18bb7e8b3e5b3bb708011e38d9a76f6f",
+       "bam_dong": "19df6829b39b7f026bb0bf43f46d2fe7bd89ead7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cl nói ta đã chết và sự sống ẩn trong Thiên Chúa; Ga cho tảng đá được lăn; Cv cho kêu gọi tin.",
+   "su_diep": "Ngôi mộ nào của ta cũng có thể mở toang nếu ta phó cho Chúa.",
+   "ap_dung": [
+    "Gọi tên một tảng đá đang chắn đời mình và dâng lên Chúa.",
+    "Từ bỏ một thói quen cũ trong mùa Phục Sinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Tìm những sự trên trời: con người mới và men mới",
+   "chu_de": "Đã sống lại với Đức Kitô, ta phải sống khác: nhìn mọi sự bằng mắt đức tin, bỏ men cũ của tội và sống đời tình yêu.",
+   "loi_chua_nen": {
+    "ref": "Cl 3,4",
+    "doan": "secondReading",
+    "trich": "bấy giờ anh em sẽ xuất hiện với Người trong vinh quang"
+   },
+   "luan_de": "Phaolô nói sự sống mới của ta ẩn giấu trong Thiên Chúa. Điều đó thay đổi cách ta nhìn, cách ta sống và cách ta chịu thử thách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai cách sống trước và sau Rửa tội",
+     "giai_thich": "Sau Rửa tội ta sống theo tiêu chuẩn của Đức Kitô chứ không theo trần gian; đó là con người hoàn nguyên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/053.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Trước và sau khi được dội nước trên đầu hay được dìm trong nước, là hai cách sống hoàn toàn khác nhau",
+       "sha256": "825a09662fe0c52e3a70324b81f2fc43cf566fbd8c936ffee7b7ceff7a392740",
+       "bam_dong": "5e7bf4390ed09c02ad148ab19518fd563f328f01"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/052.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "con người mới chính là con người hoàn nguyên",
+       "sha256": "3267288a0c351b0fec0de1af3d591cbed5053c156251f45e92961d722dc73203",
+       "bam_dong": "4df32dac22eddac8882a7f02a45dfa1851a268f3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con mắt đức tin",
+     "giai_thich": "Ơn đầu tiên cần xin là biết nhìn mọi sự bằng con mắt đức tin, như Phaolô trong tù nói sống là Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "biết nhìn mọi sự bằng cặp mắt đức tin",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "a13b2c43dd9eaf5b9a0cfeb21259326a690a1e1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/054.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Đối với tôi, sống là Đức Kitô và chết là một mối lợi",
+       "sha256": "3a4e4ac30c0dac2aa55778a43ed3b940751c2d2e89894a7f327f5b55ca20e15b",
+       "bam_dong": "58014d2040c0253f13513e0045b9dc8ee8ab7131"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ men cũ",
+     "giai_thich": "Như người Do Thái bỏ men cũ trước lễ Vượt Qua, Kitô hữu phải bỏ mọi dấu vết tội trong đời mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/058.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the Corinthians should take care to rid their lives of the old influence of sin and celebrate the feast with sincerity and truth",
+       "sha256": "7adac0eb57a49cb7a68f9f66699b66c997fc69cbabb4715aa066f862c9528127",
+       "bam_dong": "0599404307521e959920168ee055cf843b280587"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/057.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "the Christian must remove all traces of sin from his life",
+       "sha256": "183336f338737ddf366a788365a5a5df6bb2beda9a73231d7cdef861f3cbfb62",
+       "bam_dong": "dc779a04b3fe7effe4a12d42c9e9db0c23dab9c0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sức mạnh trong thử thách",
+     "giai_thich": "Niềm tin vào sự sống lại là sức mạnh trong cám dỗ; hạt lúa phải mục thì mới nảy mầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/048.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Niềm tin tưởng vào sự sống lại còn là một nguồn sức mạnh cho chúng ta trong những cám dỗ và thử thách.",
+       "sha256": "54f577fbfd8570140cd5918b9558093c539e3937bee9409856d67d5603aa8ad4",
+       "bam_dong": "db78330b21553591e0c0c12429aea8b9451cfb1d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4010-B/048.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Hạt lúa cần phải mục nát đi thì mới nảy mầm, lớn lên, đâm bông và kết trái.",
+       "sha256": "54f577fbfd8570140cd5918b9558093c539e3937bee9409856d67d5603aa8ad4",
+       "bam_dong": "e6f5f4d1f3ab87bddc0b9678637e9ba322d0e359"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cl 3 là bài trọng tâm; 1 Cr 5 (bài thay thế) cho hình ảnh men mới; Ga cho đức tin của môn đệ.",
+   "su_diep": "Đã sống lại với Đức Kitô, hãy sống như người thuộc về Người.",
+   "ap_dung": [
+    "Chọn một tật xấu để \"bỏ men cũ\" tuần này.",
+    "Cầu nguyện mỗi sáng xin nhìn ngày mới bằng mắt đức tin."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4010-B/loi-chua.json",
+  "sha256": "0a58f6b489d399b4014a67e11563bedcd90eac9b9f7a26659fb38d515c72452d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 38,
+  "so_doc_lap": 36,
+  "van_tay": "22e8253617f9a60e21afb4ee9800b64d3fc2d4d12321fb6f8ac5db960809baab"
+ },
+ "van_tay_nguon": "af4dbf86208d9b8e9e86e90bf61ce6cb87d8c8dd8f8f0299dbee24a88304f52a",
+ "ghi_luc": "2026-12-15T04:10:31.389Z"
+}
