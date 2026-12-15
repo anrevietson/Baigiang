@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-15T04:13:47.597Z",
+ "cap_nhat": "2026-12-15T09:57:25.162Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 446,
-  "xong": 146
+  "chua": 441,
+  "xong": 147,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -1086,6 +1087,55 @@
    }
   },
   {
+   "thu_muc": "4012",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Tư tuần bát nhật Phục Sinh",
+   "so_goi_y": 4,
+   "so_luan_diem": 18,
+   "so_bai_da_doc": 22,
+   "ghi_luc": "2026-12-15T09:57:23.347Z",
+   "van_tay_nguon": "716edb42c1adf5e0e3626f8580a8baf29fecb330594b8539d6239a0b9cbc4cc0",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
+   "thu_muc": "4013",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "4014",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "4015",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "4016",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5011-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần I Mùa Thường Niên",
@@ -1417,11 +1467,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-15T04:13:46.838Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
