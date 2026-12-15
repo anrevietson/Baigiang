@@ -1,0 +1,1377 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4034",
+ "celebrationCode": "4034",
+ "ten_le": "Thứ Năm tuần III Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4034/006.md",
+   "ly_do": "Trùng 96% với 007.md."
+  },
+  {
+   "duong_dan": "4034/011.md",
+   "ly_do": "Trùng 81% với 050.md."
+  },
+  {
+   "duong_dan": "4034/035.md",
+   "ly_do": "Trùng 88% với 032.md."
+  },
+  {
+   "duong_dan": "4034/047.md",
+   "ly_do": "Trùng 97% với 050.md."
+  },
+  {
+   "duong_dan": "4034/049.md",
+   "ly_do": "Trùng 93% với 052.md."
+  },
+  {
+   "duong_dan": "4034/057.md",
+   "ly_do": "Trùng 94% với 052.md."
+  },
+  {
+   "duong_dan": "4034/032.md",
+   "ly_do": "Trùng một phần 65% với 030.md, cùng nội dung."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4034 và bộ Lời Chúa của catholic-cal-vn (Cv 8,26-40; Tv 65,8-9.16-17.20; Ga 6,44-51)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Philipphê và viên thái giám: làm sao hiểu nếu không ai chỉ giáo?",
+   "chu_de": "Thiên thần sai Philipphê ra đường vắng gặp viên thái giám Êthiôpi đang đọc Isaia mà không hiểu; Philipphê giải nghĩa, rao giảng Đức Giêsu và làm phép rửa cho ông.",
+   "loi_chua_nen": {
+    "ref": "Cv 8,31",
+    "doan": "firstReading",
+    "trich": "Làm sao tôi hiểu được, nếu không ai chỉ giáo cho tôi"
+   },
+   "luan_de": "Đức tin là ơn Chúa ban thường qua trung gian một con người: ta cần người chỉ giáo Lời Chúa, và ta cũng được mời làm người chỉ giáo ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ra đường vắng, Tin Mừng đi trên đường",
+     "giai_thich": "Thiên thần sai Philipphê đi mạn nam trên con đường vắng vẻ; Tin Mừng không ở trong Đền Thờ mà gặp gỡ ngay trên đường, vượt Giuđê tới thế giới dân ngoại.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 8,26",
+       "doan": "firstReading",
+       "trich": "Hãy chỗi dậy, đi về mạn nam, theo con đường từ Giê-ru-sa-lem xuống Ga-xa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Hôm nay chúng ta sắp suy gẫm về một bước nhảy vọt mới",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "2ccc38bde3b8937b2261a43595b01bbe78b84e6d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tin Mừng trên đường đi, và không phải ở trong Đền thờ",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "8e02ef50b389a6e7f4fa8c8cff3db866eb16fa8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "use of the journey shows the spread of the Church from Judea",
+       "sha256": "925002b303b3f499c8691f99f7e9385b06720378897b2ab5e22cd30bdfcdcf92",
+       "bam_dong": "90265998a727b4e2e68c4294d86af68c5b9c38a4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cần người chỉ giáo",
+     "giai_thich": "Thánh Thần bảo Philipphê chạy theo xe; viên thái giám đọc Thánh Kinh mà không hiểu: cần những thầy dạy được soi sáng, và đó cũng là thách đố cho người làm thầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 8,30",
+       "doan": "firstReading",
+       "trich": "Ngài có hiểu được điều ngài đọc không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Việc thiên sứ thúc giục ông Philiphê đến với quan thái giám",
+       "sha256": "432c1ec8086ce471dc0c8b098ccdd6e8f13445851dd9aba8c3c90f77f5cf622b",
+       "bam_dong": "c3d2be50947e7ac30936d358126c5fabb7a0c907"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thánh Thần bảo Phi-lip-phê",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "a61b5c8c59fe47af63b858fc128dac106ac7b2ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "There is need of enlightened teachers",
+       "sha256": "f8d569ecfa10a44612f61ea0385335b2db0cf5f4562979f9b5604b3705c39627",
+       "bam_dong": "c583b85ce08bf57ff44d4bce02dd35fa50a9b7a2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người Tôi Tớ đau khổ chính là Đức Kitô",
+     "giai_thich": "Đoạn Isaia nói về Người Tôi Tớ chịu đau khổ; Philipphê giải thích đó là Đức Giêsu, đau khổ chỉ là bước chuyển tới niềm vui Phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 8,32",
+       "doan": "firstReading",
+       "trich": "Như con chiên bị đem đi làm thịt, Người phải điệu đi"
+      },
+      {
+       "ref": "Cv 8,35",
+       "doan": "firstReading",
+       "trich": "Phi-líp-phê mở miệng rao giảng Tin Mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Người Êtiôpi đang đọc Thánh kinh",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "54d907de9b479cd6a0c04d0f587cb0f58d9c85e9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Philip explains that the Servant of the book of Isaiah",
+       "sha256": "949fddd7196fa1ec5e674ae319f9187563937964c51d5d50c628d0cb1a1fc860",
+       "bam_dong": "0c77b44f392302ce3eaa767ec0acf8e3d0193205"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The passage of Isaiah was one of the Suffering Servant passages",
+       "sha256": "471d0ed22a5cf1a8f9e79a10a0ba46ab85d396933329db1599fe85a406e6aa66",
+       "bam_dong": "b0185289c5908b6f79ff847a615b01a5735f1587"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Sự hạ mình của Chúa Giêsu, sự thất bại mặt ngoài",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "f4c076f7120422c81d840479b10d4a93095027e7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có gì ngăn trở tôi chịu phép rửa không?",
+     "giai_thich": "Đường dự tòng: một vấn nạn của đời sống, một lời giải đáp trong Lời Chúa được Hội Thánh giải thích, rồi gặp Chúa trong dấu chỉ bí tích.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 8,36",
+       "doan": "firstReading",
+       "trich": "Này nước đây, có gì ngăn trở tôi chịu phép rửa không"
+      },
+      {
+       "ref": "Cv 8,38",
+       "doan": "firstReading",
+       "trich": "cả hai đi xuống nước"
+      },
+      {
+       "ref": "Tv 65,16",
+       "doan": "psalms",
+       "trich": "Chúa đã làm cho linh hồn tôi những điều trọng đại biết bao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Này, trước đây, có gì ngăn trở tôi chịu phép rửa không",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "05694184b333b2dc11b8c0d5249c25fa5c866e94"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đây là điểm chót của bước dự tòng",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "784b3629f0e51eb0e89f0471c3b84741ea1ac256"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Một vấn nạn được đề ra, do các biến cố",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "7ab1963e900982de39358b07de164f2c744c5ade"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hân hoan lên đường và làm trung gian đức tin",
+     "giai_thich": "Người Êtiôpi hân hoan tiếp tục hành trình; ngày nay mỗi Kitô hữu cũng phải là trung gian ơn đức tin cho người quanh mình bằng sự sống của Đức Kitô trong ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 8,35",
+       "doan": "firstReading",
+       "trich": "rao giảng Tin Mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Người Êtiôpi hân hoan tiếp tục hành trình",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "b09a6abf0e72ef1c4edeac28703600d6e35fe576"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Philiphê là trung gian của đức tin đối với quan thái giám",
+       "sha256": "432c1ec8086ce471dc0c8b098ccdd6e8f13445851dd9aba8c3c90f77f5cf622b",
+       "bam_dong": "61c085606ad0cffb550fd624a1f56278a58ac3ba"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 65: Phàm ai tôn sợ Chúa, hãy đến mà nghe tôi kể lại những điều trọng đại Chúa làm; Ga 6,44: Cha lôi kéo ta đến với Con.",
+   "su_diep": "Chúa dùng người này dẫn người kia đến với Người: hãy sẵn sàng làm Philipphê cho ai đó.",
+   "ap_dung": [
+    "Tìm một người có thể giải nghĩa Lời Chúa cho mình, hoặc giúp một người hiểu Lời Chúa.",
+    "Dành mười phút mỗi ngày đọc Kinh Thánh với tâm thế “xin Chúa chỉ giáo”."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chẳng ai đến với Ta nếu Cha không lôi kéo",
+   "chu_de": "Đến với Chúa Giêsu là ơn Chúa Cha lôi kéo, nhưng đòi hỏi sự hợp tác tự do của ta; Thiên Chúa dùng muôn cách để kéo ta lại.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,44",
+    "doan": "gospel",
+    "trich": "Không ai đến được với Ta, nếu Cha"
+   },
+   "luan_de": "Đức tin là ơn Chúa Cha khởi xướng và là sự đáp trả tự do của ta: ta chỉ cần ngoan ngoãn để Người lôi kéo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sức hút bí nhiệm của đức tin",
+     "giai_thich": "Hiểu biết và cảm nghiệm về Chúa Giêsu không do sức riêng mà là ơn Chúa; đức tin là ơn Chúa ban, thường qua một trung gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,44",
+       "doan": "gospel",
+       "trich": "Không ai đến được với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tư tưởng nầy giúp ta hiểu được lời Chúa trong Tin Mừng hôm nay",
+       "sha256": "432c1ec8086ce471dc0c8b098ccdd6e8f13445851dd9aba8c3c90f77f5cf622b",
+       "bam_dong": "0e9583ce17c65abc655042b6607a13b910d5bcb3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The attraction of faith is a mysterious thing",
+       "sha256": "65615b99a530d6b2bae9989ded7c37d6af5f80512ba2ddd6af537d32926edd99",
+       "bam_dong": "e49de68a97c80822509f22ac8133780a3074b528"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/054.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus insists that the Father brings us to him",
+       "sha256": "50097611d6ca9904959bb342a59e55ee293fcc67317530dcad92caf5a7da9445",
+       "bam_dong": "6962e55dca8b35e2ec28977c4e16e9e165aa67dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai phía cùng hợp tác",
+     "giai_thich": "Phía Thiên Chúa là ơn lôi kéo và dạy dỗ; phía con người là nghe và đón nhận giáo huấn; hai hoạt động đều cần thiết.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,45",
+       "doan": "gospel",
+       "trich": "Mọi người sẽ được Thiên Chúa dạy bảo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Phía Thiên Chúa : Thiên Chúa ban ơn",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "6388b9128f149e5efb424a331501e491c09527b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Phía con người : phải",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "296c2b0678b874862b82b572e4e8d11d96faff2d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "Thực sự, Đức Giêsu muốn làm nổi bật sự cần thiết tuyệt đối của ân sủng",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "32222809f1ba9f43e84921b0b3abdffe15a8243d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Huyền nhiệm của tự do con người",
+     "giai_thich": "Ơn soi sáng ban cho mọi người nhưng ai cũng có thể chống lại; chỉ người chấp thuận lắng nghe Chúa Cha mới đến với Chúa Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,45",
+       "doan": "gospel",
+       "trich": "Ai nghe lời giáo hoá của Cha, thì đến với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Đó là hoạt động của Thiên Chúa",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "39c39787758708b1a81abc4572312d3a03b8495b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Nhưng trước ơn soi sáng của Thiên Chúa",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "f4a3139fb6d14970d3a0c18b1b384733773585a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Lạy Chúa, con có lắng nghe tiếng Chúa không",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "d6135ccd15fd3f6ec665195b1c207a61fd091bf2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "là điều Thiên Chúa yêu thương luôn tạo điều kiện",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "dc1fee795c485f873c945bf4a966b79130e73504"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa lôi kéo bằng muôn cách",
+     "giai_thich": "Tiếng thánh ca đã kéo Paul Claudel vào nhà thờ; Chúa nói với ta cả bằng ngôn ngữ của người câm; ta chỉ cần ngoan ngoãn bước theo và nhớ lại những lần đã bỏ lỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,44",
+       "doan": "gospel",
+       "trich": "Không ai đến được với Ta, nếu Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Hôm qua, chúng ta đã hiểu ích lợi của việc đến với Chúa",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "ddfb82e5c97cbad630f288c928136ef939d8282a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Một buổi chiều rảnh rỗi, văn hào Paul Claudel",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "40097ce53285cebca0f93a7f24cd1c3f61299724"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/050.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Người câm không nói được",
+       "sha256": "8168532e5c98903e549dee763c542e9c1f0fbd0269e4b01b22e8d6f461366242",
+       "bam_dong": "8d1f76ba6f944ad1e4c9ce5fa26ee5e8971bec4d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chỉ Đấng đến từ Thiên Chúa đã thấy Cha",
+     "giai_thich": "Đức Giêsu không phải một ý thức hệ mà là một Ngôi vị Thiên Chúa thấm nhập lịch sử; nhờ Người ta được dẫn vào cảnh vực Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,46",
+       "doan": "gospel",
+       "trich": "Không một ai đã xem thấy Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "Đức Giêsu có ý định mang đến cho chúng ta một điều gì hoàn toàn khác với một ý thức hệ",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "f6c63a7ed8597755dcf15adf4a1f8a30bb698e50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "Nhờ Đức Giêsu, ta thực sự được dẫn vào cảnh vực Thiên Chúa",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "8a2daf5f11998272a3e86f7f457b2c76ca387c97"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 8,26-40: Thánh Thần và thiên thần lôi kéo Philipphê đến với viên thái giám; Tv 65: Chúa không hắt hủi lời tôi nguyện.",
+   "su_diep": "Để Chúa Cha lôi kéo: đừng cố chấp, hãy ngoan ngoãn bước theo.",
+   "ap_dung": [
+    "Nhớ lại một lần Chúa “kéo” mình về và tạ ơn Người.",
+    "Hôm nay để ý một dấu hiệu nhỏ Chúa gửi đến trong ngày."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ta là bánh hằng sống từ trời xuống",
+   "chu_de": "Thiên Chúa là nguồn sự sống; Chúa Giêsu dám tuyên bố mình là bánh hằng sống vì Người là Thiên Chúa hằng sống; ai ăn bánh này được sống muôn đời ngay bây giờ.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,51",
+    "doan": "gospel",
+    "trich": "Ta là bánh hằng sống từ trời xuống"
+   },
+   "luan_de": "Man-na nuôi thân xác rồi cũng chết; bánh Chúa Giêsu ban đem sự sống muôn đời và bảo đảm sống lại ngày sau hết.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nguồn sự sống là Thiên Chúa",
+     "giai_thich": "Ta đang sống nhưng hiểu rất mờ về sự sống; Kinh Thánh trả lời sự sống bởi Thiên Chúa, Đấng hằng sống, và Chúa Giêsu quả quyết Người là sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,47",
+       "doan": "gospel",
+       "trich": "Ai tin vào Ta thì có sự sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Tất cả chúng ta đều đang sống",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "008392c517296178bc31ed6a9ff815e638db6f1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thiên Chúa tự mạc khải",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "dbf3eacbb3aee135afbcf275477cc8677f242fc8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Trong Tân ước, Chúa Giêsu quả quyết",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "03afea3b3f09d309fbf9c73ffc2e7ab2e16a0dd8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa dám nói vì Người là Thiên Chúa hằng sống",
+     "giai_thich": "Không có đấng thần minh nào khác dám nói “Ta là bánh hằng sống”; Chúa có nền tảng và đã chứng minh bằng việc làm; sức mạnh Thánh Thể như hạt giống nảy mầm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,48",
+       "doan": "gospel",
+       "trich": "Ta là bánh ban sự sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Những dữ kiện đó đủ làm bằng chứng nền tảng",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "5df711c22baa22649a819b96141850673b3d113b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Anh chị em đã cảm thấy sức mạnh",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "6098dede9bdd9fdf6ccd1a92191160cf45262d92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/010.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Anh chị em có đọc được ở đâu hay nơi một tôn giáo nào khác",
+       "sha256": "f3cf141aa58678009f2acc961756dcd1af78a4db86e53f1958b99fd804ddd74c",
+       "bam_dong": "11a05558088ed75dee6e2e4c9920629221376212"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Man-na đã chết, bánh này khỏi chết",
+     "giai_thich": "Từ cây trường sinh nơi vườn địa đàng tới cây sự sống trong sách Khải huyền, Chúa Giêsu trả lại sự sống bất diệt qua đức tin và Thánh Thể; man-na chỉ nuôi sống tự nhiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,49",
+       "doan": "gospel",
+       "trich": "Cha ông các ngươi đã ăn man-na trong sa mạc và đã chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Tổ tiên các ông đã ăn man-na trong sa mạc",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "7f8ff67e9eb99d50f9057a83bd545d259f9e2b8b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Sách Sáng thế, cuốn sách đầu tiên",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "95e40727b17ded2abbb399f03b8bdcb02abf25ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Thế mà, ở đây, Đức Giêsu quả quyết rằng",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "eceb980c23673a5efe11b545b5b3d402c26b5a04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "is the spiritual bread which will endure to heaven",
+       "sha256": "b7f1a2fb0ca4cc00a7a5582ff38e7d49d049a7f61c66a1cd847cd2a5cbbd097b",
+       "bam_dong": "4d69cb97d5e18611a5f9ad5c07a0b2a1e528a2b6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống muôn đời ngay từ bây giờ",
+     "giai_thich": "Của ăn Thánh Thể nhận trong đức tin giúp ta chiếm hữu ngay bây giờ sự sống muôn đời mà cái chết thể lý không có quyền trên đó; vui mừng và tạ ơn là tình trạng thông thường của Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "Ai ăn bánh này, sẽ sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "Có thể ta sẽ phản đối bằng cách viện cớ",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "e068729c2e3be692d8731ecf00523d6657bbe4c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "Kitô giáo là như thế nào",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "799e2bde9ce43e8f6623792b856cbda5ba64aa05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus continues to identify himself as the bread of life",
+       "sha256": "b45b148fb4ed4f18fefc5a53617dde4e7fe0af863aaf33d8b1edc54e2017404d",
+       "bam_dong": "f9dcd2700be8d5f1d0ebebce72fe68dded79fbbc"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tin để được sống lại",
+     "giai_thich": "Tin và sống niềm tin bảo đảm phần rỗi đời đời; hãy tuyên xưng “Amen” trước khi rước lễ và khao khát Chúa như người đói muốn ăn, khát muốn uống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,44",
+       "doan": "gospel",
+       "trich": "Ta sẽ cho họ sống lại trong ngày sau hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tin nhận Chúa Giêsu, và sống niềm tin ấy bằng cách duy trì",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "287436485203ca994697853b072e20338b3f0c7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Tin là điều kiện cần phải có để được hiệu quả siêu nhiên",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "3d5805cad479b88014c51af2a48e00487747f7fd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúa Giêsu tự hiến mình làm của ăn trường sinh cho chúng ta",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "e30d35d359bc66a6488acf126eebabbc72c288e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus identifies himself with the Bread of Life",
+       "sha256": "fe931746e86b660b7ffa3783ffa02ed8fa4aaa7179a716045d93565550fc535b",
+       "bam_dong": "e17c7adb494223d63ef8ff42b4ae3d041032727b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 65: Chúa đã ban cho linh hồn chúng tôi được sống; Cv 8,26-40: người Êtiôpi tìm thấy sự sống nơi Đức Kitô qua phép rửa.",
+   "su_diep": "Chỉ Chúa Giêsu mới nuôi nổi cơn đói sự sống của con người, bây giờ và đến muôn đời.",
+   "ap_dung": [
+    "Đọc câu “Ta là bánh hằng sống” và chiêm niệm một phút trước khi rước lễ.",
+    "Khi đáp “Amen”, thật sự nói với Chúa “con tin”."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bánh Ta ban chính là thịt Ta: tình yêu hiến dâng",
+   "chu_de": "Thánh Thể là bằng chứng tình yêu muôn thuở của Thiên Chúa; Mẹ Têrêsa múc nguồn phục vụ nơi nhà tạm, và ai rước Chúa được mời trao ban máu thịt mình cho tha nhân.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,51",
+    "doan": "gospel",
+    "trich": "chính là thịt Ta, để cho thế gian được sống"
+   },
+   "luan_de": "Chúa Giêsu trao thân xác để thế gian được sống; ai ăn bánh ấy được biến đổi để cũng trao ban chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mẹ Têrêsa đặt bó hoa trước nhà tạm",
+     "giai_thich": "Được dâng bó hoa tuyệt đẹp, Mẹ đặt ngay trước nhà tạm: Thánh Thể là nguồn tình yêu và nghị lực cho cuộc dấn thân phục vụ vô vị lợi của Mẹ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "Ai ăn bánh này, sẽ sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Trong một cuôc họp mặt đông đảo",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "b4341f5be0573ac6e6cb07c970ff1806e05fb130"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Bỡ ngỡ trước lòng quí mến",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "54009c5879fd3f098b953f2bb51035044f8985f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Cử chỉ này của Mẹ Têrêsa cho thấy",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "6e430235f176e6ead15031ca6c2ee0bce189a9e3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhu cầu được chấp nhận và được yêu thương",
+     "giai_thich": "Hơn cơm ăn áo mặc, con người cần được chấp nhận và được yêu thương; Thánh Thể thỏa mãn nhu cầu ấy vì là bằng chứng hùng hồn của tình Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "để cho thế gian được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Qua các hoạt động Bác ái",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "9351ad1e43f7e8ffe5e0910b14e44419a632a813"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nhưng vuợt lên trên những hoạt động",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "39f18bc055ffb0c4a3d5a5cfb416b5fdf172d5b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Phép Thánh Thể có khả năng thoả mãn",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "beb56441fa6ac221b2345d8ecd1210b4eb2b9fff"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu hiến mình đến chết",
+     "giai_thich": "Thiên Chúa yêu thế gian đến nỗi ban Con Một; Chúa Giêsu hủy mình đến chết trên thập giá; ăn bánh Giêsu chỉ cần tin và yêu, để được biến đổi thành dụng cụ ban phát tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "chính là thịt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thánh Gioan Tông đồ đã quả quyết",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "03a74c94362d4017df5de05c8ba8594cde426b82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Còn về Chúa Giêsu, Thánh kinh cho biết",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "b6f0a031e185e6c11e40f2caf67021b2a9db9553"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Thực vậy, còn một hình thức nào để thể hiện",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "6bebdb280d0b755a7c347053b0caa089f8a0c7ae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/003.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Và để biểu lộ thái độ tin và yêu",
+       "sha256": "e4b08ac6bd6c22e545454d593330817802edbc9d45c5940a33ccaed17f7b3e95",
+       "bam_dong": "ef06ea89ccc9d7c555edf54955cf48c8f2163935"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bánh và rượu của cậu bé Marxellino",
+     "giai_thich": "Cậu bé tưởng người trên thập giá đói nên mang bánh rượu lên; với Chúa đó là ngôn ngữ của tình yêu; Chúa lại ban bánh rượu Thánh Thể làm lương thực nuôi ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "Và bánh Ta sẽ ban"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/007.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Ở cổng nhà Dòng nọ có cậu bé bị bỏ rơi",
+       "sha256": "ce26b6f98a8990cdab557d7617a8153a6c34f6303a3f76116458114c55d860c5",
+       "bam_dong": "898647c8079ce761f5021e44f523fd742f310e0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Đối với Marxellino trong câu chuyện trên",
+       "sha256": "ce26b6f98a8990cdab557d7617a8153a6c34f6303a3f76116458114c55d860c5",
+       "bam_dong": "bb673c4f1f8e984b7aaadd88f607c0e3962ad646"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Mở rộng tâm hổn đón nhận Ngài trong Thánh Thể",
+       "sha256": "ce26b6f98a8990cdab557d7617a8153a6c34f6303a3f76116458114c55d860c5",
+       "bam_dong": "f0de3e5d82a9faa2a890f707cd0c8282b80f2f0d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Trao ban máu thịt cho tha nhân",
+     "giai_thich": "Chúa Kitô sống cho tha nhân bằng cả thân xác; hiệp thông với máu thịt Người là sẵn sàng để người khác sử dụng đời mình; nhờ đó thánh lễ mới sinh hiệu quả.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,51",
+       "doan": "gospel",
+       "trich": "Ta là bánh hằng sống từ trời xuống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Cho đến khi Ngài phán",
+       "sha256": "9a83d6c7d22f3122c4a34e00fb76636f216ab23e36ea095dbf0d6384392f5025",
+       "bam_dong": "48bdee3d2c6370c193546828a13c602cdd172b86"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Kitô là một con người sống cho tha nhân",
+       "sha256": "9a83d6c7d22f3122c4a34e00fb76636f216ab23e36ea095dbf0d6384392f5025",
+       "bam_dong": "25860b64339ef7d7816b10d3bbb0809306cf4ac0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đối với chtíng ta, hiệp thông với máu thịt này",
+       "sha256": "9a83d6c7d22f3122c4a34e00fb76636f216ab23e36ea095dbf0d6384392f5025",
+       "bam_dong": "1bfd93332d5366a533bc0fcfa909c9e6f2cadb1d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/052.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "Chính nhờ từ đoạn này, mà toàn bộ các nhà chú giải",
+       "sha256": "2f9a8af9b1bd46be570d2ab72a38e94ffc02c39ee2467429a3a6b3f1fd9ce678",
+       "bam_dong": "c39a0f0f836b145316bfe2a83a57d892a2d277fe"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 8,26-40: Philipphê trao ban chính mình cho một người xa lạ; Tv 65: Chúa không rút lại lòng nhân hậu đối với tôi.",
+   "su_diep": "Được nuôi bằng thịt máu Chúa, ta cũng được sai đi trao ban sự sống.",
+   "ap_dung": [
+    "Đặt tâm tình phục vụ của mình trước Thánh Thể trước khi bắt đầu một việc bác ái.",
+    "Hôm nay trao ban một phần thời giờ cho người cần được lắng nghe."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Nghe Cha dạy và sống Lời mỗi ngày: hạt giống đức tin nảy mầm",
+   "chu_de": "Mọi người đều được Chúa dạy bảo; nghe để đáp trả chứ không để phê bình; Lời Chúa sinh hoa trái khi được sống mỗi ngày như hạt giống nảy mầm.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,45",
+    "doan": "gospel",
+    "trich": "Ai nghe lời giáo hoá của Cha, thì đến với Ta"
+   },
+   "luan_de": "Nghe và đón nhận giáo huấn của Cha là sống Lời Chúa mỗi ngày; hạt giống đức tin phải nảy mầm nếu không sẽ thối đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mọi người đều được Thiên Chúa dạy bảo",
+     "giai_thich": "Cách này hay cách khác, ai cũng được Chúa dạy bảo; vì thế phải nhạy cảm nhận ra ý Chúa để thực thi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,45",
+       "doan": "gospel",
+       "trich": "Mọi người sẽ được Thiên Chúa dạy bảo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Xác tín rằng tất cả mọi người",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "220b9b842af050e8a140a26079379aca3750577f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa thật hay Thiên Chúa do mình tưởng tượng",
+     "giai_thich": "Nhiều người chối bỏ Thiên Chúa vì Thiên Chúa họ nghĩ chỉ là phác họa của ý muốn con người; cần bỏ não trạng cũ mới thấy Thiên Chúa đích thực.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,46",
+       "doan": "gospel",
+       "trich": "Không một ai đã xem thấy Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/051.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Có một sự kiện không thể phủ nhận được",
+       "sha256": "24620b7eaba58d7a2b64d4a56c33127d9ae8b1282a89ffb91ef3ad7ae87ff4cb",
+       "bam_dong": "dfa217158d49359fa2ce1d603924fe4e66ca9b6e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/051.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Người Do Thái còn nắm giữ hình ảnh Thiên Chúa do họ sáng tạo ra",
+       "sha256": "24620b7eaba58d7a2b64d4a56c33127d9ae8b1282a89ffb91ef3ad7ae87ff4cb",
+       "bam_dong": "c24b36a0edf7698f6a7a247054e76266d946bff9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời Chúa như sương sa sinh hoa trái",
+     "giai_thich": "Lời Chúa đã rơi xuống thì sinh hiệu quả; muốn gặp Thiên Chúa phải đến với Chúa Giêsu và lắng nghe để nhận ra Thiên Chúa chân thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,46",
+       "doan": "gospel",
+       "trich": "Không một ai đã xem thấy Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/051.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Lời Chúa như sương sa",
+       "sha256": "24620b7eaba58d7a2b64d4a56c33127d9ae8b1282a89ffb91ef3ad7ae87ff4cb",
+       "bam_dong": "2cd7eb072c8967bf73ff0e960968a1810824eef9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/051.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ước gì chúng ta cũng biết lắng nghe",
+       "sha256": "24620b7eaba58d7a2b64d4a56c33127d9ae8b1282a89ffb91ef3ad7ae87ff4cb",
+       "bam_dong": "e2f0efafc0b20330e3a99a5b961dc37fb9ab59bd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống Lời Chúa mỗi ngày",
+     "giai_thich": "Giáo huấn của Cha biểu lộ qua lương tâm, người đại diện Chúa và các dấu chỉ; nghe và đón nhận là sống theo gương Chúa Giêsu, thực hành lời Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,45",
+       "doan": "gospel",
+       "trich": "Ai nghe lời giáo hoá của Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Giáo huấn của Chúa Cha được biểu lộ qua tiếng lương tâm",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "04f63613181d5a1724871c37caa118f807a2b7c0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Chúng ta nghe và đón nhận những giáo huấn đó",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "c1cebdb95f8a39dc0e79b4be89500e831b80c43b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hạt giống đức tin phải nảy mầm",
+     "giai_thich": "Hạt giống đức tin không nảy mầm sẽ thối đi; nước và phân là đời sống đạo đức, và mỗi khi đón nhận bí tích hay đọc Tin Mừng cần cầu xin ơn Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,45",
+       "doan": "gospel",
+       "trich": "thì đến với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Hạt giống đức tin nơi ta phải nẩy mầm",
+       "sha256": "432c1ec8086ce471dc0c8b098ccdd6e8f13445851dd9aba8c3c90f77f5cf622b",
+       "bam_dong": "412eb41fcd65a4de7e5a20b9dc9546cad31e3b01"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4034/004.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nhận thức rằng, hiểu biết và cảm nghiệm",
+       "sha256": "c3adcd95deb48d0f0df1f6ea25f8f88bdfba0415c5adca20c673de5b39e1cd80",
+       "bam_dong": "9d00f11810d6ec086c320812a2c58f8121a017b4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 8,26-40: viên thái giám đọc và hỏi để hiểu rồi tin; Tv 65: hãy đến mà nghe tôi kể lại.",
+   "su_diep": "Chúa Cha đang dạy ta mỗi ngày; chỉ cần lắng nghe và sống.",
+   "ap_dung": [
+    "Chọn một câu Lời Chúa hôm nay để thực hành suốt ngày.",
+    "Cuối ngày xét mình: tôi đã nghe tiếng Chúa nơi lương tâm và người xung quanh chưa?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "ap_dung_nam": [
+    null
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4034/loi-chua.json",
+  "sha256": "afc78ec1c2d350f148b4ba3d6a95833c30e4cd21d6cfcabb9042361f237918fb",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 19,
+  "van_tay": "59138812769a726a49500e54d76d9a667cb5d845f55489e72d4387a3b126dfb0"
+ },
+ "van_tay_nguon": "273c2ec0a9a1c9dbff2ce6bb602bfff4f2b3e3188b6dd678f41b98ee8520e1db",
+ "ghi_luc": "2026-12-15T10:53:43.351Z"
+}
