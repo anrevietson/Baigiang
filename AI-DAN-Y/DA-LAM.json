@@ -1,9 +1,9 @@
 {
- "cap_nhat": "2026-12-15T03:52:38.518Z",
+ "cap_nhat": "2026-12-15T03:55:36.684Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 451,
-  "xong": 141
+  "chua": 450,
+  "xong": 142
  },
  "da_lam": [
   {
@@ -1365,11 +1365,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-15T03:52:37.815Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -1838,6 +1837,19 @@
    "van_tay_nguon": "541319a1e5d88ab578e687f3da1376507ac090712215f64624745a0015c6cd3a",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "95003",
+   "trang_thai": "xong",
+   "ten_le": "Thánh lễ làm phép Dầu",
+   "so_goi_y": 1,
+   "so_luan_diem": 3,
+   "so_bai_da_doc": 3,
+   "ghi_luc": "2026-12-15T03:55:34.990Z",
+   "van_tay_nguon": "f60e8ced98df723152e0527ad5bbccfb50d905205b784c54d41ed92d0a43e55d",
+   "duyet": {
+    "draft": 1
    }
   }
  ]
