@@ -1,0 +1,916 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3064",
+ "celebrationCode": "3064",
+ "ten_le": "Thánh lễ Tiệc Ly",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3064/016.md",
+   "ly_do": "Nói về Chúa nhật VII Phục Sinh và Ga 17, thuộc ngày khác."
+  },
+  {
+   "duong_dan": "3064/023.md",
+   "dong": [
+    23,
+    79
+   ],
+   "ly_do": "Từ dòng 23 là Thứ Sáu và Thứ Bảy Tuần Thánh, thuộc ngày khác."
+  },
+  {
+   "duong_dan": "3064/043.md",
+   "dong": [
+    38,
+    93
+   ],
+   "ly_do": "Từ dòng 38 là bài về Thương Khó và tiên báo Cựu Ước, thuộc Thứ Sáu Tuần Thánh."
+  },
+  {
+   "duong_dan": "3064/046.md",
+   "dong": [
+    69,
+    200
+   ],
+   "ly_do": "Từ dòng 69 là Thứ Sáu Tuần Thánh và Vọng Phục Sinh, thuộc ngày khác."
+  },
+  {
+   "duong_dan": "3064/116.md",
+   "dong": [
+    17,
+    38
+   ],
+   "ly_do": "Từ dòng 17 là bài Vọng Phục Sinh C, thuộc ngày khác."
+  },
+  {
+   "duong_dan": "3064/117.md",
+   "ly_do": "Toàn bài là bài Phục Sinh, thuộc ngày khác."
+  },
+  {
+   "duong_dan": "3064/122.md",
+   "ly_do": "Bài Mình Máu Thánh Chúa theo Mc, không đúng ngày."
+  },
+  {
+   "duong_dan": "3064/007.md",
+   "ly_do": "Trùng gần như hoàn toàn với 100.md."
+  },
+  {
+   "duong_dan": "3064/115.md",
+   "ly_do": "Trùng hoàn toàn với 044.md."
+  },
+  {
+   "duong_dan": "3064/123.md",
+   "ly_do": "Trùng với 018.md."
+  },
+  {
+   "duong_dan": "3064/072.md",
+   "ly_do": "Trùng với 053.md."
+  },
+  {
+   "duong_dan": "3064/074.md",
+   "ly_do": "Trùng với 054.md."
+  },
+  {
+   "duong_dan": "3064/075.md",
+   "ly_do": "Trùng với 079.md."
+  },
+  {
+   "duong_dan": "3064/095.md",
+   "ly_do": "Trùng với 110.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 84 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Yêu đến cùng: bữa Tiệc Ly và Thánh Thể",
+   "chu_de": "Trong bữa Vượt Qua cuối cùng, Đức Giêsu yêu các môn đệ đến cùng bằng cách lập Thánh Thể và chức linh mục: Người vừa là chiên, vừa là tư tế, vừa là của ăn.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,1",
+    "doan": "gospel",
+    "trich": "Người vốn yêu thương những kẻ thuộc về mình còn đang ở thế gian, thì đã yêu thương họ đến cùng"
+   },
+   "luan_de": "Thánh lễ chiều nay mở Tam Nhật Vượt Qua. Bữa tiệc ấy gói trong mình mọi chiều kích của Thánh Thể: lập bữa ăn, tạ ơn, hy tế, hiện diện, hiệp thông, chức linh mục và lời hứa vinh quang.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vượt Qua cũ thành Vượt Qua của chính Người",
+     "giai_thich": "Chúa dùng bữa Vượt Qua của dân Do Thái nhưng đổi chủ thể: chiên Vượt Qua hôm nay là chính Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 12,14",
+       "doan": "firstReading",
+       "trich": "Các ngươi hãy ghi nhớ ngày ấy, làm lễ tưởng niệm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/099.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chiên Vượt qua hôm nay là chính Người.",
+       "sha256": "6d8763047d90c61cb0d6c1a6ca37c39b773ecd367682eb7221f715e8e9efc1a1",
+       "bam_dong": "65c78d4f3d382831c426d4e5cd6be409c12550df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/046.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Còn lần này chính Ngài sẽ là con chiên Vượt Qua.",
+       "sha256": "6f4b11472740510b1654885e1a9dc1cabb8c09f18c06b2ed6ae38494e871fb50",
+       "bam_dong": "f1c80693cd787c0fb2f0b182bba364b9ad4a5a97"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1337-1344",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lễ Tạ ơn",
+     "giai_thich": "Lời cầu nguyện sau bữa Vượt Qua được trọn nghĩa trong Thánh lễ, gọi là Lễ Tạ ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/100.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "có được trọn vẹn ý nghĩa trong Thánh lễ",
+       "sha256": "b3794be93711692c9e6840df998af07e891cc274146613ac30cc8c12feb1783e",
+       "bam_dong": "2e1a5a9d2d6a4f23d2342b623ecbd8e069273972"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1359-1361",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vừa là tư tế vừa là của lễ",
+     "giai_thich": "Trong bữa Vượt Qua cũ gia trưởng chủ tọa nhưng không phải là của lễ; Chúa thì vừa dâng vừa hiến thân.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 11,25",
+       "doan": "secondReading",
+       "trich": "Chén này là Tân ước trong Máu Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/102.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Người vừa là tư tế vừa là của lễ.",
+       "sha256": "739d010fda797e4f0a25979c17fc3df4c43db71c704ea6d37ea7180431681c71",
+       "bam_dong": "e21faa278a2f41698fdef8ea9ef057e07af51f8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/099.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thánh Thể cũng là một nghi lễ Vượt qua",
+       "sha256": "6d8763047d90c61cb0d6c1a6ca37c39b773ecd367682eb7221f715e8e9efc1a1",
+       "bam_dong": "c5fb6512df6e9a28a0ef366184a610d45cd54fb3"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "610, 1362-1372, 1382, 1436",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiện diện thật và rước lễ",
+     "giai_thich": "Chúa ở lại bền vững với nhân loại; vì thế rước lễ là mời Chúa vào nhà linh hồn và đón Người nồng hậu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/120.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thánh thể là Bí tích Thiên Chúa hiện diện giữa nhân loại một cách bền vững.",
+       "sha256": "752d724f5ff36144e1f9950cb715c664f7147dd85003c2f9d29f5c154e83175e",
+       "bam_dong": "dd824f9f4416fbd2315f4a53c98d9147b57528cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/120.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "chúng ta mời Chúa đến thăm linh hồn mình, thì phải đón rước Ngài nồng hậu bằng đời sống thánh thiện",
+       "sha256": "752d724f5ff36144e1f9950cb715c664f7147dd85003c2f9d29f5c154e83175e",
+       "bam_dong": "9cb45a9e927b3323f177b255a9aff4d425db405a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1373-1381",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1384-1401, 2837",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chức linh mục và lời hứa Người sẽ lại đến",
+     "giai_thich": "Lệnh \"hãy làm việc này\" trao quyền cử hành Thánh Thể cho các tông đồ, và bữa tiệc ấy là bảo chứng cho ngày Chúa trở lại.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 11,26",
+       "doan": "secondReading",
+       "trich": "anh em loan truyền việc Chúa chịu chết, cho tới khi Chúa lại đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/046.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa đã phong chức Linh Mục cho các môn đệ, và ban cho các Ngài quyền cử hành Bí Tích Thánh Thể",
+       "sha256": "6f4b11472740510b1654885e1a9dc1cabb8c09f18c06b2ed6ae38494e871fb50",
+       "bam_dong": "41e21cf5bab39bc1cdc294122fcd34a48a3fa785"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/079.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "is directly connected with the return of Christ",
+       "sha256": "794ba731d6e91e90c6cbe5c61c85f08c05eabf55c0e9680e57b7033251e0442b",
+       "bam_dong": "1500a64602cb95516eb884a2b8984d7ffe6523ce"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "611, 1366",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1402-1405",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xh 12 cho khuôn bữa tiệc, 1 Cr 11 cho lời lập và lệnh lặp lại, Ga 13 cho hành vi tình yêu đến cùng; ba bài đọc cùng chỉ về một bữa ăn.",
+   "su_diep": "Người yêu đến cùng, và để lại chính mình làm của ăn.",
+   "ap_dung": [
+    "Đến dự Thánh lễ chiều nay như người được mời vào bữa tiệc cuối cùng.",
+    "Chuẩn bị rước lễ: xưng tội nếu cần, dành vài phút tạ ơn sau khi rước.",
+    "Cầu nguyện cho các linh mục."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Rửa chân: dấu chỉ cái chết tự nguyện",
+   "chu_de": "Gioan không kể lời lập Thánh Thể mà kể việc rửa chân; cử chỉ ấy là dấu chỉ trước về cái chết Chúa tự nguyện nhận lấy vì yêu.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,4",
+    "doan": "gospel",
+    "trich": "cởi áo, lấy khăn thắt lưng"
+   },
+   "luan_de": "Rửa chân không chỉ là bài học khiêm nhường; đó là cách Gioan cho ta xem trước thập giá. Muốn có phần với Chúa, ta phải để Người rửa cho ta bằng chính cái chết ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một việc chưa từng thấy",
+     "giai_thich": "Việc rửa chân vốn là của nô lệ; thầy và Chúa mà làm giữa bữa là điều làm các môn đệ sững sờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/093.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Cử chỉ đó là do chính Đức Giêsu làm mà Người là Thầy và là Chúa",
+       "sha256": "9c89b1c5c6795926a4b868f9139cf5ac8abb82fbb154c819634533028a40433e",
+       "bam_dong": "276f81d718bb6046f0a850e56badee090815293a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/101.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Việc Đức Giêsu làm chưa tùng thấy trong lịch sử",
+       "sha256": "c15cb915f07c076533960058c3bb7af78749d68c58c08fd685a9698e2abb5890",
+       "bam_dong": "093a92d30e25b254a72d46455381acc8426550fe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cởi áo, mặc áo lại",
+     "giai_thich": "Hai động từ cởi và mặc trong cảnh rửa chân vang lại lời Chúa nói về việc hiến mạng và lấy lại mạng; cử chỉ tự hạ ấy nói trước thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,12",
+       "doan": "gospel",
+       "trich": "Người mặc áo lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/046.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Như thế, câu chuyện rửa chân là cách diễn tả tượng trưng cho cái chết tự nguyện của Đức Giê-su và cuộc phục sinh của Người.",
+       "sha256": "6f4b11472740510b1654885e1a9dc1cabb8c09f18c06b2ed6ae38494e871fb50",
+       "bam_dong": "07e1d1b67fb26f99a70737688b135a11ac32ea92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/099.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Hành vi rửa chân, như vậy là biểu tượng việc Người sắp hư vô hóa mình cho đến chết và chết trên Thập giá.",
+       "sha256": "6d8763047d90c61cb0d6c1a6ca37c39b773ecd367682eb7221f715e8e9efc1a1",
+       "bam_dong": "6860a9a0f7baca2a5bf9eb269e9042988cde252e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phêrô từ chối vì chưa chịu nhục",
+     "giai_thich": "Từ chối để Chúa rửa chân là từ chối con đường tự hạ mà Chúa Cha chọn để cứu độ; không ai tự cứu mình được.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,8",
+       "doan": "gospel",
+       "trich": "Nếu Thầy không rửa chân cho con, con sẽ không được dự phần với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/116.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Phêrô đã vô tình hủy bỏ mọi ý định cứu rỗi của Chúa Cha",
+       "sha256": "4cec63c3cbc20ed800e5456f65dc823d23a6913079962ec2fdf35e9553c3a6a0",
+       "bam_dong": "3707e2fc40dc8045e9b0b50f83e7a399d69a6803"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/111.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Anh không thể tự mình cứu độ, mà phải đón nhận ơn cứu độ mà Thầy trao tặng",
+       "sha256": "3042bf10c259290ca08bf062570f9c6545d9dda62238bc262e32fe7f4e3e363d",
+       "bam_dong": "30152e1b48480548b0de3c93366b795f098d854a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/118.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ông chưa sẵn sàng để mọi người hạ nhục.",
+       "sha256": "4ba00905eeafea74fbf844ba16cadc11381a463955550f824ee0073a08ad7833",
+       "bam_dong": "44b19e3421d1a52963311bb10e6a153286b873ec"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chỉ cần rửa chân",
+     "giai_thich": "Người đã tắm chỉ cần rửa chân: đã được thanh tẩy ở phép Rửa, nay chỉ cần bí tích Hòa Giải để đồng bàn; và ta dễ có những tiếng Không như Phêrô.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,10",
+       "doan": "gospel",
+       "trich": "Kẻ mới tắm rồi chỉ cần rửa chân, vì cả mình đã sạch"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/118.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chỉ cần bí tích Hòa Giải, để có thể đồng bàn với Thiên Chúa tình yêu",
+       "sha256": "4ba00905eeafea74fbf844ba16cadc11381a463955550f824ee0073a08ad7833",
+       "bam_dong": "85bf007037b45015fd754f619bfe314a921cc9e5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/103.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta loại bỏ điều làm chúng ta khó chịu trong các cử chỉ và lời nói của Chúa Giêsu",
+       "sha256": "d6cc2e75ce22eff6fd48ec6d23832720ba4e88a815145adce583406eb0a9ecd2",
+       "bam_dong": "c517c3e2668ca28b82d67bce7cf6cafae426f282"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ Tin Mừng Gioan kể rửa chân; bài đọc II kể lời lập Thánh Thể. Hai bài bổ túc cho nhau để ta hiểu Thánh Thể là hiến thân phục vụ.",
+   "su_diep": "Hãy để Chúa rửa chân cho bạn trước khi nghĩ đến việc rửa chân cho ai.",
+   "ap_dung": [
+    "Xưng tội trước hoặc trong Tam Nhật Vượt Qua.",
+    "Nhìn lại một điều Chúa làm mà mình đang nói Không, và thưa với Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Khăn và chậu thay cho quyền lực",
+   "chu_de": "Chúa làm gương rồi mới ra lệnh: cầm khăn và chậu, rửa chứ không chặt bỏ, xin lỗi và tha thứ trước khi dự tiệc.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,15",
+    "doan": "gospel",
+    "trich": "Thầy đã làm gương cho các con để các con cũng bắt chước mà làm như Thầy đã làm cho các con"
+   },
+   "luan_de": "Môn đệ nào cũng muốn chỗ nhất; Chúa đặt khăn và chậu vào tay họ. Phục vụ trước hết là để Chúa phục vụ mình, rồi mới đến lượt ta cúi xuống trước anh em, kể cả người đang \"dơ\".",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Để Chúa phục vụ mình trước",
+     "giai_thich": "Cử hành Vượt Qua với Chúa trước hết là chấp nhận để Người yêu và phục vụ ta; chỉ khi đó ta mới thật sự được rửa sạch.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,14",
+       "doan": "gospel",
+       "trich": "thì các con cũng phải rửa chân cho nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/100.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Cử hành Lễ Vượt qua với Chúa Giêsu trước hết là chấp nhận để cho Chúa Giêsu phục vụ chúng ta và yêu thương chúng ta.",
+       "sha256": "b3794be93711692c9e6840df998af07e891cc274146613ac30cc8c12feb1783e",
+       "bam_dong": "7aa41687e54bc97b590f738aac374f0f6a234fae"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Huy hiệu là khăn và chậu",
+     "giai_thich": "Rửa chân phá đổ cái tâm thức huênh hoang; huy hiệu của người tín hữu không phải quyền lực mà là bình, khăn và chậu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/119.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "huy hiệu của người tín hữu không phải là quyền lực, tham vọng mà là chiếc bình, khăn lau và cái chậu",
+       "sha256": "eeac512389c45a4d06cf853568a9b480c7fa6cc8b68fa2d9934461c7ca35599e",
+       "bam_dong": "715875a584637c53d43ca883a70205eaef479792"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/110.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "phá đổ nơi họ cái tâm thức huênh hoang tự phụ vẫn chưa nhường bước chịu thua",
+       "sha256": "ac21e7064a813fbe618bebaf016f18a7eda72c76a07cf91a17e0d9f056caf382",
+       "bam_dong": "e6ee431b91f920eecec1532f1d4238a715d9e9ef"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Rửa chứ không chặt bỏ",
+     "giai_thich": "Tay chân dơ thì ta rửa vì đó là một phần thân thể mình; người sai lỗi trong cộng đoàn cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/100.md",
+       "dong": [
+        103,
+        103
+       ],
+       "trich": "Nó dơ thì mình rửa cho sạch.",
+       "sha256": "b3794be93711692c9e6840df998af07e891cc274146613ac30cc8c12feb1783e",
+       "bam_dong": "701a07956e36652f0da33065f7d1a21091803cb6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/100.md",
+       "dong": [
+        107,
+        107
+       ],
+       "trich": "Chặt bỏ bằng kết án, khai trừ.",
+       "sha256": "b3794be93711692c9e6840df998af07e891cc274146613ac30cc8c12feb1783e",
+       "bam_dong": "bdda87caeafaa941fec092c0e3181f37b8a34590"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin lỗi và tha thứ trước bữa tiệc",
+     "giai_thich": "Bữa tiệc Thánh Thể phải bắt đầu bằng tha thứ; không thanh tẩy tâm hồn thì không đủ khả năng dâng lễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/118.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "cũng phải bắt đầu bằng nghi thức rửa chân, xin lỗi nhau và tha thứ cho nhau",
+       "sha256": "4ba00905eeafea74fbf844ba16cadc11381a463955550f824ee0073a08ad7833",
+       "bam_dong": "8c67fdbbfda75e23d545f075d241e5a84f4a7499"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/102.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Không thanh tẩy tâm hồn, không có khả năng dâng lễ.",
+       "sha256": "739d010fda797e4f0a25979c17fc3df4c43db71c704ea6d37ea7180431681c71",
+       "bam_dong": "34060146b90863fdeb79e00ab82e58f83e1cc48a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 13 đặt gương trước lệnh; 1 Cr 11 đặt Thánh Thể trước bàn tiệc cộng đoàn mà ở Côrintô còn bất công.",
+   "su_diep": "Cầm khăn, cầm chậu, và đừng loại ai khỏi bàn tiệc.",
+   "ap_dung": [
+    "Tối nay xin lỗi hoặc tha thứ một người trước khi ngủ.",
+    "Làm một việc phục vụ không ai thấy trong gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thánh Thể sai ta đi phục vụ",
+   "chu_de": "Rước Mình Máu Chúa để chỉ hiện hữu cho Ngài; ra khỏi nhà thờ, ta mang Thánh Thể vào đời bằng việc phục vụ cụ thể.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 11,24",
+    "doan": "secondReading",
+    "trich": "Các con hãy làm việc này mà nhớ đến Ta"
+   },
+   "luan_de": "Lệnh \"hãy làm việc này\" không chỉ về bánh và chén mà cả về cách sống. Thánh Thể thật là Thánh Thể nối dài vào những thân xác tan nát quanh ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Rước lễ để chỉ hiện hữu cho Ngài",
+     "giai_thich": "Mình và Máu Chúa cho ánh sáng và sức mạnh để làm triển nở tình yêu mà Chúa không ngừng thông ban.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/116.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "để chỉ hiện hữu cho Ngài và làm triển nở tình yêu mà Chúa Giêsu không ngừng thông ban",
+       "sha256": "4cec63c3cbc20ed800e5456f65dc823d23a6913079962ec2fdf35e9553c3a6a0",
+       "bam_dong": "8dfb0ff928d60bde4c6c1ae93ac9f2697a64f4a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chăm sóc thân xác tan nát của anh em",
+     "giai_thich": "Hiệp thông Mình Máu Chúa phải dẫn ta đến cộng đoàn yêu thương, nơi mọi người phục vụ nhau, nhất là những người bị bỏ rơi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/111.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Thánh thể phải xây dựng một cộng đoàn yêu thương, trong đó mọi người phục vụ mọi phần tử khác",
+       "sha256": "3042bf10c259290ca08bf062570f9c6545d9dda62238bc262e32fe7f4e3e363d",
+       "bam_dong": "d4666c83579befd531095143da7ffced1f2138b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/066.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Communion with the Body and Blood of Christ must prompt us to care for the broken bodies of his sisters and brothers.",
+       "sha256": "76b463f12982e302dd8e1177428e1041e8b2aecb81b25755b948c0fbcef2d90f",
+       "bam_dong": "954f790ece650a4b702fbffb3f4a3cfecaf39414"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cuộc đời thành một cử hành Thánh Thể",
+     "giai_thich": "Xin Chúa biến đời ta thành lễ dâng bằng phục vụ quảng đại và nhìn xung quanh để thấy nhu cầu của người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/109.md",
+       "dong": [
+        107,
+        107
+       ],
+       "trich": "biến cuộc đời chúng ta trở thành một cử hành Thánh Thể bằng sự phục vụ quảng đại, hy sinh quên mình của chúng ta",
+       "sha256": "95f9f61a44e010b71aa480bfd41326987be9db7fa2ec7916cf6e055b35a7d415",
+       "bam_dong": "75ab7e3d31c5393dabb673c8e65f4444a8f677bd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/109.md",
+       "dong": [
+        151,
+        151
+       ],
+       "trich": "Cần biết nhìn xung quanh sẽ thấy nhu cầu của người khác",
+       "sha256": "95f9f61a44e010b71aa480bfd41326987be9db7fa2ec7916cf6e055b35a7d415",
+       "bam_dong": "3c15e7df4798040ab735286888c74d50667b68ad"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh Thể không đóng khung trong nhà thờ",
+     "giai_thich": "Rửa chân ngay trước khi lập Thánh Thể là để dạy rằng làm việc này còn là bắt chước Chúa phục vụ nhu cầu của tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/120.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Thánh thề không đóng khung trong nhà thờ",
+       "sha256": "752d724f5ff36144e1f9950cb715c664f7147dd85003c2f9d29f5c154e83175e",
+       "bam_dong": "84c129a47b5e350b1ba9fcc17e65e0e7a5e0fca2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/120.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chúng ta phải tích cực tiếp tục sứ vụ của Ngài, trở nên chân tay, miệng lưỡi, trái tim của Ngài đến với tha nhân",
+       "sha256": "752d724f5ff36144e1f9950cb715c664f7147dd85003c2f9d29f5c154e83175e",
+       "bam_dong": "914b15b59e259e26684e1861aabd6c0df78bc371"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II nói về bánh và chén; Tin Mừng nói về khăn và chậu; cả hai gộp thành lời \"hãy làm việc này\".",
+   "su_diep": "Thánh Thể hôm nay kết thúc bằng một cuộc lên đường.",
+   "ap_dung": [
+    "Sau Thánh lễ, ở lại cầu nguyện bên Chúa ít phút rồi ra về với một việc phục vụ cụ thể.",
+    "Chọn một người đang đói, đau hoặc cô đơn để thăm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Vượt Qua xưa và nay",
+   "chu_de": "Bài đọc I kể bữa Vượt Qua đầu tiên; người Do Thái kể lại bằng thì hiện tại và Chúa Giêsu làm hiện tại ấy thành thật: ta cũng đang cần được giải thoát.",
+   "loi_chua_nen": {
+    "ref": "Xh 12,13",
+    "doan": "firstReading",
+    "trich": "khi thấy máu, Ta sẽ đi qua mà tha cho các ngươi"
+   },
+   "luan_de": "Máu chiên cứu khỏi tai ương, và Chiên đầu đàn hy sinh cho đoàn chiên. Câu hỏi cho ta là Ai Cập của riêng mỗi người là gì, và ta có sẵn sàng thắt lưng lên đường không.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kể bằng thì hiện tại",
+     "giai_thich": "Dân Do Thái kể chuyện xuất hành như đang xảy ra vì nô lệ mới vẫn còn; Vượt Qua là hành động giải phóng cho hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 12,14",
+       "doan": "firstReading",
+       "trich": "Các ngươi sẽ lập lễ này để mừng vĩnh viễn muôn đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/119.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Họ kể ở thì hiện tại, mặc dầu nó đã xảy ra trong quá khứ",
+       "sha256": "eeac512389c45a4d06cf853568a9b480c7fa6cc8b68fa2d9934461c7ca35599e",
+       "bam_dong": "231665f5fc4a9bf94ef45a3621f142ef04717222"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/111.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Nghi thức hiện thực. Người ta không chỉ nhớ tới quá khứ.",
+       "sha256": "3042bf10c259290ca08bf062570f9c6545d9dda62238bc262e32fe7f4e3e363d",
+       "bam_dong": "76334575af2d4eb5c967f63ec6a122b99d1ac591"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Máu cứu và Chiên đầu đàn",
+     "giai_thich": "Máu chiên bôi cửa cứu khỏi sự dữ; Chiên Thiên Chúa là con đầu đàn tự hiến cho cả đoàn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/111.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Máu cứu khỏi sự dữ.",
+       "sha256": "3042bf10c259290ca08bf062570f9c6545d9dda62238bc262e32fe7f4e3e363d",
+       "bam_dong": "b2e8df8c8abeb566eda1b640a1d9cdb9f59bb2bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/114.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Lamb of God is primarily an image of the leadership of Jesus.",
+       "sha256": "83e230f8f5267193dd93c90fff9ee0b5449f751ee180b42c771b90c8ff0e7626",
+       "bam_dong": "632c4de82c44e04ce8723f86e2cc00befc51ede3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ai Cập của mỗi người và đường lên đường",
+     "giai_thich": "Ta cũng đang bị trói bởi những thói xấu; Chúa cứu thoát không dừng ở một lần mà dẫn ta từng bước đến tự do và đích đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 12,11",
+       "doan": "firstReading",
+       "trich": "Phải thắt lưng, chân đi dép, tay cầm gậy và ăn vội vã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/119.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Vùng lãnh địa Egyptơ (nô lệ) của mỗi cá nhân là gì",
+       "sha256": "eeac512389c45a4d06cf853568a9b480c7fa6cc8b68fa2d9934461c7ca35599e",
+       "bam_dong": "c01c13eee1289b101ed962347e9cdb306c5626b2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/119.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Một lần Thiên Chúa đã yêu thương cứu thoát, thì Ngài vẫn còn thi hành lòng xót thương đó.",
+       "sha256": "eeac512389c45a4d06cf853568a9b480c7fa6cc8b68fa2d9934461c7ca35599e",
+       "bam_dong": "d178a4c049ec2f76c21f6d86716182872ffa9e15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3064/111.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "điều quan trọng không phải là đã tới đích, mà là đã định hướng",
+       "sha256": "3042bf10c259290ca08bf062570f9c6545d9dda62238bc262e32fe7f4e3e363d",
+       "bam_dong": "48fb075447a17b6ee610a10f59a13a791f82e58f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I là khung của bữa tiệc; bài đọc II và Tin Mừng cho biết Chiên thật là ai và con đường Người đi.",
+   "su_diep": "Chúa đã đi qua trước, bạn chỉ cần thắt lưng lên đường.",
+   "ap_dung": [
+    "Gọi tên một thói xấu đang trói buộc mình và xin Chúa giải thoát.",
+    "Tham dự trọn Tam Nhật Vượt Qua."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3064/loi-chua.json",
+  "sha256": "18109717d20b681f6cb22ae8791a84139b17c7b6f5756fe4d25b180bb3410238",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 84,
+  "so_doc_lap": 77,
+  "van_tay": "7a057f6d15bab0a59c42edfb31413c6ce54a4172dbf9d3bb2094e9e65bc5ee3a"
+ },
+ "van_tay_nguon": "786c6e62598ce2faa877b609998d7df7106a47627168b7612a15e01bb6645831",
+ "ghi_luc": "2026-12-15T04:02:05.396Z"
+}
