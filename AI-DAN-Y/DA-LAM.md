@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-15T03:52:36.186Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-15T03:52:38.518Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 451 · ✅ Xong 141.
 
@@ -82,11 +82,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3052 | Thứ Ba tuần V Mùa Chay | ✅ Xong | 4 | 15 | 25 | da-duyet: 4 | 2026-12-11 |
 | 3053 | Thứ Tư tuần V Mùa Chay | ✅ Xong | 5 | 16 | 25 | da-duyet: 5 | 2026-12-11 |
 | 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | da-duyet: 5 | 2026-12-11 |
-| 3056 | Thứ Bảy tuần V Mùa Chay | ✅ Xong | 4 | 12 | 17 | draft: 4 | 2026-12-15 |
-| 3060-B | Chúa Nhật Lễ Lá (Thương khó Chúa Giêsu) | ✅ Xong | 5 | 21 | 49 | draft: 5 | 2026-12-15 |
-| 3061 | Thứ Hai Tuần Thánh | ✅ Xong | 5 | 15 | 25 | draft: 5 | 2026-12-15 |
-| 3062 | Thứ Ba Tuần Thánh | ✅ Xong | 5 | 15 | 21 | draft: 5 | 2026-12-15 |
-| 3063 | Thứ Tư Tuần Thánh | ✅ Xong | 5 | 15 | 17 | draft: 5 | 2026-12-15 |
+| 3056 | Thứ Bảy tuần V Mùa Chay | ✅ Xong | 4 | 12 | 17 | da-duyet: 4 | 2026-12-15 |
+| 3060-B | Chúa Nhật Lễ Lá (Thương khó Chúa Giêsu) | ✅ Xong | 5 | 21 | 49 | da-duyet: 5 | 2026-12-15 |
+| 3061 | Thứ Hai Tuần Thánh | ✅ Xong | 5 | 15 | 25 | da-duyet: 5 | 2026-12-15 |
+| 3062 | Thứ Ba Tuần Thánh | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-15 |
+| 3063 | Thứ Tư Tuần Thánh | ✅ Xong | 5 | 15 | 17 | da-duyet: 5 | 2026-12-15 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -112,7 +112,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-15 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
