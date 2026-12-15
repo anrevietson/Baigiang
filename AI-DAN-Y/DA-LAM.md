@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-15T10:05:27.632Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-15T10:05:40.722Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 441 · ✅ Xong 151.
 
@@ -91,11 +91,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3065 | Thứ Sáu Tuần Thánh | ✅ Xong | 5 | 21 | 73 | da-duyet: 5 | 2026-12-15 |
 | 4010-B | Chúa nhật Phục Sinh | ✅ Xong | 5 | 24 | 38 | da-duyet: 5 | 2026-12-15 |
 | 4011 | Thứ Hai tuần bát nhật Phục Sinh | ✅ Xong | 5 | 23 | 23 | da-duyet: 5 | 2026-12-15 |
-| 4012 | Thứ Ba tuần bát nhật Phục Sinh | ✅ Xong | 4 | 18 | 22 | draft: 4 | 2026-12-15 |
-| 4013 | Thứ Tư tuần bát nhật Phục Sinh | ✅ Xong | 5 | 21 | 18 | draft: 5 | 2026-12-15 |
-| 4014 | Thứ Năm tuần bát nhật Phục Sinh | ✅ Xong | 5 | 22 | 17 | draft: 5 | 2026-12-15 |
-| 4015 | Thứ Sáu tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 21 | draft: 5 | 2026-12-15 |
-| 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | draft: 5 | 2026-12-15 |
+| 4012 | Thứ Ba tuần bát nhật Phục Sinh | ✅ Xong | 4 | 18 | 22 | da-duyet: 4 | 2026-12-15 |
+| 4013 | Thứ Tư tuần bát nhật Phục Sinh | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-15 |
+| 4014 | Thứ Năm tuần bát nhật Phục Sinh | ✅ Xong | 5 | 22 | 17 | da-duyet: 5 | 2026-12-15 |
+| 4015 | Thứ Sáu tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-15 |
+| 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-15 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
