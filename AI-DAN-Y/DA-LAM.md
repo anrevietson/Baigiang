@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-15T10:26:28.449Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-15T10:26:37.427Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 436 · ✅ Xong 156.
 
@@ -96,10 +96,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4014 | Thứ Năm tuần bát nhật Phục Sinh | ✅ Xong | 5 | 22 | 17 | da-duyet: 5 | 2026-12-15 |
 | 4015 | Thứ Sáu tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-15 |
 | 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-15 |
-| 4020-B | Chúa nhật II Phục Sinh (Chúa nhật Lòng Chúa Thương Xót) | ✅ Xong | 5 | 25 | 50 | draft: 5 | 2026-12-15 |
-| 4022 | Thứ Ba tuần II Phục Sinh | ✅ Xong | 5 | 25 | 29 | draft: 5 | 2026-12-15 |
-| 4023 | Thứ Tư tuần II Phục Sinh | ✅ Xong | 5 | 25 | 23 | draft: 5 | 2026-12-15 |
-| 4024 | Thứ Năm tuần II Phục Sinh | ✅ Xong | 5 | 25 | 32 | draft: 5 | 2026-12-15 |
+| 4020-B | Chúa nhật II Phục Sinh (Chúa nhật Lòng Chúa Thương Xót) | ✅ Xong | 5 | 25 | 50 | da-duyet: 5 | 2026-12-15 |
+| 4022 | Thứ Ba tuần II Phục Sinh | ✅ Xong | 5 | 25 | 29 | da-duyet: 5 | 2026-12-15 |
+| 4023 | Thứ Tư tuần II Phục Sinh | ✅ Xong | 5 | 25 | 23 | da-duyet: 5 | 2026-12-15 |
+| 4024 | Thứ Năm tuần II Phục Sinh | ✅ Xong | 5 | 25 | 32 | da-duyet: 5 | 2026-12-15 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -125,7 +125,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-15 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -156,7 +156,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
-| 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | draft: 5 | 2026-12-15 |
+| 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
