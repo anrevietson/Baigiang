@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-15T10:05:40.722Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-15T10:12:00.882Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 441 · ✅ Xong 151.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 436 · ✅ Xong 152 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -96,6 +96,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4014 | Thứ Năm tuần bát nhật Phục Sinh | ✅ Xong | 5 | 22 | 17 | da-duyet: 5 | 2026-12-15 |
 | 4015 | Thứ Sáu tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-15 |
 | 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-15 |
+| 4020-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4022 | Thứ Ba tuần II Phục Sinh | ✅ Xong | 5 | 25 | 29 | draft: 5 | 2026-12-15 |
+| 4023 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4024 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -152,6 +156,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
+| 82503 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
