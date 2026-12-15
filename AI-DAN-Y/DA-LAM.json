@@ -1,10 +1,9 @@
 {
- "cap_nhat": "2026-12-15T10:20:27.577Z",
+ "cap_nhat": "2026-12-15T10:26:28.449Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 436,
-  "xong": 155,
-  "dang-lam": 1
+  "xong": 156
  },
  "da_lam": [
   {
@@ -1153,11 +1152,15 @@
   },
   {
    "thu_muc": "4020-B",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 5,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Chúa nhật II Phục Sinh (Chúa nhật Lòng Chúa Thương Xót)",
+   "so_goi_y": 5,
+   "so_luan_diem": 25,
+   "so_bai_da_doc": 50,
+   "ghi_luc": "2026-12-15T10:26:26.524Z",
+   "van_tay_nguon": "b6a8d6a709fd648d267cff1edee7589dbd3d67e9996bf4bd24c29a9adbf4dd18",
+   "duyet": {
+    "draft": 5
    }
   },
   {
