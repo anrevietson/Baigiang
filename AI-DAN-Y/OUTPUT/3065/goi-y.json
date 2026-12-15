@@ -1,0 +1,889 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3065",
+ "celebrationCode": "3065",
+ "ten_le": "Thứ Sáu Tuần Thánh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3065/003.md",
+   "ly_do": "Trùng với 124.md"
+  },
+  {
+   "duong_dan": "3065/007.md",
+   "ly_do": "Trùng với 121.md"
+  },
+  {
+   "duong_dan": "3065/083.md",
+   "ly_do": "Trùng 92% với 080.md"
+  },
+  {
+   "duong_dan": "3065/085.md",
+   "ly_do": "Trùng 95% với 124.md"
+  },
+  {
+   "duong_dan": "3065/101.md",
+   "ly_do": "Trùng 95% với 098.md"
+  },
+  {
+   "duong_dan": "3065/025.md",
+   "ly_do": "Là Vọng Phục Sinh, không phải ngày này"
+  },
+  {
+   "duong_dan": "3065/094.md",
+   "ly_do": "Chỉ chép lại bài đọc Dt"
+  },
+  {
+   "duong_dan": "3065/095.md",
+   "ly_do": "Chỉ chép lại bài đọc Dt"
+  },
+  {
+   "duong_dan": "3065/096.md",
+   "ly_do": "Tóm tắt một câu, trùng 099"
+  },
+  {
+   "duong_dan": "3065/099.md",
+   "ly_do": "Tóm tắt một câu"
+  },
+  {
+   "duong_dan": "3065/107.md",
+   "ly_do": "Bài đọc 2 Mcb, không phải ngày này"
+  },
+  {
+   "duong_dan": "3065/117.md",
+   "ly_do": "Chỉ chép lại bài đọc Dt"
+  },
+  {
+   "duong_dan": "3065/118.md",
+   "ly_do": "Tóm tắt bài ca, ý trùng với các bài đã dùng"
+  },
+  {
+   "duong_dan": "3065/125.md",
+   "ly_do": "Mùa Phục Sinh A, không phải ngày này"
+  },
+  {
+   "duong_dan": "3065/127.md",
+   "ly_do": "Vọng Phục Sinh, không phải ngày này"
+  },
+  {
+   "duong_dan": "3065/133.md",
+   "ly_do": "Vọng Phục Sinh, không phải ngày này"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 73 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thập giá: Giờ Chúa tự nguyện hiến mạng",
+   "chu_de": "Theo Gioan, Đức Giêsu không phải nạn nhân bất đắc dĩ: Người biết trước, tự do đón nhận chén Cha trao, là Thượng Tế dâng chính mình và vâng phục cho đến cùng để cứu ta.",
+   "loi_chua_nen": {
+    "ref": "Ga 18,4",
+    "doan": "gospel",
+    "trich": "Chúa Giêsu đã biết mọi sự sẽ xảy đến cho Mình"
+   },
+   "luan_de": "Hôm nay Giáo Hội không dâng lễ mà đứng bên thập giá. Cuộc Khổ nạn là Giờ Chúa chủ động bước vào, nên ta nhìn nó như hành vi tự do của tình yêu chứ không như tai nạn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người biết và tự do bước vào",
+     "giai_thich": "Gioan cho thấy Chúa biết trước mọi sự và vẫn đi tới; cái chết của Người là hành vi làm chủ chứ không phải bị áp đặt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/119.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu biết trước những gì sắp xảy đến. Ngài luôn làm chủ những diễn biến.",
+       "sha256": "01514bec624e3897c82438dbc91b970ac31c6430e98799c1fa42776348aa0929",
+       "bam_dong": "2ad7484d3ae809da45a3c739cc61b8ce00591b45"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/128.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài không phải là nạn nhân bất đắc dĩ của những kẻ chống đối Ngài.",
+       "sha256": "b63258bdb03c4db6ca59bc9db35b1b02a16196080b28dc856c40c7d66e99c688",
+       "bam_dong": "c834a7112da3abe20cfe259048c520fb3562e6d8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "602-618, 1992",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chén Cha trao và lời cầu nguyện",
+     "giai_thich": "Người không xin cất chén mà đón nhận như hồng ân; cũng bằng lời Thánh vịnh phó thác, Người kết thúc đời mình trong tay Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 5,7",
+       "doan": "secondReading",
+       "trich": "Chúa Ki-tô đã lớn tiếng rơi lệ dâng lời cầu xin khẩn nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/087.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ta không uống chén đắng Cha đã ban cho Ta chăng",
+       "sha256": "6f7106147de8120a2851135b00736ca397f17a623fa7202d0487a94abcce428c",
+       "bam_dong": "45aa644f35da947f7da7d85f0a1dd1179845b8c5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Con xin phó linh hồn con trong tay Cha",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "ded76a01b2c567758c9ec8f0ca8491628e1bebd2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "612, 2606, 2741",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thượng Tế trên bàn thờ thập giá",
+     "giai_thich": "Gioan kín đáo giới thiệu Đấng chịu đóng đinh là Thượng Tế, Đền thờ và Hy lễ: chiếc áo không đường chỉ gợi áo thượng tế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Cái áo ấy gợi lên hình ảnh cái áo dài của thầy thượng tế.",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "1a71dfd19af3bddf4a2a2b0377a0a6b99932cecf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "giới thiệu Đức Kitô chịu cực hình là Thượng tế, là Đền thờ, là Hy lễ",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "ba870531cf5a9026905eb5e4598d5b56eba09c21"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "467, 540, 1137",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vâng phục của một người cứu cả nhân loại",
+     "giai_thich": "Như một người bất tuân kéo cả loài người vào cái chết, thì một người vâng phục đem nhân loại về sự sống; ai muốn hưởng ơn ấy phải noi gương Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 5,8-9",
+       "doan": "secondReading",
+       "trich": "Người đã học vâng phục do những đau khổ Người chịu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "nhờ sự vâng phục của một người khác mà cả nhân loại lại được sống",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "ff7249e344389952e04331f30b70b7e2e53db4ab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/114.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "we have to follow his example",
+       "sha256": "668509c9db891c3ac3949f059e77dd5b9b077112694544974c15e7d09b0da525",
+       "bam_dong": "71ad4858fc4e2d824f2eb71d83e7c92088488d28"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2825",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dt cho Thượng Tế đồng cảm và vâng phục, Is cho Người Tôi Tớ, Ga cho Giờ tự nguyện; ba bài cùng nói một hành vi hiến mạng.",
+   "su_diep": "Thập giá của Chúa là việc Người chọn, vì yêu ta.",
+   "ap_dung": [
+    "Dành giờ thinh lặng trước thánh giá, nói với Chúa điều mình ngại vác.",
+    "Xin ơn vâng phục trong một việc cụ thể hôm nay.",
+    "Giữ chay và tham dự nghi thức hôn kính Thánh giá."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người Tôi Tớ gánh tội ta",
+   "chu_de": "Bài ca thứ tư của Isaia nói về Người vô tội chịu hành hạ vì tội của chúng ta; Hội Thánh nhận ra đó là Đức Giêsu.",
+   "loi_chua_nen": {
+    "ref": "Is 52,13-53,12",
+    "doan": "firstReading",
+    "trich": "bị thương tích vì tội lỗi chúng ta, bị tan nát vì sự gian ác chúng ta"
+   },
+   "luan_de": "Khi nhìn thân thể tan nát ấy, ta không đứng ngoài làm khán giả: tội của ta đã đóng đinh Người. Nhưng cũng chính nơi đó Thiên Chúa tỏ gương mặt yêu thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tội ta đã đóng đinh Người",
+     "giai_thich": "Người Tôi Tớ mang lấy tội toàn dân để họ được sạch tội; ai nhìn thập giá phải nhận phần trách nhiệm của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/086.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "chính tội lỗi của ta đã đóng đinh Con Một Chúa",
+       "sha256": "ee3e56a3bf46b6c8e97ef88f75f779031666718661795bd61a8edd9d1d4249cc",
+       "bam_dong": "9e5fd5e1d71a26c799eeb6c16bdcc46ba26663d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/086.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Người mang lấy tội của toàn dân để cho chúng ta được sạch tội",
+       "sha256": "ee3e56a3bf46b6c8e97ef88f75f779031666718661795bd61a8edd9d1d4249cc",
+       "bam_dong": "984d666f9b0ee59c3d5c77639b73d63678a43cbe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người vô tội",
+     "giai_thich": "Ngay Philatô cũng không tìm ra tội; Người chịu khổ không vì lỗi của mình mà vì tội người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 52,13-53,12",
+       "doan": "firstReading",
+       "trich": "miệng người không nói lời gian dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/086.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ông Giêsu đã không làm điều gì đáng chết",
+       "sha256": "ee3e56a3bf46b6c8e97ef88f75f779031666718661795bd61a8edd9d1d4249cc",
+       "bam_dong": "fd51e685b2fa60d2cfd38e43c14e962403544512"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Nhưng bản thân Người Tôi Tớ thì vô tội.",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "625b689abbc8886b15cdf489c65a1510176cbd26"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "\"Ông Trời đáng ghét\"?",
+     "giai_thich": "Câu \"Chúa đã muốn hành hạ người\" dễ làm ta nghĩ Thiên Chúa độc ác; nhưng qua Người Tôi Tớ khiêm nhường, Ngài mặc khải gương mặt nhân từ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 52,13-53,12",
+       "doan": "firstReading",
+       "trich": "Chúa đã muốn hành hạ người trong đau khổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/129.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ông Trời đáng ghét của Cựu ước",
+       "sha256": "3e46420f578ac2af735d1c1e462ee41678a32f7d19dc4afe3d3d31dce149b7d8",
+       "bam_dong": "ccf08b501022ffed65a5bf6b567fb8c585d554d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/129.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính qua người tôi tớ khiêm nhường mà Thiên Chúa mặc khải gương mặt yêu thương, nhân từ của Ngài.",
+       "sha256": "3e46420f578ac2af735d1c1e462ee41678a32f7d19dc4afe3d3d31dce149b7d8",
+       "bam_dong": "263085527c2008e43c037657ef49743149bbd7f6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự nguyện hiến thân rồi được nâng lên",
+     "giai_thich": "Người Tôi Tớ tự do chấp nhận; Thiên Chúa không để người vô tội bị quên lãng mà nâng Người lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 52,13-53,12",
+       "doan": "firstReading",
+       "trich": "Này tôi tớ Ta sẽ được cao minh, sẽ vinh thăng tấn phát"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/129.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ông là một nhân tố tự do và tự nguyện, không ai ép buộc ông",
+       "sha256": "3e46420f578ac2af735d1c1e462ee41678a32f7d19dc4afe3d3d31dce149b7d8",
+       "bam_dong": "bc751e7370aa3a82781cffc2563002793cfcefda"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/129.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nhưng Thiên Chúa đã nâng ông trỗi dậy, thành công hiển hách.",
+       "sha256": "3e46420f578ac2af735d1c1e462ee41678a32f7d19dc4afe3d3d31dce149b7d8",
+       "bam_dong": "5db705305357a7ca6fe289edf997ae0c119faff0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 53 cho hình ảnh Người Tôi Tớ; Gioan cho thấy Đức Giêsu là Người ấy; Dt cho thấy Người cảm thông với ta.",
+   "su_diep": "Người mang lấy tội ta để ta được sạch; nhìn thập giá là nhìn tội mình và tình thương Chúa.",
+   "ap_dung": [
+    "Xét mình trước thánh giá và quyết tâm xưng tội mùa Phục Sinh.",
+    "Cầu nguyện cho người đang gánh khổ vì lỗi của người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thượng Tế đồng cảm: tin tưởng đến gần ngai ân sủng",
+   "chu_de": "Thư Do Thái giới thiệu Đức Giêsu là Thượng Tế dâng chính mình, từng chịu thử thách như ta nên ta dám đến gần ngai ân sủng.",
+   "loi_chua_nen": {
+    "ref": "Dt 4,15",
+    "doan": "secondReading",
+    "trich": "Người đã từng chịu thử thách bằng mọi cách như chúng ta, ngoại trừ tội lỗi"
+   },
+   "luan_de": "Cầu nguyện hôm nay có thể dạn dĩ vì Đấng đứng trước Chúa Cha thay mặt ta đã nếm mọi yếu đuối của ta. Người vừa dâng vừa chịu, và dạy ta bằng gương hơn bằng lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thượng Tế trổi vượt",
+     "giai_thich": "Khác với thượng tế xưa dâng máu chiên bò, Đức Giêsu dâng chính đau khổ và cái chết của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 4,14",
+       "doan": "secondReading",
+       "trich": "chúng ta có một thượng tế cao cả đã đi qua các tầng trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ở đây vị Thượng tế không khách quan dùng một hy tế ngoài mình để dâng lên, nhưng dâng chính sự đau khổ và sự chết của mình làm Hy tế",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "7c2230b15b72ec2a13688a4f98deed5f44e54df7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cảm thông vì đã chịu khổ",
+     "giai_thich": "Vì đã chịu đau khổ như ta mà vô tội, Người sống với ta bằng gương cầu nguyện và chịu đựng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/116.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "His endurance of pain has enabled him to sympathise with us",
+       "sha256": "bf235587ee1026a532e6c01a13041dfb3a802382b5dcc511efa8662ce0898be1",
+       "bam_dong": "885e89cef7f5e6fef76e49f394400af98ea2add1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/112.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "He is a High Priest who leads not only by words but also by example.",
+       "sha256": "be8a3a69f346670b69c8d8e17df1d7b43ec56dfbaf7f71272bc8906a119cbee9",
+       "bam_dong": "f665009b81b6cc7ef7545525ce38fcfdd54658ed"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngai ân sủng",
+     "giai_thich": "Ngai ân sủng gợi nắp hòm giao ước, nơi Chúa nhận lễ đền tội; ai nhìn thập giá thì dạn dĩ đến gần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/109.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "It recalls the mercy-seat on top of the Ark of the Covenant where God received atonement for sins",
+       "sha256": "5b9ba1042b8a7bbe3504d5a39970e1a625412f5d6b66c36d9e364b232dd6afe7",
+       "bam_dong": "8c225a4953c47918432531822107522e2dea0e2c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "chúng ta sẽ được dạn dĩ, tin tưởng đến gần ngai ân sủng",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "944568684d9654d5d95ccf58ba5467cca2377a61"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Học vâng phục",
+     "giai_thich": "Con Thiên Chúa vẫn phải học vâng phục; khoảng cách giữa Người và ta không được nới ra bởi việc lên trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 5,8",
+       "doan": "secondReading",
+       "trich": "Người đã học vâng phục do những đau khổ Người chịu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/093.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đây là Con Thiên Chúa, Người đã học vâng phục.",
+       "sha256": "11b4bebfeeb18bf697207497b4a56c67827a3dec7fcb4dd45335a65a9e17b84a",
+       "bam_dong": "cea16534d0b0405132841ac8924d23c1b312511d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/098.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The distance between us, abolished by the incarnation, has not been broadened again by the ascension",
+       "sha256": "e0be8ac3e8e7255dc56c4770ce181a621c629540bd5a2eb22c12751379fe8135",
+       "bam_dong": "394dad5cbb184a3a06db974620c17c5b2126f6f7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dt đưa Thượng Tế; Is cho Người Tôi Tớ cùng chịu khổ; Ga cho thấy vâng phục là tự do của Chúa.",
+   "su_diep": "Người đã chịu mọi thử thách như ta, nên ta cứ tin tưởng mà đến.",
+   "ap_dung": [
+    "Mang một khó khăn thật đến cầu nguyện, với lòng tin tưởng.",
+    "Nhớ rằng đau khổ vì trung tín đang nên giống Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Những lời cuối cùng: yêu thương đến tận cùng",
+   "chu_de": "Người sắp chết thường nói điều tha thiết nhất; ba lời đầu của Chúa trên thập giá hướng về kẻ thù, tội nhân và người thánh thiện, và Baraba là người được thấy tận mắt.",
+   "loi_chua_nen": {
+    "ref": "Is 52,13-53,12",
+    "doan": "firstReading",
+    "trich": "đã cầu bầu cho các phạm nhân"
+   },
+   "luan_de": "Người ta chờ nghe chửi rủa, nhưng Chúa chỉ nói lời dịu dàng. Chính cái chết ấy dạy ta luật tình thương: tha thứ và yêu cả những người làm hại mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người ta chờ lời chửi rủa",
+     "giai_thich": "Người bị xử tử thường nguyền rủa; lý hình, tư tế và dân chúng đều chờ Giêsu làm thế, nhưng Người nói điều khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Tất cả mọi người đều chờ, họ sẵn sàng nghe chửi rủa.",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "5c6928cbabae80133cbc590f423165a3b798022e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thứ tự của tình thương",
+     "giai_thich": "Tình thương Chúa trước hết dành cho kẻ thù, rồi người tội lỗi, rồi người thánh thiện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Trước hết là cho kẻ thù, kế đến cho người tội lỗi, và thứ ba là cho kẻ thánh thiện.",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "c8b631fc8bc38ba564739586b2c9b638a71d6208"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Baraba và luật tình thương",
+     "giai_thich": "Baraba được tha, nhìn Chúa chết và khám phá luật tình thương, luật duy nhất làm hoán cải lòng người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Giêsu chẳng những cứu hắn, cứu Đicma, mà còn muốn cứu tất cả những người đã lớn tiếng gào thét giết Ngài",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "742bc28fc5b66dcb116020eb4b1bd48f5b719fdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Nhưng khám phá lớn nhất của Baraba là Luật tình thương.",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "04abe070d31e9348bfe8f7b926008c443d4c3719"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu cho đau khổ một giá trị",
+     "giai_thich": "Đau khổ tự nó không có giá trị, nhưng tình yêu cho nó ý nghĩa cứu độ; không thể yêu hơn là yêu đến chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/086.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "không thể yêu hơn là yêu đến chết vì yêu",
+       "sha256": "ee3e56a3bf46b6c8e97ef88f75f779031666718661795bd61a8edd9d1d4249cc",
+       "bam_dong": "12e53d17ae5102bc4887f984086c624937c90166"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/129.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "chính tình yêu sẽ mang đến cho đau khổ một ý nghĩa, một giá trị cứu độ",
+       "sha256": "3e46420f578ac2af735d1c1e462ee41678a32f7d19dc4afe3d3d31dce149b7d8",
+       "bam_dong": "3000091631ad1e5db5130d9a069fedb9b7a85e8f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Noi gương tha thứ",
+     "giai_thich": "Hôm nay ta được mời tha thứ và sống hòa thuận như Chúa đã tha cho kẻ giết mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/124.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Vậy chúng ta hãy cố gắng noi gương Chúa.",
+       "sha256": "f6b9e9ef6f663246b2b6840d123c0e5ddcb131fd35d4bd62486b736f043de965",
+       "bam_dong": "6d88e367a178ed26d2f7003ca0a30f04ea762652"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is nói Người cầu bầu cho phạm nhân; Ga cho thấy Người cầu bầu thật trên thập giá.",
+   "su_diep": "Chúa yêu trước hết người không đáng yêu; ta được mời yêu như vậy.",
+   "ap_dung": [
+    "Tha thứ cho một người đang giận.",
+    "Cầu nguyện cho người làm hại mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nước, máu và Mẹ: thập giá sinh ra Hội Thánh",
+   "chu_de": "Từ cạnh sườn bị đâm chảy ra máu và nước, từ chân thập giá có Mẹ và người môn đệ: Hội Thánh và các bí tích sinh ra từ thập giá.",
+   "loi_chua_nen": {
+    "ref": "Ga 19,34",
+    "doan": "gospel",
+    "trich": "tức thì máu cùng nước chảy ra"
+   },
+   "luan_de": "Khi nhìn Đấng bị đâm thâu, ta nhận được mọi điều Chúa để lại: Thánh Thể, Rửa tội, Mẹ và Hội Thánh. Thập giá không kết thúc mà mở ra sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Máu và nước",
+     "giai_thich": "Máu và nước từ cạnh sườn là dấu bí tích, con sông sự sống cho hàng tỷ người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/126.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "máu và nước chảy ra từ cạnh sườn mở ra của Người",
+       "sha256": "efcba748bc2a04a3fc44e001c4df83fc1fbfe024e20dc21bb54c5996e2ea5802",
+       "bam_dong": "3f86da9253068444e49a46afd753d1525953ce72"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/093.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Thánh Thể, vô số Thánh tẩy",
+       "sha256": "11b4bebfeeb18bf697207497b4a56c67827a3dec7fcb4dd45335a65a9e17b84a",
+       "bam_dong": "bc4414f9d817d83056f8737f172a263f03bf1780"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chiên Vượt Qua",
+     "giai_thich": "Không một xương nào bị gãy: Đức Giêsu chết như chiên Vượt Qua của Giao ước mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 19,36",
+       "doan": "gospel",
+       "trich": "Người ta sẽ không đánh dập một cái xương nào của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Yoan đã nhận ra Người là Chiên Vượt qua",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "d9f26ad7b83dd6aec217aaeed39fc597ee50f7d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/131.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Chúa Giêsu chết như chiên vượt qua của Giao ước mới",
+       "sha256": "71a1823f83b3045fd7ce5b97dddf551b24fbadf73a12e2ac781f0c3d9a2df9f1",
+       "bam_dong": "cc473ec303b7bd6734ce6ae999dac9a138f92db4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mẹ của chúng ta",
+     "giai_thich": "Dưới chân thập giá Chúa trao Mẹ cho người môn đệ và cho mọi tín hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/130.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Người trao cho Đức Maria một sứ mệnh, là làm Mẹ thánh Gioan và làm Mẹ chúng ta",
+       "sha256": "39a505499a708649111fd9cc2bede161e899d1f4193d820040b5c748941aa70a",
+       "bam_dong": "f256895556307824026316eff165f9cc3cd10bbe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/131.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "Maria ở đây trở thành mẹ không những của môn đồ yêu dấu, mà còn của tất cả những ai ông đại diện",
+       "sha256": "71a1823f83b3045fd7ce5b97dddf551b24fbadf73a12e2ac781f0c3d9a2df9f1",
+       "bam_dong": "d23f06dbd94e2769b0fa75eca7dc4663af863a31"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn lên Đấng bị đâm",
+     "giai_thich": "Ai nhìn lên Chúa chịu đóng đinh bằng đức tin sẽ được cứu, và hãnh diện về thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 19,37",
+       "doan": "gospel",
+       "trich": "Họ sẽ nhìn xem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/084.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Chúng ta hãy nhìn lên Đấng đã bị đóng đinh và bị lưỡi đòng đâm thâu.",
+       "sha256": "eb2112d18f40d249aefc02135dedcf430af769b0da0ef6f458d3556ebd19a203",
+       "bam_dong": "f7b1e1cc92f31418a7f0d0ef4628f67a8e46decb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3065/119.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Vinh dự của chúng ta là Thập giá Đức Kitô",
+       "sha256": "01514bec624e3897c82438dbc91b970ac31c6430e98799c1fa42776348aa0929",
+       "bam_dong": "37485bd466dc6f6d5ca99be0818a12e4de0bb005"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 19 là bản văn nền; Is 53 cho người bị đâm vì ta; Dt cho Thượng Tế dâng chính Máu.",
+   "su_diep": "Hội Thánh sinh ra từ cạnh sườn bị đâm; ta là con cái Mẹ dưới chân thập giá.",
+   "ap_dung": [
+    "Tham dự trọn nghi thức hôn kính Thánh giá, cúi mình thinh lặng.",
+    "Dâng Mẹ một kinh Kính mừng sau Giờ nguyện hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3065/loi-chua.json",
+  "sha256": "495475f1c162adc7395bef24bf9d479423f011ffff71c7662a5aa41dc9ec3088",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 73,
+  "so_doc_lap": 68,
+  "van_tay": "4b6e5aa57ebe500be2e24fc1c297d8e56309d510cf79b0b21d3f83a42a5cd887"
+ },
+ "van_tay_nguon": "b5bde84850b52b69f4976a20ad7f93cd429e80363f44b0a23a5f01f4168beca8",
+ "ghi_luc": "2026-12-15T04:07:27.251Z"
+}
