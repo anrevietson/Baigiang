@@ -1,0 +1,721 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3063",
+ "celebrationCode": "3063",
+ "ten_le": "Thứ Tư Tuần Thánh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3063/033.md",
+   "ly_do": "Bản trùng của 028"
+  },
+  {
+   "duong_dan": "3063/043.md",
+   "ly_do": "Bản trùng của 047"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 17 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người Tôi Tớ biết lắng nghe và không che mặt",
+   "chu_de": "Người Tôi Tớ được Chúa mở tai mỗi sáng, dùng lời nâng đỡ kẻ nhọc nhằn và không che mặt trước nhục mạ, vì Chúa nâng đỡ; đó là chân dung Đức Giêsu và là lời mời cho ta.",
+   "loi_chua_nen": {
+    "ref": "Is 50,4",
+    "doan": "firstReading",
+    "trich": "Mỗi sáng Người đánh thức tôi, Người thức tỉnh tai tôi"
+   },
+   "luan_de": "Lắng nghe Chúa và lắng nghe anh em là điều kiện để nâng đỡ người nhọc nhằn; ai được Chúa nâng đỡ thì dám chịu cả nhục mạ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời nâng đỡ kẻ nhọc nhằn",
+     "giai_thich": "Chính vì từng bị thử thách, Chúa Giêsu hiểu và nâng đỡ người nhọc nhằn; ta cũng được đào luyện để làm điều ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 50,4",
+       "doan": "firstReading",
+       "trich": "để tôi biết dùng lời nói nâng đỡ kẻ nhọc nhằn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa Giêsu đã bị thử thách nên có thể giúp đỡ những kẻ nhọc nhằn.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "cc14427e4fcfbf559ad5952e656908b919acbcbe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/025.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he can better bring the message of consolation and encouragement to them",
+       "sha256": "243f95e24a749d00890e1df0c55b6f66db24f06e7d8f24dcf6a925f09886b158",
+       "bam_dong": "b7ec7c735b81ef8ccddc5c1f5bffb808116a866a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mỗi sáng mở tai",
+     "giai_thich": "Chúa Giêsu lắng nghe Cha; ta xin ơn mở tai để nghe Chúa và nghe tiếng kêu của anh em, nhất là người nghèo khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 50,5",
+       "doan": "firstReading",
+       "trich": "Thiên Chúa đã mở tai tôi mà tôi không cưỡng lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chúa Giêsu lắng nghe Cha.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "9cdd75f403fa1ceb910be031d97e4e37af4c8c04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Xin làm cho con biết lắng nghe lời than thở của những người nghèo khổ",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "8df356cfd5c64f92db40360f3c376d73ffdf161a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không che mặt vì Chúa nâng đỡ",
+     "giai_thich": "Đưa lưng, đưa má, bị nhổ vào mặt, Chúa Giêsu không hổ thẹn vì có Thiên Chúa bênh đỡ; sự sống lại đã hiện ra ngay trên thánh giá. Bài giảng chuẩn bị cộng đoàn cử hành Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 50,7",
+       "doan": "firstReading",
+       "trich": "Vì Chúa nâng đỡ tôi, nên tôi không hổ thẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Chúa Giêsu đã bị nhổ vào mặt.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "6101f385715daa9942473ab62e054d3080d9f001"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Sự sống lại đã hiển hiện ở trên thánh giá.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "c669af29d57974816809f7768e8e9953f88061cc"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I là lời Người Tôi Tớ chịu nhục mà vững tin; Tin Mừng cho thấy cái giá của sự vững tin ấy là bị chính môn đệ bán.",
+   "su_diep": "Hãy mở tai và đừng che mặt.",
+   "ap_dung": [
+    "Mỗi sáng dành một phút im lặng xin Chúa mở tai.",
+    "Nói một lời nâng đỡ cho người đang nhọc nhằn quanh mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Vì sao Giuđa phản bội?",
+   "chu_de": "Ba mươi đồng bạc có thể chỉ là cái cớ; Giuđa vỡ mộng, muốn ép Chúa ra tay, và thảm kịch của ông là muốn tạo một Giêsu theo ý mình.",
+   "loi_chua_nen": {
+    "ref": "Mt 26,14",
+    "doan": "gospel",
+    "trich": "Các ông cho tôi bao nhiêu, tôi nộp Người cho các ông"
+   },
+   "luan_de": "Hiểu Giuđa không phải để lên án mà để nhận ra nơi mình cùng một cám dỗ: dùng Chúa cho mục đích riêng thay vì để Chúa dùng mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ba mươi đồng bạc",
+     "giai_thich": "Ba mươi đồng là giá một nô lệ, Mát-thêu thấy ứng nghiệm lời Dacaria; đồng tiền hại Giuđa và nay còn khiến người ta bán rẻ lương tâm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 26,15",
+       "doan": "gospel",
+       "trich": "Họ liền ấn định cho ba mươi đồng bạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Giá ba mươi quan hay ba mươi đồng là giá bán một người nô lệ thời bấy giờ.",
+       "sha256": "d58d056b01971a0f5d9e9efafb0a3fdedffba438dcf812216affd57804d74b65",
+       "bam_dong": "644d8bd2ea82b8fcf43f51f3fd397a22fa942476"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Matthew sees in the sum the fulfilment of Zechariah 11:12.",
+       "sha256": "8001a1adf5c72911806c7ee18a4b23d75375163e141659a176690823e05b57e6",
+       "bam_dong": "462d81af7079d72b0e997e2492789f24d8bb1391"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vỡ mộng hay muốn ép Chúa ra tay",
+     "giai_thich": "Có thể Giuđa mong một lãnh tụ giải phóng rồi căm ghét khi thấy Chúa đi con đường thập giá, hoặc chỉ muốn nộp Chúa để buộc Ngài hành động.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/048.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Giuđa có thể căm ghét Chúa Giêsu vì Ngài không là con người Giuđa từng mong ước.",
+       "sha256": "88cbebb8836f9a49008c8d18edfb99b05437417fb324e4e44c591fccad0e2498",
+       "bam_dong": "59c18a442ffdc3310877bdfcc751c91b4fc3334f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/048.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Có thể ông chỉ nộp Chúa để buộc Ngài phải ra tay hành động.",
+       "sha256": "88cbebb8836f9a49008c8d18edfb99b05437417fb324e4e44c591fccad0e2498",
+       "bam_dong": "05d03f9de5bb787785dcfe4a22787d592875194f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tạo một Giêsu theo ý mình",
+     "giai_thich": "Thảm kịch của Giuđa là thảm kịch của ai cho mình biết hơn Chúa; ta không thể đổi Chúa, chỉ có thể để Chúa đổi ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/048.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Chúng ta không thể thay đổi Chúa Giêsu được, nhưng chúng ta cần được Ngài thay đổi.",
+       "sha256": "88cbebb8836f9a49008c8d18edfb99b05437417fb324e4e44c591fccad0e2498",
+       "bam_dong": "7d25962f322ec76daf1d0317a85a38cfe04db49f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Giuđa còn vấp phải một lầm lỗi khác là muốn cưỡng bách Chúa Giêsu hành động theo ý riêng mình",
+       "sha256": "fa00ca96766628501e02a4133db9dff270c1039bccba82c80da82917ad08b250",
+       "bam_dong": "1642680e472725370c9ee2efb04a82008e90533e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Tôi Tớ chịu nhục mà không phản kháng; Giuđa là người không chịu nổi một Đấng Cứu Thế như thế.",
+   "su_diep": "Đừng dùng Chúa cho ý mình; hãy để Chúa dùng mình.",
+   "ap_dung": [
+    "Xét xem tôi có đòi Chúa làm theo ý tôi trong lời cầu nguyện không.",
+    "Đọc lại Mt 26,14-16 và nhận ra giá nào tôi đang bán lương tâm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Bàn tay Chúa vẫn chìa ra cho Giuđa",
+   "chu_de": "Chúa đau buồn, tiếc xót mà vẫn tôn trọng: không vạch mặt giữa bàn tiệc, chỉ dùng tiếng gọi tình yêu; Giuđa mới là người tự tách lìa.",
+   "loi_chua_nen": {
+    "ref": "Mt 26,23",
+    "doan": "gospel",
+    "trich": "Kẻ giơ tay cùng chấm vào đĩa với Thầy, đó chính là kẻ sẽ nộp Thầy"
+   },
+   "luan_de": "Chúa không ép; Người đặt người tội lỗi trước tội mình và trước chính Người, rồi để họ chọn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đau buồn, tiếc xót, tôn trọng",
+     "giai_thich": "Bị người thân bán là điều đau lòng; lời \"thà đừng sinh ra\" là giọng ai ca chứ không phải nguyền rủa; Chúa trả lời kín đáo để người khác không biết lòng Giuđa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 26,24",
+       "doan": "gospel",
+       "trich": "thà kẻ đó đừng sinh ra thì hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "bị bán đứng bởi người thân là một điều rất đau lòng",
+       "sha256": "03e86f250d6248972d347d22de9d6297b3e951b2731331f2760fa3a6f82aaa3e",
+       "bam_dong": "1014c18bc1746eeab315bc161b419cc6eeb3b3d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu than tiếc vì môn đệ mình đã đi vào con đường tội lỗi.",
+       "sha256": "03e86f250d6248972d347d22de9d6297b3e951b2731331f2760fa3a6f82aaa3e",
+       "bam_dong": "0d2fb2166b841ae98df08b3814d1cba034e85c51"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "vừa kín đáo không nói lớn kẻo người khác biết lòng dạ hắn",
+       "sha256": "03e86f250d6248972d347d22de9d6297b3e951b2731331f2760fa3a6f82aaa3e",
+       "bam_dong": "228e77cacf10b1e8beb434b739060c17ab34d1c0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhìn tội mình, nhìn mắt Chúa",
+     "giai_thich": "Chúa làm cho người sắp phạm tội dừng lại nhìn việc mình định làm và nhìn chính Người; nhiều khi ta được cứu vì sững sờ trước tội ác mình toan tính.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/048.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúa Giêsu không ngừng kêu gọi, khẩn nài người ta hãy dừng lại nhìn xem",
+       "sha256": "88cbebb8836f9a49008c8d18edfb99b05437417fb324e4e44c591fccad0e2498",
+       "bam_dong": "d87b663127097a12ac6f9757738a080bf19d3954"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/048.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Ngài làm cho người ấy phải đối diện với chính Ngài.",
+       "sha256": "88cbebb8836f9a49008c8d18edfb99b05437417fb324e4e44c591fccad0e2498",
+       "bam_dong": "26e84128c001e6f96dcf43a3e146645716af487c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chính Giuđa tự tách lìa",
+     "giai_thich": "Chúa không có thái độ kết án; nếu Giuđa chịu ăn năn thì còn được gọi là thánh Giuđa. Mọi sự còn khả năng nếu Giuđa nắm lấy bàn tay Chúa chìa ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 26,25",
+       "doan": "gospel",
+       "trich": "Thưa Thầy, có phải con chăng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "chính Giu-đa đã tự tách lìa khỏi Người",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "d0d149ac025aa387f75ec3072e14583e1af38446"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        103,
+        103
+       ],
+       "trich": "Mọi sự vẫn còn có khả năng, nếu Giu-đa chấp nhận bàn tay Đức Giêsu tiếp tục chìa ra cho y.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "aa706bb183994eb79a78220f158532f90466cb48"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sẽ hoàn toàn khác, nếu Giu-đa thời đó đã ăn năn trở lại",
+       "sha256": "1044fafb1c4a204c0e151daede34a4f2b9465c268be1f221f723bf0aa061fac2",
+       "bam_dong": "ca91e13ebbc33fa9ee543c721e2b1fd800589163"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Tôi Tớ đưa má cho kẻ đánh mình; Chúa Giêsu đưa cả bàn tay thân hữu cho kẻ sắp nộp mình.",
+   "su_diep": "Chúa không bao giờ rút tay lại trước.",
+   "ap_dung": [
+    "Đón nhận tha thứ trong bí tích Hòa giải trước Tam Nhật Thánh.",
+    "Chìa tay làm hòa với một người đã làm tôi đau."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thưa Thầy, có phải con không?",
+   "chu_de": "Mười hai người cùng hỏi một câu, nhưng tâm trạng khác nhau: người thì lo lắng vì mình yếu đuối, người thì giấu hay thách đố; ta cũng phải tự hỏi.",
+   "loi_chua_nen": {
+    "ref": "Mt 26,22",
+    "doan": "gospel",
+    "trich": "Môn đệ rất buồn rầu và từng người bắt đầu hỏi Người"
+   },
+   "luan_de": "Không ai dám chắc mình không bao giờ phản bội; điều Chúa mong là tâm tình lo lắng khiêm tốn và việc bám vào Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cùng một câu hỏi, hai tâm trạng",
+     "giai_thich": "Các Tông Đồ hỏi vì băn khoăn lo lắng; Giuđa hỏi để đánh lạc hướng và cũng là thách đố.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/005.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Các Tông Đồ kia hỏi Chúa trong tâm trạng băn khoăn lo lắng",
+       "sha256": "45c3261892d02170ac6ae7120d4a5cb0b2face1b23ae4880af548f408870d1fd",
+       "bam_dong": "7f90c6cd8780d3e5c6c7b39d970e12d3e568b62a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/005.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "câu hỏi của Giuđa là một sự thách đố",
+       "sha256": "45c3261892d02170ac6ae7120d4a5cb0b2face1b23ae4880af548f408870d1fd",
+       "bam_dong": "a36f2bd5c343f9fc3ffefe6cc77b2bd935bdd503"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không ai dám chắc mình không phản",
+     "giai_thich": "Trước nhan Chúa ai dám tự hào vô tội; lịch sử Giuđa vẫn mang tính nhân loại và nằm trong mỗi chúng ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không một môn đệ nào dám chắc mình không phản bội Thày mình.",
+       "sha256": "6ebba7477e9348d37007e9dd5397643d6ab5ac2275b2bf05742b1c87ea7f1ac1",
+       "bam_dong": "55c21ddc8f0a9cd26a46af28c28899dd7e072521"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/009.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Dù xấu đến đâu, lịch sử về Giu-đa vẫn mang tính chất nhân loại, nó vẫn có trong con người.",
+       "sha256": "1044fafb1c4a204c0e151daede34a4f2b9465c268be1f221f723bf0aa061fac2",
+       "bam_dong": "b499e25feeb1d90884d4ae05de73b54f4095af5e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chúng ta rất dễ phản bội Chúa",
+       "sha256": "45c3261892d02170ac6ae7120d4a5cb0b2face1b23ae4880af548f408870d1fd",
+       "bam_dong": "745fb69ff45b43fea89f95c58ea873a648619f9a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vì sao đã theo Chúa mà còn bỏ",
+     "giai_thich": "Người theo Chúa vì mục đích sai lạc, vì phép lạ, hoặc vì sợ họa lây thì rút lui; ai biết mình là tội nhân cần Chúa thì không gì cản được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/005.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "theo Chúa vời một mục đích sai lạc",
+       "sha256": "45c3261892d02170ac6ae7120d4a5cb0b2face1b23ae4880af548f408870d1fd",
+       "bam_dong": "d816230c8f043a2675ac57ee0f1d0d0b5ac829d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/005.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Hiểu như thế thì không có gì trên đời này có thể cản trở việc theo Chúa được.",
+       "sha256": "45c3261892d02170ac6ae7120d4a5cb0b2face1b23ae4880af548f408870d1fd",
+       "bam_dong": "3c3ee3294d611404f3821657c2aa947745e7ebd4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/046.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Vậy ra người ta còn có thể phản bội Chúa Giêsu sau khi đã sống với Người",
+       "sha256": "af18f0aeb2fc6992f500710444f62f16e9580555e715f9ec5219e2fcbf033b14",
+       "bam_dong": "ffe1f22b314561ce06928eb7afbaed714919cf5b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I là lời người không cưỡng lại; Tin Mừng là câu hỏi của người sợ mình sẽ cưỡng lại.",
+   "su_diep": "Hãy hỏi Chúa như các Tông Đồ: có phải con không?",
+   "ap_dung": [
+    "Tối nay xét mình bằng câu hỏi: hôm nay tôi đã bán Chúa ở đâu?",
+    "Xin Chúa giữ con trung thành thay vì tin vào sức mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Giờ của Thầy đã gần",
+   "chu_de": "Chúa biết trước và đón nhận giờ của mình, chọn đúng Bữa Vượt Qua để lập Giao ước mới, và Thánh Thể là cử chỉ của Chúa hướng về chính tội nhân.",
+   "loi_chua_nen": {
+    "ref": "Mt 26,18",
+    "doan": "gospel",
+    "trich": "giờ Ta đã gần, Ta sẽ mừng Lễ Vượt Qua với các môn đệ tại nhà ông"
+   },
+   "luan_de": "Bữa tiệc ly không phải bất ngờ mà là hành động có chủ ý của một tình yêu đáp lại hận thù.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa biết trước và đón nhận",
+     "giai_thich": "Mát-thêu mô tả việc chuẩn bị rất gọn để làm nổi bật sự bình thản của Chúa; Người luôn nghĩ đến biến cố sắp tới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "All these events occur as a fulfilment of scripture.",
+       "sha256": "804856649249217285d4a1871bb427b9ca0bbaa831456fa4714a45f8708a5837",
+       "bam_dong": "63e2eecdaee064d8b81de57268870daabbdae175"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Đức Giêsu luôn nghĩ đến những biến cố gần đến.",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "1045ef4247dc42658ad03b99c85a73bdc3a03636"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giao ước mới ký bằng máu",
+     "giai_thich": "Bữa Vượt Qua là Giao ước mới; tình yêu và hy sinh không tách rời, ta ký bằng ăn năn và cố gắng hy sinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Bữa Tiệc Vượt Qua nầy là Giao ước mới",
+       "sha256": "d58d056b01971a0f5d9e9efafb0a3fdedffba438dcf812216affd57804d74b65",
+       "bam_dong": "02f8be27b5015f6607ca1d1bdb07a42278cf4f88"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Tình Yêu và sự chết, lòng mến và hy sinh không thể tách rời nhau trong cuộc sống được.",
+       "sha256": "d58d056b01971a0f5d9e9efafb0a3fdedffba438dcf812216affd57804d74b65",
+       "bam_dong": "956156e118d19f4fb083a55cecd3ec16a8dd5278"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh Thể hướng về tội nhân",
+     "giai_thich": "Mỗi thánh lễ là cử chỉ của Chúa với tội nhân là ta; tình yêu đáp lại hận thù là việc của một vĩ nhân, và ta được hối thúc sống trung thành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/049.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "Mỗi Thánh lễ là một cử chỉ của Đức Giêsu hướng tới tội nhân",
+       "sha256": "dcac598bb3cc87d5e6c342a35815900c355482150df1171c223f6d108944a0ec",
+       "bam_dong": "5c1aeff8f3abe77c8abb92a43c708f10392521b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "tình yêu đáp lại hận thù mới là hành động của một vĩ nhân",
+       "sha256": "fa00ca96766628501e02a4133db9dff270c1039bccba82c80da82917ad08b250",
+       "bam_dong": "b1468e6f652c39f747c15addb80dcb66c99fa1f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3063/046.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúng ta được hối thúc sống trung thành.",
+       "sha256": "af18f0aeb2fc6992f500710444f62f16e9580555e715f9ec5219e2fcbf033b14",
+       "bam_dong": "dec9d086ac56fc2838a9d32f91e02d79785a2776"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Tôi Tớ chịu khổ mà không hổ thẹn; Bữa Vượt Qua là nơi Người biến sự chịu khổ ấy thành quà tặng cho mọi người.",
+   "su_diep": "Chúa chọn yêu đến cùng, ngay cả khi bị phản bội.",
+   "ap_dung": [
+    "Dự Thánh lễ Tiệc Ly với ý thức mình là người được Chúa chìa tay.",
+    "Chuẩn bị Tam Nhật Thánh: xưng tội và sắp xếp thời gian tham dự."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3063/loi-chua.json",
+  "sha256": "f14dbd204f4c0abd7118537883177adc957d133905b4bcba504e30189800e11f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 15,
+  "van_tay": "2662e2c3f469db54a8b545c0d9f6f3ae6f5e1ed2965278e6d70ac135c1435c98"
+ },
+ "van_tay_nguon": "599aaedb3c57e240856360d14cbb29a6f1daf32d41d8f00843e6858b46c66920",
+ "ghi_luc": "2026-12-15T03:52:34.524Z"
+}
