@@ -1,0 +1,1333 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4052",
+ "celebrationCode": "4052",
+ "ten_le": "Thứ Ba tuần V Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4052/009.md",
+   "ly_do": "Trùng 94% với 008.md."
+  },
+  {
+   "duong_dan": "4052/036.md",
+   "ly_do": "Chỉ một câu, ý đã có ở 001 và 003."
+  },
+  {
+   "duong_dan": "4052/037.md",
+   "ly_do": "Chỉ một câu, ý đã có ở 006."
+  },
+  {
+   "duong_dan": "4052/051.md",
+   "ly_do": "Trùng 98% với 054.md."
+  },
+  {
+   "duong_dan": "4052/053.md",
+   "ly_do": "Trùng 90% với 006.md."
+  },
+  {
+   "duong_dan": "4052/054.md",
+   "ly_do": "Trùng một phần với 013.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4052/063.md",
+   "ly_do": "Trùng 90% với 065.md."
+  },
+  {
+   "duong_dan": "4052/067.md",
+   "ly_do": "Trùng 94% với 065.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4052 và bộ Lời Chúa (Cv 14,19-28; Tv 144; Ga 14,27-31a)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Bình an Thầy ban không như thế gian ban tặng",
+   "chu_de": "Chúa Phục sinh trao bình an của chính Người: không phải hết chiến tranh hay sung sướng, mà là ơn cứu độ, phải trả giá.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,27",
+    "doan": "gospel",
+    "trich": "Thầy ban cho các con không như thế gian ban tặng"
+   },
+   "luan_de": "Bình an của Chúa bắt nguồn từ đức tin và thập giá, nên bền hơn mọi bảo đảm của thế gian.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải hòa bình, không phải sung sướng",
+     "giai_thich": "Bình an Chúa không là tình trạng không chiến tranh, không hết căng thẳng tâm lý, cũng không là sảng khoái thoải mái; chính Chúa Giêsu cũng đã nếm căng thẳng ở vườn Cây Dầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy để lại bình an cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không phải là tình trạng hòa bình, không chiến tranh",
+       "sha256": "fcaa3f78c3487b700ddb6697daeab7145e7e892c3ee073752e6d824350d2ba66",
+       "bam_dong": "e0c315bc9c2483b21f0fd057e8721a600dfa899e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "một tình trạng không chiến tranh",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "5bafa00bf42dd26b4fe79fc0e6b0fb0898aabbff"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bình an là ơn cứu độ",
+     "giai_thich": "Theo ngôn ngữ Gioan, bình an cùng với sự sống, niềm vui là những khía cạnh của ơn cứu độ; đó là tình trạng an toàn do niềm tin mang lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy ban bình an của Thầy cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tình trạng an toàn do niềm tin mang đến",
+       "sha256": "fcaa3f78c3487b700ddb6697daeab7145e7e892c3ee073752e6d824350d2ba66",
+       "bam_dong": "1f2c52fe92cb1f56d10fe7b8144a61c662b7c05e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/032.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "peace is often virtually synonymous with messianic salvation",
+       "sha256": "d775e4445843e9a2e220f5b05c07c81975b1dbaf920a2e9f4c676eec4c28e5b5",
+       "bam_dong": "4b50d2064e62ab58968c4f810adb3eb4f7c3f7a3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an phải trả giá",
+     "giai_thich": "Bình an thế gian thường là an phận, trốn tránh, thỏa hiệp; bình an của Chúa đòi chiến đấu, mất mát, và là bình an chứ không nhu mì yên ổn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,30",
+       "doan": "gospel",
+       "trich": "Nó không có quyền lực gì đối với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/013.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đồng nghĩa với an phận, với trốn tránh, với thoả hiệp",
+       "sha256": "b0ce68fe6395dd3fc1ab4bdc9f49cc89f031f24703f7fcc75a8c2e452882241b",
+       "bam_dong": "84cbc2dcf809520f89dd15dfffa6174e38fe2a0c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Đó là thứ bình an phải chiến đấu cam go mới nhận được",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "0821c11051dce5833ee3fbbe1748fef296810005"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Không phải là một bình an nhu mì, yên ổn, không cần giao chiến",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "5b1f5d3afd780c5e182f37e339ca5f67cbe1f6a6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hết chiến tranh chưa chắc đã có hòa bình",
+     "giai_thich": "Gần nửa thế kỷ chiến tranh lạnh, thế giới vẫn nơm nớp lo sợ; bình an còn tùy yếu tố nội tâm, trước hết là bình an trong tâm hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Lòng các con đừng xao xuyến và đừng sợ hãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "không có chiến tranh chưa chắc là đã có hoà bình",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "19807fb5a455761a5470bcd617d94f1d8ea2175a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "thế giới vẫn nơm nớp lo sợ một cuộc chiến tranh",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "0614558b79ce729eb91cffbad27eb93572535cd2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "đó là yếu tố nội tâm",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "9661ef9ee29aa65655e2bcc1abbecba2fc5f4094"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "bình an trong tâm hồn",
+       "sha256": "e0c02ee31505f9c3985900afb432919c2d80e35b0caf6543acb453e698efa600",
+       "bam_dong": "7b84d35c9646ccc61d0505dbe82a3caf68880441"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bảo hiểm cũng không đem lại bình an",
+     "giai_thich": "Người ta bảo hiểm mọi thứ nhưng chỗ chắc chắn nhất lại thành chỗ bất an nhất; ta tự trấn an bằng những gì mình có, nhưng bên trong vẫn không yên. Đây không phải dàn ý chính thức mà là suy niệm về bài đọc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy ban cho các con không như thế gian ban tặng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chỗ chắc chắn nhất lại trở thành chỗ bất an nhất",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "63d0b0965f479b3018f1a7ee96ca476c3be11e3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/013.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "anh chẳng ngại thuê trực thăng đem khí Oxi từ đỉnh núi cao",
+       "sha256": "b0ce68fe6395dd3fc1ab4bdc9f49cc89f031f24703f7fcc75a8c2e452882241b",
+       "bam_dong": "05f1bf612715d80ffd18f7cea73a6107951b3ff5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/013.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "có nhiều lần con tự trấn an mình bằng những gì mình có",
+       "sha256": "b0ce68fe6395dd3fc1ab4bdc9f49cc89f031f24703f7fcc75a8c2e452882241b",
+       "bam_dong": "d9af1e56c1fdcb22cfdf88d5a1e1b72d5555f0ec"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,19-28: Phaolô bị ném đá vẫn đứng dậy, bình an giữa gian truân; Tv 144: các bạn hữu Chúa nhận biết vinh quang nước Chúa.",
+   "su_diep": "Đừng tìm bình an nơi bảo đảm của thế gian, hãy nhận bình an từ Chúa.",
+   "ap_dung": [
+    "Nhận ra một chỗ mình đang dựa vào để trấn an và đặt lại trong tay Chúa.",
+    "Xin bình an của Chúa trong giờ Kinh hiệp lễ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bình an nội tâm: hòa với Chúa, anh em và chính mình",
+   "chu_de": "Bình an của Chúa là niềm hân hoan của tâm hồn được hòa giải; tội lỗi làm mất nó, còn tin tưởng giữ nó giữa thử thách.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,27",
+    "doan": "gospel",
+    "trich": "Lòng các con đừng xao xuyến và đừng sợ hãi"
+   },
+   "luan_de": "Bình an bắt đầu từ lòng mình: hòa giải với Chúa, với tha nhân, với chính mình, và vững vàng trong thử thách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tội lỗi làm mất bình an",
+     "giai_thich": "Khi tội lỗi còn ngự trong tâm hồn thì không có bình an thực sự; một lỗi nhỏ với người sống chung cũng đủ làm ta bất an và né tránh nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Lòng các con đừng xao xuyến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "tội lỗi còn đang ngự trị trong tâm hồn nào, thì tâm hồn đó không thể có sự bình an thực sự được",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "61e94ec70bb9fb36e451d1de2162d3beb6eadb83"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Một lỗi lầm nhỏ của chúng ta với một người cùng chung sống",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "cc22c15a499779aaf8db5b3a6ae55ac25b936228"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bình an với Chúa",
+     "giai_thich": "Bình an trước hết là sống công chính trước mặt Chúa; Chúa Giêsu đã mang tội nhân loại để ta được tha và lãnh bình an qua bí tích Hòa Giải và Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy để lại bình an cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Bình an trước hết là bình an với Chúa, là sống công chính trước mặt Ngài",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "7dff3c31e5c31e9042587b179b06a6363061206c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Ngài đã mang lấy tội lỗi của nhân loại",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "262dcab99fc5b6fd67e9e56b7740cbf06fbbcfee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "nhất là bí tích Hòa Giải và Thánh Thể",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "8a7b3abdb18bcb005a11008bfb4d32498c1d6d69"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an với anh em",
+     "giai_thich": "Mình có bình an mới đem chia được; cần hòa giải với Chúa, tha nhân, chính mình và tránh xung đột.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy ban bình an của Thầy cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Mình có bình an thì mới có thể đem biếu, đem chia chác được",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "b41fc5cb19be2207facf21b876d289cf4a4e9895"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/003.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chúng ta cần sống hoà giải với Chúa, với tha nhân và với chính mình",
+       "sha256": "4e2cf695976140de0c22846058756705a683d3fe505f21fb4b6bd4213261311d",
+       "bam_dong": "eab87a0c0d003fd39e4696055a9ff8fd247bd5ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/013.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Tránh gây ra xung đột, va chạm",
+       "sha256": "b0ce68fe6395dd3fc1ab4bdc9f49cc89f031f24703f7fcc75a8c2e452882241b",
+       "bam_dong": "847ff89d361698945e776d43e05ea031dd7e0fee"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bình an giữa thử thách",
+     "giai_thich": "Giop vẫn tạ ơn trong đau khổ, Nôe an nghỉ trong chiếc tàu mong manh, Simêon xin ra đi bình an; bình an không tại bên ngoài mà tại nội tâm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "đừng sợ hãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cho tôi tớ ra đi bình an",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "4b5bdea99d359eaf40d2caf136d612e62e1b7fde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thánh Giop ngồi giũa đống phân tro",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "ff50f793006d2f6691cb8162bbf970cbdf76a9a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Noe ung dung an nghỉ trong một chiếc tàu mong manh",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "541379ba7e830d71fe7a66f3c95b63988660551c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/012.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "bình an của Chúa không hệ tại bên ngoài mà tại nội tâm lòng người",
+       "sha256": "a02d5c11f75ef0621d25560b2330d74f6b50c273d247d774cd6c8fab3c3b2d10",
+       "bam_dong": "ca109d1429d09d4f7a1b03f18583e63476262c91"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/057.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Tại sao có những người đang sống giữa những làn tên mũi đạn",
+       "sha256": "89cebee7b48246cdbfd197f6938cfb092b2261cab9357027fe71f46f723d8fb0",
+       "bam_dong": "3f512ca00e7735c0491c37b549bb7860f7710502"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vâng phục như Chúa Giêsu",
+     "giai_thich": "Chúa Giêsu hoàn toàn bình an khi chịu chết vì vâng ý Cha; ta cũng bình an khi xin vâng trước chén đắng, và đau khổ được chia sẻ với đau khổ của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,31",
+       "doan": "gospel",
+       "trich": "Thầy làm như Cha đã truyền dạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Đức Giêsu đã hoàn toàn bình an khi chịu chết trên thập giá",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "ae34c9855ae620b81bfcfae619e3414173d50f29"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "biết xin vâng trước chén đắng của cuộc đời",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "1268030599c99e9bc8f761ccb543ea744fb28c0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "cũng được chấp nhận chia sẻ",
+       "sha256": "4e2cf695976140de0c22846058756705a683d3fe505f21fb4b6bd4213261311d",
+       "bam_dong": "e0effe0a5c2906e335fac4b223a41ee41006b239"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,19-28: Phaolô bình an giữa nhiều gian truân; Tv 144: Chúa nhân hậu và từ bi.",
+   "su_diep": "Bình an bắt đầu từ lòng hòa giải với Chúa và anh em.",
+   "ap_dung": [
+    "Làm hòa với một người đang bất hòa với mình.",
+    "Xin Bí tích Hòa Giải để lấy lại bình an."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Được ban bình an để kiến tạo bình an",
+   "chu_de": "Chúa ban bình an như sức sống, trao cho ta trách nhiệm xây hòa bình và tha thứ.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,27",
+    "doan": "gospel",
+    "trich": "Thầy ban bình an của Thầy cho các con"
+   },
+   "luan_de": "Bình an Chúa ban là sức mạnh để làm chứng và gieo hòa bình; hiện diện của Chúa trong thế gian tùy vào lòng nhiệt thành của ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải lời chúc gió bay",
+     "giai_thich": "Lời Chúa không là xã giao như lời chúc đầu năm; ban bình an là ban sức mạnh và sức sống để kiến tạo bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy để lại bình an cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/011.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "lời nói gió bay, bạn sẽ nghĩ thế",
+       "sha256": "2004152a80019144b86f4b61d850a950cbabec66ddee8047ce9e7548bf610669",
+       "bam_dong": "89e81346d571136e9be66b7a7fdcae9372c36875"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thầy ban cho anh em sức mạnh đem lại bình an",
+       "sha256": "2004152a80019144b86f4b61d850a950cbabec66ddee8047ce9e7548bf610669",
+       "bam_dong": "5c8049e5aceed5ab86f7913193077a78bc048a5c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ra đi là cách hiện diện mới",
+     "giai_thich": "Sự xa cách của Chúa là cách mới để Người hiện diện và tôn trọng tự do ta, như cha mẹ trao dần trách nhiệm cho con.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,28",
+       "doan": "gospel",
+       "trich": "Thầy đi, rồi Thầy sẽ trở lại với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/011.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "lại là một cách mới để Ngài hiện diện với thế gian",
+       "sha256": "2004152a80019144b86f4b61d850a950cbabec66ddee8047ce9e7548bf610669",
+       "bam_dong": "bca8eb81172b5fc566bbe68f3fff05d4f53ea528"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa Giêsu tôn trọng tự do của chúng ta",
+       "sha256": "2004152a80019144b86f4b61d850a950cbabec66ddee8047ce9e7548bf610669",
+       "bam_dong": "c2446edf772072c17d5b74c13370258eea897010"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp lễ và giải hòa",
+     "giai_thich": "Mỗi lần giờ hiệp lễ Chúa lại ban bình an; sự hiện diện của Chúa tùy vào chất lượng giải hòa và tha thứ của ta, nên ta xin làm khí cụ bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy ban bình an của Thầy cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "dựa trên chất lượng của những cuộc giải hòa giữa chúng ta",
+       "sha256": "2004152a80019144b86f4b61d850a950cbabec66ddee8047ce9e7548bf610669",
+       "bam_dong": "7adeb7f5a25cbc3dc0ce35ae817f3411d166d6b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/055.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "biến chúng con thành khí cụ đem bình an và yêu thương đến cho mọi người",
+       "sha256": "f8d7707a6b69ab2d37cd03ced4caf09303484cc0a9c3e5ef444ccd683123aed6",
+       "bam_dong": "9a8dc0e19530b00029a6c34a775f044529eb2633"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hòa bình dựa trên con người",
+     "giai_thich": "Hòa bình phải dựa trên tình huynh đệ, kính trọng con người là hình ảnh Thiên Chúa; Chúa Giêsu là nguyên ủy của hòa bình, và ta thể hiện bằng quảng đại, yêu thương, tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy ban cho các con không như thế gian ban tặng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/003.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "dựa trên tình huynh đệ lẫn nhau, sự kính trọng và yêu thương con người",
+       "sha256": "4e2cf695976140de0c22846058756705a683d3fe505f21fb4b6bd4213261311d",
+       "bam_dong": "771bdc8ddc5cb8bee906acc7f411c342852a1e64"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu là nguyên ủy của hoà bình",
+       "sha256": "e0c02ee31505f9c3985900afb432919c2d80e35b0caf6543acb453e698efa600",
+       "bam_dong": "1a5c467e266b85a377e9aa1154cd79ece30e7762"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta luôn được mời gọi thể hiện bằng cuộc sống quảng đại, yêu thương và tha thứ",
+       "sha256": "e0c02ee31505f9c3985900afb432919c2d80e35b0caf6543acb453e698efa600",
+       "bam_dong": "1f0290b4fdc27b561447520f6cd272ea84a67481"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cầu nguyện và nụ cười",
+     "giai_thich": "Phong trào Pax Christi bắt đầu từ lời cầu nguyện cho nước Đức; kinh Hòa bình xin đem yêu thương vào nơi oán thù; mẹ Têrêsa khuyên cho người xung quanh nụ cười.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Thầy để lại bình an cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/008.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "cần phải cầu nguyện cho sự hoán cải của nước Đức",
+       "sha256": "e0c02ee31505f9c3985900afb432919c2d80e35b0caf6543acb453e698efa600",
+       "bam_dong": "3681411033a0b5ecfc66553a0be2a43898aaa29d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đem yêu thương vào nơi oán thù",
+       "sha256": "4e2cf695976140de0c22846058756705a683d3fe505f21fb4b6bd4213261311d",
+       "bam_dong": "a1ac4dd0aa78c9e6b6f4be1a4f26c7141da4b346"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/013.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "ông nên cho những người xung quanh nụ cười",
+       "sha256": "b0ce68fe6395dd3fc1ab4bdc9f49cc89f031f24703f7fcc75a8c2e452882241b",
+       "bam_dong": "3b92313e2f374b3f90524d5d6d6ef500e6b6191b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,19-28: các tông đồ trở về tường thuật và củng cố cộng đoàn; Tv 144: lời ca tụng nước Chúa.",
+   "su_diep": "Chúa trao bình an để ta mang bình an cho người khác.",
+   "ap_dung": [
+    "Chủ động chào và tha thứ trước một người trong tuần.",
+    "Cầu nguyện cho một vùng đang có chiến tranh."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Thầy ra đi và đến cùng anh em",
+   "chu_de": "Trước giờ chịu nạn, Chúa trấn an môn đệ: Người ra đi để về với Cha và vẫn đến với họ.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,28",
+    "doan": "gospel",
+    "trich": "các con hãy vui mừng vì Thầy về với Cha"
+   },
+   "luan_de": "Ra đi của Chúa là về với Cha và hiện diện mới; ta được mời vui mừng và vâng ý Cha như Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Môn đệ xao xuyến trước ngày chia tay",
+     "giai_thich": "Các môn đệ đau buồn trước lời chia tay, rối loạn vì lời báo sự phản bội; bầu khí ngột ngạt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,27",
+       "doan": "gospel",
+       "trich": "Lòng các con đừng xao xuyến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "các môn đệ tỏ ra đau buồn và xao xuyến",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "2c227354456a37d6535639c7d3452edaeb819c40"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "rối loạn trước lời loan báo sự phản bội của Giuđa",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "d44c5025de8f8a45dc60ce0cf10cddb7288d9a9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Bầu khí thật ngột ngạt và lo sợ",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "0a25e62bce0fdb82814ea9fcf7b00dfd78544ff1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ra đi mà vẫn ở lại",
+     "giai_thich": "Chúa không còn hiện diện khả giác nhưng đến bằng ơn thánh và bí tích; mầu nhiệm khiếm diện – hiện diện, Người không bao giờ thật sự rời ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,28",
+       "doan": "gospel",
+       "trich": "Thầy đi, rồi Thầy sẽ trở lại với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "bằng ơn thánh, bằng các bí tích qua Hội Thánh",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "a40304c2c0bcf389683b98faa5218e08c4a16c10"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "muốn diễn tả mầu nhiệm",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "1cdf46c36fdfe8c7b37f7491679057e8c40321e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/062.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he doesn't really leave them, ever",
+       "sha256": "e640f17427871535ab3312f97f799be12e702098435e92087c7ec09e464b693a",
+       "bam_dong": "526bedf78017013ba37f7f31665a6bc5c31b625e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hãy vui mừng vì Thầy về với Cha",
+     "giai_thich": "Cái chết của Chúa là cuộc trở về với Cha; ta có biết vui mừng vì Người gần kề Cha, và tin Người sẽ trở lại như đã nói?",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,28",
+       "doan": "gospel",
+       "trich": "Nếu các con yêu mến Thầy, thì các con hãy vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "cái chết của Người là cuộc trở về cùng Chúa Cha",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "39f69e7f0465be3b82c9cd4d8ce893df4f835d5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "tôi có biết vui mừng vì sự kiện Đức Giêsu hiện diện",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "b694f19a456336bfb12cb6cb673ace6f6d66a1b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he will return just as he said he would",
+       "sha256": "f5d432bf9697cd81038fc500f5d655b412db907788f16d3700a64f6df07edab1",
+       "bam_dong": "62914348ed4e1bed3b379f236c70f1338b0debcb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nói trước để các con tin",
+     "giai_thich": "Chúa báo trước vì môn đệ khó hiểu và không thể nhớ hết; sau này có Thánh Thần nhắc lại; Chúa đồng cảm với họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,29",
+       "doan": "gospel",
+       "trich": "để khi việc xảy ra, thì các con tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "bây giờ người báo trước, để khi xảy ra như vậy các ông sẽ tin",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "63953c7e89754a18a89e2c2463176cbc199ea432"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Sau này sẽ có Chúa Thánh Thần dạy dỗ và nhắc lại",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "fe608579d5d7cf53914a341ebeb0613f480119b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Đức Giêsu sống đồng cảm, cùng chịu đau khổ với các bạn hữu mình",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "a0967aae4e4c3740dc394f90eeab5f7b66fc3f33"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thắng thủ lãnh thế gian bằng vâng ý Cha",
+     "giai_thich": "Cái chết không phải thắng Satan nhất thời mà là dấu tình yêu với Cha; Chúa làm đúng như Cha truyền, đó là nguồn của bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,31",
+       "doan": "gospel",
+       "trich": "Thầy yêu mến Cha, thì Thầy làm như Cha đã truyền dạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/006.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "cái chết của Đức Giêsu không phải là một chiến thắng nhất thời trên Satan",
+       "sha256": "7f5fe53b2bb3ca9d1f2d3b586c057994ba5e08a386525905829f221017f04cce",
+       "bam_dong": "8d496f037e39045664dcc0642ea461744a9add2a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "làm đúng như Chúa Cha đã truyền cho Thầy",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "5a76fcc0eb2a20da0661fb76b5ea1a3dc51fc84a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus lives according to the Father's will",
+       "sha256": "472a1e2212fd8baf05145ab3777b51a809c0d8389f3723c8d3fc0c4ec0f90551",
+       "bam_dong": "51c48bf16e3f8dfb2d33778999c0b5d781501c7c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,19-28: Phaolô và Barnaba trở về Antiôkia tường thuật những gì Chúa làm; Tv 144: Chúa gần những ai kêu cầu Người.",
+   "su_diep": "Chúa ra đi để về với Cha, và vẫn ở với ta.",
+   "ap_dung": [
+    "Dừng lại hỏi: tôi có vui mừng vì Chúa gần Chúa Cha không?",
+    "Xin Chúa giúp vâng ý Cha trong một chuyện khó."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Phải trải qua nhiều gian truân mới vào Nước Thiên Chúa",
+   "chu_de": "Phaolô bị ném đá vẫn đứng dậy, củng cố môn đồ và lập niên trưởng; đức tin là sự sống cần được nuôi trong cộng đoàn.",
+   "loi_chua_nen": {
+    "ref": "Cv 14,22",
+    "doan": "firstReading",
+    "trich": "Chúng ta phải trải qua nhiều nỗi gian truân mới được vào nước Thiên Chúa"
+   },
+   "luan_de": "Đức tin không tiêu hủy thử thách nhưng cho nó ý nghĩa; đức tin sống trong cộng đoàn có người dẫn dắt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gian truân dẫn vào Nước Chúa",
+     "giai_thich": "Nước trời có được sau nhiều thử thách, Phaolô đã nếm; đức tin cho đau khổ một ý nghĩa, một biến chuyển dẫn tới hạnh phúc nơi Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,19",
+       "doan": "firstReading",
+       "trich": "Họ ném đá Phaolô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức tin không tiêu huỷ thử thách",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "bef3b7be7e597953f1e7663abcaee18b31632012"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Kingdom of heaven is entered after many trials and sufferings",
+       "sha256": "8ac799cdb0cbea3730cf14720e7b4a963cb26d92fc80827ec4d772d9e8d89880",
+       "bam_dong": "78f601adb108c73ca3571e0788f4b0c81b4f51bd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin là sự sống cần củng cố",
+     "giai_thich": "Đức tin không phải kho tàng nhận một lần; nó có thể tăng triển hay chết rụi, nên Phaolô quay lại củng cố và đâm rễ trong cộng đoàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,22",
+       "doan": "firstReading",
+       "trich": "củng cố tinh thần các môn đồ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "củng cố tinh thần các môn đồ, truyền bảo họ giữ vững Đức tin",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "aab14528d5a43a38d8788e8d8efd0ddf1cac0585"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đức tin phải đâm rễ trong một lãnh vực",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "bd4c1584c751f687ccac5712326d0388639c5af0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đức tin không phải một kho tàng vật chất",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "8137899c36ff381d40a96677e32d955adb6546b2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai sống đức tin một mình",
+     "giai_thich": "Họ không bằng lòng với việc loan báo mà thiết lập cộng đoàn có cơ cấu; ta tự hỏi mình có sống đức tin với người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,23",
+       "doan": "firstReading",
+       "trich": "đặt những vị niên trưởng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "thiết lập những cộng đoàn có cơ cấu với các thủ lãnh cộng đoàn",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "d355da825d39c0d5a7e5579f0c7c7f21be5b47ae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người ta không thể một mình sống Đức tin của mình",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "d807bb219278f5ac515af42ff366a7ed77867528"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/066.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "complete their task of founding local Christian",
+       "sha256": "c69ae0bce6f1d2201c73508b8e35e353e0310d98b6067781e2dd15e7fda0eadf",
+       "bam_dong": "033ebc050ffeedbfe7f2eb4d83e0a632a3438260"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Niên trưởng và cầu nguyện",
+     "giai_thich": "Ở mỗi hội thánh họ đặt niên trưởng sau ăn chay cầu nguyện; niên trưởng sau này thành linh mục, đầu cộng đoàn đại diện Chúa Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,23",
+       "doan": "firstReading",
+       "trich": "rồi ăn chay cầu nguyện, trao phó họ cho Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đặt những vị niên trưởng",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "83367e3739a2ccd7b207f4724533acdf8a15cc5c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/069.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "được tấn phong làm đầu cộng đoàn",
+       "sha256": "5a458d2048bc7123ef3c4725cc841f52c7ce6607e03c6fb34fe26965a0378041",
+       "bam_dong": "53bd28da47e7ff7dcff9c801866df6830049bc5b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mở cửa đức tin cho dân ngoại",
+     "giai_thich": "Về Antiôkia, hai ông tường thuật việc Chúa làm; cộng tác viên chịu trách nhiệm với nhau và Chúa mở cửa đức tin cho dân ngoại.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,27",
+       "doan": "firstReading",
+       "trich": "đã mở lòng cho nhiều dân ngoại nhận biết đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/050.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "open the door of faith for the Gentiles",
+       "sha256": "b9223c280793bf7bf6a96a1994790563073b7666d89f37daf73e94c6aef174f5",
+       "bam_dong": "9786a0d1c11e370460bd79ac2a9b84270358af63"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/049.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the disciples being accountable to each other for their mission",
+       "sha256": "51ce2112beb7deca11a54803459594c1a2ba1025968a44a1cfbdb37c945a8075",
+       "bam_dong": "36fcd173f101b42aa52f532a9addaa75ec798f82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4052/065.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "on their return journey to Antioch",
+       "sha256": "371e2953f36ceb84fbce3b0683bff8d2acb13ce46bdb59fe4affd1299c2236db",
+       "bam_dong": "a268460147e7a30c3c67b1fd857aa0c4249a2a94"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 14,27-31a: bình an của Chúa là sức mạnh để vượt qua gian truân; Tv 144: các bạn hữu Chúa nhận biết vinh quang nước Chúa.",
+   "su_diep": "Gian truân là con đường vào Nước Chúa, và ta đi cùng cộng đoàn.",
+   "ap_dung": [
+    "Tham gia một sinh hoạt cộng đoàn giáo xứ.",
+    "Xin ơn bền đỗ trong một thử thách đang gặp."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4052/loi-chua.json",
+  "sha256": "eb8b7deb0552cb55a3e92166e4c5e4fdf9bebf322de948e7fc31eb04caab3cca",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 27,
+  "so_doc_lap": 22,
+  "van_tay": "4ead7e454961c53afc8d69fcd3230302e0ed14eab72fdd047016167fe5d79281"
+ },
+ "van_tay_nguon": "54b4c8228da111c9977ca31bedcbe9988e95fe1983538ebc388c8f65b1f8d568",
+ "ghi_luc": "2026-12-17T01:43:18.481Z"
+}
