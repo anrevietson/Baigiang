@@ -1,0 +1,756 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4041",
+ "celebrationCode": "4041",
+ "ten_le": "Thứ Hai tuần IV Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4041/005.md",
+   "ly_do": "Trùng 96% với 006.md."
+  },
+  {
+   "duong_dan": "4041/009.md",
+   "ly_do": "Trùng 92% với 010.md."
+  },
+  {
+   "duong_dan": "4041/038.md",
+   "ly_do": "Trùng một phần 79% với 014.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4041/043.md",
+   "ly_do": "Trùng một phần 67% với 044.md, cùng nội dung."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4041 và bộ Lời Chúa của catholic-cal-vn (Cv 11,1-18; Tv 41,2-3; 42,3-4; Ga 10,1-10)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ta là cửa chuồng chiên: qua Người mà vào thì được cứu",
+   "chu_de": "Chúa Phục sinh là cánh cửa duy nhất dẫn vào sự sống dồi dào; bước qua cửa ấy là một lựa chọn đòi ta bỏ lại những gì dễ dãi.",
+   "loi_chua_nen": {
+    "ref": "Ga 10,9",
+    "doan": "gospel",
+    "trich": "Ta là cửa, ai qua Ta mà vào, thì sẽ được cứu rỗi"
+   },
+   "luan_de": "Chuồng chiên chỉ có một cửa là chính Chúa Giêsu; ai qua cửa ấy sẽ được đổi mới và tìm thấy sự sống dồi dào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cửa là chỗ phải chọn, và chỉ có một cửa",
+     "giai_thich": "Trong Kinh Thánh, cửa mở nghĩa là đón tiếp, cửa đóng nghĩa là ngăn hoặc từ chối nên cửa luôn gợi một lựa chọn; chuồng chiên chỉ có một cửa, nên khi nhận mình là cửa, Chúa Giêsu xác nhận Người là lối duy nhất vào nước trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,9",
+       "doan": "gospel",
+       "trich": "Ta là cửa, ai qua Ta mà vào, thì sẽ được cứu rỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/013.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Vì thế cửa bao hàm một ý nghĩa lựa chọn",
+       "sha256": "8e7a5ac0f3ff60ac8bdfe0c794e54e11c25a64b38df4c28ed080a775feca2b24",
+       "bam_dong": "42c5c50ea670d252fbbf31f019bd9aa6c35fefef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/013.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chuồng chiên chỉ có một cửa mà thôi",
+       "sha256": "8e7a5ac0f3ff60ac8bdfe0c794e54e11c25a64b38df4c28ed080a775feca2b24",
+       "bam_dong": "580f938751b758219fbd397d5fea2d1ed2fc2204"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bước qua cửa là được đổi đời",
+     "giai_thich": "Được cứu rỗi nghĩa là được thay đổi: Chúa đã biến đổi Phaolô từ kẻ bách hại thành nhà truyền giáo; muốn bước qua ngưỡng cửa ấy trước hết phải nhìn nhận tình trạng tội lỗi của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,9",
+       "doan": "gospel",
+       "trich": "thì sẽ được cứu rỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/006.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Mà được cứu rỗi có nghĩa là được thay đổi",
+       "sha256": "20773177a36033577d445963313092e0b9d0564718c146a05461f30487b4f68e",
+       "bam_dong": "d2f798f83e76bac0de48d7d9b403964cbd272efc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/006.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ngài biến đổi Phaolô, một người bách hại đạo khét tiếng",
+       "sha256": "20773177a36033577d445963313092e0b9d0564718c146a05461f30487b4f68e",
+       "bam_dong": "db1afbad84222d87fd36151ede075915a6480715"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/006.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Điều kiện trước tiên để chúng ta bước qua ngưỡng cửa Giêsu là nhìn nhận tình trạng tội lỗi của mình",
+       "sha256": "20773177a36033577d445963313092e0b9d0564718c146a05461f30487b4f68e",
+       "bam_dong": "db699623369b1e7ccc527e92020c1fcbb1f565a6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con chiên ngần ngại trước cửa",
+     "giai_thich": "Chiên đứng trước cửa thường luyến tiếc những giây phút thảnh thơi bên ngoài mà quên rằng bóng tối và sói dữ sắp đến; cửa vẫn mở rộng và nhẫn nại chờ. Muốn vào, ta phải sẵn sàng bỏ lại những gì dễ dãi theo bản tính tự nhiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,9",
+       "doan": "gospel",
+       "trich": "người ấy sẽ ra vào và tìm thấy của nuôi thân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chiên không muốn vào vì còn luyến tiếc những giây phút thảnh thơi",
+       "sha256": "3b097a6020e3d9baab5e11a2f7d5b1115ad313ee45c70961dae747ebf3278da3",
+       "bam_dong": "93f209c3af2fe2b3cc23f1aa8073e036bd541ce3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/010.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chúng ta phải sẵn sàng bỏ lại những gì là dễ dãi cho bản tính tự nhiên",
+       "sha256": "3b097a6020e3d9baab5e11a2f7d5b1115ad313ee45c70961dae747ebf3278da3",
+       "bam_dong": "56e46fea2b5164efca63c3957dacbedc9f306e7a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vừa là mục tử vừa là cửa",
+     "giai_thich": "Chuyện người mục tử Palestin nằm chắn lối vào, không con sói nào vào mà không bước qua xác ông, giải thích vì sao Chúa Giêsu vừa là mục tử vừa là cửa: Người thí mạng để nuôi sống bầy chiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,10",
+       "doan": "gospel",
+       "trich": "Ta đến để cho chúng được sống và được sống dồi dào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/014.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Chính tôi là cửa. Ban đêm tôi nằm giữa lối đi này",
+       "sha256": "8c2e5f4c6495dda73198c010db9050acf2555ce52b8d2c760b825650537d8c58",
+       "bam_dong": "c3bfe4b38224f5f0287345feacb296b42052408a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/013.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa Giêsu là mục tử nhân hậu, đức độ, tha thứ, yêu thương, đến thí mạng mình",
+       "sha256": "8e7a5ac0f3ff60ac8bdfe0c794e54e11c25a64b38df4c28ed080a775feca2b24",
+       "bam_dong": "d2f4e97a5302a6810dd5e765ec7fd6f639a5cff7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cánh cửa mở ra không gian mới",
+     "giai_thich": "Ngoài Chúa Giêsu, nhân loại bị khép kín trên chính mình; qua Người, ta được dẫn vào một không gian vô tận và nhận lương thực nuôi sống. Bài giảng thuộc loại suy niệm Lời Chúa dưới ánh sáng Mầu nhiệm Vượt Qua, đây không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,10",
+       "doan": "gospel",
+       "trich": "Ta đến để cho chúng được sống và được sống dồi dào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Ngoài Người ra, nhân loại bị khép kín trên chính mình",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "c8084b86ac74f032942db8a11db1afba2114657f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "Tôi đến cho người ta được sống, và sống dồi dào",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "9b8ca9507465a7baa7c327b07e0563ab41949a67"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 41: Hồn con khát Chúa Trời, Chúa Trời hằng sống; Cv 11,1-18: cửa Hội Thánh mở ra cho cả dân ngoại.",
+   "su_diep": "Chỉ có một cửa dẫn vào sự sống: hãy bước qua cửa ấy, là chính Chúa Giêsu.",
+   "ap_dung": [
+    "Xét xem mình còn luyến tiếc điều dễ dãi nào đang giữ mình đứng ngoài cửa và dâng nó cho Chúa.",
+    "Dành vài phút thinh lặng để thưa lại với Chúa: Chúa là cửa, xin cho con vào."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Mục tử thật gọi tên từng con và đi trước đàn chiên",
+   "chu_de": "Khác với kẻ trộm cướp, mục tử đích thực vào bằng cửa, biết từng con chiên, đi trước dẫn đường và sẵn sàng hiến mạng.",
+   "loi_chua_nen": {
+    "ref": "Ga 10,3",
+    "doan": "gospel",
+    "trich": "Kẻ ấy sẽ gọi đích danh từng con chiên mình và dẫn ra"
+   },
+   "luan_de": "Chúa Giêsu là mục tử thật vì Người biết, yêu và đi trước chúng ta; ai được giao chăn dắt phải noi gương Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phân biệt mục tử và kẻ trộm cướp",
+     "giai_thich": "Kẻ trộm là người không qua cửa mà trèo vào lối khác: giả danh, không sống theo gương Chúa Kitô; Chúa nhắm tới các đầu mục Do Thái lo vinh dự và quyền lợi riêng. Mỗi người tự hỏi mình là mục tử thật hay chỉ là kẻ trộm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,1",
+       "doan": "gospel",
+       "trich": "ai không qua cửa mà vào chuồng chiên, nhưng trèo vào lối khác, thì người ấy là kẻ trộm cướp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Kẻ trộm hay kẻ cướp : không qua cửa mà vào ràn chiên, nhưng trèo qua lối khác",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "7226ab6f2b851928a6e20bba1d3fe60cac4cfc74"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/014.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu ám chỉ những người biệt phái và luật sỹ",
+       "sha256": "8c2e5f4c6495dda73198c010db9050acf2555ce52b8d2c760b825650537d8c58",
+       "bam_dong": "5c019856f83ce92b29e9992afe6ab749488039b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "trả lời một câu hỏi của nhóm Pharisêu",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "a6ef6448f288eb51d00c648fe32365c02f514347"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết tên và nghe tiếng",
+     "giai_thich": "Chữ biết trong Kinh Thánh là thương yêu và thuộc về nhau; Chúa biết đích danh và từng chi tiết đời ta. Còn chúng ta nhiều khi nghe lời mời gọi của thế gian hơn tiếng Chúa nên cần xin tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,3",
+       "doan": "gospel",
+       "trich": "chiên nghe theo tiếng kẻ ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "biết không chỉ là hiểu rõ nhau mà còn là thương yêu nhau và thuộc về nhau",
+       "sha256": "0743aab564c89734dd58740ccccb87108c63607210131d98991a038cf54f8ab6",
+       "bam_dong": "5a120f8a72fe2f3dc797e417bcd5e2d85f815d9d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/001.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "nhiều khi tuy là chiên của Chúa mà chúng con lại ít nghe tiếng Chúa hơn nghe những lời mời gọi của thế gian",
+       "sha256": "0743aab564c89734dd58740ccccb87108c63607210131d98991a038cf54f8ab6",
+       "bam_dong": "a14506c52f318a21dc87b62f77527700ec4e3f88"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đức Kitô chọn tôi biết rõ đích danh và từng chi tiết trong cuộc đời tôi",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "820f77acd796ef5f68ca53318480249d23f4eabd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đi trước làm gương",
+     "giai_thich": "Chúa đi bước trước từ Nhập Thể đến Cứu Chuộc nên là mẫu gương tuyệt đối; cả đời sống Kitô hữu chỉ là cố gắng theo Chúa, và người được giao chăn dắt phải có đời sống gương mẫu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,4",
+       "doan": "gospel",
+       "trich": "kẻ ấy đi trước, và chiên theo sau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Người chính là mẫu gương tuyệt đối, đã đi bước trước cho mọi người",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "37d86c5cb3e6584d95185cd160e7c6e77c98afb9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Người tông đồ phải có đời sống gương mẫu về mọi phương diện",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "b9c7e0e3ab365964432e45a802daa5b91b4c29fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Trọn đời sống làm người và làm Kitô hữu của tôi, không là gì khác",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "dd51c739f7c9813cfd4833593a0ed9dffcaadc1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mục tử là người quy tụ để phục vụ",
+     "giai_thich": "Người chăn chiên thật ở thảo nguyên phương đông là người cứng cáp, dũng cảm bảo vệ đàn chiên; chữ mục tử không gợi nhà độc tài mà là người quy tụ, chỉ mong phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,2",
+       "doan": "gospel",
+       "trich": "thì là kẻ chăn chiên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "người chăn chiên thực sự vùng thảo nguyên phương đông phải là một con người cứng cáp",
+       "sha256": "90b2f3c730d6c27e86468f57f8d3fcbaaca52112154658a730128822116ea701",
+       "bam_dong": "65cb1f79de11554036e804d1985fcc1fdc6d012a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "một người không ao ước cai trị và huênh hoang, nhưng chỉ mong phục vụ",
+       "sha256": "90b2f3c730d6c27e86468f57f8d3fcbaaca52112154658a730128822116ea701",
+       "bam_dong": "5e626ac49e0f10a9cb02c546504eb263bbb8a216"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mục tử hiến mạng, không hứa sự dễ dãi",
+     "giai_thich": "Nhân lành là yêu đến cùng bằng cách hiến mạng vì chiên; Chúa không hứa cuộc sống lợi lộc cho môn đệ nhưng hứa hiện diện và chăm sóc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,10",
+       "doan": "gospel",
+       "trich": "Ta đến để cho chúng được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "yêu thương thật sự và yêu đến cùng bằng cách đã hiến mạng sống mình vì chiên",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "d09380a358734178e138d05976ab9e4dea30c7f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/039.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu không hứa cho các môn đệ một cuộc sống lợi lộc",
+       "sha256": "f2a9b10daf7989f365928bdc1b9a4e7c539a165b090e163a79ee84fcf80af236",
+       "bam_dong": "efb179429916c71945750367bbb72b10d11550c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/039.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "nhưng hứa sẽ hiện diện và chăm sóc các môn đệ của Ngài",
+       "sha256": "f2a9b10daf7989f365928bdc1b9a4e7c539a165b090e163a79ee84fcf80af236",
+       "bam_dong": "5eedf7a255d966c6d724a176f6d579439e769c86"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 41: hồn con khát Chúa Trời, Chúa Trời hằng sống; Cv 11,1-18: Phêrô vâng theo Thánh Thần dẫn đường.",
+   "su_diep": "Chúa là mục tử thật đã gọi tên tôi: hãy nghe tiếng Người và theo.",
+   "ap_dung": [
+    "Mỗi ngày dành một lúc chỉ để lắng nghe tiếng Chúa trong Lời Người.",
+    "Người có trách nhiệm trong cộng đoàn xét lại: mình đang phục vụ hay đang cai trị."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phêrô và Cornêliô: Hội Thánh mở cửa cho dân ngoại",
+   "chu_de": "Theo lệnh Thánh Thần, Phêrô vượt qua tập tục riêng để nhận dân ngoại vào Hội Thánh; Thiên Chúa ban ơn sám hối và sự sống cho mọi dân.",
+   "loi_chua_nen": {
+    "ref": "Cv 11,18",
+    "doan": "firstReading",
+    "trich": "Vậy ra Thiên Chúa cũng ban cho dân ngoại ơn ăn năn sám hối để được sống"
+   },
+   "luan_de": "Ơn cứu độ dành cho mọi dân; Hội Thánh phải mở rộng cửa và đừng áp đặt văn hóa riêng cho người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phêrô bị chỉ trích vì ăn uống với dân ngoại",
+     "giai_thich": "Những người bám chữ Luật khó chịu vì Phêrô vào nhà người chưa cắt bì; vì tinh thần hẹp hòi, có người muốn áp đặt phong tục riêng cho kẻ khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,3",
+       "doan": "firstReading",
+       "trich": "Tại sao ngài vào nhà những kẻ không chịu cắt bì và ăn uống với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "They were displeased that he visited and ate with Gentiles",
+       "sha256": "32ba0b2ec96fc5e72829e6b77c51042a05ba3c5d285c3e238a75f6b505fea6bd",
+       "bam_dong": "0e79b106423cf2544c6b3ef6c2c8761177d35f01"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Vì tinh thần hẹp hòi, vài phần tử trong cộng đoàn muốn áp đặt phong tục riêng của họ cho người khác",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "1cd0ea3def89607957280836863f63643ca6d702"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chính Thánh Thần đẩy vào sứ mệnh",
+     "giai_thich": "Phêrô hành động không theo sáng kiến riêng mà theo lệnh Chúa: thị kiến từ trời, Thánh Thần xuống trên nhà Cornêliô, dấu chỉ Thiên Chúa yêu thương mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,15",
+       "doan": "firstReading",
+       "trich": "Thánh Thần ngự xuống trên họ như ngự trên chúng ta lúc ban đầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Spirit coming upon Cornelius and his household",
+       "sha256": "475f485fc7ddc701899c2fdfa13fb4e67553e54c0682db9ae3537f825518291c",
+       "bam_dong": "c7ab5015f70a9eddf11a40471243e98ff4f3858c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Chính Thánh Thần Chúa đẩy vào sứ mệnh",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "18d296cea062a6e008d3878cdfd3f4adc9044875"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn sám hối và sự sống cho mọi dân",
+     "giai_thich": "Chúa kêu gọi dân ngoại sám hối và sống đời đời; ơn tha tội và Thánh Thần được ban cho mọi người tin; trước mặt Chúa mọi người đều bình đẳng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,17",
+       "doan": "firstReading",
+       "trich": "tôi là ai mà có thể ngăn cản Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Peter realizes that the Lord calls Gentiles to repentance and eternal life",
+       "sha256": "9e75391583d9c40bd07400fc656022cab8452b79bef6d09d18941be3de06f053",
+       "bam_dong": "f20db6838a32047a2664f3f49801842239d098c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "forgiveness is for all peoples of the world",
+       "sha256": "7ae907962c29eb8d41d67371c84651bf165fde5898de16c8b9d1b4559e5e54a7",
+       "bam_dong": "68be98ea307351196e18fb619443fe43a2171b65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Trước mặt Chúa, mọi người đều bình đẳng",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "38c5d4e3d08301de6372d24bea11a116bda400ce"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vượt qua tập quán riêng, hiệp nhất mà tôn trọng khác biệt",
+     "giai_thich": "Thị kiến chiếc khăn đòi Phêrô vượt qua tập truyền riêng và đừng áp đặt cho người khác; mọi dân tộc có thể vào Hội Thánh mà không chối bỏ nét phong phú riêng. Mỗi người tự hỏi mình có cởi mở như thế không.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,9",
+       "doan": "firstReading",
+       "trich": "Vật gì Thiên Chúa cho là sạch, ngươi đừng nói là dơ nhớp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Điều đòi hỏi Phêrô là vượt qua tập truyền riêng của ông",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "22f1e5007113290a7a2849c8454318bd2a02dc2d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "đừng tìm áp đặt văn hóa riêng cho người khác",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "72e3566dc35a0508f7c9e629d3633765079feb4b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/041.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tôi có được sự cởi mở này không",
+       "sha256": "bc57803efdfde4f71a890d13f9d05613cfeadc4a71cf5161ae62e6ea1f06b51a",
+       "bam_dong": "4bd990229d689bdd4075562d5f765de2262e3ffa"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Những chiên khác cũng thuộc về đàn của Chúa",
+     "giai_thich": "Bài Tin Mừng nối với Bài đọc I: những chiên khác là dân ngoại, đàn chiên mới là Giáo hội không phân biệt sắc tộc; mỗi Kitô hữu tiếp tục sứ vụ yêu thương ấy qua Hội Thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,1",
+       "doan": "firstReading",
+       "trich": "cả dân ngoại cũng đã đón nhận lời Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/001.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Đàn chiên mới, dân mới của Chúa là Giáo hội, không phân biệt sắc tộc, màu da hay điạ lý",
+       "sha256": "0743aab564c89734dd58740ccccb87108c63607210131d98991a038cf54f8ab6",
+       "bam_dong": "e144417f221bbbef20080616dd063a03161bc088"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4041/040.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Qua Hội Thánh, mỗi kitô hữu tiếp tục sứ vụ yêu thương của Người",
+       "sha256": "4cffa7d41132576b02f09d6c36a48722641da270899f174e1f379cc45e0175fa",
+       "bam_dong": "c549d168c641caaad4f01125cdb539af9f982da4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 10,1-10: Chúa là cửa cho mọi chiên, kể cả những chiên khác; Tv 42: xin ánh sáng và chân thực của Chúa dẫn đưa con.",
+   "su_diep": "Thiên Chúa yêu mọi dân: hãy mở cửa lòng và đừng giữ đức tin như của riêng mình.",
+   "ap_dung": [
+    "Mời một người khác nếp nghĩ hay khác văn hóa cùng ngồi chung bàn trong tuần này.",
+    "Cầu nguyện cho những người chưa biết Chúa mà ta sẽ gặp hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4041/loi-chua.json",
+  "sha256": "9b90d0044776bc76dd94318469c0070247e5b68de51bda6ee299b59a9fb252a3",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "e8a655d0ac59e83355fbfa81c6c741abfb79481e49bffdba8b0b2c7ec49b31f4"
+ },
+ "van_tay_nguon": "3571f0e318f0a1b12d6a26bfd7db1c17d4d1bad26765b9aba0d1b73872d4cca3",
+ "ghi_luc": "2026-12-17T01:27:04.489Z"
+}
