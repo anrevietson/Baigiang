@@ -1,0 +1,1038 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4065",
+ "celebrationCode": "4065",
+ "ten_le": "Thứ Sáu tuần VI Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4065/035.md",
+   "ly_do": "Trùng một phần 78% với 033.md."
+  },
+  {
+   "duong_dan": "4065/036.md",
+   "ly_do": "Trùng một phần 48% với 034.md."
+  },
+  {
+   "duong_dan": "4065/040.md",
+   "ly_do": "Trùng 90% với 037.md."
+  },
+  {
+   "duong_dan": "4065/052.md",
+   "ly_do": "Trùng 98% với 056.md."
+  },
+  {
+   "duong_dan": "4065/053.md",
+   "ly_do": "Trùng 93% với 058.md."
+  },
+  {
+   "duong_dan": "4065/055.md",
+   "ly_do": "Trùng 85% với 006.md."
+  },
+  {
+   "duong_dan": "4065/056.md",
+   "ly_do": "Trùng một phần 77% với 001.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4065/060.md",
+   "ly_do": "Trùng 93% với 058.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4065 và bộ Lời Chúa (Cv 18,9-18; Tv 46; Ga 16,20-23a)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Nỗi buồn sẽ trở thành niềm vui",
+   "chu_de": "Chúa Giêsu dùng hình ảnh người đàn bà sinh con để báo trước niềm vui Phục Sinh sẽ thay nỗi buồn của môn đệ.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20-23",
+    "doan": "gospel",
+    "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+   },
+   "luan_de": "Đau khổ dẫn tới sự sống: niềm vui Phục Sinh là bất diệt và đã được Thánh Thần bảo đảm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hình ảnh người đàn bà sinh con",
+     "giai_thich": "Đau đớn sinh nở là hình ảnh Cựu Ước cho những biến cố nặng nề trước thời Đấng Cứu Thế; Gioan dùng nó để nói về thương khó và phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Người đàn bà khi sinh con thì lo buồn, vì giờ đã đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đức Giêsu dựa vào câu chuyện của người đàn bà sinh con để diễn tả niềm vui ấy",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "f32614dd255e5fc3e15b629d5746b4cc205dfe86"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "cho các môn đệ hiểu trước viễn tượng về cuộc thương khó và phục sinh",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "c95562121804a6dab54e5124e2f5ff2c8b6deb69"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui Phục Sinh bất diệt",
+     "giai_thich": "Gặp Chúa hiện ra, nỗi buồn chia tay nên vui; vì Chúa Phục Sinh không chết nữa nên niềm vui ấy không ai lấy mất; ai kiên nhẫn chờ thì sầu hóa vui.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "niềm vui của các con không ai sẽ lấy mất được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/002.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Nỗi buồn chia tay nay lại trở thành niềm vui",
+       "sha256": "55a41f6f4b8facd1b5d5b46943d9b874b0ceb593f5b5d31528b09f2848a58d8b",
+       "bam_dong": "470ebe5a0e09ca3c7567db3c4ea9f603a62f6bf2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "sự vui mừng vì Chúa Phục Sinh là bất diệt",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "82b5833130849a4c698f980689834dfb0674d5a5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "if you wait with patience then your sorrow will turn into overwhelming joy",
+       "sha256": "75f17a5dea3f2192d803e471a977d4d2930aafec570046102fde65675cb59c46",
+       "bam_dong": "298c1ae091941046a8dfc355737aa8b94e8bd0a2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui của Thánh Thần",
+     "giai_thich": "Nỗi buồn vì Chúa ra đi sẽ nhường chỗ cho niềm vui do Thánh Thần hiện diện mãi, nếu ta không tự ý trục xuất Ngài; Thánh Thần dạy dỗ nên môn đệ không còn hỏi nữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Và trong ngày đó các con sẽ không còn hỏi Thầy điều gì nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "niềm vui do sự hiện diện của Chúa Thánh Thần",
+       "sha256": "6ab040ce410f41f178d13fa1a89b43e14e7509d395aba351ccabf93d35420370",
+       "bam_dong": "29a24a19f77e8164d01181b7dc1c873b23a6bf61"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúa Thánh Thần sẽ được sai đến để dạy dỗ các môn đệ",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "a4f17584f1a5d8de8cb426ef7e56e6bcb69e51e6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đau khổ dẫn đến sự sống",
+     "giai_thich": "Đau khổ lúc sinh con dẫn đến sự sống, không phải đau khổ lúc hấp hối. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "bây giờ các con buồn phiền, nhưng Thầy sẽ gặp lại các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "đau khổ lúc sinh con (đau khổ dẫn đến sự sống)",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "c423e07e4827edf710055c4185f06638c0c60755"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,9-10: Chúa bảo Phaolô đừng sợ vì Người ở cùng; Tv 46: Thiên Chúa là vua cả địa cầu.",
+   "su_diep": "Với Chúa, đau khổ là cơn đau sinh nở của niềm vui.",
+   "ap_dung": [
+    "Dâng nỗi buồn hôm nay cho Chúa với lòng tin Phục Sinh.",
+    "Cầu nguyện cho người đang trải qua đau khổ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Cái nhìn mới về đau khổ",
+   "chu_de": "Đau khổ không hướng về quá khứ mà mở cửa cho tương lai; hướng về Thập giá ta thấy ý nghĩa của nó.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20-23",
+    "doan": "gospel",
+    "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+   },
+   "luan_de": "Nhìn đau khổ bằng Thập giá và Phục Sinh, ta không tuyệt vọng mà biết hy vọng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đau khổ mở cửa tương lai",
+     "giai_thich": "Chúa Giêsu lạc quan về đau khổ; đường lên Núi Sọ mở lối cho vinh quang Phục Sinh. Câu chuyện nhật ký em bé gái Phi Châu dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Người đàn bà khi sinh con thì lo buồn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/008.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Trong bóng tối dầy đặc của khổ đau và buồn chán, con thoáng thấy bàn tay Chúa đang vẫy gọi con",
+       "sha256": "9524a23ceac0fcc2767811665482a69dfa7a6ae02c312b719260f3477afa1e57",
+       "bam_dong": "9a88e739761f6e582efeaae2f487cf88933acdd8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đau khổ không hướng về quá khứ, nhưng mở cửa cho tương lai",
+       "sha256": "9524a23ceac0fcc2767811665482a69dfa7a6ae02c312b719260f3477afa1e57",
+       "bam_dong": "868c0db423675b69383c02a3957d61f8f420bad1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hướng về Thập giá",
+     "giai_thich": "Than trách thì đau khổ vẫn là đau khổ; hướng về Thập giá ta thấy giá trị của nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chỉ khi hướng về Thập giá, chúng ta sẽ khám phá ra ý nghĩa và giá trị của đau khổ",
+       "sha256": "9524a23ceac0fcc2767811665482a69dfa7a6ae02c312b719260f3477afa1e57",
+       "bam_dong": "78524b0ad20203a25a84cc6ef2371656f839d10f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình thế đảo ngược",
+     "giai_thich": "Chắc chắn đảo ngược những tình thế bi đát thành chiến thắng là nét đặc biệt của lịch sử Hội Thánh; thử thách làm hy vọng vững hơn, không đau khổ thì không có hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Sự chắc chắn đảo ngược những tình thế bi đát nhất thành chiến thắng vẻ vang",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "f7e439a01829d58a9755365b0a0307664af309de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "sau khi mưa trời lại sáng",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "c498186e769cec7132f980b852f29bb3c1d06c58"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Our hope is strengthened by suffering",
+       "sha256": "1d59dbda905f4a29e22fa9a117f8afc04659e8c5324d0d3410f47c4c73cb7945",
+       "bam_dong": "29ee16b4e08cc015a3a83f5b8a8e5faed9cd5df8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Without suffering there could be no hope",
+       "sha256": "30bc0dba049d216edfe545606640dd66b0c9e9ca7350e60b80e25c9bf86bfbbd",
+       "bam_dong": "dc0940cdbb4c72b294ba558c74fdb290336f6cbd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng bao giờ mất hy vọng",
+     "giai_thich": "Ta nhìn xuyên qua đau khổ mỗi ngày để nhận ra ân phúc, tin Chúa kể cả khi hoài nghi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Thầy sẽ gặp lại các con, và lòng các con sẽ vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/057.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Biết nhìn xuyên qua đau khổ mỗi ngày để nhận ra cơ may của ân phúc dồi dào",
+       "sha256": "a5061ab6c3e8980a5960fe947b937fe99d8c2aa8d8949f6d5fcaf5e80cbb66eb",
+       "bam_dong": "b736d93786c2b07a796c7f1f72147e29f0918071"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We must trust in Jesus always, even when we doubt",
+       "sha256": "4f4fdf8fc4454cfbcb116d4b512dd8b3af48440388a5ff2bf219a7e3cad1c2af",
+       "bam_dong": "c4e7c82c023fa72343fba6f82359a633fe9bdb3b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/005.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "biết tìm ra ý tốt lành của Chúa",
+       "sha256": "6ab040ce410f41f178d13fa1a89b43e14e7509d395aba351ccabf93d35420370",
+       "bam_dong": "8ececab724bbcb881932839ccb0f666460f282e0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chuyện anh Tâm",
+     "giai_thich": "Anh trốn tập luyện nên chân cứng, ngã xuống lại làm chân co duỗi được: điều tưởng xui xẻo hóa tốt lành. Đây là chuyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/005.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "vì đã lẩn trốn những lần tập kéo tạ, nên chân của Tâm cứng đờ",
+       "sha256": "6ab040ce410f41f178d13fa1a89b43e14e7509d395aba351ccabf93d35420370",
+       "bam_dong": "1082d844f538055bf7df0a4eaed8ccbddce8bdd6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/005.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chân phải của Tâm đã co duỗi được",
+       "sha256": "6ab040ce410f41f178d13fa1a89b43e14e7509d395aba351ccabf93d35420370",
+       "bam_dong": "b93275fdb21d59ae9948302f54ba317ee3b698a8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18: Phaolô giữa tố cáo vẫn được Chúa che chở; Tv 46.",
+   "su_diep": "Nhìn đau khổ bằng Thập giá, ta thấy hy vọng.",
+   "ap_dung": [
+    "Nhìn một khó khăn hiện tại bằng con mắt Phục Sinh.",
+    "Khi nản lòng, đọc lại lời hứa: nỗi buồn sẽ thành niềm vui."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Cưu mang và sinh ra sự sống",
+   "chu_de": "Niềm vui nào cũng được cưu mang trong đau đớn: sinh lại, từ bỏ, trao ban mạng sống.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20-23",
+    "doan": "gospel",
+    "trich": "Người đàn bà khi sinh con thì lo buồn, vì giờ đã đến"
+   },
+   "luan_de": "Con đường Phục Sinh đi qua từ bỏ; mỗi người được mời cưu mang con người mới và phục vụ sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sinh lại thành con người mới",
+     "giai_thich": "Như Chúa bảo ông Nicôđêmô, mỗi người phải sinh lại; trước hết phải cưu mang đau đớn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "nhưng khi đã sinh con rồi, thì bà mừng rỡ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "mỗi người chúng ta cần phải sinh lại thành một con người mới",
+       "sha256": "0c58c275fb88fff5e9ceab6779084dbc0e5ed9c5f7d1db1e51dfca8f0706a2a9",
+       "bam_dong": "d0e4b7bd46d696f7bb271ed906bb0b2aae4136c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui sống lại gắn với từ bỏ",
+     "giai_thich": "Phải chết cho tội lỗi, hãm mình, dứt khoát với đam mê mới có niềm vui sống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "bởi vì đã có một người sinh ra đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Niềm vui nào cũng được cưu mang trong đau đớn",
+       "sha256": "55a41f6f4b8facd1b5d5b46943d9b874b0ceb593f5b5d31528b09f2848a58d8b",
+       "bam_dong": "4b97f0944aab687f2b80a6b8a65e66395428f553"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kế hoạch cứu độ không dễ",
+     "giai_thich": "Kế hoạch của Chúa Giêsu thành công khi trao ban mạng sống; ai góp phần cứu độ người khác phải qua giai đoạn cam go.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Thầy sẽ gặp lại các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/011.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "công việc này không dễ dàng gì",
+       "sha256": "465b2d9b0074e78bbf0c2d00e9cc9d103c2516b64ffd8d9f9bdce72cbc082519",
+       "bam_dong": "800fd3adaf0686957b6b5407b81abd0cc5574581"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "mọi đau khổ đều đem đến niềm vui khi nó giúp cho một con người ra đời",
+       "sha256": "465b2d9b0074e78bbf0c2d00e9cc9d103c2516b64ffd8d9f9bdce72cbc082519",
+       "bam_dong": "a135370b6bd78a6278aa7dd32258c81a888b6be8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phục vụ sự sống",
+     "giai_thich": "Chúa Giêsu chịu loại trừ nhưng vẫn vui vì nhiều người tin; ta tự hỏi mình phục vụ sự sống nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "bởi vì đã có một người sinh ra đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/029.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Giêsu vẫn vui vì không ít người đã tin vào Người",
+       "sha256": "d3645db288835fb370d4d333eb42569cbc8305065c4198f61fceddd34f4cf25f",
+       "bam_dong": "7d51f73f08b4397c75b6c9a26fdaf0ff0ae19d99"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/029.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hãy xét lại mình đang phục vụ sự sống như thế nào",
+       "sha256": "d3645db288835fb370d4d333eb42569cbc8305065c4198f61fceddd34f4cf25f",
+       "bam_dong": "e7f03ccbac79d54a30bca891be1d5d49c5cb8915"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tôi đã có niềm vui Phục Sinh chưa?",
+     "giai_thich": "Bao mùa Phục Sinh đã qua, có Chúa hay không có Chúa đối với tôi có khác không?",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "niềm vui của các con không ai sẽ lấy mất được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "vậy tôi đã có niềm vui phục sinh chưa",
+       "sha256": "55a41f6f4b8facd1b5d5b46943d9b874b0ceb593f5b5d31528b09f2848a58d8b",
+       "bam_dong": "34e310c39e44efd415051b51a32137f3eb823f00"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,9-10: Chúa bảo Phaolô đừng sợ, vì trong thành có một dân đông đảo; Tv 46.",
+   "su_diep": "Sống lại cùng Chúa đòi từ bỏ nhưng sinh ra niềm vui.",
+   "ap_dung": [
+    "Từ bỏ một thói quen xấu cụ thể.",
+    "Làm một việc phục vụ sự sống nơi người xung quanh."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Niềm vui không ai lấy mất được",
+   "chu_de": "Chúa ra đi nhưng vẫn ở lại; niềm vui của môn đệ đã được cứu chuộc và không ai giật mất.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20-23",
+    "doan": "gospel",
+    "trich": "niềm vui của các con không ai sẽ lấy mất được"
+   },
+   "luan_de": "Đời Kitô hữu có sóng lên sóng xuống, nhưng niềm vui trong Chúa thì bền vững.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biệt ly nào cũng buồn",
+     "giai_thich": "Các tông đồ bỏ tất cả theo Chúa nên buồn khổ là phải lẽ; đau khổ và vui cùng nằm trong hành trình về Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "các con sẽ than van khóc lóc, còn thế gian sẽ vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Có cuộc biệt ly nào mà không buồn, không xót, không thương",
+       "sha256": "d47155350da06381742db7770575bf43e80e109304a1776b9c649bee5fa5418c",
+       "bam_dong": "5de24c7a8108b17381524c72186bbe271ad74e0a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "các tông đồ buồn khổ là phải lẽ",
+       "sha256": "d47155350da06381742db7770575bf43e80e109304a1776b9c649bee5fa5418c",
+       "bam_dong": "db01a9dc6efb49dbd192462958e2288da8609661"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "pain and joy are both part of that journey",
+       "sha256": "4aaaeb65cac0143a2ffc98785e13fcbc7106c9c3cf2e7642c06844e53db83e8a",
+       "bam_dong": "630c33ac04e3ccd20652768ac4c406d9531d3d0b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nỗi lo tạm bợ",
+     "giai_thich": "Chúa nói nỗi lo âu ấy chỉ tạm bợ; Chúa về Trời mà vẫn ở lại cho đến tận thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Thầy sẽ gặp lại các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa nói đó chỉ là nỗi lo âu tạm bợ thôi",
+       "sha256": "d47155350da06381742db7770575bf43e80e109304a1776b9c649bee5fa5418c",
+       "bam_dong": "87ee881cb86d9f2e33c91438bce2999b5d23944f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/012.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa về Trời mà vẫn còn ở lại với họ",
+       "sha256": "d47155350da06381742db7770575bf43e80e109304a1776b9c649bee5fa5418c",
+       "bam_dong": "b81a5abd48fdcb4e93dbf38631a9001a28a69f73"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui đã được cứu chuộc",
+     "giai_thich": "Nhờ Rửa tội ta đã dự phần vào sự sống phục sinh, được nuôi bằng Bánh Hằng Sống; niềm vui ấy không ai lấy khỏi tín hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "lòng các con sẽ vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Niềm vui của chúng ta là niềm vui đã được Chúa cứu chuộc",
+       "sha256": "d47155350da06381742db7770575bf43e80e109304a1776b9c649bee5fa5418c",
+       "bam_dong": "d10eee6c6eb8bb7b827d032741de0d0446c337d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/006.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Nhờ bí tích Rửa tội, người kitô hữu ngay ở đời này đã được tham dự vào sự sống phục sinh",
+       "sha256": "10f459bdaef66982e45d123ae07b756361f0eef3d33fd974e719adef34bec756",
+       "bam_dong": "225f54504ab9879df42328db004a62e0c49826bd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This joy will never be taken from the believers",
+       "sha256": "f80782a56f43de7559c7084104455eb56e932afa683652e858bcb75cc4a3882e",
+       "bam_dong": "4ccc43d769df11eda02e30b7aafff183a0860b6c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ sầu khổ đến niềm vui",
+     "giai_thich": "Khi kiệt sức, hãy vào nơi thinh lặng nói với Đức Giêsu, đọc Tin Mừng, xưng tội; đôi khi nỗi buồn tự biến thành niềm vui. Đây là kinh nghiệm dẫn lại từ bài giảng của Noël Quesson.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20-23",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Điều đó đã trở nên hiện thực",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "cd0260ca147107a6e42b33937997633940b4478b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Đi vào nơi thinh lặng và nói với Đức Giêsu",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "90741ad3bbad8316644b029ea3c89513419d58d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "điều mà Người nói với các bạn hữu, đó là niềm vui",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "0efe234ad68e5284e342f2ec02845d453e2a2be7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,9-10: Ta ở cùng con; Tv 46: Chúa ở cùng chúng ta.",
+   "su_diep": "Chúa ở lại với ta và niềm vui trong Người không ai lấy mất.",
+   "ap_dung": [
+    "Vào nơi thinh lặng nói với Đức Giêsu.",
+    "Cảm ơn Chúa vì một niềm vui đã nhận."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Phaolô ở Côrintô: đừng sợ, cứ giảng dạy",
+   "chu_de": "Giữa bị tố cáo, Chúa hiện ra bảo Phaolô đừng sợ vì Người ở cùng; ông ở lại một năm rưỡi giảng dạy.",
+   "loi_chua_nen": {
+    "ref": "Cv 18,9-18",
+    "doan": "firstReading",
+    "trich": "Con đừng sợ, cứ giảng dạy, chứ đừng làm thinh; vì Ta ở cùng con"
+   },
+   "luan_de": "Chúa hiện diện nâng đỡ người loan báo Tin Mừng; cộng đoàn nhỏ và tinh thần trách nhiệm giữ đức tin sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa ở cùng con",
+     "giai_thich": "Phaolô sắp bị dẫn ra tòa nhưng được Chúa hiện ra trong thị kiến; thư ông đầy sự hiện diện của Chúa Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,9-18",
+       "doan": "firstReading",
+       "trich": "Phaolô ở lại đó một năm sáu tháng mà giảng dạy lời Chúa cho họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Một lần nữa Phaolô sắp bị dẫn đến công lý và bị tố cáo là kẻ làm rối loạn",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "6711d640c1be16c58f232bf3f24e22f1bb968490"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "người ta thấy ngập đầy sự hiện diện của Chúa Giêsu",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "88843a5a9fcea276cf57f079ce191b1d8307766e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tố cáo trước tòa Galliô",
+     "giai_thich": "Phaolô bị tố cáo xui dân thờ Thiên Chúa trái luật, nhưng được tha; người ta hay sợ điều mới và hay tìm vật tế thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,9-18",
+       "doan": "firstReading",
+       "trich": "Người này xui dân tôn thờ Thiên Chúa trái luật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "is acquitted of any crime against Roman law",
+       "sha256": "dad17340cd7680b02f2062feec2dd010a65a46e8968503616ca1a1dfdd180852",
+       "bam_dong": "e9b7f83a828a784b22b83f1265074845be5f3974"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "People are sometimes afraid of the new and the radical",
+       "sha256": "ce5604a9e2268ea4c9ac680fddc189c9ca44916286bc30f9395d53fd7a69ff9b",
+       "bam_dong": "e78434ce31ea3615f0056631391a8156f9b66ebd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "how quick we are to look to the law and the authorities when we suspect that a wrong has been committed",
+       "sha256": "85ec3aadaf819caba82c7e0100692f9971935c40573f7dfd54de07bdae88042b",
+       "bam_dong": "13a1744fb835b2943f45688e2916089c3e1b046a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin vượt trở ngại",
+     "giai_thich": "Có đức tin nơi Chúa Giêsu thì trở ngại sẽ bị vượt qua và tranh chấp không cản được chân lý được rao giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,9-18",
+       "doan": "firstReading",
+       "trich": "ta không muốn xử các việc ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "if we have faith in Jesus then the seeming obstacles will be overcome",
+       "sha256": "a659a2c7f28f426f39a7e08e31ffee2e5d56f151a08c9b9832462b66afbdda81",
+       "bam_dong": "daaf54857f4169f3efe563cb2e519544f2788fab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn nhỏ và trách nhiệm",
+     "giai_thich": "Không thể sống đạo một mình; Kitô hữu họp nhau trong nhà một người, và Phaolô giao trách nhiệm rồi đi lập cộng đoàn khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,9-18",
+       "doan": "firstReading",
+       "trich": "người Do-thái đồng lòng nổi lên chống Phaolô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Người ta không thể đơn độc sống đời Kitô giáo của mình",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "4b3dafd0aaecfa74f08c38527aa31bc2c242a671"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Các Kitô hữu họp nhau trong nhà một người thuộc nhóm họ",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "5267a2fd8b4affc29573661820dd90dcdfb386ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4065/058.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "xin làm cho các Kitô hữu nên tích cực và hữu trách",
+       "sha256": "dbb343a3d6ad49e11e7e8a0a5192235d23340cc8f331c466de03dfa3a7ab5495",
+       "bam_dong": "4258fd530aeee9311e61dd74163a9350193fc992"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 16,20-23: nỗi buồn của môn đệ sẽ thành niềm vui; Tv 46.",
+   "su_diep": "Đừng sợ, vì Chúa ở cùng người làm chứng cho Người.",
+   "ap_dung": [
+    "Nói điều tốt về Chúa với một người thân.",
+    "Tham gia một nhóm chia sẻ Lời Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4065/loi-chua.json",
+  "sha256": "89d75d0af34dfe3994dda51178000f04d16118411558eb3ab53fed44069ce3f5",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 28,
+  "so_doc_lap": 23,
+  "van_tay": "b112f128dcad7b0a67b368f37a472c3df4d4d500a0ed8e0324ce22ae384401a4"
+ },
+ "van_tay_nguon": "deef6ae0ea6b0428c5c494f90b37539e88acbe0997c0753fd4d660850af348e7",
+ "ghi_luc": "2026-12-17T02:03:55.949Z"
+}
