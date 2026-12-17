@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-17T02:08:09.332Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-17T02:09:44.565Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 405 · ✅ Xong 185 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 401 · ✅ Xong 186 · 🛠️ Đang làm 5.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -129,6 +129,9 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4065 | Thứ Sáu tuần VI Phục Sinh | ✅ Xong | 5 | 22 | 28 | draft: 5 | 2026-12-17 |
 | 4066 | Thứ Bảy tuần VI Phục Sinh | ✅ Xong | 5 | 21 | 23 | draft: 5 | 2026-12-17 |
 | 4071 | Thứ Hai tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 29 | draft: 5 | 2026-12-17 |
+| 4072 | Thứ Ba tuần VII Phục Sinh | ✅ Xong | 5 | 22 | 15 | draft: 5 | 2026-12-17 |
+| 4073 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4074 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -181,6 +184,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
+| 81305 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |

@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-17T02:08:09.332Z",
+ "cap_nhat": "2026-12-17T02:09:44.565Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 405,
-  "xong": 185,
-  "dang-lam": 2
+  "chua": 401,
+  "xong": 186,
+  "dang-lam": 5
  },
  "da_lam": [
   {
@@ -1573,6 +1573,37 @@
    }
   },
   {
+   "thu_muc": "4072",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Ba tuần VII Phục Sinh",
+   "so_goi_y": 5,
+   "so_luan_diem": 22,
+   "so_bai_da_doc": 15,
+   "ghi_luc": "2026-12-17T02:09:42.070Z",
+   "van_tay_nguon": "5914bf57c8d523a80bbbf7ed99929113ec78b262ec458ab099d482a36c28d980",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
+   "thu_muc": "4073",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "4074",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5011-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần I Mùa Thường Niên",
@@ -2246,6 +2277,15 @@
    "van_tay_nguon": "edb4fff9bf0f27d2aa10b6a5d5719823d7bec08da745ba216ee564d4c22246f5",
    "duyet": {
     "da-duyet": 1
+   }
+  },
+  {
+   "thu_muc": "81305",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
