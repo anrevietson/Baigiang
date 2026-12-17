@@ -1,0 +1,562 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80305",
+ "celebrationCode": "80305",
+ "ten_le": "Thánh Philipphê và Giacôbê, Tông Đồ (3/5)",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 80305 và bộ Lời Chúa (1 Cr 15,1-8; Tv 18; Ga 14,6-14)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Philipphê và Giacôbê: nhân chứng của Đấng Phục sinh",
+   "chu_de": "Phụng vụ mừng hai tông đồ trong Mùa Phục Sinh: Phaolô nhắc Tin Mừng Phục sinh và Chúa hiện ra với Giacôbê cùng các tông đồ.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 15,7",
+    "doan": "firstReading",
+    "trich": "Thế rồi Người hiện ra với Gia-cô-bê, rồi với tất cả các Tông đồ"
+   },
+   "luan_de": "Hai tông đồ được mừng vì đã thấy, tin và làm chứng cho Đức Kitô; ta được mời đứng vững trong Tin Mừng ấy và làm cho Người được biết.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đứng vững trong Tin Mừng đã lãnh nhận",
+     "giai_thich": "Phaolô nhắc lại điều chính ông đã nhận: Đức Kitô chết và sống lại theo Kinh Thánh; Lời ấy đem lại sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15,4",
+       "doan": "firstReading",
+       "trich": "Người được mai táng và ngày thứ ba Người đã sống lại đúng theo như lời Thánh Kinh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/015.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul's message is to stand firm in the knowledge that what has been preached is the Word of God",
+       "sha256": "e1437942879865c050b044fb21f82bdd6c961ecf2702900b8cb4196c92383773",
+       "bam_dong": "01cbc6878585c9b20333b5241cb2bda8b0ed3db8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai ông Giacôbê",
+     "giai_thich": "Phúc Âm có hai ông Giacôbê; hôm nay mừng con ông Anphê (Hậu), giữ vai trò lãnh đạo ở Giêrusalem. Việc đồng hóa ngài với người anh em của Chúa là điều khoa Thánh Kinh còn nghi ngờ, phụng vụ Rôma thì xác nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15,7",
+       "doan": "firstReading",
+       "trich": "Thế rồi Người hiện ra với Gia-cô-bê"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "tiền và hậu để chỉ sự phân biệt",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "54d17ef643d125dbf5836563f1a02fb94bf7a625"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Khoa Thánh Kinh ngày nay vẫn còn nghi ngờ",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "921ac588f9849472c31c3cebe04d2b65dc4c1080"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "giữ một vai trò lãnh đạo trong cộng đoàn Giêrusalem",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "1222d9628e292ae1ea1010b1552bda10b152b58b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Philipphê, người dẫn người khác đến với Chúa",
+     "giai_thich": "Philipphê xuất thân từ Bếtsaiđa, là một trong những môn đệ đầu tiên, và trong Tin Mừng ông đem người khác đến với Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,8",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin tỏ cho chúng con xem thấy Cha và như thế là đủ cho chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "xuất thân từ Bết-sai-đa",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "1087e428ed04aac25d829b9ad0c303ce8ea43410"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/016.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Philip, for his part, appears in the Gospel as someone who brings other people to Jesus",
+       "sha256": "a513dfea4c906ab715166b8fe7e6f1fc23e25a16454b71e6d553c7c48b81731a",
+       "bam_dong": "7bd85dc663ddbafdf32edeb329099a620712d4cf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được biết Chúa thì được sai đi",
+     "giai_thich": "Được nhận biết dung nhan Thiên Chúa nơi Đức Giêsu, ta được mời làm cho Người được biết. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15,8",
+       "doan": "firstReading",
+       "trich": "Sau cùng, Người cũng hiện ra với chính tôi như với đứa con đẻ non"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/010.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "we are called to make him known",
+       "sha256": "89bca2838ce2c5461e76d4690be7fca0fb1de31e2fbbdaf4fced9d5c26d92f4d",
+       "bam_dong": "87dc95759775f3510ef40e62c6c143c3707a8eee"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 18: tiếng chúng đã vang cùng trái đất, như lời chứng của các tông đồ lan khắp cõi địa cầu.",
+   "su_diep": "Thấy Chúa, tin Chúa rồi làm chứng cho Chúa.",
+   "ap_dung": [
+    "Làm chứng cho Chúa bằng một việc cụ thể trong tuần.",
+    "Cầu nguyện cho các tông đồ ngày nay và những người đem người khác đến với Chúa."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Thầy là đường, là sự thật và là sự sống",
+   "chu_de": "Trả lời Tôma, Chúa Giêsu mặc khải mình là đường dẫn đến Cha; ai theo Người sẽ tới nguồn sự thật và sự sống.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,6",
+    "doan": "gospel",
+    "trich": "Thầy là đường, là sự thật và là sự sống"
+   },
+   "luan_de": "Đời là hành trình; theo Chúa Giêsu ta không lạc, và có thể phó thác cho Người dẫn dắt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thầy là đường",
+     "giai_thich": "Nhiều người sống bồng bềnh, không định hướng, hoặc đi theo con đường riêng mà không tới nơi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,6",
+       "doan": "gospel",
+       "trich": "Không ai đến được với Cha mà không qua Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Sống là đi, đời là hành trình",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "57b84f9000fbdc031600924711c1a265d342749c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "họ đi theo con đường riêng của họ chứ không theo con đường Chúa Giêsu",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "053ffa6c1b98e1c5d009bf87743c7721cdb07587"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phó thác cho Người dẫn dắt",
+     "giai_thich": "Dù theo Chúa, nhiều lúc ta vẫn lo âu không biết Ngài dẫn đi đâu; vì Người là đường, ta nên phó thác.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,6",
+       "doan": "gospel",
+       "trich": "Nếu các con biết Thầy, thì cũng biết Cha Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "ta nên phó thác đời mình cho Ngài dẫn dắt",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "f1eb4e9af3f89e144c843a7584a4d7c36fcba93c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giấc mơ hành lang",
+     "giai_thich": "Người kể mơ đi mãi bên phải qua mọi hành lang, tưởng mình đúng, rồi gặp hỏa ngục; ta tự hỏi đời sống đạo của mình có vững. Đây là chuyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,6",
+       "doan": "gospel",
+       "trich": "Thầy là đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Phải chăng cuộc sống đạo của tôi cũng chỉ là một giấc mơ hãi hùng",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "503b81f81e15dce0d7d15bae6948e909e1e70f8e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khủng hoảng ý nghĩa cuộc sống",
+     "giai_thich": "Con số tự tử báo chí nêu là dẫn lại từ bài giảng, không khẳng định đã kiểm chứng; điều bài giảng muốn nói là nhiều người bế tắc vì không thấy ý nghĩa, và chỉ tìm lại bình an nơi Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,6",
+       "doan": "gospel",
+       "trich": "Thầy là đường, là sự thật và là sự sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "cuộc khủng hoảng về ý nghĩa của cuộc sống",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "6ce86e93f67c26e109c1a5dd81c79c0be8f97638"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Tôi chỉ lấy lại được sự bình an khi đối diện với Chúa",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "ff13e402d972699a7da8a66653e6bcaa40098020"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 18: trời xanh tường thuật vinh quang Thiên Chúa; 1 Cr 15: Đấng chết và sống lại là nền tảng của hy vọng.",
+   "su_diep": "Chúa Giêsu là con đường không làm ta lạc.",
+   "ap_dung": [
+    "Dành một phút mỗi sáng xin Chúa chỉ đường cho ngày mới.",
+    "Ở bên người đang bế tắc và nói với họ về hy vọng."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ai thấy Thầy là thấy Cha",
+   "chu_de": "Philipphê xin thấy Cha; Chúa Giêsu đáp: ai thấy Thầy là thấy Cha. Từ đó ta được mời dám xin, dám tin và dám làm chứng.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,9",
+    "doan": "gospel",
+    "trich": "Phi-líp-phê, ai thấy Thầy là xem thấy Cha"
+   },
+   "luan_de": "Đức tin lớn lên khi ta dám hỏi Chúa, lắng nghe câu trả lời và sống như Người sống nơi Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dám đặt câu hỏi với Chúa",
+     "giai_thich": "Có khi ta quá nhát không dám cầu xin; đức tin vì thế ù lì, không phát triển.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,8",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin tỏ cho chúng con xem thấy Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/002.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "mỗi chúng ta có dám mạnh dạn cầu xin",
+       "sha256": "b64de3a2f21ed401134aeaff932fa1cc5a1bbc06f0957abeff016a1d9e921615",
+       "bam_dong": "446e1a8958bf1e1d6c24a1d6239f26fb1a2cbc3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "quá nhát để không dám hỏi Chúa Giêsu",
+       "sha256": "b64de3a2f21ed401134aeaff932fa1cc5a1bbc06f0957abeff016a1d9e921615",
+       "bam_dong": "471cf67866b1893544bf220b501d165aff965db1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đức tin của chúng ta ngày càng ù lì ra",
+       "sha256": "b64de3a2f21ed401134aeaff932fa1cc5a1bbc06f0957abeff016a1d9e921615",
+       "bam_dong": "9f2653439dfdb5ead3feb012f991bdec356b0769"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghe câu trả lời của Chúa",
+     "giai_thich": "Chúa trả lời mà ta không nghe, chê là chói tai, rồi chạy đi tìm câu trả lời khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,9",
+       "doan": "gospel",
+       "trich": "Thầy ở với các con bấy lâu rồi, thế mà con chưa biết Thầy ư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "thì chúng ta lại không nghe theo Người",
+       "sha256": "b64de3a2f21ed401134aeaff932fa1cc5a1bbc06f0957abeff016a1d9e921615",
+       "bam_dong": "e3ca5e17f1b7b45ccc374a7a4f0f1d2613b573f6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gương Philipphê: tin và làm chứng",
+     "giai_thich": "Nghe Chúa đáp, Philipphê hết lòng tin, nhận ra Cha nơi Chúa, rồi sống, rao giảng và minh chứng đức tin ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,11",
+       "doan": "gospel",
+       "trich": "Các con hãy tin rằng Thầy ở trong Cha, và Cha ở trong Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "thánh Philipphê đã dùng đời sống mình không chỉ là sống đức tin mà còn rao giảng và minh chứng về đức tin đó",
+       "sha256": "b64de3a2f21ed401134aeaff932fa1cc5a1bbc06f0957abeff016a1d9e921615",
+       "bam_dong": "f5e65af84e3210b21c6f4ca77b41ea554fe615ad"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa Giêsu là mặc khải trọn vẹn",
+     "giai_thich": "Muốn biết Thiên Chúa ra sao, hãy nhìn Chúa Giêsu, suy gẫm Tin Mừng; xin sống như Phaolô để người khác thấy Cha qua đời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,10",
+       "doan": "gospel",
+       "trich": "chính Cha ở trong Thầy, Ngài làm mọi việc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu là mặc khải rõ ràng và cụ thể nhất về Chúa Cha",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "803ab27daaa0f80b1a809ab242fbfedc7e300912"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu là mặc khải trọn vẹn về Thiên Chúa",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "c8ab62bb5b35c02ac371cdd1204f5d582cbd6000"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Tôi sống, nhưng không còn phải là tôi, mà là Đức Kitô sống trong tôi",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "f1fbf4707571579581fdd2a084f46fa252ba7e0a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tin để làm việc của Chúa, xin nhân danh Chúa",
+     "giai_thich": "Việc quan trọng nhất là thi hành ý Thiên Chúa, điều không dễ nhưng ai tin vào Chúa sẽ làm được; nhiều điều xin không được vì ta không xin nhân danh Chúa Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,12",
+       "doan": "gospel",
+       "trich": "Ai tin vào Thầy, người ấy sẽ làm được những việc Thầy đã làm"
+      },
+      {
+       "ref": "Ga 14,13",
+       "doan": "gospel",
+       "trich": "điều gì các con nhân danh Thầy mà xin Cha, Thầy sẽ làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "không việc gì quan trọng cho bằng những việc làm theo thánh ý Thiên Chúa",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "c839317bd7eefb4141e3e82d26138bbe0eeff9ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80305/017.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "ta không xin nhân danh Chúa Giêsu",
+       "sha256": "5546b71593e001d8e3ead6b76978b5776d4eae51b385bc9641e9a1a56637c364",
+       "bam_dong": "53a75c66d8b066b92e06049e8c7b581e3764ab5d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "1 Cr 15,1-8: các tông đồ làm chứng điều đã thấy; Tv 18: tiếng chúng đã vang cùng trái đất.",
+   "su_diep": "Tin Chúa Giêsu để thấy Cha và sống cho Cha.",
+   "ap_dung": [
+    "Đọc một đoạn Tin Mừng và hỏi: Chúa Giêsu cho tôi thấy Cha thế nào?",
+    "Kết thúc lời cầu nguyện bằng \"nhân danh Chúa Giêsu\"."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80305/loi-chua.json",
+  "sha256": "757379a58bec390c36a2b056dc1c0ca4d777d539a5dd91a2f1cb671205694e0a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 5,
+  "so_doc_lap": 5,
+  "van_tay": "654d24b4f2a4d9ccb4131463a17f6c9f2f55fa5aa005d4f4a192c1c1b31b4677"
+ },
+ "van_tay_nguon": "4aa604589316e060a273efb3bce869fb2ad695707fa8399e6314114f4cb3e22f",
+ "ghi_luc": "2026-12-17T01:55:24.662Z"
+}
