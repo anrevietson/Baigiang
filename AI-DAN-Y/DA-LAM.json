@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-17T02:13:16.595Z",
+ "cap_nhat": "2026-12-17T02:13:46.981Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 401,
-  "xong": 188,
-  "dang-lam": 3
+  "xong": 189,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -2289,11 +2289,15 @@
   },
   {
    "thu_muc": "81305",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Đức Mẹ Fatima (lễ tùy chọn)",
+   "so_goi_y": 2,
+   "so_luan_diem": 6,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-17T02:13:44.452Z",
+   "van_tay_nguon": "2c7e70b2ccba61fefde94e8d3b971e62b75240c6f27a1a870ab53430f6cb1515",
+   "duyet": {
+    "draft": 2
    }
   },
   {
