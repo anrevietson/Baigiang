@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-17T02:13:46.981Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-17T02:14:39.268Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 401 · ✅ Xong 189 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 398 · ✅ Xong 190 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -132,6 +132,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4072 | Thứ Ba tuần VII Phục Sinh | ✅ Xong | 5 | 22 | 15 | draft: 5 | 2026-12-17 |
 | 4073 | Thứ Tư tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 19 | draft: 5 | 2026-12-17 |
 | 4074 | Thứ Năm tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 18 | draft: 5 | 2026-12-17 |
+| 4076 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -185,6 +186,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
 | 81305 | Đức Mẹ Fatima (lễ tùy chọn) | ✅ Xong | 2 | 6 | 1 | draft: 2 | 2026-12-17 |
+| 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | draft: 3 | 2026-12-17 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
@@ -196,6 +198,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | da-duyet: 4 | 2026-12-03 |
+| 8410 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
 | 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |
 | 95003 | Thánh lễ làm phép Dầu | ✅ Xong | 1 | 3 | 3 | da-duyet: 1 | 2026-12-15 |

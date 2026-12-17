@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-17T02:13:46.981Z",
+ "cap_nhat": "2026-12-17T02:14:39.268Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 401,
-  "xong": 189,
-  "dang-lam": 2
+  "chua": 398,
+  "xong": 190,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -1612,6 +1612,15 @@
    }
   },
   {
+   "thu_muc": "4076",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5011-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần I Mùa Thường Niên",
@@ -2301,6 +2310,19 @@
    }
   },
   {
+   "thu_muc": "81405",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Matthia, Tông đồ",
+   "so_goi_y": 3,
+   "so_luan_diem": 12,
+   "so_bai_da_doc": 7,
+   "ghi_luc": "2026-12-17T02:14:36.721Z",
+   "van_tay_nguon": "3792e8298b270f5964b29390ac527a16b7920ec17c269e43be45c56cca9716c2",
+   "duyet": {
+    "draft": 3
+   }
+  },
+  {
    "thu_muc": "81412",
    "trang_thai": "xong",
    "ten_le": "Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12)",
@@ -2441,6 +2463,15 @@
    "van_tay_nguon": "771dd718863252d5bbb8d48a6f9104a86c56cfde2f1727f54dbe53cdec478afb",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "8410",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
