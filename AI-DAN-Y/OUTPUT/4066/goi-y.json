@@ -1,0 +1,957 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4066",
+ "celebrationCode": "4066",
+ "ten_le": "Thứ Bảy tuần VI Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4066/005.md",
+   "ly_do": "Trùng 87% với 051.md."
+  },
+  {
+   "duong_dan": "4066/012.md",
+   "ly_do": "Trùng 81% với 054.md."
+  },
+  {
+   "duong_dan": "4066/050.md",
+   "ly_do": "Trùng 98% với 054.md."
+  },
+  {
+   "duong_dan": "4066/057.md",
+   "ly_do": "Trùng một phần 64% với 056.md."
+  },
+  {
+   "duong_dan": "4066/058.md",
+   "ly_do": "Trùng 89% với 057.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4066 và bộ Lời Chúa (Cv 18,23-28; Tv 46; Ga 16,23b-28)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Nhân danh Thầy mà xin",
+   "chu_de": "Chúa Giêsu mời môn đệ cầu xin Cha nhân danh Người, vì Cha yêu mến những ai yêu mến và tin Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,23-28",
+    "doan": "gospel",
+    "trich": "điều gì các con sẽ nhân danh Thầy mà xin Cha, thì Người sẽ ban cho các con"
+   },
+   "luan_de": "Cầu nguyện nhân danh Chúa Giêsu là kết hợp với Người trong đức tin và tình mến, và niềm vui trọn vẹn đến từ đó.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kết hợp với Chúa Giêsu mà cầu xin",
+     "giai_thich": "Khi cầu xin, Chúa Giêsu không chỉ là trung gian chuyển cầu; chỉ cần ta kêu cầu Người và kết hợp với Người thì Cha nhậm lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Cho đến bây giờ, các con chưa nhân danh Thầy mà xin điều gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/051.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "kết hợp với Người nhờ đức tin và lòng mến, là Chúa Cha nhậm lời",
+       "sha256": "7d190d62b8d5eefcf5c54d6f09fee1b0c95e99cbe2487075adc08f029dc771fe",
+       "bam_dong": "7f517d369b9b0cefd38e537f788e4957b1d8aa40"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/051.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phải nhân danh Người mà cầu xin",
+       "sha256": "7d190d62b8d5eefcf5c54d6f09fee1b0c95e99cbe2487075adc08f029dc771fe",
+       "bam_dong": "5a66d25245bbdb8ff23eb7f4095fa5b9bbfcc583"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng Trung Gian đắc lực",
+     "giai_thich": "Khi hoàn tất công cuộc cứu chuộc, Chúa Giêsu về trời bầu cử cho ta trước tòa Cha; Thánh Thần dạy ta biết cầu xin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy bỏ thế gian mà về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/051.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nhưng khi hoàn tất công việc cứu chuộc, Chúa Giêsu về trời",
+       "sha256": "7d190d62b8d5eefcf5c54d6f09fee1b0c95e99cbe2487075adc08f029dc771fe",
+       "bam_dong": "88740a27af66e6c184db91fbc45261f1564a8f17"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/051.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chính Chúa Thánh Thần sẽ dạy cho ta biết phải cầu xin thế nào",
+       "sha256": "7d190d62b8d5eefcf5c54d6f09fee1b0c95e99cbe2487075adc08f029dc771fe",
+       "bam_dong": "a370c158cdc8a1a182d9b65832f93422f921831a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui trọn vẹn",
+     "giai_thich": "Cầu nguyện là nguồn vui, nguồn quân bình; xin Chúa là để niềm vui nên trọn vẹn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Hãy xin thì sẽ được, để các con được niềm vui trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/053.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Anh em cứ xin thì sẽ được, để niềm vui của anh em được trọn vẹn",
+       "sha256": "2e6bf7568329f762e2319770ef70b6d462439abfae7a284fdcb31a2474e85d62",
+       "bam_dong": "815dc8fd00befde53a7f02af58c501a562424a03"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/053.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cầu nguyện là nguồn phát sinh niềm vui",
+       "sha256": "2e6bf7568329f762e2319770ef70b6d462439abfae7a284fdcb31a2474e85d62",
+       "bam_dong": "5dd38dbbe0c3fa1e471a293f1f5f94742b4a16f9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cha yêu mến vì ta yêu mến Con",
+     "giai_thich": "Cha yêu ta bằng chính tình yêu dành cho Chúa Giêsu, và Chúa Kitô cầu nguyện trong và qua Hội Thánh. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Chính Cha yêu mến các con, bởi vì chúng con yêu mến Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christ will pray in and through his Church to the Father",
+       "sha256": "1f217d376ddc12c5b734b58d4fe3c4ba4478abfd8df365293a5ad66633db9de6",
+       "bam_dong": "c23242466d3a7a2a603a7eb758cd297b6b4fcd52"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "are loved by the Father - unconditionally",
+       "sha256": "d3c966d6ef006e7e5cc71e19253e8aebbbb5fc5f74f04b62f4fee4fe75d061b5",
+       "bam_dong": "572e007103c0ef377db357beb877f49dbb3078e7"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,23-28: Apollô đón nhận hướng dẫn và giúp cộng đoàn; Tv 46: Thiên Chúa là vua cả địa cầu.",
+   "su_diep": "Cầu xin nhân danh Chúa Giêsu và tin Cha yêu ta.",
+   "ap_dung": [
+    "Kết thúc mỗi lời cầu bằng \"nhờ Chúa Giêsu Kitô\".",
+    "Dành thời gian cầu nguyện thinh lặng mỗi ngày."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Hãy xin thì sẽ được: được nhậm lời nghĩa là gì?",
+   "chu_de": "Điều tốt nhất của \"ngày ấy\" không phải xin gì được gì, mà là ở trong nhau với Chúa Giêsu.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,23-28",
+    "doan": "gospel",
+    "trich": "Hãy xin thì sẽ được, để các con được niềm vui trọn vẹn"
+   },
+   "luan_de": "Ở trong Chúa, ta chỉ muốn và xin điều Chúa muốn; lời cầu nào cũng được đáp lại theo tình thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "\"Ngày ấy\" là ngày ở trong nhau",
+     "giai_thich": "Khi thầy trò gặp lại, liên hệ gắn bó đến mức tuy hai nhưng chỉ là một.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Ngày đó các con sẽ nhân danh Thầy mà xin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/054.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "tuy hai nhưng chỉ là một",
+       "sha256": "faedc266a1303373604a5bbfb80a80958328fb9b0886dd5b72a9e51587b80aca",
+       "bam_dong": "7deab182725e5b25a14991b8b63339a4aa484ce9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/054.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tôi và Chúa Giêsu ở trong nhau và nên một với nhau",
+       "sha256": "faedc266a1303373604a5bbfb80a80958328fb9b0886dd5b72a9e51587b80aca",
+       "bam_dong": "61ec0994e62c67a9f93bb89465065d951131cd5b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin điều Chúa muốn",
+     "giai_thich": "Khi ở trong Chúa Giêsu thì ta không muốn và không xin gì ngoài điều Người muốn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Hãy xin thì sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/054.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng ta không muốn và không xin gì ngoài những gì Chúa Giêsu muốn và xin",
+       "sha256": "faedc266a1303373604a5bbfb80a80958328fb9b0886dd5b72a9e51587b80aca",
+       "bam_dong": "4cd010466831c81a0dc4463233c98288145b4c84"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đứng về phía Chúa",
+     "giai_thich": "Chuyện Tổng thống Lincoln lo cầu nguyện để mình luôn đứng về phía Chúa. Dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Cho đến bây giờ, các con chưa nhân danh Thầy mà xin điều gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/054.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "luôn lo lắng và cầu nguyện để tôi và toàn dân Mỹ luôn đứng về phía Chúa",
+       "sha256": "faedc266a1303373604a5bbfb80a80958328fb9b0886dd5b72a9e51587b80aca",
+       "bam_dong": "92d982eb16d3b911b3616038989f980bf15a32d4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời cầu dường như không được nhận",
+     "giai_thich": "Thường sau kinh nguyện hình như không có gì thay đổi; ngay lời xin của Chúa ở vườn dầu cũng như không được nhận; nhưng tin rằng Chúa đáp lại vì thương ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "để các con được niềm vui trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/053.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "sau một kinh nguyện hình như không có gì thay đổi",
+       "sha256": "2e6bf7568329f762e2319770ef70b6d462439abfae7a284fdcb31a2474e85d62",
+       "bam_dong": "f091b5b0ce74847e9e226db3602d392c8c9e0158"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/053.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nhưng lời cầu nguyện đó không được đoái nhận sao",
+       "sha256": "2e6bf7568329f762e2319770ef70b6d462439abfae7a284fdcb31a2474e85d62",
+       "bam_dong": "01395b63f245a7cbadc91aed57a7a108092fa88e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/054.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "tôi vẫn tin rằng tất cả chỉ vì Ngài thương tôi, muốn tôi được hạnh phúc",
+       "sha256": "faedc266a1303373604a5bbfb80a80958328fb9b0886dd5b72a9e51587b80aca",
+       "bam_dong": "8fb0fa0bffea74b6a3eb7b1c5569627d92fe91b2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Điều kiện để xin",
+     "giai_thich": "Cầu nguyện luôn, âm thầm, khiêm nhường, kiên trì và nhân danh Chúa Giêsu; được khuyến khích xin vì tin Chúa Giêsu là tin Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Hãy xin thì sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/011.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "cầu nguyện âm thầm không khoe khoang",
+       "sha256": "8888d0fd0015fb4d290f191843ed50750a52580f3a73f2084e0cb4d7f3a6266e",
+       "bam_dong": "69cf1e676a89aa6ad80846c7bc6b3e3f26b8ee2b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/011.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "phải nhân danh Chúa Giêsu, nhờ tới ơn lộc của Chúa Giêsu",
+       "sha256": "8888d0fd0015fb4d290f191843ed50750a52580f3a73f2084e0cb4d7f3a6266e",
+       "bam_dong": "e248327dc73a13ff8e8fbb12b9bd332ee053aafa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "if we believe in Jesus we believe in the Father who sent him",
+       "sha256": "672774b76d17859ccd6838e5e1c03c5210a106195cd4406f18592e02a04c5493",
+       "bam_dong": "fb34300735e7eaa1be62c1d2565cdd0d4fdb3b79"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We are encouraged to ask",
+       "sha256": "22af16bd88067653a5fc896fb96db1a5303512878d547a91edc95d27e20fc88c",
+       "bam_dong": "a5e39e849d549982756b0e7bd7ce36ad6936a429"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,26: Apollô được Priscilla và Aquila trình bày cặn kẽ; Tv 46.",
+   "su_diep": "Ở trong Chúa, tôi chỉ muốn điều Người muốn.",
+   "ap_dung": [
+    "Cầu nguyện: Lạy Chúa, xin cho con muốn điều Chúa muốn.",
+    "Kiên trì xin một ơn trong tuần."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chúa bỏ thế gian nhưng vẫn ở lại và nói rõ về Cha",
+   "chu_de": "Hết thời dụ ngôn: Chúa nói thẳng về Cha và ở lại bằng cách huyền nhiệm.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,23-28",
+    "doan": "gospel",
+    "trich": "Thầy sẽ loan truyền rõ ràng cho các con về Cha"
+   },
+   "luan_de": "Chúa Giêsu ra đi không phải bỏ rơi; Người ở lại qua Thánh Thần, bí tích, Hội Thánh và anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ở lại cách huyền nhiệm",
+     "giai_thich": "Bỏ thế gian không phải bỏ rơi; Chúa ở lại bằng Thánh Thần, bí tích, quyền bính Giáo hội và nơi anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy bỏ thế gian mà về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Giêsu bỏ thế gian nhưng vẫn ở lại trần gian",
+       "sha256": "8888d0fd0015fb4d290f191843ed50750a52580f3a73f2084e0cb4d7f3a6266e",
+       "bam_dong": "cf214fc11fa581b85e52a59d1b9123fc6ceb1833"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ở lại bằng các bí tích",
+       "sha256": "8888d0fd0015fb4d290f191843ed50750a52580f3a73f2084e0cb4d7f3a6266e",
+       "bam_dong": "48f245427b7b82fa96634df3028c6bc0134385ab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chia ly đau lòng",
+     "giai_thich": "Lời \"Thầy rời thế gian\" làm ta nhớ cuộc chia ly ở đời và gánh nặng vắng Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "rồi bây giờ Thầy bỏ thế gian mà về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "con người cần sống trong sự hiệp thông và với sự hiện diện của người khác",
+       "sha256": "ef17198ec50c33daf1f7b92d279d4b6e8ff909fae30652e0dcd3f5e26cc5e47c",
+       "bam_dong": "b71b63ac30b8e747a410be978bed4cbb9536938f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa Giêsu sẽ không bao giờ còn hiện diện bằng xương bằng thịt nữa",
+       "sha256": "ef17198ec50c33daf1f7b92d279d4b6e8ff909fae30652e0dcd3f5e26cc5e47c",
+       "bam_dong": "ba899118c8727241867e610c183ecf7fcb3c6624"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngôn ngữ của thực tại",
+     "giai_thich": "Ngôn ngữ Chúa nay là thực tại, biến cố; nó đòi hỏi ta đừng dửng dưng trước bất công.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy sẽ không còn dùng dụ ngôn mà nói nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngôn ngữ của Chúa Kitô bây giờ là ngôn ngữ của thực tại, của biến cố",
+       "sha256": "ef17198ec50c33daf1f7b92d279d4b6e8ff909fae30652e0dcd3f5e26cc5e47c",
+       "bam_dong": "8d3402537e44add3e23dc54044382bb5e1584879"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/010.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "những dửng dưng giữa anh em với nhau là điều không thể nào chịu nổi",
+       "sha256": "ef17198ec50c33daf1f7b92d279d4b6e8ff909fae30652e0dcd3f5e26cc5e47c",
+       "bam_dong": "514e1f7d27c1b5f5cd6086b3c4985cd7b607c4fd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nói rõ về Cha",
+     "giai_thich": "Nhờ đức tin, Chúa Phục sinh nói với ta về Cha; có thông hiệp trực tiếp giữa Thiên Chúa và người tín hữu; vì thế ta tin cậy cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy sẽ loan truyền rõ ràng cho các con về Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "It is only by our faith that the risen Christ speaks down to us the Fatherhood of God",
+       "sha256": "4345c27c0307894464d150fc3837506680d7b040624b58642d583d7367be6461",
+       "bam_dong": "6250b68d12380de8b99a0b92a2e1d2f15a116bdc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/053.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Giữa Thiên Chúa và người tín hữu, có một thông hiệp trực tiếp",
+       "sha256": "2e6bf7568329f762e2319770ef70b6d462439abfae7a284fdcb31a2474e85d62",
+       "bam_dong": "c8a8bdc06b35b01c93f0ee5f3a3a21250273d0cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/056.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "because the Son has taught us what a loving Father he is",
+       "sha256": "343a2dad97648f35d214f4b5436a555c0c332f634fd6ce3e4abeeea2679b5290",
+       "bam_dong": "2c43ed0bf6a90a20f72cebba3ba72f0f4ed69d4f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sống sự thật",
+     "giai_thich": "Chúa mời đón nhận sự thật thẳng thắn, không úp mở; Thánh Thần giúp ta sống sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy bởi Cha mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/028.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không còn úp mở mà là sự thẳng thắn dứt khoát",
+       "sha256": "2d2324f0b96155ae25a5d10ad98eae0627f501fbd402277d871895548ebcb8a3",
+       "bam_dong": "d48e3d9d3020f1c7eb9f6d1585c6257f33fff03e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/028.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Con người hôm nay sống sự thật ra sao",
+       "sha256": "2d2324f0b96155ae25a5d10ad98eae0627f501fbd402277d871895548ebcb8a3",
+       "bam_dong": "c84a3e1fdb66f4933a85a70455545924d81e1076"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,23-28: Apollô sống sự thật khi nhận hướng dẫn; Tv 46.",
+   "su_diep": "Chúa ra đi để ở gần hơn.",
+   "ap_dung": [
+    "Nhận ra Chúa nơi một người anh em hôm nay.",
+    "Chọn sống thật trong một việc nhỏ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bạn hữu của Chúa, con cái của Cha",
+   "chu_de": "Chúa nói thẳng về Cha như với bạn tri kỷ, nâng môn đệ từ tôi tớ thành bạn hữu.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,23-28",
+    "doan": "gospel",
+    "trich": "Chính Cha yêu mến các con, bởi vì chúng con yêu mến Thầy và tin rằng Thầy bởi Thiên Chúa mà ra"
+   },
+   "luan_de": "Chia sẻ hiểu biết làm nên thân tình; Chúa trao cả Thịt Máu mình và đòi ta sống xứng đáng làm con Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chia sẻ làm nên thân tình",
+     "giai_thich": "Chia sẻ hiểu biết là yếu tố căn bản của thân tình; bạn tri kỷ quý như Bá Nha mất Tử Kỳ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Thầy sẽ loan truyền rõ ràng cho các con về Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/008.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Chia sẻ các hiểu biết là yếu tố căn bản để xây dựng mối thân tình",
+       "sha256": "07d5d45678d10eed99553a49d06dbadf1319cd62c4abfd1e4e4138aad584763a",
+       "bam_dong": "ca9d09fbc6a77f2d2158230e3661eec8344ac0c0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/055.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Bá Nha đã đập vỡ cây đàn vì Tử Kỳ không còn nữa",
+       "sha256": "7239d35207ffa771df77749d7bda98bd170326fda430b0c1b617a39e2b98b7cd",
+       "bam_dong": "fb200ad1a751785fcba11b78727602f9550accd7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ tôi tớ thành bạn hữu",
+     "giai_thich": "Chúa trao ban chính Thịt Máu mình làm dấu của thân tình bền chặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "Chính Cha yêu mến các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/008.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Từ thân phận tôi tớ, các môn đệ được nâng lên hàng bạn hữu",
+       "sha256": "07d5d45678d10eed99553a49d06dbadf1319cd62c4abfd1e4e4138aad584763a",
+       "bam_dong": "5832a4c3f2fbee7d506731312993dac7f7a29bba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/055.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài còn traoban chính Thịt Máu Ngài như dấu chứng của một mối thân tình bền chặt",
+       "sha256": "7239d35207ffa771df77749d7bda98bd170326fda430b0c1b617a39e2b98b7cd",
+       "bam_dong": "aa5f9d64c609c06b48d45746a075f8200e3ed0e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống xứng đáng làm con Chúa",
+     "giai_thich": "Nhờ Rửa tội ta làm con Thiên Chúa; giá trị ấy đòi ta sống xứng đáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "bởi vì chúng con yêu mến Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/008.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Nhờ Bí tích rửa tội mỗi Kitô hữu được lãnh nhận chức vị làm con Thiên Chúa",
+       "sha256": "07d5d45678d10eed99553a49d06dbadf1319cd62c4abfd1e4e4138aad584763a",
+       "bam_dong": "5dba8d5c7ecfba75c9ad49daf4be8f77608e937f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/055.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài cũng đòi buộc họ phải sống xứng đáng với giá trị ấy",
+       "sha256": "7239d35207ffa771df77749d7bda98bd170326fda430b0c1b617a39e2b98b7cd",
+       "bam_dong": "970205918cfb157dbef3c961c4bc0407a96e7d0a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chuyện Van Gogh",
+     "giai_thich": "Danh họa chỉ bán được một bức tranh khi sống; ta cũng ít ai ý thức giá trị tước vị con Chúa. Dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,23-28",
+       "doan": "gospel",
+       "trich": "tin rằng Thầy bởi Thiên Chúa mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/055.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "chỉ bán được một bức vẽ",
+       "sha256": "7239d35207ffa771df77749d7bda98bd170326fda430b0c1b617a39e2b98b7cd",
+       "bam_dong": "0725b24a2f72e9cc84664813348558d2df0ee1bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/055.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "mấy ai trong chúng ta ý tứ được giá trị của tước vị ấy",
+       "sha256": "7239d35207ffa771df77749d7bda98bd170326fda430b0c1b617a39e2b98b7cd",
+       "bam_dong": "5055fe9d1566cf2b2fc2398c794c08136ea35aca"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18,23-28: Apollô được Priscilla và Aquila đón như người nhà; Tv 46.",
+   "su_diep": "Tôi là bạn hữu của Chúa và con của Cha.",
+   "ap_dung": [
+    "Sống xứng đáng danh nghĩa con Chúa trong một việc cụ thể.",
+    "Dành thời gian với Chúa như với bạn thân."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Apollô: nhiệt thành và biết lắng nghe",
+   "chu_de": "Apollô rất lợi khẩu và thông Thánh Kinh, nhưng vẫn để Priscilla và Aquila trình bày cặn kẽ hơn.",
+   "loi_chua_nen": {
+    "ref": "Cv 18,23-28",
+    "doan": "firstReading",
+    "trich": "Khi Priscilla và Aquila nghe ông, liền đón ông"
+   },
+   "luan_de": "Ơn giảng cần được đào tạo trong cộng đoàn; người có ơn vẫn cần lắng nghe và được khích lệ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tiếp tục loan báo Tin Mừng",
+     "giai_thich": "Apollô là nhân vật chính, thực hiện ơn gọi tiếp tục lan truyền Tin Mừng với ơn Chúa và sự khích lệ của cộng đoàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,23-28",
+       "doan": "firstReading",
+       "trich": "ông nhiệt tâm rao giảng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Apollos fulfils the Christian call to continue the spread of the Good News",
+       "sha256": "766e98c038013207a81b942c3b8b85c14ff7051a9efe0c3670d0fd40410ed0c9",
+       "bam_dong": "01276d19479663da70f6ad52358211e7e05643e9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết lắng nghe và khích lệ",
+     "giai_thich": "Ông sẵn lòng nghe Priscilla và Aquila; ta có khích lệ hay làm nản chí bạn đồng đạo?",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,23-28",
+       "doan": "firstReading",
+       "trich": "ông trưng Thánh Kinh để minh chứng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "willingness to listen to Priscilla and Aquila",
+       "sha256": "e874b6d7ebbcc0265dcd9240bf4ac6f4ecff6af92f826cd6f8c3afbda43b4239",
+       "bam_dong": "9415e9dd0fcda1f059966dc99d606bdc0e5ac849"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Have we encouraged our companions in the faith",
+       "sha256": "c48cbeefc5ca00215ca4d6dcb9d0956ee16ca661d8ae2a38181c8cba2d03ad12",
+       "bam_dong": "0216d58ceff555db489044d8aa3c81dfb67699c1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giáo xứ đào tạo người có ơn giảng",
+     "giai_thich": "Cộng đoàn hôm nay có nhiều người có ơn giảng và cần được giáo xứ đào tạo để làm phong phú đời sống đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,23-28",
+       "doan": "firstReading",
+       "trich": "ông đã giúp các tín hữu rất nhiều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4066/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "should he educated by the parish community",
+       "sha256": "28d53fbf985f43ce92049a334538d1127b6be5778e94cd62af00797efd90057a",
+       "bam_dong": "06c19819a5eae319418a8ca1d68dd57bb4245d2a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 16,23-28: cầu xin nhân danh Chúa Giêsu để nhận niềm vui trọn vẹn.",
+   "su_diep": "Khiêm tốn nhận hướng dẫn để phục vụ Tin Mừng tốt hơn.",
+   "ap_dung": [
+    "Khích lệ một người đang phục vụ giáo xứ.",
+    "Nhờ người có kinh nghiệm hướng dẫn thêm về đức tin."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4066/loi-chua.json",
+  "sha256": "aa08c73a884c30c3feff4f6c81098c633d4fd8db0983c048338b498a62112934",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 19,
+  "van_tay": "c1d2e555b6c00cc2891c5dbac4703f1a26b34816eb2065ad954d5379a25d96bb"
+ },
+ "van_tay_nguon": "212ef531bd96c263414a65ab2321a902c403c7f664520318919ad06d328d5f30",
+ "ghi_luc": "2026-12-17T02:06:44.218Z"
+}
