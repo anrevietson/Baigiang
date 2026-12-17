@@ -1,0 +1,1120 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4073",
+ "celebrationCode": "4073",
+ "ten_le": "Thứ Tư tuần VII Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4073/038.md",
+   "ly_do": "Trùng một phần 67% với 013.md, và kèm đoạn St 17 chép nhầm."
+  },
+  {
+   "duong_dan": "4073/042.md",
+   "ly_do": "Trùng một phần 47% với 031.md."
+  },
+  {
+   "duong_dan": "4073/044.md",
+   "ly_do": "Trùng 98% với 040.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4073 và bộ Lời Chúa (Cv 20,28-38; Tv 67; Ga 17,11b-19)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Điều Chúa bận tâm: gìn giữ các môn đệ trong danh Cha",
+   "chu_de": "Sắp về cùng Cha, Chúa Giêsu cầu nguyện cho các môn đệ còn ở lại thế gian, và cho cả chúng ta.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,11-19",
+    "doan": "gospel",
+    "trich": "Lạy Cha chí thánh, xin hãy gìn giữ trong danh Cha những kẻ Cha đã ban cho Con, để chúng được nên một như Ta"
+   },
+   "luan_de": "Chúa Giêsu không xin cho môn đệ khỏi thử thách, nhưng xin Cha gìn giữ họ trong danh Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phần hai của kinh nguyện Tư tế",
+     "giai_thich": "Sau khi cầu cho chính Người, Chúa cầu cho các môn đệ; điều lạ là chính Chúa cầu nguyện cho ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Khi Con còn ở với chúng, Con đã gìn giữ chúng trong Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đây là phần thứ hai của kinh nguyện Tư tế",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "e8cd2325696ad20cc5301c9aa0c68b2423f4972f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Người dã cầu nguyện ba lần",
+       "sha256": "6a3144b648322bcdc54363fcd1ab0c71a5ccee12086a151390e6530bef50bf14",
+       "bam_dong": "0ec0611a934664fb3c6b8c7143332825ce15b3a9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gìn giữ là củng cố trong thử thách",
+     "giai_thich": "Gìn giữ không phải tránh thử thách mà là giữ vững trong thử thách, nhờ sức mạnh trong danh Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Con đã gìn giữ những kẻ Cha đã giao phó cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "củng cố bằng thử thách",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "98a9ce3228d6ed5558f91f813720d156c3251235"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "chính trong Danh Thiên Chúa mà các môn đệ được gìn giữ",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "7877da3c6710a1892afff816ac1980f0a422c792"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "được nhắc lại 3 lần",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "03b72cf098d7411588fd9ccf1559e0b2a36f4bfe"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người cầu nguyện cho từng người",
+     "giai_thich": "Chúa cầu cho từng người trong nhóm và cho sứ mạng của họ; ta noi gương bằng cách cầu cho Hội Thánh. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Bây giờ Con về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Người cầu xin cho mỗi một người trong nhóm",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "48ec78e0571588affe5f30350bc62c8a90073667"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "cầu nguyện cho mỗi phần tử trong Hội Thánh",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "ca950b037833c4b7516f7d896a9d46e4eb8d4908"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lạy Cha chí thánh",
+     "giai_thich": "Gọi Đấng Thánh là Cha là mạc khải tương quan Cha Con, và nhờ Rửa Tội ta cũng được gọi Thiên Chúa là Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Lạy Cha chí thánh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "giữa Thiên Chúa và Người có một tương quan độc nhất",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "7649d7849ce0e450fba6386db4bc7efee8ca1f84"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "Qua bí tích Rửa Tội, chúng ta được làm con Thiên Chúa",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "10c999f95e9875c9e93d6120847a598711421ec8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 20,28-38: Phaolô ký thác các kỳ lão cho Thiên Chúa; Tv 67.",
+   "su_diep": "Chúa đang cầu nguyện cho tôi.",
+   "ap_dung": [
+    "Cầu nguyện cho các mục tử và cộng đoàn.",
+    "Đọc Kinh Lạy Cha chậm rãi."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Để họ nên một như chúng ta",
+   "chu_de": "Chúa cầu cho các môn đệ nên một; mẫu mực là sự hiệp nhất giữa Chúa Cha và Chúa Con.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,11-19",
+    "doan": "gospel",
+    "trich": "để chúng được nên một như Ta"
+   },
+   "luan_de": "Hiệp nhất bắt nguồn từ tình yêu và từ Đức Kitô, và được thể hiện bằng việc làm cụ thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỉ có tình yêu làm nên một",
+     "giai_thich": "Cha và Con nên một vì tình yêu, nên người Kitô hữu cũng chỉ nên một trong tình yêu; đó là cách làm chứng hữu hiệu nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "để chúng được nên một như Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chỉ có tình yêu mới làm cho con người nên một với nhau",
+       "sha256": "83b094d3c2b21605a3ccb5a414302bb6ccf571591dfc4b00f15a9341681cfc4a",
+       "bam_dong": "8077aef3b7e4aaad29bb24f7dbead5a06079e170"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/039.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Sự hiệp nhất trong tình thương là cách giới thiệu Ngài kiến hiệu nhất",
+       "sha256": "427b473530642267148a30f88589869433d6f2030ae3c86879c50cd1b9faa3a7",
+       "bam_dong": "88ba1193b405d14eb027fa5705ac7b8c19b4971d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ca dao chứa lời Chúa dạy",
+     "giai_thich": "Yêu là chia sẻ, tha thứ, hy sinh; Thánh Thần đã hoạt động trong các nền văn hóa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Khi Con còn ở với chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Yêu là chia sẻ: yêu nhau cởi áo cho nhau. Yêu là tha thứ: Yêu nhau trái ấu cũng tròn",
+       "sha256": "83b094d3c2b21605a3ccb5a414302bb6ccf571591dfc4b00f15a9341681cfc4a",
+       "bam_dong": "38e788e6ea5c640ecab3c4f133b92dee955202d7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp nhất bằng việc làm cụ thể",
+     "giai_thich": "Không chỉ lời nói: trước hết là thuận hòa, rồi thái độ lịch sự tế nhị với mọi người, kể cả người trong nhà.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "để chúng được nên một như Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "hiệp nhất không phải chỉ có trong lời nói",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "717efab2d90fe14b0997b54e4778d2119ff98a81"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Việc làm cụ thể trước tiên là sự thuận hoà",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "4cf0f51f7ffe8036ee62b125bb139db5e88f22ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Tại gia như kiến đại tân",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "75eca8b3b5439c4644cc43323368df4dd00c32e0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiệp nhất và truyền giáo",
+     "giai_thich": "Hiệp nhất và truyền giáo là đôi bạn; cuộc sống hiệp nhất là cuộc truyền giáo hữu hiệu, dù lý tưởng còn xa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Con đã ban lời Cha cho chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "hiệp nhất và truyền giáo là hai ngừơi bạn chí thiết",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "8be8d2b48965bdd1a750e37634df2e1c388ca1b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Một cuộc sống hiệp nhất, chắc chắn sẽ là một cuộc truyền giáo hữu hiệu",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "e6746e88a1d3733155e41b4721ec4fffe900c4e5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "lý tưởng nên một đó còn rất xa vời",
+       "sha256": "83b094d3c2b21605a3ccb5a414302bb6ccf571591dfc4b00f15a9341681cfc4a",
+       "bam_dong": "ca6c6588c8c92659de95f58ff8b1fa7176792f56"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiệp nhất với nguyên lý của hiệp nhất",
+     "giai_thich": "Chuyện Paderewski đệm đàn cho cậu bé: ta chỉ hiệp nhất khi sống nhờ Đức Kitô, và tội lỗi cản trở. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Con không thuộc về thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "sự hiệp nhất ấy chỉ có thể bắt nguồn từ chính Đức Kitô mà thôi",
+       "sha256": "550a68d758e311ba6f2088404685d6d7b5f9d260441935d1a79b11d17d755ae2",
+       "bam_dong": "23f77e11d7300d52350501f140079e7395e58691"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/005.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Tội lỗi chính là thứ cản trở cho sự hiệp nhất này",
+       "sha256": "33125ad70aaed1dc38b31f12da18cee40c67e160712149b9788f3a3bcb264bed",
+       "bam_dong": "09bcc59230db8f19e72252dee3cda5bab15a18bb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 20,28-38: Phaolô khuyên các kỳ lão săn sóc đoàn chiên; Tv 67.",
+   "su_diep": "Hiệp nhất bắt đầu từ tình yêu cụ thể.",
+   "ap_dung": [
+    "Đối xử với người nhà như vị khách quý.",
+    "Cầu cho sự hiệp nhất các Kitô hữu."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ở trong thế gian mà không thuộc về thế gian",
+   "chu_de": "Chúa không xin cất môn đệ khỏi thế gian nhưng xin gìn giữ họ khỏi sự dữ.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,11-19",
+    "doan": "gospel",
+    "trich": "Con không xin Cha đem chúng ra khỏi thế gian, nhưng xin gìn giữ chúng cho khỏi sự dữ"
+   },
+   "luan_de": "Người môn đệ đừng trốn tránh cũng đừng thỏa hiệp, nhưng ở giữa đời như men và muối.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai cám dỗ",
+     "giai_thich": "Thế gian ghét Chúa nên cũng ghét môn đệ; môn đệ bị cám dỗ trốn tránh hoặc thỏa hiệp, cả hai đều mất sứ mạng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "thế gian đã ghét chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "thế gian này đã ghét Chúa Giêsu nên cũng ghét các môn đệ của Ngài",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "f38d239323e7e11e14cf435c03954b8c229b1982"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "cám dỗ trốn tránh, xa lánh thế gian; hai là cám dỗ thỏa hiệp với thế gian",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "7bdca68214e0df11257a8ae550dba129026a4682"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chuyện cô phục vụ nhà hàng",
+     "giai_thich": "Anh không né tránh nhưng hỏi han, và cô gái bật khóc: ở giữa thế gian vẫn làm điều tốt. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Chúng không thuộc về thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Cô gái thinh lặng một lát rồi bật khóc",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "311d1d5d9184d212f6e7fcef46609e00677e0503"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Chúa Giêsu đã không xin Chúa Cha cất tôi khỏi thế gian",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "b26e0537c72d9df22684f3555771054f161e9ae1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sen trong bùn, men trong bột",
+     "giai_thich": "Ai trọn vẹn thuộc về Chúa thì sống giữa nguy hiểm cũng không hề gì, và là ánh sáng, men, muối cho đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Con cũng sai chúng vào thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Người ấy như sen trong bùn, như ánh sáng chiếu trong đếm tối, như men vùi trong thúng bột",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "fc080dec0c49b58aeff318703f963356ad2bcf16"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        105,
+        105
+       ],
+       "trich": "phải là ánh sáng, là men và là muối cho đời",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "8a1a7bcd21554dbafaf5f63723f9fd20cfcf8471"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người linh mục và giáo dân giữa đời",
+     "giai_thich": "Linh mục sống giữa dân như người thuộc về họ; giáo dân làm việc đời như men trong bột.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Chúng không thuộc về thế gian, cũng như Con không thuộc về thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/030.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Người linh mục được mời gọi sống giữa dân chúng",
+       "sha256": "1bc8ab0a2076d5638a7eaf0dd2dcceb99b846a369fc8d05945dd68b586a229ff",
+       "bam_dong": "032458d6b495ed64e7933521662ff5c596c92ea9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "bản chất riêng biệt của người giáo dân là sống giữa đời và làm việc đời",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "da4dfee875daa8557d3a2753da58e67f0e4c95aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "Cung cách hiện diện của tôi với thế gian",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "44da53f53eb2a25b02a83d2bf83ceed3c0edb8c7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sống nhờ Đức Kitô, bỏ thói đời",
+     "giai_thich": "Không chạy trốn mà nương tựa Chúa; người Kitô sống bởi Đức Kitô và gột bỏ thói đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Cũng như Cha đã sai Con vào thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "vì nghe và thực hành lời Chúa dạy nên chúng ta bị thế gian ghét bỏ",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "a1437774b4317480a935e2eae0bbd11967a2f20d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "gột bỏ mọi thói đời",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "acc9ae604a5ae81fd51456215604d5ae2aac3683"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/008.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "người kitô thiết yếu được định nghĩa là người sống bởi Đức Kitô",
+       "sha256": "550a68d758e311ba6f2088404685d6d7b5f9d260441935d1a79b11d17d755ae2",
+       "bam_dong": "1afadcf1c14e4132897cade15f61c16c6ccc5364"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 20,28-38: Phaolô cảnh giác sói dữ nhưng vẫn ở giữa đoàn chiên; Tv 67.",
+   "su_diep": "Ở giữa đời, thuộc về Chúa.",
+   "ap_dung": [
+    "Chọn một môi trường mình làm men.",
+    "Tránh thói đời quen thuộc."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Xin thánh hóa họ trong chân lý",
+   "chu_de": "Chúa xin Cha thánh hóa các môn đệ trong chân lý và Người tự thánh hiến vì họ.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,11-19",
+    "doan": "gospel",
+    "trich": "Xin hãy thánh hoá chúng trong chân lý: lời Cha là chân lý"
+   },
+   "luan_de": "Thánh hiến là thuộc về Chúa và lãnh sứ mạng; ta sống điều đó bằng sự thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thánh hiến có hai nghĩa",
+     "giai_thich": "Tách khỏi trần tục để thuộc về Thiên Chúa, và tách riêng để lãnh một sứ mạng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Xin hãy thánh hoá chúng trong chân lý"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thánh hiến là tách ra khỏi lãnh vực trần tục để đem vào thế giới thần linh của Thiên Chúa",
+       "sha256": "83b094d3c2b21605a3ccb5a414302bb6ccf571591dfc4b00f15a9341681cfc4a",
+       "bam_dong": "63f160718cd85876005f9cb9a9e161ec9a3e93ba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "bí tích Rửa Tội",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "dfa5f97e17003df9993dd2b03b6dbde7a60116d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa tự thánh hiến vì chúng ta",
+     "giai_thich": "Người dâng chính mình làm lễ vật; ta cũng được thánh hóa và hiến tế.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Và vì chúng, Con đã tự thánh hoá, để cả chúng cũng được thánh hoá trong chân lý"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/006.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Đức Giêsu thánh hiến chính mình qua vai trò tư tế",
+       "sha256": "84e050ee67c5e0e11e5145d8064293a5e63b91bd91183560f2371b5bf67eafa9",
+       "bam_dong": "faaf379ec459c051033564de00349e52971f3538"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chính Chúa Giêsu hiến thánh chính mình làm lễ vật để kính tiến lên Chúa Cha",
+       "sha256": "6a3144b648322bcdc54363fcd1ab0c71a5ccee12086a151390e6530bef50bf14",
+       "bam_dong": "b33b6e8cb5fd735b285bf44e9a5d44e8769a4554"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Đó là động từ thứ tư trong lời nguyện của Đức Giêsu",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "96aa8d47cd93990b1cbf30347e3bd9dd7f2124e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sự thật là gì?",
+     "giai_thich": "Sự thật khó tìm, như hoa hồng có gai; Thiên Chúa là sự thật, sự sống, và sự thật giải thoát.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "lời Cha là chân lý"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Sự thật khó tìm ra vì nó nằm sâu dưới đáy giếng",
+       "sha256": "36a1ec5dfeec4d069870c7d2a45aa39f898cdf5a5d3665875a35f832a0ad1dac",
+       "bam_dong": "fc02f1d2a0fff38b2a7caff0299053d904e6033e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "sự thật giải thoát và ban ơn tự do",
+       "sha256": "36a1ec5dfeec4d069870c7d2a45aa39f898cdf5a5d3665875a35f832a0ad1dac",
+       "bam_dong": "7df0fa2f7a2e3aaad228f5fac4f37baf7fa64bfe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Sự thật có nghĩa là sự sống",
+       "sha256": "36a1ec5dfeec4d069870c7d2a45aa39f898cdf5a5d3665875a35f832a0ad1dac",
+       "bam_dong": "6c76dd3092c0c81fdf8bbfa1fa5203ca2397db3c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được sai đi như Chúa được sai",
+     "giai_thich": "Thánh hiến là lãnh sứ mạng; nhưng nhiều người chưa ý thức mình được sai, ta tự hỏi mình có ý thức hiệp thông với Chúa chí thánh không.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Cũng như Cha đã sai Con vào thế gian, thì Con cũng sai chúng vào thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/001.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "phần đông chúng ta chưa ý thức đủ sứ mệnh được sai đi",
+       "sha256": "83b094d3c2b21605a3ccb5a414302bb6ccf571591dfc4b00f15a9341681cfc4a",
+       "bam_dong": "8ca4ee9027645f1f5c647efe62fe1021ed9e5036"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Cả tôi nữa, tôi có ý thức mình được hiệp thông với Thiên Chúa chí thánh không",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "dba86cd81f5bd11b4efd654e6a85f96b25f87ab5"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Gương mặt của Chúa Kitô",
+     "giai_thich": "Chúng ta là Chúa Kitô hữu hình trong thế giới hôm nay, nên phải tạo cho Ngài một gương mặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,11-19",
+       "doan": "gospel",
+       "trich": "Và vì chúng, Con đã tự thánh hoá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta là Chúa Kitô hữu hình trong thế giới vào thời đại này",
+       "sha256": "93873b25c81e25607fd558af96d0359f62b584298f1d68c3e883d53c2731656d",
+       "bam_dong": "bb20d017514b680606fe772f415223db27100c44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "phải tạo cho Chúa Kitô một bộ mặt",
+       "sha256": "93873b25c81e25607fd558af96d0359f62b584298f1d68c3e883d53c2731656d",
+       "bam_dong": "cffb40b0a27a7837d2fa83f4a86fcd9ec1cf191a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 20,28-38: Phaolô không ham bạc vàng, sống chứng nhân; Tv 67.",
+   "su_diep": "Sống sự thật để thuộc về Chúa.",
+   "ap_dung": [
+    "Nói sự thật trong lời nói hàng ngày.",
+    "Tự hỏi: người khác thấy gương mặt nào của Chúa nơi tôi?"
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Phaolô dặn các kỳ lão Êphêsô",
+   "chu_de": "Phaolô dặn các trưởng giáo đoàn thận trọng, săn sóc đoàn chiên, đề phòng sói dữ rồi chia tay trong nước mắt.",
+   "loi_chua_nen": {
+    "ref": "Cv 20,28-38",
+    "doan": "firstReading",
+    "trich": "Các ông hãy thận trọng, và săn sóc đoàn chiên mà Thánh Thần đã đặt các ông làm giám quản điều khiển giáo đoàn của Chúa"
+   },
+   "luan_de": "Chức mục tử là ơn Chúa ủy thác, theo mẫu Ba Ngôi, để săn sóc đoàn chiên bằng sự phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vai trò do Thánh Thần ủy thác",
+     "giai_thich": "Tác vụ mục tử không phải do cộng đoàn trao, mà nhận từ Thiên Chúa; đoàn chiên đã được mua bằng máu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 20,28-38",
+       "doan": "firstReading",
+       "trich": "Thánh Thần đã đặt các ông làm giám quản"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đây là một vai trò được Thiên Chúa ủy thác",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "ea371aa860a38a853f1b464e3464741ff7ae7364"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it has been bought, or paid for, by his blood",
+       "sha256": "89ee82040c22f4e3c41f6a4c3ce93c72cf68bf1110d43b6ae0ec8c9dd4162368",
+       "bam_dong": "5e89ee899f26a71b28fdbf191168d0fd3497c7a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/031.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "be true to their office as shepherds of the flock",
+       "sha256": "97505879dfcddeb33213e43724a762a28f3c44e78e078830f2cfc8ea61159e89",
+       "bam_dong": "0cc9edadad02b23a6fa2c26cc5486fb27bd47745"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mẫu mực Ba Ngôi",
+     "giai_thich": "Cộng đoàn kỳ lão phản ánh Ba Ngôi: mỗi gia đình, cộng đoàn phải chiêm ngưỡng mẫu này.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 20,28-38",
+       "doan": "firstReading",
+       "trich": "đoàn chiên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Ba Ngôi Thiên Chúa vừa phân biệt lại vừa liên kết mật thiết là mẫu mực của Giáo Hội",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "094a5a4f07952e65607f276bd5ff2587b0d87fea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Tôi dùng thời giờ để chiêm ngưỡng mầu nhiệm tình yêu hiệp nhất ba ngôi Thiên Chúa",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "ae54e29229d359c48cd290292538b428ef281e35"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đề phòng sói dữ",
+     "giai_thich": "Sẽ có sói dữ và kẻ ăn nói xảo trá; linh mục không thân thiết với cộng đoàn dễ sa ngã.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 20,28-38",
+       "doan": "firstReading",
+       "trich": "sẽ có những sói dữ đột nhập giữa các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "sẽ có những sói dữ đột nhập giữa các ông",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "bf145662b59a12ae618255e0dfab9837f6c8b89b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "on constant guard against",
+       "sha256": "4d7a1766143f11a72ae86df4b0ac804816727974ac41a606e5b651f5446e62c2",
+       "bam_dong": "a5ab33e29a8c219e58ee99395af1b903553ec2c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/013.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "không gắn bó với Giáo hội và với cộng đoàn của mình, thì Linh mục, Tu sĩ ấy dễ sa ngã hơn",
+       "sha256": "1b7ae91f0caf8d3992553b89322d340aebf313a6c95ead27f003359c9feb1bea",
+       "bam_dong": "8d3521733665ac965bb7034e2e7efa7d2fe86203"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho thì có phúc hơn là nhận",
+     "giai_thich": "Phaolô tự làm việc tay chân để nâng đỡ người yếu; lời Chúa không có trong Tin Mừng nhưng được ông trích; chăm sóc người yếu đuối là lời dặn trung tâm.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 20,28-38",
+       "doan": "firstReading",
+       "trich": "Cho thì có phúc hơn là nhận"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/040.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Một lời của Chúa Giêsu được Phaolô trích dẫn mà không được thấy trong các Tin Mừng",
+       "sha256": "2be086b096229cf7cade9c6100dd7869dcc3a8e985b5df7be78bebc239b70f86",
+       "bam_dong": "446e9f754ad506247baa994491e595fd6a0ce1a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "There is more happiness in giving than in receiving",
+       "sha256": "fe24b2ed84024d3d6edd3315803d1602a2d1fbe5aa86782251d58471b211388c",
+       "bam_dong": "7fffeb2e2e1f0c15b9fcb42f74b913c26ee094c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4073/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the dignity of work; those who have sharing with those who have not",
+       "sha256": "3103088a77c43ff539de0990c6ed360a0e2a9c0f388722938f4d20152eb425ce",
+       "bam_dong": "7c1c06398ed7f6607d1bdee1743a297244358f62"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 17,11-19: Chúa Giêsu cầu xin Cha gìn giữ các môn đệ; Tv 67.",
+   "su_diep": "Mục tử săn sóc đoàn chiên bằng sự phục vụ.",
+   "ap_dung": [
+    "Cầu nguyện cho linh mục, giám mục.",
+    "Cho đi nhiều hơn nhận lấy."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4073/loi-chua.json",
+  "sha256": "6510f965f56b15a8b234011f770f0452cfebb2a9ea1075a7f10f6e7136be0032",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 18,
+  "van_tay": "6f5be890e32f96e675b67af443a7c9b9f1b897b5b76ca6b3aa26e8f53882c38c"
+ },
+ "van_tay_nguon": "2b8fe52cdde4ef101bbd51cf73307c1f7158dc21ac120465287ca1798e22dfe5",
+ "ghi_luc": "2026-12-17T02:12:00.833Z"
+}
