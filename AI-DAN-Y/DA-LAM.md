@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-17T01:53:15.396Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-17T01:54:29.429Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 412 · ✅ Xong 177 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 412 · ✅ Xong 178 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -167,7 +167,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 70003 | Mồng Ba Tết – Thánh Hóa Công Ăn Việc Làm | ✅ Xong | 5 | 16 | 10 | da-duyet: 5 | 2026-12-10 |
 | 80001 | Lễ Tạ Ơn – Tất Niên (Chiều Giao Thừa) | ✅ Xong | 5 | 16 | 21 | da-duyet: 5 | 2026-12-11 |
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-11 |
-| 80105 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80105 | Thánh Giuse Thợ (1/5, lễ tùy chọn) | ✅ Xong | 3 | 13 | 4 | draft: 3 | 2026-12-17 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80305 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
