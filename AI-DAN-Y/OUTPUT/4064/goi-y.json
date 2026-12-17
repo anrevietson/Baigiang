@@ -1,0 +1,819 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4064",
+ "celebrationCode": "4064",
+ "ten_le": "Thứ Năm tuần VI Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4064/005.md",
+   "ly_do": "Trùng một phần 80% với 004.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4064/030.md",
+   "ly_do": "Trùng một phần 40% với 028.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4064/039.md",
+   "ly_do": "Trùng 91% với 006.md."
+  },
+  {
+   "duong_dan": "4064/042.md",
+   "ly_do": "Trùng một phần 46% với 043.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4064 và bộ Lời Chúa (Cv 18,1-8; Tv 97; Ga 16,16-20)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Một ít nữa: Thập giá rồi Phục sinh",
+   "chu_de": "Chúa Giêsu báo trước cuộc ra đi về cùng Cha và cuộc gặp lại trong Phục sinh, khi môn đệ thấy Người bằng đức tin.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,16",
+    "doan": "gospel",
+    "trich": "Một ít nữa các con sẽ không thấy Thầy, rồi lại một ít nữa các con sẽ thấy Thầy"
+   },
+   "luan_de": "Lời bí ẩn \"một ít nữa\" là mầu nhiệm Vượt Qua: xa cách vì Thập giá, gặp lại trong Phục sinh, và từ nay gặp Chúa bằng đức tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Buồn vì thiếu vắng vị Thầy",
+     "giai_thich": "Các tông đồ hụt hẫng, bơ vơ, sợ hãi nhốt mình trong nhà; ta yếu đuối cũng nên cầu nguyện cùng Đức Mẹ như họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "các con sẽ than van khóc lóc, còn thế gian sẽ vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chẳng những buồn mà họ còn cảm thấy hụt hửng vì thiếu vắng vị Thầy chí Thánh của họ",
+       "sha256": "195fb64fb513ee993e54a82c59c20aa3fcd7827107333fef579ab53834402e54",
+       "bam_dong": "ed186c7101f329423fbfa2068b4186873fc8107a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "họ sợ hãi, nhốt nhau trong nhà cửa đóng then cài",
+       "sha256": "195fb64fb513ee993e54a82c59c20aa3fcd7827107333fef579ab53834402e54",
+       "bam_dong": "826af2f6b78a2c2729a8b8530c3839f3325f88da"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời tiên tri về chết và sống lại",
+     "giai_thich": "Chúa nói đến cái chết sắp đến và việc sống lại; xa cách vì thập giá, gặp lại vì phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "vì Thầy về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/004.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giêsu muốn nói đến cái chết mà Ngài sắp phải chịu",
+       "sha256": "c6d70238a5f4f06a12b56bb5fe1ad0d338dca96e6741de42fd56f7900e3d5dec",
+       "bam_dong": "8a3938bd4b4358bcbf14477cec66a56d6d911f26"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "loan báo sự xa cách bởi thập giá và sự gặp lại bởi phục sinh",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "cbae23b20eb7e29610701ab81b784056bddbde54"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thầy về cùng Cha, đến với mọi người",
+     "giai_thich": "Chúa Kitô luôn sẵn sàng ra đi đến với ai đó; về cùng Cha không làm Người xa ta mà làm Người thành Ân Ban và Sứ giả.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "Thầy về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Kitô luôn trong tư thế sẵn sàng ra đi đến với một ai đó",
+       "sha256": "24f6392bc20ebb84aaa6e34c3917d34ea808d9d1b921ffe3347aa96d80b71f7c",
+       "bam_dong": "e735992f61f7d7afc7949919bdf17f3a6a91a53a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giêsu lại càng trở nên Ân Ban, Sứ giả",
+       "sha256": "24f6392bc20ebb84aaa6e34c3917d34ea808d9d1b921ffe3347aa96d80b71f7c",
+       "bam_dong": "22fb4814763236f1d702bec2512154bb9cbe770c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thấy Chúa bằng con mắt đức tin",
+     "giai_thich": "Từ nay muốn gặp Chúa phải mang đức tin đến Bí tích Thánh Thể; phúc cho kẻ không thấy mà tin. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "rồi lại một ít nữa các con sẽ thấy Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "muốn gặp Ngài phải đem đức tin đến ngõ cửa trời qua các Bí tích Thánh Thể",
+       "sha256": "6ea44701f6b8f877f2a4e8a4e96b8c500403e5ae68b0b1c3f4a3cf59cf4feae8",
+       "bam_dong": "9baad4c7a4481539e2bfc02613d8c6338eb9b5aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Phúc cho kẻ không thấy mà tin",
+       "sha256": "6ea44701f6b8f877f2a4e8a4e96b8c500403e5ae68b0b1c3f4a3cf59cf4feae8",
+       "bam_dong": "319defccc7b148901fcea3d674a3696f3282727f"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phaolô ở Côrintô giữa chống đối",
+     "giai_thich": "Phaolô lập cộng đoàn Côrintô, bị chống đối nhưng nhiều người tin và chịu phép rửa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 18,1-8",
+       "doan": "firstReading",
+       "trich": "nhiều người Corintô nghe giảng, cũng tin theo và chịu phép rửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul founding the community at Corinth",
+       "sha256": "1d9051218344199b5db245b3e3c4b6154f512552a179cc0bee467d689b344678",
+       "bam_dong": "5f534a26cc3753c3dd0e36f42c5457470beceaef"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 97: Chúa là Vua, đất hãy mừng vui; Cv 18: Tin Mừng trổ quả giữa chống đối.",
+   "su_diep": "Chúa đã đi về cùng Cha nhưng vẫn ở gần ta, ta thấy Người bằng đức tin.",
+   "ap_dung": [
+    "Dành phút thinh lặng trước Thánh Thể.",
+    "Cầu nguyện cùng Đức Mẹ lúc thấy yếu đuối."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Nỗi buồn của các con sẽ trở thành niềm vui",
+   "chu_de": "Niềm vui của môn đệ không ru ngủ mà là chân lý: phải đi qua đau khổ, và nỗi buồn thánh dẫn về với Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20",
+    "doan": "gospel",
+    "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+   },
+   "luan_de": "Đời này vui buồn lẫn lộn; ta cần nhìn xa, chọn niềm vui trọn vẹn và buồn đúng cách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải lời ru ngủ",
+     "giai_thich": "Lời Chúa là chân lý: không có niềm vui nào không đi qua đau khổ, như học sinh, nông dân, chiến sĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Đây không phải là những lời ru ngủ",
+       "sha256": "c6d70238a5f4f06a12b56bb5fe1ad0d338dca96e6741de42fd56f7900e3d5dec",
+       "bam_dong": "ef724d10fe29dd2cbeb191b061529faaf7099f03"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/004.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "có niềm vui nào lại không trải qua những đau khổ đâu",
+       "sha256": "c6d70238a5f4f06a12b56bb5fe1ad0d338dca96e6741de42fd56f7900e3d5dec",
+       "bam_dong": "66fb315cf9a7bb811e0e23e7e736e56bc6f07e99"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhìn xa và đặt niềm tin",
+     "giai_thich": "Ta thường than van vì không nhìn xa, không đặt tin tưởng vào quan phòng yêu thương; xin thấy niềm vui sau màn đen tối.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "các con sẽ than van khóc lóc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/004.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "chúng ta không chịu nhìn xa",
+       "sha256": "c6d70238a5f4f06a12b56bb5fe1ad0d338dca96e6741de42fd56f7900e3d5dec",
+       "bam_dong": "2a07a963564bc65912b7f2049a58cefb515f4069"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/004.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "nhìn thấy niềm vui bị che dấu ở đàng sau bức màn đen tối",
+       "sha256": "c6d70238a5f4f06a12b56bb5fe1ad0d338dca96e6741de42fd56f7900e3d5dec",
+       "bam_dong": "090b6754ff60cd78ac070029cc63849601f2bbc5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vui buồn lẫn lộn ở đời",
+     "giai_thich": "Niềm vui nhiều khi không trọn, vui tội lỗi thành buồn; buồn trước vui sau là thân phận Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "còn thế gian sẽ vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "bao lâu còn ở trần gian thì vui buồn lẫn lộn",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "ef5c65f576ea30cf6ea01d30a61a82e8044c1111"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "cái buồn của Giuđa vì đã phản bội",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "5665e6a4c1328a7fbb6e7ce7194adaabf142f70a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christians can expect to experience sorrow first and only then great joy",
+       "sha256": "cdf2febdd88fba15f1c507af4dbc80d02b6ca106744ee111e29dbc980768a651",
+       "bam_dong": "86b66ef09346389781b14735623131da01bcdb9f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nỗi buồn sám hối",
+     "giai_thich": "Buồn vì phạm tội mà mất Chúa sẽ thành niềm vui được tha thứ, như người con hoang đàng trở về.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "nỗi buồn của các con sẽ trở thành niềm vui"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "nỗi buồn sám hối sau khi chúng ta phạm tội sẽ biến thành niềm vui được tha thứ",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "7d37dfb74e24c01c67b5dabda83720525d25c0e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Có thể nói đây là nỗi buồn thánh",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "ec93bc857332e671e6ce5b971f2a765343c7d3d2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời chứng người dạy trẻ nhặt rác",
+     "giai_thich": "Một người kể dạy chữ cho trẻ nhặt rác, nản nhưng ở lại nhờ Chúa Phục Sinh. Đây là lời chứng dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Tôi nản quá và muốn bỏ dạy",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "c915686c4633927dd6853715c72c80781385c4da"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/040.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "xin ở lại trong con để niềm vui Phục Sinh của Ngài làm động lực",
+       "sha256": "dc8f9f71220901bd33d0ca2fc5fbc7310c4aa3ff67540bdc7671ce48c046a6f8",
+       "bam_dong": "af93f73aafbfae2c85cfa1d545181f01655b4837"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 18: Phaolô chịu chống đối nhưng Tin Mừng vẫn lan; Tv 97: đất hãy mừng vui.",
+   "su_diep": "Nỗi buồn gắn với Chúa sẽ hóa niềm vui.",
+   "ap_dung": [
+    "Dâng một nỗi buồn hôm nay cho Chúa.",
+    "Xưng tội để biến nỗi buồn tội lỗi thành niềm vui được tha."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Thất bại là con đường tới sự sống",
+   "chu_de": "Tử nạn để rồi phục sinh là hy vọng; thử thách, mất mát và cả những lúc trống trải đều được Chúa dùng để dẫn ta đến vinh quang.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20",
+    "doan": "gospel",
+    "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+   },
+   "luan_de": "Hiểu thử thách bằng đức tin: không thất vọng, không buông xuôi, nhưng trung thành chờ ngày gặp Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tử nạn để rồi phục sinh",
+     "giai_thich": "Thập giá có Phục sinh theo sau là niềm hy vọng tràn trề; sau thất bại ta cần tin tưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "rồi lại một ít nữa các con sẽ thấy Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Nhưng tử nạn để rồi phục sinh thì đó là niềm hy vọng tràn trề",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "c328d218258ddc2edb4170f1cc3faa0d5f796652"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "chúng ta cần tin tưởng và hy vọng sau khi thất bại",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "aa23c719834441073425e2af35d81537a1e4c924"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhìn thử thách bằng đức tin",
+     "giai_thich": "Bệnh tật, thiếu thốn, bách hại là khí cụ chuẩn bị cho sự sống đời đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "Các con sẽ buồn sầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Nhìn nhận cuộc sống trải qua những thử thách của mình",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "f2e59fb29853ad29b00ed80ee449fd4ca90974d7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mất vì Chúa để được sự sống",
+     "giai_thich": "Mất mát thế gian thì đau, nhưng ai can đảm mất mạng sống vì Chúa sẽ được sự sống đời đời; ta cần chịu đựng để trung thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "các con sẽ than van khóc lóc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "nếu chúng ta can đảm và đón nhận mất mạng sống mình vì Chúa, thì sẽ được sự sống đời đời",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "cbcc720ce929c7f540a26c1f2dce87f8ac8d3268"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "chúng ta cần chịu đựng để trung thành với Chúa",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "ce5c43349c9bff1697ce7a652d9765890ee9c530"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Những lúc trống trải",
+     "giai_thich": "Có lúc ta cảm thấy Chúa sống động, có lúc trống vắng, nhưng ai bền đỗ sẽ được cứu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "Một ít nữa các con sẽ không thấy Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/006.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "chúng ta có cảm giác trống trải hoang vắng, đôi khi buồn phiền",
+       "sha256": "9bf42487be81800885c57d346797df89f1799e2ef87468f4420d2a179820162b",
+       "bam_dong": "26ab2150bd994f11f3d5bdb286c9b67d2106b963"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xum họp và chia ly",
+     "giai_thich": "Đời người đan dệt bằng xum họp, chia ly; đức tin không loại trừ đêm tối nhưng bảo đảm niềm vui sau cùng; trên trời ta sẽ đối diện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/011.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Đời con người đan dệt bằng xum họp và chia ly",
+       "sha256": "6ea44701f6b8f877f2a4e8a4e96b8c500403e5ae68b0b1c3f4a3cf59cf4feae8",
+       "bam_dong": "5fe4b328a737bc171ddb592133815fb9e9739c5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/011.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Mai sau, trên nước trời chúng ta sẽ đối diện",
+       "sha256": "6ea44701f6b8f877f2a4e8a4e96b8c500403e5ae68b0b1c3f4a3cf59cf4feae8",
+       "bam_dong": "3060c6657008185d17956bdce8baa21a6d07f840"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/032.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Faith does not mean perpetual joy; it means certainty of ultimate joy",
+       "sha256": "6cdaab463b13ff8da135bc9e5384a8a35b6c05a506f99254dc6fafcead5688f2",
+       "bam_dong": "3c078f578bfb75f8103f99b426f96c3afde1d2a0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 97: Chúa là Vua; Cv 18,6: Phaolô vẫn tiếp tục dù bị công kích.",
+   "su_diep": "Thất bại gặp Chúa sẽ thành hạt giống sự sống.",
+   "ap_dung": [
+    "Nhìn một thất bại gần đây bằng con mắt đức tin.",
+    "Giữ lời cầu nguyện đều đặn kể cả lúc khô khan."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Thời gian của Chúa",
+   "chu_de": "Cùng một khoảng thời gian, môn đệ khóc còn thế gian vui; thời gian chỉ có nghĩa khi có Chúa Giêsu.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,20",
+    "doan": "gospel",
+    "trich": "các con sẽ than van khóc lóc, còn thế gian sẽ vui mừng"
+   },
+   "luan_de": "Chúa Giêsu là ý nghĩa của thời gian: thiếu Người ta u sầu, có Người ta vui mừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thời gian là thuốc hay độc dược",
+     "giai_thich": "Bi kịch quả lắc đồng hồ cho thấy thời gian có thể là độc dược; mỗi người sống thời gian khác nhau theo tâm trạng. Chuyện kể dẫn lại từ bài giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "rồi lại một ít nữa các con sẽ thấy Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "cứ để cho quả lắc đếm thời gian và thời gian sẽ giết chết họ",
+       "sha256": "5059b9c03bcf70e43d3e5186a8534fad85a62868d5ad1e47fa6e56fa5ce27f4e",
+       "bam_dong": "6a0a04aad2f93d7ffb89a57845890e38768ac5c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/007.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "thời gian có ý nghĩa và độ dài khác nhau tùy từng người",
+       "sha256": "11460d9f56c649873c8188c9b21f8484bd3644125b9374ec22adb5fe5c250c8a",
+       "bam_dong": "c283ab6859fdbb1ec970b74d76686e59c6bbf48a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thời gian có nghĩa khi đặt tình cảm",
+     "giai_thich": "Thời gian tự nó không có ý nghĩa, chỉ thước đo lịch sử; ý nghĩa đến khi con người đặt tình cảm vào đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "vì Thầy về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "thời gian tự nó chẳng có ý nghĩa gì",
+       "sha256": "11460d9f56c649873c8188c9b21f8484bd3644125b9374ec22adb5fe5c250c8a",
+       "bam_dong": "6a938c37a62e93328df4b641c89b2e5566d8f5b7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa Giêsu là ý nghĩa của thời gian",
+     "giai_thich": "Khi Chúa ra đi các ông buồn nhưng nhớ lại lời Người; thiếu Ngài u sầu, có Ngài mừng vui.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,20",
+       "doan": "gospel",
+       "trich": "nhưng nỗi buồn của các con sẽ trở thành niềm vui"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa Giêsu đã trở thành ý nghĩa của thời gian",
+       "sha256": "11460d9f56c649873c8188c9b21f8484bd3644125b9374ec22adb5fe5c250c8a",
+       "bam_dong": "658cb9c0cea4c9b63360360a40c3c0acd62ba884"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Có Ngài, mọi u buồn sẽ trở thành niềm vui",
+       "sha256": "11460d9f56c649873c8188c9b21f8484bd3644125b9374ec22adb5fe5c250c8a",
+       "bam_dong": "3927e7f07edf8f73d22ff371faafc7303c11921b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa là chủ thời gian",
+     "giai_thich": "Chúa Kitô hôm qua, hôm nay và mãi mãi là một; Người hiện diện trong từng phút giây, giúp ta tìm nghĩa đích thực của đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,16",
+       "doan": "gospel",
+       "trich": "Một ít nữa các con sẽ không thấy Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4064/041.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài là chủ thời gian, Ngài đang hiện diện trong từng phút giây của cuộc sống",
+       "sha256": "5059b9c03bcf70e43d3e5186a8534fad85a62868d5ad1e47fa6e56fa5ce27f4e",
+       "bam_dong": "f38a79b7a6eab69bb0e1e69adafe6a353e8ff546"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 97: Chúa là Vua; Cv 18: Phaolô dùng thời gian để chuyên lo giảng dạy.",
+   "su_diep": "Có Chúa, thời gian thành ân sủng.",
+   "ap_dung": [
+    "Đầu ngày dâng thời gian cho Chúa.",
+    "Dành thời gian cho người đang cô đơn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4064/loi-chua.json",
+  "sha256": "e2e2d04311b3f37d3441dcdc233a966791fca92e4dbf14be22f18eadb80935d1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 14,
+  "van_tay": "07bd9837ba77a464ddb26687a1d7cc728a9cbb2db5e596509a1611de87044c2c"
+ },
+ "van_tay_nguon": "d7b596ce90b278a8665f15a4b771bf2b1a013952eefb1f8da6ff41425a7527bd",
+ "ghi_luc": "2026-12-17T02:02:31.065Z"
+}
