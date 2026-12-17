@@ -1,0 +1,867 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5073-I-II",
+ "celebrationCode": "5073",
+ "ten_le": "Thứ Sáu tuần VII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5073-I-II/003.md",
+   "ly_do": "Chủ yếu bàn Mc 9,37 (đón tiếp người nhỏ bé) và chuyện báo động, ngoài đoạn Tin Mừng đọc hôm nay."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 5073-I-II và bộ Lời Chúa (năm I Hc 4,12-22; năm II Gc 4,13b-18; Mc 9,37-39)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Đừng ngăn cấm y: bài học bao dung",
+   "chu_de": "Gioan xin ngăn một người ngoài nhóm nhân danh Chúa trừ quỷ, Chúa dạy bao dung và hợp tác.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,38-39",
+    "doan": "gospel",
+    "trich": "Ai chẳng chống đối các con, là ủng hộ các con"
+   },
+   "luan_de": "Phương châm của Chúa là: ai không chống đối ta thì ủng hộ ta; ta hợp tác với mọi người thiện chí.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ phục vụ đến bao dung",
+     "giai_thich": "Hôm qua Chúa dạy phục vụ và tiếp đón, hôm nay dạy bao dung và hợp tác, sửa các môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, chúng con thấy có kẻ nhân danh Thầy mà trừ quỷ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Hôm nay Ngài dạy bài học bao dung và hợp tác",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "17c4ce229382cf641d5b14756876918f985679f1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai phương châm",
+     "giai_thich": "Thế gian nói ai không theo ta là nghịch ta; Chúa nói ai không chống đối ta là ủng hộ ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Ai chẳng chống đối các con, là ủng hộ các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Người đời thường có óc bè phái",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "e4b3bd99e70338dbea410f53aeb91f95c33d17b1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "phải sẵn sàng hợp tác với tất cả mọi người thiện chí",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "d910eb80ec967f05bf7efa5000a7b5815d30fe73"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm việc cho Đức Kitô đã là việc lành",
+     "giai_thich": "Ai hành động ngay thẳng theo lương tâm có thể học đức tin và khám phá Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "vì chẳng ai có thể nhân danh Thầy mà làm phép lạ, rồi liền đó lại nói xấu Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        120,
+        120
+       ],
+       "trich": "Làm việc cho Đức Kitô, thể hiện một hành động theo đường hướng của Ngài, thi đã là một việc lành rồi",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "be68c4f1d4d093e90d59ed5595f91850709e8b09"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "nhờ hành động ngay thẳng, nhờ sự dấn thân nghiêm chỉnh theo hướng dẫn của lương tâm",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "8974da341809ce55965c0a8eccc0a409285b7edd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giáo hội cởi mở",
+     "giai_thich": "Giáo hội noi gương Chúa, muốn luôn cởi mở. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "kẻ đó không theo ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        132,
+        132
+       ],
+       "trich": "Giáo hội hiện nay, noi theo Đức Giêsu, cũng muốn mình luôn cởi mở rộng rãi",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "f12e67eba2506a3179422c0618f2259da94b80f8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Bao dung với người làm điều tốt dù không cùng nhóm.",
+   "ap_dung": [
+    "Khen người làm việc tốt ngoài nhóm mình.",
+    "Hợp tác với người thiện chí."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Óc bè phái và kỳ thị",
+   "chu_de": "Gioan muốn giữ độc quyền, ta cũng hay kỳ thị Trung Nam Bắc, giáo phận, phe nhóm.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,38-39",
+    "doan": "gospel",
+    "trich": "kẻ đó không theo ta, và chúng con đã ngăn cấm y"
+   },
+   "luan_de": "Óc kỳ thị làm chậm bước tiến và giảm sức sống của Giáo hội; ta cần nhận ra nó nơi chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ta cũng kỳ thị",
+     "giai_thich": "Dù lên án kỳ thị chủng tộc, ta kỳ thị Trung, Nam, Bắc, giáo phận, phe nhóm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "kẻ đó không theo ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng ta đã kỳ thị về Trung, Nam, Bắc",
+       "sha256": "999c3b5b2441d5450e66eb08f4269fea6ad590cb6db7c67bc97862a0c5a7fafd",
+       "bam_dong": "3283621cf3d89edb2f074ef2c10f122a03dbc618"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều đáng buồn trong Giáo hội",
+     "giai_thich": "Thánh Phaolô nói không còn Hy Lạp hay Do Thái, nhưng vẫn còn nạn bè phái.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "chúng con đã ngăn cấm y"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/004.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thật đáng đau buồn cho Giáo Hội",
+       "sha256": "999c3b5b2441d5450e66eb08f4269fea6ad590cb6db7c67bc97862a0c5a7fafd",
+       "bam_dong": "57f12e3c14c7cc131223fbae0aa5bf4eb7c29c19"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong Giáo Hội, người ta vẫn thấy nạn",
+       "sha256": "999c3b5b2441d5450e66eb08f4269fea6ad590cb6db7c67bc97862a0c5a7fafd",
+       "bam_dong": "fe56ad78ca2df5ebc308fd94bc516d2ea46dffe6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Muốn độc quyền",
+     "giai_thich": "Gioan muốn giữ riêng quyền trừ quỷ, quên rằng người nhân danh Chúa là người đã theo Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, chúng con thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "muốn dành dộc quyền trừ quỉ",
+       "sha256": "999c3b5b2441d5450e66eb08f4269fea6ad590cb6db7c67bc97862a0c5a7fafd",
+       "bam_dong": "98b4e1dd0d09a92a4a29cdef9976f4d90155fbd2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "Đó là một phản ứng dành quyền thống trị",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "3901b8812f4667d716e82ffb0a116a2f861d72e6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chính tôi cũng ganh ghét",
+     "giai_thich": "Ai trong chúng ta không có óc bè phái; tôi ganh ghét người ta vì họ tốt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "rồi liền đó lại nói xấu Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Ai trong chúng ta mà không có óc bè phái, phe nhóm như thế",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "8fca32cd7c17d3b42108bb0b382b5fe8a934e1a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tôi đã nhiều lần đố kị ganh ghét các anh chị em tôi",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "b43058b3e188002c29b07892b3dc0cc8721ec3c7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hậu quả cho Giáo hội",
+     "giai_thich": "Kỳ thị làm chậm tiến bước và suy thoái Giáo hội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Ai chẳng chống đối các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/004.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "những hình thức kỳ thị, đã làm chậm bước tiến của Giáo Hội",
+       "sha256": "999c3b5b2441d5450e66eb08f4269fea6ad590cb6db7c67bc97862a0c5a7fafd",
+       "bam_dong": "1beeceb052e21b6ed8c2a3dcaa7d753b928a56e2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Dẹp óc bè phái khỏi lòng tôi.",
+   "ap_dung": [
+    "Nhận ra một định kiến của mình.",
+    "Cầu nguyện cho sự hiệp nhất trong Giáo hội."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Thần Khí muốn thổi đâu thì thổi",
+   "chu_de": "Ân sủng Đức Kitô hoạt động cả ngoài các cơ cấu hữu hình; đừng ngăn cản.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,38-39",
+    "doan": "gospel",
+    "trich": "vì chẳng ai có thể nhân danh Thầy mà làm phép lạ"
+   },
+   "luan_de": "Thánh Thần không thuộc phe nhóm nào; nhìn người bằng con mắt bao dung đời ta sẽ vui hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ân sủng ngoài cơ cấu",
+     "giai_thich": "Nhiều người không thuộc nhóm môn đệ vẫn hoạt động nhân danh Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "kẻ đó không theo ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        112,
+        112
+       ],
+       "trich": "ân sủng của Đức Kitô đang hoạt động mạnh mẽ ở ngoài các cơ cấu hữu hình của Hội Thánh",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "37066046d1a789cd2042c2cfd791c1b66a4b7eda"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thần không thuộc về phe nhóm",
+     "giai_thich": "Tin rằng Thiên Chúa hoạt động khắp nơi; Thần Khí muốn thổi đâu thì thổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Ai chẳng chống đối các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        134,
+        134
+       ],
+       "trich": "Và Thánh Thần không phải là của riêng một phe nhóm nào cả",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "9efd9fbee85c23c07fe60463d7313e50c9031aad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        136,
+        136
+       ],
+       "trich": "Thần khí muốn thổi đâu thì thổi",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "6f6f89b9982f0a3cdddae510642937c6365e161f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái nhìn nghi kị và cái nhìn bao dung",
+     "giai_thich": "Tôi nhìn người bằng nghi kị nên đời khép kín; Chúa dạy cái nhìn lạc quan hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "và chúng con đã ngăn cấm y"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tôi thường nhìn người khác một cách nghi kị và khắt khe",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "15dc624a8268d248ce76a53d879e4acb2edf1edf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chuyện thần Krisna",
+     "giai_thich": "Một ông vua tìm người tốt không thấy, ông kia tìm người xấu cũng không thấy: ai cũng có lòng tốt. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,38-39",
+       "doan": "gospel",
+       "trich": "Ai chẳng chống đối các con, là ủng hộ các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Ngươi hãy đi tìm cho ta một con người thực sự xấu xa",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "0eb300d56502699c0d093a862e750d2770aa7785"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Cho dù có vấp ngã, mọi người đều có lòng tốt",
+       "sha256": "637a5158324f2331534b25c113e20a23580469bda1e4504f40e2567f95eaef5e",
+       "bam_dong": "c0083261767fe6d5fd0ac815d771862acca3c40b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Thần Khí không bị giam trong nhóm nào.",
+   "ap_dung": [
+    "Tin có điều tốt nơi người khác.",
+    "Không ngăn cản người làm việc thiện."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Sự khôn ngoan là nguồn sự sống",
+   "chu_de": "Sách Huấn Ca ca ngợi sự khôn ngoan: ai yêu mến nó thì yêu mến sự sống.",
+   "loi_chua_nen": {
+    "ref": "Hc 4,12",
+    "doan": "firstReading",
+    "trich": "Ai yêu mến sự khôn ngoan thì yêu mến sự sống",
+    "nam": "I"
+   },
+   "luan_de": "Khôn ngoan là tìm kiếm cả đời, luôn khiêm tốn học hỏi và hướng về Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu sự sống, yêu khôn ngoan",
+     "giai_thich": "Khôn ngoan là nguồn sự sống, niềm vui và hạnh phúc.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 4,12",
+       "doan": "firstReading",
+       "trich": "Ai yêu mến sự khôn ngoan thì yêu mến sự sống",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Tôi có yêu sự sống theo lời mời gọi của đoạn Kinh thánh này không",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "01ac6bea5e8ae13564095d9f67778cc383b2fd3d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tìm khôn ngoan từ rạng đông",
+     "giai_thich": "Tôi làm gì từ những phút đầu ngày; đó là khoảnh khắc định hướng.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 4,12",
+       "doan": "firstReading",
+       "trich": "Ai tỉnh thức đón chờ nó, thì sẽ được vui thoả",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tôi có náo nức kiếm tìm khôn ngoan ngay từ rạng đông",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "be23fbcf89a60fa2403078ee823640c6d6d36f92"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khôn ngoan không phải sở hữu kiêu căng",
+     "giai_thich": "Khôn ngoan là chấp nhận học hiểu, đặt lại vấn đề điều đã biết.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 4,17",
+       "doan": "firstReading",
+       "trich": "cho đến khi nắm chắc được tư tưởng của kẻ ấy, và tín nhiệm kẻ ấy",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Khôn ngoan không phải là một sự sở hữu kiêu căng một lần cho tất cả",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "872949dfd3707330d189ca7e6f8b107c0003e7c0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Thật là lầm lẫn tệ hại khi tin là mình đã dứt khoát nắng được chân lý",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "713a57019eaa1d547a38a1f4a4c6bf3915ff0e45"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bí mật của Chúa",
+     "giai_thich": "Xin Chúa mạc khải bí mật của Người; vinh quang Thiên Chúa là con người sống động.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 4,18",
+       "doan": "firstReading",
+       "trich": "Sự khôn ngoan sẽ mạc khải cho kẻ ấy biết những bí mật của mình",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "vinh quang Thiên Chúa, chính là con người sống động",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "ad881c2299586f4668abbc729613cec7a1472f83"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Xin mạc khải cho chúng con những bí mật của Chúa",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "74bbf805ad3b4387594147ffdddf8423daab1fe4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,38-39: Chúa dạy bao dung với người làm điều tốt; Tv 48.",
+   "su_diep": "Khôn ngoan là học hỏi suốt đời.",
+   "ap_dung": [
+    "Dành phút đầu ngày để cầu nguyện.",
+    "Sẵn sàng đặt lại vấn đề điều mình tưởng đã biết."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Nếu Chúa muốn: đời người như làn khói",
+   "chu_de": "Thánh Giacôbê nhắc các thương gia: đời chỉ là chút hơi nước, hãy nói nếu Chúa muốn.",
+   "loi_chua_nen": {
+    "ref": "Gc 4,15",
+    "doan": "firstReading",
+    "trich": "Nếu Chúa muốn, và nếu chúng tôi còn sống, chúng tôi sẽ làm điều này điều kia",
+    "nam": "II"
+   },
+   "luan_de": "Đức tin đặt ta lệ thuộc Chúa trong công việc, và tránh tự phụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giá trị của nghề nghiệp",
+     "giai_thich": "Thánh Giacôbê không lên án nghề nghiệp, nhưng soi chiếu bằng đức tin; ta phải thạo nghề.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,13",
+       "doan": "firstReading",
+       "trich": "Hôm nay hoặc ngày mai chúng tôi sẽ đến một thành nọ, rồi ở lại đó một năm mà buôn bán kiếm lời",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Thánh Giacôbê không lên án nghề nghiệp của họ",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "4c9927001c3d097d940dd8e06921fd0f1d7d3bb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Hãy xem xét lại cuộc đời nghề nghiệp của tôi",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "0e8edf54eec3e84def67ed9d7599f3ce79ce59df"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời như làn khói",
+     "giai_thich": "Cuộc đời ngắn ngủi; đừng biến công việc thành cùng đích tuyệt đối.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,14",
+       "doan": "firstReading",
+       "trich": "Là một chút hơi nước xuất hiện trong giây lát, rồi biến đi",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "anh em chỉ là như làn khói xuất hiện trong giây lát",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "c937efc38547777c92dd46fe1bc8620411ac53b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Lòng dính bén vào công việc vật chất, vào lao tác thường nhật, có thể trở nên một thứ tuyệt đối",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "634fa8d69f0c92b7c129ee798aa42a4ac4fa4ea7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kho tàng đâu, lòng trí đó",
+     "giai_thich": "Tôi đặt căn bản đời tôi ở đâu? Tình yêu nào hay tính vị kỷ thấm vào công việc?",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,15",
+       "doan": "firstReading",
+       "trich": "Nếu Chúa muốn, và nếu chúng tôi còn sống",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Phần tôi, tôi đặt phần căn bản đời tôi ở đâu",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "59a4330ecc7d3c262275fb01c5833c669c7f7960"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Đức tin đặt chúng ta trong tình trạng lệ thuộc",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "f2d7c0507f0858415689a4fa1732fa1655555d01"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự phụ là xấu",
+     "giai_thich": "Ta hay tưởng mình đủ sức điều khiển đời mình không cần Chúa; mải việc thì còn bao thời giờ cho linh hồn?",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,16",
+       "doan": "firstReading",
+       "trich": "Mọi kiểu, huênh hoang như thế đều xấu xa",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "thường thường chúng ta tự đắc tưởng mình tinh nhanh",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "c1d6bf80101bb4cd6761515bf7c4301c2bbeb856"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5073-I-II/006.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "tôi còn được bao thời giờ khác cho linh hồn tôi",
+       "sha256": "4cbb2654e5924df1b6dd8e871c288670bb518033499dd412b823471f4abae523",
+       "bam_dong": "e4c198b7eaff82a3aa9a98bee61dd78660c660bd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,38-39: Chúa dạy bao dung; Tv 48.",
+   "su_diep": "Mọi việc đều xin Chúa muốn.",
+   "ap_dung": [
+    "Nói \"nếu Chúa muốn\" bằng cả lòng khi lập kế hoạch.",
+    "Dành thời giờ cho cầu nguyện giữa công việc."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5073-I-II/loi-chua.json",
+  "sha256": "ca4fbc90c3184fe27f5d6bf2810562f6d9445a5fb84dd5ea5f16248a02833a84",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 4,
+  "so_doc_lap": 4,
+  "van_tay": "4a2fec8ee19f694937a2deba1d172dffc4981a246c209685ee7ae134c7235653"
+ },
+ "van_tay_nguon": "2f0179bde628b86aa6348cc92ba029f7b653ac075767f559941a21a9bc8084d5",
+ "ghi_luc": "2026-12-17T02:20:01.840Z"
+}
