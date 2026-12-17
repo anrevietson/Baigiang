@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-17T01:48:08.558Z",
+ "cap_nhat": "2026-12-17T01:51:45.722Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 416,
-  "xong": 175,
-  "dang-lam": 1
+  "chua": 412,
+  "xong": 176,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -1460,6 +1460,28 @@
    }
   },
   {
+   "thu_muc": "4055",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Sáu tuần V Phục Sinh",
+   "so_goi_y": 5,
+   "so_luan_diem": 25,
+   "so_bai_da_doc": 27,
+   "ghi_luc": "2026-12-17T01:51:43.357Z",
+   "van_tay_nguon": "5669cc17d1895177fafd22144a87cb01d1a20134f2b038a0bded4fa2c3e65808",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
+   "thu_muc": "4056",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5011-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần I Mùa Thường Niên",
@@ -2045,6 +2067,15 @@
    }
   },
   {
+   "thu_muc": "80105",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "80202",
    "trang_thai": "xong",
    "ten_le": "Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến)",
@@ -2055,6 +2086,15 @@
    "van_tay_nguon": "081d93b032e639f5a2610cc840fea10f043326e2f4a25a1a84e6aafae471c580",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "80305",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
