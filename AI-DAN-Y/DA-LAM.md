@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-17T01:27:06.712Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-17T01:29:31.151Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 421 · ✅ Xong 167 · 🛠️ Đang làm 4.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 421 · ✅ Xong 168 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -111,7 +111,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4036 | Thứ Bảy tuần III Phục Sinh | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-15 |
 | 4040-B | Chúa nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 25 | 62 | da-duyet: 5 | 2026-12-15 |
 | 4041 | Thứ Hai tuần IV Phục Sinh | ✅ Xong | 3 | 15 | 18 | draft: 3 | 2026-12-17 |
-| 4042 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4042 | Thứ Ba tuần IV Phục Sinh | ✅ Xong | 4 | 20 | 33 | draft: 4 | 2026-12-17 |
 | 4043 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4044 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4045 |  | 🛠️ Đang làm |  |  |  |  |  |
