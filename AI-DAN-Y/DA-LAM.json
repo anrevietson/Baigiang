@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-17T02:14:39.268Z",
+ "cap_nhat": "2026-12-17T02:15:17.950Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 398,
-  "xong": 190,
-  "dang-lam": 4
+  "xong": 191,
+  "dang-lam": 3
  },
  "da_lam": [
   {
@@ -2467,11 +2467,15 @@
   },
   {
    "thu_muc": "8410",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn)",
+   "so_goi_y": 2,
+   "so_luan_diem": 9,
+   "so_bai_da_doc": 8,
+   "ghi_luc": "2026-12-17T02:15:15.441Z",
+   "van_tay_nguon": "13fa710b55a21e1cefcd033ec998859a8a4e1fff0a3cca32cb0ad63676e86215",
+   "duyet": {
+    "draft": 2
    }
   },
   {
