@@ -1,0 +1,1175 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4053",
+ "celebrationCode": "4053",
+ "ten_le": "Thứ Tư tuần V Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4053/007.md",
+   "ly_do": "Trùng 95% với 008.md."
+  },
+  {
+   "duong_dan": "4053/036.md",
+   "ly_do": "Bản bài giảng Chúa nhật V Phục Sinh năm B, thuộc mã 4050-B (đã gộp vào đó); trùng một phần với 012.md, dùng bản 012 ở đây."
+  },
+  {
+   "duong_dan": "4053/041.md",
+   "ly_do": "Trùng 100% với 043.md."
+  },
+  {
+   "duong_dan": "4053/043.md",
+   "ly_do": "Trùng một phần 62% với 040.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4053/044.md",
+   "ly_do": "Trùng 97% với 038.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4053 và bộ Lời Chúa (Cv 15,1-6; Tv 121; Ga 15,1-8)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Thầy là cây nho, các con là cành",
+   "chu_de": "Chúa Phục sinh mời ở lại trong Người như cành liền cây nho để nhận nhựa sống.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,1",
+    "doan": "gospel",
+    "trich": "Thầy là cây nho thật, và Cha Thầy là người trồng nho"
+   },
+   "luan_de": "Ở lại trong Chúa là sống liền một sự sống với Người; thiếu sự liên kết ấy, ta như bóng đèn không có dòng điện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khi nào người ta thấy tôi ở trong Chúa?",
+     "giai_thich": "Bài Tin Mừng đặt ra hai câu hỏi: ở lại trong Chúa nghĩa là gì, và người ta có nhận ra tôi thuộc về Kitô qua cách sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,4",
+       "doan": "gospel",
+       "trich": "Các con ở trong Thầy, và Thầy ở trong các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ở lại trong Chúa nghĩa là gì",
+       "sha256": "db2955fc87281e3a0ae1142978a238acadffcd885fa849b2123231a801a5228d",
+       "bam_dong": "c47edb2f2a2ad26120777171a95dad81be292af7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "qua cách ăn nết ở của tôi, người ta có nhận ra tôi thuộc về đức Kitô chưa",
+       "sha256": "db2955fc87281e3a0ae1142978a238acadffcd885fa849b2123231a801a5228d",
+       "bam_dong": "209bb196d26211597ca8573dff2e9b18160a660e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bóng đèn và dòng điện",
+     "giai_thich": "Chuyện bóng đèn treo mà không sáng vì thiếu điện cho thấy: ta phải liên kết với Chúa để sức sống của Người chuyển thông đến ta. Đây là chuyện kể dẫn lại từ bài giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,4",
+       "doan": "gospel",
+       "trich": "Cũng như nhành nho tự nó không thể sinh trái được, nếu không dính liền với cây nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/004.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nghành nho muốn sống để sinh hoa trái thì phải dính liền với thân nho",
+       "sha256": "828caa515649acbca370560b99d2865d72bad6a8cdd034116897cc67d223715f",
+       "bam_dong": "5330bc66507cee4fe53c9c92e1e66dab8458cbb7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ngài dùng hình ảnh bóng đèn điện, với máy phát điện",
+       "sha256": "828caa515649acbca370560b99d2865d72bad6a8cdd034116897cc67d223715f",
+       "bam_dong": "5c6a336bda2b821e471eb9f76a3e3d0700464422"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/004.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "chúng ta phải liên kết với Ngài",
+       "sha256": "828caa515649acbca370560b99d2865d72bad6a8cdd034116897cc67d223715f",
+       "bam_dong": "7a9e6607c7a55f86a4ae948a4d58c65dd77a49d4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không có Thầy, các con chẳng làm được gì",
+     "giai_thich": "Cành lìa cây thì chết khô, và cành khác với rễ phụ, ngọn hay lá: cành nhận sức sống trực tiếp từ thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,5",
+       "doan": "gospel",
+       "trich": "vì không có Thầy, các con không thể làm được gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ngày nào cành lìa thân cây thì cây đau xót và cành đó chết khô",
+       "sha256": "080399674b6dece31e7083d6c5b9666acdd83a2774fdcd0a0f3916dcad40bfbf",
+       "bam_dong": "766cbaf8cfb526811b427c9bfb7a92b3dde47df3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/011.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Là cành chứ không là rễ phụ, cũng không là ngọn hay lá",
+       "sha256": "080399674b6dece31e7083d6c5b9666acdd83a2774fdcd0a0f3916dcad40bfbf",
+       "bam_dong": "298fb93e6681991134b1d98f4276d17be58acaac"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ở lại không phải là ẩn núp",
+     "giai_thich": "Ở trong Ngài không là nơi trú ẩn mà là khả năng lớn lên; sự sống phục sinh là sự sống để thông truyền.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,5",
+       "doan": "gospel",
+       "trich": "Ai ở trong Thầy và Thầy ở trong người ấy, kẻ ấy sẽ sinh nhiều trái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/010.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "xin đừng hiểu rằng ở như trong một nơi trú ẩn",
+       "sha256": "6cc2584002ef2e27e9c48a8b100c217f9c17bfe18aee53f461c75c255aaa881f",
+       "bam_dong": "39ab0f29cf7a6a68de37f8a68cb023ca4e565996"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không phải là lẩn trốn, giam mình, ẩn núp",
+       "sha256": "6cc2584002ef2e27e9c48a8b100c217f9c17bfe18aee53f461c75c255aaa881f",
+       "bam_dong": "e70084a2d3e51f797434a85b085f4514f466218a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phương tiện để ở lại",
+     "giai_thich": "Ở lại nhờ đức tin, bí tích và Thánh Thể, nhớ Chúa trong mỗi việc hằng ngày. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,7",
+       "doan": "gospel",
+       "trich": "Nếu các con ở trong Thầy, và lời Thầy ở trong các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "không thể sống nếu không lưu lại trong Đức Kitô bằng đức tin qua các bí tích",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "a65e466e45c795d10852aa8d632e7328536f1392"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nhớ Chúa trong mỗi công việc hằng ngày là cách cầu nguyện trong cuộc sống",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "5f6af723adb4e25f24de7ada4adf731f6a9ed54d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "nhờ biết kết hợp sống động với Đức Kitô",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "a5f3ed9736ff825c8c0398863afe1f4900651364"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,1-6: ở lại trong Chúa là nền cho sự hiệp nhất Giáo hội; Tv 121: chúng ta sẽ tiến vào nhà Chúa.",
+   "su_diep": "Muốn sinh trái, hãy nối liền với Chúa như cành với cây.",
+   "ap_dung": [
+    "Dành năm phút mỗi sáng cầu nguyện trước khi bắt đầu việc.",
+    "Nhớ Chúa trong một công việc cụ thể trong ngày."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Cắt tỉa để sinh nhiều trái hơn",
+   "chu_de": "Cha là người trồng nho: Người tỉa cành sinh trái để nó sinh nhiều trái hơn, dù cắt tỉa đau đớn.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,2",
+    "doan": "gospel",
+    "trich": "còn nhành nào sinh trái thì Người tỉa sạch để nó sai trái hơn"
+   },
+   "luan_de": "Cắt tỉa không phải là hình phạt mà là cách Chúa Cha huấn luyện, thanh lọc để ta sinh nhiều trái hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cây nho bị cắt mới ra trái",
+     "giai_thich": "Cây nho phải bị cắt tỉa mới đâm chồi trổ hoa; người trồng nho cắt cành để nhựa cây tụ lại cho nhiều chùm hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "Nhành nào trong Thầy không sinh trái thì Người chặt đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/008.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "cây phải bị cắt tỉa mới có thể đâm chồi, trổ hoa và sinh trái",
+       "sha256": "59be637d56f46cd27808ba7e9e692a2810c279ca0118ed2f70cf8007512287fc",
+       "bam_dong": "87fe43b3fbbdf7c01fb18abaac577b7c45a7f177"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Ông ta bớt cành tươi để nhựa cây tụ lại giúp phát triển thêm nhiều chùm nho hơn",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "19926b7fbf7dfe608a20eda7e2bac5ff119d7a10"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "Những giọt nhựa nhỏ xuống",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "12c9ef99c42853d64273b43e5ca003063ba41cfe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cắt tỉa những ngọn ngành của ích kỷ",
+     "giai_thich": "Tình yêu không đích thực nếu không được cắt tỉa khỏi ích kỷ; sự mất mát vì Tin Mừng là lợi lộc cao quý.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,3",
+       "doan": "gospel",
+       "trich": "Các con đã được tỉa sạch nhờ lời Thầy đã nói với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/008.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "tình yêu sẽ không là tình yêu đích thực và phong phú nếu không được cắt tỉa khỏi những ngọn ngành thừa thãi của ích kỷ",
+       "sha256": "59be637d56f46cd27808ba7e9e692a2810c279ca0118ed2f70cf8007512287fc",
+       "bam_dong": "e7a3aa18e6bfda3c4e8e4ab1a7c5ea82a13f222b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hãy xem như một lợi lộc cao quí nhất khi bị cắt tỉa và mất mát",
+       "sha256": "59be637d56f46cd27808ba7e9e692a2810c279ca0118ed2f70cf8007512287fc",
+       "bam_dong": "27960671e68012f7493a2f1324b20215b686f977"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thử thách là trường huấn luyện",
+     "giai_thich": "Chúa tỉa qua biến cố, bệnh tật, thất bại; gọt tỉa đau nhưng làm ta già dặn, như lửa thử vàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "Người tỉa sạch để nó sai trái hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "việc gọt tỉa sẽ đau đớn, đó chính là những thử thách mà Chúa Cha dành cho những người mà Ngài yêu thương",
+       "sha256": "f3470a16765c054be97e5280939f2a06d5ac1ca1558ec82394f25bafb3211d08",
+       "bam_dong": "fe85edf8f36e7eb97480f05cc8c0ee979c9bac74"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngài cũng phải tỉa cành tỉa lá chúng ta bằng những biến cố, bệnh tật, trái ý, thất bại",
+       "sha256": "080399674b6dece31e7083d6c5b9666acdd83a2774fdcd0a0f3916dcad40bfbf",
+       "bam_dong": "ffdb412dd272a38615b19450e3757a82592eb63b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "như lửa thử vàng, gian nan thử đức",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "cd4cdedf4d132f7db70dcfb399acc7a8047f6e9b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cái được trong cái mất",
+     "giai_thich": "Thánh Inhaxiô được cắt tỉa khi què chân trong trận chiến; Đức Hồng Y Etchegaray nhắc lắng nghe mầm non đang mọc. Đây là lời kể dẫn lại từ bài giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "còn nhành nào sinh trái thì Người tỉa sạch"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thánh Inhaxiô được cắt tỉa khi bị thương què chân trong một trận chiến",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "73b6ddfd6f0423aa4fbf980c0e636b052b1edd1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "hãy lắng nghe âm thanh của những mầm non đang mọc lên",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "414885cd30c419f04bb55f1bf32593d32adf3ab6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được thanh sạch nhờ lời Thầy",
+     "giai_thich": "Môn đệ được tỉa sạch nhờ giáo huấn của Chúa Giêsu; lời của Hội Thánh và người hướng dẫn giúp ta hoàn thiện hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,3",
+       "doan": "gospel",
+       "trich": "Các con đã được tỉa sạch nhờ lời Thầy đã nói với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "các môn đệ được cắt tỉa, được nên thanh sạch nhờ giáo huấn của đức Giêsu",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "1392fadcfa87283d1ecf32c386aadf152f977b1f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Nhờ lời công chính và giáo huấn của Hội Thánh",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "5692540c301954321e0e0478bb0e79a24df5eb73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "được Cha Thầy tỉa sạch",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "447837ddf79b6a4474437e4782f5db57ac97a6d3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,1-6: Giáo hội được thanh luyện qua tranh luận; Tv 121: vui mừng tiến vào nhà Chúa.",
+   "su_diep": "Chúa cắt tỉa vì yêu, để ta sinh nhiều trái hơn.",
+   "ap_dung": [
+    "Nhìn lại một thử thách và hỏi Chúa muốn tỉa điều gì nơi mình.",
+    "Bỏ một thói ích kỷ cụ thể trong tuần."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Đừng làm cành nho khô hay sống lơ mơ",
+   "chu_de": "Cành không sinh trái bị chặt: lãnh phép rửa chưa đủ, phải thể hiện đức tin bằng việc làm.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,6",
+    "doan": "gospel",
+    "trich": "Ai không ở trong Thầy, thì bị vứt ra ngoài như nhành nho, và sẽ khô héo"
+   },
+   "luan_de": "Bài Tin Mừng vừa cảnh cáo vừa mời gọi ta nhìn lại mình thuộc loại cành nào và dấn thân làm việc tốt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tôi thuộc loại cành nào?",
+     "giai_thich": "Phép Rửa biến ta thành cành nho nhưng có thể chỉ là cành khô không nhựa; cành không sinh hoa trái sẽ bị chặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "Nhành nào trong Thầy không sinh trái thì Người chặt đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tôi chỉ là một cành nho khô vì không muốn có nhựa là sự sống của đức Kitô chuyền qua cho",
+       "sha256": "db2955fc87281e3a0ae1142978a238acadffcd885fa849b2123231a801a5228d",
+       "bam_dong": "f815a269d9649530b5448331182d4d8bb6e345fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Cành nho tươi sinh hoa kết trái hay cành nho không hoa trái",
+       "sha256": "db2955fc87281e3a0ae1142978a238acadffcd885fa849b2123231a801a5228d",
+       "bam_dong": "317e6efd87b65d91a71f715c5eca094d094a010e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Rửa tội chưa đủ",
+     "giai_thich": "Không chỉ lãnh phép rửa hay ở trong Giáo hội mà thôi, còn phải sống đạo; cũng phải cảnh giác khi sao lãng đời sống đạo đức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,6",
+       "doan": "gospel",
+       "trich": "thì bị vứt ra ngoài như nhành nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không chỉ lãnh phép rửa là đủ, cũng không phải chỉ ở trong Giáo Hội là đủ",
+       "sha256": "f3470a16765c054be97e5280939f2a06d5ac1ca1558ec82394f25bafb3211d08",
+       "bam_dong": "f553df742bd97b371bb9934f3e56de3636857642"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/037.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chỉ lãnh nhận phép rửa hoặc chỉ ở trong Giáo hội mà thôi chưa đủ",
+       "sha256": "1d8d1a04558bc73b25ff9d8926dad4b8ac96a3b79352ac392fe38cbb85726898",
+       "bam_dong": "87ce842eea1d2178dde3f832ce53575f13a4dc3a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/005.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "cảnh giác khi chúng ta sao lãng đời sống đạo đức hoặc không tha thiết với Chúa",
+       "sha256": "86a029cc966d31e58988828056e20fa04e8bb574468bcc8e0e67d75531a72c3d",
+       "bam_dong": "067e2c06bd9a6ddfdc94a648ff2ae3d5b28a3f66"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không giữ đạo lơ mơ",
+     "giai_thich": "Phải dấn thân làm việc lành; Kitô hữu thật phải kết hợp qua cầu nguyện, tưởng nhớ, thi hành lời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,6",
+       "doan": "gospel",
+       "trich": "quăng vào lửa cho nó cháy đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "không thể giữ đạo một cách lơ mơ",
+       "sha256": "f3470a16765c054be97e5280939f2a06d5ac1ca1558ec82394f25bafb3211d08",
+       "bam_dong": "21a0b2df7f1c6e496ebe440f64150318227601ce"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ai không làm những điều đó thì người ấy không phải là Kitô hữu thật",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "d55ee4d176787bcf34f89e48b2bb00f3be65bd6d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xa Chúa thì đức tin khô héo",
+     "giai_thich": "Con người xa lìa Chúa, chạy theo vật chất thì thoái hóa, buông thả; xin biết lưu lại trong Chúa qua yêu thương và phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,6",
+       "doan": "gospel",
+       "trich": "và sẽ khô héo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "con người xa lìa Thiên Chúa, chạy theo cuộc sống vật chất",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "72dc9b5392fa0a76ea550101bae55c93f854e384"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/012.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "xin cho con biết lưu lại trong Chúa qua cuộc sống yêu thương và phục vụ",
+       "sha256": "4df8f20e697eccfa669f0b758a4a203e24c82f1c340e21bf1fedc8f338c9c28d",
+       "bam_dong": "74d7e5880dfe5a9ab0bdf529f0f4c1c59b6f3958"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sinh trái để Cha được vinh hiển",
+     "giai_thich": "Ở trong Chúa thì biết xin điều Chúa muốn và được nuôi dưỡng bằng sức sống của Người; hai chiều kích của đời Kitô hữu là kết hợp và được đổi mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,8",
+       "doan": "gospel",
+       "trich": "các con sinh nhiều trái, và như thế các con trở nên môn đệ của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta sẽ biết điều Chúa muốn, biết cầu nguyện điều gì để vâng theo ý Chúa",
+       "sha256": "f3470a16765c054be97e5280939f2a06d5ac1ca1558ec82394f25bafb3211d08",
+       "bam_dong": "735ccac867506a57197ea5f1fe1a8ee4f937f765"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/037.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "hai chiều kích căn bản của đời sống Kitô hữu",
+       "sha256": "1d8d1a04558bc73b25ff9d8926dad4b8ac96a3b79352ac392fe38cbb85726898",
+       "bam_dong": "78ae5b2a766a81e7b798d2239144decfcc1edb0f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/037.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "dược nuôi dưỡng bằng sức sống sung mãn của Chúa",
+       "sha256": "1d8d1a04558bc73b25ff9d8926dad4b8ac96a3b79352ac392fe38cbb85726898",
+       "bam_dong": "8bd488a2ed3a919d64d98e6a7c25542ccf2cd78c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,1-6: không bắt giữ luật suông mà sống đức tin; Tv 121: lên nhà Chúa với niềm vui.",
+   "su_diep": "Đừng sống ương ương: hãy sinh trái bằng việc làm.",
+   "ap_dung": [
+    "Chọn một việc lành cụ thể làm trong tuần.",
+    "Xét mình: đức tin của tôi có kết quả trong gia đình không?"
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Cây nho là dân của Chúa, là Giáo hội và Thánh Thể",
+   "chu_de": "Cây nho trong Kinh Thánh là dân Chúa; nơi Chúa Giêsu, cây nho đích thực, ta thành một thân thể.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,1",
+    "doan": "gospel",
+    "trich": "Thầy là cây nho thật"
+   },
+   "luan_de": "Chúa Giêsu là cây nho đích thực của giao ước mới; Giáo hội và Thánh Thể là nơi ta nhận nhựa sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cây nho trong Kinh Thánh",
+     "giai_thich": "Cây nho là biểu trưng dân riêng Israel nhưng chỉ cho rượu đắng của bất trung; nơi Chúa Giêsu cây nho thật, dân đích thực của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,1",
+       "doan": "gospel",
+       "trich": "Thầy là cây nho thật, và Cha Thầy là người trồng nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/037.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "cây nho Israel chỉ mang lại thứ rượu đắng của bất trung và phản bội",
+       "sha256": "1d8d1a04558bc73b25ff9d8926dad4b8ac96a3b79352ac392fe38cbb85726898",
+       "bam_dong": "af32cb13d6f7b5bd8148999ced27982fa92897b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "dân đích thực của Thiên Chúa là It-ra-en mới",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "754a9d55bdc344f9717657fdd54edf5f0c0ad20f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giáo hội bị bách hại vẫn sinh trái",
+     "giai_thich": "Có lúc Giáo hội bị cắt tỉa tàn nhẫn nhưng chính lúc ấy mang nhiều hoa trái nhất; không nên đánh giá bằng vẻ bên ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "còn nhành nào sinh trái thì Người tỉa sạch"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/008.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Những cuộc bách hại đẫm máu lại là những cắt tỉa làm cho Giáo Hội sinh được nhiều hoa trái nhất",
+       "sha256": "59be637d56f46cd27808ba7e9e692a2810c279ca0118ed2f70cf8007512287fc",
+       "bam_dong": "62801a2fc30f3a231e00f90063da34e39451d5e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "ta dễ dàng xem người lân cận là hâm hẩm, là lạc đạo hoặc bất trung",
+       "sha256": "6cc2584002ef2e27e9c48a8b100c217f9c17bfe18aee53f461c75c255aaa881f",
+       "bam_dong": "932240ee346b74f5c916482437d945a5c624f78f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cây nho và Thánh Thể",
+     "giai_thich": "Chén rượu thánh lễ nhắc đến Cây Nho; ta đến bàn thờ để nhận nhựa sống làm Nước Chúa lớn lên chứ không uống một cách ích kỷ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,5",
+       "doan": "gospel",
+       "trich": "Ai ở trong Thầy và Thầy ở trong người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "nhắc đến Cây Nho mà ruợu đó phát sinh",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "0ab10df1a2bbaec8ab1118a157cf41aae2a0b599"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta đến quanh bàn thờ để uống rượu một cách ích kỷ hay để nhận lấy nhựa sống",
+       "sha256": "6cc2584002ef2e27e9c48a8b100c217f9c17bfe18aee53f461c75c255aaa881f",
+       "bam_dong": "fa598e738adb92625cefcdb25bae68c3240ff1a7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúng ta là chi thể một thân thể",
+     "giai_thich": "Chúa coi mình là toàn diện Cây nho mà ta dự phần; ta khác nhau về đặc sủng nhưng cùng một Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,5",
+       "doan": "gospel",
+       "trich": "Ai ở trong Thầy và Thầy ở trong người ấy, kẻ ấy sẽ sinh nhiều trái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "Người coi mình như toàn diện Cây nho mà chúng ta dự phần",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "42356f37b4cc9d78fa3844d65079ace53c4f4c67"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "là chi thể của Thân thể Đức Kitô",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "9b63772f9d85fa0fe967946af136cb185d706740"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,1-6: Giáo hội một thân thể dù khác biệt văn hóa; Tv 121: thành Giêrusalem xây dựng như đô thành vững chắc.",
+   "su_diep": "Cây nho là chúng ta cùng với Chúa: một thân thể một sự sống.",
+   "ap_dung": [
+    "Cùng tham dự Thánh Thể để nhận nhựa sống.",
+    "Giúp một người trong cộng đoàn thay vì phê phán."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Công đồng Giêrusalem: tranh luận về việc cắt bì",
+   "chu_de": "Có người đòi dân ngoại phải cắt bì mới được cứu; Phaolô, Barnaba và các Tông đồ cùng xét việc.",
+   "loi_chua_nen": {
+    "ref": "Cv 15,1",
+    "doan": "firstReading",
+    "trich": "Nếu anh em không chịu cắt bì theo luật Môsê, thì không được cứu độ"
+   },
+   "luan_de": "Giáo hội đầu tiên phải vượt qua sự khác biệt giữa hai tầm thức để giữ hiệp thông; Chúa làm việc với Giáo hội đang tìm kiếm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vấn nạn đầu tiên và trầm trọng nhất",
+     "giai_thich": "Câu hỏi: dân ngoại có phải trở thành Do thái bằng cắt bì không; nghĩ rằng đức tin vào Chúa Kitô chưa đủ là điều nguy hại.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,5",
+       "doan": "firstReading",
+       "trich": "Phải cắt bì cho những người dân ngoại và bắt họ cũng phải giữ luật Môsê"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Khi rửa tội cho các lương dân, trước hết họ có phải trở thành",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "28dab6797a683e0649d0d62f9d835001a5887562"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nhất là nghĩ rằng đức tin vào Chúa Giêsu Kitô đủ",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "10e5e7cad06e23bfead8df1c19174675fbcf7cf5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul argues that the Gentile people do not have to follow this law because Jesus ransomed them",
+       "sha256": "1aa437f79d6c4c5bf36f4214e7f88b89b3115d9dad714e66669cc078881a00a1",
+       "bam_dong": "e05f49127f74a84608b35311a572bc71a9928ee7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai tầm thức trong một Giáo hội",
+     "giai_thich": "Antiôkia và Giêrusalem khác nhau về thói quen ăn uống, cầu nguyện và giáo thuyết; làm sao sống như anh em mà không thành hai Giáo hội?",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,2",
+       "doan": "firstReading",
+       "trich": "Phaolô và Barnaba đã tranh luận gắt gao với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "giữa hai nhóm và hai tầm thức trong Giáo Hội",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "c13388659f834d10bd57c36b7598ed33ea6fbaf0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "lương dân ăn mọi thứ, Do Thái coi vài thứ là nhơ uế",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "f58f7c5cd04b92b504c7711471d1f72f3a4193a1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Làm sao những người tương phản nhau như vậy có thể sống như anh em được",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "e870a274e4c4855579f1a016f169db7c152bae57"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Buông bỏ định kiến vì Chúa Kitô",
+     "giai_thich": "Cần buông những gì cản việc sống trọn Tin Mừng: hình thức vô ích và định kiến; ma sát là điều tất yếu dẫn đến giải phóng khỏi luật cũ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,5",
+       "doan": "firstReading",
+       "trich": "Phải cắt bì cho những người dân ngoại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/032.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We should let go of everything which prevents us from full living of the message of Christ",
+       "sha256": "179aedcf4571a19fffbe2407759040eb8f0922c43b34fd410d9fd7496318a98b",
+       "bam_dong": "4de2b7c65958e84d2c27e230348b553b0a9375d7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This question was inevitable",
+       "sha256": "323c38710f7a9d35f04a9d1af9bd1ac4181b0d9c4649e2007a399fcd43556f98",
+       "bam_dong": "d9aec5cf70d8d6f91f6bb78a7779225daf508a4d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hân hoan kể lại việc Chúa làm",
+     "giai_thich": "Đi qua Phênixê và Samaria, hai ông kể việc dân ngoại trở lại, mọi anh em hân hoan, tạ ơn vì Giáo hội mở cửa; Chúa làm việc bằng nhiều cách.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,3",
+       "doan": "firstReading",
+       "trich": "các ngài kể lại việc dân ngoại trở lại khiến mọi anh em đầy hân hoan"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "các ngài kể lại việc dân ngoại trở lại khiến mọi anh em đầy hân hoan",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "6ffdc8515fea6f08a6db5ca89794989d40cafd38"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "vì việc Giáo Hội mở cửa đón các lương dân",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "0920638afac2f09c2a0c9189cd16245f1e5b5a38"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God works in many different ways",
+       "sha256": "0918b2255a63dc5ecf9c2d1094a3774b9c59e3bab24e1bf89b852a08b6d7363d",
+       "bam_dong": "c69c170f73f2c1e3cd72d1dc7ecb3f0101e8ca03"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Công đồng đầu tiên",
+     "giai_thich": "Phaolô, Barnaba lên Giêrusalem gặp Tông đồ và niên trưởng; Chúa làm việc với Giáo hội đang tìm kiếm.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,6",
+       "doan": "firstReading",
+       "trich": "Các Tông đồ và các kỳ lão họp lại cứu xét việc này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "lên Giêrusalem gặp các Tông đồ và niên trưởng",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "1b37bdf5478b115ebe8421a5770fa52874c8db11"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/038.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Thiên Chúa làm việc với Giáo Hội Người, Giáo Hội đang tìm kiếm",
+       "sha256": "8f53dd280e3e1a9b8e10e22b921b3ab0dd8870d4f34c12871add7ffbf453db95",
+       "bam_dong": "d145efe68745094a4e272e8743a802f38cb7a579"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 15,1-8: các nhánh thuộc về một cây nho; Tv 121: Giêrusalem, nơi các chi tộc cùng lên.",
+   "su_diep": "Giữ hiệp thông khi khác biệt, vì cùng một Chúa Kitô.",
+   "ap_dung": [
+    "Lắng nghe một người có quan điểm khác trong giáo xứ.",
+    "Cầu nguyện cho sự hiệp nhất của Giáo hội."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4053/loi-chua.json",
+  "sha256": "51750afbaa276afdf14fa826c8491ee15b7959f8fbd836cfd43248320782fb80",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 16,
+  "van_tay": "a24b3579dc0cd1e46a745c6f5baf31996db6efe01f9479668ef02f7c9d62e689"
+ },
+ "van_tay_nguon": "cad2edeb5064ead86f7050ac6a580f090a916cdbce526f16bb7d3b11f96fff2c",
+ "ghi_luc": "2026-12-17T01:45:10.724Z"
+}
