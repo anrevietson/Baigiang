@@ -1,0 +1,1261 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4043",
+ "celebrationCode": "4043",
+ "ten_le": "Thứ Tư tuần IV Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4043/006.md",
+   "ly_do": "Trùng một phần 78% với 005.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4043/010.md",
+   "ly_do": "Trùng 91% với 009.md."
+  },
+  {
+   "duong_dan": "4043/051.md",
+   "ly_do": "Trùng 82% với 049.md."
+  },
+  {
+   "duong_dan": "4043/054.md",
+   "ly_do": "Trùng 99% với 060.md."
+  },
+  {
+   "duong_dan": "4043/059.md",
+   "ly_do": "Trùng 96% với 063.md."
+  },
+  {
+   "duong_dan": "4043/060.md",
+   "ly_do": "Trùng một phần 53% với 001.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4043/066.md",
+   "ly_do": "Trùng 82% với 065.md."
+  },
+  {
+   "duong_dan": "4043/068.md",
+   "ly_do": "Trùng 97% với 063.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4043 và bộ Lời Chúa của catholic-cal-vn (Cv 12,24–13,5a; Tv 66; Ga 12,44-50)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ta là sự sáng đã đến thế gian: từ bóng tối sang ánh sáng",
+   "chu_de": "Chúa Phục sinh là ánh sáng và nguồn sáng; ai tin Người thì không ở trong tối tăm, và được mời trở nên ánh sáng cho người khác.",
+   "loi_chua_nen": {
+    "ref": "Ga 12,46",
+    "doan": "gospel",
+    "trich": "Ta là sự sáng đã đến thế gian, để bất cứ ai tin Ta, người ấy sẽ không ở trong sự tối tăm"
+   },
+   "luan_de": "Ta luôn phải chọn giữa sáng và tối; Chúa Giêsu là nguồn sáng và Lời của Người là ngọn đèn soi bước, để ta cũng thành ánh sáng cho đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống là chọn giữa tối và sáng",
+     "giai_thich": "Trong lòng mỗi người có bóng tối và ánh sáng giằng co; nhiều người mê lầm đặt tiền bạc, lạc thú hay địa vị lên trên hết vì không được ánh sáng Chúa soi; Kitô hữu phải tập hành động theo sự sáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,46",
+       "doan": "gospel",
+       "trich": "người ấy sẽ không ở trong sự tối tăm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Sống ở đời là sống trong cảnh tranh tối tranh sáng",
+       "sha256": "eccda5410d9c1b32bdcb3ad5d03d445c5c8ae94910d5606454eb7a630fba2865",
+       "bam_dong": "bb8cea4c699fa5eee3ee3dd20fe42f6964f0175b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "có người nghĩ rằng trong cuộc sống không gì quan trọng bằng tiền bạc",
+       "sha256": "eccda5410d9c1b32bdcb3ad5d03d445c5c8ae94910d5606454eb7a630fba2865",
+       "bam_dong": "e302bf52ccc92287ab89128df992de9bed5003cc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/013.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "sự sống con người theo Chúa cũng là một sự đôi co, giằng co lựa chọn giữa tối tăm và ánh sáng",
+       "sha256": "d7d7a9d6e5e7502b5002107f015034827650ffc70038a27c3d4cd40405b0143d",
+       "bam_dong": "99246bd4b764a56cd67f90d7eab0fe12a36821b5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa là nguồn sáng",
+     "giai_thich": "Không có ánh sáng thì không có sự sống; Chúa Giêsu là ánh sáng vì là Ngôi Lời, và là Nguồn sáng không bao giờ cạn như ngọn đèn hết nhiên liệu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,46",
+       "doan": "gospel",
+       "trich": "Ta là sự sáng đã đến thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/013.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "không có ánh sáng thì cũng không có sự sống dù là sự sống sơ đẳng như cây cỏ thảo mộc",
+       "sha256": "d7d7a9d6e5e7502b5002107f015034827650ffc70038a27c3d4cd40405b0143d",
+       "bam_dong": "17cabdc0f290e10badf42fa356e51e51fba6ead9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngài là ánh sáng vì Ngài là Ngôi Lời",
+       "sha256": "d1349def39d15a5f188b3bedf032d538280b12beaf7ad0412b56666d98a45a6a",
+       "bam_dong": "14ef946cdfd21c1ff7dab8d7bbf9f2f045e0dac0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/013.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chúa Giêsu là Nguồn sáng",
+       "sha256": "d7d7a9d6e5e7502b5002107f015034827650ffc70038a27c3d4cd40405b0143d",
+       "bam_dong": "6ece9c64e5fbc30b1762c13bd8fb050ca9adff00"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người mù được chữa vì chạy đến với Chúa",
+     "giai_thich": "Từ khi con người phạm tội, nhân loại rơi vào mù tâm linh; Chúa xuống thế để chữa, nhưng như người mù từ lúc sinh, ta phải tự nguyện chạy đến và vâng lời Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,46",
+       "doan": "gospel",
+       "trich": "bất cứ ai tin Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/005.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Từ khi ông bà Nguyên Tổ loài người phạm tội, con người bắt đầu rôi vào tình trạng mù tâm linh",
+       "sha256": "4a2cb1499146ffc4fd1e3051869effde0d5108fc470d3c5a6f0fb01118afc12e",
+       "bam_dong": "2781d6b81b52c7649e1be9395b2ea710473951b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/005.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chỉ có một mình anh chạy đến với Ngài",
+       "sha256": "4a2cb1499146ffc4fd1e3051869effde0d5108fc470d3c5a6f0fb01118afc12e",
+       "bam_dong": "a826ba3fd56af028232e0216df9b94ce18a4c656"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/005.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "con người cần phải tự nguyện đến với Chúa Giêsu và tin vào Ngài",
+       "sha256": "4a2cb1499146ffc4fd1e3051869effde0d5108fc470d3c5a6f0fb01118afc12e",
+       "bam_dong": "0bd1261f67840443bca8d56970f91b8d658725b8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời Chúa là ánh sáng soi bước",
+     "giai_thich": "Ơn đức tin phải được Lời Chúa soi sáng; người Kitô hữu ít đến với Lời thì đức tin lu mờ. Lời Chúa là ngọn đèn soi bước trong khó khăn, nên ta siêng đến với Lời như lính canh mong hừng đông.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,47",
+       "doan": "gospel",
+       "trich": "Nếu ai nghe lời Ta mà không tuân giữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Một kitô hữu mà không năng đến với lời Chúa thì đức tin người ấy sẽ ở trong tình trạng lu mờ",
+       "sha256": "d1349def39d15a5f188b3bedf032d538280b12beaf7ad0412b56666d98a45a6a",
+       "bam_dong": "085e43af67a769843b6ee72f0a797d37eaae143b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/002.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "như lính canh mong đợi hừng đông",
+       "sha256": "d1349def39d15a5f188b3bedf032d538280b12beaf7ad0412b56666d98a45a6a",
+       "bam_dong": "ce16c5126cec7d599471f0d37e6580c57b77c8ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/013.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Lời Chúa thật là ánh sáng, ánh sáng loan truyền ánh sáng và sự sống",
+       "sha256": "d7d7a9d6e5e7502b5002107f015034827650ffc70038a27c3d4cd40405b0143d",
+       "bam_dong": "0920ddb64b1cab294fb80c2fef7cbd1eb2c51538"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Trở nên ánh sáng cho người khác",
+     "giai_thich": "Kitô hữu không chỉ vào miền ánh sáng mà còn phải thành ánh sáng, sẵn sàng tiêu hao chính mình như ngọn lửa; ta nhận ra người bên cạnh là anh em thì đêm đã tàn. Bài giảng trong Mùa Phục sinh đọc bài đọc dưới ánh sáng Mầu nhiệm Vượt Qua, đây không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,46",
+       "doan": "gospel",
+       "trich": "bất cứ ai tin Ta, người ấy sẽ không ở trong sự tối tăm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "người kitô hữu chúng ta không những được mời gọi tiến vào miền ánh sáng, mà còn có bổn phận trở thành áng sáng",
+       "sha256": "b7d4909e8427b080337a04a0a0f5324ae56e476664aab1fa5bbed7aaac1a6b89",
+       "bam_dong": "dd9d55d631cebbcde80bbef81150ecc9177d936b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "để cho đời này bớt tối tăm",
+       "sha256": "eccda5410d9c1b32bdcb3ad5d03d445c5c8ae94910d5606454eb7a630fba2865",
+       "bam_dong": "41e0ed83ea182aa86451e46878fe675b07e767eb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/001.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "bạn cũng nhận ra người ấy là anh em của minh",
+       "sha256": "eccda5410d9c1b32bdcb3ad5d03d445c5c8ae94910d5606454eb7a630fba2865",
+       "bam_dong": "a335c5fd60c4d7ebde0f8605ab5d0800d754088a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 12,24–13,5a: Hội Thánh Antiôkia ăn chay cầu nguyện thì Thánh Thần soi đường; Tv 66: xin Chúa chiếu giãi nhan thánh trên chúng con.",
+   "su_diep": "Hãy chọn ánh sáng và để Lời Chúa soi bước chân mình.",
+   "ap_dung": [
+    "Mỗi ngày đọc một câu Lời Chúa trước khi quyết định điều khó.",
+    "Nhìn người mình hay ngại như một người anh em và làm một cử chỉ thân thiện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tin Chúa Giêsu là tin Chúa Cha: Đấng được sai",
+   "chu_de": "Chúa Giêsu không tìm vinh danh cho mình mà qui chiếu về Cha; ai thấy Người là thấy Đấng đã sai Người, và người môn đệ được mời làm cho người khác thấy Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 12,44",
+    "doan": "gospel",
+    "trich": "Ai tin vào Ta thì không phải là tin vào Ta"
+   },
+   "luan_de": "Chúa Giêsu là Thừa sai khiêm hạ của Cha; tin Người là tin Cha, và ta được mời nên giống Người để người khác nhận ra Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai điểm cốt yếu: tin và thấy",
+     "giai_thich": "Chúa Giêsu nhắc hai điều chính yếu: tin Người là tin Chúa Cha, thấy Người là thấy Chúa Cha; đó là mối tương quan đồng bản tính, và Chúa Phục sinh là ánh sáng, sự sống và Đấng được Cha sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,45",
+       "doan": "gospel",
+       "trich": "Và ai thấy Ta là thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/062.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "tin Chúa là Thiên Chúa Cha và thấy Chúa là thấy Chúa Cha",
+       "sha256": "c6bd5447f8d57ac5e7f01a5738aa0003839387187d2884f3c356f41b59400c16",
+       "bam_dong": "1fb90e07c228e3e185b7575fe314618cb8e775be"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Mối tương quan giữa Chúa Cha và Chúa Con, một mối tương quan đồng bản tính",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "18b865d0fa8d8ff48576064a920907a785e08091"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the Risen Lord of the Easter season is light, life, and the one sent by the Father",
+       "sha256": "531889f1f365f1886ad699761554940f46d5acf588a8aced9bd31bfd4024fc8b",
+       "bam_dong": "7efade8487a6442473fcfd7ced5abd2e45a3c67d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vị Thừa sai khiêm hạ",
+     "giai_thich": "Chúa không lôi kéo về mình mà trao nhường cho Đấng khác; Người là Thừa sai khiêm hạ, đó cũng là mẫu gương tinh thần của người tông đồ không tìm vinh danh cho mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,44",
+       "doan": "gospel",
+       "trich": "Ai tin vào Ta thì không phải là tin vào Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Đức Giêsu không lôi kéo về cho mình, nhưng Người trao nhường cho một Đấng khác",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "e971ba0c9d9702b4fb0df56c9ae395c4930da6f6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Đó là vị Thừa sai vô cùng khiêm hạ",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "97a01f8326f721326b78c20405fed949afd0d46e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Đức Giêsu là vị Thiên Sai khiêm nhường, không tìm gì cho mình, nhưng qui chiếu về Chúa Cha",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "d2f8eb3f7b2f24a508aacfd5aac83584883a1819"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vâng phục là hành động tự do",
+     "giai_thich": "Sự lệ thuộc hoàn toàn của Chúa Giêsu vào Cha không phải nô lệ mà là hành động tự do, con đường cứu thế; con người từng muốn độc lập khỏi Thiên Chúa nay được cứu nhờ vâng phục.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,49",
+       "doan": "gospel",
+       "trich": "Bởi vì Ta đã không tự mình nói ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thái độ của Chúa Kitô chứng tỏ một sự lệ thuộc hoàn toàn, một sự vâng phục toàn diện",
+       "sha256": "1981bd523bf0cfe7819f0356a5014ae2b3f958b0e623c5d4c5117244130c468c",
+       "bam_dong": "4bee3700e161b132a911faf72e7fa594f465a52d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "đấy là một hành động tự do của Chúa Giêsu khi Ngài tự đặt mình dưới sự điều động của Cha",
+       "sha256": "1981bd523bf0cfe7819f0356a5014ae2b3f958b0e623c5d4c5117244130c468c",
+       "bam_dong": "5e535d71f59471ccbe6dd9974d22b914c742f931"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/012.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ấy là đã Sai Con Một Mình",
+       "sha256": "1981bd523bf0cfe7819f0356a5014ae2b3f958b0e623c5d4c5117244130c468c",
+       "bam_dong": "f8ad0f3ddef145075a4a81bf99cd1b950d69fd3c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm cho người khác thấy Thiên Chúa",
+     "giai_thich": "Người môn đệ phải nên giống Chúa Kitô mỗi ngày để người ta nhận ra Thiên Chúa qua mình, nói đúng lời Chúa và cầu nguyện xin ơn soi sáng trước khi nói.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,50",
+       "doan": "gospel",
+       "trich": "Những điều Ta nói, thì Ta nói theo như Cha đã dạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "Ngang qua đời sống tôi, cần phải làm cho người khác thấy Thiên Chúa",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "fdcdda11fe5788498182c21d076b9e75829ab74e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Người tông đồ phải tập luyện cho mình mỗi ngày nên giống Chúa Kitô",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "efccc3d692d312f884dbe63e04fd01f3c7e20156"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "Tôi có nói những lời của Chúa Cha, hay chỉ nói những lời do tôi bày ra",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "e7931cf53327150870b8e2b277ad5f7ec5687698"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "cần phải biết cầu nguyện để xin ơn soi sáng và hướng dẫn công việc của mình",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "68a516dac3309aee635f29c8c73e59392cbbd5f4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 12,24–13,5a: Barnaba và Saolô là những người được sai đi; Tv 66: các nước hãy ca tụng Chúa.",
+   "su_diep": "Chúa Giêsu dẫn ta về với Cha: hãy sống để người ta thấy Cha qua ta.",
+   "ap_dung": [
+    "Trước khi nói lời khuyên hay góp ý, thinh lặng cầu nguyện một phút xin Chúa soi sáng.",
+    "Chọn một nhân đức của Chúa Giêsu để tập sống trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chúa không xét xử, chính Lời sẽ xét xử: ta tự chọn",
+   "chu_de": "Chúa đến để cứu chứ không để xét xử; ai từ chối Lời thì tự lên án mình, và đức tin là ân ban cần được nuôi dưỡng.",
+   "loi_chua_nen": {
+    "ref": "Ga 12,47",
+    "doan": "gospel",
+    "trich": "Ta đã đến không phải để xét xử thế gian, nhưng là để cứu độ thế gian"
+   },
+   "luan_de": "Thiên Chúa không kết án ai; ơn cứu độ bị khước từ sẽ thành điều xét xử chính ta, nên hôm nay là thời để chọn sáng, chọn sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không kết án, con người tự lên án mình",
+     "giai_thich": "Chúa Giêsu quả quyết Người không xét xử, chỉ đến để cứu độ; ơn cứu độ bị từ chối mới thành quan tòa, không do ý Thiên Chúa mà do chọn lựa tiêu cực của con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,47",
+       "doan": "gospel",
+       "trich": "Ta đã đến không phải để xét xử thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Giêsu không kết án, vì Ngài đến để cứu chuộc, nhưng chính thái độ cố chấp của con người sẽ kết án họ",
+       "sha256": "b7d4909e8427b080337a04a0a0f5324ae56e476664aab1fa5bbed7aaac1a6b89",
+       "bam_dong": "581ca33f3bf58f21c64cf280d56797f9ad1b63cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Ấy thế mà Đức Giêsu lại quả quyết, Người không xét xử ! Người chỉ đến để cứu độ",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "c383077468cbb4ad0ca70e344900c97595523296"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Chỉ có con người tự lên án mình, khi họ từ chối lắng nghe",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "a2171929e853465f3611f0965a384d9453962b70"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta chọn và chịu trách nhiệm về lựa chọn",
+     "giai_thich": "Trước lời giáo huấn của Chúa con người phải chọn và chịu trách nhiệm: từ chối Người là chọn tối, ngay hiện tại đã tự phán xét mình và ngày cánh chung lời Người nói sẽ xét xử.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,48",
+       "doan": "gospel",
+       "trich": "lời Ta đã nói sẽ xét xử người ấy trong ngày sau hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "kẻ nào khước từ lời Người, thì tự lên án chính mình",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "5d5bcd1bf30c4152e9f3bf35bd114beb0daf5ff0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "to reject him is to reject the light and choose the dark",
+       "sha256": "5fc6db8948fa78653351cfa0bb57c43d97d340160055d45749acaaad536a7566",
+       "bam_dong": "1906a9daffe2b63304dece3ad3c071882db39854"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/065.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We choose for ourselves, we judge ourselves, by our reaction to the word of Christ",
+       "sha256": "98c0ef60126777912ca08567b8315848b58f7505387d67856ef81fc03b157246",
+       "bam_dong": "fd13ac8d1c362767120ba0b8eba7c93776be8475"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/029.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ngay trong hiện tại họ đã tự phán xét chính mình",
+       "sha256": "415d78f7ec27158dec8a5cff5e3810a3f7c0d34ec81fd9e75ae88512bd8bdeb0",
+       "bam_dong": "fc35aca6eaff9c59b1f44d4d5bb7bd4c6ce7cd51"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ Lời Chúa dù khó",
+     "giai_thich": "Ai nghe Lời mà không giữ thì mất sự sống đời đời; giữ lời Chúa là cố gắng sống đời Tin Mừng, không dễ vì trái nhịp sống hiện đại, nhưng nhờ đó ta chọn sáng hơn tối, sống hơn chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,50",
+       "doan": "gospel",
+       "trich": "Ta biết rằng lệnh của Người là sự sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/007.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Ai nghe Lời Chúa mà không tuân giữ, thì sẽ chịu hậu quả tai hại là mất sự sống đời đời",
+       "sha256": "4a2f997f78dae2d5b57dff2a8f0e293c6f3a976792699a5623dd828e838712c6",
+       "bam_dong": "d70512c43e0e68f4e1768d506bf7ad73955f97b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Keeping the words of Jesus is about striving to live the Gospel life: not always an easy task",
+       "sha256": "eb80c3c361efc867e7a2a25203a2ae840542485017032198ec21ee9b38fa35dc",
+       "bam_dong": "35dfb32492bbe5c994570fda4687cde3051f2d1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "we choose light over darkness, life over death",
+       "sha256": "e040906425a6c247099add8736b15bc7da37197802c1b4ec5572e9a5d4dbf183",
+       "bam_dong": "b708492293ea0a239e83d963b4e035deaea4d17f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hôm nay là thời lòng thương xót",
+     "giai_thich": "Không ai thoát khỏi sự xét hỏi cuối cùng, nhưng thời ta đang sống là thời của lòng nhân từ Chúa; đừng khinh dễ ơn soi sáng mà hãy trở về với Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,48",
+       "doan": "gospel",
+       "trich": "Ai khinh dể Ta, và không chấp nhận lời Ta, thì đã có người xét xử"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/062.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Không ai có thể thoát ra khỏi sự xét hỏi cuối cùng này",
+       "sha256": "c6bd5447f8d57ac5e7f01a5738aa0003839387187d2884f3c356f41b59400c16",
+       "bam_dong": "6dc7db8833e34b142dcdd8296084bd16cd7cef56"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/062.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "thời giờ của chúng ta đang sống là thời giờ của lòng nhân từ thương xót Chúa",
+       "sha256": "c6bd5447f8d57ac5e7f01a5738aa0003839387187d2884f3c356f41b59400c16",
+       "bam_dong": "7013f6a72ca7e8a67ef1149712035abad058ac80"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức tin là ân ban cần vun xới",
+     "giai_thich": "Chuyện người nữ minh tinh Pháp lớn lên không có niềm tin cho thấy sống không đức tin như ở trong nhà tù tối tăm; đức tin là ân ban nhưng không, như hạt giống cần vun xới bằng cầu nguyện, học hỏi và chứng tá. Đây là lời tâm sự dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,46",
+       "doan": "gospel",
+       "trich": "người ấy sẽ không ở trong sự tối tăm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/061.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "tôi đã thiếu một điều quan trọng, đó là niềm tin và một nền giáo dục tôn giáo",
+       "sha256": "64a965e130decdd241c3609c01c2e4cdfc20e8cfd4c66a618a3fa2539512a701",
+       "bam_dong": "ba51ea975f255b0fd25550c5ce9d8419cf4b08a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/061.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "con người sống không có niềm tin cũng giống như người sống trong nhà tù",
+       "sha256": "64a965e130decdd241c3609c01c2e4cdfc20e8cfd4c66a618a3fa2539512a701",
+       "bam_dong": "363d6f236daedf49a52a7570cf9b9d18d7df8317"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/061.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức tin là một ân ban nhưng không, và cũng giống như một hạt giống, nó cần được vun xới không ngừng",
+       "sha256": "64a965e130decdd241c3609c01c2e4cdfc20e8cfd4c66a618a3fa2539512a701",
+       "bam_dong": "da6dc1a2e9f4988da350f14c3b65ac2b30963aef"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 12,24–13,5a: Lời Chúa lan rộng và tiến triển khi cộng đoàn lắng nghe Thánh Thần; Tv 66: Chúa xét xử muôn dân công minh.",
+   "su_diep": "Chúa đến để cứu: đừng khép lòng trước Lời Người.",
+   "ap_dung": [
+    "Xét xem có lời Chúa nào mình nghe mà chưa giữ và quyết định giữ một điều cụ thể.",
+    "Tạ ơn Chúa vì ơn đức tin và nâng đỡ một người đang xa Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thánh Thần chọn và sai Barnaba và Saolô",
+   "chu_de": "Trong lúc cộng đoàn Antiôkia thờ phượng và ăn chay, Thánh Thần chọn Barnaba và Saolô; cộng đoàn đặt tay, cầu nguyện rồi sai hai ông đi.",
+   "loi_chua_nen": {
+    "ref": "Cv 13,2",
+    "doan": "firstReading",
+    "trich": "Hãy để riêng Saolô và Barnaba cho Ta, để làm công việc mà Ta đã chỉ định"
+   },
+   "luan_de": "Truyền giáo bắt đầu từ Thánh Thần và cộng đoàn cầu nguyện; mọi Kitô hữu đều được sai đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hội Thánh Antiôkia có tiên tri và tiến sĩ",
+     "giai_thich": "Từ đầu các cộng đoàn đã có những vai trò khác nhau: tiên tri đọc thánh ý Chúa trong biến cố và dấu chỉ thời đại, tiến sĩ phân biệt thánh ý Chúa trong Kinh Thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,1",
+       "doan": "firstReading",
+       "trich": "trong Hội Thánh Antiôkia có những tiên tri và tiến sĩ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Từ đầu, các cộng đoàn Kitô hữu đã được cấu tạo",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "553bb27be1ccb0f54e7b831ee2f66636dcbe2369"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Các tiên tri là những Kitô hữu đặc biệt có thể phân biệt thánh ý Thiên Chúa",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "f4d7df5cce0364bd4a8d3e78bcae69295b12c514"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Các tiến sĩ là những Kitô hữu đặc biệt có khả năng phân biệt thánh ý Chúa trong các sách Thánh",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "156f0091efadb08fcc622f198447a36e3a1dd4f4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thần nói khi cộng đoàn thờ phượng và ăn chay",
+     "giai_thich": "Cộng đoàn này không phải nhóm bình thường: họ ý thức có Chúa Kitô sống động trong lòng; trước khi sai đi họ ăn chay cầu nguyện, và nên làm như vậy trước một quyết định lớn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,2",
+       "doan": "firstReading",
+       "trich": "các ông làm việc thờ phượng Chúa và ăn chay, thì Thánh Thần phán bảo các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Cộng đoàn Kitô hữu này không phải một nhóm bình thường",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "cd336a11d15a1e72ff3a71bbfa07661f893e7f87"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "before they were sent, the community 'fasted and prayed'",
+       "sha256": "fbc6dd404dfc755791d09da24d3e1f25b4459325a3642114b3b756fdfb68d379",
+       "bam_dong": "b1f6a098657f7a0da12ef8710d32f98e53059a95"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "to pray before a major decision for guidance and inspiration",
+       "sha256": "410564066f2dcd7cc2a8e3ed41ac57b8e278b12d682e34746127a3aadfd660ca",
+       "bam_dong": "0a68584bbaea359ee646bcc11a6f820c0ff94e7d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khởi đầu sứ mệnh của Phaolô",
+     "giai_thich": "Việc sai đi này mở đầu sứ mệnh của Phaolô, từ đó Tin Mừng lan khắp vùng Địa Trung Hải; đây là chuyến đầu trong bốn chuyến truyền giáo lớn, đến đảo Cyprô.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,5",
+       "doan": "firstReading",
+       "trich": "hai ông rao giảng lời Chúa trong các hội đường Do-thái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "từ đó phát xuất việc Phúc âm hóa toàn vùng Địa Trung Hải",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "b17b689b55cd885c15b0ec47a85bb4e9ed7bbc17"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the first of the four great missionary journeys",
+       "sha256": "d5cd0c8c60c839631191700e7efb1761f2cf013515148f816178ff557b6b7038",
+       "bam_dong": "c7ad0fb76c40a51adcab3f5292bf8520f88c522b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Saul and Barnabas are chosen by the Holy Spirit for the mission to Cyprus",
+       "sha256": "9573623886f34103168bd17f312828bbe012ab0d6035fd2e55f71d85cb74b81d",
+       "bam_dong": "f0f57498f8431407db833d811dda70c222419919"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn đặt tay và chịu trách nhiệm",
+     "giai_thich": "Hội Thánh sai Barnaba và Phaolô nhưng chỉ vâng theo Thánh Thần; cộng đoàn chịu trách nhiệm về người được sai đi bằng hy sinh và cầu nguyện, và đặt tay là dấu chỉ ở nguồn gốc nghi thức phong chức hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,3",
+       "doan": "firstReading",
+       "trich": "sau khi ăn chay cầu nguyện, họ đặt tay trên hai ông và tiễn đưa hai ông lên đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Cộng đoàn chịu trách nhiệm về những người cộng đoàn sai đi, hy sinh và cầu nguyện cho họ",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "6b0bb5e030db6f45c3e152104f0e8b0a00b566cd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/049.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the decision is taken only in obedience to the holy Spirit",
+       "sha256": "9201cc0cee0841e2303301ab80845060447973c606a86c98b353cbe747346bdf",
+       "bam_dong": "37859d8bf2cd4d80f653b8eea651d4ab546244ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/053.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Church commissions Barnabas and Paul and sends them out",
+       "sha256": "cfa760ea171410518e16b9ef16ff13da0c19228d474b92ed3d42e65d6feef6a6",
+       "bam_dong": "22b418e7a5df65ce0a5b8dec5fc425eda2e1a817"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mọi Kitô hữu được sai đi",
+     "giai_thich": "Công đồng nhắc lại rằng mọi Kitô hữu đều phải truyền giáo; muốn là thừa sai, trước hết ta phải sống tương quan sâu sắc với Thiên Chúa, vì sứ vụ không chỉ là kế hoạch mà là việc được sai đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 12,24",
+       "doan": "firstReading",
+       "trich": "lời Chúa được lan rộng và tiến triển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "mọi Kitô hữu hôm nay (linh mục, giáo dân, tu sĩ)",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "0db0efa3c26b0fcd310f712c1221d63c020279d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/063.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Làm sao ta có thể trở nên Thừa sai, nếu tự bản thân ta không sống tương quan sâu sắc với Thiên Chúa",
+       "sha256": "9aacbdcd09920d5f2f8f79bfb6b8cfe8e1190e9b0f0065ab4158c97c948b9b89",
+       "bam_dong": "e465a23b3d74ae01d7726776f42c66b9a2f6bdf2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 12,44-50: Chúa Giêsu là Đấng được Cha sai, và các môn đệ nối tiếp sứ mạng được sai ấy; Tv 66: để mọi nước biết đường lối Chúa.",
+   "su_diep": "Thánh Thần vẫn chọn và sai: hãy cầu nguyện, lắng nghe và sẵn sàng lên đường.",
+   "ap_dung": [
+    "Cầu nguyện, có thể ăn chay nhẹ, cho một người đang được sai đi làm sứ vụ.",
+    "Hỏi Chúa hôm nay mình được sai đến với ai và thưa Xin vâng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đón nhận những người Chúa sai đến",
+   "chu_de": "Chúa Giêsu là Đấng được Cha sai; ta đón người Chúa sai đến với ta cũng là đón Người, và việc đón tiếp đòi hy sinh.",
+   "loi_chua_nen": {
+    "ref": "Ga 12,49",
+    "doan": "gospel",
+    "trich": "Bởi vì Ta đã không tự mình nói ra"
+   },
+   "luan_de": "Mỗi người ta gặp có thể là sứ giả Chúa gửi đến; đón tiếp họ bằng yêu thương là đón Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đón nhận như ta muốn được đón nhận",
+     "giai_thich": "Không ai là một hòn đảo: khi ta đến với người khác mà bị lạnh nhạt ta khó chịu, thì cũng đừng lạnh nhạt khi người khác đến với mình; người lãnh đạo hướng dẫn ta cũng là người Chúa sai đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,45",
+       "doan": "gospel",
+       "trich": "Và ai thấy Ta là thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Khi tôi đến gặp ai, nếu người ta lạnh nhạt với tôi, tôi có khó chịu không",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "05fa0cb3df439f1ec290907d05f4b13afef4b463"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tôi có luôn vui vẻ đón nhận sự hướng dẫn của những người có trách nhiệm hướng dẫn tôi không",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "d8b4917a8c71b36acab5c3c101027e96a11185ed"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đón tiếp đòi hy sinh",
+     "giai_thich": "Đón tiếp thật đòi hy sinh thời giờ, công việc, có khi cả của cải; không muốn hy sinh thì chỉ là đón tiếp thờ ơ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,49",
+       "doan": "gospel",
+       "trich": "Bởi vì Ta đã không tự mình nói ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đón tiếp hay đón nhận đòi tôi phải hy sinh thời giờ, công việc và có khi của cải tiền bạc nữa",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "6e0a4fee88195e7c223b5fa4a003ec462ac0bfe3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người thợ giầy đón Chúa mà không biết",
+     "giai_thich": "Chuyện người thợ giầy chờ Chúa nhưng chỉ gặp người phát thư lạnh cóng, em bé lạc mẹ, bà mẹ có con ốm; tối đến Chúa cảm ơn anh vì đã tiếp đón Ta ngày hôm nay. Đây là truyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,44",
+       "doan": "gospel",
+       "trich": "Ai tin vào Ta thì không phải là tin vào Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Người khách đó không ai khác hơn là chính Chúa",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "813909743de500fe48c8fe2846e5347c329768a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người thợ giầy không nỡ để nhân viên bưu điện run lẩy bẩy ngoài cửa",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "97f82b67dbcca65029f28ed5209803c65cdcac06"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Cám ơn con đã tiếp đón Ta ngày hôm nay",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "a2662f837ce1f804e8e39db3942ca3d86cbbc74d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bao dung với từng người ta gặp",
+     "giai_thich": "Một lần pha ly nước mật chua cho người bạn gàn dở của chị cho thấy ta dễ bực bội với người làm phiền; thế giới sẽ đẹp hơn khi mọi người bao dung nhau, và mỗi người gặp là một sứ giả Chúa gửi đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,45",
+       "doan": "gospel",
+       "trich": "Và ai thấy Ta là thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "tôi đã pha cho anh ly nước mật chua",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "fab21ed1670bbd853d15f1ad5a98c15d244dc53b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thế giới này sẽ đẹp hơn, nếu như mọi người biết bao dung và khoan dung cho nhau",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "702b22e1fc6d1bf80f59532a560349dc0b70c094"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4043/055.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "mỗi người con gặp là một sứ giả của Chúa",
+       "sha256": "60b976401c289bcb453b7f4e1e5f8ce09809d77efb022bf6ea4dfcfa1c6c0c7b",
+       "bam_dong": "84f65f7cbd9c4442b80eb8d32b9dd14a56d13b71"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 12,24–13,5a: cộng đoàn Antiôkia đón và sai Barnaba, Saolô; Tv 66: xin Chúa thương xót và chúc phúc cho chúng con.",
+   "su_diep": "Mỗi người đến với tôi hôm nay có thể là người Chúa sai: hãy đón tiếp như đón Chúa.",
+   "ap_dung": [
+    "Một cử chỉ đón tiếp cụ thể với người làm phiền mình trong ngày.",
+    "Xin lỗi người mình từng đối xử lạnh nhạt hoặc trêu chọc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4043/loi-chua.json",
+  "sha256": "d2746da4e0730688dcc6324bed65aafc38c97e2f9e657a7ddbd0dc2310d582cf",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 33,
+  "so_doc_lap": 27,
+  "van_tay": "da0eb41c883bb4c9d4dca37ca77ab6ef55b6a4d3db0cb5672dd32a7317909616"
+ },
+ "van_tay_nguon": "7756348b184cdeada885589f894c45fa1c3157146fa263ebdc68c11611949b6f",
+ "ghi_luc": "2026-12-17T01:32:15.805Z"
+}
