@@ -1,0 +1,1035 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5074-I-II",
+ "celebrationCode": "5074",
+ "ten_le": "Thứ Bảy tuần VII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5074-I-II/022.md",
+   "ly_do": "Trùng một phần 72% với 001.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 5074-I-II và bộ Lời Chúa (năm I Hc 5,1-8; năm II Gc 5,1-6; Mc 9,41-50)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Một ly nước vì danh Đức Kitô",
+   "chu_de": "Chúa hứa thưởng cho người giúp môn đệ, dù chỉ một ly nước.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,41-50",
+    "doan": "gospel",
+    "trich": "Ai cho các con (uống) một ly nước"
+   },
+   "luan_de": "Việc nhỏ làm cho người nhỏ bé vì Chúa có giá trị lớn, vì Chúa đồng hóa mình với họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc ai cũng làm được",
+     "giai_thich": "Chúa không đòi việc lớn, chỉ việc ai cũng làm được; chén nước lã đúng lúc vẫn có giá trị.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "kẻ đó sẽ không mất phần thưởng đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúng ta chỉ bị đòi hỏi phải làm những việc mà bất cứ ai cũng có thể làm",
+       "sha256": "5a49f823df751e14903cff9f3ca348ec00b11ffe81c76f7da9f6b9b1e4edaacf",
+       "bam_dong": "e4bdadeb77c85a037a906847c7577f4b507a8cc9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "cho dù việc làm đó có tầm thường như một chén nước lã",
+       "sha256": "f6d3789d79e2769434816ff56bcd7bd62f75120596a7d3c345d537552458af28",
+       "bam_dong": "6a904bdba0a7d67f964f9a7013444af4760e4e44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "nước lã mà khuấy nên hồ",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "cea48192c364a666f3346e7dd3dd16a5c4222bc3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không có việc tình thương nào nhỏ",
+     "giai_thich": "Dưới mắt Chúa, không việc nào vì tình thương mà nhỏ bé; ta đã bỏ lỡ bao cơ hội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "Ai cho các con (uống) một ly nước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "dưới con mắt Chúa không có việc làm nào vì tình thương mà nhỏ bé cả",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "22d9c4754d7a3c06437d67781bbd45adf3d3748d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Không có gì là bé nhỏ cả",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "fb2cc735ef112ce7aedd431f20a59be1d8b21d36"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "một việc nhỏ nhất người ta làm cho các ông, là một việc tốt người ta làm cho chính bản thân Người vậy",
+       "sha256": "68a1e746feaa3e8180a73df956db7b0fed5daea9468da4f9462a15d33d5d02da",
+       "bam_dong": "2ffa5392c9db38e7a18c5ea1993cbe257bdf971e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa đồng hóa mình với người bé nhỏ nhất",
+     "giai_thich": "Người tín hữu nhỏ bé nhất cũng tiêu biểu cho Đức Kitô; cử chỉ yêu thương nho nhỏ làm đẹp tình người. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "kẻ đó sẽ không mất phần thưởng đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Đức Giêsu đồng hóa mình với người Kitô hữu bé nhỏ nhất",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "ba1bb25df198aef56f22b81f00e23617f8233d9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/005.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "những cử chỉ yêu thương tha thứ nho nhỏ, cũng là những bông hoa đồng nội",
+       "sha256": "f6d3789d79e2769434816ff56bcd7bd62f75120596a7d3c345d537552458af28",
+       "bam_dong": "76ecb3b049b7729a4e52f4dac019def2f237f2fe"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Các em nhỏ và chén nước cho người xa lạ",
+     "giai_thich": "Các em nhỏ mang nước cho phu khuân vác khác bộ tộc. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "Ai cho các con (uống) một ly nước vì lẽ các con thuộc về"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/004.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chúng em vừa nhân danh Chúa Giêsu cho những người khát uống",
+       "sha256": "5a49f823df751e14903cff9f3ca348ec00b11ffe81c76f7da9f6b9b1e4edaacf",
+       "bam_dong": "50655942baa8d145babc6f81aa582054d81bf0cc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "vì họ nghĩ rằng có xin cũng chẳng ai cho vì thuộc một bộ lạc khác",
+       "sha256": "f6d3789d79e2769434816ff56bcd7bd62f75120596a7d3c345d537552458af28",
+       "bam_dong": "20535f7fc281b5b0b17e0305b3d9fe41733657cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "xây dựng bầu hoà khí trong cộng đồng",
+       "sha256": "f6d3789d79e2769434816ff56bcd7bd62f75120596a7d3c345d537552458af28",
+       "bam_dong": "d88676e0e0b64b99f80b2eb993e76e1020a3e64c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Một việc nhỏ làm cho Chúa.",
+   "ap_dung": [
+    "Làm một cử chỉ nhỏ giúp người cần.",
+    "Chú ý người xa lạ quanh mình."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Đừng làm gương xấu cho kẻ bé mọn",
+   "chu_de": "Chúa cảnh báo nghiêm khắc những ai làm cớ vấp phạm cho kẻ bé mọn có lòng tin.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,41-50",
+    "doan": "gospel",
+    "trich": "thà buộc thớt cối xay vào cổ người ấy mà xô xuống biển thì hơn"
+   },
+   "luan_de": "Gương xấu gây nguy hiểm cho phần rỗi người khác, nhất là trẻ nhỏ; ta phải cẩn trọng từng lời nói, việc làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Xúc phạm kẻ bé là xúc phạm Chúa",
+     "giai_thich": "Hình phạt cối đá là hình phạt nặng nề; xúc phạm một em bé là xúc phạm chính Chúa Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "thà buộc thớt cối xay vào cổ người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "xúc phạm đến một em bé là xúc phạm tới chính Chúa Giêsu",
+       "sha256": "54a9dd58f7f8a4be8871a7fefd9af3b4e8dbf07e048d0b876872a44c1c817009",
+       "bam_dong": "cd0744001c517c07bfe00c3fcf9d367958b65862"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Bị ném xuống biển với một thớt cối như thế cột vào người, chắc chắn không hi vọng trở về",
+       "sha256": "5a49f823df751e14903cff9f3ca348ec00b11ffe81c76f7da9f6b9b1e4edaacf",
+       "bam_dong": "c5a9b6824c39f3e82daf83631b58312cbe37de0c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gương xấu là điều đe dọa phần rỗi",
+     "giai_thich": "Chúa dùng hình ảnh dữ tợn để diễn tả trách nhiệm nặng nề của người gây gương xấu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "làm cớ vấp phạm cho một trong những kẻ bé mọn có lòng tin Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "gương xấu là những gì gây nguy hiểm cho phần rỗi của người ta",
+       "sha256": "68a1e746feaa3e8180a73df956db7b0fed5daea9468da4f9462a15d33d5d02da",
+       "bam_dong": "2b5559049c695533d8f83070f97f01e77eaec8ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "để diễn tả cái trách nhiệm nặng nề đáng sợ mà người gây nên gương xấu phải gánh lấy",
+       "sha256": "68a1e746feaa3e8180a73df956db7b0fed5daea9468da4f9462a15d33d5d02da",
+       "bam_dong": "8bc7fe7b6a8964f719a78ad7ea1ebfc1dfe7857b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gương xấu thời nay",
+     "giai_thich": "Hưởng thụ tràn lan, gia đình tan rã vì cha mẹ lo làm ăn; chuyện cô bé ước một thế giới không người lớn. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "Nhưng nếu kẻ nào làm cớ vấp phạm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Gương mù gương xấu thời nào cũng có, nhưng hình như thời nay lại nhiều hơn cả",
+       "sha256": "8427f0636e70a18d9ca205f0382b0a4b92ef38ef6cdc75b6e2435a16516658b7",
+       "bam_dong": "23c5ee9cad78c86b95ee2dd574f4a028594f942f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Cha mẹ lo làm ăn, không chăm sóc giáo dục con cái",
+       "sha256": "8427f0636e70a18d9ca205f0382b0a4b92ef38ef6cdc75b6e2435a16516658b7",
+       "bam_dong": "98c676a3d68eb70a41c3ddd9751efc3ad00f8f28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "cái mà em ước ao nhất là một thế giới không có người lớn",
+       "sha256": "8427f0636e70a18d9ca205f0382b0a4b92ef38ef6cdc75b6e2435a16516658b7",
+       "bam_dong": "6e1195c90512b32350b232da471805c085c24be5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời nói vô tình",
+     "giai_thich": "Một lời nói đùa có thể làm anh chị em đau lòng thâu đêm; hãy nghĩ trước khi nói.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "một trong những kẻ bé mọn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Cớ vấp phạm là những lời noí và hành động nhiều khi rất vô tình",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "c365004627956af30425418421a47c0cccb04c3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Trước khi làm gì hay nói gì tôi cũng phải suy nghĩ",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "292490005e98577b4c3d9c9801f1ab9084141ee5"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nghiêm khắc với kẻ làm người khác sa ngã",
+     "giai_thich": "Chuyện người cha đuổi con ra đường: Chúa nghiêm khắc với kẻ khiến người khác sa vào tội, và giết một linh hồn đứa bé nặng hơn giết người. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "thà buộc thớt cối xay vào cổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "sẽ hết sức nghiêm khắc đối với những kẻ đã khiến cho người khác dễ dàng sa vào tội lỗi",
+       "sha256": "5a49f823df751e14903cff9f3ca348ec00b11ffe81c76f7da9f6b9b1e4edaacf",
+       "bam_dong": "aa3ea477ba4be940b04222d412ac464aa6e8b86a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "giết một người còn chưa nặng tội bằng giết một linh hồn đứa bé",
+       "sha256": "54a9dd58f7f8a4be8871a7fefd9af3b4e8dbf07e048d0b876872a44c1c817009",
+       "bam_dong": "92bdbaf0699f35e186d98accb37098cb6c7c8faa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Đừng là cớ vấp phạm cho ai.",
+   "ap_dung": [
+    "Làm gương tốt trong gia đình.",
+    "Cân nhắc lời nói trước người đức tin còn yếu."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Hy sinh vì Nước Thiên Chúa, giữ muối trong lòng",
+   "chu_de": "Chúa đòi cắt bỏ điều dẫn ta đến tội, và dạy giữ muối, sống hòa thuận.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,41-50",
+    "doan": "gospel",
+    "trich": "Nếu tay con nên dịp tội cho con, hãy chặt tay đó đi"
+   },
+   "luan_de": "Vào Nước Thiên Chúa đáng mọi hy sinh; ta phải dứt khoát bỏ điều gây tội và giữ muối trong mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không hiểu theo nghĩa đen",
+     "giai_thich": "Chúa nhấn mạnh Nước Thiên Chúa đáng để hy sinh tất cả; thái độ nửa vời là không chấp nhận được.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "thà con mất một tay mà được vào cõi sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nước Thiên Chúa đáng cho chúng ta hy sinh tất cả để chiếm hữu cho bằng được",
+       "sha256": "4491029b33a90bbe9cc9a1ec3bf9f3801759c68d549b2a038dd945925fa13fd1",
+       "bam_dong": "fdde4197c299ea042dc52865673bef04038e1536"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Được vào nước Thiên Chúa là điều quý gía nhất, so với nó không có hy sinh từ bỏ nào là quá đáng cả",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "998df2bd2f7f684fe1cb15ec6aea8c2b42947446"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "những thái độ nửa vời, không kiên quyết",
+       "sha256": "68a1e746feaa3e8180a73df956db7b0fed5daea9468da4f9462a15d33d5d02da",
+       "bam_dong": "7a1df3074788b61d7e4d0d70906daf323b85fbb6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chuyện Ônê chiếm đất",
+     "giai_thich": "Một người chặt tay ném lên bờ để chiếm đất; vì Nước Trời, ta phải dám đến vậy. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "hãy móc mắt đó đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ônê đã can đảm lấy chiếc rìu chắt đứt lìa bàn tay trái",
+       "sha256": "4491029b33a90bbe9cc9a1ec3bf9f3801759c68d549b2a038dd945925fa13fd1",
+       "bam_dong": "88a6d744f1bb6d874cf2a18b11289982bc7c30aa"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vất bỏ khối nam châm",
+     "giai_thich": "Thuyền trưởng phải vất bỏ khối nam châm để la bàn định hướng; ta cần chặt điều làm lạc hướng đời mình. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "thà con mất một chân mà được vào cõi sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Người thuyền trưởng quyết định phải vất bỏ khối nam châm",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "da5fd93a4e89b58d5c6c1df7e6884ca98d321dba"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống đời đời đáng mọi hy sinh",
+     "giai_thich": "Sự sống đời đời đáng ta đành mọi hy sinh; tránh hỏa ngục bằng cách đừng làm gương mù.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "còn hơn là có đủ hai mắt mà phải ném xuống hoả ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "Sự sống đời đời đáng ta đành mọi hy sinh",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "d80c749536f838bd254d00ccfa28c2214313ec89"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Mất những đặc tính của thiên đàng mà Kinh thánh đã nêu ra",
+       "sha256": "54a9dd58f7f8a4be8871a7fefd9af3b4e8dbf07e048d0b876872a44c1c817009",
+       "bam_dong": "fb1c3c1e779ddd1edd2b8de229c398b961e87499"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Muốn tránh hỏa ngục đừng làm gương mù",
+       "sha256": "54a9dd58f7f8a4be8871a7fefd9af3b4e8dbf07e048d0b876872a44c1c817009",
+       "bam_dong": "ab8e940bb0c7af85280ba8235d1ee8bcbe71da67"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Có muối trong mình",
+     "giai_thich": "Có muối là sống hòa thuận, phục vụ nhau; Chúa cho ta sức trao ban chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,41-50",
+       "doan": "gospel",
+       "trich": "Các con hãy có muối ở trong mình và sống hoà thuận với nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Các môn đệ Chúa phải có muối trong mình",
+       "sha256": "a2edaba525b755970a193d9a45a848f5d292c4679d74d9086dc1c8c8e4007021",
+       "bam_dong": "1aaef71d6e2533aebb3232d5fde46b1638ffdeb4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "Hãy trở nên tôi tớ phục vụ lẫn nhau",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "5bd55b3ad489639d75a266d6119ab9765d41fdd7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Xin Chúa Giêsu ban cho chúng ta sức mạnh giúp trao ban chính mình",
+       "sha256": "4491029b33a90bbe9cc9a1ec3bf9f3801759c68d549b2a038dd945925fa13fd1",
+       "bam_dong": "bd0e3af35b13c709a62f018fef6df75d9e7753d0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 48.",
+   "su_diep": "Dứt khoát bỏ điều gây tội.",
+   "ap_dung": [
+    "Xác định một điều cần \"chặt\" trong đời mình.",
+    "Giữ hòa thuận trong gia đình và cộng đoàn."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Đừng cậy vào gia sản bất chính",
+   "chu_de": "Huấn Ca cảnh báo người tự mãn tưởng mình an toàn mà lợi dụng lòng nhẫn nại của Chúa.",
+   "loi_chua_nen": {
+    "ref": "Hc 5,1",
+    "doan": "firstReading",
+    "trich": "Ngươi đừng cậy vào gia sản bất chính",
+    "nam": "I"
+   },
+   "luan_de": "Lòng nhân từ của Chúa kêu gọi hối cải; điều đáng kết án hơn tội là cứng lòng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kiêu ngạo của kẻ tưởng mình an toàn",
+     "giai_thich": "Sự giàu sang dễ làm tăng sự phô trương; Chúa gọi là điên dại người nghĩ mình an toàn nhờ được mùa.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 5,1",
+       "doan": "firstReading",
+       "trich": "Ngươi đừng cậy vào gia sản bất chính",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ở đây, hiền nhân bêu riếu sự cao ngạo",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "2b8d1bc0d745e31277f51ed1b28c119fc36ef7f8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu sẽ gọi là điên dại người tin mình được an toàn vì được mùa",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "b4f17b60e9617b60dd86fb8a090777b49b588723"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lòng nhẫn nại của Chúa",
+     "giai_thich": "Chúa nhẫn nại để ta hối cải, đừng coi là yếu đuối.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 5,4",
+       "doan": "firstReading",
+       "trich": "Ngươi chớ yên tâm về tội đã được tha, để rồi chồng chất tội này trên tội nọ",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nếu Thiên Chúa không ngừng can thiệp để trừng phạt tội lỗi là vì Người nhẫn nại và triển hạn để có sự hối cải",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "65590d08162253254d1f08d5b37fba370ec2d94e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mau quay về, đừng lần lựa",
+     "giai_thich": "Nhân từ và công bằng của Chúa đều kêu gọi hối cải.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 5,7",
+       "doan": "firstReading",
+       "trich": "Ngươi hãy mau mau quay về với Chúa và đừng lần lựa rày mai",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ý nghĩa của sự nhân từ và lòng thương xót của Chúa là để kêu gọi hối cải",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "3d58171fe39caf23d461f43f69a74e2b1360c286"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ngươi hãy mau mau quay về với Chúa và đừng lần lựa nay mai",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "d6782f81d0221f092cce9a8210941dc981952038"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cứng lòng là điều đáng kết án",
+     "giai_thich": "Tội nhân nhận biết yếu đuối mở ra bước đầu đời mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 5,3",
+       "doan": "firstReading",
+       "trich": "Bởi vì chắc chắn Thiên Chúa sẽ báo oán ngươi",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Điều đáng kết án hơn cả tội lỗi là cứng lòng",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "8f30f6dd23d9e3b49814a0cbb0fee7a658ee2997"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "tội nhân nhận biết sự nghèo khổ và thú nhận sự yếu đuối của mình",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "a3086ce5aeb1b5ea67d5f8fb7dd8d14eef608af5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,41-50: đừng làm cớ vấp phạm; hãy có muối trong mình; Tv 48.",
+   "su_diep": "Đừng lần lựa, hãy quay về với Chúa.",
+   "ap_dung": [
+    "Xưng tội sớm, không để trì hoãn.",
+    "Xét xem mình có cậy vào của cải không."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "II"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Tiếng kêu của người thợ gặt",
+   "chu_de": "Thánh Giacôbê lên án người giàu bất công, gian lận tiền công của thợ.",
+   "loi_chua_nen": {
+    "ref": "Gc 5,4",
+    "doan": "firstReading",
+    "trich": "tiền đó đang kêu gào, và tiếng kêu gào của người thợ gặt đã lọt thấu đến tai Chúa các đạo binh",
+    "nam": "II"
+   },
+   "luan_de": "Không thể phụng sự Chúa thật nếu thiếu công bằng xã hội; ai cũng phải xét mình về của cải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phụng sự Chúa và công bằng xã hội",
+     "giai_thich": "Thánh Giacôbê nhắm vào người bóc lột làm giàu trên xương máu kẻ nghèo, không nhắm vào người làm giàu chính đáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,1",
+       "doan": "firstReading",
+       "trich": "hỡi những người giàu có, các ngươi hãy than khóc kêu la",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "there can be no true service of God without genuine social justice",
+       "sha256": "46f8f0cf37a4a981782e7094e824b774fbd4a6b34c2f31a2b060b9c518409c74",
+       "bam_dong": "5740c284cd410419722163ef88bd2a6b9f83f89c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "chỉ nhắm vào hạng người thật sự bóc lột và làm giàu trên xương máu của kẻ nghèo",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "b21c6720ce0d8b09da7947c4200b957ef4a40436"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chính tôi cũng là người giàu",
+     "giai_thich": "Đừng áp đặt cho người khác: mỗi người ít nhất cũng giàu hơn ai đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,2",
+       "doan": "firstReading",
+       "trich": "Của cải các ngươi bị mục nát",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "cuộng quyết tố cáo các lạm dụng trong đời sống xã hội và kinh tế",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "c16551863a4e5d5f33c0dd56a10610c1366be784"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "earthly riches will not ensure heavenly salvation",
+       "sha256": "ffe66ae7a66fe365eed2235e30f95b2b6aa53f512ca46e0b7567bf8fe518702b",
+       "bam_dong": "994448a1b324bc1d95b8f1337bc4b210c7814bfe"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ham mê tích lũy",
+     "giai_thich": "Chúa không cấm dùng tiền cách chừng mực, nhưng cảnh báo kẻ gom thành đống; ai cũng phải thanh toán việc quản lý.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,3",
+       "doan": "firstReading",
+       "trich": "Các ngươi đã tích trữ cho các ngươi cơn thịnh nộ trong ngày sau hết",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "nhắm vào các người quá ham mê tích lũy",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "16964a0114eb61b88dfab91e4306381ba9430024"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Người ta sẽ đòi hỏi tôi thanh toán sổ sách việc quản lý của tôi",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "53605c1fda9c9c661cad214361a8b0b1ba6b8afe"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giáo hội phải lên tiếng",
+     "giai_thich": "Có người bảo Giáo hội đừng làm chính trị; nhưng Chúa nghe tiếng kêu của người bị áp bức.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,4",
+       "doan": "firstReading",
+       "trich": "Này tiền công thợ gặt ruộng cho các ngươi mà các ngươi đã gian lận",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "tai Ngươi đang nghe tiếng kêu văn của những kẻ chúng ta đàn áp",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "58d4c8ee120d2b0bdd9150a592994f15ec2ce3ce"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5074-I-II/007.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Giáo hội có lý đo để nói lên: Thiên Chúa muốn công bình",
+       "sha256": "8dfa498877e38e8d99329665364c19228e7ab01b87505f755cedb2e44bc44956",
+       "bam_dong": "5cc331634ae7a169d2e70cf21ad9e4f9a5915f49"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,41-50: một ly nước, đừng làm gương xấu; Tv 48.",
+   "su_diep": "Công bằng là một phần của việc phụng sự Chúa.",
+   "ap_dung": [
+    "Trả công xứng đáng cho người làm thuê.",
+    "Xét lòng mình có dính bén của cải không."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5074-I-II/loi-chua.json",
+  "sha256": "d39ceccf130badcf16122cee142eeaa4ea5e0d67e374e30df260953bbbdf08b7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 11,
+  "so_doc_lap": 11,
+  "van_tay": "2a3c10053636b2394c29976cf29f3d3af1e3e5ba1d11fa71fc97e8a66a689bcd"
+ },
+ "van_tay_nguon": "6c42a180f570e0d674ad09aaaa15b0d31bc29efd4dea0a91743d942849fefcd6",
+ "ghi_luc": "2026-12-17T02:21:25.549Z"
+}
