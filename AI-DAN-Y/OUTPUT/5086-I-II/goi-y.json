@@ -1,0 +1,1096 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5086-I-II",
+ "celebrationCode": "5086",
+ "ten_le": "Thứ Bảy Tuần VIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 16 bài của thư mục (12 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mc 11,27-33 chung; Bài đọc I khác nhau (năm I: Hc 51,17-27; năm II: Gđ 17,20b-25)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5086-I-II/034.md",
+   "ly_do": "Trùng 98% với 040.md"
+  },
+  {
+   "duong_dan": "5086-I-II/037.md",
+   "ly_do": "Trùng 99% với 040.md"
+  },
+  {
+   "duong_dan": "5086-I-II/021.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5086-I-II/026.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Ông lấy quyền nào?”: cái bẫy và câu hỏi ngược",
+   "chu_de": "Sau khi thanh tẩy Đền thờ, các nhà lãnh đạo tôn giáo gài bẫy Chúa Giêsu; Người hỏi ngược về phép rửa của Gioan và phơi bày sự thiếu chân thành của họ.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,28",
+    "doan": "gospel",
+    "trich": "Ông lấy quyền nào mà làm sự đó"
+   },
+   "luan_de": "Gợi ý đi từ bối cảnh sau biến cố Đền thờ, tới cái bẫy lưỡng nan, tới câu hỏi ngược, rồi tới câu “Chúng tôi không biết”.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sau biến cố Đền thờ, cuộc đối đầu bắt đầu",
+     "giai_thich": "Chúa Giêsu đã đụng tới trung tâm quyền lực ở Đền thờ; đây là cuộc tranh luận thứ nhất trong năm cuộc trước khi vào cuộc Thương Khó.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,27",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu đi lại trong đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Ngày hôm qua, Đức Giê-su đã đụng tới trung tâm quyền lực ở Đền Thờ",
+       "sha256": "78c264b5bd5c7b36e506b61c86d3e062e752f812b5ca09c4735dc8c5657a9c2d",
+       "bam_dong": "731d3c87c2211514925c3d66983659b7e552572b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đây là cuộc tranh luận thứ nhất trong năm cuộc tranh luận",
+       "sha256": "c7bfb8dded74386796b630d3cb87282549b3582797f28db1d9ff57714ce3fc0d",
+       "bam_dong": "7b2dd791a73f43ead0171b111eef333f0d99af61"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Câu hỏi đặt Chúa vào thế lưỡng nan",
+     "giai_thich": "Nếu Chúa nhận quyền bởi Thiên Chúa thì bị tố là lộng ngôn; nếu nhận do mình thì bị coi là ngông cuồng; câu hỏi chỉ để gài bẫy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,28",
+       "doan": "gospel",
+       "trich": "Và ai đã ban quyền cho ông để làm như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Các thượng tế và Kinh sư dùng một câu hỏi hóc búa để gài bẫy Chúa",
+       "sha256": "901b53d3fecd9f6387d76680a1a2d216272aa9f412b8f45766f4d804de0adbe5",
+       "bam_dong": "8271f6daa7d724805a2ce9bfadc16bb9e6152cd7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Câu hỏi ấy đặt Chúa vào thế lưỡng nan",
+       "sha256": "bd0f414b7885f37202866299281478f8fd65233a4a814cf754c7e99f5eb83933",
+       "bam_dong": "9ac54099aa4ad2ad308b9e572cdb69b535083c24"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Câu hỏi ngược về phép rửa của Gioan",
+     "giai_thich": "Chúa không né tránh nhưng đặt họ vào thế bí: nếu nhận phép rửa của Gioan bởi trời thì phải nhận quyền Đấng Mêsia; nếu nói bởi người ta thì dân chúng nổi loạn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,30",
+       "doan": "gospel",
+       "trich": "Phép rửa của Gioan bởi trời hay bởi người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Câu hỏi này đã đẩy họ vào một nan đề",
+       "sha256": "b7225eeea653704147d9d0c4d0e267519c224e10472a9716c00a48e77b282765",
+       "bam_dong": "5b23c9ac182eafbadcb97f1d97fdcd6a352768f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thay vì trả lời trực tiếp, Chúa đưa ra một câu hỏi khác",
+       "sha256": "a9c672ff6013d1f854df2336d4a937007ff20c4ca011a1c51e081917fb31a71e",
+       "bam_dong": "cd247dba699679cd02ece84e405f27d88b11cdc3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "“Chúng tôi không biết”: trốn tránh chân lý",
+     "giai_thich": "Họ trả lời ú ớ vì sợ mất mặt; kẻ không dám đối diện sự thật sẽ ngậm miệng và chìm sâu vào tuyệt vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,33",
+       "doan": "gospel",
+       "trich": "Chúng tôi không biết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Cả câu chuyện này là một thí đụ sống động về chuyện gì sẽ xảy đến",
+       "sha256": "b7225eeea653704147d9d0c4d0e267519c224e10472a9716c00a48e77b282765",
+       "bam_dong": "b595fe74a97742ef1bdc3a4d64202394bd606f9a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/039.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chỉ là một cách trốn trách nhiệm",
+       "sha256": "78c264b5bd5c7b36e506b61c86d3e062e752f812b5ca09c4735dc8c5657a9c2d",
+       "bam_dong": "6976b07c9a7c003d9e3ca9f3eb326c29278d0936"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,29",
+       "doan": "gospel",
+       "trich": "Tôi sẽ hỏi các ông một câu thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 11,27-33 chung cho năm I và II; Bài đọc I khác nhau (năm I: Hc 51,17-27; năm II: Gđ 17,20b-25), xem gợi ý 04 và 05.",
+   "su_diep": "Chúa không trốn tránh; Người đòi sự chân thành.",
+   "ap_dung": [
+    "Hỏi mình: tôi có đang hỏi Chúa để tìm sự thật hay để bắt bẻ?",
+    "Đọc Mc 11,27-33 và nhận ra bẫy lưỡng nan."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Uy quyền của Đức Giêsu: không áp đặt mà phục vụ",
+   "chu_de": "Uy quyền của Chúa Giêsu đến từ Thiên Chúa, nhưng Người không dùng nó để áp đặt hay phô trương.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,33",
+    "doan": "gospel",
+    "trich": "tôi cũng không nói cho các ông biết bởi quyền phép nào"
+   },
+   "luan_de": "Gợi ý đi từ động cơ của câu hỏi, uy quyền của Chúa trên Đền thờ, cách Người thi hành uy quyền, tới việc làm chứng bằng đời sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai câu hỏi không xuất phát từ lòng tin",
+     "giai_thich": "Họ không muốn biết sự thật mà để đưa Chúa vào ngõ bí; họ là những quan tòa nặng óc thành kiến.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,28",
+       "doan": "gospel",
+       "trich": "ai đã ban quyền cho ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cả hai câu đều minh chứng họ không tin gì vào sứ mệnh thần linh của Ngài",
+       "sha256": "a9c672ff6013d1f854df2336d4a937007ff20c4ca011a1c51e081917fb31a71e",
+       "bam_dong": "295f4e44c5f8a232ca60edc6f9f1ab342db939a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đến không phải để tìm biết một sự thật, mà là để gài bẫy",
+       "sha256": "95feec3dc85f519ae9d4e3224c29e344952f259222983366638fa387f0e3a2f9",
+       "bam_dong": "a4adcfb82f56fd5750689d2a07fb250fcacfdfd3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa có quyền trên Nhà Thiên Chúa",
+     "giai_thich": "Người đòi chủ quyền trên Đền thờ, hành xử như Đấng Mêsia; còn giới lãnh đạo giả vờ hỏi dù biết họ có quyền bảo vệ Đền thờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,29",
+       "doan": "gospel",
+       "trich": "hãy trả lời cho Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "Người đòi cho mình chủ quyền trên Nhà Thiên Chúa",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "b04f0370d4cb533b130eaaca339acdf79abc168d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/039.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thực ra, họ biết rõ chính họ có quyền ấy",
+       "sha256": "78c264b5bd5c7b36e506b61c86d3e062e752f812b5ca09c4735dc8c5657a9c2d",
+       "bam_dong": "b12ddec4850458ed5d1804413af165b86610db82"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Uy quyền đi đôi với phục vụ",
+     "giai_thich": "Kinh Thánh cho thấy quyền tha tội, quyền trên bệnh tật, ma quỷ; nhưng Người không tự phụ, đến để phục vụ và hiến mạng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,29",
+       "doan": "gospel",
+       "trich": "Tôi sẽ bảo cho các ông hay Tôi lấy quyền nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài không hề tự phụ về quyền này giữa loài người bao giờ",
+       "sha256": "a9c672ff6013d1f854df2336d4a937007ff20c4ca011a1c51e081917fb31a71e",
+       "bam_dong": "7544ed44823cff8bed104db747bfafb0fc8751a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Uy quyền Thiên Chúa trong đức Giêsu, có cần thôi thúc tôi đặt lại vấn đề nào không",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "04ced68ca15e648f9207fbadb2c23ac2aef52a0f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người không muốn áp đặt",
+     "giai_thich": "Chúa không xuống khỏi thập giá để áp đặt; Kitô giáo không phải là cuộc đọ tài lý luận; Thiên Chúa chỉ muốn thống trị các tâm hồn tự do.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,33",
+       "doan": "gospel",
+       "trich": "tôi cũng không nói cho các ông biết bởi quyền phép nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        130,
+        130
+       ],
+       "trich": "Thiên Chúa chỉ muốn thống trị trên các tâm hồn tự đo",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "725164100bd543acbb5baf6d9d72d709038a2d6e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Kitô giáo không phải là một cuộc đọ tài giữa những kẻ tài trí",
+       "sha256": "95feec3dc85f519ae9d4e3224c29e344952f259222983366638fa387f0e3a2f9",
+       "bam_dong": "4567b2321cd548842edfab2959e5bb50ab56c67e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chứng nhân bằng tình yêu",
+     "giai_thich": "Người ta gắn bó với Chúa vì Người là ai, sống thế nào; ta không thay đổi lòng người bằng hiểu biết mà bằng yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,32",
+       "doan": "gospel",
+       "trich": "vì mọi người đều coi Gioan thật là một tiên tri"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta là những chứng nhân hèn mọn",
+       "sha256": "95feec3dc85f519ae9d4e3224c29e344952f259222983366638fa387f0e3a2f9",
+       "bam_dong": "825032cfb5573e595d2664828958e5353729bf73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chính khi yêu thương mà chúng ta sẽ là những chứng nhân của Tình yêu",
+       "sha256": "95feec3dc85f519ae9d4e3224c29e344952f259222983366638fa387f0e3a2f9",
+       "bam_dong": "f9b0a33b8548d148d46a304b5d05e2939d0d6d76"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 11,27-33 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Uy quyền của Chúa là uy quyền của tình yêu hiến thân.",
+   "ap_dung": [
+    "Hỏi mình: tôi dùng quyền (ở nhà, ở sở) để áp đặt hay phục vụ?",
+    "Làm chứng bằng việc làm thay vì tranh luận."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chân thành, thành kiến và nỗi sợ mất thể diện",
+   "chu_de": "Những người chất vấn Chúa bị giam trong thành kiến, quyền lợi và thể diện nên không đón nhận chân lý; Chúa cũng chất vấn chính ta.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,31",
+    "doan": "gospel",
+    "trich": "Vậy sao các ông không tin Người"
+   },
+   "luan_de": "Gợi ý chia thành nỗi sợ thể diện, thành kiến, tâm trí đóng kín, Chúa chất vấn tôi và tình yêu mở rộng tâm trí.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Họ biết mà vẫn không dám nói",
+     "giai_thich": "Họ cân nhắc lợi hại thay vì tìm sự thật; đó là giả hình và một lần nói dối công khai.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,32",
+       "doan": "gospel",
+       "trich": "chúng ta sợ dân chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "Thật là giả hình! Họ biết rõ mà",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "e3f53fa529800c1c3c0b003437b811367e8ac336"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đấy là một lần nói dối công khai trước Chúa và mọi người",
+       "sha256": "a9c672ff6013d1f854df2336d4a937007ff20c4ca011a1c51e081917fb31a71e",
+       "bam_dong": "8bd2547617786d62e1324966f91b828497287f69"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thành kiến là ngục tù",
+     "giai_thich": "Thành kiến làm phán đoán sai; ta dễ nhìn người qua lăng kính có sẵn, như con ruồi trong viễn vọng kính bị tưởng là con rồng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,31",
+       "doan": "gospel",
+       "trich": "Vậy sao các ông không tin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/040.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thành kiến là ngục tù giam hãm con người",
+       "sha256": "1f864e388a0ce406d5be139e340a070be7f2d391043f9e89e8d0818a9bc5c032",
+       "bam_dong": "48920e1b08adc2b6ff3bc8463990a277fc90d359"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/040.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúng ta dễ có khuynh hướng nhìn người khác qua lăng kính những thành kiến có sẵn",
+       "sha256": "1f864e388a0ce406d5be139e340a070be7f2d391043f9e89e8d0818a9bc5c032",
+       "bam_dong": "dcc52ff5f8ddae543ce6fdf7eab7313922078abd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tâm trí đóng kín vì quyền lợi",
+     "giai_thich": "Họ là bánh xe của một hệ thống và người hưởng lợi từ hệ thống ấy; tham vọng và kiến thức làm họ mù quáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,29",
+       "doan": "gospel",
+       "trich": "Hãy trả lời Tôi đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/038.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Tâm trí họ khó mà thâu nhận những cái gì khác",
+       "sha256": "4cc34ff6b8e75a92aeeed213d288503a19076615ec2319d5c0e2c11d011705f8",
+       "bam_dong": "7e9e2af940f98f5a46b654c5c55e31f7e10b8860"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/038.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Vì họ bị nhốt giam trong gia cấp họ, trong quyền lợi họ",
+       "sha256": "4cc34ff6b8e75a92aeeed213d288503a19076615ec2319d5c0e2c11d011705f8",
+       "bam_dong": "6aa56e8c3352366235218052678d41e9df5a49b0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa chất vấn tôi",
+     "giai_thich": "Chúa cũng thích đối thoại với tôi; nếu tôi tránh né “con không biết” thì Người cũng không nói; ta cũng sợ dấn thân và thay đổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,29",
+       "doan": "gospel",
+       "trich": "Tôi sẽ hỏi các ông một câu thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/040.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa cũng thích đối thoại với tôi",
+       "sha256": "1f864e388a0ce406d5be139e340a070be7f2d391043f9e89e8d0818a9bc5c032",
+       "bam_dong": "da1aecdb09e3470d145bd989395b3d6ba906d4e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "Chúng ta sợ bó buộc phải dấn thân, phải chấp nhận một số thay đổi",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "db1a6b05969e163ecce4d4f9fa34dbb823a3ec43"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình yêu đổi mới khối óc và con tim",
+     "giai_thich": "Lời cầu xin một tâm hồn chân thành, khiêm tốn đón nhận và sống sự thật; chỉ tình yêu đổi mới hàng ngày khối óc và con tim.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,33",
+       "doan": "gospel",
+       "trich": "Chúng tôi không biết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/038.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chỉ tình yêu đổi mới hàng ngày khối óc và con tim",
+       "sha256": "4cc34ff6b8e75a92aeeed213d288503a19076615ec2319d5c0e2c11d011705f8",
+       "bam_dong": "96a047bc386fb94487259fadd03317a427bf65db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Xin Chúa cho chúng ta một tâm hồn chân thành",
+       "sha256": "bd0f414b7885f37202866299281478f8fd65233a4a814cf754c7e99f5eb83933",
+       "bam_dong": "6ae88e295579149a3aeaa9ffe1f51ab8b05f5b43"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 11,29-33 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Chân lý chỉ đến với tâm hồn chân thành, không sợ thể diện.",
+   "ap_dung": [
+    "Xét mình: tôi có thành kiến với ai?",
+    "Cầu nguyện xin một tâm hồn chân thành."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Tìm kiếm khôn ngoan từ tuổi trẻ (Hc 51)",
+   "chu_de": "Ben Sira, trong thi khúc kết sách, tạ ơn vì đã tìm kiếm khôn ngoan bằng cầu nguyện, lắng nghe và thực hành suốt đời.",
+   "loi_chua_nen": {
+    "ref": "Hc 51,17",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "tôi đã công khai tìm kiếm sự khôn ngoan trong khi cầu nguyện"
+   },
+   "luan_de": "Bài đọc I năm I; gợi ý chỉ dựa vào bài 007 (Noël Quesson). Liên hệ với Tin Mừng là đề xuất của AI: người tìm khôn ngoan chân thành đối lập với những kẻ đóng kín lòng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tìm khôn ngoan từ tuổi trẻ bằng cầu nguyện",
+     "giai_thich": "Người chứa chan hạnh phúc vì không hối tiếc đã dấn mình tìm Chúa; việc tìm kiếm kéo dài đến cuối đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 51,17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "tôi đã công khai tìm kiếm sự khôn ngoan trong khi cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Khi tôi còn trẻ, trước khi tôi đi đó đây tôi đã công khai tìm kiếm sự khôn ngoan",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "43d5a1ea14afd28b7cb0273672aa9d342d77219a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Như vậy đây là người chứa chan hạnh phúc",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "fb688b44683c93c59039da49461aa04cb07e9741"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khôn ngoan là niềm vui, như chùm nho hồng",
+     "giai_thich": "Ben Sira so sánh khôn ngoan với tinh hoa của cây nho hứa hẹn niềm vui; Thiên Chúa làm vui thỏa tấm lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 51,18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Trước tinh hoa của sự khôn ngoan, như chùm nho hồng, tâm hồn tôi vui sướng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ông so sánh khôn ngoan với tin hoa ngon ngọt của cây nho",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "15ca610f200c3d99a56f96e1f50ea519e742cf70"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tâm trạng ông luôn tạ ơn",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "04abd00fed3892287e391937a88136cae991057b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khôn ngoan là lắng nghe và sống",
+     "giai_thich": "Khôn ngoan là thái độ sống và luân lý, nối kết sự ưng nhận của trí lòng với nếp sống cả con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 51,19",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Tôi đã lắng tai và nghe tiếng nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Một thái độ cụ thể một thái độ sống và luân lý",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "df27fed516c0a6e40a445fa4c8118ab8c378a3c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Đức tin luôn nối kết sự ưng nhận của trí lòng",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "56983adfeabea14261c6016353476c3320f12817"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khôn ngoan lớn lên nhờ thực hành",
+     "giai_thich": "Khôn ngoan không thủ đắc một lần cho tất cả; nhờ rèn mà nên thợ, nhờ thực hành mà thêm khôn ngoan.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 51,20",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "tôi đã suy niệm để đem nó ra thực hành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Khôn ngoan không phải điều thủ đắc một lần thay cho tất cả",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "b176f7f8d511167e24c57f7e49267833ea693655"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ý tưởng về sự tiến bộ",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "902c7b6f21fc2e7fa846829d01735b2340cee4c8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chiến đấu và bất toàn",
+     "giai_thich": "Tìm khôn ngoan không dễ, phải tránh xa sự dữ; đôi khi chưa hoàn hảo, chỉ còn đôi tay giơ lên trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 51,21",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Cùng với sự khôn ngoan, linh hồn tôi đã chiến đấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Vậy đó không phải là truyện dễ dàng",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "ee60a0e9d33c1483b7ba9849e8e6048b2a79a8b8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Phải, điều đó đã không được hoàn hảo mọi ngày",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "1de0cedf9e6cb785a8cebcfbfaf00875ca2824e7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm I: Bài đọc I Hc 51,17-27. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (007).",
+   "su_diep": "Khôn ngoan là món quà tìm bằng cầu nguyện và thực hành.",
+   "ap_dung": [
+    "Dành mỗi ngày một lúc cầu xin ơn khôn ngoan.",
+    "Suy niệm một câu Lời Chúa rồi thực hành ngay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm I; nguồn chỉ một bài (007)."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Vững trong tình yêu Chúa, chờ lòng thương xót (Gđ 17,20b-25)",
+   "chu_de": "Thư Giuđa mời trung thành với lời các tông đồ, cầu nguyện trong Thánh Thần, thương những kẻ phân vân và trông chờ ngày Chúa trở lại.",
+   "loi_chua_nen": {
+    "ref": "Gđ 17,20",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "anh em hãy nhớ lại những điều do các tông đồ đã loan tin trước"
+   },
+   "luan_de": "Gợi ý dựa vào bài 005 và 007. Liên hệ với Tin Mừng là đề xuất của AI: trung thành với chân lý được trao và cởi mở đối thoại, đối lập với thái độ đóng kín.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhớ lời các tông đồ",
+     "giai_thich": "Chân lý không do ta bịa ra mà phải được đón nhận; ta quy chiếu về Lời Chúa và tìm hiểu sâu hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Gđ 17,20",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh em hãy nhớ lại những điều do các tông đồ đã loan tin trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Chân lý không từ nó bịa ra",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "3384320087c4e9381223c68bc5f746bed2df1907"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "giúp ta quy chiếu về Lời Chúa và tìm hiểu nó sâu xa hơn",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "ef36dcb38af94da63e661ae9d52eb1943bcac88e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Diễn đạt chân lý cho thời nay",
+     "giai_thich": "Chỉ lặp lại từ ngữ quá khứ thì chưa đủ; Kitô hữu nói chân lý vĩnh cửu bằng ngôn ngữ thời nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Gđ 17,20",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "xây dựng trên đức tin rất thánh thiện của anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "nói về chân lý vĩnh cửu bằng ngôn ngữ của thời nay",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "fb67e33926735ec4fa25dbd8934bf3a2fa8e8e6d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "xin ban cho chúng con lòng trung thành",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "8e2c48c3ece7afd35fee08d616bd8a5123a667a4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện trong Thánh Thần",
+     "giai_thich": "Phần kết thư có khuôn khổ Ba Ngôi, cũng là lược đồ của nhiều kinh nguyện trong Thánh Lễ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gđ 17,20",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "nguyện cầu bởi ơn Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Hãy cố gắng sống mãi trong tình thương của Chúa",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "b8fa9ec8d0a100fb27c61bea7bba02158a7339d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "thánh thi về Thiên Chúa Ba Ngôi",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "a27494ceb9b320570ec46d12bd66a255e941d22c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thuyết phục với lòng thương, tỉnh táo với sai lạc",
+     "giai_thich": "Cứu giúp người phân vân khi tranh luận; tránh cả sự quá khắt khe lẫn chủ nghĩa tự do mơ hồ; xin thái độ cởi mở, thiện cảm.",
+     "kinh_thanh": [
+      {
+       "ref": "Gđ 17,22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "thuyết phục những người này, họ là kẻ hay phân vân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Phải cố gắng cứu giúp họ khi tranh luận",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "b626e227024cad160bfd3647874de2496802fd8f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/007.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "một chủ nghĩa tự do quá lố rộng rãi",
+       "sha256": "c7bc827a8024efcc34b5318fa69f94817f414f341cbc7f42a28d371c9512709a",
+       "bam_dong": "8f5d7891d14b18b7aa4629eebf96a072dff00cc5"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hân hoan đón ngày Chúa trở lại",
+     "giai_thich": "Ngày Chúa trở lại đáng sợ cho người sống trong tội; người trong sạch thì hân hoan; bước đầu chuẩn bị là thống hối ngay.",
+     "kinh_thanh": [
+      {
+       "ref": "Gđ 17,24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "bảo tồn anh em vô tội và đặt anh em tinh toàn trước thiên nhan sáng láng của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ngày Chúa trở lại là ngày đáng khiếp sợ cho những ai đang sống trong tội lỗi",
+       "sha256": "abc0d876f4e3d3db3c1bfcd1e8effd2e8a7cd3676aede932c3da097bef45bf4d",
+       "bam_dong": "cf7a05b1df941d1559ee31d006b9111509c441f9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5086-I-II/005.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Bước đầu tiên cho công việc chuẩn bị đó phải bắt đầu ngay từ giờ này",
+       "sha256": "abc0d876f4e3d3db3c1bfcd1e8effd2e8a7cd3676aede932c3da097bef45bf4d",
+       "bam_dong": "9de66cfaa8e82f03240aba43960adda7854ee250"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm II: Bài đọc I Gđ 17,20b-25. Liên hệ với Tin Mừng là đề xuất của AI.",
+   "su_diep": "Trung thành với chân lý được trao và hy vọng vào lòng thương xót.",
+   "ap_dung": [
+    "Đọc lại Thư Giuđa và Kinh Tin Kính.",
+    "Mỗi ngày dành một phút thống hối."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm II; bài 005 có nhắc mốc năm 2000 nên chỉ lấy ý chung."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5086-I-II/loi-chua.json",
+  "sha256": "66daf4309fd0138a79183e1a2500c7c3a13b2c6a79e17ab971c19b955fec7997",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 14,
+  "van_tay": "7eebfdfcecf3b2a1553616e6d9e6479ceccc060bd9acf684b59f1e9f27422aab"
+ },
+ "van_tay_nguon": "7f989d49b98ef592add2af42bdeb655a75af1ecc5010b4685c95f7e5960ca536",
+ "ghi_luc": "2026-12-18T03:31:29.330Z"
+}
