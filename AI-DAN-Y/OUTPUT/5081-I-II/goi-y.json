@@ -1,0 +1,966 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5081-I-II",
+ "celebrationCode": "5081",
+ "ten_le": "Thứ Hai Tuần VIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 11 bài của thư mục (10 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mc 10,17-27 chung cho năm I và II; các bài giảng nguồn chỉ bàn Tin Mừng, không có bài về Bài đọc I (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5081-I-II/022.md",
+   "ly_do": "Trùng 99% với 024.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Còn thiếu một điều: chọn Chúa hơn của cải",
+   "chu_de": "Người thanh niên giữ trọn giới răn mà vẫn còn thiếu một điều: dám buông tay để theo Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,21",
+    "doan": "gospel",
+    "trich": "Ngươi chỉ còn thiếu một điều là ngươi hãy đi bán tất cả gia tài"
+   },
+   "luan_de": "Câu hỏi “phải làm gì để được sống đời đời” là câu hỏi của mọi người. Chúa Giêsu không bác bỏ việc giữ giới răn nhưng mời đi xa hơn: thực hành và từ bỏ để đi theo Người. Gợi ý này đi từ câu hỏi, tới chỗ thiếu, tới căn bệnh “không muốn đến mức”, rồi tới những trở ngại cụ thể hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu hỏi của mọi người, mọi thời",
+     "giai_thich": "Câu hỏi “tôi phải làm gì để được sống đời đời” không chỉ của chàng thanh niên xưa; ai thành thật với lương tâm cũng cảm nhận có sự sống bên kia cái chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,17",
+       "doan": "gospel",
+       "trich": "tôi phải làm gì để được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đây không phải là câu hỏi của chàng thanh niên giàu có thời Chúa Giêsu cách đây gần 2000 năm mà thôi",
+       "sha256": "8c582a94f4cfb12f7093014b2c22995d795cb5ae42e41198e410e4f5967d3579",
+       "bam_dong": "9852b57a03984f7a19155bf48e2b320a8fc89b4f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "là câu hỏi của mọi người, mọi thời đại",
+       "sha256": "8c582a94f4cfb12f7093014b2c22995d795cb5ae42e41198e410e4f5967d3579",
+       "bam_dong": "d00931beae6c4e7666dc83bfcb64a7b65fb881a8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giữ giới răn chưa đủ: cần thực hành",
+     "giai_thich": "Chàng thanh niên chỉ giữ các điều không làm hại ai. Kitô giáo đòi hơn nữa: làm điều tốt tích cực cho tha nhân và sống tin yêu phó thác vào Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,19",
+       "doan": "gospel",
+       "trich": "đừng ngoại tình, đừng giết người, đừng trộm cắp, đừng làm chứng gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Kitô giáo chứa đựng sự thực hành",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "5074e941079a536e64afc284610d817a5a80d43e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/013.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "việc tuân giữ lề luật mà thôi không bảo đảm cho ơn cứu rỗi của con người",
+       "sha256": "588c502d36cfaf987d291c122123dfdbf5b7a4e5352763d0e310b836d7c86874",
+       "bam_dong": "a29702a533084c9459a6b0c87a403457eb8a00a1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Căn bệnh “không muốn đến mức”",
+     "giai_thich": "Ai cũng muốn sống thánh thiện, nhưng ít người tha thiết đến mức chịu trả giá. Như em bé không chịu buông đồng tiền để rút tay khỏi bình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,22",
+       "doan": "gospel",
+       "trich": "sụ nét mặt và buồn rầu bỏ đi, vì anh ta có nhiều của cải"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tôi rất muốn được mang bản chất Kitô, nhưng tôi không muốn được nó nhiều đến mức đó",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "7014651a808be70bf4c66fd27431328dc14afd10"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "những đồng tiền con đang nắm ở trong tay rơi mất hết",
+       "sha256": "5467a64bc760fdf24dea4dcbc6eb131e5f2aa8e2d6e5e6d3da2d47b72c43b991",
+       "bam_dong": "93e05f1243ef368717888fe5901feeb287365aa1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đòi ta bỏ điều gì hôm nay?",
+     "giai_thich": "Có thể ta không có nhiều của cải, nhưng Chúa vẫn mời ta bỏ cách làm ăn bất chính, hận thù, tật xấu. Hình như ta sẵn sàng với Chúa, miễn là không phải từ bỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "rồi đến theo Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/005.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chúa đòi buộc chúng ta phải bỏ cách làm ăn bất chính, thiếu công bằng, thiếu Bác ái",
+       "sha256": "5467a64bc760fdf24dea4dcbc6eb131e5f2aa8e2d6e5e6d3da2d47b72c43b991",
+       "bam_dong": "8ddedc904aed3d43971f9157668a65c403d0293e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Hình như cái gì tôi cũng sẵn sàng với Chúa cả, miễn là tôi không phải từ bỏ",
+       "sha256": "3e361ecbca20484b91626cedccf03e55cf00768088af433226b0d43452dcbad0",
+       "bam_dong": "bf9b493047577e678c384d33ece37267ca6b3505"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Kim Chỉ Nam nhắc rằng bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón Lời và để Lời sinh hoa trái, rồi chuẩn bị cử hành Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,27",
+       "doan": "gospel",
+       "trich": "nhưng không phải đối với Thiên Chúa, vì Thiên Chúa làm được mọi sự"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,17-27 chung cho năm I và II. Bài đọc I khác nhau (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9); các bài giảng của thư mục chỉ bàn Tin Mừng nên không tự viết liên hệ với Bài đọc I.",
+   "su_diep": "Dám buông tay để được nắm lấy điều quý hơn.",
+   "ap_dung": [
+    "Nhìn lại: điều nào đang giữ tay mình không buông được?",
+    "Dành một khoản nhỏ hoặc một giờ trong tuần cho người cần giúp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cái nhìn của Chúa Giêsu: yêu mến, thách thức, tiếc thương",
+   "chu_de": "Chúa nhìn người thanh niên với tình yêu và không bỏ rơi; Người cũng đang nhìn mỗi chúng ta như thế.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,21",
+    "doan": "gospel",
+    "trich": "Bấy giờ Chúa Giêsu chăm chú nhìn người ấy và đem lòng thương"
+   },
+   "luan_de": "Bài giảng có thể đi theo cái nhìn của Chúa: yêu thương, thách thức, tiếc thương, rồi quay lại với người nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tiếng gọi của tình thương",
+     "giai_thich": "Chúa không giận anh ta mà yêu mến anh; lời mời bán gia tài bắt nguồn từ tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "Ngươi chỉ còn thiếu một điều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu không giận anh ta, nhưng lại yêu mến anh rất nhiều về điều ấy",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "e5cf8f06f03d3cfa2acb9a329bef86beb9dc09eb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/024.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài còn mời gọi anh tiến cao thêm một bước nữa",
+       "sha256": "3e361ecbca20484b91626cedccf03e55cf00768088af433226b0d43452dcbad0",
+       "bam_dong": "52595697e620f84f8ea004d8ed709305f47731eb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời thách thức hãy hy sinh",
+     "giai_thich": "Ánh mắt ấy kéo anh ra khỏi cuộc sống dư dả, ổn định để bước vào cuộc phiêu lưu của người Kitô hữu chân chính.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "đem bố thí cho người nghèo khó và ngươi sẽ có một kho báu trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Đây là cái nhìn để tìm cách kéo anh ta ra khỏi một đời sống dư dả",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "13082b212bbaab80fa6207d526c36011c978819e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nhưng đức tin là một cuộc phiêu lưu",
+       "sha256": "e212c1a9a7de458ce38ca35b34b52b5755bcab8d02d134cd7028e006e4a2d5c1",
+       "bam_dong": "2c95127743aba927bef561c60a286417120e806d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái nhìn buồn rầu và tiếc thương",
+     "giai_thich": "Chúa buồn khi thấy người ta tự chọn thất bại; Ngài tiếc anh khi anh bỏ đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,23",
+       "doan": "gospel",
+       "trich": "Lúc đó Chúa Giêsu nhìn chung quanh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Thiên Chúa chẳng bao giờ muốn nhìn chúng ta một cách đau buồn",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "62110494d8faf021dbf9dd7083220d96582b579e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/024.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài cũng tiếc anh",
+       "sha256": "3e361ecbca20484b91626cedccf03e55cf00768088af433226b0d43452dcbad0",
+       "bam_dong": "53256c8cb388f7d17221658c46c1a73ed9628e71"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa cũng đang nhìn tôi hôm nay",
+     "giai_thich": "Nếu tôi không từ bỏ và không nhất quyết theo Ngài, tôi cũng làm Ngài thất vọng như anh thanh niên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,22",
+       "doan": "gospel",
+       "trich": "buồn rầu bỏ đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/024.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Bây giờ Chúa cũng đang chăm chú nhìn tôi bằng cái nhìn đậm đà yêu thương",
+       "sha256": "3e361ecbca20484b91626cedccf03e55cf00768088af433226b0d43452dcbad0",
+       "bam_dong": "ee051ce53c83fc58fc11e85a739a986de653cf6a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "thì thái độ của chúng ta sẽ ra sao",
+       "sha256": "5467a64bc760fdf24dea4dcbc6eb131e5f2aa8e2d6e5e6d3da2d47b72c43b991",
+       "bam_dong": "074cbb94fac9476e8558a10daf849e7a7997b748"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,17-27 chung cho năm I và II. Bài đọc I khác nhau (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9); các bài giảng của thư mục chỉ bàn Tin Mừng nên không tự viết liên hệ với Bài đọc I.",
+   "su_diep": "Lời mời của Chúa luôn đi cùng cái nhìn yêu thương.",
+   "ap_dung": [
+    "Cầu nguyện thinh lặng, để Chúa nhìn mình và nghe điều Người mời.",
+    "Khi cảm thấy buồn vì phải từ bỏ, hãy nhớ Chúa đang nhìn mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Của cải: gắn lòng, giá cả và trách nhiệm",
+   "chu_de": "Của cải không xấu nhưng dễ trói lòng, làm ta quên giá trị và bỏ mất người nghèo.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,23",
+    "doan": "gospel",
+    "trich": "Những người giàu có vào nước Thiên Chúa khó biết bao"
+   },
+   "luan_de": "Gợi ý này lấy lời “khó chứ không phải không thể” làm trục: nêu nguy cơ (gắn lòng, giá cả), trách nhiệm và việc chia sẻ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khó chứ không phải không thể",
+     "giai_thich": "Hình ảnh lạc đà chui qua lỗ kim nói về khó khăn lớn, không phải lời tuyên án; có Giakêu là chứng nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,25",
+       "doan": "gospel",
+       "trich": "Con lạc đà chui qua lỗ kim còn dễ hơn người giàu có vào nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Điều mà Chúa muốn nói đây, không phải là Chúa nói không thể được",
+       "sha256": "7bc44eafa6aaf80750bcb4aa1d3b101475d4ba47bcea0f1155d8446075fd9ed4",
+       "bam_dong": "0ac89bab173de1151ca775efad97f2644cbc9e13"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Khó chứ không phải là không thể được",
+       "sha256": "e212c1a9a7de458ce38ca35b34b52b5755bcab8d02d134cd7028e006e4a2d5c1",
+       "bam_dong": "552f9ef252b455e8d58410dcdd98936fe773ddb9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của cải gắn chặt tấm lòng vào đời này",
+     "giai_thich": "Càng có nhiều, càng khó nghĩ đến chuyện rời bỏ; nhưng của cải không cần thiết nơi “trời mới đất mới”.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,24",
+       "doan": "gospel",
+       "trich": "những kẻ cậy dựa vào tiền bạc, thật khó mà vào nước Thiên Chúa biết bao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Của cải vật chất có khuynh hướng gắn chặt tấm lòng người ta vào đời này",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "184ae9f843259caf9489997446785f82c69128c6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "thì đều không cần thiết ở nơi ấy",
+       "sha256": "49ef0ead42aa689ce8a8052003f5d4a81a7e3f5b6e492485304708e0ea0feadd",
+       "bam_dong": "01c2b0d03577bd43945823492e9f0baa16bfafcc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết giá cả mà quên giá trị",
+     "giai_thich": "Người chỉ nghĩ đến tiền sẽ quên có những điều vô giá không mua được, và sự sống đời đời không phải để bán.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "ngươi sẽ có một kho báu trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "người ấy sẽ chỉ biết có giá cả mà không biết đến giá trị",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "95bf9503d4204e2c2d61a02f13f57156bd6ee2dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Sự sống đời đời không phải để bán",
+       "sha256": "49ef0ead42aa689ce8a8052003f5d4a81a7e3f5b6e492485304708e0ea0feadd",
+       "bam_dong": "fbe4696f717013dbf220ac72508611a41b78728e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Của cải là trách nhiệm: người quản lý của Chúa",
+     "giai_thich": "Càng có nhiều càng có trách nhiệm; của cải thành sự dữ khi khép kín tim và ngăn ta yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,23",
+       "doan": "gospel",
+       "trich": "Những người giàu có vào nước Thiên Chúa khó biết bao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Càng có nhiều bao nhiêu, người ấy càng có trách nhiệm bấy nhiêu",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "d4bdb8d19a15251af104f20b55c162cd23f369aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/013.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "khi nó ngăn cản chúng ta sống yêu thương và quảng đại",
+       "sha256": "588c502d36cfaf987d291c122123dfdbf5b7a4e5352763d0e310b836d7c86874",
+       "bam_dong": "a920e13ade48a617a07108030a9be1373db5397f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giàu không phải là tội, không chia sẻ mới là tội",
+     "giai_thich": "Câu chuyện thanh niên cật vấn ta trước người đói khổ hôm nay; chia sẻ là cách từ bỏ vì nước trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "đem bố thí cho người nghèo khó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Giàu mà không biết chia sẻ mới là một cái tội",
+       "sha256": "e212c1a9a7de458ce38ca35b34b52b5755bcab8d02d134cd7028e006e4a2d5c1",
+       "bam_dong": "56396fe76b3e677675e0529f310cebea2d6f028d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chia sẻ là một cách tử bỏ vì nước trời",
+       "sha256": "e212c1a9a7de458ce38ca35b34b52b5755bcab8d02d134cd7028e006e4a2d5c1",
+       "bam_dong": "996e9498eabd3f83c417e765d88c938ddcd4d3e2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,17-27 chung cho năm I và II. Bài đọc I khác nhau (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9); các bài giảng của thư mục chỉ bàn Tin Mừng nên không tự viết liên hệ với Bài đọc I.",
+   "su_diep": "Của cải là phương tiện để cho đi, không phải nơi đặt lòng.",
+   "ap_dung": [
+    "Xem xét một khoản chi tuần này: có thể chia sẻ với người nghèo không?",
+    "Tạ ơn Chúa vì những gì mình có và dùng cho người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI; ví dụ tiến sĩ Johnson và thư người vợ nuôi cừu do bài 003 nêu, không dùng."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lý tưởng là một Con Người: “Hãy đến theo Ta”",
+   "chu_de": "Lý tưởng của người trẻ trước hết là gắn bó với Chúa Giêsu, không phải hoàn thành công việc.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,21",
+    "doan": "gospel",
+    "trich": "rồi đến theo Ta"
+   },
+   "luan_de": "Người thanh niên có lý tưởng đẹp nhưng hiểu sai: anh tìm một việc để khẳng định mình, còn Chúa mời anh gắn bó với một Con Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người trẻ thích sống lý tưởng",
+     "giai_thich": "Anh đáng mến vì ước vọng thăng tiến có cơ sở; anh quỳ gối, chạy đến, cho thấy lòng hăng say.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,17",
+       "doan": "gospel",
+       "trich": "một người chạy lại, quỳ gối xuống trước Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ước vọng thăng tiến của anh có cơ sở hẳn hoi",
+       "sha256": "cf879f60ca2bbf5fa40ecfee2f956322a039922bf69eaaf8b0483738b39a5aa9",
+       "bam_dong": "49377da20cfe0add62b5b2fd575e8cc03a006764"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "việc đó chứng tỏ lòng hăng say và quyết tâm của tuổi trẻ",
+       "sha256": "5467a64bc760fdf24dea4dcbc6eb131e5f2aa8e2d6e5e6d3da2d47b72c43b991",
+       "bam_dong": "03454ff09f5d687627cf357465ce4cf0f420ed4c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải một công việc mà là một Con Người",
+     "giai_thich": "Chúa đề nghị anh không phải một công tác để chu toàn mà là Chính Ngài để gắn bó, và để gắn bó phải từ bỏ cả điều quý nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "rồi đến theo Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Giêsu đã đề ra cho anh không phải một công tác để chu toàn mà là một con người để anh gắn bó",
+       "sha256": "cf879f60ca2bbf5fa40ecfee2f956322a039922bf69eaaf8b0483738b39a5aa9",
+       "bam_dong": "c850c195684752c1d768b75ad4bdbfccdb9aea38"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/008.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Giêsu đã giới thiệu mình là lý tưởng ấy",
+       "sha256": "cf879f60ca2bbf5fa40ecfee2f956322a039922bf69eaaf8b0483738b39a5aa9",
+       "bam_dong": "fc9e1fbb7e9a2810bc77be81f52b1eb6bbe725ad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sự sống đời đời không mua bằng tiền",
+     "giai_thich": "Câu hỏi “phải đặt giá nào” kiểu người kinh doanh; sự sống không đổi bằng tiền mà phải rũ bỏ mọi khế sở hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,18",
+       "doan": "gospel",
+       "trich": "Chẳng có ai là nhân lành, trừ một mình Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tiền bạc là chìa khóa vàng mở cửa nào cũng được, trừ cửa Nước trời",
+       "sha256": "7bc44eafa6aaf80750bcb4aa1d3b101475d4ba47bcea0f1155d8446075fd9ed4",
+       "bam_dong": "44b97a027d77fbb3f24a3488def79ee940e57571"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tiền của anh có chưa phải là gia nghiệp thật",
+       "sha256": "e212c1a9a7de458ce38ca35b34b52b5755bcab8d02d134cd7028e006e4a2d5c1",
+       "bam_dong": "215ebc987b883fa783555decc16e734572b06f21"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Niềm vui của người theo Chúa, nỗi buồn của người từ chối",
+     "giai_thich": "Ai từ bỏ để theo Chúa hưởng niềm vui; ai bám vật chất sẽ gặp u buồn và thất bại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,22",
+       "doan": "gospel",
+       "trich": "buồn rầu bỏ đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/023.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Ai từ bỏ chính mình và thế gian vì muốn theo Đức Kitô sẽ hưởng được niềm vui",
+       "sha256": "7a9b00b23f0bf8faabbc42aa808f7de91d99d066b51da703e33d973cddc0d98b",
+       "bam_dong": "f380f5968ff52b9c13a0e9c9fdddcb2383dbe01d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/023.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "tôi hoàn toàn vui sướng khi đáp lại lời mời gọi của Đức Kitô",
+       "sha256": "7a9b00b23f0bf8faabbc42aa808f7de91d99d066b51da703e33d973cddc0d98b",
+       "bam_dong": "c5871c6d9d3600f5b061de53d5bcfa1e930c9a9d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,17-27 chung cho năm I và II. Bài đọc I khác nhau (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9); các bài giảng của thư mục chỉ bàn Tin Mừng nên không tự viết liên hệ với Bài đọc I.",
+   "su_diep": "Người theo Chúa không chỉ làm việc cho Chúa mà sống với Chúa.",
+   "ap_dung": [
+    "Tự hỏi: lý tưởng của tôi là một công việc hay là Chúa Giêsu?",
+    "Dành thời gian cầu nguyện trước khi chọn một dấn thân."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ai có thể được cứu? Ơn cứu độ là hồng ân",
+   "chu_de": "Cứu độ không do sức người hay của cải mà do Thiên Chúa; điều không thể với người thì Chúa làm được.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,27",
+    "doan": "gospel",
+    "trich": "nhưng không phải đối với Thiên Chúa, vì Thiên Chúa làm được mọi sự"
+   },
+   "luan_de": "Phản ứng sửng sốt của các môn đệ cho thấy quan niệm giàu có là phúc. Chúa đảo ngược tiêu chuẩn đó và đặt ơn cứu độ nơi ân huệ của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giàu có không phải là dấu được Chúa chúc phúc",
+     "giai_thich": "Người Do Thái cho rằng thịnh vượng là bằng chứng Chúa chúc phúc; Chúa Giêsu đảo ngược bậc thang giá trị ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,26",
+       "doan": "gospel",
+       "trich": "Các môn đệ kinh ngạc vì những lời đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Họ tin thật giản dị rằng sự hưng thịnh là dấu hiệu chứng tỏ một người tốt",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "20553e36a2403acf4d5ebec0fcfe6609389cd712"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu sửa sai quan niệm duy vật đó của người Do thái",
+       "sha256": "588c502d36cfaf987d291c122123dfdbf5b7a4e5352763d0e310b836d7c86874",
+       "bam_dong": "15f1d0626b436e5061440cc7e38ca43b8c95626c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cứu độ là ân huệ, không phải thành tích",
+     "giai_thich": "Không ai nhờ cố công mà được cứu; cần hồng ân Thiên Chúa, như lời “Không có Ta, các con không làm gì được”.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,27",
+       "doan": "gospel",
+       "trich": "loài người thì không thể được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/003.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Nhưng sự cứu rỗi vốn là ân huệ của Thiên Chúa",
+       "sha256": "75f097fc28dfa95b6ad0f5b53d6a29272131ab54258557d2c7623bc38b963332",
+       "bam_dong": "2f29711476fb9ab5b1611ab094a7a4132e002afb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "cần hồng ân Thiên Chúa để được cứu độ",
+       "sha256": "7bc44eafa6aaf80750bcb4aa1d3b101475d4ba47bcea0f1155d8446075fd9ed4",
+       "bam_dong": "9f9e70674b42832b9be3f371cc6a6f7ca7c1cc4c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng từ bỏ theo thánh ý Chúa",
+     "giai_thich": "Chúa ban cho mỗi người một phương tiện; ta sinh ra và ra đi tay trắng, nên sống với tấm lòng từ bỏ theo Thiên ý.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,25",
+       "doan": "gospel",
+       "trich": "Con lạc đà chui qua lỗ kim"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Cho hay rằng cái khó và nước trời không khác gì hơn là tấm lòng tham sân si",
+       "sha256": "7bc44eafa6aaf80750bcb4aa1d3b101475d4ba47bcea0f1155d8446075fd9ed4",
+       "bam_dong": "24f63f8e1ce386a8d005ac044cd6056b223ae1d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "hãy có một tấm lòng từ bỏ hoàn toàn như Thiên ý",
+       "sha256": "7bc44eafa6aaf80750bcb4aa1d3b101475d4ba47bcea0f1155d8446075fd9ed4",
+       "bam_dong": "bc9be4b0e80d67c7392a57379751cd4f8dbcd9e9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Của cải thành dụng cụ phục vụ",
+     "giai_thich": "Chúa không dạy khinh thường của cải; điều Ngài cảnh báo là khi của cải không dùng để phục vụ tha nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,21",
+       "doan": "gospel",
+       "trich": "đem bố thí cho người nghèo khó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/013.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "là một lời mời gọi cách mạng, có sức biến đổi thế giới",
+       "sha256": "588c502d36cfaf987d291c122123dfdbf5b7a4e5352763d0e310b836d7c86874",
+       "bam_dong": "477ce7d451acb2a2afdd44129952e599f6e668fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5081-I-II/023.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Nào có ích gì cho con người nếu chiếm được vũ trụ mà mất linh hồn",
+       "sha256": "7a9b00b23f0bf8faabbc42aa808f7de91d99d066b51da703e33d973cddc0d98b",
+       "bam_dong": "7cf04b88c12d779d7750ecbb7c0a7454b748d0f6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,17-27 chung cho năm I và II. Bài đọc I khác nhau (năm I: Hc 17,20-28; năm II: 1 Pr 1,3-9); các bài giảng của thư mục chỉ bàn Tin Mừng nên không tự viết liên hệ với Bài đọc I.",
+   "su_diep": "Điều con người không làm được thì Thiên Chúa làm được.",
+   "ap_dung": [
+    "Xin ơn Chúa trước một việc mình thấy không thể làm.",
+    "Dùng một phần của mình giúp người nghèo như một hành vi tin cậy."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5081-I-II/loi-chua.json",
+  "sha256": "371eb957d40832a0681b81c21c7691ed75987c66a45b68ca183b795e2b389939",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 11,
+  "so_doc_lap": 10,
+  "van_tay": "5407de2596adb7c12f3c5540f0839c459da8091121ff8f215b0e743f50c31aae"
+ },
+ "van_tay_nguon": "c3421a2737209e2f0beb6d846c6f5670112e6f0aee6176c316e91cc3b25ac974",
+ "ghi_luc": "2026-12-18T03:21:48.575Z"
+}
