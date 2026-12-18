@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-18T04:19:28.193Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-18T04:20:21.652Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 371 · ✅ Xong 220 · 🛠️ Đang làm 1.
 
@@ -177,14 +177,14 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5096-I-II | Thứ Bảy Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-18 |
 | 5101-I-II | Thứ Hai Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 6 | da-duyet: 5 | 2026-12-18 |
 | 5102-I-II | Thứ Ba Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 11 | da-duyet: 5 | 2026-12-18 |
-| 5103-I-II | Thứ Tư Tuần X Mùa Thường Niên | ✅ Xong | 5 | 24 | 8 | draft: 5 | 2026-12-18 |
-| 5104-I-II | Thứ Năm Tuần X Mùa Thường Niên | ✅ Xong | 5 | 24 | 9 | draft: 5 | 2026-12-18 |
-| 5105-I-II | Thứ Sáu Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 18 | draft: 5 | 2026-12-18 |
-| 5106-I-II | Thứ Bảy Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | draft: 5 | 2026-12-18 |
-| 5111-I-II | Thứ Hai Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | draft: 5 | 2026-12-18 |
-| 5112-I-II | Thứ Ba Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 10 | draft: 5 | 2026-12-18 |
-| 5113-I-II | Thứ Tư Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 7 | draft: 5 | 2026-12-18 |
-| 5114-I-II | Thứ Năm Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 9 | draft: 5 | 2026-12-18 |
+| 5103-I-II | Thứ Tư Tuần X Mùa Thường Niên | ✅ Xong | 5 | 24 | 8 | da-duyet: 5 | 2026-12-18 |
+| 5104-I-II | Thứ Năm Tuần X Mùa Thường Niên | ✅ Xong | 5 | 24 | 9 | da-duyet: 5 | 2026-12-18 |
+| 5105-I-II | Thứ Sáu Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 18 | da-duyet: 5 | 2026-12-18 |
+| 5106-I-II | Thứ Bảy Tuần X Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-18 |
+| 5111-I-II | Thứ Hai Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-18 |
+| 5112-I-II | Thứ Ba Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 10 | da-duyet: 5 | 2026-12-18 |
+| 5113-I-II | Thứ Tư Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 7 | da-duyet: 5 | 2026-12-18 |
+| 5114-I-II | Thứ Năm Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 9 | da-duyet: 5 | 2026-12-18 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
