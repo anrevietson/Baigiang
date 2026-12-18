@@ -1,0 +1,1116 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5096-I-II",
+ "celebrationCode": "5096",
+ "ten_le": "Thứ Bảy Tuần IX Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 19 bài của thư mục (khoảng 8 bài độc lập có nội dung tiếng Việt, nhiều bài chỉ vài dòng tiếng Anh; bài 044 và 045 có phần lẫn nội dung khác) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mc 12,38-44 chung; Bài đọc I khác nhau (năm I: Tb 12,1-5.20; năm II: 2 Tm 4,1-8); hai bài đọc này chỉ có bài 006 (Noël Quesson)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5096-I-II/027.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/028.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/030.md",
+   "ly_do": "Bản chú giải tiếng Anh dài, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/033.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/034.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/035.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/036.md",
+   "ly_do": "Tiếng Anh, vài dòng, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5096-I-II/047.md",
+   "ly_do": "Trùng một phần 68% với 006.md, kèm mục lục sách"
+  },
+  {
+   "duong_dan": "5096-I-II/049.md",
+   "ly_do": "Trùng 100% với 056.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Luật sĩ phô trương và hòm tiền Đền thờ: hai bức tranh đối lập",
+   "chu_de": "Chúa Giêsu cảnh giác dân chúng về các luật sĩ giả hình rồi chỉ cho thấy bà góa nghèo trước hòm tiền.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,38",
+    "doan": "gospel",
+    "trich": "Các ngươi hãy coi chừng bọn luật sĩ"
+   },
+   "luan_de": "Gợi ý theo bố cục đoạn Tin Mừng: lời cảnh giác, bốn thói xấu, nuốt tài sản các bà góa, rồi hòm tiền.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai hình ảnh đối chọi nhau",
+     "giai_thich": "Luật sĩ cao sang, áo thụng, ghế nhất nhưng bên trong kiêu căng, tham lam; bà góa nghèo tiền mà giàu lòng; Tin Mừng đặt hai hình ảnh cạnh nhau để so sánh đạo đức giả và đạo đức thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,38",
+       "doan": "gospel",
+       "trich": "Các ngươi hãy coi chừng bọn luật sĩ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/056.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Có hai hình ảnh rất đối chọi nhau trong đoạn Tin Mừng này",
+       "sha256": "1f02599d025955526183984d1d48b0ca31dedb7bdc67dd0a0fa34244fd792079",
+       "bam_dong": "35b979f74fbb1ff4aed7aab97e9e36940add663a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "để nói lên sự tương phản giữa sự đạo đức giả và đạo đức đích thật",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "178b208badafaf7c48f2bc52552332ef54f62e99"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Áo thụng, lời chào, ghế nhất",
+     "giai_thich": "Chúa nêu ba thói xấu: thích khoe khoang với áo thụng dài, chuộng hư danh được bái chào ngoài công trường, tham chức phận quyền cao nơi ghế nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,38",
+       "doan": "gospel",
+       "trich": "Họ thích đi lại trong bộ áo thụng, ưa được bái chào ngoài công trường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Áo thụng là loại áo choàng dài phết đất",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "adeb697d25bae477bbd8c8aea4c61c46c8e79056"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Đây là thói xấu tham chức phận quyền cao",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "f6ab79d89fb3b46b2ed4988c8fce3aacc6f1c407"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nuốt tài sản các bà góa bằng kinh dài",
+     "giai_thich": "Các bà góa dễ tin nên bị lợi dụng; cầu nguyện lâu giờ chỉ là vỏ ngoài; thái độ ấy phát xuất từ quan niệm bùa chú về Thiên Chúa; họ sẽ bị kết án nghiêm nhặt hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,40",
+       "doan": "gospel",
+       "trich": "Họ giả bộ đọc những kinh dài để nuốt hết tài sản của các bà goá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Các bà goá thường là những người dốt nát, đơn sơ, nhẹ dạ",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "cd46844b8c1e1ec4e702c318c779494e331e21a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/011.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Họ nới rộng thể kinh và làm bộ đọc kinh cầu nguyện lâu giờ",
+       "sha256": "08dbb1836068e52e5cf2b090f9852a24abf358aea10653926d2c926d4cee22ca",
+       "bam_dong": "00ce2cfc4744f4dadd8daf60619ebbce5131026a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa ngồi đối diện hòm tiền",
+     "giai_thich": "Người Do Thái quen dâng tiền vào Đền thờ, nhất là các ngày đại lễ; Chúa ngồi quan sát xem dân chúng bỏ tiền vào hòm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu ngồi đối diện với hòm tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thường nhật và nhất là trong các ngày đại lễ, người Do thái có thói quen dâng cúng tiền vào Đền thờ",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "07be21c74e0cf6bf4a2a78655e4e1b73633835cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "Người quan sát xem dân chúng bỏ tiền vào đó ra sao",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "02a2bc87dbbb3cf2efdd8a4192f030ed7f6bd8d3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "Thầy nói thật với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,38-44 chung cho năm I và II; Bài đọc I khác nhau (năm I: Tb 12,1-5.20; năm II: 2 Tm 4,1-8), xem gợi ý 04 và 05.",
+   "su_diep": "Chúa nhìn vào lòng, không nhìn vào áo.",
+   "ap_dung": [
+    "Hỏi mình: điều gì tôi làm để được người khác nhìn thấy?",
+    "Đọc Mc 12,38-44 và so sánh hai hình ảnh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bà góa nghèo cho tất cả những gì mình có",
+   "chu_de": "Hai đồng xu của bà góa nặng hơn nhiều của dư thừa vì bà cho cả cái cần thiết, cả tấm lòng, cả chính mình.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,42",
+    "doan": "gospel",
+    "trich": "Chợt có một bà goá nghèo đến bỏ hai đồng tiền là một phần tư xu"
+   },
+   "luan_de": "Gợi ý đi từ giá trị của hai đồng xu, dư thừa và túng thiếu, tín thác vào Chúa, hình ảnh Thiên Chúa trao ban chính mình, và Mẹ Têrêxa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thấy tấm lòng chứ không thấy hai đồng xu",
+     "giai_thich": "Chúa chỉ cho các môn đệ thấy tấm lòng quý giá; tỉ lệ giữa số dâng và tài sản làm bà vượt lên người bỏ nhiều.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,42",
+       "doan": "gospel",
+       "trich": "Chợt có một bà goá nghèo đến bỏ hai đồng tiền là một phần tư xu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/009.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Không phải là thấy hai đồng xu rơi vào thùng tiền nhưng là thấy tấm lòng quí giá",
+       "sha256": "9d74c6cecaba1561e88899527479c63d1576dcc8575c8d16645799c75ac4a606",
+       "bam_dong": "e11e2d0c23f7a7da1b9c62d3eed6b727691de4a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Dù tổng số tiền dâng cúng nhỏ nhất, bà goá nghèo này đã bỏ nhiều hơn hết",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "61105eb8f892fcf32ef799142886aef6531c14b2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dư thừa và túng thiếu",
+     "giai_thich": "Người giàu cho từ chỗ dư; bà cho từ chỗ thiếu; vượt bức tường của cái dư thừa khó hơn vượt bức tường âm thanh; xin giúp ta chia sẻ cái dư cho người túng thiếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "bỏ của mình dư thừa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "Tôi cần phải suy gẫm tới hai từ dư thừa và túng thiếu",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "b0cb834b48f458f36cda7ff5f26fa0e660ef7489"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Vượt qua bức tường của cái dư thừa",
+       "sha256": "665595d142f742a6de12b0ee598a7e5e4e5513b2d933cfdc276bfadeac63ce99",
+       "bam_dong": "c233badf2e21970790652763afee7c58f23de89c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tín thác vào Thiên Chúa quan phòng",
+     "giai_thich": "Bà dâng tất cả nên đặt hết niềm hy vọng vào Chúa: cơm ăn, áo mặc, cuộc sống hôm nay và ngày mai; bà không nghĩ đến chu toàn lề luật mà nghĩ Chúa xứng đáng nhận tất cả.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "còn bà này đang túng thiếu, đã bỏ tất cả những gì mình có để nuôi sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bà đem dâng tất cả để hoàn toàn đặt mình dưới sự quan phòng của Thiên Chúa",
+       "sha256": "9d74c6cecaba1561e88899527479c63d1576dcc8575c8d16645799c75ac4a606",
+       "bam_dong": "41fade46b6b59876e41d1f52b7010e800e7a2595"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/045.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "Bà dâng tất cả những gì mình có để nuôi sống chứng tỏ rằng bà đã đặt mình",
+       "sha256": "57c0b0cadd2360b3a4aad21f0d8a21a74408903580b927e9a99d25f489bdb273",
+       "bam_dong": "41c25f76335a05a5c2b634b0a9ae52ec0250b616"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hình ảnh của Thiên Chúa",
+     "giai_thich": "Thiên Chúa không cho từ chỗ dư mà trao ban chính bản thân; bà góa mang hình ảnh ấy; Phaolô nói Đức Kitô giàu sang đã trở nên nghèo vì ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "Người liền gọi các môn đệ và bảo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu dường như đã dựng nơi tâm hồn bà hình ảnh của chính Thiên Chúa",
+       "sha256": "f0bafd4e3417ed1e7a837427c06f0cc6ddabf1a1f1934a7bece6b478e6f25e68",
+       "bam_dong": "0d402bf33b315c7a4bb2f0b3550df3861ded6bb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "Đó chính là hình ảnh của Thiên Chúa",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "1fb8e577cc3f1d27ac98c5d65f700cc66b671e95"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mẹ Têrêxa: giàu vì trao ban chính mình",
+     "giai_thich": "Mẹ không mang tiền của mà trao ban chính mình; không ai giàu hơn Mẹ; câu hỏi lớn: khi nhắm mắt xuôi tay ta mang theo được gì?",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "goá nghèo này đã bỏ nhiều hơn hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Mẹ Têrêxa Calcutta khi đến khu phố nghèo ở ngoại ô Ấn độ không có một đồng xu dính túi",
+       "sha256": "f0bafd4e3417ed1e7a837427c06f0cc6ddabf1a1f1934a7bece6b478e6f25e68",
+       "bam_dong": "1e99776b2129a347d1db1f293ee3afaa84505a36"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đâu là giá trị đích thực của cuộc sông con người",
+       "sha256": "f0bafd4e3417ed1e7a837427c06f0cc6ddabf1a1f1934a7bece6b478e6f25e68",
+       "bam_dong": "2e642c8b7014353f091a861f40e7f45d60471c77"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,38-44 chung cho năm I và II; Bài đọc I khác nhau (năm I: Tb 12,1-5.20; năm II: 2 Tm 4,1-8), xem gợi ý 04 và 05.",
+   "su_diep": "Cho đến cả chính mình mới là của lễ đẹp lòng Chúa.",
+   "ap_dung": [
+    "Chọn cho đi một điều “cần thiết” chứ không chỉ cái dư.",
+    "Cảm tạ Chúa vì những ai đã trao ban hết mình cho tôi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bề ngoài và bề trong: giả hình, đạo đức đích thực và cách cho",
+   "chu_de": "Chúa kết án gắt gao một điều: sự giả hình; người Kitô hữu cần “có trong” chứ không chỉ “có ngoài”.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,40",
+    "doan": "gospel",
+    "trich": "Họ sẽ bị kết án nghiêm nhặt hơn"
+   },
+   "luan_de": "Gợi ý bàn về bề ngoài và bề trong: đừng xét theo bề ngoài, sống thật, câu chuyện hai người bộ hành, cách làm phúc đích thực và cảnh giác khỏi chia thế giới thành người nghèo tốt kẻ giàu xấu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng xét theo bề ngoài",
+     "giai_thich": "Xã hội đầy đồ giả, lời nói hoa mỹ dễ làm lóa mắt; Chúa dạy đừng cứ bề ngoài mà đoán xét.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,38",
+       "doan": "gospel",
+       "trich": "Họ thích đi lại trong bộ áo thụng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/002.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Chúa Giêsu cũng đã dạy các môn đệ: đừng cứ bề ngoài mà đoán xét",
+       "sha256": "ba5f872faa3ca1ee2be3007d68913f3f54591245e76e0664b82f69d30504d5ed",
+       "bam_dong": "95a7eeef54cf4d991be4ecd586596f673f7404b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta đang sống trong một xã hội đầy dẫy sự lừa đảo",
+       "sha256": "ba5f872faa3ca1ee2be3007d68913f3f54591245e76e0664b82f69d30504d5ed",
+       "bam_dong": "95966ef9afdba9bb5a19629534251a505eb3f110"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống thật cần can đảm",
+     "giai_thich": "Sống thật nhiều khi phải bất chấp dư luận và bị chê là dại; Chúa bảo coi chừng đừng chỉ lo tô vẻ bề ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,40",
+       "doan": "gospel",
+       "trich": "Họ sẽ bị kết án nghiêm nhặt hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Sống thật rất khó",
+       "sha256": "ba5f872faa3ca1ee2be3007d68913f3f54591245e76e0664b82f69d30504d5ed",
+       "bam_dong": "ce5d3c6e026e7d8c24cfa0e40e9fb0b90fe7ae42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/056.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "coi chừng đừng chỉ lo tô vẻ bề ngoài",
+       "sha256": "1f02599d025955526183984d1d48b0ca31dedb7bdc67dd0a0fa34244fd792079",
+       "bam_dong": "187e5c9a69853791bcf468f4c751395563593c79"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "“Có trong mà không có ngoài”",
+     "giai_thich": "Hai người bộ hành trong miếu: người Kitô không đeo thánh giá lại “có trong”; người mang thánh giá mà thiếu đức tin chỉ “có ngoài”.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,39",
+       "doan": "gospel",
+       "trich": "chiếm những ghế nhất trong hội đường và trong đám tiệc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/044.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Người này có trong mà không có ngoài",
+       "sha256": "1876b0f476d0c111df89cdc65cacf95f4ac40b3e06868255ac4de636466d8e17",
+       "bam_dong": "521df86e0c399de317fd5ee9cbc444be3d834357"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "liệu tâm hồn chúng ta có đích thực là tâm hôn kitô hữu không",
+       "sha256": "ecaf5e940a5b993b819995018da5883959d6d58eef487826e15af6592fc83fba",
+       "bam_dong": "2a1fa885fd3deabb65009f137543c68defcc7e14"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm phúc bằng tình yêu, không khoe",
+     "giai_thich": "Tin Mừng đòi làm phúc vô vị lợi, không khoe khoang, không mong đền đáp; phải có tình yêu, nếu không mọi giúp đỡ mất ý nghĩa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "có lắm người giàu bỏ nhiều tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu đòi hỏi phải làm phúc bố thí với tinh thần hoàn toàn vô vị lợi",
+       "sha256": "9d74c6cecaba1561e88899527479c63d1576dcc8575c8d16645799c75ac4a606",
+       "bam_dong": "730cb60a373d7f5c038ce182458d11aac09e06ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Làm phúc phải có tình yêu",
+       "sha256": "9d74c6cecaba1561e88899527479c63d1576dcc8575c8d16645799c75ac4a606",
+       "bam_dong": "8deb774791d9c4d655585fa890c909716fcd840a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không chia thế giới thành nghèo tốt và giàu xấu",
+     "giai_thich": "Không nên kết luận nghèo thì quảng đại, giàu thì bủn xỉn; điều Chúa nói là Nước Trời của những ai hiến mạng sống cho tha nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "Thầy nói thật với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tuy nhiên sẽ là lầm lạc khi đưa ra kết luận rằng",
+       "sha256": "665595d142f742a6de12b0ee598a7e5e4e5513b2d933cfdc276bfadeac63ce99",
+       "bam_dong": "1c646a84add6ed659b79514189d0833a39a34abc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nước Trời là của những ai hiến mạng sống mình cho tha nhân",
+       "sha256": "665595d142f742a6de12b0ee598a7e5e4e5513b2d933cfdc276bfadeac63ce99",
+       "bam_dong": "52067a1a2fce5b18ffa7e5e70494af866d5fe357"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,38-44 chung cho năm I và II; Bài đọc I khác nhau (năm I: Tb 12,1-5.20; năm II: 2 Tm 4,1-8), xem gợi ý 04 và 05.",
+   "su_diep": "Chúa nhìn vào bên trong; hãy sống thật.",
+   "ap_dung": [
+    "Xét mình: phần nào của đời đạo của tôi chỉ là vẻ ngoài?",
+    "Làm một việc bác ái kín đáo trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Biết ơn, chia sẻ và thử thách thanh luyện (Tb 12)",
+   "chu_de": "Thiên thần Raphael tiết lộ: cầu nguyện, ăn chay, bố thí quý hơn kho vàng; Tôbia được thử thách vì đẹp lòng Chúa.",
+   "loi_chua_nen": {
+    "ref": "Tb 12,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chúng ta phải tặng cái gì cho người thánh thiện đi với con"
+   },
+   "luan_de": "Bài đọc I năm I; gợi ý chỉ dựa vào bài 006 (Noël Quesson). Liên hệ với Tin Mừng là đề xuất của AI: cho đi và bố thí, như bà góa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết ơn và sòng phẳng",
+     "giai_thich": "Tôbia hỏi tặng gì cho người đồng hành; trong thế giới chạy theo lợi nhuận vẫn còn những người biết ơn; hãy chú ý những lời cám ơn mình đã nói.",
+     "kinh_thanh": [
+      {
+       "ref": "Tb 12,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúng ta phải tặng cái gì cho người thánh thiện đi với con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "vẫn còn những người có khả năng biết ơn, và sòng phẳng",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "0daba2a577738394f66822160a8484724a4290d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chú ý tới những lời",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "96b96ae2e9d0ca69cb3bd3dbbb5e24b1961b10ee"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu nguyện, ăn chay, bố thí hơn kho vàng",
+     "giai_thich": "Hỏi mình có tin điều đó không: chỗ đứng của cầu nguyện, khắc khổ và chia sẻ; chia sẻ là chịu túng thiếu vì tha nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Tb 12,1-5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "cầu nguyện, ăn chay, bố thí, thì tốt hơn là cất giấu kho vàng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tôi cần xác tín về điều đó thật sự không",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "e81de42adde4e01c6ac27302233ced5d84f18925"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Việc chia sẻ, là có thể nhịn chịu túng thiếu vì tha nhân",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "da463e2f020bf382bfb78197129963a699da300b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bố thí tẩy tội, tình yêu là tự hiến",
+     "giai_thich": "Việc bố thí cứu khỏi chết, tẩy sạch tội lỗi; tình yêu chân chính là khả năng tự hiến, như Chúa nói không tình yêu nào hơn hiến mạng.",
+     "kinh_thanh": [
+      {
+       "ref": "Tb 12,1-5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "việc bố thí cứu khỏi chết, tẩy sạch tội lỗi, mang lại lòng từ bi và sự sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Bố thí tẩy sạch tội lỗi",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "76b4b2f09750b95e6696f4001bd31e9304d5d1dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "mục tiêu gắt gao của tình yêu chân chính là khả năng tự hiến cho tình yêu",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "fe7dbeff8811094a4018d663cf24cec480bc3a6a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thử thách như bằng chứng của tình yêu khắt khe",
+     "giai_thich": "Vì Tôbia đẹp lòng Chúa nên cần thử thách để thanh luyện; thử thách không phải hình phạt mà có thể là chứng tích của tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Tb 12,1-5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "vì ông đã được đẹp lòng Chúa, nên cần phải có thử thách để thanh luyện ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "rất tích cực về sự cám dỗ",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "40031769c8f3ec808febfc0bebe8916dd586a15a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "thử thách không buộc phải là một hình phạt",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "9c0b502e31591b3b2a354c78bed909d465c82be6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúc tụng và cao rao việc kỳ diệu",
+     "giai_thich": "Raphael trở về cùng Đấng sai mình và bảo hai cha con chúc tụng Chúa; Cựu Ước biết đọc sẽ báo trước Tân Ước.",
+     "kinh_thanh": [
+      {
+       "ref": "Tb 12,20",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "còn các người hãy chúc tụng Thiên Chúa và cao rao mọi việc kỳ diệu của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Vậy đã đến lúc tôi phải trở về cùng Đấng đã sai tôi",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "acfbdc5dacc3721595dac941ba7cacac69420e76"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Cựu ước nếu chúng ta biết đọc, sẽ báo trước cho ta Tân ước",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "c445ff79fa32356e49a5216de2c3ab75cf627f35"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm I: Bài đọc I Tb 12,1-5.20. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (006).",
+   "su_diep": "Cho đi và tạ ơn là gạch nối giữa Tôbia và bà góa.",
+   "ap_dung": [
+    "Nói một lời cảm ơn cụ thể hôm nay.",
+    "Dành một khoản nhỏ để bố thí kín đáo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm I; nguồn chỉ một bài (006)."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Rao giảng lời Chúa dù thuận hay không thuận (2 Tm 4,1-8)",
+   "chu_de": "Thánh Phaolô dặn Timôthêu rao giảng, kiên nhẫn dạy dỗ, chu toàn chức vụ trước Đức Kitô là Đấng sẽ phán xét.",
+   "loi_chua_nen": {
+    "ref": "2 Tm 4,2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Con hãy rao giảng lời Phúc Âm, hãy xúc tiến việc đó, dầu thời thế thuận lợi hay không thuận lợi"
+   },
+   "luan_de": "Bài đọc I năm II; gợi ý chỉ dựa vào bài 006 (Noël Quesson). Liên hệ với Tin Mừng là đề xuất của AI: rao giảng bằng đời sống như bà góa, tránh phô trương như luật sĩ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trước mặt Đức Kitô, Đấng phán xét",
+     "giai_thich": "Lời dặn trang trọng cho thấy việc loan báo Tin Mừng rất quan trọng; mọi người đều có trách nhiệm với Lời; hãy tự hỏi mình đảm nhận thế nào đối với con cái và người gần gũi.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,1",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "cha khuyến cáo con trước tôn nhan Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Trước mặt Thiên Chúa và Đức Giêsu Kitô, Đấng sẽ phán xét kẻ sống và kẻ chết",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "4508df7b4a38eb29370217699d2b9e3d7309d504"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Đây là một kiểu nôi hết sức trang trọng",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "7a5c271dacccb83af16c4e76d7f5a213b589be1b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trăm nghìn cách loan báo Tin Mừng",
+     "giai_thich": "Loan báo bằng lời hay việc: can trường trước nghịch cảnh, làm tốt việc thường ngày, phục vụ, giáo dục con cái theo Tin Mừng, thăm bệnh nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,2",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "hãy thuyết phục, hãy khiển trách, hãy khuyên lơn với tất cả lòng kiên nhẫn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Có nhiều cách để loan báo lời Chúa",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "44e8fe6783217003dfcb45506031179a69967688"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "có trăm nghìn cách để loan báo tin Mừng của Thiên Chúa",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "66bc80fe6ff56c788b4f46212d6652a74954ec1e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thời người ta ngoảnh tai khỏi chân lý",
+     "giai_thich": "Sẽ có lúc người ta không nghe giáo lý lành mạnh mà đi tìm thầy theo dục vọng; luôn có nguy cơ nói về chính mình và chạy theo thầy trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,3",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "người ta không chịu nghe theo giáo lý lành mạnh nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Sẽ đến thời người ta không còn chịu nghe giáo lý lành mạnh",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "d1e1ac49c41b1fcf5be0a0c259d8a1679b343f93"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "chạy theo những ông thầy trần gian",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "de0ce507e887289123c4aa0e9c2976b6faa7b068"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thận trọng, can trường, chu toàn chức vụ",
+     "giai_thich": "Loan báo Tin Mừng đòi thẩm quyền, nhiệt tâm, khôn khéo, biết lắng nghe và cầu nguyện; đó là phục vụ đích thực đối với nhân loại.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,5",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "hãy can trường chịu đau khổ, hãy làm phận sự người rao giảng Phúc Âm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "đòi hỏi phải có thẩm quyền, nhiệt tâm, khôn khéo",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "8f79432c62b023b75aaf34d179bad2935d9886c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "đó là một phục vụ đích thực đối với nhân loại",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "df508ee9c70aa6069ec2b09f8a43141e8efd6bb2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giữ vững đức tin đến cùng",
+     "giai_thich": "Xin ơn thương mến giáo lý, yêu sự thật, vâng nghe Hội Thánh; anh em ta cần điều đó hơn cơm bánh.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,7",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "đã chạy đến cùng đường và đã giữ vững đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Lạy Chúa, xin ban cho chúng con biết thương mến giáo lý thánh thiện",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "945de198221a7ad31cc57d9166901560efa263c4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5096-I-II/006.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Các anh em chúng ta cần việc đó hơn cầu cơm bánh",
+       "sha256": "0a2c69508b80d578dd0674651491a0393902c14d8f0aaca1e97e49d0178fbd4d",
+       "bam_dong": "d4a5df2a3324c40fd79ad579a25efeb8a1687fa7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm II: Bài đọc I 2 Tm 4,1-8. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (006).",
+   "su_diep": "Rao giảng trước hết bằng một đời sống chân thật.",
+   "ap_dung": [
+    "Chọn một cách cụ thể để loan báo Tin Mừng ở gia đình tuần này.",
+    "Cầu nguyện cho các giáo sĩ và người giảng dạy."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Chỉ dùng cho năm II; nguồn chỉ một bài (006)."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5096-I-II/loi-chua.json",
+  "sha256": "b4990e9898e9276e0a917b5ba003b2952106bfc19a5a293b7f383cf1ef32a921",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 18,
+  "van_tay": "09b7b5e52cb513df6b1c0a1bafdbe4c686f49c7d13627ef461617a46976675e1"
+ },
+ "van_tay_nguon": "c2914074f3069e48652e0e630fa81430d3e6e2cbd0a6e7382fe612f0d9fe8519",
+ "ghi_luc": "2026-12-18T03:42:49.912Z"
+}
