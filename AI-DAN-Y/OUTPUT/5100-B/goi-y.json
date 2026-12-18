@@ -1,0 +1,1002 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5100-B",
+ "celebrationCode": "5100",
+ "ten_le": "Chúa nhật X Thường niên — Năm B",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ ba gói của 5100-B (23 bài). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Tenth Sunday in Ordinary Time; bốn chủ đề được dùng ở bốn luận điểm. Bỏ các bài hướng dẫn cử hành và chú giải tiếng Anh, các bài bàn Lc 11 xếp gần đó."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5100-B/021.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/022.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/023.md",
+   "ly_do": "Chỉ một dòng tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/025.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/026.md",
+   "ly_do": "Hướng dẫn cử hành tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/027.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/028.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/029.md",
+   "ly_do": "Hướng dẫn cử hành tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/030.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/031.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/032.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5100-B/039.md",
+   "ly_do": "Bàn Lc 11,27-28, không phải Mc 3"
+  },
+  {
+   "duong_dan": "5100-B/040.md",
+   "ly_do": "Bàn Lc 11,14-26, không phải Mc 3"
+  },
+  {
+   "duong_dan": "5100-B/044.md",
+   "ly_do": "Hai dòng tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Từ vườn Êđen đến ngôi nhà người mạnh: Đức Kitô thắng kẻ cám dỗ",
+   "chu_de": "Con người trong vườn, sa ngã, lời hứa đầu tiên về Đấng cứu độ (Protoevangelium) và Đức Kitô là Đấng trừ quỷ.",
+   "loi_chua_nen": {
+    "ref": "St 3,15",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "Ta sẽ gây mối thù giữa mi và người đàn bà"
+   },
+   "luan_de": "Thiên Chúa vẫn đi tìm con người đã trốn Ngài, hứa dòng giống người nữ đánh vào đầu con rắn, và lời hứa ấy thành hiện thực khi Đức Giêsu trói người mạnh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con người trong vườn và tiếng gọi Ngươi ở đâu?",
+     "giai_thich": "Trước khi sa ngã, con người sống thân tình với Chúa. Sau đó họ trốn, nhưng Chúa vẫn đi tìm để giúp họ đối diện, không phải để phạt.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,9",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "gọi con người và hỏi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        162,
+        162
+       ],
+       "trich": "Nhưng Chúa đã tìm họ và gọi",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "3e9cbe9600be85e52e1d82a17255acab0aea06e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        178,
+        178
+       ],
+       "trich": "Trước khi Ađam và Eva phạm tội, họ sống vui vẻ trong tình thân với Chúa",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "1f9f49cd798e8cae9678632753874060e7a954fa"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "374-379",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sa ngã và đổ lỗi cho nhau",
+     "giai_thich": "Con người quay lưng lại với Thiên Chúa, nghe theo ma quỷ. Rồi người này đổ cho người kia, người kia đổ cho con rắn. Tội kéo theo sợ hãi và chia rẽ.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,12",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Người đàn bà Ngài cho ở với con, đã cho con trái cây ấy, nên con ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        102,
+        102
+       ],
+       "trich": "Ngày xưa nó xúi Adam đổ lỗi cho Evà, xúi Eva đổ lỗi cho con rắn",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "00bf15f2ebb7f7497525d528d806f820158139ac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/043.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "con người vẫn quay lưng lại với Thiên Chúa, nghe theo ma qủy và bè lũ của chúng",
+       "sha256": "48b6178066df0ee85ecd077f20eda451e842e5972b5982a93b4c8881b890fced",
+       "bam_dong": "4ade4689601c9ac447900145a7e74ffdeed8e9ac"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "385-409",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời hứa cứu độ đầu tiên",
+     "giai_thich": "Câu chuyện buồn kết thúc bằng lời hứa: dòng giống người nữ sẽ đánh vào đầu con rắn. Thiên Chúa thương xót nên hứa ban Đấng cứu độ, và lời hứa ấy không phai theo năm tháng.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,15",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "dòng giống đó sẽ đánh vào đầu mi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/043.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ta sẽ đặt mối thù giữa mi và người phụ nữ",
+       "sha256": "48b6178066df0ee85ecd077f20eda451e842e5972b5982a93b4c8881b890fced",
+       "bam_dong": "ac2adb54aac287611b39ab2485d0ede4f7acc0b1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        180,
+        180
+       ],
+       "trich": "Thiên Chúa thương xót Ađam Eva nên hứa ban Đấng cứu độ",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "1679612ae89d54b88775fa67ce2793525c4aae71"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "410-412",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức Giêsu trừ quỷ: Người mạnh hơn đã đến",
+     "giai_thich": "Việc Đức Giêsu trừ quỷ cho thấy Người đã vào lãnh địa của Satan và trói được nó. Cuộc chiến vẫn còn, nhưng Người ở cùng ta trong cuộc chiến ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,27",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "nếu không trói kẻ mạnh ấy trước đã, rồi mới cướp sạch nhà nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/041.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Ta đã xâm nhập được lãnh địa và trói được Xatan",
+       "sha256": "3ab89fa99b561869c6da93cd5cca47df766a3e90425914e71c2024ae0063eadd",
+       "bam_dong": "e45e866ef8973ca55ad7ab23ddfcf0e27843e83c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cuộc chiến vẫn tiếp diễn và Đức Giêsu đang ở cùng chúng ta trong cuộc chiến chống lại sự dữ",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "cf058b6247dfad95ceae9c2e7e20a14ca2ca1b35"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "517, 550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I là lời hứa đầu tiên sau tội nguyên tổ. Tin Mừng cho thấy lời hứa ấy được thực hiện nơi Đức Giêsu. Bài đọc II cho ta niềm hy vọng được trỗi dậy cùng Người.",
+   "su_diep": "Thiên Chúa không bỏ con người: Ngài tìm, hứa và đã sai Đấng mạnh hơn kẻ dữ.",
+   "ap_dung": [
+    "Khi nghe câu Ngươi ở đâu?, thử trả lời Chúa thật lòng về một điều mình đang né tránh.",
+    "Xét lại tuần qua: mình đã đổ lỗi cho ai, và nhận phần của mình ra sao.",
+    "Cầu nguyện xin Chúa trói điều xấu đang giữ mình và gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Tội phạm đến Thánh Thần: khi lòng khép kín không còn nhận ra điều thiện",
+   "chu_de": "Lời cảnh báo nghiêm trọng của Đức Giêsu không nói Chúa hẹp lòng, mà nói về thái độ cố chấp khước từ ơn tha thứ.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,29",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "ai nói phạm đến Thánh Thần, thì chẳng đời nào được tha"
+   },
+   "luan_de": "Chúa tha mọi tội, nhưng không ép ai nhận ơn tha thứ; ai đóng lòng đến mức không nhận ra điều thiện thì tự đứng ngoài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vấn đề là thái độ, không phải giới hạn lòng thương xót",
+     "giai_thich": "Tội nặng đến đâu vẫn được tha nếu có lòng thống hối. Điều không thể tha là chối từ chính Đấng có quyền tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,29",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "ai nói phạm đến Thánh Thần, thì chẳng đời nào được tha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nhưng chỉ là thái độ cố chấp trong tội ác",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "93c5b543b5f3ad2dda70e06ed8d9046905b34db0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/038.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "vì họ phủ nhận chính Đấng có quyền tha thứ",
+       "sha256": "c265c1159c5ebd5a0a14ce780d0ae7fd5c78fc33e05fb14b2717d41c03a6c07f",
+       "bam_dong": "958442a2a96f93598c945640073bb1449e207f3d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đánh mất khả năng nhận ra điều thiện",
+     "giai_thich": "Khả năng nào không dùng sẽ mất. Ai cứ nhắm mắt bịt tai trước Chúa thì đến lúc không còn nhận ra điều thiện, và không thể ăn năn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/041.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Con người có thể đánh mất bất cứ khả năng nào nếu như không chịu xử dụng nó",
+       "sha256": "3ab89fa99b561869c6da93cd5cca47df766a3e90425914e71c2024ae0063eadd",
+       "bam_dong": "f1b2ab599d55b2a1091ec903cac90763d306777a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/041.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "nếu một người không thể nhận ra điều thiện khi nhìn thấy thì không thể nào ao ước điều thiện được",
+       "sha256": "3ab89fa99b561869c6da93cd5cca47df766a3e90425914e71c2024ae0063eadd",
+       "bam_dong": "0f38ce5d74254d76069770f0960d4d3b8316ead8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa không đóng cửa, Chúa cũng không cưỡng ép",
+     "giai_thich": "Không phải Chúa xua ai ra ngoài. Người ta tự đứng ngoài khi từ chối ơn tha thứ. Chúa luôn sẵn sàng nhưng tôn trọng tự do.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/041.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "không phải Thiên Chúa đóng cửa để họ ở bên ngoài",
+       "sha256": "3ab89fa99b561869c6da93cd5cca47df766a3e90425914e71c2024ae0063eadd",
+       "bam_dong": "7b0ffe2525b7e76fcb585c4fbe82105bfe98166a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        144,
+        144
+       ],
+       "trich": "Chúa luôn sẵn sàng tha thứ, nhưng Người không cưỡng ép chúng ta điều gì kể cả sự thứ tha",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "ec9f16fbd958bb3ff51d0033944b51d7b18da8bd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Câu hỏi cho mỗi người hôm nay",
+     "giai_thich": "Ai cũng là tội nhân, nên câu hỏi không phải là có tội hay không, mà là có đón nhận ơn tha thứ của Chúa hay không. Không nhận ra lỗi là lỗi lớn nhất.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "câu hỏi duy nhất là tôi có đón nhận sự tha tội của Chúa không",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "9e2f309eeed6d3a498065609b954a9a89d1c52a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Không nhận ra lỗi lầm là lỗi lầm lớn nhất trong mọi lỗi lầm",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "fbdbf01e749ec4da9fc4a8e8ae4d3e5b2f1e2544"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/038.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "dù lớn đến đâu cũng được tha khi có lòng thống hối",
+       "sha256": "c265c1159c5ebd5a0a14ce780d0ae7fd5c78fc33e05fb14b2717d41c03a6c07f",
+       "bam_dong": "c2db192722760c698569e1f58be6e7e9a85ff13f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ở bài đọc I, Chúa gọi con người ra khỏi chỗ trốn để nhận lỗi. Đáp ca Tv 129 là tiếng kêu từ vực sâu xin ơn tha thứ.",
+   "su_diep": "Chúa luôn sẵn sàng tha; việc của ta là đừng khép lòng.",
+   "ap_dung": [
+    "Dành năm phút xét mình tối nay và xin ơn tha thứ.",
+    "Đi xưng tội nếu đã lâu chưa đến với bí tích hòa giải.",
+    "Nhờ một người tin cậy nói thật về điểm mù của mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Satan phá hoại bằng cách nào: đổ lỗi, ganh ghét, kiêu ngạo",
+   "chu_de": "Những lối phá hoại tinh vi của Satan nơi Tin Mừng hôm nay và nơi đời sống ta.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,23",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Xatan làm sao trừ Xatan được"
+   },
+   "luan_de": "Satan không chỉ hiện ra như quỷ ám mà còn len vào qua việc đổ lỗi, lòng ganh ghét và sự kiêu căng của người có học, có đạo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đổ lỗi cho người khác",
+     "giai_thich": "Có lỗi thì nhận lỗi mới sửa được và mới đáng được tha. Đổ lỗi là cách phá hoại rất thường của Satan, từ trẻ con đến người lớn.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,13",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Con rắn đã lừa dối con, nên con ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        98,
+        98
+       ],
+       "trich": "Có lỗi thì nhận lỗi. Đó là điều hợp lý và phải làm",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "ad5f023d4dc0a39b24fe56a2609e73c5e53c7439"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Khi chúng ta làm theo sự xúi dục của Satan mà đổ lỗi cho người khác, chúng ta không sửa lỗi được và không được tha thứ",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "f31098101262e4a38bd3307247393c76125f2f68"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ganh ghét làm mù lòng",
+     "giai_thich": "Các luật sĩ không thiếu kiến thức hay đạo đức, nhưng ganh ghét làm họ mù, nên việc tốt bị hiểu là xấu. Không ai, kể cả người có chức vụ, thoát khỏi cái bẫy này.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,22",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người bị quỷ vương Bê-en-dê-bun ám"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "Một cách phá hoại khác của Satan là khơi lên lòng ganh ghét để người ganh ghét xuyên tạc việc làm của kẻ khác",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "0a854dfd5905e6f60c823d96a3d4709de87c5ea2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        112,
+        112
+       ],
+       "trich": "Nhưng Satan đã làm mù những kiến thức và lòng đạo đức của họ bằng tính ganh ghét",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "8f85498fcb77de8edd6c44916bb2e755a247e72e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kiêu căng như anh kỹ sư Egbert",
+     "giai_thich": "Anh kỹ sư không chịu quay tàu theo lệnh, cứ lao tới nên tàu vỡ. Người kiêu căng không nhận mình kiêu căng, nên không nghe được tiếng Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ông kỹ sư trên đây chẳng khác gì các kinh sư thời Chúa Giêsu trong Tin mừng hộm nay",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "7460ad9c0db920a0fff589b45c85cc3742da1973"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        134,
+        134
+       ],
+       "trich": "Họ kiêu căng mà không nhận mình kiêu căng",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "86efdbcb93d1e8ea443a938255dd7ed316baacf9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lấy khôn ngoan loài người đo việc Chúa",
+     "giai_thich": "Người thân của Đức Giêsu rơi vào cái bẫy đánh giá việc của Chúa bằng khôn ngoan loài người nên gọi Người là mất trí.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "Một cách phá hoại nữa của Satan là xúi người ta đánh giá việc của Chúa bằng sự khôn ngoan của loài người",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "1bf43418bab02ce0643416c7f93f8f846e7bbf5e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/006.md",
+       "dong": [
+        120,
+        120
+       ],
+       "trich": "Nhưng họ đã suy nghĩ theo sự khôn ngoan của loài người",
+       "sha256": "ce089ecef35ae4539ae96dbd23b6dd1568809e0d8719c48fe63045526c9fc985",
+       "bam_dong": "26b72d2170588970e75ee091298f9d8ef3980417"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho thấy đầu mối là Satan xúi dục và con người đổ lỗi. Tin Mừng cho thấy Satan tiếp tục phá hoại nơi Đức Giêsu, và Người khẳng định nước nó sẽ sụp đổ.",
+   "su_diep": "Hãy nhận ra những cách Satan len vào, và đừng nghĩ mình miễn nhiễm.",
+   "ap_dung": [
+    "Tuần này, khi mắc lỗi, nói ngay Con sai rồi mà không kèm lý do.",
+    "Khi thấy mình khó chịu với thành công của người khác, cầu nguyện cho họ.",
+    "Hỏi một người bạn đạo mình có đang kiêu căng ở điểm nào."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thân nhân nói Người mất trí: dám bị hiểu lầm vì Tin Mừng",
+   "chu_de": "Người thân thương Chúa nhưng sợ liên lụy, và lời mời cho ta sống Tin Mừng đến mức có thể bị cho là khác thường.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,21",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "liền đi bắt Người, vì họ nói rằng Người đã mất trí"
+   },
+   "luan_de": "Người thân không chống đối nhưng chưa hiểu; ta cũng dễ giống họ, và Tin Mừng đòi ta dám bị hiểu lầm như Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu thương nhưng sợ rắc rối",
+     "giai_thich": "Thân nhân yêu Người, nhưng sợ Người gặp rắc rối với chính quyền và liên lụy đến mình. Tình thương ấy chưa đi cùng nhận thức đúng về sứ mệnh Cứu thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,21",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "liền đi bắt Người, vì họ nói rằng Người đã mất trí"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chắc chắn những bà con thân thuộc của Chúa Giêsu yêu thương Ngài, nhưng họ không muốn Ngài gặp rắc rối với chính quyền",
+       "sha256": "3b4cb2fffd640072e94363b0f7d0619396fef96a9c49fed0922b1d3789603dff",
+       "bam_dong": "b54e23b85ab9ea4024e8edfe7de4fd7a0547faf3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/038.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thái độ trên đây của thân nhân cho ta thấy họ chưa có nhận thức đúng đắn về sứ mệnh Cứu thế của Chúa Giêsu",
+       "sha256": "c265c1159c5ebd5a0a14ce780d0ae7fd5c78fc33e05fb14b2717d41c03a6c07f",
+       "bam_dong": "0d83eba1e3a27c3d81f16f28249125407e7996ab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hăng say đến mức làm người ta ngạc nhiên",
+     "giai_thich": "Mất trí ở đây không nhất thiết là điên hay quỷ ám, mà có thể là lòng hăng say phi thường. Đức Giêsu xả thân không kịp ăn uống nên người nhà lo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,20",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người và các môn đệ không sao ăn uống được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/034.md",
+       "dong": [
+        115,
+        115
+       ],
+       "trich": "Mất trí không nhất thiết là do quỷ ám, mà có thể là hậu quả của một lòng hăng say phi thường",
+       "sha256": "1b7438719cc55c85612502a46317ebb61643bcdd058f6f84ae62136b5436dacb",
+       "bam_dong": "a0c78509228ccd622e0f54f83dc59a5f6f491541"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người sẽ làm chúng ta bị lôi thôi",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "57fa4d4bb82f64d939e696865c8bbc8545f63a0d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ta có dám bị cho là khác thường vì Chúa?",
+     "giai_thich": "Suốt lịch sử Giáo Hội, người sống sát Tin Mừng thường bị gọi là điên. Ta thường không muốn sống đến cùng đòi hỏi của Chúa vì sợ liên lụy bản thân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/034.md",
+       "dong": [
+        167,
+        167
+       ],
+       "trich": "Hãy nhớ lại Phanxicô thành Assisi, Bernađetta, Charles de Foucault",
+       "sha256": "1b7438719cc55c85612502a46317ebb61643bcdd058f6f84ae62136b5436dacb",
+       "bam_dong": "48cab808985576eb5b9d3623ca89d4a5fa874037"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tuy nhiên, nhiều khi chúng ta không muốn sống đến tận cùng những đòi hỏi của Chúa",
+       "sha256": "3b4cb2fffd640072e94363b0f7d0619396fef96a9c49fed0922b1d3789603dff",
+       "bam_dong": "ec6c7bd7b5fdf3dd7c273816c9812bdc47e72340"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bị hiểu lầm nhưng không bỏ cuộc",
+     "giai_thich": "Càng thuộc về Chúa Kitô càng dễ bị hiểu lầm. Nhưng Người đã thắng, nên thử thách có thể thành công phúc và con người bên trong ngày càng đổi mới.",
+     "kinh_thanh": [
+      {
+       "ref": "2Cr 4,16",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "con người bên trong của chúng tôi ngày càng đổi mới"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/038.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "chúng ta người Kitô hữu càng thuộc về Chúa Kitô càng dễ bị bị thế gian hiểu lầm và chống đối",
+       "sha256": "c265c1159c5ebd5a0a14ce780d0ae7fd5c78fc33e05fb14b2717d41c03a6c07f",
+       "bam_dong": "c14cd0ab2c2b180fd3e8ef3357a2535a3d371572"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/034.md",
+       "dong": [
+        165,
+        165
+       ],
+       "trich": "Chúa Giêsu đã hoàn toàn hy sinh chính mình để thực hiện sứ mệnh",
+       "sha256": "1b7438719cc55c85612502a46317ebb61643bcdd058f6f84ae62136b5436dacb",
+       "bam_dong": "51ea1a21b23b467fc3ce77fcd41791105c76fba0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II nhắc con người bên ngoài có thể tiêu tan nhưng con người bên trong ngày càng đổi mới. Tin Mừng kể thân nhân tìm bắt Người về.",
+   "su_diep": "Sống Tin Mừng đến cùng có thể bị hiểu lầm, nhưng đó là con đường của Chúa.",
+   "ap_dung": [
+    "Nhận ra một điều Chúa đòi mà mình đang né vì sợ phiền.",
+    "Khi bị hiểu lầm vì sống đạo, cầu nguyện cho người hiểu lầm thay vì phân bua.",
+    "Nâng đỡ một người trong cộng đoàn đang bị gia đình ngăn cản sống đạo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ai là mẹ tôi? Gia đình mới của những người làm theo ý Chúa",
+   "chu_de": "Đức Giêsu mở ra một gia đình mạnh hơn huyết tộc: gia đình của những ai thi hành thánh ý Cha.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,35",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ai thi hành ý muốn của Thiên Chúa, người ấy là anh em chị em tôi, là mẹ tôi"
+   },
+   "luan_de": "Thuộc về Chúa không do huyết nhục mà do nghe và làm theo thánh ý Cha; Mẹ Maria cũng lớn lên trong đức tin theo cách ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái nhìn yêu thương của Đức Giêsu",
+     "giai_thich": "Đức Giêsu rảo mắt nhìn những người ngồi quanh: đó là cái nhìn yêu thương, và những người ấy thật là mẹ và anh em Người. Ngay lúc này, ta cũng đang được nhìn như thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,34",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Đây là mẹ tôi, đây là anh em tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/034.md",
+       "dong": [
+        127,
+        127
+       ],
+       "trich": "Ở đây rõ ràng là một cái nhìn yêu thương",
+       "sha256": "1b7438719cc55c85612502a46317ebb61643bcdd058f6f84ae62136b5436dacb",
+       "bam_dong": "c91647d284d45d65c3aec8eba50ee164cb21e584"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ngay trong lúc này Đức Giêsu đang nhìn",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "3c99c38ff95cab71c2dec7ac57b58932de432e96"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gia đình mạnh hơn huyết tộc",
+     "giai_thich": "Trong xã hội coi gia đình là thánh thiêng, Đức Giêsu mở ra một gia đình khác đón nhận cả nhân loại. Mối dây đức tin sâu hơn mối dây huyết nhục.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/035.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Một gia đình khác chào đời, mạnh hơn gia đình theo huyết tộc",
+       "sha256": "ec9b91ddc1f6ee6d65c13955145570cfb446858867f6b8e783ef12dcf5f16458",
+       "bam_dong": "2a11577d4a574948e287d6de406278c88388ef9d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/038.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "một phương thế để kết hiệp với Người một cách còn sâu xa hơn là mối dây do sự sinh ra bởi huyết nhục",
+       "sha256": "c265c1159c5ebd5a0a14ce780d0ae7fd5c78fc33e05fb14b2717d41c03a6c07f",
+       "bam_dong": "8d69ce98ee1524060150717a52f4f092a23bcd35"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm sao biết thánh ý Chúa",
+     "giai_thich": "Không phải mọi điều xảy ra đều là ý Chúa. Thiên Chúa muốn ta dùng lý trí tìm biết thánh ý Ngài. Điều bất công chắc chắn không phải ý Chúa nên ta phải tìm cách thay đổi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "vấn đề khó là làm sao biết thật đâu là thánh ý Chúa",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "29f1781f368f670ac0d23dbabe014b7fea91d7af"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Người muốn chúng ta sống xứng đáng con người có lý trí tìm biết đâu là thánh ý Người",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "19410116c426715dd97ac1f6780e5dfcd37e1fb7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "một người hành động bất công thì chắc chắn không phải là thánh ý Chúa",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "942550b90487e31e3d9b3cceef1a07b78fa487eb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thực thi ý Chúa: bà Hannah tha thứ",
+     "giai_thich": "Bà góa Hannah quyết thực thi lời Chúa mà tha cho kẻ giết con. Việc tha thứ đổi đời bà và cả người tù. Ta chỉ thành anh chị em khi đặt ý Chúa trên ý riêng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "việc tha thứ đó chẳng những biến đổi đời bà mà còn thay đổi cả người tù nữa",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "88256c24e877d163e559f50c4789c34875b1e5fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/003.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "chúng ta chỉ thực sự trở nên anh chị em với nhau khi chúng ta biết hành động theo ý muốn Thiên Chúa",
+       "sha256": "c9ca46634ab3e8ac85afc92822d84a4afdd1af0055e54273f8719dc45d1c75d1",
+       "bam_dong": "15b4a108778de7ab3caae08b12f3ef1ea8a8062c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức tin của Mẹ Maria lớn dần",
+     "giai_thich": "Ngay Mẹ cũng không hiểu hết ngay; đức tin của Mẹ tiến triển dần nhờ nghe Lời và làm theo. Mỗi thánh lễ cho ta sống lại cảnh ngồi quanh Chúa nghe Lời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Đức tin của Mẹ Maria, không hơn gì đức tin của chúng ta",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "2f3aaeb6bfbb0cc03d2ea83aef782a415af6c6a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/035.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Máccô buộc ta phải hiểu đức tin của Đức Maria là một đức tin lớn mạnh tiệm tiến",
+       "sha256": "ec9b91ddc1f6ee6d65c13955145570cfb446858867f6b8e783ef12dcf5f16458",
+       "bam_dong": "623355002c659bd182f3dd6a4660eb31f63d9a92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5100-B/036.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Mỗi Thánh lễ cho phép chúng ta sống lại cảnh này",
+       "sha256": "61c126940a40099e193982eda6295a8d859205a09be5d46337f7c0a7dea75687",
+       "bam_dong": "98938a4afe16677f4f7f9b8a1820bff4ccae106a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho thấy gia đình nhân loại tan vỡ vì tội; Tin Mừng cho thấy gia đình mới. Bài đọc II hứa ngôi nhà vĩnh cửu Thiên Chúa dựng nên.",
+   "su_diep": "Anh em của Chúa là những người nghe và làm theo thánh ý Cha.",
+   "ap_dung": [
+    "Mỗi sáng đọc Lạy Cha và nghĩ ý Cha thể hiện nơi một việc cụ thể hôm nay.",
+    "Làm một bước hòa giải với người mình chưa tha.",
+    "Dành thời gian nghe Lời Chúa cùng gia đình mỗi tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5100-B/loi-chua.json",
+  "sha256": "a8a54edcf03effbffe7f1805b41050982fe2e3cbaa9dbd44ca045a286e94a290",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 23,
+  "van_tay": "9759147f93aaea9be61acc9c3cba70abadc022ff44650720d550f5a333e00529"
+ },
+ "van_tay_nguon": "385c4733a58913c56022e4e3d1d1dea1fff80fdf43608018650c78e3b80a166d",
+ "ghi_luc": "2026-12-18T08:39:17.535Z"
+}
