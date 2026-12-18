@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-18T03:02:21.100Z",
+ "cap_nhat": "2026-12-18T03:13:08.143Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 393,
-  "xong": 197,
-  "dang-lam": 2
+  "xong": 198,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -1400,11 +1400,15 @@
   },
   {
    "thu_muc": "4050-B",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 7,
-    "trich_y": true,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật V Phục Sinh — Năm B",
+   "so_goi_y": 5,
+   "so_luan_diem": 20,
+   "so_bai_da_doc": 65,
+   "ghi_luc": "2026-12-18T03:13:04.155Z",
+   "van_tay_nguon": "95653bb0bc7cc20b491fdd528afa42dc6183d024472b6f2dd5b158a181c4ac9b",
+   "duyet": {
+    "draft": 5
    }
   },
   {
