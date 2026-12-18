@@ -1,0 +1,1102 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5091-I-II",
+ "celebrationCode": "5091",
+ "ten_le": "Thứ Hai Tuần IX Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 17 bài của thư mục (khoảng 9 bài độc lập có nội dung tiếng Việt) và bộ Lời Chúa của catholic-cal-vn. Tin Mc 12,1-12 chung; Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5091-I-II/019.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5091-I-II/020.md",
+   "ly_do": "Trùng 82% với 021.md"
+  },
+  {
+   "duong_dan": "5091-I-II/021.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5091-I-II/024.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5091-I-II/025.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5091-I-II/026.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5091-I-II/033.md",
+   "ly_do": "Chỉ hai dòng tiếng Anh về 2 Pr 1,2-7"
+  },
+  {
+   "duong_dan": "5091-I-II/038.md",
+   "ly_do": "Trùng 98% với 044.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Dụ ngôn vườn nho: nhắm tới ai và kể điều gì",
+   "chu_de": "Chúa Giêsu kể dụ ngôn những tá điền sát nhân trước giới lãnh đạo tôn giáo ở Giêrusalem, mượn hình ảnh vườn nho của Is 5.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,1",
+    "doan": "gospel",
+    "trich": "dùng dụ ngôn mà nói với các thượng tế, luật sĩ và kỳ lão"
+   },
+   "luan_de": "Gợi ý trình bày người nghe, hình ảnh vườn nho, các đầy tớ bị ngược đãi và người con bị giết, rồi cách giảng ngắn trong Thánh Lễ ngày thường.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dụ ngôn nói với giới lãnh đạo",
+     "giai_thich": "Dụ ngôn được tuyên bố ở Giêrusalem trong tuần cuối, trước các thượng tế, luật sĩ, kỳ lão đang tìm dịp bắt Chúa; mỗi chi tiết mang một ý nghĩa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,1",
+       "doan": "gospel",
+       "trich": "dùng dụ ngôn mà nói với các thượng tế, luật sĩ và kỳ lão"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "dụ ngôn chúng ta sắp đọc hôm nay",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "576476ee91098e148032e62581cb1e9ef038abef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Giới lãnh đạo tôn giáo muốn trốn trách nhiệm sứ giả của Thiên Chúa",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "50e6c61e4461107d44aaf5695e641726629c5904"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vườn nho là Israel được Chúa chăm sóc",
+     "giai_thich": "Hàng giậu, bồn đạp nho, tháp canh cho thấy Thiên Chúa ân cần với dân Người; Cựu Ước đã ví dân như vườn nho Chúa chọn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,1",
+       "doan": "gospel",
+       "trich": "rào dậu xung quanh, đào bồn đạp nho và xây một tháp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "đều biểu lộ sự ân cần chăm sóc của Thiên Chúa dành cho vườn nho của mình",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "2c2caee7153227e46d73aae5837dc4eabc1e1d31"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Kinh Thánh Cựu ước đã từng ví von dân Do thái là một vườn nho Chúa chọn",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "f72ebfeaa6b828d5754d713b0dd0c8c315b719e4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Các đầy tớ bị ngược đãi",
+     "giai_thich": "Các đầy tớ là các ngôn sứ, bị đánh đập, sỉ nhục, giết; chủ vườn ba lần sai người đến thu hoa mầu là đức tin và lòng trung thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,3",
+       "doan": "gospel",
+       "trich": "bắt tên đầy tớ đánh đập và đuổi về tay không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Máu đã đổ ra khá nhiều trong khắp vườn nho đó",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "2570ea43f86937cce2904e0e82cd1e2389f71914"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chính vì thế, chủ vườn nho (Thiên Chúa) đã ba lần phái đầy tớ",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "61d0681ec5d77ff15c99c84244c7387106b80808"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người con yêu dấu bị giết",
+     "giai_thich": "Người cuối cùng được sai đến là chính Chúa Giêsu, người con yêu dấu; các tá điền muốn chiếm gia tài nên giết người ngoài vườn nho.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,7",
+       "doan": "gospel",
+       "trich": "Người thừa tự đây rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "là chính Chúa Giêsu, người con yêu dấu của ông chủ",
+       "sha256": "073067c12074c2f1a3065be00ded583bcdc8465d566f01c8b36e9272cfa53835",
+       "bam_dong": "16562e94ebcb10b6114ea79bd82b80e3690d8096"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ông chủ vườn nho không mất kiên nhẫn",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "fa99a7d6b0cebd2ff56c5291a671091f8074d0fe"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,12",
+       "doan": "gospel",
+       "trich": "Họ tìm bắt Người, nhưng họ lại sợ dân chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,1-12 chung cho năm I và II. Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng riêng cho các bài đọc này (chỉ vài dòng tiếng Anh), nên không soạn gợi ý riêng.",
+   "su_diep": "Chúa kể dụ ngôn để vạch tội và mời hối cải.",
+   "ap_dung": [
+    "Hỏi mình: tôi nghe dụ ngôn như người bị nói tới hay như khán giả?",
+    "Đọc Is 5,1-7 cạnh Mc 12,1-12."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thiên Chúa kiên nhẫn đến cùng, dù Con yêu dấu bị giết",
+   "chu_de": "Ông chủ vườn nho trong dụ ngôn có vẻ khùng dại, nhưng đó là hình ảnh tình thương nhẫn nại của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,6",
+    "doan": "gospel",
+    "trich": "ông cũng sai đến với họ"
+   },
+   "luan_de": "Gợi ý nhấn vào sự nhẫn nại của chủ vườn, sức nặng của tình yêu bị khước từ, hình phạt, và cái chết của Con là một chương trình cứu độ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ông chủ khùng dại vì yêu",
+     "giai_thich": "Theo nghĩa đen, tiếp tục sai người đến là dại; nhưng Thiên Chúa kiên trì, nhẫn nhục đến mức “rồ dại” vì tình yêu, chỉ phạt khi tội nhân quyết từ chối.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,6",
+       "doan": "gospel",
+       "trich": "ông cũng sai đến với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "có vẻ như một người khùng dại",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "de8560f4f9c4963e9af6a7a0650787ce5dfa0746"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa chỉ ra án phạt khi tội nhân quyết tâm từ chối tình yêu đó",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "df693cb070ca8483065bc19680b02c50ff2811f5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu của Thiên Chúa còn đi xa tới đâu?",
+     "giai_thich": "Ông chỉ còn một người con yêu dấu và sai đến gặp họ; điều này càng khó tin, nhưng đúng như vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,6",
+       "doan": "gospel",
+       "trich": "Chúng sẽ kiêng nể con trai ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Với tình yêu của Người, Người có thể còn đi xa tới đâu nữa đây",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "a2109318fa3e236d4de6a234b72edf494cdde243"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Điều này càng khó tin",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "52750162349acc82059ba8d4ce74f0fac8746213"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vườn nho trao cho người khác",
+     "giai_thich": "Chủ vườn sẽ tiêu diệt bọn tá điền và giao vườn cho người khác; dân Do Thái bị loại khỏi nước Chúa và dân ngoại được mời vào.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,9",
+       "doan": "gospel",
+       "trich": "đến tiêu diệt bọn tá điền và giao vườn nho cho người khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đức Giê-su cũng cho biết vườn nho sẽ được thu hồi và giao cho những người khác",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "cca0ff8fa82103dc532bc5a38ca32086286379cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ý nghĩa chung của dụ ngôn này là dân Do thái bị loại ra khỏi nước Chúa",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "8a2181d8e7c83e11e0b1a6bbd4da788377773b84"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đấng Cứu Thế đau khổ, vì tình nguyện",
+     "giai_thich": "Dụ ngôn nói về vai trò đau khổ của Đấng Cứu Thế; Chúa ý thức số phận như các ngôn sứ và tự nguyện chịu chết vì yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,11",
+       "doan": "gospel",
+       "trich": "thật lạ lùng trước mắt chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Như vậy, đặc biệt dụ ngôn trình bày vai trò đau khổ của Chúa cứu thế",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "9b9e62bbc423206575b09b2f54463faeea3e0741"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Người ý thức số phận của Người sẽ như các ngôn sứ thời Cựu Ước",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "c93da96224f04c174c43b30a841aef147657ad9b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chương trình của Thiên Chúa vượt quá trí ta",
+     "giai_thich": "Xưa người ta không hiểu cái chết của Ngôi Hai; nay mới hiểu đó là nguồn ơn cứu rỗi và sự sống cho mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,6",
+       "doan": "gospel",
+       "trich": "Ông chỉ còn lại một cậu con trai yêu quý cuối cùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Thiên Chúa có chương trình của Ngài (Is 55,8) mà chúng ta không thể hiểu gì được",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "e0004035dedbe5e31d188458d785e6dc714d586d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Việc Chúa chịu chết là việc tình nguyện vì Thiên Chúa yêu thương",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "627260296dbe239025ee39c5fad0c3dd9e27873e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,1-12 chung cho năm I và II. Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng riêng cho các bài đọc này (chỉ vài dòng tiếng Anh), nên không soạn gợi ý riêng.",
+   "su_diep": "Thiên Chúa không bỏ cuộc: Người sai chính Con của Người.",
+   "ap_dung": [
+    "Nhìn lại những “lần sai đầy tớ” Chúa đã gửi đến đời mình.",
+    "Cảm tạ vì tình thương nhẫn nại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tảng đá bị loại trở thành đá góc tường",
+   "chu_de": "Lời Tv 118 mà Chúa trích mở ra ý nghĩa Phục Sinh: điều con người loại bỏ, Thiên Chúa dùng làm nền móng.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,10",
+    "doan": "gospel",
+    "trich": "Tảng đá những người thợ xây loại ra"
+   },
+   "luan_de": "Gợi ý đi từ Thánh vịnh 118, các nghĩa của đá góc, tội ác biến thành cứu độ, nền tảng đời sống Kitô hữu và vườn nho mới là Hội Thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đá bị loại, Thiên Chúa chọn",
+     "giai_thich": "Chúa trích Tv 118 để chỉ về chính Người; điều con người cho là nhục nhã, yếu đuối đã trở thành vinh quang và sức mạnh của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,10",
+       "doan": "gospel",
+       "trich": "Tảng đá những người thợ xây loại ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đó là ý nghĩa của Tv 117 mà Chúa Giêsu đã trích dẫn",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "fc9a9d171d932313466eb638ab16868383df70bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Qua hình ảnh tảng đá xây đã trở nên đá tảng góc tường",
+       "sha256": "176a8ed42e5c6a43ded2ea191a4a93852faefb6a54250f3dfd6cbe2e2c88608d",
+       "bam_dong": "1d7e7a680330be0d36b886512569659319118c06"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đá góc có nhiều nghĩa",
+     "giai_thich": "Đá góc làm cả ngôi nhà đứng vững, nhưng cũng làm người ta vấp phạm như lời ông Simêon.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,10",
+       "doan": "gospel",
+       "trich": "Các ông đã chẳng đọc đoạn Thánh Kinh này sao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đá này chỉ về góc căn nhà mà nhờ đó toàn thể ngôi nhà đứng vững",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "1f326b20ba8b82d43ee011f7e77822f17649f54e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/007.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Kitô được gọi là viên đá góc tường làm người ta vấp phạm",
+       "sha256": "d50ae49b2530b37d5a2f6483977cfd50fa3922038b91a6395f82652a95772080",
+       "bam_dong": "0fcbff5cec1d0b60f40bc99639550de2ecf51c76"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tội ác thành khởi điểm cứu độ",
+     "giai_thich": "Tình yêu Thiên Chúa quyền năng đến độ dùng cả tội ác con người làm khởi điểm cho hồng ân; nhìn lên Thập giá để tri ân và lấy sức mạnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,10",
+       "doan": "gospel",
+       "trich": "trở thành đá góc tường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "tình yêu của Thiên Chúa quyền năng đến độ có thể dùng tội ác con người",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "8d92752f1d6456eae61e3f80edf62aac70876e75"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nhìn lên Thập giá, chúng ta hãy nói lên tất cả niềm tri ân",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "a6b5e752d0f523b5a845445c6c1da23d904c2abf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nền tảng duy nhất là Chúa Kitô",
+     "giai_thich": "Mỗi người phải xây đời sống trên nền tảng duy nhất là Chúa Kitô; xin đừng bao giờ lìa xa Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,1",
+       "doan": "gospel",
+       "trich": "đoạn cho tá điền thuê vườn nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mỗi người phải xây dựng và phát triển đời sống mình trên nền tảng duy nhất là Chúa Kitô",
+       "sha256": "176a8ed42e5c6a43ded2ea191a4a93852faefb6a54250f3dfd6cbe2e2c88608d",
+       "bam_dong": "fc30d593c37be981c56d062a2e5c8fdf5a7955bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "xin cho chúng ta đừng bao giờ lìa xa Chúa",
+       "sha256": "176a8ed42e5c6a43ded2ea191a4a93852faefb6a54250f3dfd6cbe2e2c88608d",
+       "bam_dong": "1a1e95b2e57a97623aef584da0b82ffc0ca5e17c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vườn nho mới là Hội Thánh",
+     "giai_thich": "Vườn nho mới là Israel mới được giao cho những người canh tác mới; Hội Thánh dùng Tv 118 ca tụng Đức Kitô Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,9",
+       "doan": "gospel",
+       "trich": "giao vườn nho cho người khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "còn vường nho mới chính là Israel mới, tức Gíao Hội",
+       "sha256": "176a8ed42e5c6a43ded2ea191a4a93852faefb6a54250f3dfd6cbe2e2c88608d",
+       "bam_dong": "6aa7118fdfc97971bad373b622f4b94e06bc3f05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Hội Thánh dùng Thánh vịnh này ca tụng Đức Ki-tô phục sinh",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "56a950be1f552d431612f51c5b6bdaf70c41d59f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,1-12 chung cho năm I và II. Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng riêng cho các bài đọc này (chỉ vài dòng tiếng Anh), nên không soạn gợi ý riêng.",
+   "su_diep": "Điều bị loại bỏ trở thành nền móng; Phục Sinh là chìa khóa.",
+   "ap_dung": [
+    "Dành một lúc nhìn Thánh Giá và tạ ơn.",
+    "Hỏi: đời tôi xây trên nền nào?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vì sao người ta loại trừ Chúa?",
+   "chu_de": "Giới lãnh đạo muốn loại Chúa vì sợ mất chỗ đứng; ta ngày nay cũng loại trừ những đòi hỏi của Lời Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,7",
+    "doan": "gospel",
+    "trich": "nào ta hãy giết nó và cơ nghiệp sẽ về ta"
+   },
+   "luan_de": "Gợi ý đi từ động cơ của tá điền, thói quen loại trừ lời Chúa, lý do không chọn bạo động, sự phản bội sứ mệnh và cảnh giác không gán tội cho một dân tộc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sợ xáo trộn cuộc sống ổn định",
+     "giai_thich": "Sự có mặt của Chúa làm xáo trộn địa vị của họ; họ dùng hoa quả thiêng liêng để trục lợi vật chất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,7",
+       "doan": "gospel",
+       "trich": "nào ta hãy giết nó và cơ nghiệp sẽ về ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sự có mặt của Chúa sẽ làm xáo trộn cuộc sống ổn định của họ",
+       "sha256": "073067c12074c2f1a3065be00ded583bcdc8465d566f01c8b36e9272cfa53835",
+       "bam_dong": "929a5d8a867a06790da9c9374ba67458c12e8dd6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/043.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "đã dùng hoa quả thiêng liêng để trục lợi vật chất",
+       "sha256": "24f9bf40385efca34b17f767f23b9288d12b7e35ca2a050fb21df71a17986a65",
+       "bam_dong": "4d2463141f0142546a02588c0d78b439a4ea65ed"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta cũng loại trừ lời Chúa",
+     "giai_thich": "Muốn sống lời Chúa phải đổi đời, hy sinh; ta không loại trừ Chúa nhưng loại những đòi hỏi của Người; tình yêu không tính toán hơn thiệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,12",
+       "doan": "gospel",
+       "trich": "Vì họ đã quá hiểu Người nói dụ ngôn đó ám chỉ họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "muốn sống lời Chúa thì ta phải thay đổi cuộc sống",
+       "sha256": "073067c12074c2f1a3065be00ded583bcdc8465d566f01c8b36e9272cfa53835",
+       "bam_dong": "d4b2be5765f5ccaa682777a4a23228034cb47b0b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tình yêu thì không tính toán hơn thiệt",
+       "sha256": "073067c12074c2f1a3065be00ded583bcdc8465d566f01c8b36e9272cfa53835",
+       "bam_dong": "4067447c3123f2ce053eb02f71253dd7cb408795"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không dùng bạo động",
+     "giai_thich": "Chúa vẽ lại cảnh tá điền chiếm đất để tách khỏi phong trào chủ trương dùng bạo động; con đường của Người là Thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,9",
+       "doan": "gospel",
+       "trich": "Chủ vườn nho sẽ xử thế nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Giết đứa con thừa tự là cách tốt nhất để chiếm đất đai",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "c3d6d4eca15612813799eb476d3b31c0df367bae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "con người không thể dùng bạo động và hận thù để giải quyết vấn đề",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "2d70a51aa5b2444dc30baea5ed56340ab0feef65"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phản bội sứ mệnh của mình",
+     "giai_thich": "Họ ý thức là dân sẽ khai sinh Đấng Cứu Thế mà lại chối bỏ Người; họ chỉ hiểu khía cạnh của lời Thánh vịnh và muốn tiêu diệt Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,11",
+       "doan": "gospel",
+       "trich": "thật lạ lùng trước mắt chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/043.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đã phản bội lại sứ mệnh đích thực của dân tộc họ",
+       "sha256": "24f9bf40385efca34b17f767f23b9288d12b7e35ca2a050fb21df71a17986a65",
+       "bam_dong": "7df012e73227a3c97e592294156e572bae04b883"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Nhưng họ chỉ hiểu khoé cạnh của lời ấy và muốn tiêu diệt Đức Giê-su",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "55eddaa23056aecceb7be9be97b90afac3030a5e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không gán tội cho một dân tộc",
+     "giai_thich": "Dụ ngôn nhắm vào các nhà lãnh đạo; ngày nay Hội Thánh nối lại nhịp cầu với những người con của Tổ phụ Abraham, thay vì nhãn hiệu “kẻ giết Chúa”.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,12",
+       "doan": "gospel",
+       "trich": "Rồi họ bỏ Người mà đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/040.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Hình phạt giáng xuống các thợ làm vườn nho ám chỉ các nhà lãnh đạo tôn giáo",
+       "sha256": "ef73449e96c8cfe9c7d282f442103519b0b1875d7081b0e8f891f8b9e4266952",
+       "bam_dong": "8d7db9e049fe83bfe95b89ebe88e159b56a4d92c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cử chỉ của ngài đã nối lại nhịp cầu giữa những con cải của Tổ Phụ Abraham",
+       "sha256": "40a5dbc0d1b743518bb6b0066625bc4e02798f45544ab4a37d5696fb780c4335",
+       "bam_dong": "01a64ee31577cb52d1136310d387a1d6341743b8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,1-12 chung cho năm I và II. Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng riêng cho các bài đọc này (chỉ vài dòng tiếng Anh), nên không soạn gợi ý riêng.",
+   "su_diep": "Đừng loại trừ Chúa và đừng đổ tội cho một dân tộc.",
+   "ap_dung": [
+    "Xét mình: điều gì trong Lời Chúa tôi đang né tránh?",
+    "Cầu nguyện cho sự hiệp nhất với người Do Thái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI; cẩn thận khi trình bày để không gán tội cho dân Do Thái."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vườn nho Chúa giao cho tôi: nhận để trao",
+   "chu_de": "Mỗi người là người canh tác vườn nho: sự sống, khả năng, phương tiện Chúa giao; Người sẽ xin lại hoa lợi.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,2",
+    "doan": "gospel",
+    "trich": "thu phần hoa lợi vườn nho"
+   },
+   "luan_de": "Gợi ý áp dụng vào đời sống: tôi có gì, Chúa giao gì, dùng cho mình hay cho Chúa, và niềm vui khi trao ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tôi là ai, tôi có gì?",
+     "giai_thich": "Tôi có thể xác, tâm hồn, lý trí, tình yêu, và hơn hết là sự sống; Thiên Chúa tạo nên rồi trao cho tôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,1",
+       "doan": "gospel",
+       "trich": "trẩy đi phương xa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi là một con người. Tôi có một thể xác, một tâm hồn",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "06b31b5a02a0703a0297e3bf26522a9f516251f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thiên Chúa đã tạo nên hình hài này",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "97ba28a0e37e9c4e3167569435104fcbdc8e127f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khả năng và phương tiện là vườn nho",
+     "giai_thich": "Ta có bổn phận canh tác vườn nho mà Chúa sẽ xin lại hoa lợi; đừng dùng ích kỷ kẻo Chúa lấy lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,2",
+       "doan": "gospel",
+       "trich": "thu phần hoa lợi vườn nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "vườn nho mà Chúa giao cho tôi là những khả năng và phương tiện Ngài ban",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "91076b6b81ec2849394967b1a0d7ab26d8d67442"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/043.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chúng ta có bổn phận canh tác vườn nho mà Chúa sẽ xin lại hoa lợi",
+       "sha256": "24f9bf40385efca34b17f767f23b9288d12b7e35ca2a050fb21df71a17986a65",
+       "bam_dong": "470be9fd61bb6b54da4d252b5f5af9d88090cbe5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Có là để chia sẻ",
+     "giai_thich": "Nhận lãnh là để trao ban; ơn Chúa không trao ban thì như nén bạc chôn dưới đất, chỉ sinh lo lắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,2",
+       "doan": "gospel",
+       "trich": "ông sai đầy tớ đến với tá điền thu phần hoa lợi vườn nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nhận lãnh là để trao ban. Có là để chia sẻ",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "1af280e5ddf45a9e609b9929df82dfd05e343aea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Cặp vợ chồng nghèo nọ trúng số độc đắc",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "7eefa20691f06ad55024da9a28a6cf757cc568b7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa có vẻ xa mà rất gần",
+     "giai_thich": "Thiên Chúa yêu từng người và chờ hoa trái; bề ngoài vắng mặt nhưng thực sự rất gần.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,1",
+       "doan": "gospel",
+       "trich": "xây một tháp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "bề ngoài Chúa như ở xa, vắng mặt, giấu ẩn, nhưng thực sự Chúa rất gần",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "d9201b2c1ae4058846b7e5b03a717f23e2436709"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/042.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa yêu con, Chúa yêu mỗi người",
+       "sha256": "80d696b7559f62ac45a7f6606c98f3911cbc96a6a338c37acd400f5133a7bb1d",
+       "bam_dong": "c6119cd1135a46acf65296c0fb22e22381ddc2af"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dùng cho mình hay dâng Chúa?",
+     "giai_thich": "Điều tôi làm, tôi có, tôi là: dùng cho riêng mình hay trao dâng cho Thiên Chúa; xin hưởng niềm vui khi trao ban.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,5",
+       "doan": "gospel",
+       "trich": "Ông lại sai đầy tớ khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/043.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "hỏi tôi dùng nó cho riêng mình tôi hay tôi sẽ trao dâng cho Thiên Chúa",
+       "sha256": "24f9bf40385efca34b17f767f23b9288d12b7e35ca2a050fb21df71a17986a65",
+       "bam_dong": "05614c88f5e13c9537b56cb549df9bddb1b2a3c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5091-I-II/044.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Xin cho con hưởng được niềm vui khi trao ban",
+       "sha256": "f6c0f2390bcb257764b6657c0ee54b6b8f885c1d8c58dabf3c63bea10ae9d40d",
+       "bam_dong": "10b6d31f837c28d0c5e5475bc89f4749a9bba724"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 12,1-12 chung cho năm I và II. Bài đọc I khác nhau (năm I: Tb 1,1a.2; 2,1-9; năm II: 2 Pr 1,1-7) nhưng kho không có bài giảng riêng cho các bài đọc này (chỉ vài dòng tiếng Anh), nên không soạn gợi ý riêng.",
+   "su_diep": "Mọi thứ ta có là vườn nho của Chúa; sinh hoa lợi là trao ban.",
+   "ap_dung": [
+    "Chọn một khả năng của mình để phục vụ người khác tuần này.",
+    "Cầu nguyện: “Xin hãy dùng con như ý Chúa muốn”."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5091-I-II/loi-chua.json",
+  "sha256": "4cddc1422cff4ede86018aff9a4fd9200f248d8dd4e6e118999a5b230aa77095",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 15,
+  "van_tay": "d1e517bcaf1a13a59764e18b8cf73327241a5bf3985951b5d3755050cc5d4c1e"
+ },
+ "van_tay_nguon": "0607c043d5a24a02e6efb83232d55b87ecbab6cebd33eed255c025cb50939188",
+ "ghi_luc": "2026-12-18T03:33:20.493Z"
+}
