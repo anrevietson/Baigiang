@@ -1,0 +1,508 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "81106",
+ "celebrationCode": "81106",
+ "ten_le": "Thánh Barnaba, Tông Đồ",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ gói duy nhất của 81106 (3 bài). Chỉ bài 011 của Hồ Bạc Xái là bài giảng tiếng Việt; hai bài tiếng Anh còn lại quá ngắn. Vì kho ít bài nên chỉ làm ba gợi ý. Gợi ý 01 mượn nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "81106/009.md",
+   "ly_do": "Chép bản văn bài đọc I bằng tiếng Anh"
+  },
+  {
+   "duong_dan": "81106/010.md",
+   "ly_do": "Hai dòng tiếng Anh, quá ngắn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Được sai đi: Nước Trời đã gần, hãy chữa lành và cho nhưng không",
+   "chu_de": "Lời Chúa Giêsu sai các tông đồ lên đường, và cách người được sai sống sứ mạng ấy giữa đời thường.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,7",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Nước Trời đã gần đến"
+   },
+   "luan_de": "Người được sai đi cho thấy Thiên Chúa ở rất gần, làm điều lành vì đã được ban nhưng không, và mang bình an đến nơi mình bước vào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước Trời đã đến gần",
+     "giai_thich": "Nhiều người nghĩ Thiên Chúa ở xa. Sứ giả Tin Mừng làm cho người ta tin Thiên Chúa là Emmanuel, ở cùng chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,7",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Nước Trời đã gần đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Sứ giả Tin Mừng phải làm cho người ta tin rằng Thiên Chúa và Nước Trời đang ở thật gần",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "65fed97ba1ea4573b397044bf0edf8be28b285c1"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tông đồ là người chuyên làm lành",
+     "giai_thich": "Chữa lành bệnh nhân, trừ quỷ, làm sạch người phong cùi nghĩa là xoa dịu đau khổ, đem lẽ sống cho kẻ tuyệt vọng và giúp người bị xã hội khinh chê.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Hãy chữa những bệnh nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tông đồ là một con người chuyên làm lành",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "fc85ed6694c60fd52a2f9ff2eb46b0e30fd9ed49"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đã lãnh nhận nhưng không thì cho nhưng không",
+     "giai_thich": "Làm tông đồ cũng là bổn phận công bình: đã nhận rất nhiều từ Chúa và Giáo Hội nên phải biết cho đi. Chuyện thánh Gioan Thiên Chúa cho thấy cho đi rồi lại nhận về nhiều hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Các con đã lãnh nhận nhưng không thì hãy cho nhưng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Tôi đã lãnh nhận rất nhiều từ Chúa và Giáo Hội cho nên tôi cũng phải biết cho đi",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "1dbf12fdb4f7f466087ffe048b9dd75b3a74de95"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thánh Gioan Thiên Chúa động lòng thương, lấy cả số tiền 25 đồng vàng đem cho người ấy",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "45d1073c09788d3e5d8adfc35f56eb361c203438"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến đâu mang bình an tới đó",
+     "giai_thich": "Lời dặn cuối của Chúa là đem bình an đến cho người mình gặp. Đó cũng là cách mang Tin Mừng vào đời sống hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,12",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Bình an cho nhà này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Phải đem bình an đến cho những người mình gặp gỡ",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "cf2a67ae2301518157ba30e660aeef50e73fc8e8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I kể Hội Thánh Antiôkia cầu nguyện, ăn chay rồi sai Barnaba và Saolô lên đường, đúng như lời Chúa sai trong Tin Mừng.",
+   "su_diep": "Đã nhận nhưng không, hãy cho nhưng không và mang bình an đến nơi mình đến.",
+   "ap_dung": [
+    "Tối nay nhìn lại một điều mình đã nhận nhưng không và nghĩ cách cho đi.",
+    "Khi vào nhà ai tuần này, mang theo một lời chào bình an thật lòng.",
+    "Làm một việc nhỏ xoa dịu người đang đau khổ quanh mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Barnaba, người tốt lành đầy Thánh Thần: con của sự an ủi",
+   "chu_de": "Nét riêng của thánh Barnaba là chữa lành và hòa giải trong Hội Thánh sơ khai.",
+   "loi_chua_nen": {
+    "ref": "Cv 11,24",
+    "doan": "firstReading",
+    "nam": null,
+    "trich": "Barnaba vốn là người tốt lành, đầy Thánh Thần và lòng tin"
+   },
+   "luan_de": "Barnaba là tông đồ không thuộc Nhóm Mười Hai, nhưng ông nâng đỡ Saolô, củng cố Antiôkia và nối kết các cộng đoàn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người tốt lành, đại độ",
+     "giai_thich": "Công Vụ gọi Barnaba là tông đồ dù không thuộc Nhóm Mười Hai, và nhắc việc ông bán ruộng đặt dưới chân các tông đồ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,24",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Barnaba vốn là người tốt lành, đầy Thánh Thần và lòng tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ngài được sách công vụ nhận là Tông Đồ (14,4) cho dù ngài không thuộc nhóm Mười Hai",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "e96fa5467c047eef84f88da945b6b90c434901a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Như Công Vụ ghi, ngài có lòng đại độ",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "0dd0b5f52f8dd9da395b8ff5d51de49e84183996"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cứu chữa Phaolô và giáo đoàn Antiôkia",
+     "giai_thich": "Barnaba bảo lãnh Phaolô trước các tông đồ, rồi đi Tarxê tìm Saolô đưa về Antiôkia. Ông cũng củng cố giáo đoàn non trẻ ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,25",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Barnaba đi Tarxê tìm Saolô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ngài đã cứu chữa Phaolô khi đứng ra bảo lãnh Phaolô trước mặt các tông đồ",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "081e6f933ab5c7d571bb9dbca6b271882860e90a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Ngài đã cứu chữa giáo đoàn Antiôkhia",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "976c8af594eec206f2231f4c0ac0251416a95a73"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hòa giải giữa các cộng đoàn",
+     "giai_thich": "Barnaba mang đồ cứu trợ từ Antiôkia về Giêrusalem và bênh vực tín hữu gốc lương dân tại hội nghị Giêrusalem, giúp hai nhóm sống hòa thuận trong một niềm tin.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Ngài cứu chữa chính giáo đoàn mẹ Giêrusalem",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "0e3633c1e425e8a06eb248d11d363696611ca482"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Bênh vực họ trong hội nghị Giêrusalem",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "a238998eaee1c3a4b7ea768fe35863c7d860db86"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được Thánh Thần chọn và sai đi",
+     "giai_thich": "Giữa lúc thờ phượng và ăn chay, Thánh Thần chọn riêng Barnaba và Saolô. Bài giảng nói ông thực hiện rõ nhất hai lời dặn chữa lành và mang bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,2",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Hãy để riêng Saolô và Barnaba cho Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Sau này vào khoảng năm 42, đã tìm Saolô từ Tar-sô sang An-ti-ô-ki-a làm người cộng sự truyền giáo",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "da6c73ca668c4477b5a4eb078ff6f9fa16407392"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Thánh Banaba đã thực hiện rõ nhất hai lời căn dặn này của Chúa",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "2eea5df1720c9ed5820e17e3cf2e5a8e8cfc959b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I nói về Barnaba; Tin Mừng là lời Chúa dặn các tông đồ khi sai đi.",
+   "su_diep": "Có những người sống ơn gọi bằng việc nâng đỡ, nối kết và chữa lành.",
+   "ap_dung": [
+    "Nâng đỡ một người mới vào cộng đoàn hoặc đang bị nghi ngờ.",
+    "Nhắn một lời an ủi cho người đang nản.",
+    "Tìm cách nối lại một mối bất hòa trong giáo xứ hay gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Khác tính vẫn cùng sứ mạng, và lên đường nhẹ nhàng",
+   "chu_de": "Phaolô và Barnaba khác cá tính, từng bất đồng, nhưng đều là tông đồ; Tin Mừng mời họ lên đường nhẹ nhàng.",
+   "loi_chua_nen": {
+    "ref": "Cv 13,1",
+    "doan": "firstReading",
+    "nam": null,
+    "trich": "có những tiên tri và tiến sĩ"
+   },
+   "luan_de": "Cộng đoàn Antiôkia gồm nhiều người khác nhau; bất đồng không ngăn sứ mạng nếu có khiêm tốn và lòng muốn cứu người, và người được sai không nên vác nặng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai tính khác nhau, một sứ mạng",
+     "giai_thich": "Phaolô nguyên tắc và cứng rắn, Barnaba tình cảm và mềm dẻo. Bị Phaolô trách công khai, Barnaba vẫn nhịn, một gương khiêm tốn và coi trọng hòa khí.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,1",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "có những tiên tri và tiến sĩ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thật là một tấm gương về lòng khiêm tốn và coi trọng hòa khí",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "030a4257aec3cb9aa6fe1add91e9e3d4171d4e24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Hãy sống Tin Mừng và loan Tin Mừng theo cá tính riêng của mình",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "dbab9e75750b4e6ef5084e1542031e53e982cf7c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Động lực là muốn cứu vớt",
+     "giai_thich": "Ngay lúc bất đồng về Máccô, Barnaba cũng bị thúc đẩy bởi lòng muốn cứu vớt một người đã lỡ lỗi phạm. Sau này Máccô thành tông đồ nhiệt thành và tác giả Tin Mừng thứ hai.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "trong vụ Marcô là vì Ngài muốn cứu vớt một kẻ đã lỡ một lần lỗi phạm",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "9020520af1a50f9dfb910ac8dfdda55ef0d415f0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Theo truyền thuyết sau này, Ba-na-ba bị ném đá chết tại Sa-la-mít",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "938637d6f3d214e6c3b16d074ef662c9b6e7a26d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lên đường nhẹ nhàng và thanh thoát",
+     "giai_thich": "Người được sai không bận tâm quá nhiều đến phương tiện vật chất. Lời kinh trong bài xin Chúa sai ta lên đường nhẹ nhàng, không vác thêm bằng cấp, của cải hay quyền lực.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,9",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chớ mang vàng, bạc, tiền nong trong đai lưng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đừng quá bận tâm đến những phương tiện vật chất",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "8827ab15b598ac880ced6460a3f7925eee95c36c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Con ham vác vài bao của cải, và tay cầm cây gậy quyền năng",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "4353352acda04f76c304ca06598aede65908253b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81106/011.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Lạy Chúa Giêsu, xin sai chúng con lên đường, nhẹ nhàng và thanh thoát",
+       "sha256": "a0896f5b687ec1814b5c19f43ea2072a9df29fe13975617c93a08334c94fb38c",
+       "bam_dong": "3df32a19ba2974c08bdcc48f626d0caf365e0a1d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I nhắc Hội Thánh Antiôkia có nhiều tiên tri và tiến sĩ khác nhau. Tin Mừng dặn người được sai đừng mang theo nhiều thứ.",
+   "su_diep": "Khác biệt không phải trở ngại nếu mỗi người nhẹ nhàng và khiêm tốn.",
+   "ap_dung": [
+    "Chấp nhận một người cộng tác có tính khác mình thay vì cố sửa họ.",
+    "Bỏ bớt một điều vướng víu đang khiến mình nặng nề khi phục vụ.",
+    "Cầu nguyện cho một người mình từng bất đồng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/81106/loi-chua.json",
+  "sha256": "9e2376008f3fad13aecc946b4a1b6288255dee3db28c3ce311471c1d808224fa",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 3,
+  "so_doc_lap": 3,
+  "van_tay": "bc8d91bd9b6210e0b4cb6d1c931ec26bd467f65580998518d047599cde24242e"
+ },
+ "van_tay_nguon": "b9b8de057a5eeb75ad43aca3f679e0a7e650e33e9dea23a653d60f45aca332df",
+ "ghi_luc": "2026-12-18T08:40:29.239Z"
+}
