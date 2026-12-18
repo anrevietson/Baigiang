@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-18T09:35:02.507Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-18T09:39:37.464Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 353 · ✅ Xong 239.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 352 · ✅ Xong 240.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -189,14 +189,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5112-I-II | Thứ Ba Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 10 | da-duyet: 5 | 2026-12-18 |
 | 5113-I-II | Thứ Tư Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 7 | da-duyet: 5 | 2026-12-18 |
 | 5114-I-II | Thứ Năm Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 9 | da-duyet: 5 | 2026-12-18 |
-| 5115-I-II | Thứ Sáu tuần XI Thường niên | ✅ Xong | 5 | 20 | 17 | draft: 5 | 2026-12-18 |
-| 5116-I-II | Thứ Bảy tuần XI Thường niên | ✅ Xong | 5 | 20 | 12 | draft: 5 | 2026-12-18 |
-| 5120-B | Chúa nhật XII Thường niên — Năm B | ✅ Xong | 5 | 23 | 26 | draft: 5 | 2026-12-18 |
-| 5121-I-II | Thứ Hai tuần XII Thường niên | ✅ Xong | 5 | 23 | 18 | draft: 5 | 2026-12-18 |
-| 5122-I-II | Thứ Ba tuần XII Thường niên | ✅ Xong | 5 | 23 | 19 | draft: 5 | 2026-12-18 |
-| 5123-I-II | Thứ Tư tuần XII Thường niên | ✅ Xong | 5 | 24 | 22 | draft: 5 | 2026-12-18 |
-| 5125-I-II | Thứ Sáu tuần XII Thường niên | ✅ Xong | 5 | 23 | 18 | draft: 5 | 2026-12-18 |
-| 5126-I-II | Thứ Bảy tuần XII Thường niên | ✅ Xong | 5 | 24 | 21 | draft: 5 | 2026-12-18 |
+| 5115-I-II | Thứ Sáu tuần XI Thường niên | ✅ Xong | 5 | 20 | 17 | da-duyet: 5 | 2026-12-18 |
+| 5116-I-II | Thứ Bảy tuần XI Thường niên | ✅ Xong | 5 | 20 | 12 | da-duyet: 5 | 2026-12-18 |
+| 5120-B | Chúa nhật XII Thường niên — Năm B | ✅ Xong | 5 | 23 | 26 | da-duyet: 5 | 2026-12-18 |
+| 5121-I-II | Thứ Hai tuần XII Thường niên | ✅ Xong | 5 | 23 | 18 | da-duyet: 5 | 2026-12-18 |
+| 5122-I-II | Thứ Ba tuần XII Thường niên | ✅ Xong | 5 | 23 | 19 | da-duyet: 5 | 2026-12-18 |
+| 5123-I-II | Thứ Tư tuần XII Thường niên | ✅ Xong | 5 | 24 | 22 | da-duyet: 5 | 2026-12-18 |
+| 5125-I-II | Thứ Sáu tuần XII Thường niên | ✅ Xong | 5 | 23 | 18 | da-duyet: 5 | 2026-12-18 |
+| 5126-I-II | Thứ Bảy tuần XII Thường niên | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-18 |
+| 5130-B | Chúa nhật XIII Thường niên — Năm B | ✅ Xong | 5 | 24 | 38 | draft: 5 | 2026-12-18 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
@@ -235,7 +236,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
-| 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | draft: 5 | 2026-12-18 |
+| 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |

@@ -1,0 +1,1212 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5130-B",
+ "celebrationCode": "5130",
+ "ten_le": "Chúa nhật XIII Thường niên — Năm B",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ bốn gói của 5130-B. Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Thirteenth Sunday in Ordinary Time; ba chủ đề (548-549, 646, 994; 1009-1014; 1042-1050) được dùng ở ba luận điểm. Bỏ chín bản trùng và bài 031 viết về bão Mc 4."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5130-B/004.md",
+   "ly_do": "Bản trùng 94% với 039, dùng bản chính 039"
+  },
+  {
+   "duong_dan": "5130-B/021.md",
+   "ly_do": "Bản trùng 97% với 039, dùng bản chính 039"
+  },
+  {
+   "duong_dan": "5130-B/031.md",
+   "ly_do": "Bài nói về bão trên biển Mc 4, không thuộc Tin Mừng hôm nay"
+  },
+  {
+   "duong_dan": "5130-B/040.md",
+   "ly_do": "Bản trùng 94% với 020, dùng bản chính 020"
+  },
+  {
+   "duong_dan": "5130-B/050.md",
+   "ly_do": "Bản trùng 96% với 006, dùng bản chính 006"
+  },
+  {
+   "duong_dan": "5130-B/051.md",
+   "ly_do": "Bản trùng 88% với 006, dùng bản chính 006"
+  },
+  {
+   "duong_dan": "5130-B/052.md",
+   "ly_do": "Bản trùng 80% với 006, dùng bản chính 006"
+  },
+  {
+   "duong_dan": "5130-B/053.md",
+   "ly_do": "Bản trùng 93% với 006, dùng bản chính 006"
+  },
+  {
+   "duong_dan": "5130-B/055.md",
+   "ly_do": "Bản trùng 87% với 035, dùng bản chính 035"
+  },
+  {
+   "duong_dan": "5130-B/060.md",
+   "ly_do": "Bản trùng 74% với 059, dùng bản chính 059"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chúa là chủ sự sống: cái chết chỉ là một giấc ngủ",
+   "chu_de": "Thiên Chúa không tạo dựng sự chết; Đức Giêsu đánh thức cô bé và hứa đánh thức mọi người tin Người.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,41",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Hỡi em bé, Ta truyền cho em hãy chỗi dậy!"
+   },
+   "luan_de": "Từ Kn đến Tin Mừng, Chúa là chủ tể sự sống: Người chiến thắng sự chết nơi con gái Giairô, biến đổi cái chết của ta nhờ phép rửa và Thánh Thể, và mở ra trời mới đất mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa không tạo dựng sự chết",
+     "giai_thich": "Sách Khôn Ngoan khẳng định ý định ban đầu của Thiên Chúa là sự sống; sự chết đột nhập vào thế gian do tội. Mọi phép lạ chữa lành là dấu chỉ Người trả lại sự sống như ý Người muốn.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 1,13",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Thiên Chúa không tạo dựng sự chết"
+      },
+      {
+       "ref": "Kn 2,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Thiên Chúa đã tạo dựng con người giống hình ảnh Chúa, để sống vĩnh viễn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa không tạo dựng sự chết",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "aabfa59e5b9942106f85cb5084cfa476e9572a93"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "548-549, 646, 994",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời đánh thức: chỗi dậy",
+     "giai_thich": "Maccô giữ nguyên tiếng Aram Talitha kum rồi dịch ra từ chỉ cuộc Phục Sinh của Đức Giêsu. Phép lạ nơi nhà Giairô được đọc dưới ánh sáng Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,41",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Hỡi em bé, Ta truyền cho em hãy chỗi dậy!"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Đó là từ đã được dùng để nói về sự Phục sinh của Đức Giêsu",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "1327ea0df5708e2dd0ccd41e2e409ce439881240"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/037.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Được đọc lại dưới ánh sáng Phục Sinh của Chúa Giêsu, trình thuật trên giống như một dự báo về những sự cố sẽ đến",
+       "sha256": "4eb03a5a0e03b52707eab1da68444fb8f74c2f6aeeb51b9ec239270d2893ef11",
+       "bam_dong": "acd19deadaa8ce4887535cf8d0506d004190b855"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái chết đã được biến đổi",
+     "giai_thich": "Với người tin Chúa Giêsu, chết không còn là hết mà là giấc ngủ chờ được đánh thức. Nhờ phép rửa, ta đã đi từ cái chết đến sự sống và cuộc sống vĩnh cửu của ta đã bắt đầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,39",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con bé không chết đâu, nó đang ngủ đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "cái chết chỉ là một giấc ngủ mà Người có thể và sẽ đánh thức họ dậy",
+       "sha256": "812de771c6b025a87f42e5124f438f425ca2a8927a4b593c3c15cbe97d2e93c6",
+       "bam_dong": "a25ad5703714b84cd72a36c1aca6ddbd39a56aad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Qua phép rửa tội của tôi tôi đã đi từ cái chết đến sự sống",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "9033a2a3d418610614833a595f0958c4580829fc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1009-1014",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phục sinh bắt đầu từ bây giờ",
+     "giai_thich": "Ta trông đợi thân xác quang vinh nơi trời mới đất mới, nhưng tiến trình ấy khởi đi từ cách ta sống hôm nay, như con ngài cắn kén để hóa bướm.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 2,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Thiên Chúa đã tạo dựng con người giống hình ảnh Chúa, để sống vĩnh viễn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/042.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúng ta đang trông chờ ngày Chúa trở lại để biến đổi thân xác tầm thường của chúng ta trở nên một thân xác quang vinh",
+       "sha256": "cd57adbb5d03b04943d2e9eb2d6712b922e35b1c2ef541a6aba0a6de7c74da6c",
+       "bam_dong": "bf755ba5be1ad59a95d6ef655b98d123d2d43d28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/042.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Niềm vinh quang mai hậu lệ thuộc vào cuộc sống hiện tại của chúng ta",
+       "sha256": "cd57adbb5d03b04943d2e9eb2d6712b922e35b1c2ef541a6aba0a6de7c74da6c",
+       "bam_dong": "4eca687e2589d5d4a5cb15f03464bf413d22a455"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1042-1050",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bánh hằng sống nuôi người đã được đánh thức",
+     "giai_thich": "Chúa dặn cho cô bé ăn: người đã được sống thì phải ăn. Thánh Thể là lương thực của người đã qua cái chết nhờ phép rửa, cho ta sức sống để bước đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,43",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "bảo họ cho em bé ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Một người sống thì phải ăn, một người đã được rửa tội phải ăn",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "ed6fe30f7d646a0004629243002db036b8d1452b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/042.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "khi rước lễ chúng ta không phải chỉ đụng tới gấu áo Chúa mà còn được tiếp xúc với chính thân xác vinh quang của Ngài",
+       "sha256": "cd57adbb5d03b04943d2e9eb2d6712b922e35b1c2ef541a6aba0a6de7c74da6c",
+       "bam_dong": "2587f5f5e0543dca220ebb5107e5bef043f3c7c4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Thiên Chúa không tạo dựng sự chết, Người dựng nên con người để sống vĩnh viễn. Bài đọc II: Đức Giêsu giàu sang mà đã nên nghèo để ta nên giàu; của dư của người này bù đắp chỗ thiếu của người kia. Tin Mừng: người đàn bà băng huyết chạm áo Chúa và con gái ông Giairô được chỗi dậy.",
+   "su_diep": "Chúa là chủ sự sống; Người nắm tay ta và nói: chỗi dậy.",
+   "ap_dung": [
+    "Nhớ lại ngày chịu phép rửa và tạ ơn Chúa vì ơn sống mới.",
+    "Thăm hoặc cầu nguyện cho một người đang tang chế hay bệnh nặng.",
+    "Rước Mình Thánh Chúa như nhận lương thực của người đã được đánh thức."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chạm đến áo Chúa: đức tin của người đàn bà bị loại trừ",
+   "chu_de": "Người đàn bà băng huyết đã cạn mọi cách, chen đến sau lưng Chúa và được Người nhìn nhận từng người một.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,28",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Miễn sao tôi chạm tới áo Người thì tôi sẽ được lành"
+   },
+   "luan_de": "Đức tin của bà vượt tuyệt vọng và luật ô uế; Chúa không để bà lẩn vào đám đông mà gặp riêng bà, đưa bà từ niềm tin gần như ma thuật đến ơn cứu độ trọn vẹn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đến với Chúa khi hết đường",
+     "giai_thich": "Bà đã thử mọi cách của con người rồi mới đến với Chúa Giêsu. Nhiều người cũng chỉ tìm đến Chúa khi chính họ lâm vào bước đường cùng, và Người không để ai ra về tay không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,28",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Miễn sao tôi chạm tới áo Người thì tôi sẽ được lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thánh Maccô nhấn mạnh đến tình trạng tuyệt vọng của người đàn bà này",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "d0119aa1b30dbf0228f4e4ab5317ef3ce2d69c07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đây là một phụ nữ đã tìm đến Chúa Giêsu như một lối thoát cuối cùng",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "e3c2b1f06216340410f11c86f8ceff33a808024b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/047.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Bà đã tận dụng hết mọi khả năng chữa trị của con người",
+       "sha256": "c6da1180340f454543200f66289043b65243c0ea9cb940e3bfa76543287fb53e",
+       "bam_dong": "752a878745c1647c0ff9b6e10fcd7a22d2b4bdc2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin làm luật phải lùi bước",
+     "giai_thich": "Theo luật, bà bị coi là ô uế và không ai được đụng đến bà. Thế mà niềm tin thôi thúc bà tiến tới, và Chúa không quở trách mà khen ngợi đức tin ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,34",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "đức tin của con đã chữa con, hãy về bình an và được khỏi bệnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/037.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "người phụ nữ này bị rơi vào tình trạng ô uế xét về mặt luật pháp",
+       "sha256": "4eb03a5a0e03b52707eab1da68444fb8f74c2f6aeeb51b9ec239270d2893ef11",
+       "bam_dong": "f843510d4fc970cac01ca21d358c2c5768bda450"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/043.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Đức tin của bà vào Chúa Giêsu đã làm cho luật trở nên lỗi thời",
+       "sha256": "9432f5b6e45ccd775e5d42168ac9cb26b4911f550f8508808c23a586158194ee",
+       "bam_dong": "3f2121c03ab41f466d15b335f8785cc971edfd3e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không có một luật nào đứng vững trước Đức Giêsu, khi cần phải cứu một người",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "fd664afcafa0e93869f1676d2fdc25687a7894bf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ cái sờ vội đến cuộc gặp gỡ",
+     "giai_thich": "Bà muốn sờ lén rồi chuồn, như ta đôi khi đi lễ vội vàng và xưng tội vội vàng. Nhưng Chúa muốn gặp bà từng người, mặt đối mặt, chứ không chỉ chạm vào đám đông vô danh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,30",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ai đã chạm đến áo Ta?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/047.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúng ta đi lễ vội vàng và xưng tội vội vàng",
+       "sha256": "c6da1180340f454543200f66289043b65243c0ea9cb940e3bfa76543287fb53e",
+       "bam_dong": "adbdfbee09113efd89f8d40db7dd0e35416ebeda"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/047.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người luôn luôn đối xử với con người trên một bình diện cá nhân",
+       "sha256": "c6da1180340f454543200f66289043b65243c0ea9cb940e3bfa76543287fb53e",
+       "bam_dong": "a5a614b541c856749d4ed7c58f38820f57a0a21a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa không muốn chỉ tiếp xúc với đám đông vô danh",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "00e46102835a63024216bbad216a813922cd2d52"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vượt qua niềm tin ma thuật",
+     "giai_thich": "Chúa dạy bà biết ơn lành không do cái áo mà do sức mạnh từ Người xuất ra. Đức tin hồn nhiên được dẫn đến đức tin trưởng thành, nhận ra chính con người Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,28",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Miễn sao tôi chạm tới áo Người thì tôi sẽ được lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/039.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "vượt lên trên sự tin tưởng mang tính ma thuật dị đoan",
+       "sha256": "3ccdc62ff6829313a6fad577cd43683b01655951546ac0ec50917722e3a86699",
+       "bam_dong": "2be5acb2e733eb941117bba4b4a02088aaba226b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/041.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "việc bà được khỏi bệnh không phải do việc bà sờ vào áo Người",
+       "sha256": "0523e0e2c0ed4150eb783fd7bdffe1d56713989c582d2790d3322d5a0e497554",
+       "bam_dong": "4193c6255a8af12d1369677c80884404bf8fdf76"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ơn cứu độ lớn hơn việc khỏi bệnh",
+     "giai_thich": "Lời Chúa nói với bà làm nổi bật ý nghĩa của sự cố: cứu rỗi quan trọng hơn lành bệnh thể lý. Chúa chữa trọn một con người chứ không chỉ một triệu chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,34",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "đức tin của con đã chữa con, hãy về bình an và được khỏi bệnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/037.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đức tin mang lại ơn cứu rỗi mới là điều quan trọng, còn hơn cả việc lành bệnh về mặt thể lý",
+       "sha256": "4eb03a5a0e03b52707eab1da68444fb8f74c2f6aeeb51b9ec239270d2893ef11",
+       "bam_dong": "a1f68e3da9c98007b1b2a8869b0bbe8533bcb2b2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/047.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đức Giêsu không bao giờ chỉ chữa lành một bệnh, Người chữa lành một người bệnh",
+       "sha256": "c6da1180340f454543200f66289043b65243c0ea9cb940e3bfa76543287fb53e",
+       "bam_dong": "13200fb55bdbf21b401948c7584266f7f37a625f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Thiên Chúa không tạo dựng sự chết, Người dựng nên con người để sống vĩnh viễn. Bài đọc II: Đức Giêsu giàu sang mà đã nên nghèo để ta nên giàu; của dư của người này bù đắp chỗ thiếu của người kia. Tin Mừng: người đàn bà băng huyết chạm áo Chúa và con gái ông Giairô được chỗi dậy.",
+   "su_diep": "Hãy đến với Chúa như bà băng huyết: không giấu giếm, không vội vàng, với đức tin dám chạm tới Người.",
+   "ap_dung": [
+    "Nói thật với Chúa về nỗi khổ mình thường giấu.",
+    "Rước lễ và xưng tội không vội vàng.",
+    "Nâng đỡ một người đang bị gạt ra bên lề."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đừng sợ, hãy cứ tin: đức tin của người cha khi mọi hy vọng tắt",
+   "chu_de": "Giữa tin báo con đã chết, Chúa mời ông Giairô đừng sợ mà cứ tin.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,36",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ông đừng sợ, hãy cứ tin"
+   },
+   "luan_de": "Ông trưởng hội đường bỏ thành kiến, phẩm giá và kiêu ngạo để xin Chúa; khi hy vọng vỡ tan, nỗi sợ là chướng ngại và lòng tin vào Chúa là lối thoát.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người cha bỏ lại mọi thứ để chạy đến Chúa",
+     "giai_thich": "Là nhân vật khả kính của hội đường, ông vẫn nghĩ ngay đến Chúa Giêsu khi con ngã bệnh. Ông quên thành kiến, phẩm giá và kiêu ngạo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,23",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con gái tôi đang hấp hối, xin Ngài đến đặt tay trên nó để nó được khỏi và được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nhưng khi con gái ông ngã bệnh, ông nghĩ ngay đến Chúa Giêsu",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "7d24d3346ff28859c5c2beea9b34c32340c4846b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ông đã quên đi các thành kiến",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "c7751a7eed75c69c2c331bec5bbffd5d3695c497"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ông đã quên đi phẩm giá của mình",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "f0395972a7fcb092f0c1619e2490d2e60bde24c6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ông đã quên đi tính kiêu ngạo",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "94a6f05b868586bc6ab11e2b0939f65304358235"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khi tin báo tử đến, hy vọng vỡ tan",
+     "giai_thich": "Người nhà báo tin con đã chết. Có những lúc thực tế bi đát làm niềm tin tắt ngúm, nhưng ông vẫn kiên trì trong đức tin, và Chúa khích lệ ông cứ tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con gái ông chết rồi, còn phiền Thầy làm chi nữa?"
+      },
+      {
+       "ref": "Mc 5,36",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ông đừng sợ, hãy cứ tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "có những lúc thực tế bi đát làm cho niềm tin của ta bị tắt ngúm, hy vọng vỡ tan",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "0753e4fb6026ea11988e64829cbc8fbddd795681"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/041.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "ông vẫn kiên trì trong đức tin",
+       "sha256": "0523e0e2c0ed4150eb783fd7bdffe1d56713989c582d2790d3322d5a0e497554",
+       "bam_dong": "f3dd03e474295c8b41ed54676068e884c02b573a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Một bên là tiếng nói tuyệt vọng, bên kia là tiếng nói hy vọng",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "d9d07cc8863d1cd28a2d12947ba496c3806d7379"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nỗi sợ là chướng ngại, lòng tin là lối thoát",
+     "giai_thich": "Chúa chữa lành lòng người cha trước khi chữa đứa con. Khi nỗi sợ được thay bằng lòng tin vào Chúa, ta cảm nghiệm sự chữa lành và sống bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,36",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ông đừng sợ, hãy cứ tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/043.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Nhưng trước hết Chúa Giêsu đã chữa lành cho ông trưởng hội đường",
+       "sha256": "9432f5b6e45ccd775e5d42168ac9cb26b4911f550f8508808c23a586158194ee",
+       "bam_dong": "ee1eede952f03626d7fbee1854130a15d68ec0d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/043.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Một khi nỗi sợ được thay thế bằng lòng tin vào Chúa Giêsu, chúng ta sẽ cảm nghiệm được sự chữa lành của Chúa",
+       "sha256": "9432f5b6e45ccd775e5d42168ac9cb26b4911f550f8508808c23a586158194ee",
+       "bam_dong": "e03c3b1bd9da46e7b61661205e9e534bf190fb1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin lớn lên từng cấp độ",
+     "giai_thich": "Đức tin sơ khai đến với Chúa vì thấy mình bất lực, đức tin trọn vẹn tin vào Đấng làm kẻ chết sống lại. Ta cần đức tin mạnh mẽ, hiên ngang và vững chắc như ông Giairô.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,23",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con gái tôi đang hấp hối, xin Ngài đến đặt tay trên nó để nó được khỏi và được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/041.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Đức tin sơ khai: Đến với Chúa vì thấy mình bất lực",
+       "sha256": "0523e0e2c0ed4150eb783fd7bdffe1d56713989c582d2790d3322d5a0e497554",
+       "bam_dong": "9e63dd790edcc4339a908b720ae446898bc991e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/041.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Đức tin trọn vẹn: Tin vào Đấng phục sinh được kẻ chết",
+       "sha256": "0523e0e2c0ed4150eb783fd7bdffe1d56713989c582d2790d3322d5a0e497554",
+       "bam_dong": "9604c7d092b11e82a8966de51b92889ed219b121"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta cần phải có một đức tin mạnh mẽ như ông Gia-ia",
+       "sha256": "9f32c1634b9def837db26ca20537629cdcd78baaed72a20c2c7a3a037aa809ac",
+       "bam_dong": "366ecb93e298424cd9632cd8cf1cbb29ffc9cae7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đối phó nghịch cảnh cùng với Thiên Chúa",
+     "giai_thich": "Đám đông chế nhạo vì nghĩ mọi sự đã hết. Người tin biết rằng điều con người bó tay thì Thiên Chúa làm được, nên can đảm đối mặt thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,39",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con bé không chết đâu, nó đang ngủ đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Những điều bất hạnh tệ hại nhất con người có thể đối phó cách can đảm và nhẹ nhàng nếu chúng ta đối phó cùng với Thiên Chúa",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "6be967fa790c78456c46aff59ce12da8b0c18a93"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Thiên Chúa không tạo dựng sự chết, Người dựng nên con người để sống vĩnh viễn. Bài đọc II: Đức Giêsu giàu sang mà đã nên nghèo để ta nên giàu; của dư của người này bù đắp chỗ thiếu của người kia. Tin Mừng: người đàn bà băng huyết chạm áo Chúa và con gái ông Giairô được chỗi dậy.",
+   "su_diep": "Khi mọi sự có vẻ đã hết, tiếng Chúa vẫn vang lên: đừng sợ, hãy cứ tin.",
+   "ap_dung": [
+    "Nhớ một lúc hy vọng vỡ tan và nói với Chúa: con vẫn tin.",
+    "Chuyển một nỗi sợ hiện tại thành lời cầu nguyện.",
+    "Cầu nguyện cho gia đình có người thân bệnh nặng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đức tin phải trổ sinh hoa trái bằng việc làm",
+   "chu_de": "Hai nhân vật Tin Mừng tin bằng cử chỉ và lời kêu xin cụ thể; đức tin của ta cũng phải thấy được.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,23",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Con gái tôi đang hấp hối, xin Ngài đến đặt tay trên nó để nó được khỏi và được sống"
+   },
+   "luan_de": "Đức tin không dừng ở lời nói: bà băng huyết và ông Giairô tin nên hành động; Mẹ Têrêxa chỉ ra rằng một nụ cười cũng làm lộ đức tin, và đức tin không việc làm thì không sinh hoa trái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin lộ ra qua cử chỉ",
+     "giai_thich": "Ta thấy lòng tin của hai người nhờ thái độ, cử chỉ, lời nói của họ. Sống niềm tin nghĩa là thể hiện nó trong đời sống hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,23",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Con gái tôi đang hấp hối, xin Ngài đến đặt tay trên nó để nó được khỏi và được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/046.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Vì nó đã được biểu lộ ra qua thái độ, cử chỉ, lời nói và hành động của họ",
+       "sha256": "ab1c52a2d48ca6d85443775f74b923d8a23d7dedae17580cece49ef61a986f75",
+       "bam_dong": "581128d3cab6942a8fc38f4a728049b8fb45df0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/046.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Sống niềm tin có nghĩa là chúng ta phải thể hiện niềm tin ấy trong đời sống hằng ngày",
+       "sha256": "ab1c52a2d48ca6d85443775f74b923d8a23d7dedae17580cece49ef61a986f75",
+       "bam_dong": "027d2b18f4b2495eb8625e9e0da2215007750f2c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mẹ Têrêxa và nụ cười",
+     "giai_thich": "Với người phóng viên không biết cầu nguyện, Mẹ khuyên hãy mỉm cười với người quanh mình. Hành động cụ thể thuyết phục hơn lời nói suông.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/046.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Một nụ cười có thể cho chúng ta cảm nghiệm được Thiên Chúa hiện diện trong cuộc sống chúng ta",
+       "sha256": "ab1c52a2d48ca6d85443775f74b923d8a23d7dedae17580cece49ef61a986f75",
+       "bam_dong": "4f754354ff8b4e5f208d84649d2e031311aa77d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "những hành động cụ thể thường hùng hồn hơn, có khả năng thuyết phục hơn những lời nói suông",
+       "sha256": "ab1c52a2d48ca6d85443775f74b923d8a23d7dedae17580cece49ef61a986f75",
+       "bam_dong": "0dd7792a6db42f3aac361d2e4cec74151033efd0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bà lão chờ cứu mà từ chối thuyền",
+     "giai_thich": "Bà tin Chúa sẽ cứu nhưng từ chối hai thuyền và chiếc trực thăng. Người đàn bà và người cha trong Tin Mừng thì hợp tác với Chúa bằng mọi phương tiện bình thường.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,28",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Miễn sao tôi chạm tới áo Người thì tôi sẽ được lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "ở vùng đất nọ, bị trận lụt dữ dội tàn phá",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "859c53488234f5e6a4f617d40d0420a2b2cc088f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lẽ ra bà cụ nên đọc đoạn Tin Mừng hôm nay kỹ lưỡng hơn",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "593a2b03b6939758914db96f1a2d83a58c5303d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "người đàn bà và người cha của em bé đã hợp tác với Chúa Giêsu",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "d38b37d7b4fb66006a97adc3c7eb3f96512558b2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin sinh hoa trái",
+     "giai_thich": "Một niềm tin chỉ là hạt giống nằm yên thì không ích cho ai. Đức tin trổ sinh hoa trái để người khác nhận ra khuôn mặt Đấng ta thờ phượng; Thánh Phaolô gọi ta vượt trổi cả trong lòng bác ái.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 8,7",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "anh em vượt trổi về mọi mặt: về lòng tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/046.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đức tin của chúng ta phải trổ sinh hoa trái bằng việc làm",
+       "sha256": "ab1c52a2d48ca6d85443775f74b923d8a23d7dedae17580cece49ef61a986f75",
+       "bam_dong": "a6fdbb76392c54f6f6518875877f71e984a0de2b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Thiên Chúa không tạo dựng sự chết, Người dựng nên con người để sống vĩnh viễn. Bài đọc II: Đức Giêsu giàu sang mà đã nên nghèo để ta nên giàu; của dư của người này bù đắp chỗ thiếu của người kia. Tin Mừng: người đàn bà băng huyết chạm áo Chúa và con gái ông Giairô được chỗi dậy.",
+   "su_diep": "Tin là dám làm điều đức tin đòi hỏi, từ một nụ cười đến một bước đến với Chúa.",
+   "ap_dung": [
+    "Làm một việc cụ thể hôm nay để người khác thấy đức tin của mình.",
+    "Mỉm cười và chào một người đang khép kín.",
+    "Đừng chờ Chúa làm phép lạ mà quên những phương tiện Người đã gửi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chữa lành đòi trả giá: Chúa nghèo để ta giàu và biết chia sẻ",
+   "chu_de": "Chúa cảm thấy sức mạnh từ mình xuất ra khi chữa lành; chúng ta cũng được mời chăm sóc người khác dù phải trả giá.",
+   "loi_chua_nen": {
+    "ref": "2 Cr 8,9",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "mặc dù giàu sang, Người đã nên thân phận nghèo khó, để nhờ việc nghèo khó của Người, anh em nên giàu có"
+   },
+   "luan_de": "Chữa lành hao tốn sức sống: Chúa trả giá cho ta, và theo bước Người ta cũng chăm sóc, nhạy cảm, chia sẻ cho đồng đều như Thánh Phaolô dạy, cùng thú nhận sự thật để được bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mỗi lần chữa lành lấy đi của Chúa một điều gì",
+     "giai_thich": "Chúa cảm thấy năng lực thoát ra khi bà chạm vào Người. Sự cao cả của Người là sẵn sàng trả giá vì người khác, và ta theo Người khi hao phí bản thân vì anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,30",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ai đã chạm đến áo Ta?"
+      },
+      {
+       "ref": "2 Cr 8,9",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "mặc dù giàu sang, Người đã nên thân phận nghèo khó, để nhờ việc nghèo khó của Người, anh em nên giàu có"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "mỗi sự chữa lành đều lấy đi của Người một điều gì đó",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "a617b44ae3a586b8e3e8ae359a0237e7a0771266"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Sự cao cả của Người là Người sẵn sàng trả giá cho việc chữa lành những người khác",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "0b00c5229246921af1757e66581c9cecca12cb30"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúng ta chỉ thật sự noi dấu chân Chúa khi phải sẵn sàng chịu hao phí vì kẻ khác",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "4006e8c8f26746f7e638eb38d3447cfc42052b2f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ai cũng cần được chữa lành, ai cũng có thể chữa lành",
+     "giai_thich": "Ta đều mang những thương tích vô hình như cô đơn, cay đắng. Dù không chữa được bệnh, ta vẫn có thể chăm sóc bằng chút thiện cảm và thời gian.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 8,14",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "sự dư giả của anh em bù đắp lại chỗ thiếu thốn của họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta có thể không có khả năng chữa trị, nhưng có khả năng chăm sóc",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "a73252c1a8d1d899dbb453150df15cbe4f61b3c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "tất cả chúng ta cần được chữa lành",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "f06a6954d290cb51a843413d7f4aaccdb53cb2b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Với một chút thời gian, chúng ta có thể làm vơi nhẹ nỗi đau của một người cô độc",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "1015d5c1e64effd3d4885305491ceaad492084a7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin sự nhạy cảm",
+     "giai_thich": "Các môn đệ chỉ thấy đám đông chen lấn mà không nhận ra Chúa đã trả giá. Ta cần cầu nguyện để biết thấy điều ẩn kín trong lòng người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,30",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ai đã chạm đến áo Ta?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "nhiều khi chúng ta phải cầu nguyện để có thể nhạy cảm",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "e75458c984dfd15b9583de495618efa8bc60d7cb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chia sẻ cho đồng đều",
+     "giai_thich": "Thánh Phaolô mời tín hữu vượt trổi cả trong việc phúc đức, noi gương Chúa nghèo vì ta. Của dư của người này bù chỗ thiếu của người kia và cộng đoàn nâng đỡ nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 8,9",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "mặc dù giàu sang, Người đã nên thân phận nghèo khó, để nhờ việc nghèo khó của Người, anh em nên giàu có"
+      },
+      {
+       "ref": "2 Cr 8,15",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "Kẻ được nhiều, thì cũng không dư; mà kẻ có ít, cũng không thiếu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/059.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "hãy bù đắp cho những mất mát thiếu thốn về tinh thần, đức tin nơi họ",
+       "sha256": "ed6424a1a8976cd91d46be3849f0ca4217a074ba56a97e21fc499d26087cd330",
+       "bam_dong": "51b28f352d583128b58b11adcb9fbd1d131893a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/048.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nếu chúng ta có thể tạo ra những cộng đoàn ở đó mọi người có thể qui tụ, cùng làm việc và nâng đỡ nhau",
+       "sha256": "6fefdc4a5659c16686d352d3ed69b21a8e912c7bd12dce20aaddc08fc3a323ce",
+       "bam_dong": "53b571b6397781c5029bb24a59be4ad164382205"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nói hết sự thật với Chúa để nhẹ gánh",
+     "giai_thich": "Bà run sợ nhưng thú nhận tất cả, và thấy Chúa nhân từ dịu hiền. Xưng nhận với Đấng thương cảm không hề nặng nề mà đem lại bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,34",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "đức tin của con đã chữa con, hãy về bình an và được khỏi bệnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Sau khi đã xưng nhận tình cảnh đáng thương của mình, người đàn bà đã nhận thấy sự nhân từ, dịu hiền của Chúa",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "1197da8122cb5de4d0fe1c68421294d8eae2e532"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-B/038.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Xưng tội với Đấng vốn thương cảm với chúng ta như Chúa Giêsu chẳng có gì là khó khăn, nặng nề",
+       "sha256": "02a3bbea9cf02a5307689ff4867fddb9622e6f6660fe5ecfa6806a2b8e18d289",
+       "bam_dong": "ef0439c02d34865e4361df58a6baeeb0d62cb4c3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Thiên Chúa không tạo dựng sự chết, Người dựng nên con người để sống vĩnh viễn. Bài đọc II: Đức Giêsu giàu sang mà đã nên nghèo để ta nên giàu; của dư của người này bù đắp chỗ thiếu của người kia. Tin Mừng: người đàn bà băng huyết chạm áo Chúa và con gái ông Giairô được chỗi dậy.",
+   "su_diep": "Chúa đã trả giá để chữa lành ta; hãy chữa lành người khác bằng chút thời gian và sự quan tâm.",
+   "ap_dung": [
+    "Dành thời gian cho một người cô độc trong tuần này.",
+    "Hỏi mình: điều gì đang thoát ra từ tôi, tổn thương hay chữa lành?",
+    "Chia sẻ một phần của dư để bù cho người thiếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5130-B/loi-chua.json",
+  "sha256": "ee2926ca9159f41a3435e829439e0081d24e075b98c85eb360dccd92193dbc14",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 38,
+  "so_doc_lap": 30,
+  "van_tay": "9436939fde3cfa7b133d1227bd040f83ee4cfdc0338c8c13320bc3f1de934ff8"
+ },
+ "van_tay_nguon": "c8e0340730e2f84e217ec4a99fd1ece1435e394c07508b88e2fe1af000690290",
+ "ghi_luc": "2026-12-18T09:39:30.612Z"
+}
