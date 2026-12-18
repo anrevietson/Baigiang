@@ -1,0 +1,1074 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5102-I-II",
+ "celebrationCode": "5102",
+ "ten_le": "Thứ Ba Tuần X Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 9 bài của thư mục (1 bản trùng 022; bài 5050-A/001 của mã khác không dùng) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 5,13-16 chung; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5102-I-II/022.md",
+   "ly_do": "Trùng 99% với 5050-A/001.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Môn đệ là muối đất và ánh sáng thế gian",
+   "chu_de": "Sau tám mối phúc, Chúa Giêsu nói người môn đệ là muối và ánh sáng, và sống để người khác thấy việc lành mà ngợi khen Cha.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,13",
+    "doan": "gospel",
+    "trich": "Các con là muối đất"
+   },
+   "luan_de": "Gợi ý theo mạch: được ban phúc để thành nguồn phúc, ba hình ảnh, ta là muối chứ không chỉ làm ra muối, chứng tá được sai đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được ban phúc để thành nguồn phúc",
+     "giai_thich": "Sau tám mối phúc là hệ quả: như Abraham được chúc phúc để các dân nhờ ông mà được phúc; người sống tám đức tính sẽ có ảnh hưởng tốt như muối và ánh sáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Kitô hữu được ban phúc để trở thành nguồn phước",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "ce2a5ad3ef9e64b62e19255397dba5b237ec1d73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "người nào sống 8 đức tính ấy thì cuộc sống của người đó sẽ có ảnh hưởng tốt như muối và ánh sáng",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "57da91ce2182c9701d8492c23e5c71643241188e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ba hình ảnh về một chứng tá",
+     "giai_thich": "Muối đất, ánh sáng thế gian, thành xây trên núi khác nhau nhưng bổ túc cho nhau và quy về chứng tá đời sống để phục vụ anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "trich": "Một thành phố xây dựng trên núi, không thể che giấu được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Bằng ba hình ảnh khác nhau, Chúa Giêsu nói về thực thể của người môn đệ",
+       "sha256": "fe592671d8815290ed68c70d10e165f6b9f44f5374afe349a69f7c906db33b63",
+       "bam_dong": "d7f82a1312acd1d3bac47c6b53d8847d0fd1341d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Muối, ánh sáng và thành xây trên núi là những hình ảnh nói lên vai trò chứng tá",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "bcc9849b02612975ce394207ba80246b93083d04"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa bảo ta là muối, không bảo làm ra muối",
+     "giai_thich": "Đây là tính cách cốt yếu của Kitô hữu, do ân sủng và đức tin mà ta vào địa vị con cái Chúa, không do công đức; ta được ban phúc trước khi làm được gì.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chúa không bảo ta làm ra muối, tạo ra ánh sáng, nhưng bảo ta là muối, là ánh sáng",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "9d635477ac07cdc75775f29959481315c67d5372"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "cuộc đời ta được chúa ban phước trước khi ta làm được gì cho Chúa",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "232336b5e715d980a43cffc6cc6fcd8dc903494c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được sai đi bằng gương sáng",
+     "giai_thich": "Người được sai đi trước hết truyền giáo bằng gương sáng của mình; do phép rửa ta là môn đệ được sai đến với những người quanh ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "để họ xem thấy những việc lành của các con mà ngợi khen Cha các con trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người được sai đi, trước hết truyền giáo bằng gương sáng của mình",
+       "sha256": "c70d2810ee58f22b7e01c0f50061ab5dc109c65af3584e3a52b95c51688ded45",
+       "bam_dong": "ac2a72d5a53ca09e9ec2fa96069071ad47379fc8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Do phép rửa tội, chúng ta trở thành môn đệ của Chúa Giêsu để được sai đi",
+       "sha256": "c70d2810ee58f22b7e01c0f50061ab5dc109c65af3584e3a52b95c51688ded45",
+       "bam_dong": "ece92e72ee2b82e6d8596c8cb5e770afc59cd62d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "Sự sáng của các con cũng phải chiếu giãi ra trước mặt thiên hạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,13-16 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa không bảo ta cố làm ra muối; Ngài bảo ta là muối và ánh sáng.",
+   "ap_dung": [
+    "Hỏi mình: vị mặn của tôi là gì ở nhà và nơi làm việc?",
+    "Xin ơn sống để người khác nhận ra Cha trên trời."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Muối: giữ cho khỏi hư, thêm hương vị, và phải tan ra",
+   "chu_de": "Muối vừa ướp cho khỏi hư vừa làm gia vị; muối chỉ có ích khi ở giữa môi trường và chịu tan ra, còn mất mặn thì bị bỏ đi.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,13",
+    "doan": "gospel",
+    "trich": "Nếu muối đã lạt, người ta biết lấy gì mà ướp cho mặn lại?"
+   },
+   "luan_de": "Gợi ý bàn kỹ hình ảnh muối: hai công dụng, rẻ mà thiết yếu, ở giữa môi trường, tan ra, và nguy cơ muối lạt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai công dụng của muối",
+     "giai_thich": "Muối ướp cho khỏi hư và làm gia vị; người môn đệ giữ cho xã hội khỏi suy thoái và thêm sức sống, ân sủng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Muối có hai công dụng chính: ướp cho khỏi hư và làm gia vị",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "d2d065149756b95ea2a46236ebd7c257f75fd18b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thêm hương vị: thêm sức sống ơn thánh",
+       "sha256": "8afc24fc94ad304febcc76c87e6c5d709dad4d67bcca160fbcc038929e3dd945",
+       "bam_dong": "e94f57e0ed3c52179c49679298054a8b8bfa84d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Rẻ tiền mà thiết yếu",
+     "giai_thich": "Muối là thứ gia vị rẻ tiền nhưng thiết yếu hơn hết; Chúa không hạ giá ta; muối có mặt trong mọi nền văn hóa; giá trị của muối nằm trong vị mặn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ngày nay muối là thứ gia vị rẻ tiền hơn hết, nhưng cũng thiết yếu hơn hết",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "8f9902ac83aedde1064f6502646f2e869236e034"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Muối là yếu tố bình dân có mặt trong mọi nền văn hóa",
+       "sha256": "fe592671d8815290ed68c70d10e165f6b9f44f5374afe349a69f7c906db33b63",
+       "bam_dong": "3aed26351f67d7ff6df5ff82790f2fa265eb264c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ở giữa môi trường như diều có dây",
+     "giai_thich": "Muối cất trong hũ thì vô ích; người Kitô hữu sống giữa trần gian nhưng không thuộc về trần gian, như diều bay mà dây vẫn cột vào đất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "để muối có tác dụng muối phải ở trong môi trường, ở giữa môi trường",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "eece4edf6c25218c40b305034486b7d60205fe98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Họ là những con diều bay trên không, mà cái dây vẫn cột vào trái đất",
+       "sha256": "8afc24fc94ad304febcc76c87e6c5d709dad4d67bcca160fbcc038929e3dd945",
+       "bam_dong": "8430a072cba4a56b3ee2dc548a61010c1873a584"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Muối phải tan ra",
+     "giai_thich": "Muối không tan chẳng khác gì sạn cát; muốn có tác dụng Kitô hữu cần chịu tan ra, hy sinh, hao mòn, như muối thấm vào quả trứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Để muối ở giữa môi trường có tác dụng, muối phải tan ra",
+       "sha256": "99e0904f8f0d7a195d86b525413fd7abf4e62ef8989c699c6baa26219cfd688b",
+       "bam_dong": "6ba9b7b0ea16234ed7f4b4f49d57e834dfe645a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Muốn tác động tốt thì phải chấp nhận hy sinh, hao mòn",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "9e6d4a5eea11b09fa49025cc6e6ebac05a5d6b60"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Muối lạt thì bỏ đi, sen giữa bùn lầy",
+     "giai_thich": "Muối đã lạt thì không ướp lại được; Kitô hữu không còn mến Chúa yêu người thì chẳng còn ích; hãy như sen giữa bùn lầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Muối đó không còn xử dụng vào việc chi nữa, chỉ còn ném ra ngoài cho người ta chà đạp lên nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/008.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Một khi muối đã lạt rồi thì không thể nào ướp hay hấp cho mặn lại được",
+       "sha256": "8afc24fc94ad304febcc76c87e6c5d709dad4d67bcca160fbcc038929e3dd945",
+       "bam_dong": "e90384e288fc1c1cbbdc5a704d2d2614dda08747"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ta phải như sen giữa bùn lầy",
+       "sha256": "8afc24fc94ad304febcc76c87e6c5d709dad4d67bcca160fbcc038929e3dd945",
+       "bam_dong": "4431235d37dc46ecbfcea6d0efabec26bb91d778"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,13-16 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Làm muối là ở giữa đời, tan đi và giữ mặn.",
+   "ap_dung": [
+    "Chọn một nơi mình đang tự cách ly để hòa nhập hơn.",
+    "Xét mình về điều làm mình mất vị mặn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ánh sáng thế gian: chứng tá bằng việc tốt đẹp",
+   "chu_de": "Đèn đặt trên đế để soi mọi người; ánh sáng của Kitô hữu là việc tốt đẹp làm cho người ta ngợi khen Cha trên trời, không để phô trương.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,15",
+    "doan": "gospel",
+    "trich": "người ta cũng không thắp đèn rồi để dưới đáy thùng, nhưng đặt nó trên giá đèn"
+   },
+   "luan_de": "Gợi ý bàn về ánh sáng: soi cho người khác thấy, chiếu tự nhiên, nguồn từ Chúa Kitô, việc tốt đẹp, không phô trương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sáng để cho người ta thấy",
+     "giai_thich": "Đốt đèn rồi che lại thì đèn vô ích; chuyện cây nến chỉ cần một que diêm là căn phòng đầy ánh sáng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,15",
+       "doan": "gospel",
+       "trich": "hầu soi sáng cho mọi người trong nhà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thì ngọn đèn trở nên vô ích",
+       "sha256": "c70d2810ee58f22b7e01c0f50061ab5dc109c65af3584e3a52b95c51688ded45",
+       "bam_dong": "f268501b730bbd65a3a78a5f68fe3bfcf27efd84"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Thoáng một cái, căn phòng đầy ánh sáng",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "257a5c1f879e7de633ee0ddecf93b4c2d88f7769"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hữu xạ tự nhiên hương",
+     "giai_thich": "Ánh sáng tự nhiên kéo sự chú ý; đời sống Kitô hữu phải là bài giảng Tin Mừng cho thế gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "trich": "Các con là sự sáng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ánh sáng là cái gì rất tự nhiên",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "09ba91d8d2516fbaa4c408f8e040497e0b69838c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chính đời sống của người Ki-tô hữu phải là bài giảng Tin Mừng cho thế gian",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "a759e3ac03591247ccf9b95dda62665757b28de7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ánh sáng đón nhận từ Chúa Kitô",
+     "giai_thich": "Không có ánh sáng mặt trời thì không có sự sống; không có Chúa Kitô đời vô nghĩa; Kitô hữu đón ánh sáng rồi chiếu cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "trich": "Các con là sự sáng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Không có ánh sáng mặt trời, không thể có sự sống trên trái đất",
+       "sha256": "356a0fe1b9f41ad2b8f03cea70ab4341e318a091ab44244caa6bc7b80c05b011",
+       "bam_dong": "1f494bb98a3ef9d70f8bbc113b97cf4d83f776ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chứng tá đời sống tốt lành của người Kitô hữu chắc chắn đem lại niềm vui",
+       "sha256": "fe592671d8815290ed68c70d10e165f6b9f44f5374afe349a69f7c906db33b63",
+       "bam_dong": "560be2a0b9e66bd391a648c0bf440be79574b2f8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc tốt đẹp là bản chất của ánh sáng",
+     "giai_thich": "Ánh sáng là những việc tốt đẹp: thương người xác linh hồn, dấn thân bác ái xã hội, phục vụ lợi ích chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "để họ xem thấy những việc lành của các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Bản chất của ánh sáng là",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "45cd50544c2072aa408086364c9fec2be5216490"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Tích cực thực thi những việc thương người",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "eb3a806f48598056e89a749a1ecc5835cf7a6fad"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không phô trương, để danh Chúa được yêu mến",
+     "giai_thich": "Việc tốt không để phô trương đức hạnh mà để người ta khám phá Thiên Chúa; chứng tá tốt lành khích lệ người khác và làm danh Chúa được nhận biết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "ngợi khen Cha các con trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/004.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "không phải để phô trương đức hạnh",
+       "sha256": "924ff3b39ff2b6079674e71739a4f1f0263ecfaa5ca6d691185a317f5a9ea234",
+       "bam_dong": "3558b3d76f4b75bb964cc76595690ae2c8837cb6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ngõ hầu danh Chúa được nhận biết và yêu mến",
+       "sha256": "fe592671d8815290ed68c70d10e165f6b9f44f5374afe349a69f7c906db33b63",
+       "bam_dong": "10200fecff81905c96a13c2e13a80d78cc5be523"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,13-16 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Ánh sáng của ta chỉ có vì ánh sáng của Chúa Kitô.",
+   "ap_dung": [
+    "Làm một việc tốt đẹp kín đáo trong tuần.",
+    "Hỏi mình: có chiếc thùng nào đang che ngọn đèn của tôi?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hết lãnh đạm: sống muối và ánh sáng từng ngày",
+   "chu_de": "Thế giới chẳng đẹp, nhưng Chúa bảo chính anh em phải nhúng tay vào; một lời, một việc nhỏ cũng có thể đổi hướng đời người.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,14",
+    "doan": "gospel",
+    "trich": "Các con là sự sáng thế gian"
+   },
+   "luan_de": "Gợi ý bàn về thái độ lãnh đạm, câu hỏi đóng vai muối đến đâu, ảnh hưởng của lời nói việc làm vô tình, và những người thầm lặng ướp mặn đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thế giới chẳng đẹp gì",
+     "giai_thich": "Chiến tranh, bất công, bạo lực, nhiều trẻ em bị hành hạ, nhiều người nghèo chẳng ai chú ý, ngay tại nhà mình cũng có.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "trich": "Các con là sự sáng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thế giới chẳng đẹp đẽ cho lắm",
+       "sha256": "c5b735dd1a5aa5eead099f998b208f98162c4363cd4c7aba5b6270df028efb1d",
+       "bam_dong": "3b7f8c7be56fb63f332bc07310d283b9bb4412d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Quá nhiều trẻ em bị hành hạ",
+       "sha256": "c5b735dd1a5aa5eead099f998b208f98162c4363cd4c7aba5b6270df028efb1d",
+       "bam_dong": "7ffdf94416733a6b51c65694668ff3f797bdd82f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lãnh đạm đủ rồi",
+     "giai_thich": "Đừng đẩy cho chính phủ, nghiệp đoàn, cơ quan cứu trợ; Chúa bảo chính anh em phải động đậy, nhúng tay vào, đổi thay thế giới một chút.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thì đã có chính phủ để mắt tới",
+       "sha256": "c5b735dd1a5aa5eead099f998b208f98162c4363cd4c7aba5b6270df028efb1d",
+       "bam_dong": "8621548f875dfcef88a7861dbb93df3e9b84201a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "phải động đậy lên, phải nhúng tay vào",
+       "sha256": "c5b735dd1a5aa5eead099f998b208f98162c4363cd4c7aba5b6270df028efb1d",
+       "bam_dong": "c567375b0125dd138c117514e12734f715498b5f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúng ta có là muối mặn không",
+     "giai_thich": "Nếu ta chẳng soi sáng, khích lệ, nâng đỡ ai thì phải xét lại vai trò muối của mình ở gia đình, xóm giềng, giữa người ngoại giáo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Nếu muối đã lạt, người ta biết lấy gì mà ướp cho mặn lại?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta có là muối mặn không",
+       "sha256": "c5b735dd1a5aa5eead099f998b208f98162c4363cd4c7aba5b6270df028efb1d",
+       "bam_dong": "c4daa16534cdc1830948cfd5dfac5d328551ef14"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "sống giữa người khác, chúng ta đã đóng vai trò muối ướp mặn đến đâu rồi",
+       "sha256": "c70d2810ee58f22b7e01c0f50061ab5dc109c65af3584e3a52b95c51688ded45",
+       "bam_dong": "06f10a020b066b7c686b3fe0934f572414bc1679"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời nói và việc làm vô tình cũng để lại dấu",
+     "giai_thich": "Hai câu chuyện của Đức Cha Fulton Sheen: cùng một biến cố, một cậu bé thành Titô, một cậu bé thành linh mục, vì cách đối xử khác nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "Sự sáng của các con cũng phải chiếu giãi ra trước mặt thiên hạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Có những lời nói và việc làm rất vô tình nhưng gây ảnh hưởng rất lớn",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "d2b35536c8407c79bc4a5cbab5bf7e206105e86e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Cũng một biến cố, nhưng tôi đã đi về một hướng này",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "7cea3a14762bf837e4ecf86888c7f3f6a0cadb59"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Những người thầm lặng ướp mặn đời",
+     "giai_thich": "Người công nhân đập đá đèo Hải Vân thầm lặng làm đường đẹp, an toàn hơn; lời cầu: xin cho con thành muối qua yêu thương và phục vụ hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Vừa rồi tôi có dịp ra Huế",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "c63f902f9f22c5b00becab9ef288077c6d7c4a73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/010.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "xin cho con được trở thành muối cho đời qua công việc yêu thương và phục vụ hằng ngày",
+       "sha256": "2276ade85646f3c2e78683c9bd5746ab44b65728cf2030d411121536bca28d53",
+       "bam_dong": "e6f3f789cc9520d015094b3153f5ca95e8fb06cc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,13-16 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa không để ta đứng ngoài; Ngài bảo ta nhúng tay vào.",
+   "ap_dung": [
+    "Chọn một người đang bị bỏ quên để quan tâm.",
+    "Cảm ơn một người đang thầm lặng phục vụ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Giáo hội là muối và ánh sáng, đừng thỏa hiệp",
+   "chu_de": "Giáo hội nhỏ như muối và đèn nhưng sứ mệnh rất lớn; nguy cơ lớn là thỏa hiệp để đánh mất căn tính; hãy sống vai trò ấy cả khi bị khước từ.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,13",
+    "doan": "gospel",
+    "trich": "Các con là muối đất"
+   },
+   "luan_de": "Gợi ý bàn về vai trò muối và ánh sáng của Giáo hội: chữ tín và liên đới, Thân Thể của Đấng là đường sự thật sự sống, thiểu số mà sứ mệnh lớn, thỏa hiệp, thời không thuận tiện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Muối là chữ tín và liên đới",
+     "giai_thich": "Trong Cựu Ước muối là giao ước và sự trung thành của Thiên Chúa; người Ả Rập nói có muối giữa chúng ta để chỉ sự tin cậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/006.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ngôn ngữ Ả rập thường nói : có muối giữa chúng ta",
+       "sha256": "356a0fe1b9f41ad2b8f03cea70ab4341e318a091ab44244caa6bc7b80c05b011",
+       "bam_dong": "5174386ea25300d9d145320afc31538f124b6838"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Trong cựu ước, muối tượng trưng cho sự trung thành của Thiên Chúa",
+       "sha256": "8afc24fc94ad304febcc76c87e6c5d709dad4d67bcca160fbcc038929e3dd945",
+       "bam_dong": "09420b3d27e054e78c328eebb61d39466b005023"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giáo hội nối kết và soi sáng",
+     "giai_thich": "Giáo hội là muối nối kết con người với Thiên Chúa, là ánh sáng đem ý nghĩa cho đời, vì là Thân Thể của Đấng là đường, sự thật và sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "trich": "Các con là sự sáng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Giáo hội là muối để nối kết con người với Thiên Chúa",
+       "sha256": "356a0fe1b9f41ad2b8f03cea70ab4341e318a091ab44244caa6bc7b80c05b011",
+       "bam_dong": "26cbbdfcddf70895494f10f21f404ec12fd40aab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Giáo hội là muối và ánh sáng của thế giới, bởi vì là Thân thể của Đấng là đường, là sự thật và là sự sống",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "85cfe7995840ae18420cdd4f3f29a580ce710610"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhỏ bé mà sứ mệnh to tát",
+     "giai_thich": "Một chút muối ướp được nhiều thực phẩm, một đèn nhỏ chiếu được nhiều chỗ; vì thiểu số mà Giáo hội càng phải ý thức sứ mệnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người ta chỉ cần một lượng nhỏ muối để ướp một lượng lớn thực phẩm",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "5768c260502529df3d2dbac11d1c8e55f91d6689"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cả vận mệnh nhân loại tùy thuộc sứ mệnh của Giáo hội",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "1900a86b2ba55af32a7d6d009232b33c73c14175"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thỏa hiệp làm mất vị mặn",
+     "giai_thich": "Thỏa hiệp để được dễ dãi hay đặc quyền là đánh mất căn tính; sứ mệnh muối và ánh sáng cũng là sứ mệnh tiên tri.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,15",
+       "doan": "gospel",
+       "trich": "người ta cũng không thắp đèn rồi để dưới đáy thùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Một trong những nguy cơ lớn nhất đối với Giáo hội chính là thỏa hiệp",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "e0d16638069128d1369735967de17cef7e5f3dbe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "người kitô hữu sẽ không còn là muối và ánh sáng, nếu theo dòng chảy của xã hội",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "24f49a3efdac9db76e1d878eee34e7037ba1a2c0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thua thiệt mà vững tin",
+     "giai_thich": "Có lúc ảnh hưởng Giáo hội suy giảm: hãy từ bỏ đặc quyền, chấp nhận thua thiệt; lúc không thuận tiện càng phải rao giảng mạnh mẽ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "trich": "ngợi khen Cha các con trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chấp nhận thua thiệt để chỉ còn một đảm bảo là niềm tin vào một Thiên Chúa",
+       "sha256": "356a0fe1b9f41ad2b8f03cea70ab4341e318a091ab44244caa6bc7b80c05b011",
+       "bam_dong": "ba8396a9396c843ec556a09fd62f62b2d14a830f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5102-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chính vì là thiểu số, và là một thiểu số bị loại trừ và bách hại",
+       "sha256": "1c4fbd29b12b40121511028b0f237a81566fa18af994587cce9f1e8520596bf7",
+       "bam_dong": "dd32daed41bc272ca0733b8c187eb23f9783d13c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,13-16 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 1,18-22; năm II: 1 V 17,7-16) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Thà là thiểu số mà còn mặn còn sáng.",
+   "ap_dung": [
+    "Cầu nguyện cho Giáo hội địa phương.",
+    "Nhận ra một thỏa hiệp nhỏ tôi cần từ bỏ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5102-I-II/loi-chua.json",
+  "sha256": "72047a25a2f7f6643cf61478ad7e6dd4706d07fbc47d7a88deb6eca709f90d36",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 11,
+  "so_doc_lap": 10,
+  "van_tay": "a5763ad6f99253f738e10e8fc5196f530f7afc3c94aeced45441f88d3f0cdb76"
+ },
+ "van_tay_nguon": "df7d42d1bd164487a3fcf3a86a9b122c63258360a31e6c1e252786ef24725344",
+ "ghi_luc": "2026-12-18T03:51:00.354Z"
+}
