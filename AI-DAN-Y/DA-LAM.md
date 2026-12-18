@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-18T09:57:20.072Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-18T09:58:38.005Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 347 · ✅ Xong 245.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 346 · ✅ Xong 246.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -228,6 +228,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80105 | Thánh Giuse Thợ (1/5, lễ tùy chọn) | ✅ Xong | 3 | 13 | 4 | da-duyet: 3 | 2026-12-17 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
+| 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
