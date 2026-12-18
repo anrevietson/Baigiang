@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-18T03:42:55.651Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-18T03:43:56.548Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 381 · ✅ Xong 210 · 🛠️ Đang làm 1.
 
@@ -163,18 +163,18 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5074-I-II | Thứ Bảy tuần VII Thường Niên | ✅ Xong | 5 | 22 | 11 | da-duyet: 5 | 2026-12-17 |
 | 5075-I-II | Thứ Sáu Tuần VII Mùa Thường Niên | ✅ Xong | 4 | 18 | 18 | da-duyet: 4 | 2026-12-18 |
 | 5076-I-II | Thứ Bảy Tuần VII Mùa Thường Niên | ✅ Xong | 5 | 23 | 12 | da-duyet: 5 | 2026-12-18 |
-| 5081-I-II | Thứ Hai Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 22 | 11 | draft: 5 | 2026-12-18 |
-| 5082-I-II | Thứ Ba Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 24 | 19 | draft: 5 | 2026-12-18 |
-| 5083-I-II | Thứ Tư Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 23 | 17 | draft: 5 | 2026-12-18 |
-| 5084-I-II | Thứ Năm Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 23 | 17 | draft: 5 | 2026-12-18 |
-| 5085-I-II | Thứ Sáu Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 24 | 13 | draft: 5 | 2026-12-18 |
-| 5086-I-II | Thứ Bảy Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | draft: 5 | 2026-12-18 |
-| 5091-I-II | Thứ Hai Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 17 | draft: 5 | 2026-12-18 |
-| 5092-I-II | Thứ Ba Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 23 | 13 | draft: 5 | 2026-12-18 |
-| 5093-I-II | Thứ Tư Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | draft: 5 | 2026-12-18 |
-| 5094-I-II | Thứ Năm Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 7 | draft: 5 | 2026-12-18 |
-| 5095-I-II | Thứ Sáu Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 13 | draft: 5 | 2026-12-18 |
-| 5096-I-II | Thứ Bảy Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 19 | draft: 5 | 2026-12-18 |
+| 5081-I-II | Thứ Hai Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 22 | 11 | da-duyet: 5 | 2026-12-18 |
+| 5082-I-II | Thứ Ba Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-18 |
+| 5083-I-II | Thứ Tư Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 23 | 17 | da-duyet: 5 | 2026-12-18 |
+| 5084-I-II | Thứ Năm Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 23 | 17 | da-duyet: 5 | 2026-12-18 |
+| 5085-I-II | Thứ Sáu Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 24 | 13 | da-duyet: 5 | 2026-12-18 |
+| 5086-I-II | Thứ Bảy Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-18 |
+| 5091-I-II | Thứ Hai Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 17 | da-duyet: 5 | 2026-12-18 |
+| 5092-I-II | Thứ Ba Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 23 | 13 | da-duyet: 5 | 2026-12-18 |
+| 5093-I-II | Thứ Tư Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-18 |
+| 5094-I-II | Thứ Năm Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 7 | da-duyet: 5 | 2026-12-18 |
+| 5095-I-II | Thứ Sáu Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 13 | da-duyet: 5 | 2026-12-18 |
+| 5096-I-II | Thứ Bảy Tuần IX Mùa Thường Niên | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-18 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
