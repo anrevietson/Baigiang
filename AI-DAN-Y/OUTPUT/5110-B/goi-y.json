@@ -1,0 +1,928 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5110-B",
+ "celebrationCode": "5110",
+ "ten_le": "Chúa nhật XI Thường niên — Năm B",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ hai gói của 5110-B (18 bài). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Eleventh Sunday in Ordinary Time; hai chủ đề được dùng ở hai luận điểm. Bỏ các bài hướng dẫn cử hành, chú giải tiếng Anh, số liệu và lời riêng cho nhóm tuyên hứa. Bản đọc Tin Mừng trong lời chúa của CSDL thiếu các câu 26-29 nên không trích Kinh Thánh ở đó."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5110-B/024.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/026.md",
+   "ly_do": "Hai dòng tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/027.md",
+   "ly_do": "Hướng dẫn cử hành tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/028.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/029.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/030.md",
+   "ly_do": "Hướng dẫn cử hành tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/031.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/032.md",
+   "ly_do": "Chú giải tiếng Anh"
+  },
+  {
+   "duong_dan": "5110-B/038.md",
+   "ly_do": "Hai dòng tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nước Thiên Chúa là hạt giống: lớn lên nhờ Lời được gieo",
+   "chu_de": "Đức Giêsu loan báo Nước Thiên Chúa bằng hình ảnh hạt giống, và Nước ấy lớn lên khi Lời Chúa được đón nhận.",
+   "loi_chua_nen": {
+    "ref": "Mc 4,31",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Nước Thiên Chúa giống như hạt cải, lúc gieo xuống đất"
+   },
+   "luan_de": "Nước Thiên Chúa không tới bằng thế lực bên ngoài mà bằng hạt giống âm thầm là Lời Chúa, và hạt ấy lớn lên từ những việc nhỏ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cách Đức Giêsu loan báo Nước Thiên Chúa",
+     "giai_thich": "Người không so Nước Thiên Chúa với đạo quân hay đất nước đông đảo mà với hạt giống. Thực chất là những giá trị bên trong như yêu thương, tha thứ, hòa thuận. Nơi chính Người, Nước ấy đã xuất hiện, dù kín đáo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 4,31",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Nước Thiên Chúa giống như hạt cải, lúc gieo xuống đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "Cách Đức Giêsu dùng để mô tả Nước Thiên Chúa rất xa lạ với trí tưởng tượng của con người",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "9443441d85b2d0581bee65f8bface2164fb6dd1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "thực chất của Nước Thiên Chúa không phải là hệ thống tổ chức quy mô hay thế lực mạnh mẽ bề ngoài",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "9374d43ba58b3d6b93e0a0d0ecfa722ff74a4fe7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/034.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nơi bản thân Đức Giêsu, dù bằng cách kín đáo thế nào chăng nữa, thì Nước Thiên Chúa cũng đã xuất hiện rồi",
+       "sha256": "58b08e8f869657219e5f7c12cbf7a57b0cffded8f03e2c88415bdb3fd8bf212a",
+       "bam_dong": "93f00257ac7a5e90034a8950bd5b8893aa8d5035"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "543-546",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nước lớn lên khi Lời được gieo và đón nhận",
+     "giai_thich": "Chúa Giêsu và các môn đệ gieo hạt giống Nước Trời bằng việc rao giảng Lời Chúa vào tâm hồn. Ở đâu người ta đón nhận Lời, ở đó Nước Chúa trở nên hữu hình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 17,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Nó sẽ trổ cành và kết trái thành một cây hương bá huy hoàng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "qua việc rao giảng Lời Chúa vào, những thửa đất là tâm hồn con người",
+       "sha256": "0c46960d3e768837465bce76f7300dd4ef50c3ad5d5c0b4219012a407a41aa62",
+       "bam_dong": "3310c0f824fea6fe86de9b480a6f1e166e36460b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/034.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Ở đâu người ta đón nhận Lời Chúa, ở đó lời chúa trở nên hữu hình",
+       "sha256": "58b08e8f869657219e5f7c12cbf7a57b0cffded8f03e2c88415bdb3fd8bf212a",
+       "bam_dong": "15756ec0631921c3ed49d09f191d4db9ead4c976"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2653-2654, 2660, 2716",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Những việc nhỏ hằng ngày",
+     "giai_thich": "Hạt giống nhỏ bé nhưng mạnh, âm thầm nhưng bền bỉ. Người môn đệ không cần việc to tát hay phô trương, chỉ cần làm tốt việc nhỏ hằng ngày.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        102,
+        102
+       ],
+       "trich": "Chúng ta không cần làm những việc to tát vĩ đại. Chỉ cần làm cho tốt những việc nhỏ bé hằng ngày của mình",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "2d65668850234f4c99b8b848dbcbfe12cb72083a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn bằng đôi mắt đức tin",
+     "giai_thich": "Nhìn từ bên ngoài ta tưởng Giáo Hội thất bại, nhưng hạt giống vẫn âm thầm nảy mầm. Chúa mời ta vượt qua cái nhìn trần tục để có cái nhìn đức tin.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "cái nhìn đức tin, nhận ra vương quốc của Người thể hiện qua sự yếu đuối âm thầm",
+       "sha256": "d5f3742f94f6770ae91664d441b1c3027c815af7512cfc29cc517ea825962896",
+       "bam_dong": "1dd02c8d3cecbae42c633a793e4cdff3ec973dd5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/003.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Thực sự Giáo hội vẫn âm thầm nảy mầm tăng trưởng",
+       "sha256": "d5f3742f94f6770ae91664d441b1c3027c815af7512cfc29cc517ea825962896",
+       "bam_dong": "208b4f3b1316886ff86d4eec1e5e3c7bc665503d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I hứa một chồi non thành cây hương bá huy hoàng. Tin Mừng đưa hình ảnh hạt cải thành cây cho chim trời làm tổ. Bài đọc II nhắc ta tiến bước bằng đức tin.",
+   "su_diep": "Nước Thiên Chúa là hạt giống: nhỏ bé, âm thầm, nhưng chắc chắn lớn lên.",
+   "ap_dung": [
+    "Chọn một việc nhỏ hôm nay và làm thật tốt như làm cho Chúa.",
+    "Dành mười phút đọc Lời Chúa và ghi một điều Lời ấy gieo vào mình.",
+    "Nhận ra một dấu hiệu nhỏ của Nước Chúa nơi gia đình hay giáo xứ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ta gieo, Chúa làm cho mọc: kiên nhẫn và cộng tác",
+   "chu_de": "Người gieo làm phần mình rồi phó thác; chính Chúa là tác giả của Nước Trời.",
+   "loi_chua_nen": {
+    "ref": "Ed 17,24",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "Ta hạ thấp cây cao và nâng cao cây thấp"
+   },
+   "luan_de": "Chúng ta không tạo ra Nước Trời nhưng được mời gieo và cộng tác; điều đó đòi hỏi kiên nhẫn trong thời đại muốn mọi sự thành ngay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa mới là tác giả của Nước Trời",
+     "giai_thich": "Lòng nhiệt thành đôi khi khiến ta tưởng mình là người kiến tạo Nước Trời. Ta chỉ là dụng cụ bé mọn: gieo được hạt giống nhưng không làm hạt mọc lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 17,24",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Ta hạ thấp cây cao và nâng cao cây thấp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/034.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Mà thực ra chỉ mình Thiên Chúa và chính Thiên Chúa mới là tác giả của Nước ấy",
+       "sha256": "58b08e8f869657219e5f7c12cbf7a57b0cffded8f03e2c88415bdb3fd8bf212a",
+       "bam_dong": "06d5d45bb611d2cd0bb3eb5be7e6e3b9e51916c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        116,
+        116
+       ],
+       "trich": "chúng ta có thể gieo hạt giống nhưng chúng ta không thể làm cho hạt giống mọc lên",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "9d0ddc4d5c7b2c68f1af79e1e987268618e07e90"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cộng tác nhưng không lấn chỗ của Chúa",
+     "giai_thich": "Tin cậy vào việc Chúa làm không có nghĩa là khoanh tay. Ta nỗ lực cộng tác với ơn Chúa, đồng thời ở đúng vị trí người gieo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đồng thời cũng phải biết nỗ lực cộng tác với ơn Chúa để làm cho Nước Chúa mở rộng khắp nơi",
+       "sha256": "1a1f254149a5189c18d65237e6031c179a18198637bcf03fe5e349d5712904ce",
+       "bam_dong": "831daa53f4c858467f9ebad71cb2a125ef3d5f34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/034.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Nhưng hãy ở đúng vị trí của mình, chứ đừng bao giờ lấn sang chỗ không phải là của ta",
+       "sha256": "58b08e8f869657219e5f7c12cbf7a57b0cffded8f03e2c88415bdb3fd8bf212a",
+       "bam_dong": "942b7201a9104ed02fc0f87c512d054166606e87"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng nôn nóng",
+     "giai_thich": "Thời nay quen đồ ăn liền và nhấn nút. Nhưng nhiều điều không thể hối thúc như nuôi dạy con cái hay vượt qua thói xấu. Người rao giảng cũng phải kiên nhẫn, không áp đặt.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Không nên nôn nóng mong chờ một sự phát triển nhanh chóng ngoạn mục mà phải kiên nhẫn chờ đợi",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "9fafa079297c671b25729aa613f5052f58e08c8b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "có nhiều thứ không thể hối thúc được",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "729cf48e0ac0baa1c6ad07cd3c75f0cb247b5027"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/012.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "phải kiên nhẫn, không được có thái độ nôn nóng",
+       "sha256": "0c46960d3e768837465bce76f7300dd4ef50c3ad5d5c0b4219012a407a41aa62",
+       "bam_dong": "c246eaec22ca1c864b157d36a9e2c3aaa34f699e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hạt tre Trung Quốc: rễ ăn sâu trước khi trổ cao",
+     "giai_thich": "Hạt tre nằm dưới đất năm năm, được tưới bón, rồi trong sáu tuần mọc cao ba mét. Hạt giống Nước Trời cũng cần thời gian vùi sâu và lòng kiên nhẫn chờ đợi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/003.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Hạt giống kỳ lạ nhứt là hạt tre Trung Quốc",
+       "sha256": "d5f3742f94f6770ae91664d441b1c3027c815af7512cfc29cc517ea825962896",
+       "bam_dong": "6ec25195cabd4d60917ff02f15fff834116fb4b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "loại hạt giống tre này, đã liên tục tạo cho nó một bộ rễ thật phức tạp",
+       "sha256": "0c46960d3e768837465bce76f7300dd4ef50c3ad5d5c0b4219012a407a41aa62",
+       "bam_dong": "cd28e77ca6f7d1349fbe569d68b85894c12a0894"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        152,
+        152
+       ],
+       "trich": "điều này đòi hỏi chúng ta phải kiên nhẫn chờ đợi",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "f4532d6c958f6ae0534d787505b780cf45a93a78"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I nói Chúa hạ cây cao, nâng cây thấp và tự mình thực hiện lời đã phán. Tin Mừng nhấn mạnh hạt giống tự mọc lên.",
+   "su_diep": "Gieo cho tốt, rồi phó thác và kiên nhẫn chờ Chúa làm cho mọc.",
+   "ap_dung": [
+    "Tuần này kiên trì một việc tốt mà chưa thấy kết quả.",
+    "Khi nóng lòng về con cái hay người thân, dâng điều đó cho Chúa và tiếp tục gieo bằng gương sáng.",
+    "Đừng bỏ cầu nguyện chỉ vì chưa thấy đổi thay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Từ hạt cải đến Hội Thánh: đừng bi quan trước những con số",
+   "chu_de": "Hội Thánh khởi đầu nhỏ bé và vẫn là Hội Thánh của những con người bất toàn, nhưng đang lớn lên như hạt cải.",
+   "loi_chua_nen": {
+    "ref": "Mc 4,32",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "nó mọc lên lớn hơn mọi thứ rau cỏ"
+   },
+   "luan_de": "Nhìn số liệu ta dễ nản, nhưng Hội Thánh từ một nhóm nhỏ đã lan rộng; nơi bóng cây thập giá muôn người tìm được chỗ nương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con số nhỏ bé nhưng không thất vọng",
+     "giai_thich": "Ở Á châu số người tin Chúa chỉ là một phần nhỏ, nên dễ bi quan. Nhưng Hội Thánh sau hai mươi thế kỷ đã lan rộng, ảnh hưởng sâu đến gia đình và xã hội.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Nhìn vào cánh đồng truyền giáo tại Á châu, chúng ta không khỏi bi quan",
+       "sha256": "d5f3742f94f6770ae91664d441b1c3027c815af7512cfc29cc517ea825962896",
+       "bam_dong": "7e259cd54bcc50410e2914422f39b56f14133553"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/003.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Sau 20 thế kỷ Nước chúa là Hội thánh đã lan rộng khắp nơi",
+       "sha256": "d5f3742f94f6770ae91664d441b1c3027c815af7512cfc29cc517ea825962896",
+       "bam_dong": "ebcb3af168c8c8a2b440dc0c0b3090ebee83ca42"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khởi đầu yếu đuối, kết quả bất ngờ",
+     "giai_thich": "Hội Thánh bắt đầu từ Đức Giêsu và nhóm môn đệ dân chài, một tiểu tổ yếu đuối với vị sáng lập bị hành quyết. Vậy mà nó lớn lên và là men trong khối bột nhân loại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 4,32",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "cành lá xum xuê, đến nỗi chim trời có thể làm tổ dưới bóng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/033.md",
+       "dong": [
+        115,
+        115
+       ],
+       "trich": "Với một tiểu tổ yếu đuối lúc đầu, với một vị sáng lập bị hành quyết sau khi khởi công",
+       "sha256": "8dc6defbc703e53fa15238337165e7bde5ccbd291217f389a8dac8f2e5a002a3",
+       "bam_dong": "49c9cfa9daa4110880cf60d3207b2977ee661f00"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        154,
+        154
+       ],
+       "trich": "Nước Trời khởi đầu là Đức Giêsu và một nhóm nhỏ môn đệ dân chài",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "7671651e7af2ea2532f145072723a255551cf60c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giáo Hội của những người bất toàn",
+     "giai_thich": "Giáo Hội mang sứ mạng cứu độ nhưng gồm những người yếu đuối. Ta được mời tin rằng chính Thiên Chúa đang điều khiển Giáo Hội nhờ Thánh Thần.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/036.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mang lấy trên mình sứ mạng cứu độ thế giới, vậy mà Giáo Hội lại hợp thành với những con người còn quá nhiều bất toàn yếu đuối",
+       "sha256": "1954d4bfd562214ccfe2e47d5cf096cfc9b49e3f271490fe6918bae016256e8c",
+       "bam_dong": "a0b952212c20d7c087527ca75361af911cc706a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/036.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "chính Thiên Chúa đang điều khiển Giáo Hội, qua sứ mạng Thánh Thần, để cứu độ thế giới không",
+       "sha256": "1954d4bfd562214ccfe2e47d5cf096cfc9b49e3f271490fe6918bae016256e8c",
+       "bam_dong": "64d104e78c1c2503418a5ede5a48879ab8ef442a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bóng cây thập giá che chở muôn người",
+     "giai_thich": "Dưới ánh sáng phục sinh, hạt cải là Chúa Kitô và Giáo Hội. Cây cao bóng cả cho chim trời trú ẩn là hình ảnh cây thập giá, nơi muôn người được kéo đến với ơn cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 17,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Muông chim đến nương mình bên nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/036.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Và cây cao bóng cả đã trở thành nơi ẩn trú cho mọi chim trời là hình ảnh của cây Thập Giá",
+       "sha256": "1954d4bfd562214ccfe2e47d5cf096cfc9b49e3f271490fe6918bae016256e8c",
+       "bam_dong": "f6a190ef391755b36ffedd870976808bec173ab2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính nhờ vào bóng cây thập giá, mà từ đây muôn người được kéo đến với nguồn ơn cứu độ",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "1d30a5a8925ddf0ecf910c704f6b3418a8f620f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "nhưng cây này đã vươn cao và cắm rễ sâu trong đá sỏi ngàn đời",
+       "sha256": "1a1f254149a5189c18d65237e6031c179a18198637bcf03fe5e349d5712904ce",
+       "bam_dong": "f844dc75a0d05af18e1c077155bedf05ab4ea605"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho thấy chồi non thành cây cho muông chim nương náu. Tin Mừng dùng cùng hình ảnh cho Nước Thiên Chúa.",
+   "su_diep": "Hội Thánh bé nhỏ và bất toàn, nhưng là hạt cải Chúa gieo và đang lớn lên.",
+   "ap_dung": [
+    "Khi nản vì những yếu kém của Giáo Hội, cầu nguyện cho Giáo Hội và hỏi mình đã góp gì.",
+    "Làm một việc cụ thể để giáo xứ thành bóng mát cho người cô đơn.",
+    "Cám ơn Chúa vì những người đã gieo đức tin cho mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thiên Chúa ẩn dật: hy vọng cho người đang gieo",
+   "chu_de": "Có lúc Thiên Chúa dường như vắng mặt, nhưng dụ ngôn mời ta hy vọng và đi bước đầu.",
+   "loi_chua_nen": {
+    "ref": "2Cr 5,7",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "chúng ta tiến bước nhờ lòng tin chứ không phải nhờ được thấy Chúa"
+   },
+   "luan_de": "Điều cốt yếu thì không thấy được; ai đang gieo, nhất là cha mẹ và người rao giảng, có lý do để hy vọng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa tác động trong bí mật",
+     "giai_thich": "Thiên Chúa như vắng mặt và để Giáo Hội lớn lên trong khó khăn. Dụ ngôn nói Người đang chờ, nhìn xem và điều khiển. Chúa là một Thiên Chúa ẩn dật.",
+     "kinh_thanh": [
+      {
+       "ref": "2Cr 5,7",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "chúng ta tiến bước nhờ lòng tin chứ không phải nhờ được thấy Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa tác động trong sự bí mật. Đó là một Thiên Chúa ẩn dật",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "e9cd77db50192db0bd92dce19e90023d9d31d5d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/033.md",
+       "dong": [
+        113,
+        113
+       ],
+       "trich": "Chúa Kitô, từ khi gieo vãi Giáo Hội vào trần gian, như biến đi khỏi lịch sử",
+       "sha256": "8dc6defbc703e53fa15238337165e7bde5ccbd291217f389a8dac8f2e5a002a3",
+       "bam_dong": "514415d652065e87ae8165ced354845bb77991b8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều không thấy không phải là không có",
+     "giai_thich": "Hạt lúa mì chứa cả một thế giới ta không thấy hết. Chỉ những tâm hồn đơn sơ chấp nhận tin những gì Đức Giêsu mạc khải về Thiên Chúa mới nhận ra.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "những gì chúng ta không thấy không phải là không hiện hữu, ngược lại thì có",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "98ade810d9aff2362a930f664b7a29a537fadaf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chỉ có những tâm hồn đơn sơ mới tìm thấy được",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "da125a8bafe0bbcf9c757fc523a97cb61a478795"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng cho người đang gieo",
+     "giai_thich": "Cha mẹ, ông bà nghĩ mình thất bại trong giáo dục con cháu được mời cầm hạt cải lên mà hy vọng. Một lời nói hay việc làm đơn sơ biết đâu sinh kết quả lớn nơi người khác.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Cha mẹ, ông bà nào đã nghĩ mình đã thất bại trong giáo dục con cháu, quý vị hãy cầm lên một hạt cải nhỏ",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "89bd3c4559c8c83fb9eb1aed06a176db3ee73586"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/033.md",
+       "dong": [
+        117,
+        117
+       ],
+       "trich": "Biết đâu một lời nói, một việc làm đơn sơ vô tình của chúng ta sẽ có kết quả vĩ đại nơi kẻ khác",
+       "sha256": "8dc6defbc703e53fa15238337165e7bde5ccbd291217f389a8dac8f2e5a002a3",
+       "bam_dong": "c754d18426183ed7bf5cfd5a173960192716b799"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bạn chớ bao giờ nản lòng. Hãy khởi công. Hãy gieo hạt",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "14298da5864b107fa7d7f11d1c609053342a49b7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chỉ một bước đầu tiên tới Chúa",
+     "giai_thich": "Đức Giêsu nói tùy sức nghe và giải thích riêng cho môn đệ. Đức tin là sự sống: ai muốn biết Chúa hơn thì bắt đầu bằng một bước.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 4,33",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người dùng nhiều dụ ngôn tương tự mà giảng lời cho họ, tùy theo mức họ có thể nghe"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/035.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "bạn hãy bắt đầu bước đi đầu tiên tới Chúa đi",
+       "sha256": "ab237ea8e0a7f5c1afdb56fc2d70d95c8270d05fcfd78956a9f18acbfba942f2",
+       "bam_dong": "c9a22a404f476e412caa38113f2cd6ebb8c817b1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II nói ta tiến bước nhờ lòng tin chứ không nhờ thấy. Tin Mừng nói Người giải nghĩa riêng cho môn đệ.",
+   "su_diep": "Chúa vẫn làm việc khi ta không thấy; hãy gieo và hy vọng.",
+   "ap_dung": [
+    "Khi thấy việc tốt chưa có kết quả, nhắc mình: điều cốt yếu thì không thấy được.",
+    "Động viên một người cha mẹ hay giáo lý viên đang nản.",
+    "Làm một bước nhỏ đến gần Chúa: một giờ chầu hoặc một lần xưng tội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Sống đẹp lòng Chúa trước tòa Đức Kitô",
+   "chu_de": "Gieo trong thời gian, gặt trong vĩnh cửu: lời Phaolô gợi ta ý thức cuộc đời là thời gian gieo vãi.",
+   "loi_chua_nen": {
+    "ref": "2Cr 5,9",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "chúng tôi chỉ có một tham vọng là làm đẹp lòng Người"
+   },
+   "luan_de": "Mỗi người sẽ ra trước tòa Đức Kitô, nên cuộc đời là mùa gieo cần chăm sóc cây đức tin, nhổ cỏ dại và trở thành bóng mát cho người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mùa gieo trong thời gian, mùa gặt trong vĩnh cửu",
+     "giai_thich": "Tất cả sẽ phải ra trước tòa Đức Kitô để lãnh những gì tương xứng với việc đã làm. Cuộc sống trần gian là thời gian gieo trồng vất vả.",
+     "kinh_thanh": [
+      {
+       "ref": "2Cr 5,10",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "để mỗi người lãnh nhận những gì tương xứng với các việc tốt hay xấu đã làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Tất cả chúng ta sẽ phải phơi bày trước tòa án của Đức Kitô",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "dd9ea472b45b48b2fbab95b5b2dee65af22d8560"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Gieo trong thời gian, gặt trong vĩnh cửu",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "a8601368985831110250a0d0d50cc42283b043a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cố gắng sống đẹp lòng Chúa",
+     "giai_thich": "Dù còn trong thân xác hay đã lìa bỏ, tham vọng duy nhất là làm đẹp lòng Chúa, nghĩa là làm tốt và làm trọn ý Chúa trong cuộc đời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "2Cr 5,9",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "chúng tôi chỉ có một tham vọng là làm đẹp lòng Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/006.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "trong khi chờ đến ngày đó, chúng ta hãy cố gắng sống sao cho đẹp lòng Chúa",
+       "sha256": "f3f30081238437b2aae5a7b14c57b0b4348184c3bddb1ec1ed6eab09229bd7c9",
+       "bam_dong": "be34dc992083a93f63510c6686e3aff14e8dc6af"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/036.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "dù trong thân xác hay đã ra khỏi xác, chúng ta hãy cố gắng sống đẹp lòng Chúa",
+       "sha256": "1954d4bfd562214ccfe2e47d5cf096cfc9b49e3f271490fe6918bae016256e8c",
+       "bam_dong": "68439285dc242f1d9044ce04d4a260629abf1c0b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chăm cây đức tin, làm bóng mát cho người khác",
+     "giai_thich": "Cây đức tin cần được tưới bằng cầu nguyện và bí tích, và cần nhổ cỏ dại như bê trễ, lười biếng. Đời Kitô hữu phải là chỗ nương tựa an toàn cho người đơn côi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "chúng ta có biết tích cực nhổ đi những cỏ dại, gai góc như sự bê trễ",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "1cbcbc67cf80a414d6a8d26b01aa9ac3fc407d44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "có phải là bóng mát, là nơi nương tựa an toàn, yên ổn cho người thân",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "3192a89a2ab56deee6974cff77e451515e827819"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khiêm tốn cậy trông, không tự hào cũng không chán nản",
+     "giai_thich": "Mẹ Têrêsa chỉ là một nữ tu nhỏ bé mà thế giới tôn trọng. Mọi kết quả là bởi Chúa, nên ta không kiêu hãnh khi thành công và không nản khi thất bại.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/037.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thực ra mẹ chỉ là một người đàn bà nhỏ bé, một nữ tu nghèo khổ nhất",
+       "sha256": "cfc8c99b07c5794b8288dc4f07583c73b084bcadf9a5034a0a24d0a870d21de9",
+       "bam_dong": "ae6a2c9e483163b58151d2b232401502d99962d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-B/036.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "không hành diện tự hào khi được việc",
+       "sha256": "1954d4bfd562214ccfe2e47d5cf096cfc9b49e3f271490fe6918bae016256e8c",
+       "bam_dong": "e1df336b8be5208e5ed1edeb04ba345ce6c785ef"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II là trọng tâm: tiến bước nhờ đức tin, làm đẹp lòng Chúa, ra trước tòa Đức Kitô.",
+   "su_diep": "Cuộc đời là mùa gieo; hãy gieo cho đẹp lòng Chúa.",
+   "ap_dung": [
+    "Cuối ngày hỏi mình: hôm nay mình làm điều gì đẹp lòng Chúa.",
+    "Nhổ một thói xấu đang bóp nghẹt đời sống đạo, bắt đầu bằng một việc cụ thể.",
+    "Làm bóng mát cho một người cô thế bằng một cuộc thăm hỏi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5110-B/loi-chua.json",
+  "sha256": "9b55423a536efd37aabb20eaf10828cdc3287f7bf718edd08dce75b469365c1f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 18,
+  "van_tay": "be47cdf23f4ad6525ee1372d2fa5fefece08dd15c10045ce9f8109d07a11ad83"
+ },
+ "van_tay_nguon": "b5983a792f157977112f9960af643ef214cb1662c3cd67b070d8bac9b9a28249",
+ "ghi_luc": "2026-12-18T08:42:36.139Z"
+}
