@@ -1,0 +1,1068 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5123-I-II",
+ "celebrationCode": "5123",
+ "ten_le": "Thứ Tư tuần XII Thường niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ hai gói của 5123-I-II (22 bài). Mã không có Phụ lục I nên gợi ý 01 chỉ mượn nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức. Kho chưa có bài giảng về Bài đọc I của năm I và năm II nên chỉ làm gợi ý chung theo Tin Mừng. Bỏ các đoạn bàn về phá thai và an tử trong bài 005, 006 vì lạc chủ đề."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5123-I-II/028.md",
+   "ly_do": "Chú giải tiếng Anh về Mt 7"
+  },
+  {
+   "duong_dan": "5123-I-II/029.md",
+   "ly_do": "Bản trùng 82% với 028, tiếng Anh"
+  },
+  {
+   "duong_dan": "5123-I-II/031.md",
+   "ly_do": "Chú giải tiếng Anh về St 15"
+  },
+  {
+   "duong_dan": "5123-I-II/034.md",
+   "ly_do": "Chú giải tiếng Anh về St 15"
+  },
+  {
+   "duong_dan": "5123-I-II/038.md",
+   "ly_do": "Bản trùng 82% với 007, dùng bản chính 007"
+  },
+  {
+   "duong_dan": "5123-I-II/041.md",
+   "ly_do": "Bản trùng 81% với 013, dùng bản chính 013"
+  },
+  {
+   "duong_dan": "5123-I-II/037.md",
+   "dong": [
+    38,
+    69
+   ],
+   "ly_do": "Bài ngày Thứ Năm (St 16; 2V 24), không phải ngày này"
+  },
+  {
+   "duong_dan": "5123-I-II/039.md",
+   "dong": [
+    20,
+    30
+   ],
+   "ly_do": "Phần Mt 8 về kỳ năng của Chúa Giêsu, chủ đề khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chung cho cả hai năm. Năm I: kho chưa có bài giảng về St 15,1-12.17-18 (chỉ có chú giải tiếng Anh ngắn). Năm II: kho chưa có bài giảng về 2V 22,8-13; 23,1-3.",
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "tieu_de": "Xem quả biết cây: nhận định khác với xét đoán",
+   "chu_de": "Chúa Giêsu cho ta một tiêu chuẩn khách quan để nhận ra ngôn sứ thật giả: hoa trái của đời sống.",
+   "loi_chua_nen": {
+    "ref": "Mt 7,16",
+    "doan": "gospel",
+    "trich": "Hãy xem quả thì các con sẽ biết được chúng"
+   },
+   "luan_de": "Nhận định dựa trên kết quả khác với xét đoán vội vã; quả là đức mến và việc làm, và tính chất của quả tùy tính chất của cây.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhận định không mâu thuẫn với đừng xét đoán",
+     "giai_thich": "Hôm thứ Hai Chúa dạy đừng xét đoán, hôm nay dạy xem quả biết cây. Xét đoán vội kết luận và lên án; nhận định căn cứ kết quả để ta suy nghĩ và chọn lựa cho chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,16",
+       "doan": "gospel",
+       "trich": "Hãy xem quả thì các con sẽ biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Còn nhận định khách quan là căn cứ vào kết quả để biết con người",
+       "sha256": "1f1a269c5f1e34db95ff12f1ab78aeff1d17fc60bbcca396ef3af94314e9ecc4",
+       "bam_dong": "2aca384d2a4093ff9ec87b7ad2fdd385c1d3ff81"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xem cây đạo đức của chính mình",
+     "giai_thich": "Hoa lá cành là việc dự lễ, đọc kinh; quả là lòng yêu mến chân thành thể hiện qua bác ái. Không có đức mến thì mọi tài ba đều vô ích.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/013.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hoa lá cành là những việc dự lễ, đọc kinh, cầu nguyện, lời tôi nói và dạy người khác",
+       "sha256": "1f1a269c5f1e34db95ff12f1ab78aeff1d17fc60bbcca396ef3af94314e9ecc4",
+       "bam_dong": "f290503046efb931e734fb61c947efe205696910"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/013.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "mà không có đức mến thì cũng chẳng có ơn ích gì cho tôi",
+       "sha256": "1f1a269c5f1e34db95ff12f1ab78aeff1d17fc60bbcca396ef3af94314e9ecc4",
+       "bam_dong": "602499f0fae4929e274ca1952883e115f669f643"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quả tùy theo cây",
+     "giai_thich": "Tính chất của hoa quả tùy tính chất của cây. Cây thì không đổi bản chất, còn con người tốt xấu do trách nhiệm của mình nên có thể thay đổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Tính chất của hoa quả tùy thuộc tính chất của cây",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "4e74874cd06b3f449d35b594ee1ea09f79512e79"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Còn người ta tốt hay xấu không phải do bản tính mà do trách nhiệm của mình, và có thể thay đổi được",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "6340691a530de06e1d0728924ace8c75f0d03749"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giá trị biểu lộ qua việc làm",
+     "giai_thich": "Chúa Giêsu là người thực tế: hãy xem họ hành động ra sao. Ta có thể nói nhiều về Giáo Hội nhưng thực tế lại không vâng phục.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,20",
+       "doan": "gospel",
+       "trich": "Vậy coi trái thì các con sẽ nhận biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/037.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Giá trị đích thực của một người thường biểu lộ qua việc làm của họ",
+       "sha256": "b45b9bcff077bb678ff115f717ba86f8efc11be0cb064ffd72a61152621e0562",
+       "bam_dong": "009a0c7bd696bbc5265b0834c7cdf57a2d2f31c7"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Hãy nhìn quả hơn là lời; và trước hết nhìn quả của chính mình.",
+   "ap_dung": [
+    "Cuối ngày ghi một việc làm cho thấy lòng yêu mến thật của mình.",
+    "Khi nghe một lời đẹp, hỏi: nó dẫn đến việc làm nào?",
+    "Đọc bài ca bác ái (1Cr 13) và chọn một câu để sống."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chung cho cả hai năm. Năm I: kho chưa có bài giảng về St 15,1-12.17-18 (chỉ có chú giải tiếng Anh ngắn). Năm II: kho chưa có bài giảng về 2V 22,8-13; 23,1-3.",
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "tieu_de": "Sói đội lốt chiên: đừng tin vẻ ngoài dịu dàng",
+   "chu_de": "Ngôn sứ giả không tự giới thiệu mình; họ đến dưới dáng chiên hiền, và cám dỗ cũng thế.",
+   "loi_chua_nen": {
+    "ref": "Mt 7,15",
+    "doan": "gospel",
+    "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+   },
+   "luan_de": "Nguy hiểm vì họ gian dối và dễ thương; ta cần cảnh giác, học hỏi Lời Chúa và cầu nguyện để phân biệt chiên với muông sói.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Họ không bao giờ tự giới thiệu mình",
+     "giai_thich": "Ngôn sứ giả luôn nói mình là người tốt nhất. Có người mặc áo tiên tri mà không sống đời tiên tri, nên ta phải thức canh, học Lời Chúa và cầu nguyện xin khôn ngoan.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tiên tri giả, giáo sư giả không bao giờ tự loan báo hay giới thiệu họ là thành phần đó",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "bc6437949245a6d62c1cb9870adcdb9a85dfa2ba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Có những kẻ mặc áo tiên tri mà không sống cuộc sống tiên tri",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "e1ab11b42de8b069e080d09c6ee5958120be9eda"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nguy hiểm vì gian dối",
+     "giai_thich": "Muông sói đội lốt chiên không dễ nhận diện như chó và heo. Bản chất của chúng chỉ lộ khi đã quá trễ, sau khi gây nhiều đau thương cho Giáo Hội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Bản chất giả dối của chúng không bị phát hiện hoặc khám phá cho đến khi quá trễ",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "fe1438aca1b9521c065c4a3b80eed37fbcd6000d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Tiên tri giả và bọn cai trị gian ác được coi là muông sói",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "a012c03223c2803eb89e10c12d8493df35343e60"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mật ngọt chết ruồi",
+     "giai_thich": "Đừng đánh giá người qua lời ngon ngọt, bộ điệu dịu dàng; hãy căn cứ vào việc họ làm. Một chị trưởng tu viện nhớ lời Chúa nên nhận ra kẻ tự xưng linh mục đến xin ăn cơm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/005.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mật ngọt chết ruồi",
+       "sha256": "9879d90e52d896e0316334046e0db6b07722999ec540143fc04b35db814817bf",
+       "bam_dong": "735f50c8dba53369ae1564679cbecc3e8db3cbc5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đừng đánh giá người khác qua những lời nói ngon ngọt và các bộ điệu dịu dàng bên ngoài của họ",
+       "sha256": "9879d90e52d896e0316334046e0db6b07722999ec540143fc04b35db814817bf",
+       "bam_dong": "ad1d02f050c801325ad6fe9de46bb2f6542a5c47"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "trong lúc tiếp xúc với vị khách quí kia chị đã nhớ lại lời cảnh giác của Chúa Giêsu",
+       "sha256": "9879d90e52d896e0316334046e0db6b07722999ec540143fc04b35db814817bf",
+       "bam_dong": "bf597ad067c1fa71cfe817150474431ac69a0da8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cám dỗ thường bắt đầu như làn gió hiu hiu",
+     "giai_thich": "Ma quỷ lừa Eva bằng câu không sao đâu; cơn cám dỗ lấy của người cứ leo thang từ những điều nhỏ nên ta phải luôn tỉnh táo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "có một cơn cám dỗ nào của ma quỉ mà lúc ban đầu không phải là một cơn gió hiu hiu dễ chịu",
+       "sha256": "9879d90e52d896e0316334046e0db6b07722999ec540143fc04b35db814817bf",
+       "bam_dong": "5abb49c6f96db19920181bb3f29b3b21441d6f44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thế rồi cơn cám dỗ lấy của người cứ leo thang",
+       "sha256": "9879d90e52d896e0316334046e0db6b07722999ec540143fc04b35db814817bf",
+       "bam_dong": "0eed19596f9aacdea9e7d5b5370f8c7f16dafcce"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Trước muôn tiếng chào mời hôm nay",
+     "giai_thich": "Hôm nay những người nói hay nói khéo có mặt cả trong nhà thờ lẫn trên truyền hình, chiêu bài nào cũng hợp tình hợp lý. Ta tự hỏi phải tin ai, coi chừng ai, và cầu xin sự nhạy bén.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thời nay càng không thiếu những người nói hay nói khéo",
+       "sha256": "1157a0a700b7150fca5d9b9a3fe6e4b2f05dec509773dabf10b0a127abd675f9",
+       "bam_dong": "105ce03e7f195ffcf77978108c23f3e1186c6c4f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Phải tin ai đây? Phải coi chừng ai",
+       "sha256": "1157a0a700b7150fca5d9b9a3fe6e4b2f05dec509773dabf10b0a127abd675f9",
+       "bam_dong": "09eb56faec6a163a0d07eb347d6acf17cb37dace"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "bao giờ cũng được ngụy trang rất khéo léo, hầu ru ngủ con người, để rồi đưa con người đến chỗ diệt vong",
+       "sha256": "fa55e24487e89d58d302ec5933913f109445ae41843103cca851542a2a136f38",
+       "bam_dong": "9cffafd123261b52940f7f03ab4514fa08a8174f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Họ xuất hiện với nhiều bộ mặt, dưới nhiều chiêu bài khác nhau",
+       "sha256": "fa55e24487e89d58d302ec5933913f109445ae41843103cca851542a2a136f38",
+       "bam_dong": "1b583973f56ef8629b388cb11ec0d1cdfbe6b79d"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Đừng chỉ nhìn lốt chiên; hãy nhìn đời sống và xin Chúa ơn phân định.",
+   "ap_dung": [
+    "Trước khi theo một lời khuyên hay trào lưu, xem nó sinh ra hậu quả gì.",
+    "Xin ơn phân định mỗi sáng trước khi đọc tin tức.",
+    "Cảnh giác với cám dỗ nhỏ bắt đầu bằng câu không sao đâu."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chung cho cả hai năm. Năm I: kho chưa có bài giảng về St 15,1-12.17-18 (chỉ có chú giải tiếng Anh ngắn). Năm II: kho chưa có bài giảng về 2V 22,8-13; 23,1-3.",
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "tieu_de": "Phân định bằng hoa trái, không bằng số đông",
+   "chu_de": "Tiêu chuẩn phân định là hiệu quả thực tế của lời dạy: hoà bình, hiệp nhất, bình an chứ không là chia rẽ, hận thù.",
+   "loi_chua_nen": {
+    "ref": "Mt 7,16",
+    "doan": "gospel",
+    "trich": "Hãy xem quả thì các con sẽ biết được chúng"
+   },
+   "luan_de": "Một chủ thuyết hấp dẫn đến mấy mà gây chia rẽ thì là ngụy thuyết; và nhiều người theo không làm cho điều sai thành đúng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kiểm chứng hiệu quả thực tiễn",
+     "giai_thich": "Có một cách đơn sơ mà không sợ sai: xem người giảng có sống điều họ giảng, và lý thuyết ấy gây ra điều gì. Tiên tri thật giúp con người hạnh phúc, hiệp nhất, phát triển hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,16",
+       "doan": "gospel",
+       "trich": "Hãy xem quả thì các con sẽ biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/012.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ta còn phải kiểm chứng cụ thể để biết những lý thuyết hay ho kia gây được những hiệu quả thực tiễn nào",
+       "sha256": "1157a0a700b7150fca5d9b9a3fe6e4b2f05dec509773dabf10b0a127abd675f9",
+       "bam_dong": "7a9e6ecf6de3ce964216e1941ae6987fe52c7ae6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/012.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tiên tri thật thì giúp con người sống hạnh phúc hơn, hiệp nhất hơn, phát triển hơn",
+       "sha256": "1157a0a700b7150fca5d9b9a3fe6e4b2f05dec509773dabf10b0a127abd675f9",
+       "bam_dong": "12e82cf929495e52eeed55185492d7ce9f3354b2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quả là hoà bình, không là chia rẽ",
+     "giai_thich": "Một chủ thuyết hay mấy mà chỉ gây chia rẽ đố kỵ thì nhắm mắt cũng biết là ngụy thuyết. Hoa quả của tiên tri thật là bình an, tình yêu và công chính.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,20",
+       "doan": "gospel",
+       "trich": "Vậy coi trái thì các con sẽ nhận biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/039.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Một chủ thuyết có hấp dẫn mấy chăng nữa, nếu không đem lại hoà bình hạnh phúc, mà chỉ gây chia rẽ đố kỵ",
+       "sha256": "60bb711603cc9c48ef454899ef6e29fd5e9e1071c7d157d76bad24b0141a390e",
+       "bam_dong": "f8c40a8ac350b1d271c50ccfcecf842754698000"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Hoa quả của họ phải là bình an tình yêu công chính",
+       "sha256": "db4802ac172f3467181004e919a671b9232677ffe112989d46a3e4fd3995423a",
+       "bam_dong": "0c643999134596d16c3804e158e862824df942e0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đông người theo chưa chắc là đúng",
+     "giai_thich": "Phần lớn người Do Thái thời Chúa Giêsu đã không tin Người, nhưng điều đó không làm Người sai. Chân lý vẫn là chân lý.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,19",
+       "doan": "gospel",
+       "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/006.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "đừng bao giờ tuyệt đối tin rằng, khi có nhiều người theo một điều gì đó, thì điều đó tất nhiên là đúng",
+       "sha256": "fa55e24487e89d58d302ec5933913f109445ae41843103cca851542a2a136f38",
+       "bam_dong": "16d8f46597d80a0a85a772f3cb70079f20b887b1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cần thời gian và sự gần gũi",
+     "giai_thich": "Bông trái cần thời gian lớn lên; quan sát gần mới hiểu động cơ phục vụ. Dấu chỉ của ngôn sứ giả là tìm lợi ích riêng, dạy vì danh vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,16",
+       "doan": "gospel",
+       "trich": "Hãy xem quả thì các con sẽ biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Quan sát gần gũi sẽ giúp chúng ta hiểu rõ động cơ phục vụ, cách xử sự",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "4a9735d1f5a6be1209cbd47652db57a0b412635f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Lầm lỗi chính của tiên tri giả là tìm lợi ích riêng",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "7a6c2cb8ed9aebcd916a126ff6d18f63bb70dbf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Tiên tri giả dạy chỉ vì lợi, vì danh vọng, để truyền đạt ý riêng của mình",
+       "sha256": "cf45413f31e2685f027ca97e2a5b9ab583341c102b5d5cd228e1783ddb5a633b",
+       "bam_dong": "f3f5143409b6b5d413f99fb237c263295da106e8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Con quạ giả làm bồ câu",
+     "giai_thich": "Quạ dụi mình vào vôi để thành trắng như bồ câu, nhưng khi trời mưa lông đen lại hiện ra. Lớp vỏ ngoài chỉ giữ được đến khi gặp thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nó dụi mình vào đống vôi để có được màu trắng xam xám như những con bồ câu",
+       "sha256": "db4802ac172f3467181004e919a671b9232677ffe112989d46a3e4fd3995423a",
+       "bam_dong": "a43baf72944fad0becf00f2fe0a82ce051c150e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "trời đổ mưa, và bao nhiêu bụi vôi trắng bắt đầu nhòa đi và lông màu đen xuất hiện",
+       "sha256": "db4802ac172f3467181004e919a671b9232677ffe112989d46a3e4fd3995423a",
+       "bam_dong": "95a2135e551f45d68e9b312a9c66432103f473e0"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Hãy đo mọi lời dạy bằng hoa trái: bình an, hiệp nhất, yêu thương.",
+   "ap_dung": [
+    "Hỏi về một điều đang theo: nó làm tôi yêu thương hơn hay chia rẽ hơn?",
+    "Dành thời gian quan sát trước khi tin một người hay một phong trào.",
+    "Không theo chỉ vì đông người làm."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chung cho cả hai năm. Năm I: kho chưa có bài giảng về St 15,1-12.17-18 (chỉ có chú giải tiếng Anh ngắn). Năm II: kho chưa có bài giảng về 2V 22,8-13; 23,1-3.",
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "tieu_de": "Chính tôi cũng có thể là kitô hữu giả",
+   "chu_de": "Lời cảnh báo Chúa dành cho ngôn sứ giả cũng chạm đến mỗi tín hữu, vì ai được Rửa tội đều tham dự chức ngôn sứ.",
+   "loi_chua_nen": {
+    "ref": "Mt 7,19",
+    "doan": "gospel",
+    "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+   },
+   "luan_de": "Khoảng cách giữa niềm tin và cuộc sống là chỗ ta thành giả hình; Chúa mời ta hoán cải để đời sống nên một sứ điệp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc làm là hoa trái của cuộc sống",
+     "giai_thich": "Chúa dặn dân nghe lời Kinh sư, Biệt phái nhưng đừng bắt chước việc làm của họ, vì việc làm mới là hoa trái.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Việc làm chính là hoa trái của cuộc sống",
+       "sha256": "25a62462071235bdf3ed272eafb6f086d52f79a5fbc9326c882e24a6b3e6b598",
+       "bam_dong": "466797fbbb7b54c79d378a3381dd0862df9c8bba"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời nói, lời kinh và việc làm có đi đôi không?",
+     "giai_thich": "Tôi tuyên xưng Chúa nhân từ nhưng không sống nhân từ với người khác. Ảnh hưởng của tôi trên người chung quanh: tôi là mực hay là đèn?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,19",
+       "doan": "gospel",
+       "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tôi có thể là một loại tiên tri giả khi mà việc làm của tôi không đi đôi với lời tôi nói, lời kinh tôi đọc",
+       "sha256": "25a62462071235bdf3ed272eafb6f086d52f79a5fbc9326c882e24a6b3e6b598",
+       "bam_dong": "1721d78e22966b580d3fabd1c992b5f531197672"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "gần mực thì đen, gần đèn thì sáng",
+       "sha256": "25a62462071235bdf3ed272eafb6f086d52f79a5fbc9326c882e24a6b3e6b598",
+       "bam_dong": "120d5c8b34d137f28b03857cb3c1bc3978e5e2ae"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phép Rửa cho ta chức ngôn sứ",
+     "giai_thich": "Nhờ Rửa tội mỗi tín hữu tham dự chức vụ ngôn sứ của Đức Kitô; đời sống phải là sứ điệp của Chúa. Thiếu thống nhất giữa niềm tin và cuộc sống là kitô hữu giả.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,15",
+       "doan": "gospel",
+       "trich": "Họ mặc lốt chiên đến cùng các con, nhưng bên trong, họ là sói dữ hay cắn xé"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Người kitô hữu nhờ phép rửa cũng tham dự vào chức vụ tiên tri của Đức Kitô",
+       "sha256": "4eaf8922472bdb97c418fc5e26933de263b863332d9a3b13235494110b9b37ef",
+       "bam_dong": "148b9704f6437d4ca4150a609f577a3679f8fddc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Xin Chúa giúp chúng ta điều chỉnh lại hướng đi",
+       "sha256": "4eaf8922472bdb97c418fc5e26933de263b863332d9a3b13235494110b9b37ef",
+       "bam_dong": "abf4107a8e616e9682c673f0a3e0fe07e3e8b7d2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin không việc làm là đức tin chết",
+     "giai_thich": "Rước Mình Thánh mà sống chia rẽ, xa lạ với người đói khát là mâu thuẫn. Thánh Thể không tách rời khỏi yêu thương và từ đó phải nẩy sinh sức mạnh của tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,19",
+       "doan": "gospel",
+       "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đức tin không việc làm là đức tin chết",
+       "sha256": "4bcc115d14f6daac5912aac0875829b6fdb4835a88e45c584a1563b0c77491f7",
+       "bam_dong": "110f3a6239aebe6ace0a866a3265e23ae2a5505f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thánh Thể không tách rời khỏi yêu thương",
+       "sha256": "a92ae43dcc1e41a0fa69a9c55f3998b536d636b024114b8931658ae5cbd9488e",
+       "bam_dong": "9522c196b51cfc00c0845b8eead5cac9a144eee0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "ước gì hoa trái của niềm tin chúng ta trở thành của nuôi dưỡng đối với những người chung quanh",
+       "sha256": "a92ae43dcc1e41a0fa69a9c55f3998b536d636b024114b8931658ae5cbd9488e",
+       "bam_dong": "39a231ade44ce7e8b56ff90cd93668e4aabe72e4"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hoán cải để trở về với danh nghĩa đích thực",
+     "giai_thich": "Ai thấy mình là cây xấu thì mau hoán cải, hòa giải với Chúa và tha nhân. Tiêu chuẩn xét mình là việc làm và đời sống có hợp với Tin Mừng không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,19",
+       "doan": "gospel",
+       "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "cần phải mau chóng hoán cải để trở về với danh nghĩa đích thực của mình",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "a9546fda1adc2546c139b5043786e06908339fbd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "đó là tuỳ thuộc vào việc làm và đời sống cụ thể có phù hợp với giáo huấn của Tin Mừng của Chúa không",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "8985a5ef57350370cec37ca688261a1543b3dc60"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Đừng để khoảng cách giữa đức tin và cuộc sống làm ta thành giả hình.",
+   "ap_dung": [
+    "Chọn một lời kinh mình đọc thường và sống nó cụ thể hôm nay.",
+    "Trước khi rước lễ, hòa giải với một người đang xa cách.",
+    "Xét mình: tôi là mực hay là đèn với người chung quanh?"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chung cho cả hai năm. Năm I: kho chưa có bài giảng về St 15,1-12.17-18 (chỉ có chú giải tiếng Anh ngắn). Năm II: kho chưa có bài giảng về 2V 22,8-13; 23,1-3.",
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   },
+   "tieu_de": "Làm một cây tốt cho người khác",
+   "chu_de": "Đời sống thánh thiện lan tỏa thành hoa trái nuôi dưỡng người chung quanh.",
+   "loi_chua_nen": {
+    "ref": "Mt 7,17",
+    "doan": "gospel",
+    "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+   },
+   "luan_de": "Cây tốt không chỉ để khỏi bị chặt mà để sinh quả cho người khác; thánh nhân đổi số phận người ta, và người Kitô hữu khác ở lối sống chứ không ở phù hiệu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Âm hưởng của một đời thánh thiện",
+     "giai_thich": "Một cuộc sống thánh thiện luôn có âm hưởng trên người khác, một chứng tá đức tin có sức đánh động. Đó là ý nổi bật của bài Tin Mừng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/010.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một cuộc sống thánh thiện lúc nào cũng có âm hưởng trên người khác",
+       "sha256": "a92ae43dcc1e41a0fa69a9c55f3998b536d636b024114b8931658ae5cbd9488e",
+       "bam_dong": "4fc6047c8428e684676e72fa48e6581f318d6056"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời chúc của người thánh",
+     "giai_thich": "Chuyện của Anthony de Mello: người hành khất được đón tiếp đã chúc lành, đôi vợ chồng hiếm muộn có con; vị thần nói các thánh nhân có thể làm thay đổi số mệnh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "các thánh nhân có thể làm thay đổi số mệnh người đời",
+       "sha256": "4bcc115d14f6daac5912aac0875829b6fdb4835a88e45c584a1563b0c77491f7",
+       "bam_dong": "836881dc08387cd8175a02733bfc32393d3d3cde"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin trở thành một trái thơm ngon",
+     "giai_thich": "Đặc tính của trái tùy đặc tính của cây, nên ta xin Chúa biến đổi tâm hồn để người khác có thể dùng mà nuôi sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,17",
+       "doan": "gospel",
+       "trich": "cây tốt thì sinh trái tốt, còn cây xấu thì sinh trái xấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/037.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đặc tính của một trái, tùy thuộc vào đặc tính của cây",
+       "sha256": "b45b9bcff077bb678ff115f717ba86f8efc11be0cb064ffd72a61152621e0562",
+       "bam_dong": "0b45ca69a10df676b21d2b8271efcd1d9f8aa430"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/037.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Lạy Chúa, xin biến đổi tâm hồn con trở thành một trái thơm ngon, để nhờ đó người khác có thể thưởng dùng tự nuôi sống",
+       "sha256": "b45b9bcff077bb678ff115f717ba86f8efc11be0cb064ffd72a61152621e0562",
+       "bam_dong": "10775eb1258b09f8cd8eb3260d087ed5efbf8bb0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúng ta có trở nên cây tốt không?",
+     "giai_thich": "Cây không sinh trái tốt bị chặt: lời cảnh giác cho ai không sinh hoa kết quả cho sự sống đời đời. Sự phong phú của ta ra sao?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,19",
+       "doan": "gospel",
+       "trich": "Các cây không sinh trái tốt sẽ bị chặt đi và ném vào lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Đối với mỗi người chúng ta, câu này có giá trị như một lời cảnh giác nếu chúng ta không sinh hoa kết quả cho sự sống đời đời",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "ee12b01d536c4c90bf5baef19f2fd3ece3bacecf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/037.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta có trở nên cây tốt không",
+       "sha256": "b45b9bcff077bb678ff115f717ba86f8efc11be0cb064ffd72a61152621e0562",
+       "bam_dong": "73152e7845dc7852dca88672d2d7468486f58e3c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khác nhau ở lối sống, không ở phù hiệu",
+     "giai_thich": "Người Kitô hữu không phân biệt ở cách ăn mặc hay hình thức đạo đức bên ngoài mà ở lối sống phù hợp với Tin Mừng, sinh hoa kết quả bằng việc lành, bác ái và hiệp nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7,20",
+       "doan": "gospel",
+       "trich": "Vậy coi trái thì các con sẽ nhận biết được chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5123-I-II/007.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Người Ki-tô hữu không phân biệt với người khác ở cách ăn mặc, các phù hiệu hay hình thức đạo đức bên ngoài",
+       "sha256": "aa61d47476fb4c2854b0eaba5d4b476a910dbec222e3d47e98ffb0e1d003206c",
+       "bam_dong": "602a0653812c9665a56a8c5db8354a0ca3422420"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Hãy là cây tốt: để người khác được nuôi dưỡng nhờ quả của ta.",
+   "ap_dung": [
+    "Làm một việc tốt thầm lặng cho người sắp gặp hôm nay.",
+    "Cầu nguyện: xin Chúa biến con thành quả thơm cho anh em.",
+    "Nhận ra một người đã là cây tốt cho mình và nói lời cảm ơn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5123-I-II/loi-chua.json",
+  "sha256": "34ce78dee5abdbdb20c4d99ae0bbe385542df4d9ef5b88e8f67321d5ee5a2f09",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 22,
+  "so_doc_lap": 19,
+  "van_tay": "fda766a7940eb105178c186a29bc672eeeadc52e9437db20a5e76d15cf2fad6b"
+ },
+ "van_tay_nguon": "b0bc2375b0e1d1603c1350e5035916d7bf061f31f6a52ffd3867af367f7fa52f",
+ "ghi_luc": "2026-12-18T09:25:52.082Z"
+}
