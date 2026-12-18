@@ -1,9 +1,9 @@
 {
- "cap_nhat": "2026-12-18T09:31:53.940Z",
+ "cap_nhat": "2026-12-18T09:35:02.507Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 354,
-  "xong": 238
+  "chua": 353,
+  "xong": 239
  },
  "da_lam": [
   {
@@ -2440,12 +2440,25 @@
   {
    "thu_muc": "5125-I-II",
    "trang_thai": "xong",
-   "ten_le": "Thứ Năm tuần XII Thường niên",
+   "ten_le": "Thứ Sáu tuần XII Thường niên",
    "so_goi_y": 5,
    "so_luan_diem": 23,
    "so_bai_da_doc": 18,
-   "ghi_luc": "2026-12-18T09:31:47.120Z",
+   "ghi_luc": "2026-12-18T09:33:11.717Z",
    "van_tay_nguon": "30ca7a8e85ae4e8b0a2efc46d2dd22667e91ab02595b5c1c9e5372aab6ba5d34",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
+   "thu_muc": "5126-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Bảy tuần XII Thường niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 24,
+   "so_bai_da_doc": 21,
+   "ghi_luc": "2026-12-18T09:34:55.739Z",
+   "van_tay_nguon": "065ad693e5b744c03b9c253279812029bfcb31283181502b06bcb5a001229764",
    "duyet": {
     "draft": 5
    }
