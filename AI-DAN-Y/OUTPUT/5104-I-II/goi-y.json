@@ -1,0 +1,1038 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5104-I-II",
+ "celebrationCode": "5104",
+ "ten_le": "Thứ Năm Tuần X Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 9 bài của thư mục (bài 013 trùng một phần với 011 không dùng) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 5,20-26 chung; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5104-I-II/013.md",
+   "ly_do": "Trùng một phần 72% với 011.md, có lại bản văn Tin Mừng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Công chính hơn các kinh sư và biệt phái",
+   "chu_de": "Chúa đòi người môn đệ công chính hơn các luật sĩ: không chỉ giữ luật bên ngoài mà phải sống tình yêu trong lòng.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,20",
+    "doan": "gospel",
+    "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+   },
+   "luan_de": "Gợi ý theo mạch: đức công chính của môn đệ, tinh thần vụ hình thức, Chúa kiện toàn luật, tin và việc làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức công chính của người môn đệ",
+     "giai_thich": "Chương 5-7 Tin Mừng Mátthêu nói về đức công chính của môn đệ; công chính của biệt phái là giữ luật không sơ sót, còn môn đệ phải giữ với tâm tình yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đức công chính của người môn đệ",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "7470b796faddaa46c0d0b4da2386a310b2baa470"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Công chính của người biệt phái là lo giữ luật cách chín chắn không sơ sót chút nào",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "a14e68eda0b51aec282621ce800511760fb0d5ce"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tinh thần vụ hình thức",
+     "giai_thich": "Kinh sư và Pharisêu giữ luật máy móc, cặn kẽ nhưng quên tinh thần nội tâm, quên cốt lõi là tình yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Những kinh sư và pharisiêu thời chúa Giêsu đã bị rơi vào tinh thần vụ hình thức",
+       "sha256": "56a69a1cc5e9ca81fdd37b7e0749d14ffa940a92c40ecca47df497eeed7d443a",
+       "bam_dong": "75efbef39114c839a9dc6c795643c6d093bb4953"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "quên đi cái cốt lõi của mọi sự là tình yêu thương",
+       "sha256": "729cc30a26ab7aad91c5dc2fea47ee4175801252d29c4f0a66418760c36573f8",
+       "bam_dong": "966ab7d26665ba6436219d417de886fd3cc6d53c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Các con đã nghe… còn Thầy bảo",
+     "giai_thich": "Trong Bài giảng trên núi giáo huấn Chúa trổi vượt luật Môsê: Ngài kiện toàn luật bằng những điều răn đi vào tận cõi lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Trong bài giảng trên núi, Chúa Giêsu cho thấy giáo huấn của Ngài trổi vượt hơn luật Môsê",
+       "sha256": "729cc30a26ab7aad91c5dc2fea47ee4175801252d29c4f0a66418760c36573f8",
+       "bam_dong": "7ad03ae1ca07dbbfaa0bc7b8828e3c8c73217db5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúng ta biết Chúa Giêsu đến để kiện toàn lề luật",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "f01033773d2637ca662622e5a475da1916ea14cc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin và việc làm luân lý",
+     "giai_thich": "Đời sống Kitô hữu có hai yếu tố: tin và cầu nguyện, và một đời sống luân lý tốt lành; chỉ nhấn một bên thì phiến diện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đây là hai yếu tố chính của đời sống Kitô hữu",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "33b23bc24343b208f10f0a38df44fb514c006112"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Một đời sống luân lý tốt lành",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "c0c3c4051c753d451256181294be924f294902dd"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,26",
+       "doan": "gospel",
+       "trich": "Con sẽ không thoát khỏi nơi ấy cho đến khi trả hết đồng xu cuối cùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,20-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Công chính của môn đệ là tình yêu đi vào tận lòng.",
+   "ap_dung": [
+    "Xét mình: tôi đo sự công chính bằng giữ luật hay bằng tình thương?",
+    "Xin ơn công chính trong tâm hồn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng giận ghét: giết người từ trong lòng",
+   "chu_de": "Chúa đi xa hơn điều răn cấm giết người: phẫn nộ, mắng nhiếc, chửi rủa anh em cũng là giết họ trong lòng.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,22",
+    "doan": "gospel",
+    "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+   },
+   "luan_de": "Gợi ý bàn về cơn giận: giận nhưng đừng ghét, làm chủ cơn nóng, lời nói như dao, tự hủy hoại chính mình, tình anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giận nhưng đừng ghét",
+     "giai_thich": "Ta không chấp nhận tội lỗi nhưng không ghét người tội lỗi; ghét là loại trừ họ; Chúa tố cáo tội mà thương người tội lỗi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu dạy các môn đệ đừng giận ghét",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "a47718849885aa11cf1f46e1abed346163c8a1fe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta không chấp nhận tội lỗi nhưng chúng ta không ghét người tội lỗi",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "f8507cf3f79302c1ab25c611edf6f24204a4f71c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm chủ cơn nóng giận",
+     "giai_thich": "Giận mất khôn, nói quá lời rồi hối hận muộn; không từ bỏ hẳn được nhưng làm chủ được nhờ tập tha thứ, dịu dàng và cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Giận là một trong thất tình",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "4cbc1b87110c92b4642b0ec6ac0734fb8485d588"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tập sống tha thứ, tập sống dịu dàng, vui vẻ với mọi người",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "dac6d727ee422be164c3105060adb7c385827c08"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giận, mắng, chửi là giết",
+     "giai_thich": "Người anh em coi như đã chết trong lòng tôi nên mới nặng lời; môn đệ phải sống với mọi người bằng tình anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "giận, mắng và chửi người anh em cũng là một cách giết chết người đó",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "5fe50390bd8aa5c9086e88f11fdc6a1f5c0fc183"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "môn đệ Chúa không chỉ tránh giết người mà phải cố gắng sống với mọi người bằng tình anh em",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "cffc23d499570dc3a1c18a33856c122d55989b00"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự hủy hoại chính mình",
+     "giai_thich": "Người trẻ không giết ai nhưng dễ hủy hoại thân xác, tâm hồn, tương lai mình bởi ăn chơi phóng túng; xin quý trọng sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Kết cuộc là hủy hoại thân xác và tâm hồn, trí não và tương lai của mình cách thảm hại",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "9870165cad8a445bf28e0bcc2aed4efc52c5445b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "xin cho giới trẻ chúng con biết quý trọng sự sống",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "8ff835aab11dbfd1849d19999c5c5f80847ac793"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tất cả đều là anh em",
+     "giai_thich": "Từ câu 22-24 Chúa nhắc nhiều lần chữ anh em; ta cùng là con một Cha trên trời; luật Chúa nhắm vào cõi lòng và thiếu yêu dễ phạm nhiều tội khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị toà án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tất cả chúng ta đều là anh em, đều là con của một người cha trên trời",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "3f1247c1ae667dd7799cee6c4ae3fe471f32bd5c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tất cả những luật đó Chúa nhắm vào tận cõi lòng trước hết",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "4f914bdd722de8ca78dbf7df0860fda9f6855956"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,20-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Đừng giết anh em bằng cơn giận và lời nói.",
+   "ap_dung": [
+    "Nhận ra điều đang làm tôi giận và xin ơn làm chủ.",
+    "Nói một lời dịu dàng với người tôi hay nặng lời."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Làm hòa trước khi dâng lễ: đức tin và đức ái",
+   "chu_de": "Không thể làm hòa với Chúa mà không làm hòa với anh em; bàn thờ phải dẫn đến yêu thương và tha thứ.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,24",
+    "doan": "gospel",
+    "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+   },
+   "luan_de": "Gợi ý bàn về của lễ trong Do Thái giáo, ăn năn và sửa chữa, tình yêu Chúa và tha nhân, Thánh Thể, và đức tin sinh việc làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Của lễ nối lại tương giao",
+     "giai_thich": "Dâng của lễ là phương thuốc nối lại tương giao với Chúa nhưng không chuộc tội cố ý, trắng trợn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "của lễ dâng là phương thuốc nối lại mối tương giao đó",
+       "sha256": "d7b5237c566f381ace6a1acb51cbb1f135e6f7e37a7023ca2c8363ecda332be7",
+       "bam_dong": "0da5243aabc54943b498da74e9f3a2e832019a30"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "không ai chủ trương rằng của lễ có thể chuộc tội cố ý phạm",
+       "sha256": "d7b5237c566f381ace6a1acb51cbb1f135e6f7e37a7023ca2c8363ecda332be7",
+       "bam_dong": "0d4cee395ea57ff618e6d07836b44ccbe1d8aa4e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cần ăn năn và hàn gắn",
+     "giai_thich": "Của lễ chỉ có hiệu lực kèm xưng tội, ăn năn và sửa lại hậu quả; bất hòa với người chưa lành thì bất hòa với Chúa chưa lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mối bất hòa giữa con người và Thiên Chúa không thể chữa được cho đến chừng mối bất hòa giữa người với người được hàn gắn",
+       "sha256": "d7b5237c566f381ace6a1acb51cbb1f135e6f7e37a7023ca2c8363ecda332be7",
+       "bam_dong": "5bde4d4a561459eae53642c8fe2d61b6cf259c5f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nếu muốn lễ tế có giá trị thì phải bao gồm cả sự xưng tội và ăn năn",
+       "sha256": "d7b5237c566f381ace6a1acb51cbb1f135e6f7e37a7023ca2c8363ecda332be7",
+       "bam_dong": "099b387c2aab51c312b0b4861ae8e12c7eb1719f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không thể mến Chúa mà không yêu người",
+     "giai_thich": "Chúa không đặt tình người trên tình Chúa; nhưng không thể có tình anh em mà thiếu tình cha; bức tường ngăn ta với Chúa là bất hòa với anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Không thể mến Chúa mà không yêu người",
+       "sha256": "f9651b037a77af4d7bdb556916a1d7441f599fb296ad4b68facab75f57a2af4e",
+       "bam_dong": "6069207ea77d2005dbf3008c7514f4f67a0d4643"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chúng ta không thể làm hòa với Chúa mà không cố gắng làm hòa với anh em",
+       "sha256": "d7b5237c566f381ace6a1acb51cbb1f135e6f7e37a7023ca2c8363ecda332be7",
+       "bam_dong": "082ff9c67836fea83b6ead22c5a93e977fb3ae30"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh Thể đòi hòa giải",
+     "giai_thich": "Không thể cử hành Thánh Thể đúng ý Chúa nếu không thực thi yêu thương tha thứ; bàn thờ phải dẫn tới gặp gỡ yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Không thể cử hành Thánh Thể đúng theo ý Chúa, nếu không thực thi tình yêu thương và tha thứ",
+       "sha256": "729cc30a26ab7aad91c5dc2fea47ee4175801252d29c4f0a66418760c36573f8",
+       "bam_dong": "7660a8636f928607b18b03b9fe76be65718c072e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bàn thờ chỉ được dựng lên, nhà thờ chỉ được xây cất",
+       "sha256": "b644d450de84fc7449bd8935a81757768dd4ea5b72323131cd7fb460dd929493",
+       "bam_dong": "0da73ae56a7cf15cba567247cd077881ef527d05"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức tin không việc làm là đức tin chết",
+     "giai_thich": "Chuyện người tin Chúa sẽ cứu nhưng từ chối ghe và trực thăng; đức tin phải thể hiện bằng đức ái cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một người đàn ông thường tự hào về lòng tín thác của mình nơi Thiên Chúa",
+       "sha256": "b644d450de84fc7449bd8935a81757768dd4ea5b72323131cd7fb460dd929493",
+       "bam_dong": "d868ea563c227b85d28894f30b3cfbb59ec7936b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đức tin không có việc làm là đức tin chết",
+       "sha256": "b644d450de84fc7449bd8935a81757768dd4ea5b72323131cd7fb460dd929493",
+       "bam_dong": "4f8d17c1e7ad705160912ef4b79c55e908099707"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,20-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Muốn dâng lễ cho trọn, trước hết hãy đi làm hòa.",
+   "ap_dung": [
+    "Liên lạc với một người tôi đang bất hòa trước Chúa Nhật.",
+    "Xưng tội nếu tôi có điều làm hại anh em."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tha thứ và hòa giải trong đời thường",
+   "chu_de": "Sống chung ai cũng va chạm; Chúa kêu gọi nhẫn nhục tha thứ và đi bước trước.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,25",
+    "doan": "gospel",
+    "trich": "Hãy liệu làm hoà với kẻ thù ngay lúc còn đi dọc đường với nó"
+   },
+   "luan_de": "Gợi ý bàn về thực tế sống chung, đi bước trước, tha thứ để được tha, và ơn Chúa giúp làm được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Có điều gì chống lại anh em không?",
+     "giai_thich": "Hỏi mình đâu là hành động tha thứ khó nhất chưa làm được; sống chung có nhiều điều chướng tai gai mắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,25",
+       "doan": "gospel",
+       "trich": "Hãy liệu làm hoà với kẻ thù ngay lúc còn đi dọc đường với nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Thêm bạn bớt thù",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "0912708ae846dafbe5aaba85cc3466f3be958aa8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Hàng ngày có khi chúng ta phải chứng kiến những cái chướng tai gai mắt",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "5e4a0b174b641bede631dc9d8489e4e8eb8c1c21"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi bước trước",
+     "giai_thich": "Không thể làm vừa lòng mọi người; nếu được hãy đi bước trước dàn xếp; có khi ta làm khổ anh em còn hơn họ làm khổ ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,25",
+       "doan": "gospel",
+       "trich": "Hãy liệu làm hoà với kẻ thù ngay lúc còn đi dọc đường với nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "chúng ta hãy đi bước trước dàn xếp sự việc thì tốt nhất",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "6d6aab54106cc3bd816f9c92dcb0122b77400ec8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chúng ta nên nhớ có khi chúng ta làm khổ nhục anh em mình còn hơn anh em làm khổ mình",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "2a38016d732ff341be4d871fccdf026c43a31a32"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tha để được tha",
+     "giai_thich": "Nếu không tha cho anh em thì Chúa không tha cho ta; lấy oán báo oán thì oán chồng lên oán.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,26",
+       "doan": "gospel",
+       "trich": "Con sẽ không thoát khỏi nơi ấy cho đến khi trả hết đồng xu cuối cùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Nếu chúng ta không chịu tha thứ cho anh em. Thiên Chúa không tha cho chúng ta",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "da85783cfab0f7b31ee63389b45646b507c4812d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Lấy oán báo oán, oán ấy sẽ chập chồng lên oán",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "fd041627980e8dcef45933bb38c3e50b60a33cc6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Luật Chúa khó nhưng làm được",
+     "giai_thich": "Lấy tình thương xóa hận thù; Chúa không bắt làm điều không thể, làm với ý chí và ơn thánh thì được.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,26",
+       "doan": "gospel",
+       "trich": "Con sẽ không thoát khỏi nơi ấy cho đến khi trả hết đồng xu cuối cùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Lấy đức báo oán, oán ấy sẽ tiêu tan",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "0f76cefd4464b5e164e444afcc2cc6492b19225a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/009.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Luật Chúa khó thật",
+       "sha256": "ac31252d6924d9ebe027390fd4fd58104687f65a1a833a6f9e95599be04f8964",
+       "bam_dong": "5649b83cb9297fd52e2abe2d4143a90a013e514b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,20-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Đi bước trước hòa giải là cách dâng của lễ đẹp nhất.",
+   "ap_dung": [
+    "Xin lỗi hoặc tha thứ cho một người trong tuần.",
+    "Cầu xin ơn Chúa để làm điều khó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thánh thiện đích thực là bác ái",
+   "chu_de": "Người đàn bà phong cùi cầu nguyện cho người khác minh họa sự thánh thiện thật; thánh thiện mà thiếu bác ái là giả hình.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,20",
+    "doan": "gospel",
+    "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+   },
+   "luan_de": "Gợi ý theo câu chuyện chân phước Marchello và người phong cùi, rồi ý nghĩa bác ái là linh hồn của luật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người đàn bà phong cùi giữa rừng Amazone",
+     "giai_thich": "Bị chồng con bỏ rơi, mặt mũi không còn hình người, nhưng bà không buồn vì cầu nguyện suốt ngày và cảm thấy có Chúa bên cạnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "tại một viện bài phung giữa rừng già miền Amazone",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "0edf007b1e1cfec491e9a7d3d710b513eaab905a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tôi cầu nguyện suốt ngày và tôi luôn cảm thấy có Chúa bên cạnh",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "8378a6cbcde0efb4019d44ba9050e55b75ec488d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ cầu nguyện cho người khác",
+     "giai_thich": "Bà cầu nguyện cho Đức Giáo Hoàng, giám mục, người phong cùi, trẻ mồ côi, vì khi người khác hạnh phúc thì bà cũng hạnh phúc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Tôi cầu nguyện cho Đức Giáo Hoàng, cho các Giám Mục",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "e18a7bd158514f8a3583692760a456d0c9a78cab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "khi người khác được hạnh phúc, thì tôi cũng được hạnh phúc",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "5ea7ea51c9b6bac3c8830ec3a3a4698151e85da9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh thiện thiếu bác ái là giả hình",
+     "giai_thich": "Biệt phái chu toàn luật chi li nhưng sẵn sàng loại bỏ tha nhân; nhận ra hình ảnh Chúa nơi mọi người mới là thánh thiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Như vậy thánh thiện mà không có bác ái là thánh thiện giả hình",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "38f28ba496405d2d780e5fb2a4d230b2e3e1c991"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "chu toàn một cách chi li và máy móc những luật lệ đã được qui định",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "cdb32adc15df884439b16d0c4cb0c7aded828f99"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bác ái là linh hồn của luật",
+     "giai_thich": "Chúa tóm tất cả lề luật thành luật bác ái; hai thước đo: giữ luật đàng hoàng hay sống trọn tình thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,20",
+       "doan": "gospel",
+       "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Ngài tóm lại tất cả lề luật thành một luật duy nhất",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "40df655a7bda9df3578fa87013cff3f7c6faddeb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Có hai thứ thước để đo mức công chính",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "26f18a24c1d65ed87f9765d4658e4e9970628de0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hạnh phúc là sống cho tha nhân",
+     "giai_thich": "Bí quyết niềm vui chính là sống cho người khác; các thánh hạnh phúc ngay đời này; làm hòa trọng hơn của lễ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,24",
+       "doan": "gospel",
+       "trich": "thì con hãy để của lễ lại trước bàn thờ, đi làm hoà với người anh em con trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/012.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "bí quyết của hạnh phúc và niềm vui ấy chính là sống cho tha nhân",
+       "sha256": "5c56d91f2f19f7f728975208413a9969481ae338ccaae524e78f0c07f2c20dcc",
+       "bam_dong": "7413f2fceff9dd20845c129484de4cac5c31759d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5104-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nếu Chúa đã chọn việc làm hòa trọng hơn của lễ",
+       "sha256": "36920fdc233be18572fefb16f6cdd4d632110703cebd3039625f00ac095b5a22",
+       "bam_dong": "4fbb3f4b2227818b0cb33acd8b4debf749a73557"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,20-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 3,15-4,1.3-6; năm II: 1 V 18,41-46) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Thánh thiện thật là sống cho người khác.",
+   "ap_dung": [
+    "Cầu nguyện cho những người bị bỏ rơi.",
+    "Làm một việc bác ái cụ thể cho người tôi ít để ý."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5104-I-II/loi-chua.json",
+  "sha256": "2920ac1e791e38e25c00d30b56a5731d5cfb6f32680e52b9f533a4569d770461",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 9,
+  "so_doc_lap": 9,
+  "van_tay": "e3766dec97f42d0332d40c258d70f224feff66ea8159c6bcd74f455fae3277ec"
+ },
+ "van_tay_nguon": "e66f5f014e07f3a8f967f242e2b5e7537e268c1ba752bc93c6904bd8fc14656e",
+ "ghi_luc": "2026-12-18T04:10:45.686Z"
+}
