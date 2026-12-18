@@ -1,0 +1,1102 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5105-I-II",
+ "celebrationCode": "5105",
+ "ten_le": "Thứ Sáu Tuần X Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 18 bài của thư mục (khoảng 10 bài tiếng Việt độc lập; các chú thích tiếng Anh và bản trùng không dùng; phần Thứ Bảy trong bài 031 không dùng) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 5,27-32 chung; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16) nhưng kho không có bài giảng tiếng Việt riêng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5105-I-II/020.md",
+   "ly_do": "Tiếng Anh một dòng, trùng 63% với 021"
+  },
+  {
+   "duong_dan": "5105-I-II/021.md",
+   "ly_do": "Tiếng Anh một dòng, trùng 63% với 020"
+  },
+  {
+   "duong_dan": "5105-I-II/023.md",
+   "ly_do": "Tiếng Anh một dòng"
+  },
+  {
+   "duong_dan": "5105-I-II/027.md",
+   "ly_do": "Tiếng Anh một dòng về Bài đọc I năm I, quá ngắn"
+  },
+  {
+   "duong_dan": "5105-I-II/029.md",
+   "ly_do": "Tiếng Anh ngắn về Bài đọc I năm I, quá ngắn"
+  },
+  {
+   "duong_dan": "5105-I-II/030.md",
+   "ly_do": "Trùng một phần 73% với 011.md"
+  },
+  {
+   "duong_dan": "5105-I-II/034.md",
+   "ly_do": "Trùng 92% với 005.md"
+  },
+  {
+   "duong_dan": "5105-I-II/035.md",
+   "ly_do": "Trùng 82% với 011.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa kiện toàn điều răn thứ sáu và thứ chín",
+   "chu_de": "Ví dụ thứ hai về việc kiện toàn Lề Luật: tội ngoại tình bắt đầu từ ước muốn trong lòng và hôn nhân phải bền vững.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,28",
+    "doan": "gospel",
+    "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+   },
+   "luan_de": "Gợi ý theo mạch: ví dụ kiện toàn, chiều sâu tâm hồn, luật cũ nhìn việc làm, thái độ dứt khoát.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ví dụ thứ hai về kiện toàn Lề Luật",
+     "giai_thich": "Sau điều răn cấm giết người, Chúa kiện toàn điều răn thứ sáu và thứ chín: cấm ngoại tình và không được ly dị.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,27",
+       "doan": "gospel",
+       "trich": "Chớ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/031.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Đây là thí dụ thứ hai về việc kiện toàn Lề luật",
+       "sha256": "c855512ca8cb5bdde3425e05dbc0b6f212d9807ad3e6f3876f58dfe74ec7df13",
+       "bam_dong": "91d8e37de0e52002553f67ff19cb14f8546d6484"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Bài Tin Mừng hôm nay ghi lại việc Đức Giê-su kiện toàn điều răn thứ 6 và thứ 9",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "9a2926bca452b1feb731ff7943640ea669fdf55c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi vào chiều sâu tâm hồn",
+     "giai_thich": "Điều làm ô nhơ không phải thân xác mà là tinh thần, ước muốn, ý định; chỉ thèm muốn chưa làm gì cũng là ngoại tình trong tư tưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/031.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "điều quan trọng không phải là những gì xuất hiện trước mặt con người, nhưng là tận đáy tâm hồn",
+       "sha256": "c855512ca8cb5bdde3425e05dbc0b6f212d9807ad3e6f3876f58dfe74ec7df13",
+       "bam_dong": "7b5049d1bf8edcdf46d49b5c20e86aa50cd90d27"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chỉ mới nhìn và thèm muốn người khác phái thôi, chưa làm gì cả, thì đã ngoại tình rồi",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "7bc1c691e3e5f4eac73a20d50d3cbceba93cb6a1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Luật cũ nhìn việc làm, Chúa nhìn ước muốn",
+     "giai_thich": "Kinh sư và biệt phái chỉ kể tội ngoại tình khi có việc làm bên ngoài; Chúa dạy tư tưởng cũng quan trọng như hành động, không phân biệt nam nữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "các kinh sư và biệt phái chỉ cho là tội ngoại tình bằng việc làm cụ thể bên ngoài mà thôi",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "1dcbe0f37e072db7d8bd9ffb310d89fa8a5de9e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Theo lời Chúa Giêsu dạy, tư tưởng cũng quan trọng như hành động",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "de17686a2922f849e525a6cc801f2bfbf8038255"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thái độ dứt khoát",
+     "giai_thich": "Thà móc mắt chặt tay mà vào Nước Trời; móc mắt, chặt tay là cách nói để nhấn mạnh ý chí cương quyết không chiều theo thèm muốn tội lỗi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/031.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Cần một quyết định dữ dội",
+       "sha256": "c855512ca8cb5bdde3425e05dbc0b6f212d9807ad3e6f3876f58dfe74ec7df13",
+       "bam_dong": "1cbfd978d5774c9d9407f7e4618ca4e622a3fce7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "là những kiểu nói nhấn mạnh : ý chí phải cương quyết",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "c95c193a8a1c612aa2a8fe1aa8c4be866b2c9212"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "thà mất một chi thể còn lợi cho con hơn là toàn thân bị ném vào hoả ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,27-32 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16): năm I trong kho chỉ có hai chú thích tiếng Anh rất ngắn, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa giữ gìn con tim, nơi mọi tội bắt đầu.",
+   "ap_dung": [
+    "Xét mình: tôi để điều gì vào lòng và vào mắt?",
+    "Xin ơn có lòng trong sạch."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Dứt khoát với dịp tội: con mắt và bàn tay",
+   "chu_de": "Chúa không dạy móc mắt thật mà dạy nghiêm khắc loại bỏ những gì dẫn ta đến tội; lửa gần rơm thì khó không cháy.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,29",
+    "doan": "gospel",
+    "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+   },
+   "luan_de": "Gợi ý bàn về con mắt như cửa ngõ, cách hiểu lời Chúa, hòn đá vấp phạm, gương các thánh, và quyết định chọn lựa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con mắt là cửa ngõ của tư tưởng",
+     "giai_thich": "Đôi mắt là giác quan tế nhị nhất, diễn tả tâm ý, cả tà ý; từ tham muốn mà đến phạm tội; Chúa cấm từ trong tư tưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đôi mắt là giác quan tế nhị nhất của con người",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "924245014468aa4a2aa46ff3773a19d02cb087bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mà con đường đưa tới tư tưởng xấu dễ dàng nhất là sự nhìn xem là chính con mắt",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "dfa8393bba94f561f7322b6ecddb706ddbc8cc9a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không hiểu theo nghĩa đen",
+     "giai_thich": "Chúa không khuyên móc mắt thật; điều gây cám dỗ, thói quen, thú vui phá hoại ta phải được diệt trừ không thương tiếc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Có phải Chúa khuyên chúng ta móc mắt thật, chặt tay, vứt đi không",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "dd2f1db5abd546ee2a3d252afe5b31d135240b06"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tuy nhiên không nên hiểu điều Chúa phán theo nghĩa đen thô thiển",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "3b9bc69714cffa52f94cd290f508313f5efad402"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hòn đá vấp phạm",
+     "giai_thich": "Từ gốc Hy Lạp chỉ cây mồi trong cái bẫy; điều gì quyến rũ ta tới tự hủy phải chặt bỏ khỏi đời sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Từ ngữ dùng chỉ hòn đá vấp phạm ở đây rất hay",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "f2cb315114e483ca2a3b5c1b81d9bb617f86c22c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngài nhắn mạnh rằng điều gì là nguyên do của tội lỗi hoặc quyến dũ phạm tội thì phải chặt bỏ khỏi cuộc sống",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "6d55e3a8892e0aa07b0658c051e2c13b3acb0d5b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gương các thánh",
+     "giai_thich": "Thánh Giop ký kết với mắt mình; thánh nữ Têrêxa giữ mắt đến xô vào rổ hàng; thánh Phanxicô nói để ma quỉ nắm một sợi tóc thì nó nuốt cả linh hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi ký kết với mắt tôi không hề tưởng người trinh nữ",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "106cc2cbdde774f9e201f353c48c0e736e70d0e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nếu anh em để cho ma quỉ nắm được một sợi tóc thôi",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "bd6f07c9484f65d12f8ce6243bd2f03a71d21893"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hai lựa chọn",
+     "giai_thich": "Hoặc hy sinh điều quý trên đời để được cứu rỗi, hoặc giữ cái tạm bợ để lãnh phạt; không thể để lửa gần rơm mà mong rơm khỏi cháy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "thà mất một chi thể còn lợi cho con hơn là toàn thân bị ném vào hoả ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hoặc là phải hy sinh một vài điều có thể là quí báu trên đời để dành lấy sự cứu rỗi đời đời",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "5851e18b95fc25c3524ed7188bd7d6d229d4d6b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chúng ta không thể để lửa gần rơm rồi mong không cháy rơm",
+       "sha256": "8d6c9be12be3cac695d062eec3cf61af53bc1e5d13d2acaef92e6c4426c706b3",
+       "bam_dong": "5edc4a309b1eb329d22de4d2cccf087cf000b0c4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,27-32 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16): năm I trong kho chỉ có hai chú thích tiếng Anh rất ngắn, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Cắt bỏ sớm điều dẫn đến tội là khôn ngoan.",
+   "ap_dung": [
+    "Chọn một thói quen (nhìn, đọc, xem) cần cắt bỏ.",
+    "Cầu xin ơn Chúa trong kinh Lạy Cha: xin chớ để chúng con sa chước cám dỗ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thắng tư tưởng xấu bằng việc tốt và tư tưởng tốt",
+   "chu_de": "Càng cố không nghĩ thì càng nghĩ; chỉ thắng khi dấn thân phục vụ và lấp đầy tâm trí bằng điều tốt đẹp.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,28",
+    "doan": "gospel",
+    "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+   },
+   "luan_de": "Gợi ý theo bài của Noël Quesson/Barclay và Peter Pan: khó chặn tư tưởng, hoạt động Kitô, tư tưởng tốt, Lời Chúa Thánh Thể, liều mình cho người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khó đóng cửa tư tưởng xấu",
+     "giai_thich": "Chặn tư tưởng xấu là điều khó nhất; thánh Antôn 35 năm sa mạc vẫn chiến đấu với cám dỗ; nói không nghĩ thì càng nghĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "việc đóng cửa chặn chúng tại là điều khó khăn nhất trên đời",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "4d6982bd52001f05a99f42f0f9a1d71f6566c609"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ba mươi lăm năm ông sống trong sa mạc",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "59f4491dabcf95ee1b7d9cf0137bf8a115dce9f9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cách thứ nhất: hoạt động Kitô",
+     "giai_thich": "Làm việc, phục vụ, nghĩ nhiều đến người khác đến quên mình; hành động tốt là phương thuốc chữa ý tưởng xấu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Hành động tốt là phương thuốc cứu chữa chúng ta khỏi ý tưởng xấu",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "dddbbe543113d6bcdd46897b42e6067cc4aa4e12"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chỉ có hai cách để đánh bại những tư tưởng bị cấm kî",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "b78343fa2b0db79337d9bf076dd1f8fe89f0ba67"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cách thứ hai: nghĩ điều đáng yêu",
+     "giai_thich": "Peter Pan bảo bạn bè: hãy nghĩ đến những điều đáng yêu thì các em bay lên; tư tưởng xấu làm ta nặng nề không vươn lên được.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Các em chỉ cần nghĩ đến những cái đáng yêu",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "f198db45a2d1b65bba10c5f51a9eaf8ce171a553"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Hãy nghĩ đến những tư tưởng tốt và các bạn sẽ bay lên dễ dàng",
+       "sha256": "3c27620ee3c0253a57a230e02fa1883b08365546848f660c26e86632e88656d0",
+       "bam_dong": "9f94b5bad7beb65c9c2f583beb8c7774b9c054a6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nuôi mình bằng Lời Chúa và Thánh Thể",
+     "giai_thich": "Tội và tư tưởng xấu làm ta nặng nề; hãy nuôi dưỡng bằng lời Chúa và Mình Máu Chúa để được thanh luyện và vững bền trong tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tội lỗi và những tư tưởng xấu sẽ làm cho con người ra nặng nề",
+       "sha256": "3c27620ee3c0253a57a230e02fa1883b08365546848f660c26e86632e88656d0",
+       "bam_dong": "aa2cfca2294de95d5051dac08d209780ca1f4f66"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "hãy nuôi dưỡng mình bằng lời Chúa, bằng Mình Máu Chúa",
+       "sha256": "3c27620ee3c0253a57a230e02fa1883b08365546848f660c26e86632e88656d0",
+       "bam_dong": "e65da6153847cea145bf80348ac7442629ded8a0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Liều mình cho người khác, không ra sức tự cứu",
+     "giai_thich": "Không thắng bằng rút lui khỏi cuộc sống mà bằng lao vào hoạt động Kitô và tình yêu Chúa tràn đầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "thà mất một chi thể còn lợi cho con hơn là toàn thân bị ném vào hoả ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chúng ta chỉ có thể làm được như thế bằng cách liều mình cho người khác chứ không phải ra sức tự cứu",
+       "sha256": "ad4ee0d3e35721fc3feae2a69f835f6b9e4df1f408b04d7900ff13c7d1c14fed",
+       "bam_dong": "a6fa1ad554c1cfbf19b13ec3ee0b5c6e1d910e57"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Xin cho chúng ta được tràn đầy tình yêu Chúa",
+       "sha256": "3c27620ee3c0253a57a230e02fa1883b08365546848f660c26e86632e88656d0",
+       "bam_dong": "5978e6900eb82297ad9e6860ad78854412cf6caf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,27-32 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16): năm I trong kho chỉ có hai chú thích tiếng Anh rất ngắn, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Lấp đầy bằng điều tốt, đừng chỉ cấm điều xấu.",
+   "ap_dung": [
+    "Dành thời gian phục vụ ai đó mỗi khi bị cám dỗ.",
+    "Đọc một đoạn Lời Chúa trước khi ngủ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hôn nhân đơn hôn và vĩnh hôn: chớ ngoại tình, đừng ly dị",
+   "chu_de": "Chúa thắt chặt lại hôn nhân, đặt nam nữ ngang nhau và đưa trở về ý định ban đầu của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,32",
+    "doan": "gospel",
+    "trich": "bất cứ ai bỏ vợ mình-ngoại trừ vì lý do gian dâm-là làm cớ cho vợ ngoại tình"
+   },
+   "luan_de": "Gợi ý bàn về ngoại tình và ly dị hôm nay, ý Chúa thắt chặt hôn nhân, bảo vệ người yếu thế, hai đặc tính đơn hôn và vĩnh hôn, và gương chung thủy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai vấn đề rất thời sự",
+     "giai_thich": "Ngoại tình và ly dị là vấn đề của xã hội hôm nay; ly dị phổ biến như nạn dịch vì lấy nhau dễ thì bỏ nhau dễ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,31",
+       "doan": "gospel",
+       "trich": "Ai bỏ vợ mình, hãy trao cho vợ một giấy ly dị"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu đề cập đến hai vấn đề quan trọng trong nếp sống gia đình",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "34c8f92bb73c351301f12941a141c7d6d05bb222"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "ly dị hầu như trở thành một nạn dịch vì quá phổ biến",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "71ffa80004459d7bf641898f89b168d0b3c53211"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa thắt chặt lại hôn nhân",
+     "giai_thich": "Cựu Ước rất lỏng lẻo; Chúa trở về ý định ban đầu của Thiên Chúa, không chấp nhận cớ nào để rẫy vợ bỏ chồng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,32",
+       "doan": "gospel",
+       "trich": "bất cứ ai bỏ vợ mình-ngoại trừ vì lý do gian dâm-là làm cớ cho vợ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Giêsu muốn thắt chặt lại đời sống hôn nhân",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "da331f784f2288de164ebbfc1bc269143496b299"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/031.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đức Giêsu không chấp nhận một cớ nào để có thể rẫy vợ bỏ chồng",
+       "sha256": "c855512ca8cb5bdde3425e05dbc0b6f212d9807ad3e6f3876f58dfe74ec7df13",
+       "bam_dong": "526899d9c31451ace879ad5d2e401d2798fbf0b9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bảo vệ người yếu thế",
+     "giai_thich": "Xã hội Do Thái trọng nam hơn nữ; Chúa đặt hai bên cùng một cấp bậc và tôn trọng người phụ nữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,31",
+       "doan": "gospel",
+       "trich": "Ai bỏ vợ mình, hãy trao cho vợ một giấy ly dị"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Trong xã hội Do Thái trọng nam hơn nữ",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "4aad05eacff9904294ff66285d4449245edf0846"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "thì Chúa Giêsu đặt cả hai trên cùng một cấp bậc",
+       "sha256": "531f80be1304c3b38fe534d8a087e1683344e85fdc52562aeb73a880f872a0b0",
+       "bam_dong": "a080fcac12e28728c27955f3f21eebf73ee238a7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đơn hôn và vĩnh hôn",
+     "giai_thich": "Không ngoại tình để bảo vệ tính đơn hôn, không ly dị để duy trì tính vĩnh hôn; hôn nhân là hình ảnh Đức Kitô và Hội Thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,32",
+       "doan": "gospel",
+       "trich": "bất cứ ai bỏ vợ mình-ngoại trừ vì lý do gian dâm-là làm cớ cho vợ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Không được ngoại tình : là để bảo vệ tính cách đơn hôn",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "8c21426650bcba6d4562f18c165dd3bc05d3bc15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Không được ly dị là để duy trì tính cách vĩnh hôn của hôn nhân",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "b40d94d08a22875bbda05c50474a2f23a087ed19"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Gương công chúa chung thủy",
+     "giai_thich": "Chồng bị tù chung thân, bà xin vào tù với chồng 17 năm vì anh ấy vẫn là chồng; lời Chúa kết án ngoại tình vang vọng lời các tiên tri, đồng thời bày tỏ Thiên Chúa yêu thương, tha thứ và trung tín.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,32",
+       "doan": "gospel",
+       "trich": "bất cứ ai bỏ vợ mình-ngoại trừ vì lý do gian dâm-là làm cớ cho vợ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "dù chồng tôi có vô tội hay không",
+       "sha256": "f5fa09042c64d1b09306a7bbb91dfcb523a74b17ae1ba283a8dc6e2490dabfd3",
+       "bam_dong": "ec4f37c5fa821780b79ce0d8ee7dd3b3e966b311"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Lời Chúa Giêsu là vang vọng chính lời Thiên Chúa",
+       "sha256": "f5fa09042c64d1b09306a7bbb91dfcb523a74b17ae1ba283a8dc6e2490dabfd3",
+       "bam_dong": "f9ad1a84036efa9e26022ecc448db631c8bcab2b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,27-32 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16): năm I trong kho chỉ có hai chú thích tiếng Anh rất ngắn, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Hôn nhân là lời thề ước của tình yêu; Chúa gìn giữ lời thề ấy.",
+   "ap_dung": [
+    "Cầu nguyện cho các gia đình đang rạn nứt.",
+    "Làm mới lời hứa chung thủy với người hôn phối."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chung thủy với Thiên Chúa và giải phóng tình yêu",
+   "chu_de": "Chung thủy giữa vợ chồng phản ánh chung thủy với Thiên Chúa; tình yêu cần được giải phóng khỏi những gì làm nó hư hỏng.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,28",
+    "doan": "gospel",
+    "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+   },
+   "luan_de": "Gợi ý bàn về ngoại tình là không chung tình, mọi tội là bất trung với Chúa, giải phóng tình yêu, văn minh không sạch, và thái độ thông cảm của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngoại tình là không chung tình",
+     "giai_thich": "Dù chỉ một chút san sẻ cũng là ngoại tình; ta cũng ngoại tình khi yêu mến sự đời hơn Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngoại tình là không chung tình",
+       "sha256": "e8b2e516a293a4f3d336eeab10a0e2a389fdcf7795ca336e5fa63041b7f5a6ab",
+       "bam_dong": "f4c029a4a4ae25d316a895aa9fb355e2d4f33df1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "đôi khi chúng ta đã ngoại tình khi chúng ta yêu mến sự đời",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "a4469b2a1e78c04c4d585cfc4d41c113f18cf382"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mọi tội là bất trung với Thiên Chúa",
+     "giai_thich": "Chung thủy giữa vợ chồng là chung thủy với tình yêu Thiên Chúa; mỗi tội là một hành động bất trung; phải bền đỗ đến cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,28",
+       "doan": "gospel",
+       "trich": "Ai nhìn người nữ mà ước ao phạm tội, thì đã ngoại tình với người ấy trong lòng rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tội nào cũng là một hành động bất trung đối với Thiên Chúa",
+       "sha256": "f5fa09042c64d1b09306a7bbb91dfcb523a74b17ae1ba283a8dc6e2490dabfd3",
+       "bam_dong": "3a18aca2bece802d975bc811af59253293772b50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/005.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Phải bền đỗ đến cùng trong tình yêu đối với Thiên Chúa",
+       "sha256": "6371bd7f92528beb4eccaec20c131a72ce07f5c4fd9e47d579871ad8bc24d17a",
+       "bam_dong": "c04bf49e4d43b9c036c1e4a489c6db33d40fde30"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giải phóng tình yêu",
+     "giai_thich": "Thời giải phóng tình dục có người vỗ tay, có người trách; nay cần giải phóng tình yêu khỏi những gì làm nó thoái hóa; Chúa đã yêu đến độ đón nhận thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,27",
+       "doan": "gospel",
+       "trich": "Chớ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Có những người nói rằng thời đại ta là thời đại giải phóng tình dục",
+       "sha256": "1d175436fce33026f0ba17ad4a5295a0faf8e60fc078fba0a2b7a260283c46cb",
+       "bam_dong": "5e476a0a46e248347b8726e6b7dd0253c38a540d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Phải giải phóng tình yêu khỏi tất cả những gì làm thoái hóa",
+       "sha256": "1d175436fce33026f0ba17ad4a5295a0faf8e60fc078fba0a2b7a260283c46cb",
+       "bam_dong": "648c5384d977d3f8aba4f253c17e56bcb4abd52d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Văn minh thời nay không được sạch",
+     "giai_thich": "Nói quá nhiều về giới tính là hạ thấp giới tính; tệ nạn thương mại tình dục ngày càng tràn lan; ta phải tự hỏi mình có tôn trọng giới tính và dứt khoát với cám dỗ không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,29",
+       "doan": "gospel",
+       "trich": "Nếu mắt bên phải con làm con vấp phạm, thì hãy móc quăng khỏi con đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Phải thừa nhận rằng thứ văn minh thời nay không được sạch",
+       "sha256": "e8b2e516a293a4f3d336eeab10a0e2a389fdcf7795ca336e5fa63041b7f5a6ab",
+       "bam_dong": "bb1b4d96a0764810176fd1262004eadc498d218e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Người ta đang nói rất nhiều đến tệ nạn xã hội về tình dục",
+       "sha256": "5e0ae836f9cbd933e50f0603a017e60ce019db540ddd5e7e23c00c07cf0989f3",
+       "bam_dong": "e9dbfe3bb8c75dcd2db8d96402424f8d567ea154"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình yêu trao ban và lòng thông cảm",
+     "giai_thich": "Tình yêu đến từ Thiên Chúa là trao ban cho nhau, cuộc gặp gỡ của tự do; ta hãy nhân ái như Chúa với người phụ nữ ngoại tình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,32",
+       "doan": "gospel",
+       "trich": "bất cứ ai bỏ vợ mình-ngoại trừ vì lý do gian dâm-là làm cớ cho vợ ngoại tình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tình yêu là một sự trao ban cho nhau, là cuộc gặp gỡ của tự do",
+       "sha256": "531f80be1304c3b38fe534d8a087e1683344e85fdc52562aeb73a880f872a0b0",
+       "bam_dong": "91db8ac38033bf7e327f90c55b672b40b8c498c4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5105-I-II/031.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thái độ rất thông cảm của Đức Giêsu đối với người phụ nữ ngoại tình",
+       "sha256": "c855512ca8cb5bdde3425e05dbc0b6f212d9807ad3e6f3876f58dfe74ec7df13",
+       "bam_dong": "2ca43a7d9eb858bdf712ab15f9678af888e444e0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,27-32 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 4,7-15; năm II: 1 V 19,9a.11-16): năm I trong kho chỉ có hai chú thích tiếng Anh rất ngắn, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chung thủy là hình ảnh Thiên Chúa trung tín nơi con người.",
+   "ap_dung": [
+    "Dâng lên Chúa niềm chung thủy của tôi.",
+    "Xin ơn nhân ái với người yếu đuối."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Bản nháp AI."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5105-I-II/loi-chua.json",
+  "sha256": "89392b3903987068a6bce12ac13e9f0c51ace09010e2fdac73fc1722ac841e7c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "d007145d2bd481731c4bf43682a59b8b3aa08650e6825e5b6884c9caa91f0dc1"
+ },
+ "van_tay_nguon": "8368b21046854455d8e05803032772b34d05f7987bacb46e4c065afe49726afb",
+ "ghi_luc": "2026-12-18T04:12:19.395Z"
+}
