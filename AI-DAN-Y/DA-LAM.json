@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-19T07:31:32.117Z",
+ "cap_nhat": "2026-12-19T07:31:39.487Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 336,
-  "xong": 249,
-  "dang-lam": 7
+  "xong": 250,
+  "dang-lam": 6
  },
  "da_lam": [
   {
@@ -2962,11 +2962,15 @@
   },
   {
    "thu_muc": "80607",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": true,
-    "ban_nhap": true
+   "trang_thai": "xong",
+   "ten_le": "Thánh Maria Gôretti, trinh nữ, tử đạo",
+   "so_goi_y": 2,
+   "so_luan_diem": 6,
+   "so_bai_da_doc": 2,
+   "ghi_luc": "2026-12-19T07:31:32.434Z",
+   "van_tay_nguon": "fd34008aba3759bf337a699aa92ddcf847e6c30abb8a1c23ef63f0974cf23d8e",
+   "duyet": {
+    "draft": 2
    }
   },
   {
