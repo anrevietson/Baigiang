@@ -1,0 +1,141 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80208",
+ "celebrationCode": "80208",
+ "ten_le": "Thánh Êusêbiô Vercelli, giám mục",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Lễ không có bài đọc riêng; kho chỉ có một bài tiểu sử về thánh Êusêbiô, chưa có bài về thánh Phêrô Giulianô Eymard."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đức tin không lay chuyển",
+   "chu_de": "Một mục tử giữ đức tin của Hội Thánh bằng giá lưu đày.",
+   "loi_chua_nen": {
+    "theo_ngay": true,
+    "ref": "Bài đọc của ngày (lễ không có bài đọc riêng)"
+   },
+   "luan_de": "Trung thành với đức tin đi đôi với chăm lo cho đoàn chiên: đào tạo, chịu khổ và nâng đỡ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lo cho người phục vụ",
+     "giai_thich": "Muốn thánh hoá tín hữu, ngài lo đào tạo linh mục và sống đời tu giữa thành phố.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80208/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "phải có một hàng giáo sĩ được huấn luyện tử tế",
+       "sha256": "2d8eaf1697c0a93d6e366f320e03d573443f97e2250f892403f5023aa4f3e63a",
+       "bam_dong": "f7a5441b3ad6a3555bbd890944f074bd79776b60"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đứng vững khi số đông nghiêng ngả",
+     "giai_thich": "Giữa phần đông theo lạc giáo, ngài nêu tín biểu Nicêa và không chịu ký bản án bất công.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80208/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài cương quyết không chịu ký vào văn bản lên án thánh Athanasiô",
+       "sha256": "2d8eaf1697c0a93d6e366f320e03d573443f97e2250f892403f5023aa4f3e63a",
+       "bam_dong": "25f4eeb99d7b7cfa9c38892327becfdacab3e5e4"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chịu khổ vì đức tin",
+     "giai_thich": "Lưu đày, giam tối, bỏ đói không bẻ gãy được ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80208/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài bị giam trong phòng tối, bị bỏ đói.",
+       "sha256": "2d8eaf1697c0a93d6e366f320e03d573443f97e2250f892403f5023aa4f3e63a",
+       "bam_dong": "7722d65459919d0dca4d846b5eac0eb81ab30e99"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trở về để an ủi",
+     "giai_thich": "Vừa được tự do, ngài đi khích lệ các cộng đoàn bị tàn phá và dàn xếp tranh chấp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80208/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "thánh Eusêbiô còn phải ghé nhiều giáo đoàn để an ủi khích lệ các giáo hữu",
+       "sha256": "2d8eaf1697c0a93d6e366f320e03d573443f97e2250f892403f5023aa4f3e63a",
+       "bam_dong": "6d40ace73773117d2d7de46ed600e7f51fff2e78"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lễ không có bài đọc riêng: dùng bài đọc của ngày, soi vào chứng tá trung thành của thánh nhân mà không suy diễn.",
+   "su_diep": "Trung thành không chỉ là chịu đựng mà còn là nâng người khác dậy.",
+   "ap_dung": [
+    "Đọc chậm kinh Tin Kính và chọn một điều để sống.",
+    "Cầu nguyện và nâng đỡ các chủng sinh, linh mục.",
+    "Chủ động làm hoà một chuyện bất đồng trong cộng đoàn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80208/loi-chua.json",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 1,
+  "so_doc_lap": 1,
+  "van_tay": "df2913ace91ad07aebabbdc4770f60860da03eca410a7a2196eb4cf1f7bd8fde"
+ },
+ "van_tay_nguon": "9e6d859ccdd641ccdcfe62a312e3430d8b10ba50305a612c5745cb9fea31b588",
+ "ghi_luc": "2026-12-19T09:16:41.755Z"
+}
