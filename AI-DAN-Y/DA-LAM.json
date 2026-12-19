@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-19T07:58:28.194Z",
+ "cap_nhat": "2026-12-19T07:59:25.534Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 326,
-  "xong": 257,
-  "dang-lam": 9
+  "xong": 258,
+  "dang-lam": 8
  },
  "da_lam": [
   {
@@ -2635,11 +2635,15 @@
   },
   {
    "thu_muc": "5151-I-II",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Thứ Hai Tuần XV Mùa Thường Niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 19,
+   "so_bai_da_doc": 21,
+   "ghi_luc": "2026-12-19T07:59:18.221Z",
+   "van_tay_nguon": "4f1ef6a918f3f03c78c03e62032d062f15ca736814e85cbd41bdf200bb73769f",
+   "duyet": {
+    "draft": 5
    }
   },
   {

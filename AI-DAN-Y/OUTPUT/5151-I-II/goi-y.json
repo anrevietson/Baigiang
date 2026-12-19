@@ -1,0 +1,624 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5151-I-II",
+ "celebrationCode": "5151",
+ "ten_le": "Thứ Hai Tuần XV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục và Lời Chúa năm I, II. Bỏ phần bài 045 thuộc Thứ Ba. Bài đọc I năm I ít nguồn (một bài chú giải tiếng Anh)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5151-I-II/044.md",
+   "ly_do": "Trùng 047"
+  },
+  {
+   "duong_dan": "5151-I-II/046.md",
+   "ly_do": "Trùng 014"
+  },
+  {
+   "duong_dan": "5151-I-II/045.md",
+   "dong": [
+    34,
+    40
+   ],
+   "ly_do": "Phần về Xh 2 thuộc Thứ Ba Tuần XV"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thanh gươm của một chọn lựa",
+   "chu_de": "Đặt Đức Kitô trên hết, để mọi tình thân được đặt đúng chỗ.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,34",
+    "doan": "gospel",
+    "trich": "Thầy không đến để đem hoà bình, nhưng đem gươm giáo"
+   },
+   "luan_de": "Đức Giêsu không cổ võ xung đột; Người báo trước rằng chọn Người có thể bị chống đối, cả từ người thân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gươm không phải là chủ ý gây chia rẽ",
+     "giai_thich": "Người nhìn nhận điều sẽ xảy ra khi có người theo và có người chống; lời này không biện minh cho bạo lực hay tính cáu gắt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/013.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Giê-su không khẳng định là Người có chủ tâm gây chia rẽ người ta.",
+       "sha256": "759ad4a962baf7b17433fbc65a6ee82373f22a90bb67abf53f5fe38d94d86468",
+       "bam_dong": "d3c728d0669de4521a0b52c32d8168329d49f605"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christianity is not a promise of earthly bliss but a challenge",
+       "sha256": "0275d12ddb7465646dc398e528eed9e06650d2439e84ee4b56dd75364ddbe602",
+       "bam_dong": "25faf52295f134a91e208c91cf5efecc202d2e43"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bình an đến sau chiến đấu",
+     "giai_thich": "Bình an của Chúa khác sự yên thân; nó là hoa trái của một chọn lựa được giữ suốt đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta  phải chiến đấu liên tục suốt đời",
+       "sha256": "ed660ac1ac9cd171a4bdf5b84f3cee663b7fb71111ec758f39c599ebad42acfc",
+       "bam_dong": "c3425c33b25e5c6b9fc41eb7d3ce2b4be875bb59"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu Chúa hơn không phải là bớt yêu cha mẹ",
+     "giai_thich": "Đức Giêsu đã sống phần lớn đời mình trong gia đình; Người đặt Thiên Chúa vào trọng tâm của nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,37",
+       "doan": "gospel",
+       "trich": "Kẻ nào yêu mến cha mẹ hơn Thầy, thì chẳng xứng đáng với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "cho bằng đặt Thiên Chúa vào trọng tâm đời sống gia đình",
+       "sha256": "89d2b7499dec78c6bce6caf02147a52ed926bd63aceede361a1359600140eaa8",
+       "bam_dong": "b16132e1118210642d10a9b3bda931ad30787bfb"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khi buộc phải chọn",
+     "giai_thich": "Người thân có thể vô tình giữ chân ta khỏi điều Chúa muốn; lúc đó không chần chừ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "những người thân yêu có thể trở thành kẻ thù nếu những lo nghĩ về họ ngăn cản chúng ta làm theo điều Chúa muốn",
+       "sha256": "158d3fb0a7924e1a14b2ab55794caa3ab51b993271ce585e01b87ace71185055",
+       "bam_dong": "117b1af71a24bf154b5c9d8148171f0ef189c6c6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm. Năm I xem gợi ý 4, năm II xem gợi ý 5.",
+   "su_diep": "Chúa đứng thứ nhất thì tình nhà không mất mà được thanh luyện.",
+   "ap_dung": [
+    "Gọi tên một điều đang chiếm chỗ của Chúa trong ngày sống."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Mất để được",
+   "chu_de": "Thập giá đi cùng tình yêu đối với Thầy.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,38",
+    "doan": "gospel",
+    "trich": "Kẻ nào không vác thập giá mình mà theo Thầy, thì không xứng đáng với Thầy"
+   },
+   "luan_de": "Ai thôi bo bo giữ lấy mình để sống cho Đức Kitô thì gặp được sự sống đích thực.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trọng tâm là tình yêu chứ không phải thập giá",
+     "giai_thich": "Câu chuyện người xin đổi thánh giá: tình yêu với Thầy làm cho gánh vừa sức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Tình yêu đó sẽ làm cho thập giá nhẹ đi",
+       "sha256": "8aa2f3998aedad299784553efdf062a51d3d958b11c112980abf13dbe6a30697",
+       "bam_dong": "524ae428f458fc01fe1fa06ebd8c4b21f046b160"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá trong bổn phận hằng ngày",
+     "giai_thich": "Trung thành trong gia đình cũng đòi anh hùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "sống tận căn nhân đức ấy cũng đồng nghĩa với vác thập giá và tử đạo mỗi ngày",
+       "sha256": "89d2b7499dec78c6bce6caf02147a52ed926bd63aceede361a1359600140eaa8",
+       "bam_dong": "b72465e13e77f9088a219982f2d4c476dc493c17"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không thủ thân",
+     "giai_thich": "Đời chỉ lo cho mình yên ổn thì giữ được nhiều thứ mà mất điều đáng sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,39",
+       "doan": "gospel",
+       "trich": "kẻ nào đành mất mạng sống mình vì Thầy, thì sẽ tìm lại được nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/004.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Trong đời sống Kitô không có chỗ nào cho chính sách thủ thân.",
+       "sha256": "158d3fb0a7924e1a14b2ab55794caa3ab51b993271ce585e01b87ace71185055",
+       "bam_dong": "5b0be19016968af4ea585466715388aecf03e254"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu dám cứu người",
+     "giai_thich": "Câu chuyện người nhảy xuống cứu em bé (do bài giảng kể) cho thấy quên mình để người khác sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/047.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "một tình yêu cao cả đòi hỏi một sự dấn thân quên đi chính mạng sống mình",
+       "sha256": "db08b67433353b186df2077d977ac4092d7d09da94e4228b398ed9f11790c595",
+       "bam_dong": "deee3e64da3865c60d3a6c90413a72217eb4a61c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cùng hiến mình trong Thánh Lễ",
+     "giai_thich": "Đức Giêsu hiến mình trước rồi mới mời ta làm theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/045.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "trước khi Người yêu cầu ta đến lượt mình cũng thi hành như thế",
+       "sha256": "ece2aa216fa4966f0c9e4aab796aff1d90d6c1074cf8902061193c6784761468",
+       "bam_dong": "ba1551eb3e4fd6e523a544f030105678983de136"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm.",
+   "su_diep": "Điều trao đi vì Chúa không mất.",
+   "ap_dung": [
+    "Nhận một việc bổn phận đang né và làm với lòng mến."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Một chén nước lã",
+   "chu_de": "Đón người được sai là đón chính Chúa; việc nhỏ nhất cũng được Người ghi nhận.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,40",
+    "doan": "gospel",
+    "trich": "Kẻ nào đón tiếp các con là đón tiếp Thầy"
+   },
+   "luan_de": "Ai không đi xa được vẫn góp phần vào sứ vụ bằng lòng đón tiếp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa nên một với người được sai",
+     "giai_thich": "Đón họ là đón Đức Giêsu và qua Người đón Chúa Cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/008.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "là tiếp nhận chính Chúa Giê-su, và qua đó tiếp nhận chính Thiên Chúa",
+       "sha256": "fd7ea7e0c08601da5ae2bb3c6e6601282d06d0036dbdb7272a7075a9d01e34fb",
+       "bam_dong": "cc91736d3cdf0ad9baed9afad904c03b619b8868"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cả việc nhỏ cũng là cộng tác",
+     "giai_thich": "Người cho uống nước cũng được kể trong hàng cộng sự của sứ vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,42",
+       "doan": "gospel",
+       "trich": "Kẻ nào cho một trong những người bé mọn này uống chỉ một bát nước lã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "those who do something as apparently insignificant as offering a cold drink",
+       "sha256": "569515ee0d9f59d9ddfba12ea0a624b7500d481d96429e7583f34b10c0050b1c",
+       "bam_dong": "0280881ce36e818599e7b09daef0bf4b1f929d50"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm nở là quà ai cũng cho được",
+     "giai_thich": "Nghèo đến mấy vẫn có thể dành cho người khác sự ân cần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/045.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "ta có thể luôn thực thi điều này : chú ý giữ thái độ niềm nở",
+       "sha256": "ece2aa216fa4966f0c9e4aab796aff1d90d6c1074cf8902061193c6784761468",
+       "bam_dong": "3aa5886bdcf404480c0431507752c92cee7cf942"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón cả người mình không ưa",
+     "giai_thich": "Tin vào lời này giúp sống được với người không hợp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/008.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "chúng ta mới dễ dàng sống với những người mình không ưa",
+       "sha256": "fd7ea7e0c08601da5ae2bb3c6e6601282d06d0036dbdb7272a7075a9d01e34fb",
+       "bam_dong": "dd00b371bbe244b0c78d647153dceaede2f1cc40"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm.",
+   "su_diep": "Chúa đến trong người đang đứng trước cửa.",
+   "ap_dung": [
+    "Làm một việc đón tiếp cụ thể cho người ít ai để ý."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Càng bị đè nén càng lớn lên",
+   "chu_de": "Lời hứa của Chúa vẫn tiến tới giữa áp bức.",
+   "loi_chua_nen": {
+    "ref": "Xh 1,12",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "người ta càng đàn áp họ, thì họ lại càng sinh sản và bành trướng nhiều hơn"
+   },
+   "luan_de": "Khi quyền lực sợ hãi tìm cách bóp chết sự sống, Thiên Chúa chuẩn bị cuộc giải thoát.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nỗi sợ sinh ra áp bức",
+     "giai_thich": "Vua mới coi dân đông là mối đe dọa và bắt họ làm khổ sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 1,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "chúng ta hãy khôn khéo đàn áp chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/031.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "the Israelites now seen as a menace to the country",
+       "sha256": "b87aafdcb24f0d6812b19bd00375d29487093794e495575dada8bb246d3db58f",
+       "bam_dong": "70702622d2ff04ebc65e5adf8ea8b8f814314947"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sự sống bị nhắm tới",
+     "giai_thich": "Lệnh dìm bé trai gợi đến những cuộc tàn sát và nạn phá thai thời nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 1,22",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Bất cứ con trai (Do-thái) nào mới sinh, thì hãy ném nó xuống sông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "reminds us of the extermination camps or abortions of our own time",
+       "sha256": "b87aafdcb24f0d6812b19bd00375d29487093794e495575dada8bb246d3db58f",
+       "bam_dong": "95634e4cafc3e1f508bb3e4d9c7ca0ba07436c40"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa nghe và giải thoát",
+     "giai_thich": "Cảnh khổ này là khởi đầu câu chuyện Chúa đáp lời dân kêu cầu; đáp ca hát lên ơn được cứu.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 123,7",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Lưới dò đã đứt gãy, và chúng tôi đã thoát thân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "loi-chua",
+       "doan": "psalms",
+       "nam": "I"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm I. Tin Mừng cũng báo trước người theo Chúa sẽ bị chống đối.",
+   "su_diep": "Bị đè nén không có nghĩa là bị bỏ rơi.",
+   "ap_dung": [
+    "Đứng về phía một sự sống đang bị coi là phiền toái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — “Hãy tìm kiếm công lý”",
+   "chu_de": "Lễ nghi tách khỏi công bằng không làm đẹp lòng Chúa.",
+   "loi_chua_nen": {
+    "ref": "Is 1,17",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "hãy tìm kiếm công lý, hãy cứu giúp kẻ bị áp bức"
+   },
+   "luan_de": "Chúa từ chối hy lễ của những bàn tay đầy máu và chỉ đường thanh tẩy: bỏ điều ác, làm điều lành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời đánh thức gay gắt",
+     "giai_thich": "Gọi thành thánh là Sôđôma để phá sự tự mãn của người đang dâng lễ đều đặn.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 1,15",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "tay các ngươi vấy đầy máu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/043.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Sacrifices are offered in plenty, but they are divorced from justice.",
+       "sha256": "2ca039e0976e48a853b35ac1d9d3a229e95b3453489a89ecbc963466c433cbab",
+       "bam_dong": "93f52bb50084b38e6a849940f8f93f63249491d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thanh tẩy bằng đổi đời",
+     "giai_thich": "Không phải nước rửa theo nghi thức mà là từ bỏ sự dữ và lo cho người túng thiếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 1,16",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Các ngươi hãy tắm rửa, hãy thanh tẩy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Purification before God is not achieved through ritual washings",
+       "sha256": "ed6ba2c2a2d8159b660b16d67d430d63089fb04f01a10aa84ea166b66aa9ca16",
+       "bam_dong": "6e4dbdeea13c65dcc8a969eea853c65812500cdd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thờ phượng khớp với đời sống",
+     "giai_thich": "Cầu nguyện chung chỉ có nghĩa khi ta quay sang nhu cầu của người bên cạnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 49, 8-9. 16bc-17. 21 và 23",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "Ai hiến dâng lời khen ngợi, người đó trọng kính Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5151-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Our worship has to fit in with our lifestyles.",
+       "sha256": "aa82403d8d92d226cef520db8322c94b29717ddd27dc0f95d4c09efc868b396c",
+       "bam_dong": "eda571424ec5b80297b32e0aac62eaea126989e6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm II. Đáp ca Tv 49 cùng một ý; Tin Mừng đòi một chọn lựa trọn vẹn chứ không chỉ hình thức.",
+   "su_diep": "Sau lời nguyện phải là bàn tay sạch và biết giúp.",
+   "ap_dung": [
+    "Sau Thánh lễ, làm một việc công bằng hay bác ái đã trì hoãn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5151-I-II/loi-chua.json",
+  "sha256": "173a6df3479553e6addc392a8ef79ca382dcbef9acf53f4e59c207f913a3f597",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 19,
+  "van_tay": "b0f06d375cfbac8fc4020a256e9ce5141b566c2eee9300f49f10580e24239441"
+ },
+ "van_tay_nguon": "4f1ef6a918f3f03c78c03e62032d062f15ca736814e85cbd41bdf200bb73769f",
+ "ghi_luc": "2026-12-19T07:59:18.221Z"
+}
