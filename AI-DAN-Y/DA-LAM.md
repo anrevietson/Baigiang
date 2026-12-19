@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-19T07:29:35.072Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-19T07:31:24.842Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 345 · ✅ Xong 247.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 336 · ✅ Xong 248 · 🛠️ Đang làm 8.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -203,6 +203,12 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5134-I-II | Thứ Năm tuần XIII Thường niên | ✅ Xong | 5 | 25 | 24 | draft: 5 | 2026-12-18 |
 | 5135-I-II | Thứ Sáu tuần XIII Thường niên | ✅ Xong | 5 | 25 | 22 | draft: 5 | 2026-12-18 |
 | 5140-B | Chúa nhật XIV Thường niên — Năm B | ✅ Xong | 5 | 16 | 50 | draft: 5 | 2026-12-19 |
+| 5141-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5142-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5143-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5144-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5145-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5146-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
@@ -231,6 +237,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
 | 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
+| 80607 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
@@ -252,6 +259,8 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82906 | Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 5 | 24 | 22 | draft: 5 | 2026-12-18 |
 | 83105 | Đức Maria Thăm viếng bà Êlisabét (31/5) | ✅ Xong | 2 | 7 | 4 | da-duyet: 2 | 2026-12-18 |
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |
+| 92406 | Lễ vọng Sinh nhật Thánh Gioan Tẩy Giả | ✅ Xong | 1 | 4 | 4 | draft: 1 | 2026-12-19 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
+| 92906 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |
 | 95003 | Thánh lễ làm phép Dầu | ✅ Xong | 1 | 3 | 3 | da-duyet: 1 | 2026-12-15 |

@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-19T07:29:35.072Z",
+ "cap_nhat": "2026-12-19T07:31:24.842Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 345,
-  "xong": 247
+  "chua": 336,
+  "xong": 248,
+  "dang-lam": 8
  },
  "da_lam": [
   {
@@ -2542,6 +2543,60 @@
    }
   },
   {
+   "thu_muc": "5141-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5142-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5143-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5144-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5145-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5146-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
@@ -2906,6 +2961,15 @@
    }
   },
   {
+   "thu_muc": "80607",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
+   }
+  },
+  {
    "thu_muc": "80803",
    "trang_thai": "xong",
    "ten_le": "Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn)",
@@ -3179,6 +3243,19 @@
    }
   },
   {
+   "thu_muc": "92406",
+   "trang_thai": "xong",
+   "ten_le": "Lễ vọng Sinh nhật Thánh Gioan Tẩy Giả",
+   "so_goi_y": 1,
+   "so_luan_diem": 4,
+   "so_bai_da_doc": 4,
+   "ghi_luc": "2026-12-19T07:31:17.938Z",
+   "van_tay_nguon": "435d15fba3f3df3b3df62783b51aee700e20da77866decb7304f39ffd244c6f8",
+   "duyet": {
+    "draft": 1
+   }
+  },
+  {
    "thu_muc": "92412",
    "trang_thai": "xong",
    "ten_le": "Lễ Vọng Giáng Sinh (chiều 24 tháng 12)",
@@ -3189,6 +3266,15 @@
    "van_tay_nguon": "d77484c10c7f1d8fa70cfc383698b246de42043cd027f90e1ec5401bb09fd85e",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "92906",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
