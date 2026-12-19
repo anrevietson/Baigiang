@@ -1,0 +1,668 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5172-I-II",
+ "celebrationCode": "5172",
+ "ten_le": "Thứ Ba tuần XVII Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục và Lời Chúa hai năm; Phụ lục I không có mục cho ngày thường này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5172-I-II/035.md",
+   "ly_do": "Trùng 032"
+  },
+  {
+   "duong_dan": "5172-I-II/037.md",
+   "ly_do": "Trùng 033"
+  },
+  {
+   "duong_dan": "5172-I-II/043.md",
+   "ly_do": "Trùng 047"
+  },
+  {
+   "duong_dan": "5172-I-II/045.md",
+   "ly_do": "Trùng 047"
+  },
+  {
+   "duong_dan": "5172-I-II/049.md",
+   "ly_do": "Chỉ chép bản văn bài đọc"
+  },
+  {
+   "duong_dan": "5172-I-II/050.md",
+   "ly_do": "Chỉ chép bản văn bài đọc"
+  },
+  {
+   "duong_dan": "5172-I-II/048.md",
+   "ly_do": "Chỉ chép bản văn bài đọc"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chờ đến mùa gặt",
+   "chu_de": "Thiên Chúa kiên nhẫn; ta không giành quyền phán xét của Người.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 36-43",
+    "doan": "gospel",
+    "trich": "Mùa gặt là ngày tận thế. Thợ gặt là các thiên thần"
+   },
+   "luan_de": "Người môn đệ học lấy sự nhẫn nại của Chúa và để việc xét xử cho Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lúa và cỏ khó phân biệt",
+     "giai_thich": "Bề ngoài dễ đánh lừa; chỉ biết một đoạn đời thì không thể phán xét cả con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Còn hạt giống tốt là con cái Nước Trời. Cỏ lùng là con cái gian ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Không ai chỉ nhìn xem một phần sự việc mà có thể phê phán toàn thể sự việc; không ai chỉ biết một phần đời người mà có thể phê phán toàn thể con người.",
+       "sha256": "ed76f0b084329e46961aeb95e8c605c5e8c8af7830ccc4edfcb5f56ec8c9ae5e",
+       "bam_dong": "78a537050d059e00bc596cffdad951565ec1424e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phán xét thuộc về Chúa",
+     "giai_thich": "Cộng đoàn bị bách hại từng muốn hỏi sao Chúa để kẻ dữ sống; dụ ngôn đáp rằng quyền xét xử là của Người, và Người còn chờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Con Người sẽ sai các thiên thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "phán xét là quyền tuyệt đối của Thiên Chúa, chỉ Thiên Chúa mới có quyền phán xét và kết án con người",
+       "sha256": "6c07db2290eeffdd3704ffb99777a625021e0255c658bcae84e7dbf985f89a04",
+       "bam_dong": "dd8eb87495c6fe5d9f52bb9b71bafca6a5eacee1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kiên nhẫn để cứu",
+     "giai_thich": "Chúa chờ vì nhân từ và tôn trọng tự do; thời gian còn lại là dịp cho người ta, và cho ta, đổi thay.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Bấy giờ kẻ lành sẽ sáng chói như mặt trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/047.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ta hãy suy gẫm về thái độ kiên nhẫn của Chúa đối với những người xấu.",
+       "sha256": "0667acba4ee9d970fd18660a2c8d5b5df9dabb2ed07d94bd5bf3bf51e92254a5",
+       "bam_dong": "098828cff4de6e7b5d7616487f2b1da2f24e6190"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng nóng tính đòi làm Chúa",
+     "giai_thich": "Muốn quét sạch sự dữ ngay dễ làm hại cả lúa tốt; hãy chịu đựng người khó chịu và giúp họ trở lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Cũng như người ta thu lấy cỏ lùng, rồi thiêu đốt trong lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chúng ta không thể nóng tính đòi quyền làm Chúa lấy một ngày mà tiêu hủy mọi sự dữ cái một được đâu",
+       "sha256": "9175a15b812ecccb47cc114121b16ee6a1a7511cc00ab477be66b7d9384ede49",
+       "bam_dong": "424756d074de3498da8dfa5af4eab3b2fa5bdabb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả hai năm, bài đọc I và đáp ca đều cho thấy một Thiên Chúa chậm giận, được kêu cầu cho dân tội lỗi.",
+   "su_diep": "Chúa còn chờ, bạn đừng vội kết án.",
+   "ap_dung": [
+    "Hoãn một lời phán đoán đang muốn nói về ai đó, và cầu nguyện cho người ấy.",
+    "Trong gia đình, cho người hay làm mình bực thêm một cơ hội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cỏ lùng trong thửa ruộng lòng mình",
+   "chu_de": "Ranh giới giữa lúa và cỏ đi ngang qua chính trái tim mỗi người.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 36-43",
+    "doan": "gospel",
+    "trich": "Kẻ thù gieo cỏ lùng là ma quỷ"
+   },
+   "luan_de": "Nhận ra cỏ lùng nơi mình thì biết khiêm tốn, tỉnh thức và thương người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một cuộc giằng co bên trong",
+     "giai_thich": "Ai cũng có điều tốt muốn làm mà không làm; sự dữ không chỉ ở ngoài kia.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Ruộng là thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/016.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cỏ lùng vẫn cố gắng vươn lên trong cánh đồng tâm hồn chúng ta.",
+       "sha256": "30f636e288ca4213f8111d70b9e38ede9473febc7753ebb9df48ad86cdd6f3d8",
+       "bam_dong": "af01e4013f01b1bdc010dff6949b6a9110983dce"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết mình yếu để thương người",
+     "giai_thich": "Cảm nghiệm sự khốn khổ của mình làm ta dễ cảm thông và tha thứ cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "ở đó sẽ phải khóc lóc nghiến răng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/016.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cảm nghiệm sâu sắc về nỗi yếu hèn và khốn khổ của mình, con người mới cảm thấy cần cảm thông, kiên nhẫn và tha thứ cho người khác hơn.",
+       "sha256": "30f636e288ca4213f8111d70b9e38ede9473febc7753ebb9df48ad86cdd6f3d8",
+       "bam_dong": "2ca08b1349376d22b527c611a2247a5f89d6ffb0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chưa ngã ngũ, nên đừng tự mãn",
+     "giai_thich": "Hôm nay xấu mai có thể tốt, và ngược lại; cơ hội Chúa cho cũng là trách nhiệm phải dùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Bấy giờ kẻ lành sẽ sáng chói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/047.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tôi chớ nên vội đánh giá người khác, và cũng chớ nên tự mãn về mình.",
+       "sha256": "0667acba4ee9d970fd18660a2c8d5b5df9dabb2ed07d94bd5bf3bf51e92254a5",
+       "bam_dong": "52770615dfdfc19ff3999815efbeb1a04eda8ce7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngày nay là lúc chọn",
+     "giai_thich": "Số phận lúa hay cỏ được dệt nên bằng những hành vi trong thời giờ đang có.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "mọi kẻ làm điều gian ác khỏi nước Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "mỗi người chúng ta sẽ là cỏ lùng hay bông lúa tốt, tùy cách chúng ta dùng thì giờ ở đời nầy.",
+       "sha256": "bbce514d5630199d8f0e69e7abf18c66d8a9b1bd04e524f8371394bee6516ce9",
+       "bam_dong": "76202230b222c0d7e2507e78ca13eac4a35ef7c0"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời thú tội trong bài đọc I (Gr 14) và lời xin tha của Môsê (Xh 34) dạy ta đặt mình về phía những người cần thương xót.",
+   "su_diep": "Nhổ cỏ trước hết trong lòng mình, với ơn Chúa.",
+   "ap_dung": [
+    "Xét mình mỗi tối về một \"bụi cỏ\" cụ thể.",
+    "Đi xưng tội trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Được gieo giữa thế gian",
+   "chu_de": "Con cái Nước Trời là hạt giống Đức Giêsu gieo vào đời để sinh ích và hy vọng.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 36-43",
+    "doan": "gospel",
+    "trich": "Kẻ gieo giống tốt là Con Người. Ruộng là thế gian. Còn hạt giống tốt là con cái Nước Trời"
+   },
+   "luan_de": "Thấy cỏ lùng nhiều cũng đừng nản: việc của ta là làm lúa tốt ngay chỗ mình được gieo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa gieo ta ở một nơi",
+     "giai_thich": "Gia đình, chỗ làm, xóm giềng là thửa ruộng Người chọn cho ta trở nên nguồn sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Ruộng là thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/009.md",
+       "dong": [
+        132,
+        132
+       ],
+       "trich": "Đức Giêsu, gieo tôi ở đâu, là để tôi trở nên nguồn sống ở đó",
+       "sha256": "61901980c84945802d2216b30b9ab696dcbce291e7c1676505909bd3255029e6",
+       "bam_dong": "6708189ff2fa1d41281bb78b9a618637676359b9"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không thất vọng trước sự dữ",
+     "giai_thich": "Sự dữ chỉ là một phần trong ruộng, không phải cả ruộng; người có hy vọng cứ làm việc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Kẻ thù gieo cỏ lùng là ma quỷ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/012.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người con Chúa không thể sống tiêu cực, ươn hèn thụ động hay chán đời",
+       "sha256": "9175a15b812ecccb47cc114121b16ee6a1a7511cc00ab477be66b7d9384ede49",
+       "bam_dong": "38bc8b6370ef065343ad03fc99e234ac9bba0b52"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Việc lành không mất",
+     "giai_thich": "Điều tốt âm thầm, bị hiểu lầm hay quên lãng vẫn sẽ sáng lên trong ngày của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 36-43",
+       "doan": "gospel",
+       "trich": "Bấy giờ kẻ lành sẽ sáng chói như mặt trời trong nước của Cha mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/008.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Những việc lành chúng ta làm dù âm thầm và nhỏ mọn đến đâu đi nữa, cũng được sáng ngời trong ngày phán xét.",
+       "sha256": "7cb81eaf9100b44679ee2fe91dd094c5514311d4c6218a2dc33f8a4d5ec607ef",
+       "bam_dong": "88523c140ed7bc0ad9804747d3eed55156482b5b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca ca tụng lòng Chúa thương đoàn chiên; hạt giống tốt được gieo để làm chứng cho lòng thương ấy giữa đời.",
+   "su_diep": "Hãy là lúa ngay nơi bạn đang đứng.",
+   "ap_dung": [
+    "Làm một việc tốt kín đáo cho người trong nhà hay đồng nghiệp.",
+    "Khi nghe chuyện xấu, không lan truyền; nói thêm một điều xây dựng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Trong Lều Hội Ngộ, học lòng nhẫn nại của Chúa",
+   "chu_de": "Cầu nguyện thân tình làm ta nên giống Đấng từ bi, chậm bất bình.",
+   "loi_chua_nen": {
+    "ref": "Xh 33, 7-11; 34, 5b-9. 28",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chúa đàm đạo cùng Môsê diện đối diện, như người ta quen đàm đạo với bạn hữu mình"
+   },
+   "luan_de": "Ai ở lại với Chúa sẽ biết chờ như Người và chuyển cầu cho dân mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ra khỏi trại để gặp Chúa",
+     "giai_thich": "Cần một chỗ lặng và vắng; Môsê vừa là người hành động vừa là người chiêm niệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 33, 7-11; 34, 5b-9. 28",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "thì đến nhà xếp ở ngoài trại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ông còn là nhà thần bí nuôi dưỡng sự dấn thân của mình bằng sự chiêm niệm.",
+       "sha256": "61901980c84945802d2216b30b9ab696dcbce291e7c1676505909bd3255029e6",
+       "bam_dong": "8545d2375d145c2d51b07369a7619a235e628e9c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa tỏ mình là Đấng xót thương",
+     "giai_thich": "Ngay sau tội thờ bò vàng, Chúa xưng mình nhân hậu và cho có thời giờ hối cải.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 33, 7-11; 34, 5b-9. 28",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúa xót thương đến ngàn đời"
+      },
+      {
+       "ref": "Tv 102, 6-7. 8-9. 10-11. 12-13",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "chậm bất bình và hết sức khoan nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/009.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Lòng nhân từ vô cùng của Thiên Chúa, nhẫn nại và cho có thời giờ để hối cải.",
+       "sha256": "61901980c84945802d2216b30b9ab696dcbce291e7c1676505909bd3255029e6",
+       "bam_dong": "4664a758cc1ec75ad9a020891638a30a5f791820"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện dạy ta kiên nhẫn",
+     "giai_thich": "Càng trò chuyện với Chúa, ta càng bắt chước thái độ của Người trước tật xấu của anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 33, 7-11; 34, 5b-9. 28",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "xin Chúa đi với chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "càng cầu nguyện chúng ta càng được biến đổi trở nên giống như Chúa, nhất là bắt chước được thái độ kiên nhẫn của Thiên Chúa",
+       "sha256": "fe00bfeefda46a3a08b9aaebed6f7e9e16beaefd9b31a0958e6014324dcede6b",
+       "bam_dong": "551a2c1859b8d1271aacad6a7bf8cc724dd8a8b7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xh 33-34 và Tv 102 cho thấy khuôn mặt Thiên Chúa mà dụ ngôn cỏ lùng giả định: Người có thể diệt ngay nhưng chậm bất bình.",
+   "su_diep": "Ngồi lại với Chúa, rồi hãy phán đoán người khác.",
+   "ap_dung": [
+    "Đặt mười lăm phút thinh lặng mỗi ngày.",
+    "Nêu tên trước Chúa một người mình khó chịu đựng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Nước mắt của ngôn sứ",
+   "chu_de": "Trước đau khổ của dân, người tin vừa cảm thương, vừa nhận tội và còn hy vọng.",
+   "loi_chua_nen": {
+    "ref": "Gr 14, 17-22",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Chúa nhớ lại, xin đừng huỷ bỏ giao ước giữa Chúa với chúng con"
+   },
+   "luan_de": "Lời than hướng về Chúa không phải là tuyệt vọng mà là cách bám vào giao ước.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khóc với người đau khổ",
+     "giai_thich": "Giêrêmia mang nỗi đau của dân như của mình; biết xót thương là để Chúa thương qua ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 14, 17-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ngày đêm mắt ta rơi lệ không ngừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/009.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "khi tôi biết khóc vì xót thương tình cảnh khốn khó của người khác, là tôi trở nên thân thể của Chúa.",
+       "sha256": "61901980c84945802d2216b30b9ab696dcbce291e7c1676505909bd3255029e6",
+       "bam_dong": "fdd76fcb1ca6295dea4832ed0ad4466504e4eb2b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thưa \"chúng con đã phạm tội\"",
+     "giai_thich": "Không phải mọi khổ đau đều do lỗi, nhưng có phần do ích kỷ và bất công mà ta phải nhận và sửa.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 14, 17-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "chúng con nhìn nhận những sự độc dữ của chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/009.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Cũng có một phần đau khổ không do lỗi của người nào. Nhưng cũng có một phần do các lỗi ích kỷ",
+       "sha256": "61901980c84945802d2216b30b9ab696dcbce291e7c1676505909bd3255029e6",
+       "bam_dong": "b3c2b7f958e9d9c997f7ba66d60956d020293141"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi cảm thấy bị bỏ quên",
+     "giai_thich": "Trước người đang chịu khổ, đôi khi không có lời giải thích nào, chỉ còn cùng họ thưa rằng Chúa là niềm hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 14, 17-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Nào Ngài chẳng phải là Thiên Chúa chúng con mong đợi sao?"
+      },
+      {
+       "ref": "Tv 78, 8. 9. 11 và 13",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "xin phù trợ chúng con vì vinh quang danh Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5172-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "What can we say to people who are experiencing hardship and suffering?",
+       "sha256": "7d7b2874325aecd50d8fb7fe863ccd6137440bc38f1a71bb4f8da9c89f727c47",
+       "bam_dong": "b2d24f3fa26376a4aea9331bcf37a584253c0d63"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 78 tiếp tục lời van xin của Gr 14; Tin Mừng bảo đảm rằng sự dữ không có tiếng nói cuối cùng.",
+   "su_diep": "Đau mấy cũng còn thưa được với Chúa.",
+   "ap_dung": [
+    "Thăm một người đang gặp nạn và ngồi nghe hơn là giải thích.",
+    "Trong giờ kinh gia đình, cầu cho những vùng đang chịu thiên tai, chiến tranh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5172-I-II/loi-chua.json",
+  "sha256": "8a797663fb138e6fb38340b262e7777d6dfbc813cd1e603b7644f0e44f5aecba",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 27,
+  "so_doc_lap": 23,
+  "van_tay": "42d22c0517074626868e95f54d4bdc737714d153d549d1d16ce16bfbe5a7ffd3"
+ },
+ "van_tay_nguon": "6c7c7df94210c45cf811d946a4cf7595fc4b48132b617e1bbd949ad7628e1e78",
+ "ghi_luc": "2026-12-19T09:07:08.296Z"
+}
