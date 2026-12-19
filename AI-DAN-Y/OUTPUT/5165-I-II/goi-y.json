@@ -1,0 +1,609 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5165-I-II",
+ "celebrationCode": "5165",
+ "ten_le": "Thứ Sáu Tuần XVI Mùa Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục và Lời Chúa hai năm I, II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5165-I-II/030.md",
+   "ly_do": "Trùng 027"
+  },
+  {
+   "duong_dan": "5165-I-II/034.md",
+   "ly_do": "Chỉ nhận xét dụ ngôn khó giải thích"
+  },
+  {
+   "duong_dan": "5165-I-II/044.md",
+   "ly_do": "Trùng 051"
+  },
+  {
+   "duong_dan": "5165-I-II/045.md",
+   "ly_do": "Lịch sử thánh Gioakim, Anna không thuộc bài đọc; phần còn lại trùng 051"
+  },
+  {
+   "duong_dan": "5165-I-II/046.md",
+   "ly_do": "Trùng 051"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nghe mà hiểu",
+   "chu_de": "Bốn loại đất, bốn cách đón nhận Lời.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 18-23",
+    "doan": "gospel",
+    "trich": "Vậy các con hãy nghe dụ ngôn về người gieo giống"
+   },
+   "luan_de": "Chính Đức Giêsu giải thích để môn đệ tự xét mình đang nghe thế nào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe bằng tai thờ ơ",
+     "giai_thich": "Không muốn hiểu thì Lời bị lấy mất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 18-23",
+       "doan": "gospel",
+       "trich": "Kẻ nào nghe lời giảng về Nước Trời mà không hiểu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nghe giảng dạy với lỗ tai thờ ơ",
+       "sha256": "01e9728e2fb33a1cfb2d973ee7eef972c9d686ce67a1843eb58c946ee84180ea",
+       "bam_dong": "5b4c46d6092ca64be89ae4cf6d001a2460cdf8ba"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vui một lúc",
+     "giai_thich": "Không có rễ thì gian nan làm ngã.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 18-23",
+       "doan": "gospel",
+       "trich": "không đâm rễ sâu trong lòng nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/049.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "cần phải bền vững trong những lúc thử thách",
+       "sha256": "2c335308ef0e64936c297468872c76848334d85940926ddd2600e525dbe48242",
+       "bam_dong": "232ff61f9ae1c430afc01203a2d13d2cb8f1c88d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bị bóp nghẹt",
+     "giai_thich": "Lo toan, của cải và cả khuynh hướng thời đại chiếm chỗ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 18-23",
+       "doan": "gospel",
+       "trich": "lòng lo lắng việc đời, ham mê của cải"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "để niềm tin không bị bóp nghẹt hay xơ cứng",
+       "sha256": "a9df370e25f75a461308444de2bad48dcb3b2e83ac6a3b5d7b8dff0780eb5d1d",
+       "bam_dong": "90328c0db24dd922d9187588289cd39577e7a3c1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiểu để sống",
+     "giai_thich": "Đất tốt là nghe rồi làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 18-23",
+       "doan": "gospel",
+       "trich": "là kẻ nghe lời giảng mà hiểu được, nên sinh hoa kết quả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "là để thực hiện trong đời sống và  biến đổi đời sống",
+       "sha256": "b41fc4df576acf1d2dd8f16c2160b28c87f4a3755addcc03b85e62483f72d7dc",
+       "bam_dong": "c2dd6cc380161ba87505d00d4e06855aca77090a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I: Lời ban ở Sinai đòi được giữ; năm II: Chúa mời con cái phản loạn hối cải.",
+   "su_diep": "Đừng chỉ nghe, hãy để Lời bén rễ.",
+   "ap_dung": [
+    "Nhắc lại cho mình một câu Tin Mừng suốt tuần và làm theo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lời của người thương mình",
+   "chu_de": "Đọc Tin Mừng như gặp một Đấng đang nói.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 18-23",
+    "doan": "gospel",
+    "trich": "là kẻ nghe lời giảng mà hiểu được"
+   },
+   "luan_de": "Muốn hiểu Lời, hãy đến với Người đang nói Lời ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cuộc gặp gỡ",
+     "giai_thich": "Tin Mừng không chỉ là tư tưởng đẹp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/049.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "đó là “cuộc gặp gỡ với một ai đó”",
+       "sha256": "2c335308ef0e64936c297468872c76848334d85940926ddd2600e525dbe48242",
+       "bam_dong": "8d8ff68b8d4c2862c0d14120ee1e913d55b1fd10"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đọc như đọc thư",
+     "giai_thich": "Đọc đi đọc lại vì biết người viết thương mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/051.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đó là những lời của một người rất thương tôi",
+       "sha256": "2246309179f038f3a162876bd561fb25ee52268fc5066645fbfd116741c13d41",
+       "bam_dong": "d2861206410ca71157619a00a482574d55bf9435"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống vì muốn",
+     "giai_thich": "Không chỉ vì thói quen hay sợ hãi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "not out of custom or fear but because we want to",
+       "sha256": "a4499ef2836c6bcc8c4f8e59678d49297efe1199cd2c1b05d1f0f0643a2fa567",
+       "bam_dong": "231a57063c96a27a9a8f5f3c27e5be5cd3606635"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin Chúa giữ gìn",
+     "giai_thich": "Cầu nguyện để rễ ăn sâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Deepen our faith, Lord, so that your word may take firm root in us",
+       "sha256": "eee554e5b47cc763807f85f2873546abbfed542f8a8cefed76db48d9021dda8a",
+       "bam_dong": "4de5398f6eb649fd59ca692bf8d00a19d92edb9a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thiên Chúa của Sinai và của Giêrêmia là Đấng nói với dân mình.",
+   "su_diep": "Người đang viết thư cho bạn.",
+   "ap_dung": [
+    "Mỗi ngày đọc chậm một đoạn Tin Mừng và hỏi: tôi khám phá gì về Chúa?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cứ gieo, đừng nản",
+   "chu_de": "Mùa gặt chắc chắn đến.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 18-23",
+    "doan": "gospel",
+    "trich": "có hạt được một trăm, có hạt sáu mươi, có hạt ba mươi"
+   },
+   "luan_de": "Dụ ngôn cũng nâng đỡ người đi gieo đang thấy ít kết quả.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc của ta là gieo",
+     "giai_thich": "Kết quả để Chúa lo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Công tác của chúng ta là gieo ra không chút nản lòng và phần còn lại hãy để cho Chúa",
+       "sha256": "183e51f035da37e20a0a9fb0161eab528b2cef2821be09fd94efefd44a148ce0",
+       "bam_dong": "a8d04cccfd62c6959a77451b5c8abf7d7594dbaf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng đòi ngay",
+     "giai_thich": "Hạt có thể nằm yên nhiều năm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "trong việc gieo giống chúng ta phải kiên nhẫn và hi vọng",
+       "sha256": "183e51f035da37e20a0a9fb0161eab528b2cef2821be09fd94efefd44a148ce0",
+       "bam_dong": "e96374b1134d3f2fb37e6973cfc326ef7e8edf00"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gieo âm thầm",
+     "giai_thich": "Chứng tá lặng lẽ vẫn sinh hoa trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "cũng có những gieo vãi âm thầm",
+       "sha256": "41ccd0da3c15e28134097adcfc2f9e53cfe4a97a921d61606ad92511818d604f",
+       "bam_dong": "6b0e7ccd2e50908b7ca4439a7060985824080546"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm hết khả năng",
+     "giai_thich": "Chúa nhìn cố gắng hơn thành tích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ngài đánh giá theo sự cố gắng của chúng ta",
+       "sha256": "fba5cc82733891e341c344e92dede480ba69f67c99a841479b4eeaa771098de9",
+       "bam_dong": "3204582247a6e88d73091020deadba73f0d20333"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời hứa quy tụ muôn dân (năm II) cho người gieo lý do hy vọng.",
+   "su_diep": "Gieo đi, Chúa cho mọc.",
+   "ap_dung": [
+    "Tiếp tục dạy, khuyên, làm gương cho người chưa thấy đổi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Mười lời của Đấng giải thoát",
+   "chu_de": "Năm I: lề luật ban cho dân đã được cứu.",
+   "loi_chua_nen": {
+    "ref": "Xh 20, 1-17",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ta là Thiên Chúa ngươi, Ðấng đã dẫn dắt ngươi ra khỏi vùng Ai-cập, khỏi nhà nô lệ"
+   },
+   "luan_de": "Giới răn đến sau ơn cứu và giữ người được cứu khỏi làm nô lệ lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn trước, luật sau",
+     "giai_thich": "Chúa xưng mình là Đấng giải thoát rồi mới truyền dạy.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 20, 1-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ngươi không được thờ thần nào khác trước mặt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "as expressing the revealed will of a personal God",
+       "sha256": "dd0baef0d253e755845a5b15e2de2639645e62216afc17f936fcf10136fd0083",
+       "bam_dong": "05a6277e7dbf1d190faefe9e50a453ae09c7471d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Luật đòi cách sống",
+     "giai_thich": "Theo Thiên Chúa hằng sống thì đời phải đổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 20, 1-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ngươi hãy tôn kính cha mẹ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tóm trong yêu",
+     "giai_thich": "Mến Chúa và yêu người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/042.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Love God, love your neighbour",
+       "sha256": "4b5061a688d066d1c2d2b4468bc90f30a1bab4767e0c6ea15cd5ad57a01b3bd4",
+       "bam_dong": "63041379ee3ff3361f91e36edf70da75d68f9a07"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời ở Sinai là hạt giống cần đất tốt như trong dụ ngôn.",
+   "su_diep": "Giữ lời Chúa là giữ tự do.",
+   "ap_dung": [
+    "Xét mình theo Mười Điều Răn tối nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Mục tử theo lòng Chúa",
+   "chu_de": "Năm II: lời mời trở về và lời hứa cho muôn dân.",
+   "loi_chua_nen": {
+    "ref": "Gr 3, 14-17",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ta sẽ ban cho các ngươi những chủ chăn theo như ý Ta"
+   },
+   "luan_de": "Chúa gọi dân trở về, rồi chính Người lo người dẫn đường và quy tụ mọi dân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hối cải",
+     "giai_thich": "Lời hứa bắt đầu bằng tiếng gọi quay về.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 3, 14-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "hãy hối cải, vì Ta là chủ các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Give us, Lord the grace to repent of our self-seeking ways",
+       "sha256": "15e0460a51c2809987cabeff3ee1116f5d364f4fdabb7b7881748b4dfc551067",
+       "bam_dong": "ad21f05fd7e0a730b7347bd780b62c1e3b3168f8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người chăn khôn ngoan",
+     "giai_thich": "Trái với những chủ chăn phản bội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God himself will provide shepherds after his own heart",
+       "sha256": "d43de00fe29c6ef2d1872fec5ee03fe11ac6b1138ae0a1b3186219d032bbd568",
+       "bam_dong": "21f783d77863863b9020f65d41919ef04b61ada5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tha thứ dịu dàng",
+     "giai_thich": "Không báo oán mà đón lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "rather a very gentle hand offering forgiveness to all",
+       "sha256": "143118f9d5a51b84bd805711182a31494279965e380af9bb360b9b9ada0e2858",
+       "bam_dong": "b7c12b31b919dfcb111ccb28803f7d9b81921895"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi dân tộc quy tụ",
+     "giai_thich": "Hội Thánh là nơi muôn dân được đón.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 3, 14-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "mọi dân tộc nhân danh Chúa mà quy tụ tại Giêrusalem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5165-I-II/052.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the centre where all nations gather",
+       "sha256": "d1e6984a3ce356a13f3c967c4ad076d69056e0c804079f74f176653ba77de738",
+       "bam_dong": "b3f36b66d10853be443cd76228d3b9440090e886"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Vị Mục Tử ấy chính là Người gieo Lời trong Tin Mừng.",
+   "su_diep": "Trở về, Chúa đang đợi.",
+   "ap_dung": [
+    "Cầu nguyện cho các chủ chăn.",
+    "Mời một người đã xa nhà thờ trở lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5165-I-II/loi-chua.json",
+  "sha256": "4a12d90c127319349d96c342cfbeeaf34eed58621011c6e3b346d85fdda842d6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 26,
+  "so_doc_lap": 23,
+  "van_tay": "c3209051b7cf481c1477637a919e2427c906655338d9e73a3f2e6f5cf360fc1b"
+ },
+ "van_tay_nguon": "921951cc240a0c13854d72dbf5b57b0805a11cbcb0a7093cbdb56036d0ae1554",
+ "ghi_luc": "2026-12-19T09:02:06.118Z"
+}
