@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-19T09:01:01.673Z",
+ "cap_nhat": "2026-12-19T09:01:30.037Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 316,
-  "xong": 269,
-  "dang-lam": 7
+  "xong": 270,
+  "dang-lam": 6
  },
  "da_lam": [
   {
@@ -3356,11 +3356,15 @@
   },
   {
    "thu_muc": "82207",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Thánh nữ Maria Mađalêna",
+   "so_goi_y": 2,
+   "so_luan_diem": 8,
+   "so_bai_da_doc": 2,
+   "ghi_luc": "2026-12-19T09:01:22.033Z",
+   "van_tay_nguon": "40cb7f9044d6accd07da635bff81a98039314f326b7e684692d47653c92aadbc",
+   "duyet": {
+    "draft": 2
    }
   },
   {
