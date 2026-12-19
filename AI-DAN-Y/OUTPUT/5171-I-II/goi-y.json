@@ -1,0 +1,629 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5171-I-II",
+ "celebrationCode": "5171",
+ "ten_le": "Thứ Hai tuần XVII Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục và Lời Chúa hai năm; Phụ lục I không có mục cho ngày thường này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5171-I-II/038.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "5171-I-II/040.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "5171-I-II/007.md",
+   "ly_do": "Triển khai về nụ cười và nghịch lý, ít gắn với bài đọc"
+  },
+  {
+   "duong_dan": "5171-I-II/037.md",
+   "ly_do": "Ý ngắn về sức mạnh của lời nói, lạc khỏi hướng dụ ngôn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhỏ mà sống",
+   "chu_de": "Nước Trời khởi đầu âm thầm và lớn lên nhờ quyền năng Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 31-35",
+    "doan": "gospel",
+    "trich": "Hạt ấy bé nhỏ hơn mọi thứ hạt giống, nhưng khi mọc lên, thì lớn hơn mọi thứ rau cỏ"
+   },
+   "luan_de": "Đừng đo việc của Chúa bằng cỡ lúc khởi đầu; sự sống bên trong mới quyết định.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khiêm tốn lúc đầu, lớn lao lúc cuối",
+     "giai_thich": "Từ nhóm môn đệ ít ỏi, Chúa làm nên một cây cho muôn dân trú đậu; đó là việc của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "đến nỗi chim trời đến nương náu nơi ngành nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/005.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Giê-su muốn ám chỉ đến một đặc tính của Nước Trời là khởi sự trong khiêm tốn nhỏ bé, âm thầm, nhưng sẽ thành tựu một cách lớn lao và tốt đẹp.",
+       "sha256": "44f213717496a06d89234ebb907470cb68ba1b227f09882b4a083cc638b061d3",
+       "bam_dong": "8a51f203341e473f8d16348254ed1538ace2b417"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khác nhau ở sức sống",
+     "giai_thich": "Hạt cải và hòn sỏi đều nhỏ; một bên có sự sống. Lời và ơn Chúa ta nhận có được gieo cho mọc không?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "Nước trời giống như hạt cải người kia gieo trong ruộng mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/041.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Như thế, điều khác nhau và cũng là điều kỳ diệu chính là sức sống bên trong.",
+       "sha256": "14c587ae8e0c620ab3d9fcec5db54f2646e40261b4994470223d61968d6e5cd0",
+       "bam_dong": "30bf51941c7ecba96cc411f6890235447b3073e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kiên trì, không đốt giai đoạn",
+     "giai_thich": "Thiên Chúa tôn trọng tự do nên làm việc từ từ; người phục vụ đừng nôn nóng đòi thấy kết quả.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "cho đến khi bột dậy men"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/005.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Phải kiên trì, nhẫn nại, chờ đợi theo thời gian chứ không thể đốt giai đoạn.",
+       "sha256": "44f213717496a06d89234ebb907470cb68ba1b227f09882b4a083cc638b061d3",
+       "bam_dong": "7fd131e8e60995d0ff3902f9e4279bfa3ee91662"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Men ở bàn tiệc",
+     "giai_thich": "Trong Thánh Lễ, Lời và Mình Chúa âm thầm làm ta lớn lên và biến đổi nên giống Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "nắm men người đàn bà kia lấy đem trộn vào ba đấu bột"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Trong cử hành thánh lễ, lời Chúa và Mình Chúa như men có sức làm lớn lên và biến đổi tâm hồn con người.",
+       "sha256": "30574d1ed666b6998adab7c86af7f1d90e291774eb2d3e92075b58a302a2d99b",
+       "bam_dong": "83e94591e124ecccdb3de523d8579d759f66552a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả hai năm, bài đọc I cho thấy dân Chúa phản bội hay không chịu nghe; Tin Mừng đáp lại rằng công trình Thiên Chúa vẫn âm thầm lớn lên.",
+   "su_diep": "Việc nhỏ làm với Chúa không hề uổng.",
+   "ap_dung": [
+    "Làm trọn một bổn phận nhỏ hằng ngày như một hạt gieo cho Chúa.",
+    "Khi nản vì chưa thấy kết quả, cầu nguyện và tiếp tục thêm một tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Làm men giữa bột đời",
+   "chu_de": "Người môn đệ biến đổi môi trường bằng đời sống hơn là bằng lời.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 31-35",
+    "doan": "gospel",
+    "trich": "Nước trời giống như nắm men người đàn bà kia lấy đem trộn vào ba đấu bột"
+   },
+   "luan_de": "Men chỉ có ích khi còn là men và chịu vùi vào bột.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chịu vùi vào",
+     "giai_thich": "Để làm dậy môi trường, người Kitô hữu trước hết để Chúa biến đổi mình rồi sống hoà vào giữa người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "trộn vào ba đấu bột"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/006.md",
+       "dong": [
+        148,
+        148
+       ],
+       "trich": "đã tự để mình biến đổi thành men, rồi lại tự chôn vùi trong bột nhân loại",
+       "sha256": "b2393d6c2e605270634a9f9fe48f09b38cf17e7f6b051475df2ef23edfddfb38",
+       "bam_dong": "6ad2092c4362d583e92929039807057b91c16df8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một người bắt đầu",
+     "giai_thich": "Chứng tá đi từ người này sang người khác; một gia đình sống đạo có thể mở lòng cả một xóm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "Hạt ấy bé nhỏ hơn mọi thứ hạt giống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người bắt đầu nóng cháy cho Chúa Giêsu là người châm lửa cho những người khác.",
+       "sha256": "bf756dc1c396925c99b9b2b21ee804b159dadbcb2b24e8a17bf369f0466a2c0a",
+       "bam_dong": "2c23f826c7f6239f758dc3008b0aea0f871ce3d4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Coi chừng men nhạt",
+     "giai_thich": "Nếu người sống cạnh ta không nhờ ta mà sống tốt hơn, ta cần xét lại mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "cho đến khi bột dậy men"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nếu tôi sống với ai đó mà không làm cho kẻ ấy tin ở Chúa hơn, sống tốt hơn, thì có lẽ tôi là một thứ men cũ rồi",
+       "sha256": "4209174da497994580ed277c7615addca6ba7dccc4370a3f0559ee41f90d4345",
+       "bam_dong": "5d60a11f0d66da5e3bb8f1cc7c0d1f3768976ac8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Men là hình ảnh đối lại sự hư nát: dây đai mục (năm II) và con bê bằng vàng (năm I) cho thấy điều xảy ra khi dân Chúa mất sức sống ấy.",
+   "su_diep": "Hãy để ai sống cạnh bạn được nhẹ lòng và tin Chúa hơn.",
+   "ap_dung": [
+    "Chọn một thái độ Tin Mừng (nói thật, không nói xấu) để giữ ở nơi làm việc tuần này.",
+    "Cả nhà đọc kinh và nói với nhau một việc tốt đã làm cho hàng xóm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Men đi vào mọi căn phòng",
+   "chu_de": "Lời Chúa phải thấm vào toàn bộ đời sống, không chỉ giờ kinh lễ.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 31-35",
+    "doan": "gospel",
+    "trich": "cho đến khi bột dậy men"
+   },
+   "luan_de": "Đời ta chưa dậy men khi còn khoá lại những góc không cho Chúa bước vào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng chỉ mời Chúa vào phòng khách",
+     "giai_thich": "Ta dễ dành cho Chúa phần đẹp và giấu phần bề bộn; men thật thì không chừa chỗ nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "Nước trời giống như nắm men"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "chỉ mời \"Lời Chúa\" vào thăm \"phòng khách' của cuộc đời, chứ không muốn cho Ngài đi thăm tất cả căn nhà của họ.",
+       "sha256": "c48d0edebcbb3e53f10e7cf26a80aa9f5b1d0369eb6a621bf41d887adbe8762e",
+       "bam_dong": "71d4a3f66d0859f9278b770e8913406cd5359160"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kinh lễ và cách cư xử",
+     "giai_thich": "Sốt sắng ở nhà thờ mà vẫn thiếu bác ái trong ngày sống nghĩa là men mới chạm một phần bột.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "đem trộn vào ba đấu bột"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "thế nhưng trong ngày sống, chúng ta lại không chịu dẹp bỏ những lời nói, những lối cư xử thiếu bác ái ?",
+       "sha256": "c48d0edebcbb3e53f10e7cf26a80aa9f5b1d0369eb6a621bf41d887adbe8762e",
+       "bam_dong": "5a5abbb78a96519161bbca44a5a46861405c75d5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thay đổi từng bước",
+     "giai_thich": "Đón một Lời vào nhà rồi sửa dần cho hợp với Lời ấy: đó là cách hoán cải không ồn ào.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "cho đến khi bột dậy men"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Lời Chúa trong đời sống của chúng ta cũng phải đóng vai trò men trong việc thay đồi cuộc sống của chúng ta",
+       "sha256": "c48d0edebcbb3e53f10e7cf26a80aa9f5b1d0369eb6a621bf41d887adbe8762e",
+       "bam_dong": "7fc35338e3effe006c6ef9e0a9c6fe7350e6d5a9"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca và bài đọc I cả hai năm nói về một dân quên Chúa; dụ ngôn men mời để Người trở lại trong mọi phần đời.",
+   "su_diep": "Mở cửa căn phòng bạn đang khoá.",
+   "ap_dung": [
+    "Xét mình về một \"phòng kín\": tiền bạc, lời nói hay giờ rảnh, và đưa vào lời cầu nguyện.",
+    "Đi xưng tội về đúng điều ấy."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Khi dân đúc bê, Môsê đứng ra chuyển cầu",
+   "chu_de": "Ân sủng mạnh hơn tội; người của Chúa không bỏ rơi kẻ có tội.",
+   "loi_chua_nen": {
+    "ref": "Xh 32, 15-24. 30-34",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Bằng không, xin Người hãy xoá con đi khỏi sách Người đã viết"
+   },
+   "luan_de": "Ta được gọi vừa gọi đúng tên tội, vừa đứng ra cầu cho người phạm tội.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Muốn một vị thần nắm được",
+     "giai_thich": "Dân không chịu nổi việc đi theo Đấng mình không thấy, nên tạo ra vị thần theo ý mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 32, 15-24. 30-34",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Xin ông hãy đúc cho chúng tôi những vị thần để dẫn dắt chúng tôi đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/006.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Tội lỗi của họ là đã muốn \"trình bày\" Thiên Chúa. Mà Thiên Chúa vô hình, mầu nhiệm.",
+       "sha256": "b2393d6c2e605270634a9f9fe48f09b38cf17e7f6b051475df2ef23edfddfb38",
+       "bam_dong": "6f9fef158b84ca21d03b3ddf6f893b894fb62a2c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Liên đới mà không đồng loã",
+     "giai_thich": "Môsê đập tượng, quở trách, rồi trở lên xin tha; ông đứng về phía Chúa và cũng đứng cạnh dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 32, 15-24. 30-34",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Các ngươi đã phạm một tội rất lớn"
+      },
+      {
+       "ref": "Tv 105, 19-20. 21-22. 23",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "nếu như Môsê là người Chúa chọn, không đứng ra cầu khẩn với Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/006.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Môsê liên kết với Thiên Chúa và bảo vệ quyền lợi Người... Nhưng ông cũng liên đới với dân mình và sắp bảo vệ họ nơi Thiên Chúa.",
+       "sha256": "b2393d6c2e605270634a9f9fe48f09b38cf17e7f6b051475df2ef23edfddfb38",
+       "bam_dong": "663169d29e83651e96168c094f21b93dd6cb7f7f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ân sủng không đầu hàng",
+     "giai_thich": "Dù ta bịt tai, Thiên Chúa vẫn gieo tiếp; hạt cải và men là lời hứa rằng tội không có tiếng nói sau cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 31-35",
+       "doan": "gospel",
+       "trich": "Ta sẽ tỏ ra những điều bí nhiệm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ân sủng của Thiên Chúa mạnh hơn tội lỗi của con người.",
+       "sha256": "ce6df96f34913af91865ac7813fa926a79491cb9fcfb1446f3300f29e9e2010d",
+       "bam_dong": "0d74b82cd688ddc63e81eb76ee4631475374d682"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xh 32 kể sự sa ngã ngay sau Giao Ước; Tv 105 nhắc lại và ca ngợi lời khẩn cầu của Môsê, người báo trước Đức Kitô chuyển cầu.",
+   "su_diep": "Thay vì chỉ kết án, hãy cầu cho họ.",
+   "ap_dung": [
+    "Gọi tên một \"con bê vàng\" đang chiếm chỗ của Chúa trong tuần này.",
+    "Cầu nguyện mỗi ngày cho một người đang làm ta buồn vì lối sống của họ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Dây đai lưng bám sát vào người",
+   "chu_de": "Thiên Chúa muốn dân gắn bó mật thiết với Người bằng việc lắng nghe.",
+   "loi_chua_nen": {
+    "ref": "Gr 13, 1-11",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Như đai lưng bám sát vào lưng người ta thế nào"
+   },
+   "luan_de": "Rời Chúa thì hư mục; bám vào Người thì thành vinh quang của Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được gắn vào Chúa",
+     "giai_thich": "Hình ảnh đai lưng nói rằng Thiên Chúa dám buộc mình với dân, mang dân theo như vật thân cận nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 13, 1-11",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ta cũng đã làm cho nhà Israel và nhà Giuđa bám Ta như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Thiên Chúa liên kết với dân Người như chiếc dây nịt quấn vào lưng.",
+       "sha256": "b2393d6c2e605270634a9f9fe48f09b38cf17e7f6b051475df2ef23edfddfb38",
+       "bam_dong": "03cc7fae2550d1d7611ecec2ddec39619f2b0678"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiêu căng làm mục nát",
+     "giai_thich": "Lòng tự mãn và chạy theo thần lạ khiến dân không còn dùng được vào việc Chúa giao.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 13, 1-11",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "lòng kiêu căng của Giuđa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "They have allowed their hearts to be hardened and turned away from God.",
+       "sha256": "83d9ca13a8cb1fbb93905d64e96d605cd4c9944844e8bc45fa40ee4f4702e447",
+       "bam_dong": "a8b50c16388df0e8f0fe248121ef086793075a96"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hữu ích nhờ biết nghe",
+     "giai_thich": "Giá trị của dân không ở thành tích mà ở khả năng nghe Lời, trong Kinh Thánh và trong đời thường.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 13, 1-11",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "nhưng chúng đã không chịu nghe"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5171-I-II/006.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Vai trò và sự hữu ích của dân là “biết nghe” lời Thiên Chúa.",
+       "sha256": "b2393d6c2e605270634a9f9fe48f09b38cf17e7f6b051475df2ef23edfddfb38",
+       "bam_dong": "c2cb45fabbdbb3af2757018af5c21d748a426a48"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca (Đnl 32) trách dân quên Đấng sinh thành; Tin Mừng cho thấy Chúa vẫn nói, bằng dụ ngôn, cho ai chịu nghe.",
+   "su_diep": "Ở sát bên Chúa mỗi ngày.",
+   "ap_dung": [
+    "Dành mười phút đọc bài Tin Mừng trong ngày trước khi ngủ.",
+    "Nhận một góp ý mà trước đây mình gạt đi vì tự ái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5171-I-II/loi-chua.json",
+  "sha256": "3e9ed93df83e1098255d4eebbe7470ec8f552fdcfbf6ffa1bf535fff1748c10f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 20,
+  "so_doc_lap": 18,
+  "van_tay": "bd1e099de3f2c5e9a237386b19d07cc0f31b46f3194dab0bcc4a6cac72607819"
+ },
+ "van_tay_nguon": "dd40089a8880461ed3d0c154398b16a53db77955deef75b14210fac3bf32a6d0",
+ "ghi_luc": "2026-12-19T09:06:13.520Z"
+}
