@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-19T07:31:24.842Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-19T07:31:32.117Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 336 · ✅ Xong 248 · 🛠️ Đang làm 8.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 336 · ✅ Xong 249 · 🛠️ Đang làm 7.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -261,6 +261,6 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |
 | 92406 | Lễ vọng Sinh nhật Thánh Gioan Tẩy Giả | ✅ Xong | 1 | 4 | 4 | draft: 1 | 2026-12-19 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
-| 92906 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 92906 | Lễ vọng Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 2 | 7 | 2 | draft: 2 | 2026-12-19 |
 | 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |
 | 95003 | Thánh lễ làm phép Dầu | ✅ Xong | 1 | 3 | 3 | da-duyet: 1 | 2026-12-15 |
