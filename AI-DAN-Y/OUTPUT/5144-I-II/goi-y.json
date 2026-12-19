@@ -1,0 +1,614 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5144-I-II",
+ "celebrationCode": "5144",
+ "ten_le": "Thứ Năm Tuần XIV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục và Lời Chúa năm I, II. Bỏ bài lễ thánh Barnaba và phần cuối bài 042 thuộc ngày hôm sau."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5144-I-II/042.md",
+   "dong": [
+    39,
+    54
+   ],
+   "ly_do": "Phần về St 46 thuộc Thứ Sáu"
+  },
+  {
+   "duong_dan": "81106/011.md",
+   "ly_do": "Bài lễ thánh Barnaba"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Nước Trời đã gần đến”",
+   "chu_de": "Người được sai loan báo Thiên Chúa đang ở gần và làm cho điều ấy thấy được bằng việc chữa lành, giải thoát.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,7",
+    "doan": "gospel",
+    "trich": "Nước Trời đã gần đến"
+   },
+   "luan_de": "Môn đệ tiếp tục chính công việc của Đức Giêsu; lời loan báo cần được đón bằng đức tin và được chứng thực bằng phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa ở gần hơn ta tưởng",
+     "giai_thich": "Nhiều người nghĩ Chúa ở quá xa. Sứ giả Tin Mừng giúp họ nhận ra Đấng Emmanuel, và trước hết phải tự mình cảm nghiệm điều đó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/045.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sứ giả Tin Mừng phải làm cho người ta tin rằng Thiên Chúa và Nước Trời đang ở thật gần",
+       "sha256": "92f34b22a000249e0ccbc6eaa2368d4842bf3e97ce1e60acc8e3ad58f04b2d11",
+       "bam_dong": "65fed97ba1ea4573b397044bf0edf8be28b285c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "trước hết, chính bản thân ta cần phải có kinh nghiệm",
+       "sha256": "3f608de51a4c0c5d5fd1eecdaa615dd2e4712bf04c55ab1c252930dd7bcf9858",
+       "bam_dong": "fe474b131ff19557bb1add151e0535ebefb885e5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiện diện thật, nhưng phải đón nhận",
+     "giai_thich": "Nước Trời có đó trong lời công bố, song chỉ vào lòng người khi được đón bằng đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/044.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "người ta phải đón nhận sứ điệp với lòng tin",
+       "sha256": "850b3dc59efd08ce78f76513b802cb98e7b3f93f8c1b16adce61e09b7fee926f",
+       "bam_dong": "94fbc4f81438c54a9d412b4b7ccb759ca72e8ede"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời đi với việc",
+     "giai_thich": "Chữa lành, cứu sống, thanh tẩy, giải thoát: các dấu chỉ cho thấy người được sai làm cùng công việc như Thầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,8",
+       "doan": "gospel",
+       "trich": "Hãy chữa những bệnh nhân, hãy làm cho kẻ chết sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa muốn cho các Tông đồ hiểu rằng họ được sai đi để thực hiện cùng một công tác như Chúa đã làm.",
+       "sha256": "066d0995032d2def4faa2aec9012d679556aebf156b2ef8cc512e04b0a7188cb",
+       "bam_dong": "ca9443676bdcf01d4edadb836057de9f4ff6f7d4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đưa người đang mang vết thương đến Đức Kitô",
+     "giai_thich": "Ta không tự chữa được ai; ta dẫn họ đến Người, cách riêng qua bí tích Hòa Giải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "giải thoát cho họ bằng cách khuyên nhủ họ đến với toà cáo giải",
+       "sha256": "43b293a993a8a6c6093c597940ac3010daabefd129151f66a61bd3ed9027b430",
+       "bam_dong": "2e03c8013728353928228c31a7c2caf18b996530"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục, tiếp diễn từ sai đi của Mt 10.",
+   "su_diep": "Chúa đang ở gần; hãy sống sao cho người khác tin được điều ấy.",
+   "ap_dung": [
+    "Làm một việc xoa dịu cụ thể cho một người đang tuyệt vọng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cho nhưng không",
+   "chu_de": "Người đã lãnh nhận không công thì trao lại không công, đi nhẹ nhàng và cậy vào Chúa quan phòng.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,8",
+    "doan": "gospel",
+    "trich": "Các con đã lãnh nhận nhưng không thì hãy cho nhưng không"
+   },
+   "luan_de": "Lối sống giản dị của người được sai là một phần của sứ điệp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trao lại điều đã được cho",
+     "giai_thich": "Làm tông đồ là chuyện công bình: ta đã nhận rất nhiều từ Chúa và Hội Thánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/045.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Tôi đã lãnh nhận rất nhiều từ Chúa và Giáo Hội cho nên tôi cũng phải biết cho đi.",
+       "sha256": "92f34b22a000249e0ccbc6eaa2368d4842bf3e97ce1e60acc8e3ad58f04b2d11",
+       "bam_dong": "1dbf12fdb4f7f466087ffe048b9dd75b3a74de95"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thảnh thơi trong lòng",
+     "giai_thich": "Chuyện gậy, bị, giày dép nói về sự từ bỏ nội tâm: không dính bén để còn bám vào Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,9",
+       "doan": "gospel",
+       "trich": "Các con chớ mang vàng bạc, tiền nong trong đai lưng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "vấn đề ở đây là tấm lòng từ bỏ nội tâm",
+       "sha256": "2964a98dc902c2e57e0d10a09d65ae7f50951c390eaef5f7fc54e1aa2b667cd3",
+       "bam_dong": "28f294f16565f2d46d2c8a0136b810924e16acd0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời sống làm chứng cho lời",
+     "giai_thich": "Hành trang của người loan báo là lời và đời nghèo của Đức Giêsu; những thứ khác có khi cản trở.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "hành trang của nhà truyền giáo khi theo Chúa Giêsu là lời của Ngài và đời sống nghèo khó của Ngài",
+       "sha256": "6bde32c9ff110515052308215ba58ed69e12b95bd45772274baa2e2ba151df48",
+       "bam_dong": "ec3338a95900a81df0d0e5edc901e23b32343c32"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn có phần trách nhiệm",
+     "giai_thich": "Thợ đáng được nuôi ăn: người được sai tin vào quan phòng, còn cộng đoàn lo phương tiện cho họ. Mỗi thời phải phân định giữa hai lời này.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,10",
+       "doan": "gospel",
+       "trich": "thợ thì đáng được nuôi ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/044.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "trách nhiệm của cộng đoàn phải lo phương tiện sống và hoạt động cho họ",
+       "sha256": "850b3dc59efd08ce78f76513b802cb98e7b3f93f8c1b16adce61e09b7fee926f",
+       "bam_dong": "f64ee9a45564fb6644bb6f95b6ad5778179acb65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "There is always a tension in preaching the gospel",
+       "sha256": "0f97dff571ce37e74ea02a117a326b2a830463f6ff4110981cd54ffed4dd8642",
+       "bam_dong": "f6e2a8f54ea6c1070adcd9a3a0b84ba4198b0def"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên chỉ thị hành trang của Tin Mừng.",
+   "su_diep": "Ơn đã nhận không phải để tính giá.",
+   "ap_dung": [
+    "Phục vụ một việc trong giáo xứ mà không mong được ghi nhận.",
+    "Đóng góp cụ thể để nâng đỡ người làm việc tông đồ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Sứ giả bình an",
+   "chu_de": "Người môn đệ mang bình an của Chúa vào từng nhà và không đánh mất nó khi bị khước từ.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,13",
+    "doan": "gospel",
+    "trich": "Nếu nhà ấy xứng đáng thì sự bình an của các con sẽ đến với nhà ấy"
+   },
+   "luan_de": "Bình an là quà của Đức Kitô, được sống trước khi được chúc; được trao đi mà không áp đặt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hơn một lời chào",
+     "giai_thich": "Bình an phải là cách sống: dựng hòa khí trong gia đình, khu phố, nơi làm việc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,12",
+       "doan": "gospel",
+       "trich": "Bình an cho nhà này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một cuộc sống chỉ được hướng dẫn bằng những kiến tạo của bình an, hoà khí trong gia đình, trong khu phố, trong nơi làm việc.",
+       "sha256": "4d50d48963faf2082baf17f94e7f8d3e50ca182f9f80991f06ac476120783818",
+       "bam_dong": "1a3902780098b5f19527be57af80c640ad46220c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trình bày mà không áp đặt",
+     "giai_thich": "Người nghe có tự do. Không thành công cũng đừng mất niềm vui.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/042.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Cần phải trình bày Tin Mừng, nhưng không nên áp đặt",
+       "sha256": "3f608de51a4c0c5d5fd1eecdaa615dd2e4712bf04c55ab1c252930dd7bcf9858",
+       "bam_dong": "0844969fbf2fc0c91031a47a5912c296a38421d8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bị từ chối thì gieo nơi khác",
+     "giai_thich": "Người làm mục vụ dễ nản khi không thấy quả. Chúa đã báo trước điều đó; cứ gieo tiếp.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,14",
+       "doan": "gospel",
+       "trich": "hãy ra khỏi nhà hay thành ấy và giũ bụi chân các con lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ta cứ gieo đi, gieo khắp nơi. Chưa vội nghĩ đến mùa thu hoạch.",
+       "sha256": "82ca5110f8708eca5ca2b0a10c6e844f7d478a2c5d17a56d554031a169c1e84a",
+       "bam_dong": "82ead391444b16bc906c6645b1d0d1660de190da"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xét lại chính việc đón nhận của mình",
+     "giai_thich": "Lời cảnh cáo cuối bài cũng dành cho người nghe Lời đã lâu mà ít đổi thay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "mình dã nghe lời Chúa rất nhiều, nhưng hình như mình chẳng tiếp nhận",
+       "sha256": "64268dddd375d00b88f38fa4eae35131e3d4905425efc4680ea5bf283cb27841",
+       "bam_dong": "3b87a5133664aa36fd661ca643406226d9701625"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên nửa sau bài Tin Mừng.",
+   "su_diep": "Vào đâu cũng mang bình an; bị từ chối cũng không mang theo oán giận.",
+   "ap_dung": [
+    "Chủ động làm hòa trong một mối bất hòa ở nhà hoặc chỗ làm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — “Tôi là Giuse”",
+   "chu_de": "Người bị bán không trách cứ mà đọc đời mình như một việc được Thiên Chúa sai đi để cứu sống.",
+   "loi_chua_nen": {
+    "ref": "St 45,5",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "vì chưng để cứu sống các anh em mà Thiên Chúa đã sai tôi sang Ai-cập trước anh em"
+   },
+   "luan_de": "Tha thứ trở nên có thể khi nhận ra bàn tay Thiên Chúa rút điều lành từ điều dữ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quyền cao mà lòng vẫn mềm",
+     "giai_thich": "Giuse hiền lành, trung tín với Chúa, lo cho gia đình; không một lời hạch tội.",
+     "kinh_thanh": [
+      {
+       "ref": "St 45,4",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Hãy đến gần tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/046.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "No recriminations! Joseph sees himself as God's agent.",
+       "sha256": "6d12488fd456b0661d083ced005843b78748e67b3c2dc04e59b1bfd7fae2f853",
+       "bam_dong": "90bf30ab93299040d2630e829c5f21238c9cb8b6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa rút điều lành từ điều ác",
+     "giai_thich": "Sự dữ vẫn là sự dữ, nhưng không có lời cuối cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/049.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the God can bring good even out of the most appalling evil",
+       "sha256": "66d78d2b6a3e9a0b2eb6d1bf7fb70eb60528beb873313f011f28c61f40ae9b06",
+       "bam_dong": "321daeffbeef5dfdfac82e80a2196e00d0af7146"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đích đến là đoàn tụ",
+     "giai_thich": "Điều Giuse muốn là niềm vui sum họp. Cũng thế, người được sai mang bình an vào nhà.",
+     "kinh_thanh": [
+      {
+       "ref": "St 45,3",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Tôi là Giuse đây, cha còn sống không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "loi-chua",
+       "doan": "firstReading",
+       "nam": "I"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm I. Đáp ca Tv 104 kể Chúa sai một người đi trước; gần với ý “được sai đi” của Tin Mừng.",
+   "su_diep": "Ai tin Chúa dẫn đời mình thì đủ tự do để tha thứ.",
+   "ap_dung": [
+    "Đọc lại một biến cố đau lòng và xin Chúa cho thấy điều lành Người đang làm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Thiên Chúa tập cho con đi",
+   "chu_de": "Tình yêu của Thiên Chúa dịu dàng như cha mẹ nâng con, và mạnh hơn cơn giận trước sự vô ơn.",
+   "loi_chua_nen": {
+    "ref": "Hs 11, 1b, 3-4, 8c-9",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "vì Ta là Thiên Chúa chứ không phải người phàm"
+   },
+   "luan_de": "Hôsê chuyển từ hình ảnh hôn nhân sang tình phụ mẫu để nói rằng Chúa không bỏ dân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một hình ảnh ai cũng hiểu",
+     "giai_thich": "Đỡ con tập đi, cúi xuống cho ăn, áp con vào má: những việc người mẹ, người cha vẫn làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Hs 11, 1b, 3-4, 8c-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ta đã ấp yêu chúng vào má"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/039.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Father or Mother, it is an image of God that we can all relate to in a time of need.",
+       "sha256": "73580c5a68a6771ef52b8df799c8e1511074a0bc0592c097b94b0f027cfb2284",
+       "bam_dong": "8b533af0100502e347b08abd058e97c4b9a92d09"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con vô ơn, Cha vẫn thương",
+     "giai_thich": "Tình yêu đi trước vấp phải sự đáp trả bạc bẽo nhưng không tắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Hs 11, 1b, 3-4, 8c-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "mà chúng không biết Ta chăm sóc chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5144-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Yahweh's fatherly love meets with Israel's ungrateful response",
+       "sha256": "d9701164eeecf908d9f055a77b0f0fff07da9da6549df16cccacafbe0115b244",
+       "bam_dong": "b2ccb109035aa5e7cf1c9ff34075190480425172"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng thương thắng cơn giận",
+     "giai_thich": "Chính vì là Thiên Chúa chứ không phải người phàm mà Người không hủy diệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Hs 11, 1b, 3-4, 8c-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ta sẽ không huỷ diệt Ephraim"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "loi-chua",
+       "doan": "firstReading",
+       "nam": "II"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm II. Đáp ca Tv 79 xin Chúa tỏ thiên nhan hiền từ.",
+   "su_diep": "Người sai ta đi cũng là Đấng đã tập cho ta từng bước.",
+   "ap_dung": [
+    "Cha mẹ dành cho con một cử chỉ dịu dàng và coi đó như bài giáo lý đầu tiên."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5144-I-II/loi-chua.json",
+  "sha256": "5285c735981ff9f1df44007e6205e77f8cb41b586efda2418812be5dc331be45",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 21,
+  "van_tay": "80ea863719517114cee0db05b65b82ec23855296ced6c8fbb927c60e7430a08b"
+ },
+ "van_tay_nguon": "85d8744b5e8cd4046395b69ea73124130e6ae3a37e478ace4568d0ddb7c997e2",
+ "ghi_luc": "2026-12-19T07:35:07.133Z"
+}
