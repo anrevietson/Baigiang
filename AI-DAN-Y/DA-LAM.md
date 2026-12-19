@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-19T08:06:38.564Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-19T08:06:53.478Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 326 · ✅ Xong 266.
 
@@ -209,15 +209,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5144-I-II | Thứ Năm Tuần XIV Mùa Thường Niên | ✅ Xong | 5 | 18 | 23 | da-duyet: 5 | 2026-12-19 |
 | 5145-I-II | Thứ Sáu Tuần XIV Mùa Thường Niên | ✅ Xong | 5 | 18 | 18 | da-duyet: 5 | 2026-12-19 |
 | 5146-I-II | Thứ Bảy Tuần XIV Mùa Thường Niên | ✅ Xong | 5 | 19 | 25 | da-duyet: 5 | 2026-12-19 |
-| 5150-B | Chúa Nhật XV Mùa Thường Niên | ✅ Xong | 5 | 25 | 41 | draft: 5 | 2026-12-19 |
-| 5151-I-II | Thứ Hai Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 19 | 21 | draft: 5 | 2026-12-19 |
-| 5152-I-II | Thứ Ba Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 19 | 24 | draft: 5 | 2026-12-19 |
-| 5153-I-II | Thứ Tư Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 21 | 26 | draft: 5 | 2026-12-19 |
-| 5154-I-II | Thứ Năm Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 18 | 14 | draft: 5 | 2026-12-19 |
-| 5155-I-II | Thứ Sáu Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 18 | 20 | draft: 5 | 2026-12-19 |
-| 5156-I-II | Thứ Bảy Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 20 | 19 | draft: 5 | 2026-12-19 |
-| 5160-B | Chúa Nhật XVI Mùa Thường Niên | ✅ Xong | 5 | 21 | 68 | draft: 5 | 2026-12-19 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5150-B | Chúa Nhật XV Mùa Thường Niên | ✅ Xong | 5 | 25 | 41 | da-duyet: 5 | 2026-12-19 |
+| 5151-I-II | Thứ Hai Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 19 | 21 | da-duyet: 5 | 2026-12-19 |
+| 5152-I-II | Thứ Ba Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 19 | 24 | da-duyet: 5 | 2026-12-19 |
+| 5153-I-II | Thứ Tư Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 21 | 26 | da-duyet: 5 | 2026-12-19 |
+| 5154-I-II | Thứ Năm Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 18 | 14 | da-duyet: 5 | 2026-12-19 |
+| 5155-I-II | Thứ Sáu Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 18 | 20 | da-duyet: 5 | 2026-12-19 |
+| 5156-I-II | Thứ Bảy Tuần XV Mùa Thường Niên | ✅ Xong | 5 | 20 | 19 | da-duyet: 5 | 2026-12-19 |
+| 5160-B | Chúa Nhật XVI Mùa Thường Niên | ✅ Xong | 5 | 21 | 68 | da-duyet: 5 | 2026-12-19 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-19 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -252,9 +252,9 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81106 | Thánh Barnaba, Tông Đồ | ✅ Xong | 3 | 11 | 3 | da-duyet: 3 | 2026-12-18 |
 | 81305 | Đức Mẹ Fatima (lễ tùy chọn) | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-17 |
 | 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | da-duyet: 3 | 2026-12-17 |
-| 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | draft: 2 | 2026-12-19 |
+| 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-19 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
-| 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-19 |
+| 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
