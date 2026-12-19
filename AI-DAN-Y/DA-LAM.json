@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-19T08:01:47.405Z",
+ "cap_nhat": "2026-12-19T08:01:55.572Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 326,
-  "xong": 261,
-  "dang-lam": 5
+  "xong": 262,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -3191,11 +3191,15 @@
   },
   {
    "thu_muc": "81607",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": true,
-    "ban_nhap": true
+   "trang_thai": "xong",
+   "ten_le": "Đức Mẹ núi Camêlô",
+   "so_goi_y": 1,
+   "so_luan_diem": 4,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-19T08:01:47.782Z",
+   "van_tay_nguon": "949a8eb31c14f0541e539f27d2364d0c5f617d848b5d179043ebd0212918a06b",
+   "duyet": {
+    "draft": 1
    }
   },
   {
