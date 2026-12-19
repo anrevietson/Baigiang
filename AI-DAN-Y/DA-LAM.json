@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-19T07:37:21.801Z",
+ "cap_nhat": "2026-12-19T07:58:28.194Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 336,
-  "xong": 256
+  "chua": 326,
+  "xong": 257,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -2620,17 +2621,92 @@
    }
   },
   {
+   "thu_muc": "5150-B",
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật XV Mùa Thường Niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 25,
+   "so_bai_da_doc": 41,
+   "ghi_luc": "2026-12-19T07:58:20.636Z",
+   "van_tay_nguon": "b917eba6110810b3abaaf7039b3dff9c94664c94d328930c563f8eee2fdbc417",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
+   "thu_muc": "5151-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5152-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5153-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5154-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5155-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5156-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5160-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-19T07:37:17.750Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -3076,6 +3152,15 @@
    }
   },
   {
+   "thu_muc": "81407",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "81412",
    "trang_thai": "xong",
    "ten_le": "Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12)",
@@ -3086,6 +3171,15 @@
    "van_tay_nguon": "756ab5184687179d88305422a839c8ee51a77efd23737ed35b6c3a19e8f5f100",
    "duyet": {
     "da-duyet": 1
+   }
+  },
+  {
+   "thu_muc": "81607",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
