@@ -1,0 +1,670 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5254-I-II",
+ "celebrationCode": "5254",
+ "ten_le": "Thứ Năm tuần XXV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Bài đọc I được nêu riêng theo năm."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ông này là ai?",
+   "chu_de": "Câu hỏi về Đức Giê-su chỉ được trả lời khi người ta tìm Người bằng đức tin, không chỉ bằng tò mò.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,9",
+    "doan": "gospel",
+    "trich": "Ông này là ai mà trẫm nghe đồn làm những điều như thế?"
+   },
+   "luan_de": "Lời bàn tán quanh Đức Giê-su buộc mỗi người phải tỏ lập trường.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhiều dư luận, một con người",
+     "giai_thich": "Gọi Người là ngôn sứ mới chỉ chạm tới một phần sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,8",
+       "doan": "gospel",
+       "trich": "Một tiên tri thời xưa đã sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "dư luận nhìn nhận Đức Giê-su là một ngôn sứ",
+       "sha256": "ca0d6e5a8ba6ff4a4ef326421357fb73d9c57f48ab7be453b9f3838060d3424c",
+       "bam_dong": "fc41bd495dea6544abf95988a801307953172b92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "which will be the subject of the central section",
+       "sha256": "a8f6ec46e699bfefe2a7e0366273453bed85653664dd2714f93ddc2575df9100",
+       "bam_dong": "6fd892e5f5f8f16229c03f7b3f151a4b46cda1d7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Muốn gặp mà chưa muốn đổi",
+     "giai_thich": "Hiếu kỳ hay sợ hãi không đủ để Chúa tỏ mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "out of curiosity",
+       "sha256": "fc8c714af8e3f7ddf6d3ab9c4916f0ff28d3724970f17c411f33b8faa0aa7152",
+       "bam_dong": "f5ee598a133adb4e702b7f30fd197d458f9affec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "không phải là một tình cảm đủ để đức Giêsu tỏ mình",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "5554da1e95ff2aff02267266429e553ee0f04329"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đáng sợ hơn là dửng dưng",
+     "giai_thich": "Có Chúa mà sống như không, chẳng còn thắc mắc gì về Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đó là  sự dửng dưng",
+       "sha256": "d758d2a25768aa3949a1cdf014368457c41e300d2cdcc2496043e79f608d27da",
+       "bam_dong": "15b27676df3d1dd57c148232b64b201d0a7450d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/013.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "hay chỉ coi Ngài như là phương tiện",
+       "sha256": "f936ef003d70e0b1a216368e8f8499a2b02276b8c1a4f7d5a2e0a243f751a5a3",
+       "bam_dong": "ea318fc97e1a3575d3e770e5dd7a48f684d45372"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khiêm tốn mới hiểu được",
+     "giai_thich": "Sự thật về Đức Ki-tô đòi lòng khiêm nhường và từ bỏ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "không có lòng khiêm tốn cần thiết",
+       "sha256": "ab03fbee9e81ca0ad2d98139f80f679c5cd64313da4d5e1014c941839ad3e187",
+       "bam_dong": "638f6a4abd109c7e2f8d2c40774e2f9e12be3870"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "against the background of the cross",
+       "sha256": "40ddd577470940752dc257ab347324eb6df9f305ef0c1c7817440f820c9650f8",
+       "bam_dong": "f35c337709ac5751943438f3e53c3e8f38e2262e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong Thánh Lễ, câu trả lời được tuyên xưng qua kinh Tin Kính và lời thưa Amen.",
+   "su_diep": "Đừng chỉ nghe nói về Chúa, hãy đến gặp Người.",
+   "ap_dung": [
+    "Tự viết một câu trả lời: Đức Giê-su là ai đối với mình.",
+    "Đọc một đoạn Tin Mừng Lu-ca mỗi ngày."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng bóp chết tiếng lương tâm",
+   "chu_de": "Che đậy lỗi lầm làm người ta lạc xa; khiêm tốn sám hối mở đường trở về.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,9",
+    "doan": "gospel",
+    "trich": "Ông Gioan trẫm đã chém đầu rồi"
+   },
+   "luan_de": "Đằng sau sự phân vân của Hê-rô-đê là một việc ác chưa được nhìn nhận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết đúng mà không làm",
+     "giai_thich": "Sợ dư luận và ham thích riêng khiến người ta đi ngược điều mình biết.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "vì sợ kẻ khác sẽ nói",
+       "sha256": "03bb1bda533bc40ebe3b44b9b9c4e65ddbf1cb888b85d60dff4e9367890c8ffa",
+       "bam_dong": "813b4fce112915a342d072508712dcd1899c7958"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/035.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "đã che lấp tiếng lương tâm chân chính",
+       "sha256": "c48d7cf102b493da3ab11817ad982b2b5a5e0c61ea008616ae6954225bb1e00b",
+       "bam_dong": "1eb247bc8b2be5a1b795235eacb423bcff77841e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Che đậy là làm bệnh nặng thêm",
+     "giai_thich": "Giả như mọi sự bình thường không chữa được vết thương.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "bằng miếng băng cứu thương",
+       "sha256": "03bb1bda533bc40ebe3b44b9b9c4e65ddbf1cb888b85d60dff4e9367890c8ffa",
+       "bam_dong": "0a76886d93487bc8d7a606931e875d3ddf660a71"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ lấy chút khao khát",
+     "giai_thich": "Một ước muốn yếu ớt vẫn có thể thành cơ hội canh tân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đừng bóp chết một chút khao khát",
+       "sha256": "03bb1bda533bc40ebe3b44b9b9c4e65ddbf1cb888b85d60dff4e9367890c8ffa",
+       "bam_dong": "edf0b20792ea9c40bdc9111e99acd6fe311e768c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "bỏ mất cơ hội canh tân đời sống",
+       "sha256": "1e2d3088b96d0836bc5dd6d6fc414156bef490d5349e471611616bb12e13dffb",
+       "bam_dong": "8d5107296c04ff99f9f5745bad614988b9dd3a84"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Can đảm làm chứng cho sự thật",
+     "giai_thich": "Gio-an chịu tù và chết vì không im trước điều xấu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/035.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "làm chứng cho chân lý là bảo vệ luật hôn nhân",
+       "sha256": "c48d7cf102b493da3ab11817ad982b2b5a5e0c61ea008616ae6954225bb1e00b",
+       "bam_dong": "1e51e295fcd802645aae442b9151d8d9217072b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thỏa hiệp với sức mạnh của tăm tối",
+       "sha256": "512bd1de7ec5b9e3345978c9d36b08f07a8fc57313fd364557f7015d2e68f280",
+       "bam_dong": "0f2f59f6ae8f23eae403ef7baf04afaac6e3aa0f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kinh Cáo Mình là lúc gỡ miếng băng che ra trước Chúa.",
+   "su_diep": "Nhìn nhận lỗi là bắt đầu bình an.",
+   "ap_dung": [
+    "Dành ít phút xét mình thành thật tối nay.",
+    "Đi xưng tội về điều mình vẫn né tránh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Sống thành một câu hỏi",
+   "chu_de": "Đời sống yêu thương, phục vụ của Ki-tô hữu gợi người ta hỏi về Đức Ki-tô.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,7",
+    "doan": "gospel",
+    "trich": "quận vương Hêrôđê nghe biết tất cả các việc Chúa Giêsu đã làm thì phân vân"
+   },
+   "luan_de": "Ngày nay câu hỏi “Người này là ai” được khơi lên qua đời sống của Hội Thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hội Thánh tiếp nối vai tiền hô",
+     "giai_thich": "Sự hiện diện của cộng đoàn khiến người chung quanh phải để ý đến Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Giáo Hội vẫn tiếp tục đóng vai tiền hô",
+       "sha256": "9593b93c709ac006edfffebd61c00e34cd77c133403384800850f7dc5c2489df",
+       "bam_dong": "86f549cde0a87516e2371c375b4fa30b87e02fd8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "họ là ai mà sống yêu thương nhau như vậy",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "fd2c912f2db6f554e15db8e51ab8082334171736"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi ngược dòng cách tử tế",
+     "giai_thich": "Nghèo khó, tha thứ và hy vọng làm người ta ngạc nhiên.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "một hành trình đi ngược dòng đời",
+       "sha256": "8846a202bd324b43582e93a83b4ed45c7af08f3f0d54a62b1f07dda735e4332e",
+       "bam_dong": "0266e59e92dae9bfcab132cb061cf55561af722e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sống tử tế với mọi người",
+       "sha256": "8846a202bd324b43582e93a83b4ed45c7af08f3f0d54a62b1f07dda735e4332e",
+       "bam_dong": "06eb24831b2658ad0af0ee7ae3614813e0fb9cc5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chứng tá trong đời thường",
+     "giai_thich": "Trên giường bệnh hay nơi làm việc đều có thể nói về Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Âm thầm đau khổ trên giướng bệnh",
+       "sha256": "9593b93c709ac006edfffebd61c00e34cd77c133403384800850f7dc5c2489df",
+       "bam_dong": "7d0859c22f5def5bc9226537b51a65b669975202"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/011.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "cách sống của kitô hữu cũng là một lời chứng",
+       "sha256": "e29bee5c92f02954f604a62b89c0cf29a7b17aa302abb1e0c937036b6145c0b6",
+       "bam_dong": "0645962a82bfc2b843d5ca009225aae4677d8b76"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sức để sống khác đến từ việc kết hiệp với Chúa trong bàn tiệc này.",
+   "su_diep": "Sống sao để người khác muốn hỏi tại sao.",
+   "ap_dung": [
+    "Làm một việc tử tế cho người không ưa mình.",
+    "Không hùa theo một thói xấu ở nơi làm việc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Lo cho nhà Chúa",
+   "chu_de": "Ngôn sứ Khác-gai đánh thức dân đang mải lo nhà mình mà bỏ hoang đền thờ.",
+   "loi_chua_nen": {
+    "ref": "Kg 1, 4",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chớ thì đến lúc các ngươi cư ngụ trong nhà ấm cúng, và để đền thờ này hoang vu sao?"
+   },
+   "luan_de": "Sau những năm nhiệt thành, lợi ích riêng dễ chiếm hết chỗ của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Xét lại đường lối mình",
+     "giai_thich": "Làm nhiều mà vẫn trống rỗng là dấu cần đặt lại thứ tự ưu tiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Kg 1, 6",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Các ngươi đã gieo nhiều mà thu vào ít"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "lo củng cố đời sống vật chất",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "53c057630505b6d36cfd8f306d72fc1af2137fd3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ Chúa ở giữa dân",
+     "giai_thich": "Đền thờ giúp người ta nhận ra sự hiện diện của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Kg 1, 8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Hãy lên núi mang gỗ về xây cất đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Đền thờ là hình ảnh sự hiện diện",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "5ed25c75c1ab5301631d38a939e45d4ad7326ea0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhiệt thành đáp lại",
+     "giai_thich": "Như Dô-rô-ba-ben, hãy bắt tay vào việc thay vì hời hợt.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "như tiên tri Agêo, như Zôrobabel",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "1aa9663941395e2a7d8dcb8be7b60ef70162ec48"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/009.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "thái độ lạnh nhạt hoặc hời hợt",
+       "sha256": "e805fdfa11ed47d48f5deac4b8fcbd8b85ffe54228cd0023f5ae45b4c21ea5d6",
+       "bam_dong": "255e52980f4a71715e87f7225955ef95c29264e2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nhà thờ nơi ta quy tụ cần được xây bằng cả gạch đá lẫn lòng người.",
+   "su_diep": "Đặt Chúa trước thì mọi sự khác tìm được chỗ.",
+   "ap_dung": [
+    "Dành giờ cho Chúa trước khi lo việc riêng trong ngày.",
+    "Góp công hay của cho việc chung của giáo xứ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Phù vân và điều ở lại",
+   "chu_de": "Của cải, công việc chóng qua; chỉ khi sống cho Chúa đời người mới tìm được nghĩa.",
+   "loi_chua_nen": {
+    "ref": "Gv 1, 2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Phù vân trên mọi phù vân"
+   },
+   "luan_de": "Nỗi chán của sách Giảng Viên mở ra cơn khát điều bền vững.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vất vả mà không thoả",
+     "giai_thich": "Vật chất đầy đủ vẫn chưa làm lòng người no.",
+     "kinh_thanh": [
+      {
+       "ref": "Gv 1, 8",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Mắt xem mãi cũng không chán, tai nghe hoài cũng không thoả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cũng không thỏa mãn họ được nữa",
+       "sha256": "d758d2a25768aa3949a1cdf014368457c41e300d2cdcc2496043e79f608d27da",
+       "bam_dong": "197cd06ac459fb44a24d618957e460d79c93201b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chạy theo đồng tiền",
+     "giai_thich": "Quanh quẩn với tiền bạc làm người ta quên câu hỏi lớn.",
+     "kinh_thanh": [
+      {
+       "ref": "Gv 1, 3",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ích lợi gì cho con người làm lụng vất vả dưới mặt trời?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "suốt ngày chạy ngược chạy xuôi",
+       "sha256": "d758d2a25768aa3949a1cdf014368457c41e300d2cdcc2496043e79f608d27da",
+       "bam_dong": "d8d689b98813f96597ed5091aaa3109ef9e2f18a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống cho và vì người khác",
+     "giai_thich": "Đời ngắn như sao băng vẫn toả sáng khi gắn bó với Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "sống cho và vì người khác",
+       "sha256": "8846a202bd324b43582e93a83b4ed45c7af08f3f0d54a62b1f07dda735e4332e",
+       "bam_dong": "663bbe11ae23dd576c1102e725a21b7b0d22937d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5254-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đang sống nhờ Chúa, với Chúa và cho Chúa",
+       "sha256": "8846a202bd324b43582e93a83b4ed45c7af08f3f0d54a62b1f07dda735e4332e",
+       "bam_dong": "04cf4086f81ea26452d81e0320bf63d8972768fb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tấm bánh từ lao công con người được Chúa biến thành của ăn không hư mất.",
+   "su_diep": "Việc làm vì yêu thương thì không uổng.",
+   "ap_dung": [
+    "Bớt một mối lo vô ích để cầu nguyện.",
+    "Dâng công việc hôm nay cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5254-I-II/loi-chua.json",
+  "sha256": "a7bbc535646dc768d804c3c8c7d81e2c92507ea46b3625151b3c9b8097f491e0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "638792a9f8fab67ad15210f1d6061479253c420740ba5b4c1c5527f02679d7ca"
+ },
+ "van_tay_nguon": "90fe1bd32da90ae1188f7200eac111e59deba99c098057eb0c0dab0fbf365a3f",
+ "ghi_luc": "2026-12-20T10:21:20.170Z"
+}
