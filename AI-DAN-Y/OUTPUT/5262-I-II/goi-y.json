@@ -1,0 +1,760 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5262-I-II",
+ "celebrationCode": "5262",
+ "ten_le": "Thứ Ba tuần XXVI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Bài đọc I năm II (G 3) không có bài giảng nguồn."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Người cương quyết lên đường đi Giêrusalem",
+   "chu_de": "Chúa Giê-su tự do bước tới cuộc Vượt Qua và kéo môn đệ đi cùng.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 51",
+    "doan": "gospel",
+    "trich": "Người cương quyết lên đường đi Giêrusalem"
+   },
+   "luan_de": "Từ đây Tin Mừng Lu-ca là một hành trình mà đích đến là thập giá và phục sinh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa biết điều đang chờ mình mà vẫn không lùi.",
+     "giai_thich": "Người vâng ý Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 51",
+       "doan": "gospel",
+       "trich": "gần tới thời gian Chúa Giêsu phải cất khỏi đời này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Với lòng quả cảm, Đức Giê-su nhất quyết",
+       "sha256": "8aa426b82f03cf92c9cc5ae4c677d60d93849db8182c69f407769e886fa3ab05",
+       "bam_dong": "7e9d04c7d6f342cadf7fa448e1c3181aa8712b0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:51-56).",
+       "sha256": "096c9de340b97a8a523f5ea61f79e0401c55fd9647982d45f1d08591ae39d561",
+       "bam_dong": "86b2b04a4577411be3572938d3eaeeacd5e798f1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giờ Chúa Cha ấn định đã đến, hành trình này mở đầu hiến tế của Người Tôi Trung.",
+     "giai_thich": "Đọc câu chuyện dưới ánh sáng Vượt Qua.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/040.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mở đầu trình thuật lên Giê-ru-sa-lem",
+       "sha256": "f6d29feb46af6ee25e2f153d0fd87eb227a018aef251f42c9fb0a9dd33f950a9",
+       "bam_dong": "a8df867afffccea53155bb8a3df41e6891cabaea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/005.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Sứ mệnh của Chúa Giêsu là một cuộc hành trình",
+       "sha256": "1a6407681f38c78b6002412a7aafe51d2e54e6df18b908b667ddb337134a0c27",
+       "bam_dong": "b025a899e19ae0f6785e134b974fa0e3e71f0ec5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đường Người chọn là đường thập giá mà môn đệ khó hiểu.",
+     "giai_thich": "Ta cũng muốn thành công hơn hy sinh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nhưng con đường Đức Kitô vạch ra",
+       "sha256": "1a6407681f38c78b6002412a7aafe51d2e54e6df18b908b667ddb337134a0c27",
+       "bam_dong": "d607dd99d58821ecab28cb50d64fc81b904c1e78"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Con đường Thập giá đã trở thành con đường của sự sống",
+       "sha256": "1a6407681f38c78b6002412a7aafe51d2e54e6df18b908b667ddb337134a0c27",
+       "bam_dong": "d112ab16e07ca93ef9135701955c2260309cf80c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Theo Người là dám làm việc khó vì ơn gọi và vì tha nhân.",
+     "giai_thich": "Bổn phận hằng ngày cũng là đường ấy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "1. Câu đầu của bài Tin Mừng",
+       "sha256": "35438a282666b994221f7dead250c3438def9a7bb296227ac408b92bf819b0ec",
+       "bam_dong": "80c354870a28483c8d4eb224b8c3dc112a68220d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cuộc sống của người môn đệ",
+       "sha256": "252456d763737cf2a99dc2253d62f1610c1de288b2e03017127bfd5ce573831a",
+       "bam_dong": "ccc9353a24a4573ab32628a502132dfcfe1e35ee"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sự khước từ ở làng Samaria là chặng đầu của con đường dẫn tới thập giá.",
+   "su_diep": "Đừng lùi trước điều khó mà Cha đang xin.",
+   "ap_dung": [
+    "Làm ngay một bổn phận đang né tránh.",
+    "Dâng một hy sinh cho người trong nhà."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không gọi lửa: con đường của Chúa là thương xót",
+   "chu_de": "Chúa Giê-su quở trách ý muốn trả đũa của Gia-cô-bê và Gio-an.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 56",
+    "doan": "gospel",
+    "trich": "Con Người đến không phải để giết, nhưng để cứu chữa người ta"
+   },
+   "luan_de": "Lòng nhiệt thành không được biến thành bạo lực nhân danh Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai môn đệ tưởng đang bênh Thầy khi xin lửa thiêu làng.",
+     "giai_thich": "Sốt sắng vẫn có thể sai tinh thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 54",
+       "doan": "gospel",
+       "trich": "Thầy muốn chúng con khiến lửa bởi trời xuống thiêu huỷ chúng không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Có lẽ khi đưa ra ý định này",
+       "sha256": "77bd71d19b5a185572b6f93599eb1b7b94e556fc74c9c4027087c665ecb7082c",
+       "bam_dong": "1a53ea583cca990183a46e4d2e08dbe9f09862f1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/040.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hai môn-đệ thân tín",
+       "sha256": "f6d29feb46af6ee25e2f153d0fd87eb227a018aef251f42c9fb0a9dd33f950a9",
+       "bam_dong": "0b6670f5c30fddf46ed152eb2affa81e04df24aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa không theo lối trừng phạt của ngôn sứ Ê-li-a mà đi đường chữa lành.",
+     "giai_thich": "Người đến để cứu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:51-56). Today Jesus",
+       "sha256": "3c5ea15f8c4af58b05ca85909d7a52615d04a3e8067e4e1b1cd540da2b0f2c8e",
+       "bam_dong": "b9d5024cab73812bed15dd79282d00c7e626db12"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/017.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The Gospel reading (Luke 9 :51-56)",
+       "sha256": "d58f079cd428018a0a44c5ba0d6d8760eb84ab69afe302704e1f445275310be7",
+       "bam_dong": "c55dc480fa06a01109555760ffd3b0bc29c0aff3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chỉ tình yêu và tha thứ mới đổi được lòng người.",
+     "giai_thich": "Ép buộc không sinh đức tin.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/020.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk. 9:51-56).",
+       "sha256": "6c3a3fd046469e1a35649568db0cdb1391597118898ca0742a388382f384f478",
+       "bam_dong": "9d058f289c7978c2b81051209d891a0e0ef968aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ai đó đã nói: cánh cửa đi vào tâm hồn",
+       "sha256": "421b847b073a96a097b6b4b4fd6e57509d2c0e52e434b63b3565f09016f7a286",
+       "bam_dong": "f3e97b686ba70d79c4adc10a6c5c3b2c788883de"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trước người chống đối, ta chọn hiền hòa thay vì lửa.",
+     "giai_thich": "Cầu cho họ, chúc lành cho họ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:51-56). At this point",
+       "sha256": "89a0a795aed2a94b909cb63da6bdeb7affc57ceb07afe841334660bf6a9657fe",
+       "bam_dong": "bd6722ef79bc176b40476872901933f570998cf8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/002.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Vậy nếu trong quá khứ",
+       "sha256": "77bd71d19b5a185572b6f93599eb1b7b94e556fc74c9c4027087c665ecb7082c",
+       "bam_dong": "da8608ed2d52bedca231cd3fd35c99f9a557c737"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đấng đang đi đến chỗ bị giết không chịu giết ai dọc đường.",
+   "su_diep": "Đáp lại sự khước từ bằng lòng thương.",
+   "ap_dung": [
+    "Cầu nguyện đích danh cho một người chống mình.",
+    "Không đăng lời nguyền rủa trên mạng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Trị cơn nóng giận: nhịn nhục không phải là thua",
+   "chu_de": "Ba thói xấu lộ ra nơi môn đệ và cách Chúa dạy nhường nhịn.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 55",
+    "doan": "gospel",
+    "trich": "Các con không biết thần trí nào xúi giục mình"
+   },
+   "luan_de": "Chúa mời ta xét xem điều gì đang thúc đẩy phản ứng của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nóng nảy, bè phái và lạm quyền là những thói rất thường nơi ta.",
+     "giai_thich": "Nhận diện trước khi sửa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "1. Tính nóng nảy",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "a4e0b80c9f8f0ed5dd7c247fb214d6b153406c87"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "2. Óc bè phái",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "2a063b58ad5477026b190614cf3cba5e0075700a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "3. Lạm dụng quyền hành",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "8209d25d3a48077c727cedfb8c9b88916e5b2587"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phản ứng theo sứ mệnh chứ không theo cảm xúc bộc phát.",
+     "giai_thich": "Hỏi: việc này có cứu chữa không?",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "1. Không nên phản ứng theo cảm xúc",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "2ae2634b846089450cc2adb1315b04a80a1172d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "2. Quyền hành không phải để trừng trị",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "7574504d30c029ca122a40a9a70680d866c601c4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Theo Chúa, nhịn nhục là nhân cách vững vàng và lòng khoan dung.",
+     "giai_thich": "Khác cách tính của người đời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "3. Theo suy nghĩ của loài người",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "7126656fb52dde10cb30db4410281541b7f544fd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "2. Trong cuộc hành trình lên Giê-ru-sa-lem Chúa chú trọng",
+       "sha256": "35438a282666b994221f7dead250c3438def9a7bb296227ac408b92bf819b0ec",
+       "bam_dong": "7cdf30c258f5559749e18c0ab18f582308d22afd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hoãn cuộc cãi vã lại một chút là cứu được nhiều đổ vỡ trong nhà.",
+     "giai_thich": "Mẹo nhỏ dễ làm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "4. Một Cha sở già kia",
+       "sha256": "80b53abc28685cf06a18fadf3f255d1dcae49818fad4a70753aa31721bc7fb17",
+       "bam_dong": "b8f45a39e9e3ce81ce25c926124a53c569ea41b9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thầy đang bình tĩnh đi về cuộc Thương Khó, còn trò nổi nóng vì một cánh cửa đóng.",
+   "su_diep": "Đừng quyết định khi đang giận.",
+   "ap_dung": [
+    "Im lặng và cầu nguyện một phút trước khi đáp trả.",
+    "Xin lỗi người đã bị mình nặng lời."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bị từ chối, Chúa đi sang làng khác: kiên nhẫn, không cưỡng bách",
+   "chu_de": "Sự khước từ không làm Chúa bỏ đường hay ép buộc ai.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 53",
+    "doan": "gospel",
+    "trich": "ở đó người ta không đón tiếp Người"
+   },
+   "luan_de": "Người môn đệ học chịu thất bại mà không cay đắng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mối thù lâu đời khiến làng Samaria đóng cửa.",
+     "giai_thich": "Định kiến có thể chặn cả Tin Mừng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Dân Sa-ma-ri-a bị coi là kẻ ly giáo",
+       "sha256": "8aa426b82f03cf92c9cc5ae4c677d60d93849db8182c69f407769e886fa3ab05",
+       "bam_dong": "9e66959c00d0a89f5cf8867fcbce4ec0208d26b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/040.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Muốn lên Giê-ru-sa-lem, người Do-thái",
+       "sha256": "f6d29feb46af6ee25e2f153d0fd87eb227a018aef251f42c9fb0a9dd33f950a9",
+       "bam_dong": "a1fff1df54fcea0178f3a07a62cb48367ca4dadf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải ai cũng đón nhận giáo lý của Chúa, và môn đệ cũng sẽ gặp như thế.",
+     "giai_thich": "Đừng ngạc nhiên khi bị chối từ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "7. Chúa Giê-su đi lên",
+       "sha256": "35438a282666b994221f7dead250c3438def9a7bb296227ac408b92bf819b0ec",
+       "bam_dong": "65be2c66403f9bca319a671c5b9719a3ed53bf11"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Từ làng mạc băng qua thị thành",
+       "sha256": "421b847b073a96a097b6b4b4fd6e57509d2c0e52e434b63b3565f09016f7a286",
+       "bam_dong": "0bb6ad6c2f20a9d55521fbff7feccc1d01315ae2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cần dành thời giờ cho người ta trở về, như Chúa vẫn kiên nhẫn với ta.",
+     "giai_thich": "Kể cả với người trễ nải trong Hội Thánh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Gia-cô-bê và Gio-an nổi khùng",
+       "sha256": "8aa426b82f03cf92c9cc5ae4c677d60d93849db8182c69f407769e886fa3ab05",
+       "bam_dong": "b1f3c559c6a65e26341122b909bdf055414490c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đức Ki-tô chỉ nói đơn giản rằng",
+       "sha256": "8aa426b82f03cf92c9cc5ae4c677d60d93849db8182c69f407769e886fa3ab05",
+       "bam_dong": "6e88733a0028e12390c3c7269fe57d7d92f61ca3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chỉ yêu thương mới giúp ta nhìn qua bên kia thất bại.",
+     "giai_thich": "Đi tiếp mà không ôm hận.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nếu đã đón nhận cái chết",
+       "sha256": "252456d763737cf2a99dc2253d62f1610c1de288b2e03017127bfd5ce573831a",
+       "bam_dong": "d3599ab0b23bfbf0b09d0692a0c75f173be42b46"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ra đi, hay nói theo ngôn ngữ",
+       "sha256": "252456d763737cf2a99dc2253d62f1610c1de288b2e03017127bfd5ce573831a",
+       "bam_dong": "65fff0bce35f759c96be570e8a1221e021118136"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sau câu quở trách, Tin Mừng kết bằng việc lặng lẽ đi sang làng khác.",
+   "su_diep": "Cửa này đóng, hãy kiên nhẫn đi tiếp trong bình an.",
+   "ap_dung": [
+    "Kiên trì mời lại một người đang xa nhà thờ, không trách móc.",
+    "Buông một mối bực vì bị từ chối."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Muôn dân tìm đến vì nghe Thiên Chúa ở cùng",
+   "chu_de": "Thị kiến của Da-ca-ri-a chất vấn đời sống chứng tá hôm nay.",
+   "loi_chua_nen": {
+    "ref": "Dcr 8, 23",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chúng tôi cùng đi với các ông, vì chúng tôi nghe nói rằng Thiên Chúa ở cùng các ông"
+   },
+   "luan_de": "Người ta đến với Chúa khi thấy Người thật sự ở giữa dân Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngôn sứ loan báo ngày các dân nước cùng đi tìm Chúa.",
+     "giai_thich": "Lời hứa mở rộng cho mọi dân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lời loan báo của ngôn sứ Zacaria",
+       "sha256": "54cc4b20f7f28520c60d2945835805334b9cdb2550a362bc3d9a47b589d86244",
+       "bam_dong": "80be084a67b5a86d30cf11e62eb2329730d9096b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngày ấy chưa thấy ở làng Samaria, nơi người ta còn từ chối Đấng Em-ma-nu-en.",
+     "giai_thich": "Lời hứa và thực tế còn cách xa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nhưng khi nào mới tới ngày vinh quang đó",
+       "sha256": "54cc4b20f7f28520c60d2945835805334b9cdb2550a362bc3d9a47b589d86244",
+       "bam_dong": "69e9ec3d3f4b10ed70fb890ab0135c874ab7fd9f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hôm ấy, hai ông Yacobê",
+       "sha256": "54cc4b20f7f28520c60d2945835805334b9cdb2550a362bc3d9a47b589d86244",
+       "bam_dong": "ab12b7e360c3a3eacb4f0025f4879cfed2312bda"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Môn đệ chưa cùng Thần Khí với Thầy thì Chúa chưa trọn là Đấng ở cùng họ.",
+     "giai_thich": "Xét xem thần khí nào đang dẫn ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính lời đức Giêsu trách",
+       "sha256": "54cc4b20f7f28520c60d2945835805334b9cdb2550a362bc3d9a47b589d86244",
+       "bam_dong": "9f7bf0f619a50ffe681ecf410d2fb3c824f5de8a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để Thần Khí hướng dẫn lời nói việc làm, người khác mới nhận ra Chúa ở cùng ta.",
+     "giai_thich": "Chứng tá thu hút hơn ép buộc.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5262-I-II/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta đã lắng nghe lời Chúa",
+       "sha256": "54cc4b20f7f28520c60d2945835805334b9cdb2550a362bc3d9a47b589d86244",
+       "bam_dong": "0ef2c95d7e4368a277ff6f671eec10529d1e5f1d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Da-ca-ri-a thấy dân ngoại xin đi cùng; bài Tin Mừng nhắc rằng lửa trời không làm được điều ấy.",
+   "su_diep": "Sống sao để người ta muốn cùng đi tìm Chúa với mình.",
+   "ap_dung": [
+    "Mời một người cùng đi lễ.",
+    "Cư xử hiền hòa với người khác đạo tại nơi làm việc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5262-I-II/loi-chua.json",
+  "sha256": "5342bff46bbcb9e88fa7a883578ab8fbb3b5a1d9445cbe306a7ab1dcf3a66df9",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 14,
+  "van_tay": "c8036e4fdc98e5e957f49bb8d8e99f6bf1aa5449ae48213f86b09bcd8eee6935"
+ },
+ "van_tay_nguon": "291a78bd7c37db00230c5c1f98cdb047db3f15ecc1451701c813e977b2da291d",
+ "ghi_luc": "2026-12-20T10:26:36.233Z"
+}
