@@ -1,0 +1,856 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5260-B",
+ "celebrationCode": "5260",
+ "ten_le": "Chúa Nhật XXVI Thường Niên – Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Số giáo lý theo Phụ lục I Kim Chỉ Nam; nguyên văn GLHTCG chưa xác minh."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ai không chống đối là ủng hộ: mở lòng đón điều tốt ở ngoài nhóm mình",
+   "chu_de": [
+    "hiệp nhất",
+    "đại kết",
+    "bao dung"
+   ],
+   "loi_chua_nen": {
+    "ref": "Mc 9, 39",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ai chẳng chống đối các con, là ủng hộ các con"
+   },
+   "luan_de": "Chúa Giêsu không cho ngăn cấm người nhân danh Người mà làm việc lành; Kim Chỉ Nam gợi ý nối với đối thoại đại kết trong Giáo lý.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gioan muốn ngăn một người trừ quỷ chỉ vì người ấy không thuộc nhóm, còn Chúa Giêsu bảo đừng ngăn cấm.",
+     "giai_thich": "Phản ứng ấy vẫn rất gần với phản ứng của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9, 37",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "kẻ đó không theo chúng ta, và chúng con đã ngăn cấm y"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/030.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Kỷ niệm này vẫn tồn tại trong Giáo Hội như một lời cảnh giới",
+       "sha256": "7e132315353b654dd0ccb429b01271c609a50313aeed44d01d667079ff2c0217",
+       "bam_dong": "1e7cfcc60dabdb65a35d5ae3d80d01b7739c7bab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-09.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu không cổ vũ “anh thần pháo đài”",
+       "sha256": "d69ff98760e92882d3c9701eb86bf4c3d3f91bc192e6fccb1d539ba6141a08f3",
+       "bam_dong": "e63d7ddedc5694585833cbbcac0d21143386d618"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nguyên tắc của Chúa mở rộng vòng tay: không chống ta thì có thể cùng ta làm điều tốt.",
+     "giai_thich": "Đổi câu “không theo ta là chống ta”.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/014.md",
+       "dong": [
+        113,
+        113
+       ],
+       "trich": "Còn nguyên tắc của Đức Giêsu là một nguyên tắc cởi mở",
+       "sha256": "30acdf318724fa2985821edd65208d3a64dac22e8ff0b224bd5daab9354f2092",
+       "bam_dong": "794bb6e15e077bb89be62ee8c520cd7276a8e758"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/001.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Hôm nay Chúa dạy tôi một cái nhìn rất bao dung",
+       "sha256": "d08437b35dbd79a590d83bb1c413b514fba65ac44ce7e27c73246745a5f5b37e",
+       "bam_dong": "10dc2ae8b261038d8d82db2af7aa33da840090cc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp nhất Kitô hữu là điều Chúa muốn, nên cộng đoàn cầu nguyện và đối thoại.",
+     "giai_thich": "Nối bài Tin Mừng với đại kết.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "821, 1126, 1636",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-05.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Trong số những tội lỗi đòi hỏi phải có một nỗ lực sám hối",
+       "sha256": "7ddd4388b45c1194eee402ca8779416dd2d67607465601aac98f19ffd1e95f42",
+       "bam_dong": "2ead62b3a06622bf4fc13c5f8917b1db056827ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/016.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Phong trào Đại Kết giữa các Giáo Hội Kitô",
+       "sha256": "5b0b353ab5c94990d880c635f0a38cf88d97d200f656124a7afc48c7515b5491",
+       "bam_dong": "b0a0bba0e1c2dd692f72abec08ecf1a5ee5ba928"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cởi mở không phải là gật đầu với mọi sự, mà là nhìn ra chân thiện ở nơi người khác với lòng phân định.",
+     "giai_thich": "Giữ đức tin mà vẫn tôn trọng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/035.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tiếp đón cách mù quáng không phân biệt",
+       "sha256": "7da014119bb198eea6d5fc971365aea2cac5775cf435170b5030f3345b70515c",
+       "bam_dong": "1782ad2b463e7ac69647a619fbdde86e166bc096"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-10.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Chúng ta có thưởng thức được phần chân lý",
+       "sha256": "f58a2d6bebf075a5107c75cb7adf899c0850569f8c5bad615adca2bbc936ab0b",
+       "bam_dong": "4d66d338129c9a173d682fd9e378f3ac31907026"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong khu xóm, ta sẵn lòng chung tay việc bác ái với người khác tôn giáo, không hỏi trước họ thuộc nhóm nào.",
+   "su_diep": "Một điều tốt do người ngoài nhóm làm, tôi vui hay khó chịu?",
+   "ap_dung": [
+    "người trẻ",
+    "giáo lý viên",
+    "ban bác ái"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chữa óc ganh tị bè phái: từ Giôsuê và Gioan đến lòng rộng rãi của Môsê",
+   "chu_de": [
+    "ganh tị",
+    "khiêm tốn"
+   ],
+   "loi_chua_nen": {
+    "ref": "Ds 11, 29",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "Ngươi phân bì giùm ta làm chi?"
+   },
+   "luan_de": "Bài đọc I và Tin Mừng cùng cho thấy người thân cận của Chúa cũng khó chịu khi ơn Chúa đi ra ngoài vòng của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giôsuê và Gioan là người nhiệt thành, vậy mà vẫn muốn giữ ơn Chúa cho riêng nhóm mình.",
+     "giai_thich": "Ai phục vụ lâu năm càng dễ mắc.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/014.md",
+       "dong": [
+        107,
+        107
+       ],
+       "trich": ". Cấp thứ hai là Ganh tị bè phái",
+       "sha256": "30acdf318724fa2985821edd65208d3a64dac22e8ff0b224bd5daab9354f2092",
+       "bam_dong": "82406c2397d02c71a513186443c8709cf5b7040d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/001.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Thánh Gioan mà còn như thế thì huống chi là tôi",
+       "sha256": "d08437b35dbd79a590d83bb1c413b514fba65ac44ce7e27c73246745a5f5b37e",
+       "bam_dong": "f688287aee8fd22e6ec3df3d9b5f3ce70566a813"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Môsê không sợ mất phần mà mong cả dân được ơn Thần Trí.",
+     "giai_thich": "Người lãnh đạo vui khi người khác được dùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 11, 29",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Chớ gì toàn dân được nói tiên tri và Chúa ban Thần Trí Người cho họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/016.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nhưng Moise, một nhà lãnh đạo khôn ngoan",
+       "sha256": "5b0b353ab5c94990d880c635f0a38cf88d97d200f656124a7afc48c7515b5491",
+       "bam_dong": "850ba863b08816cea428444889705d9b47332025"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-04.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Khổ thay, Giosuê đã không hiểu kế hoạch của Thiên Chúa",
+       "sha256": "72a6e1982be3cfff92bf39324aaf02f1909de753f1e715797fb79b4322585292",
+       "bam_dong": "e5be5f524e160c4ee2c91cb975072ecb552d4636"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ganh tị làm lòng mất vui và dễ sinh nói xấu, chia rẽ.",
+     "giai_thich": "Gọi đúng tên để xin được chữa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-17.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thực vậy, người có tính ghen tức không bao giờ được hạnh phúc",
+       "sha256": "97f7952447ff4985b1bde4588259882af3c954206081f7ebd8b118cc0d74227a",
+       "bam_dong": "97e52479e958fb2791e12d0bfb6fc0905ffeeafb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-17.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thái độ ghen tức còn có thể dẫn đến những tội lỗi nặng nề",
+       "sha256": "97f7952447ff4985b1bde4588259882af3c954206081f7ebd8b118cc0d74227a",
+       "bam_dong": "e00e97f83557d574d5da70d3752596ab4db8b26c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1852",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thuốc chữa là vui niềm vui của người khác và nhận ra ơn họ làm giàu cho mình.",
+     "giai_thich": "Tạ ơn thay vì so đo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-17.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Để dứt bỏ thái độ ghen tức",
+       "sha256": "97f7952447ff4985b1bde4588259882af3c954206081f7ebd8b118cc0d74227a",
+       "bam_dong": "be3e694474156b290822f4cd1aa3ec5e5c5782ce"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-19.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Một số người e ngại các ơn huệ",
+       "sha256": "398c465850b7d433a4bc3993e8dceba37d7684b69cb3de0767e7349497df4803",
+       "bam_dong": "692db9c90854a908332cd2ec3fbdaa2d5b2a30a3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/034.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Vậy thì chúng ta cũng đừng nên ngạc nhiên",
+       "sha256": "9c6c47a41bd510562ec95a5f1a9b1ec01983af4f448caac5c68c1c4bc8944c35",
+       "bam_dong": "1d5e651e5769fb24e54022f32a905a067841b672"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi một đoàn thể khác trong giáo xứ được khen, ta nói lời chúc mừng và đề nghị cộng tác.",
+   "su_diep": "Tôi đang khó chịu vì thành công của ai?",
+   "ap_dung": [
+    "hội đoàn",
+    "người phục vụ giáo xứ",
+    "mọi giới"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Một ly nước vì thuộc về Đức Kitô: việc rất nhỏ không bị quên",
+   "chu_de": [
+    "bác ái",
+    "phục vụ"
+   ],
+   "loi_chua_nen": {
+    "ref": "Mc 9, 40",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ai nhân danh Thầy mà cho các con một ly nước vì lẽ các con thuộc về Ðấng Kitô"
+   },
+   "luan_de": "Sau chuyện độc quyền việc lớn, Chúa nói đến một ly nước: việc ai cũng làm được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ít người có dịp làm việc lớn, nhưng dịp trao một chén nước thì ngày nào cũng có.",
+     "giai_thich": "Bắt đầu từ người đang ở cạnh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-19.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Một chén nước lã là tượng trưng cho một loại công việc tốt lành nhỏ bé",
+       "sha256": "398c465850b7d433a4bc3993e8dceba37d7684b69cb3de0767e7349497df4803",
+       "bam_dong": "08f7b8f1db2b9710bb0ffd014de78c0ef401894f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-08.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "1/ Bất kỳ một việc tốt nào",
+       "sha256": "64dc6bd0175eda217b7767f9b99e72e3db734403e04825d22e724f8640baa148",
+       "bam_dong": "ce69eac5189f2352f9e97185849cb2dc4cda8ab1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giá trị của cử chỉ nhỏ nằm ở tấm lòng và ở mối dây với Đức Kitô.",
+     "giai_thich": "Chúa tự đồng hóa với người được giúp.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9, 40",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "kẻ đó sẽ không mất phần thưởng đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/001.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Giá trị của tấm lòng kẻ biết phục vụ là như thế",
+       "sha256": "d08437b35dbd79a590d83bb1c413b514fba65ac44ce7e27c73246745a5f5b37e",
+       "bam_dong": "278ef0a0a36e2887cc588237eb12a4064af2f6ac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/030.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Sở dĩ ly nước cho môn đồ có giá trị lớn lao",
+       "sha256": "7e132315353b654dd0ccb429b01271c609a50313aeed44d01d667079ff2c0217",
+       "bam_dong": "0cd87c73922dbec01a7b8090bee3ba4dccfdf659"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trẻ em học nhân danh Chúa cho người khát uống đã vượt qua bức tường ngăn cách giữa các bộ tộc.",
+     "giai_thich": "Câu chuyện kể được trong bài giảng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-08.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Một giáo sĩ kể lại một câu chuyện sau đây",
+       "sha256": "64dc6bd0175eda217b7767f9b99e72e3db734403e04825d22e724f8640baa148",
+       "bam_dong": "3af7be3f4016919dd4eef609d13cfced8201bcb4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Một việc an ủi không cần to, chỉ cần làm ấm lòng người.",
+     "giai_thich": "Lời hỏi thăm cũng là chén nước.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/014.md",
+       "dong": [
+        205,
+        205
+       ],
+       "trich": "- Một việc làm có khả năng an ủi",
+       "sha256": "30acdf318724fa2985821edd65208d3a64dac22e8ff0b224bd5daab9354f2092",
+       "bam_dong": "3153a221ca21da92a7698e33f11593117c016ec0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-19.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không cần có những hành vi to lớn",
+       "sha256": "398c465850b7d433a4bc3993e8dceba37d7684b69cb3de0767e7349497df4803",
+       "bam_dong": "24992196dbbfb0218ba23b3209503b939020ea66"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-10.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Đó là biểu tượng cho một việc phục vụ nhỏ nhất",
+       "sha256": "f58a2d6bebf075a5107c75cb7adf899c0850569f8c5bad615adca2bbc936ab0b",
+       "bam_dong": "c0b9aa794378af1f5ecb126f9555902af88432e3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tuần này chọn một người đang mệt mỏi và làm cho họ một việc nhỏ cụ thể.",
+   "su_diep": "Chén nước nào tôi đã có thể trao mà bỏ lỡ?",
+   "ap_dung": [
+    "gia đình",
+    "thiếu nhi",
+    "người lớn tuổi"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đừng làm người bé mọn vấp ngã, và dứt khoát với dịp tội nơi mình",
+   "chu_de": [
+    "gương xấu",
+    "dịp tội",
+    "hoán cải"
+   ],
+   "loi_chua_nen": {
+    "ref": "Mc 9, 41",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Nhưng nếu kẻ nào làm cớ vấp phạm cho một trong những kẻ bé mọn có lòng tin Thầy"
+   },
+   "luan_de": "Giọng Chúa trở nên rất nghiêm khi nói về gương xấu và về những gì kéo chính mình xa sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kẻ bé mọn là người đức tin còn non, và một lời nói vô tình cũng có thể làm họ ngã.",
+     "giai_thich": "Người lớn, người phục vụ càng phải giữ mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/001.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Cớ vấp phạm là những lời nói và hành động nhiều khi rất vô tình",
+       "sha256": "d08437b35dbd79a590d83bb1c413b514fba65ac44ce7e27c73246745a5f5b37e",
+       "bam_dong": "3bec6982122afba337e697eb85bdedbfd2fc55c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Có thể chúng ta đã ít nhiều gây gương xấu",
+       "sha256": "dfcdca4d6261182eeab36494b36c1e63286a2902f5793a7c5bb21d9c1e2eda6b",
+       "bam_dong": "26f8870dd3c618038884939054a96158f979b0fa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chặt tay, chân, móc mắt không hiểu theo nghĩa đen mà là quyết liệt từ bỏ dịp tội.",
+     "giai_thich": "Nói rõ để không ai hiểu lầm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9, 42",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Nếu tay con nên dịp tội cho con, hãy chặt tay đó đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-02.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Nếu mỗi chi thể phạm tội đều phải bị cắt bỏ",
+       "sha256": "1d0aef195666e2cb9cdb521f9bb85158db69db836aa754e92eea71bbd358fbaf",
+       "bam_dong": "8f3ef4887bbfa307bab990ed490938da0d25bc69"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/014.md",
+       "dong": [
+        133,
+        133
+       ],
+       "trich": "Vậy, chúng ta không nên hiểu những lời Tin Mừng trên theo sát nghĩa đen",
+       "sha256": "30acdf318724fa2985821edd65208d3a64dac22e8ff0b224bd5daab9354f2092",
+       "bam_dong": "bf2f9529bb25cf056109d7ad472da7085b3856b4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dứt một thói quen hay một quan hệ nguy hiểm có khi đau như mổ, nhưng là để sống.",
+     "giai_thich": "Chúa đòi vì thương ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chấp nhận đoạn tuyệt là chấp nhận đớn đau",
+       "sha256": "dfcdca4d6261182eeab36494b36c1e63286a2902f5793a7c5bb21d9c1e2eda6b",
+       "bam_dong": "f4da61f2af5b8d659f03c9c67854954b7fff1932"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-02.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Cũng như người bệnh phải chịu phẫu thuật",
+       "sha256": "1d0aef195666e2cb9cdb521f9bb85158db69db836aa754e92eea71bbd358fbaf",
+       "bam_dong": "9e4e33096252746af2c28979ff61ea2e72016a7b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cuộc chiến ấy cần cầu nguyện, Lời Chúa và bí tích, không chỉ sức riêng.",
+     "giai_thich": "Ơn Chúa đỡ quyết tâm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-21.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Bên cạnh nỗ lực của bản thân để không phạm tội",
+       "sha256": "b140673601a9bfc21496240bfdd62fe0c26aae5737842029e27d890aa6e03732",
+       "bam_dong": "41329df55341ce1403bf0fe632e9cf850a00f1d7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-22.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tự sức ta, liệu ta có thể nhổ tận gốc",
+       "sha256": "cd397ca0a5862d35ec1b6e55241dcd49932992e8a2bffdd7d47f6e5f296caab8",
+       "bam_dong": "44687a696b55dbf3356618c60010c31b65324236"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xét mình một dịp tội cụ thể, quyết định cắt nó và đem đến tòa giải tội.",
+   "su_diep": "Đời tôi đang làm ai yếu đức tin, và tôi cần “chặt” điều gì?",
+   "ap_dung": [
+    "cha mẹ",
+    "người trẻ",
+    "hối nhân"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Tiền công người thợ kêu đến tai Chúa: của cải phải đi cùng công bằng",
+   "chu_de": [
+    "công bằng",
+    "của cải",
+    "người nghèo"
+   ],
+   "loi_chua_nen": {
+    "ref": "Gc 5, 4",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "tiền đó đang kêu gào và tiếng kêu gào của người thợ gặt đã lọt thấu đến tai Chúa các đạo binh"
+   },
+   "luan_de": "Bài đọc II không trách việc làm giàu chung chung mà tố cáo gian lận tiền công; Kim Chỉ Nam nối với giáo huấn về mối nguy của của cải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thánh Giacôbê đứng về phía người thợ bị giữ tiền công.",
+     "giai_thich": "Bất công với người làm thuê là chuyện của đức tin.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/014.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "Thánh Giacôbê nặng lời phê phán những người giàu có",
+       "sha256": "30acdf318724fa2985821edd65208d3a64dac22e8ff0b224bd5daab9354f2092",
+       "bam_dong": "c70e0be7e13b913aaf6c24ab84f2bfa80887eb76"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "James denounces the wealthy who exploit the helpless",
+       "sha256": "595bcf723c2f59738684bbd5f390994dcf7d4f618fce01e979ffe90b46c4513c",
+       "bam_dong": "b6369d49efa5c5fb69e5a226f404c73086990f57"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2445-2446, 2536, 2544-2547",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của tích trữ bất chính sẽ thành bằng chứng trước phán xét, nên còn kịp thì hối cải.",
+     "giai_thich": "Lời cảnh báo cũng là lời mời.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5, 3",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "ten sét sẽ là bằng chứng tố cáo các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/026.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "In the Bible",
+       "sha256": "982ec7e1d61ac0cdaecde1e9bcd796ab36c578bde0ef15487bf6928fd14d4eac",
+       "bam_dong": "24f293482cbd43448a6078d9a43633dd8c4d6f9b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người di cư và người nghèo hôm nay vẫn có thể bị bóc lột như thời thánh Giacôbê.",
+     "giai_thich": "Nhìn vào chính nơi mình thuê mướn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/046.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Second Reading (Jas 5:1-6). Woe to the rich!",
+       "sha256": "0f0afc2d90c6e0800da0e010e3e5cc1d61a3cc1fc32e3e72e72e77045b16d56b",
+       "bam_dong": "e6fbc302da1f2e66e0add979eb35842bfb842820"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-10.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thí dụ, việc đánh mất ý thức luân lý",
+       "sha256": "f58a2d6bebf075a5107c75cb7adf899c0850569f8c5bad615adca2bbc936ab0b",
+       "bam_dong": "54eb7447c5f4c5d1f1b5ca7b7dfc86a4bc6f0e9c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đáp lại bằng trả công đúng, sống giản dị và biết chia sẻ.",
+     "giai_thich": "Lòng quảng đại hôm nay cũng là lẽ công bằng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/016.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Ước gì con người biết chia sẻ cho nhau",
+       "sha256": "5b0b353ab5c94990d880c635f0a38cf88d97d200f656124a7afc48c7515b5491",
+       "bam_dong": "cd1bcf392c218a868c591a6b5d46fcdae38c053e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-B/041-tach-18.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cũng thế, tất cả những gì chúng ta có: tiền tài",
+       "sha256": "d3d74a443ba5b03aad80950b63be50b1c0bcd841b3ecb9240bbe629678a40f64",
+       "bam_dong": "b87000c4c9b167c02cb54c9ee581b03c903c0e9b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trả đủ và đúng hạn cho người giúp việc, thợ thuyền; không lợi dụng cảnh khó của ai.",
+   "su_diep": "Trong tiền của tôi có phần nào là công của người khác chưa được trả?",
+   "ap_dung": [
+    "chủ doanh nghiệp",
+    "người đi làm",
+    "mọi giới"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5260-B/loi-chua.json",
+  "sha256": "53a81fea24fde475271df00508e66d7952e8fefc1ba9d34d158d39d3570ebaae",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 44,
+  "so_doc_lap": 35,
+  "van_tay": "98cd1710f3503b89af67a00235dbb83fffe4dccfea494e0d19bd78d646a2f6ca"
+ },
+ "van_tay_nguon": "e8f2d12908a44ebbd034b6df5962852e8bb10dd6c199987ec03aba6eff1f9f44",
+ "ghi_luc": "2026-12-20T10:24:34.250Z"
+}
