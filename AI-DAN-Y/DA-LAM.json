@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-20T23:03:15.614Z",
+ "cap_nhat": "2026-12-20T23:06:21.580Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 241,
-  "xong": 349,
-  "dang-lam": 2
+  "xong": 350,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -3567,11 +3567,15 @@
   },
   {
    "thu_muc": "5264-I-II",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Thứ Năm tuần XXVI Thường Niên (lễ nhớ tùy chọn thánh Giêrônimô)",
+   "so_goi_y": 5,
+   "so_luan_diem": 23,
+   "so_bai_da_doc": 19,
+   "ghi_luc": "2026-12-20T23:06:13.257Z",
+   "van_tay_nguon": "7eddf79694505fdf9bfe5767835b039aa325e34e326c6348320ac85252f2e89b",
+   "duyet": {
+    "draft": 5
    }
   },
   {

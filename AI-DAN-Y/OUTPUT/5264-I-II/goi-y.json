@@ -1,0 +1,943 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5264-I-II",
+ "celebrationCode": "5264",
+ "ten_le": "Thứ Năm tuần XXVI Thường Niên (lễ nhớ tùy chọn thánh Giêrônimô)",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bản nháp do AI biên soạn từ 14/15 bài giảng độc lập (1 bài trùng). Kho không có bài giảng về G 19,21-27 (năm II) nên không có gợi ý riêng năm II. Bài 002 chỉ dùng ý về nghèo khó; bài 038 L12-L33 bàn Lc 9,1-6, chỉ dùng làm đối chiếu về hành động và lời nói của người truyền giáo."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5264-I-II/035.md",
+   "ly_do": "Trùng 99% với 5264-I-II/011.md"
+  },
+  {
+   "duong_dan": "5264-I-II/036.md",
+   "dong": [
+    52,
+    60
+   ],
+   "ly_do": "Tiêu đề Chúa nhật XV Thường Niên, không thuộc ngày này"
+  },
+  {
+   "duong_dan": "5264-I-II/037.md",
+   "dong": [
+    35,
+    70
+   ],
+   "ly_do": "Nội dung của Thứ Sáu (G 38; Br 1), không thuộc ngày này"
+  },
+  {
+   "duong_dan": "5264-I-II/038.md",
+   "dong": [
+    35,
+    78
+   ],
+   "ly_do": "Nội dung của Thứ Năm tuần 25 (Gv 1; Hg 1), không thuộc ngày này"
+  },
+  {
+   "duong_dan": "5264-I-II/039.md",
+   "dong": [
+    12,
+    32
+   ],
+   "ly_do": "Chú giải Lc 10,17-24 (các môn đệ trở về), Tin Mừng của ngày khác"
+  },
+  {
+   "duong_dan": "5264-I-II/039.md",
+   "dong": [
+    35,
+    44
+   ],
+   "ly_do": "Phần áp dụng Lc 10,17-24 và tiêu đề ngày khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nước Thiên Chúa đã đến gần: sứ điệp duy nhất của người được sai",
+   "chu_de": "Điều duy nhất các môn đệ được sai đi loan báo là Nước Thiên Chúa đã đến gần, một Nước của tình thương và bình an.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,9",
+    "doan": "gospel",
+    "trich": "Nước Thiên Chúa đã đến gần các ngươi"
+   },
+   "luan_de": "Đức Giêsu không giao cho bảy mươi hai môn đệ nhiều điều phải nói, chỉ một điều: Nước Thiên Chúa đã đến gần. Điều ấy được nói bằng lời chúc bình an, bằng việc chữa lành và bằng chính đời sống người được sai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước Thiên Chúa là gì?",
+     "giai_thich": "Bài giảng giải thích Nước Thiên Chúa là phạm vi cai trị của Thiên Chúa, không bị khung trong không gian hay thời gian và không cai trị bằng luật pháp mà bằng tình thương. Công dân của Nước ấy là những ai tin nhận và để Đức Giêsu làm chủ đời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,9",
+       "doan": "gospel",
+       "trich": "Nước Thiên Chúa đã đến gần các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nước đó không được cai trị bằng luật pháp mà là bằng tình thương",
+       "sha256": "624c0b00ce9a93b13bd905d2c5e62ae60bcc27febf9548701bb9a087c8ef094b",
+       "bam_dong": "333a38e3e162bba52eae58bad6b8e358b9c75e58"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đã đến gần: đã đến mà chưa viên mãn",
+     "giai_thich": "Nước Thiên Chúa đã đến với Đức Giêsu, qua cái chết và sự phục sinh; nhưng chỉ viên mãn khi Người trở lại. Người rao giảng giống chiếc đồng hồ báo thức: báo giờ thức dậy, còn người nghe có thức dậy hay không là quyền tự do của họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,11",
+       "doan": "gospel",
+       "trich": "Nước Thiên Chúa đã đến gần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nước ấy chỉ hoàn toàn viên mãn, khi mà Chúa Giêsu trở lại trần gian này lần thứ hai",
+       "sha256": "624c0b00ce9a93b13bd905d2c5e62ae60bcc27febf9548701bb9a087c8ef094b",
+       "bam_dong": "2e577f5b7006eba2bb03c8402227ec63def97043"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Chúa chỉ bảo các ông làm công tác của một chiếc đồng hồ báo thức",
+       "sha256": "624c0b00ce9a93b13bd905d2c5e62ae60bcc27febf9548701bb9a087c8ef094b",
+       "bam_dong": "54510464355a04e88973ff754c286139657633af"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời chúc bình an: món quà của Nước Thiên Chúa",
+     "giai_thich": "Luca lấy lời chào quen thuộc của người Do Thái và cho nó ý nghĩa mới: ai chấp nhận sứ điệp thì được Thiên Chúa tặng bình an. Người rao giảng phải có bình an trong mình trước rồi mới trao cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,5",
+       "doan": "gospel",
+       "trich": "Vào nhà nào, trước tiên các con hãy nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hễ ai chấp nhận sứ điệp của các môn đệ thì sẽ được Thiên Chúa tặng cho món quà quí giá là sự bình an",
+       "sha256": "a75992544bae1552553a8ad17638011aea1e96098de5ef48b9bab61a2ccdad60",
+       "bam_dong": "667851dbcffd19a81e003015e10e815d3ec341cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Họ phải có bình an trong mình và sau đó đem bình an ấy ban lại cho người khác",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "d102f8c39b4929bd5275d16cec0a68d0513d6abb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nói bằng lời và bằng việc: chữa lành là dấu Nước Thiên Chúa",
+     "giai_thich": "Chữa bệnh là dấu hiệu Nước Thiên Chúa gần đến. Một chú giải nhắc rằng người truyền giáo không thể chỉ có lời nói hay chỉ có hành động: cần cả hai, và một bài giảng khác nói Thiên Chúa hiện diện qua lời, việc chữa lành và bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,9",
+       "doan": "gospel",
+       "trich": "Hãy chữa các bệnh nhân trong thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "đây là dấu hiệu Nước Thiên Chúa gần đến",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "8f4b6a44b13003a6cbb40f77d0967d7eb1fdbef3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/038.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nhưng nhà truyền giáo cũng không thể tự bằng lòng với nguyên",
+       "sha256": "801f87420169395a0a4e9972bfca6794b2552ae123feeeb9b0bb79af2b30da07",
+       "bam_dong": "69d896712fbce5bfa35e1ba01fb5d31b9b745874"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "word of mouth communication of the Good News, healing of the sick, and bestowal of peace",
+       "sha256": "114f64f7eb70c7ea08362a0d663ffb4c5a3a876db8d1e570f48d766c739450c9",
+       "bam_dong": "e46c5947b497ceb6cbb23f3ac9ba785e658c6a56"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,1-12 là trục chung cho năm I và II (Kim Chỉ Nam §150-152 về Thánh lễ ngày thường). Bài đọc I của hai năm (Nkm 8 năm I; G 19 năm II) không dùng trong gợi ý này. Năm II: kho chưa có bài giảng về G 19,21-27.",
+   "su_diep": "Nước Thiên Chúa đã đến gần: hãy đón nhận bình an của Người và loan báo bằng cả đời sống.",
+   "ap_dung": [
+    "Tự hỏi: lời chào và việc làm của tôi hôm nay có mang bình an đến cho người tôi gặp?",
+    "Chọn một việc cụ thể để chia sẻ niềm vui Tin Mừng với một người quanh mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lúa chín đầy đồng: ai cũng được sai và ai cũng phải cầu xin",
+   "chu_de": "Đức Giêsu sai cả bảy mươi hai môn đệ, nhắc rằng bổn phận loan báo Tin Mừng không dành riêng cho hàng giáo sĩ; việc đầu tiên là cầu xin Chủ mùa gặt sai thợ.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,2",
+    "doan": "gospel",
+    "trich": "Lúa chín đầy đồng mà thợ gặt thì ít"
+   },
+   "luan_de": "Luca nói đến bảy mươi hai người khác ngoài nhóm Mười Hai. Điều đó có ý nghĩa cho Hội Thánh: mọi người đã được rửa tội đều được sai. Nhưng công việc bắt đầu từ lời cầu xin, vì mùa gặt là của Chủ ruộng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sứ vụ không chỉ dành cho nhóm Mười Hai",
+     "giai_thich": "Luca ghi cả hai cuộc sai đi để nhấn mạnh rằng sứ vụ rao giảng được trao cho nhiều người, mọi Kitô hữu đều được sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,1",
+       "doan": "gospel",
+       "trich": "Chúa chọn thêm bảy mươi hai người nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bổn phận rao giảng không chỉ dành riêng cho giới giáo sĩ mà thôi mà mọi ki tô hữu đều cũng được sai đi rao giảng",
+       "sha256": "a75992544bae1552553a8ad17638011aea1e96098de5ef48b9bab61a2ccdad60",
+       "bam_dong": "d4e51d3e4727f7551b4cb3655723c7e310463e6f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/037.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "sứ vụ không chỉ dành cho Nhóm Mười Hai",
+       "sha256": "a2b175f88aaf724c5b7d942dbcf8da77528270063a990848a9937a851a013ab0",
+       "bam_dong": "a7ac11606860daa599f8b1a57cd5dc31a86bc569"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "việc tông đồ rao giảng Nước trời không thuộc riêng ai",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "c45dd6fa1250d5d8ebdb0639a20b766edd3c1d13"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Số 72: biểu tượng của mọi dân tộc",
+     "giai_thich": "Theo truyền thống Do Thái dựa vào St 10, 72 (hay 70) chỉ toàn thể các dân. Con số nói lên tính phổ quát của sứ mạng giao cho Hội Thánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Theo quan niệm Do thái con số 72 hay 70 biểu trưng cho sự phổ quát",
+       "sha256": "8b1887f16d01fec708de9fdc4717fb1dbd4e4dff5c051370c4f4a6f6f6fa4b5e",
+       "bam_dong": "d523e3e41ccde63043c8d90f40f6f57ad408cd07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "số đó chỉ tính phổ cập của sứ mạng truyền giáo được trao cho Hội Thánh",
+       "sha256": "92972d632772b61e64827e55ef374d55553cfe78d9eb9af166c8500d48a23471",
+       "bam_dong": "84c29080dbe3513f68f3be6b0c7fe39d64a95b70"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từng hai người một: sứ mạng của cộng đoàn",
+     "giai_thich": "Việc loan Tin Mừng không phải của một cá nhân riêng lẻ mà của cộng đoàn. Một chú giải thêm rằng theo Kinh Thánh, lời chứng cần hai hoặc ba nhân chứng, và Công Vụ minh họa bằng các cặp truyền giáo.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,1",
+       "doan": "gospel",
+       "trich": "sai các ông cứ từng hai người đi trước Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Việc loan Tin mừng không phải là việc của một cá nhân riêng lẻ, mà là việc của cộng đoàn",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "167087a34e551fe104ce31ea721f4d046f4606db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/036.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Trong sách Công vụ Tông đồ, Luca sẽ minh họa công việc truyền giáo của",
+       "sha256": "92972d632772b61e64827e55ef374d55553cfe78d9eb9af166c8500d48a23471",
+       "bam_dong": "b85d6ec9ba5907246dcd845a928910d4254a6481"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn thấy mùa gặt, đưa vào lời cầu nguyện",
+     "giai_thich": "Một bài giảng dẫn thư thánh Phanxicô Xavier xin người đến làm thợ gặt. Khởi điểm truyền giáo là nhận ra nhu cầu quanh mình, đưa vào cầu nguyện, rồi sẵn sàng để được sai. Cầu xin vì việc nhận ai vào Nước là ơn của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,2",
+       "doan": "gospel",
+       "trich": "vậy các con hãy xin chủ ruộng sai thợ đến gặt lúa của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhận thức nhu cầu của những người chung quanh, đưa nhu cầu đó vào lời cầu nguyện và sẵn sàng để được Chúa sai đi thi hành sứ mệnh",
+       "sha256": "cc6175e23110923e3c9a882e52210355d69b30ecdf3215cc90b03b50f30c3eaf",
+       "bam_dong": "edf3357d5f81759b59e8e7559e3a91a6d2822e1e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa là chủ mùa gặt, nhận ai vào Nước Thiên Chúa là quyền của Ngài và là ơn của Ngài",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "e0f473f56e12c4db63af1fd23dbab46ce43d3507"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thợ gặt không phải chỉ là linh mục, tu sĩ",
+     "giai_thich": "Chúa cần tông đồ, môn đệ, chứng nhân chứ không chỉ linh mục; nhờ phép rửa mọi người đã được chỉ định. Vì thế mọi người đều phải mang trong mình nỗi lo âu của Đức Giêsu trước cánh đồng lúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/036.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chúa cần đến những tông đồ, những người môn đệ, những chứng nhân chứ không phải chỉ cần đến linh mục",
+       "sha256": "92972d632772b61e64827e55ef374d55553cfe78d9eb9af166c8500d48a23471",
+       "bam_dong": "efee28d3a8dcf4592b5278de68dadc9b8f0d898c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/036.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Nhờ phép rửa, mọi người chúng ta đều đã được",
+       "sha256": "92972d632772b61e64827e55ef374d55553cfe78d9eb9af166c8500d48a23471",
+       "bam_dong": "b871cc0b5f405a44ca18e14afd9d6ff567c2a3a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/039.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sứ mạng truyền giáo không dành riêng cho hàng giáo sĩ",
+       "sha256": "7340d97f4d0c544a9f3a32c44a0d5df34f9a9b3c90155b8ffdbb206be9077a8a",
+       "bam_dong": "d5fd17f817d5bdaf0eefa8ffc50968bd1e27d198"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,1-2. Không dùng Bài đọc I (Nkm 8 / G 19).",
+   "su_diep": "Mùa gặt là của Chúa, và mọi người chúng ta đều được mời vào làm thợ: trước hết bằng lời cầu xin.",
+   "ap_dung": [
+    "Dành một lời nguyện xin Chúa sai thợ gặt, trong đó có chính mình.",
+    "Hỏi: người quanh tôi cần gì và tôi có thể làm gì cùng một người khác?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đi nhẹ để loan báo: khó nghèo và siêu thoát của người môn đệ",
+   "chu_de": "Lệnh không mang túi tiền, bao bị, giày dép là sứ điệp khả tín về Nước Thiên Chúa, và là lời mời cho mọi Kitô hữu, không riêng người truyền giáo.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,4",
+    "doan": "gospel",
+    "trich": "Các con đừng mang theo túi tiền, bao bị, giày dép"
+   },
+   "luan_de": "Đức Giêsu chọn sống nghèo, và sai các môn đệ đi nhẹ. Nghèo khó không chống lại phát triển; nó là cách giữ lòng tự do trước của cải để hướng tới các giá trị của Nước Trời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghèo khó là sứ điệp khả tín",
+     "giai_thich": "Nếu Nước Thiên Chúa là sản nghiệp và cùng đích của đời sống, người ta sẵn sàng đánh đổi tất cả để vào. Đức Giêsu là hiện thực của Nước ấy khi chọn sinh ra, sống và chết nghèo.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,4",
+       "doan": "gospel",
+       "trich": "Các con đừng mang theo túi tiền, bao bị, giày dép"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Nghèo khó và siêu thoát là sứ điệp khả tín về nước Thiên Chúa",
+       "sha256": "979f71673c2f09b80ca752ac69837a554c3611a1787221c1dde1f288811fc1b8",
+       "bam_dong": "6f803732c642cf1f04c1d4dad8e9f597e4effcb1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Để tập trung cho sứ mạng",
+     "giai_thich": "Người truyền giáo không nên quá bận tâm đến nhu cầu thể xác, vì phải để hết tâm lực vào sứ mạng; vì thế \"đừng đi hết nhà này đến nhà kia\".",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,7",
+       "doan": "gospel",
+       "trich": "Các con đừng đi nhà này sang nhà nọ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nhà truyền giáo phải để hết tâm lực và thời giờ vào sứ mạng thiên sai",
+       "sha256": "13a2c90f685513013d3fdaae7ba3b6cec43b86d0d2129fcb8b67fa2ee48d6dcb",
+       "bam_dong": "e78734655d2415c1f02864b396e03d9b190f7c7d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghèo khó là bộ mặt của con cái Thiên Chúa",
+     "giai_thich": "Đức Giêsu chọn nghèo từ lúc sinh ra đến đời công khai; đó không chỉ là điều kiện của tu sĩ hay nhà truyền giáo mà của mọi người mang danh Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/012.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nghèo khó là bộ mặt đích thực của các nghĩa tử của Thiên Chúa",
+       "sha256": "5fa4f668018f9f01d980923416ccbb86fb8cd294fc561d46b9e095134c90a0d7",
+       "bam_dong": "7998d3126102319a4d7d99bdec2b55933d210bb6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghèo đích thực là biết giữ khoảng cách với của cải",
+     "giai_thich": "Bài giảng nói nghèo không mâu thuẫn với phát triển, nhưng của cải dễ làm người ta mù quáng và ích kỷ. Một giai thoại nhà hiền triết nói người còn gắn bó với của cải không thể hạnh phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/012.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "có tinh thần nghèo khó đích thực có nghĩa là luôn biết giữ khoảng cách đối với của cải vật chất",
+       "sha256": "5fa4f668018f9f01d980923416ccbb86fb8cd294fc561d46b9e095134c90a0d7",
+       "bam_dong": "b54473b69143b85dd9098026c15fde01d29b82f5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không ai có thể được xem là hạnh phúc, khi trái tim người đó còn gắn bó với của cải vật chất",
+       "sha256": "5fa4f668018f9f01d980923416ccbb86fb8cd294fc561d46b9e095134c90a0d7",
+       "bam_dong": "0269180843073e419d84f7b75332314a8eed19bc"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Quen với tiện nghi: lời mời lên đường nhẹ nhàng",
+     "giai_thich": "Một suy niệm tự hỏi mình sẽ mang gì cho chuyến đi dài và đọc ra nét nhẹ nhàng thanh thoát trong bước chân người môn đệ. Một chú giải cảnh báo nguy cơ lãng quên và thích sống trong tiện nghi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "tôi đọc được nét nhẹ nhàng thanh thoát ấy trong bước chân của người môn đệ",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "e33bf2e50fa69298a4f0038ff961fb1fb8995b4b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/038.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "ta hay lãng quên và thích sống trong tiện nghi",
+       "sha256": "801f87420169395a0a4e9972bfca6794b2552ae123feeeb9b0bb79af2b30da07",
+       "bam_dong": "f4579e24f54fc89cbbb4ef3c2bba5b51adb2a134"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,4.7.",
+   "su_diep": "Đi nhẹ để dễ gặp Chúa và người nghèo; sống nghèo là loan báo Nước Thiên Chúa.",
+   "ap_dung": [
+    "Xét xem điều gì trong tôi là \"bao bị\" cản trở việc loan báo Tin Mừng.",
+    "Chia sẻ một phần của cải hay thời giờ cho người túng thiếu trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Như chiên giữa sói rừng: can đảm, không áp đặt, chấp nhận bị từ chối",
+   "chu_de": "Người được sai không có sức mạnh của thế gian: họ làm chứng bằng sự tự do, nhẫn nại, hội nhập, và chấp nhận có người không đón nhận.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,3",
+    "doan": "gospel",
+    "trich": "Này Thầy sai các con như con chiên ở giữa sói rừng"
+   },
+   "luan_de": "Đức Giêsu báo trước hiểm nguy. Người môn đệ đến không để áp đặt mà để mời, ở lại nhà người, ăn những gì dọn cho. Nếu bị từ chối, trách nhiệm thuộc về người từ chối, và người rao giảng đi tiếp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thân phận của Đức Giêsu cũng là thân phận người tông đồ",
+     "giai_thich": "Đức Giêsu được Cha sai đến để cứu bằng thương khó, tử nạn, phục sinh. Người tông đồ nhận thân phận ấy nên phải can đảm vượt qua gian nan để làm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,3",
+       "doan": "gospel",
+       "trich": "Này Thầy sai các con như con chiên ở giữa sói rừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "người tông đồ phải can đảm đón nhận và vượt thắng mọi gian nan thử thách để làm chứng nhân cho Chúa",
+       "sha256": "13a2c90f685513013d3fdaae7ba3b6cec43b86d0d2129fcb8b67fa2ee48d6dcb",
+       "bam_dong": "03c1a405778a36e774ad3b0bbec65e414ce520d7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không áp đặt, chỉ đề nghị trong tự do",
+     "giai_thich": "Những con chiên không được bảo vệ chỉ khích lệ một sự tin theo hoàn toàn tự do; họ không dùng bạo lực hay quyền thế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/037.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "họ không hiện diện để áp đặt một sự gia nhập nào cả, nhưng chỉ nhằm khích lệ một sự tin theo hoàn toàn tự do",
+       "sha256": "a2b175f88aaf724c5b7d942dbcf8da77528270063a990848a9937a851a013ab0",
+       "bam_dong": "7e22a3c6c96f10f0bb4b42a5059c1d3ea4d77cf5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nhưng chỉ đề nghị, rất trong sáng, an bình và tự do, không một chút bó buộc nào cả",
+       "sha256": "a7a910327a5726bdb4b9b0cb988a45ffc36981e5136fdec5a58a9de31eb9220b",
+       "bam_dong": "4ad19c2c45718b014d29d86960985f2c9e6871d8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin tưởng quan phòng, hội nhập vào nhà người",
+     "giai_thich": "Một bài giảng kể cha Vincent trở nên như người Trung Hoa để truyền giáo hữu hiệu, và nói Đức Giêsu muốn môn đệ tin tưởng tuyệt đối vào quan phòng, đến từng nhà, ăn những gì người ta dọn. Đây là câu chuyện được dẫn lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,8",
+       "doan": "gospel",
+       "trich": "các con hãy ăn những thức người ta dọn cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "lòng tin tưởng tuyệt đối vào sự quan phòng của Thiên Chúa",
+       "sha256": "8b1887f16d01fec708de9fdc4717fb1dbd4e4dff5c051370c4f4a6f6f6fa4b5e",
+       "bam_dong": "4dc97292330ff5467a00cf2e1196847c1ddb1d9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/007.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "muốn đến với người Trung Hoa thì phải trở nên người Trung hoa thực sự",
+       "sha256": "8b1887f16d01fec708de9fdc4717fb1dbd4e4dff5c051370c4f4a6f6f6fa4b5e",
+       "bam_dong": "bd6b910c88c4379dc9c6690e4c00a479a511aca3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khi bị từ chối: trách nhiệm thuộc về họ",
+     "giai_thich": "Cử chỉ phủi bụi chân là cắt đứt liên hệ, trách nhiệm thuộc về người từ chối. Việc đón các thừa sai là cơ hội để chọn được cứu độ hoặc bị luận phạt.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,10",
+       "doan": "gospel",
+       "trich": "Khi vào thành nào mà người ta không tiếp đón các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "trách nhiệm là thuộc về họ",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "f34cde51961d11d772d2555cb25834c88b979c82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/011.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Việc các thừa sai đến loan Tin mừng là cơ hội cho người ta chọn lựa để hoặc được cứu độ hoặc bị luận phạt",
+       "sha256": "1ef52ec4c76c3feae79ee148a288c99c1a0dfd0df93117f96b4d39e9e168106b",
+       "bam_dong": "5914b1869974b20e1d2036b9c50634d1f9f880ec"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hành động chứ không than thở",
+     "giai_thich": "Một bài giảng nhấn mạnh chỉ dẫn rất ngắn gọn của Đức Giêsu: đi thẳng đến mục đích, nếu không được đón nhận thì đi nơi khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người truyền giáo cần hành động chứ không van xin than thở",
+       "sha256": "a7a910327a5726bdb4b9b0cb988a45ffc36981e5136fdec5a58a9de31eb9220b",
+       "bam_dong": "93a2586608a6181ee5e31a6856055475e5943a27"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,3.8.10-11.",
+   "su_diep": "Người được sai đi trong khiêm tốn và tự do, và phó thác kết quả cho Chúa.",
+   "ap_dung": [
+    "Khi gặp chống đối vì đức tin, nhớ rằng Chúa đã báo trước và đồng hành.",
+    "Rao giảng bằng cách sống gần gũi, không áp đặt."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Dân nghe Lời Chúa với Esdra và Nêhêmia: phụng vụ Lời và niềm vui của Chúa",
+   "chu_de": "Bài đọc I năm I là mô hình của việc nghe Lời Chúa trong phụng vụ: Lời làm ta khóc vì tội, rồi đưa ta vào niềm vui và chia sẻ.",
+   "loi_chua_nen": {
+    "ref": "Nkm 8,3",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Tất cả dân chúng đều lắng tai nghe đọc sách luật"
+   },
+   "luan_de": "Esdra mở sách trước toàn dân; dân đứng lên, đáp Amen, khóc và rồi hân hoan chia sẻ cho người không có. Bài giảng trong kho đọc đây là mô hình phụng vụ Lời Chúa và là hình ảnh những công sự viên của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mô hình cử hành Lời Chúa",
+     "giai_thich": "Mỗi người đứng đúng chỗ của mình: thừa tác viên công bố, dân Chúa tham dự bằng thái độ kính cẩn và lời tung hô.",
+     "kinh_thanh": [
+      {
+       "ref": "Nkm 8,5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Khi thầy mở sách, thì tất cả đều đứng lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bài sách Nêhêmia hôm nay là một mô hình cho các cuộc cử hành phụng vụ lời Chúa",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "1e1544fec80389ffd6386ee2427aa6022504d914"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Chúa làm khóc rồi mở ra hy vọng",
+     "giai_thich": "Dân khóc khi nghe Luật, rồi được bảo đừng buồn vì niềm vui của Chúa là đồn lũy. Lời Chúa nhắc quá khứ tội lỗi và mở ra tương lai sáng lạn.",
+     "kinh_thanh": [
+      {
+       "ref": "Nkm 8,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "niềm vui của Chúa là đồn lũy của chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Quả thật Lời Chúa đã xoáy sâu vào tâm can",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "3f2eaa0c0fdc1d78ab4e227b7e7c713ac8d0023b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa hiện diện trong Lời Ngài",
+     "giai_thich": "Khi Lời Chúa được tuyên đọc, chính Đức Kitô nói; vì thế cả người công bố lẫn người nghe phải kính cẩn và siêng suy gẫm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không phải là Lời Chúa được gợi nhớ đến một trung gian, nhưng chính đức Kitô hiện diện thiết thực trong lời của Ngài",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "e9d1aa920bdb9b12d934434008eeee6ed80ab1ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chuyên chăm suy gẫm để được Lời Chúa soi sáng và hướng dẫn",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "af857e65eb40697ee67126dbc0c10c4ef2872d69"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Esdra và Nêhêmia: những công sự viên của Chúa",
+     "giai_thich": "Thiên Chúa chọn nhiều người làm công sự viên cho kế hoạch cứu độ; mỗi người trong cương vị mình cũng vậy, và ta cầu nguyện cho các chủ chăn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Thiên Chúa đã chọn rất nhiều con người làm công sự viên của Người trong việc thực hiện kế hoạch cứu rỗi",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "accaeada1b94eda3c6ce3551695249970e23b9e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5264-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ta đặc biệt cầu nguyện cho các chủ chăn trong Hội Thánh",
+       "sha256": "8e3b8e069700cb7377aaad5356430c0bb58c7730d7c04c39cf7508a07874cfc2",
+       "bam_dong": "b67f2f341c9e9ff45cc5af2bd49679a9d0f5f443"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Nkm 8,1-4a.5-6.7b-12). Nối với Tin Mừng ở chỗ cả hai nói về Lời được loan báo và đón nhận. Năm II: kho chưa có bài giảng về G 19,21-27.",
+   "su_diep": "Lắng nghe Lời Chúa với lòng kính cẩn để Lời ấy đưa ta qua nước mắt đến niềm vui chia sẻ.",
+   "ap_dung": [
+    "Chuẩn bị tâm hồn trước phần Phụng vụ Lời Chúa trong Thánh lễ.",
+    "Chia sẻ một phần niềm vui đón nhận Lời Chúa với người không có gì."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5264-I-II/loi-chua.json",
+  "sha256": "8a6c26a09c8b5eab2ff0d72970520422e99f981bc4a1804da3f1dd40243cb529",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 18,
+  "van_tay": "1983692cb57692313bcbf2f9bdc134c85bcbbb7fa9f5051e735c3709e78e809f"
+ },
+ "van_tay_nguon": "7eddf79694505fdf9bfe5767835b039aa325e34e326c6348320ac85252f2e89b",
+ "ghi_luc": "2026-12-20T23:06:13.257Z"
+}
