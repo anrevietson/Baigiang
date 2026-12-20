@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:11:22.260Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:12:01.632Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 285 · ✅ Xong 303 · 🛠️ Đang làm 4.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 285 · ✅ Xong 304 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -245,7 +245,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5202-I-II | Thứ Ba Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | draft: 5 | 2026-12-20 |
 | 5203-I-II | Thứ Tư Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 24 | draft: 5 | 2026-12-20 |
 | 5204-I-II | Thứ Năm tuần XX Thường Niên | ✅ Xong | 5 | 15 | 26 | draft: 5 | 2026-12-20 |
-| 5205-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5205-I-II | Thứ Sáu tuần XX Thường Niên | ✅ Xong | 5 | 15 | 21 | draft: 5 | 2026-12-20 |
 | 5206-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5210 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5210-B |  | 🛠️ Đang làm |  |  |  |  |  |
