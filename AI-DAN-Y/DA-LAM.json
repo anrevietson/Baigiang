@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-20T07:53:45.525Z",
+ "cap_nhat": "2026-12-20T07:53:58.267Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 296,
-  "xong": 289,
-  "dang-lam": 7
+  "xong": 290,
+  "dang-lam": 6
  },
  "da_lam": [
   {
@@ -3430,11 +3430,15 @@
   },
   {
    "thu_muc": "81008",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": true,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Thánh Laurensô, Phó tế, Tử đạo",
+   "so_goi_y": 3,
+   "so_luan_diem": 9,
+   "so_bai_da_doc": 4,
+   "ghi_luc": "2026-12-20T07:53:50.757Z",
+   "van_tay_nguon": "a65cbec3ed1d7f7ddc070b769fd96d2bf6fdebd3b3799681f358ab765dbec0c5",
+   "duyet": {
+    "draft": 3
    }
   },
   {
