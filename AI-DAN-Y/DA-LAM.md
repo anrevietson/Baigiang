@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T07:57:31.223Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T07:59:41.763Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 296 · ✅ Xong 295 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 296 · ✅ Xong 296.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -235,7 +235,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5183-I-II | Thứ Tư Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 18 | draft: 4 | 2026-12-20 |
 | 5184-I-II | Thứ Năm Tuần XVIII Mùa Thường Niên | ✅ Xong | 5 | 15 | 15 | draft: 5 | 2026-12-20 |
 | 5186-I-II | Thứ Bảy Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 10 | draft: 4 | 2026-12-20 |
-| 5190-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5190-B | Chúa Nhật XIX Mùa Thường Niên năm B | ✅ Xong | 5 | 15 | 64 | draft: 5 | 2026-12-20 |
 | 5191-I-II | Thứ Hai Tuần XIX Mùa Thường Niên | ✅ Xong | 4 | 12 | 11 | draft: 4 | 2026-12-20 |
 | 5193-I-II | Thứ Tư Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | draft: 5 | 2026-12-20 |
 | 5194-I-II | Thứ Năm Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | draft: 5 | 2026-12-20 |
