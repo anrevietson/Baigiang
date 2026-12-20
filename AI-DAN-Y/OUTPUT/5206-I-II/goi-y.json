@@ -1,0 +1,611 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5206-I-II",
+ "celebrationCode": "5206",
+ "ten_le": "Thứ Bảy tuần XX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tin Mừng dùng chung cho năm I và II; gợi ý 4 theo bài đọc I năm I, gợi ý 5 theo năm II."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Một Thầy, một Cha: tất cả là anh em",
+   "chu_de": "Quanh bàn thờ không ai đứng trên ai; mọi chức vụ quy về Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Mt 23,8",
+    "doan": "gospel",
+    "trich": "tất cả các ngươi đều là anh em với nhau"
+   },
+   "luan_de": "Chúa Giêsu kéo mọi danh xưng về đúng chỗ. Bài giảng dẫn đến bàn tiệc nơi những người anh em cùng nhận một tấm bánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngang nhau trước mặt Chúa",
+     "giai_thich": "Người có quyền và không quyền đều là con một Cha.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/026.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "người bề trên và người bề dưới cũng đều ngang nhau",
+       "sha256": "ce649fa238e4644e3c9a405dd21ea1f49464ace9f9b38495145dd10e5c7fddf0",
+       "bam_dong": "0e2e8b16b0119dde6713fad8801df3938f56b596"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đứng trước Chúa như người nhận ơn",
+     "giai_thich": "Thờ phượng là đáp lại tình yêu nhưng không, không phải tính công.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/007.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thiên Chúa yêu thương con người bằng một tình yêu nhưng không",
+       "sha256": "e0bd700ddd164e6b77b73fc2ec8385e6820c312e29180a0da7a5c2ea31e2f2a9",
+       "bam_dong": "57f7b810c40f594998c1b0eb0248da019192d6f3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đến với bí tích để được thanh tẩy",
+     "giai_thich": "Ta bước lên bàn thờ với sự bất xứng và xin được đổi mới.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Hãy thành tâm đến với Chúa trong bí tích Thánh Thể",
+       "sha256": "67f1e0d92485f62eac1b604b27dd1ff7013dfd3fdfce7baa8e49fc205a96ed34",
+       "bam_dong": "41bc805ff8cf28acfab2789996e8b23dbed96872"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/014.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đó là một Con Người đã chọn làm đầy tớ mọi người",
+       "sha256": "3e2a2a5fb3bc61d90c06afed44ab16f7d3d45ea20e20701f2bfaaffdba3781cd",
+       "bam_dong": "bf029590e2656541f717cfc01c0561a060467429"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả hai năm cho thấy Chúa đến ở giữa dân; Tin Mừng dạy dân ấy là anh em.",
+   "su_diep": "Có một Cha, nên không ai được coi ai là thấp.",
+   "ap_dung": [
+    "Chào và ngồi cạnh người mình ít để ý trong nhà thờ.",
+    "Người có trách nhiệm xét cách mình dùng danh xưng và quyền."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nói sao thì sống vậy",
+   "chu_de": "Khoảng cách giữa lời dạy và đời sống là cám dỗ của mọi Kitô hữu, không chỉ của người lãnh đạo.",
+   "loi_chua_nen": {
+    "ref": "Mt 23,3",
+    "doan": "gospel",
+    "trich": "vì họ nói mà không làm"
+   },
+   "luan_de": "Lời trách người Pharisêu là tấm gương cho người đang nghe, kể cả người giảng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bắt đầu từ chính mình",
+     "giai_thich": "Thánh Phanxicô không chỉ trích ai mà sám hối trước.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "thánh Phanxicô Assisiô xuất hiện",
+       "sha256": "439ba601982abc767e90de934652d5fbc84bd2085a2b52bb23b6fe7dc87162b6",
+       "bam_dong": "c65130c7c679fa286d7ca0e2293ef53c62326abc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/026.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "đúng cho tôi ngày nay",
+       "sha256": "ce649fa238e4644e3c9a405dd21ea1f49464ace9f9b38495145dd10e5c7fddf0",
+       "bam_dong": "2ac99475209969ef9d539df59aec9e613188f5cb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đạo không chỉ trong bốn bức tường",
+     "giai_thich": "Gia đình, chợ búa, công sở là nơi đức tin được thử.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "khi sinh hoạt tôn giáo chỉ đóng khung",
+       "sha256": "439ba601982abc767e90de934652d5fbc84bd2085a2b52bb23b6fe7dc87162b6",
+       "bam_dong": "b1ead8feaaea23317f95d4f2daaf25078c23d777"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Sự tách biệt giữa những gì chúng ta tuyên xưng",
+       "sha256": "14dbb04f667db1a7fe04c4e99040adaa4c5075dfee5a12c972c32164eb748617",
+       "bam_dong": "c66d745cd6ffa958e1291c27d0579430926265ab"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người ta nghe việc làm",
+     "giai_thich": "Giáo lý hay mà không sống thì không thuyết phục.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Nói thì hay vậy đó",
+       "sha256": "6fa2e7afad9dd51de1786e74f6dda5033f8828afb049fb7293d9ebf8e65f7710",
+       "bam_dong": "8a609440fb8b611d044150c354914c4c57953d7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "người ta cũng thường đánh giá con người qua hành động",
+       "sha256": "14dbb04f667db1a7fe04c4e99040adaa4c5075dfee5a12c972c32164eb748617",
+       "bam_dong": "d627a056e03c8ad88d796ad86b3329abf3caf08b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chúa Giêsu vẫn bảo giữ điều đúng họ dạy: sự yếu kém của người dạy không xóa Lời Chúa.",
+   "su_diep": "Sửa mình trước khi sửa người.",
+   "ap_dung": [
+    "Chọn một điều mình hay khuyên người khác để tự làm trong tuần.",
+    "Không dùng đoạn này để mạ lỵ người Do Thái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lớn là phục vụ",
+   "chu_de": "Đức Kitô đảo thang danh giá: người lớn cúi xuống nâng gánh cho người khác.",
+   "loi_chua_nen": {
+    "ref": "Mt 23,11",
+    "doan": "gospel",
+    "trich": "ai quyền thế hơn sẽ là người phục vụ các ngươi"
+   },
+   "luan_de": "Thay vì chất gánh lên vai người khác, môn đệ ghé vai mình vào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đi trước",
+     "giai_thich": "Con Thiên Chúa đã tự hạ đến chết.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Con Thiên Chúa, Ngài chấp nhận thân phận nô lệ",
+       "sha256": "58e05cc6e7e8901b6f68448e0d651b50a912106c586da9ab187c5db3c9b33005",
+       "bam_dong": "cc7279296f5449ad6342b6e016cdd691844ca3cd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ai muốn làm lớn giữa anh em",
+       "sha256": "ef0350f4d2dbe81d831946ebc84bebed4896e24e32b2ad5104fa65d0f5c32e85",
+       "bam_dong": "9bde6f034001a19562e89b7ed44b8f493dc066a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho chính mình chứ không chỉ cho tiền",
+     "giai_thich": "Quà cáp không thay được sự hiện diện.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tiền không diễn tả được sự hy sinh hiến thân",
+       "sha256": "ef0350f4d2dbe81d831946ebc84bebed4896e24e32b2ad5104fa65d0f5c32e85",
+       "bam_dong": "40025011527b17d38a103a6029d8233480676f80"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/026.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Trong cương vị lãnh đạo, phải chăng tôi cũng thường",
+       "sha256": "ce649fa238e4644e3c9a405dd21ea1f49464ace9f9b38495145dd10e5c7fddf0",
+       "bam_dong": "6c0526508742458e7f741f18ceb0dcb21e2c5dec"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho đi mà được nhận",
+     "giai_thich": "Người phục vụ thấy lòng mình rộng thêm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "những gì mà tôi cho đi khi phục vu",
+       "sha256": "6fa2e7afad9dd51de1786e74f6dda5033f8828afb049fb7293d9ebf8e65f7710",
+       "bam_dong": "7c0734b0d0604177fb875948356e20353698744e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Càng tiêu hao trong phục vụ",
+       "sha256": "e0bd700ddd164e6b77b73fc2ec8385e6820c312e29180a0da7a5c2ea31e2f2a9",
+       "bam_dong": "74731af21143a33f37dc1887aa2b70eeef736fc5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đầu và cuối Tin Mừng đối nhau: tìm chỗ nhất hay tìm việc phục vụ.",
+   "su_diep": "Hạ mình không phải tự khinh, mà là để người khác được nâng.",
+   "ap_dung": [
+    "Nhận một việc thầm lặng trong nhà hay giáo xứ.",
+    "Phục vụ không có nghĩa là chấp nhận bị lạm dụng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ruộng của ông Bôoz: lòng tốt đón người xa lạ",
+   "chu_de": "Người mót lúa ngoại bang được che chở và trở thành tổ mẫu của vua Đavít.",
+   "loi_chua_nen": {
+    "ref": "R 2,11",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "con đã lìa bỏ cha mẹ quê hương"
+   },
+   "luan_de": "Trong khi người Pharisêu chất gánh, ông Bôoz mở ruộng và vò nước. Chúa nâng người khiêm tốn qua bàn tay người tử tế.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khiêm tốn mà siêng năng",
+     "giai_thich": "Ruth xin đi mót lúa để nuôi mẹ chồng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "không có sản nghiệp mới phải đi mót lúa",
+       "sha256": "67f1e0d92485f62eac1b604b27dd1ff7013dfd3fdfce7baa8e49fc205a96ed34",
+       "bam_dong": "2e72377bb912bce02ecf63b02e7e386c54a11a27"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thiên Chúa yêu thích những người khiêm tốn",
+       "sha256": "58e05cc6e7e8901b6f68448e0d651b50a912106c586da9ab187c5db3c9b33005",
+       "bam_dong": "be623d2904c5b939bfb5d1b2a48501e089ba2135"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người có của biết che chở",
+     "giai_thich": "Ông không để ai làm phiền cô và chia cả nước uống.",
+     "kinh_thanh": [
+      {
+       "ref": "R 2,9",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ta bảo các đầy tớ ta đừng ai làm phiền con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "dùng mọi quyền thế để phục vụ người nghèo",
+       "sha256": "ef0350f4d2dbe81d831946ebc84bebed4896e24e32b2ad5104fa65d0f5c32e85",
+       "bam_dong": "796f684c39e45364d19b2fdcf0f2f560a977987e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa viết tiếp lịch sử",
+     "giai_thich": "Một đời ngay thẳng âm thầm mở ra dòng dõi Đavít.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Bà Ruth đã sống ngay chính",
+       "sha256": "67f1e0d92485f62eac1b604b27dd1ff7013dfd3fdfce7baa8e49fc205a96ed34",
+       "bam_dong": "bb210cfbc845b3302fc99fcd4ebc93893754ae53"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/026.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chính Thiên Chúa cũng hạ kẻ kiêu căng",
+       "sha256": "ce649fa238e4644e3c9a405dd21ea1f49464ace9f9b38495145dd10e5c7fddf0",
+       "bam_dong": "977aeb5a297ad9418142316b57c4e6a6fa6c8f88"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bà Ruth tự hạ và được nâng lên, đúng lời kết của Tin Mừng.",
+   "su_diep": "Hãy chừa lại một phần ruộng của mình cho người cần.",
+   "ap_dung": [
+    "Dành một phần thu nhập hay thời giờ cho người di cư, người mới đến.",
+    "Người thuê mướn lao động xét cách đối xử và trả công."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Vinh quang trở về đền thờ",
+   "chu_de": "Thiên Chúa đã rời nơi bị ô uế nhưng không bỏ dân; Người trở lại ở giữa họ.",
+   "loi_chua_nen": {
+    "ref": "Ed 43,7",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "nơi Ta ngự giữa con cái Israel đến muôn đời"
+   },
+   "luan_de": "Thị kiến của ngôn sứ Êdêkien là lời hy vọng cho dân lưu đày và cho cộng đoàn cần được thanh tẩy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không bỏ dân",
+     "giai_thich": "Sự vắng bóng không phải lời cuối.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "But he had not abandoned his people",
+       "sha256": "c77bb4cb86ee4cd61c198d16e62b49aa7f74e8a2de0837026f00442406a181be",
+       "bam_dong": "b65aa487f96408222dd60eb1f337f7397c2b641d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trở về là ơn tha thứ",
+     "giai_thich": "Người trở lại với dân đã được thứ tha.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God's return to his forgiven people",
+       "sha256": "cbbfd2e46c4b391447bcef527a98dfc5c6c46a0c5b5899e4cf947ca5bbadf9ba",
+       "bam_dong": "60c39d5a7a03707344f50c1a6ecf33a42a5bcf42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the return of the glory of Yahweh",
+       "sha256": "8982b5d41a59045a73961cabb4f8785b158850ffb8472234bfc557b3b794a504",
+       "bam_dong": "df253e174abb54148f109a16aeef93162790ec99"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đền thờ không để phô trương",
+     "giai_thich": "Vinh quang thuộc về Chúa, không thuộc ghế đầu trong hội đường.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 43,5",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ðây ánh vinh quang của Chúa tràn ngập đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Họ ưa ngồi chỗ nhất",
+       "sha256": "58e05cc6e7e8901b6f68448e0d651b50a912106c586da9ab187c5db3c9b33005",
+       "bam_dong": "fc70ff58ee08c14d22226f2dda94769e27ca1592"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5206-I-II/014.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "chỉ là lớp sơn bóng bảy bên ngoài",
+       "sha256": "3e2a2a5fb3bc61d90c06afed44ab16f7d3d45ea20e20701f2bfaaffdba3781cd",
+       "bam_dong": "dbfee44dae194c7a4686c0d7921ee0bcf5601a46"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đức Kitô là vị Thầy duy nhất ở giữa dân; nơi nào người ta phục vụ nhau, nơi ấy xứng cho Chúa ngự.",
+   "su_diep": "Dọn lòng và cộng đoàn cho Chúa ở lại.",
+   "ap_dung": [
+    "Đến chầu Thánh Thể một quãng ngắn trong tuần.",
+    "Cộng đoàn bỏ một thói tranh chỗ, tranh công."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5206-I-II/loi-chua.json",
+  "sha256": "d5a110681e1f9285f716b7d04ed288feaa0414ee066f6b8e299b654c5272f073",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 12,
+  "van_tay": "e8642b5ab2879369b52370297342afd9952c5541ab30362eb7e0d68a93d3443d"
+ },
+ "van_tay_nguon": "4e62ab5352b6eca991a437af4da235057fbaa2b35859ad5ee40440971b79d1ad",
+ "ghi_luc": "2026-12-20T08:12:36.351Z"
+}
