@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-20T10:26:58.911Z",
+ "cap_nhat": "2026-12-20T23:00:23.197Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 246,
-  "xong": 346
+  "chua": 241,
+  "xong": 347,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -3114,6 +3115,15 @@
    }
   },
   {
+   "thu_muc": "5210",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 16,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5210-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXI Thường Niên, năm B",
@@ -3556,17 +3566,25 @@
    }
   },
   {
+   "thu_muc": "5264-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-20T10:26:55.013Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -3869,6 +3887,15 @@
    }
   },
   {
+   "thu_muc": "80110",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "80158",
    "trang_thai": "xong",
    "ten_le": "Tết Trung Thu (cầu cho thiếu nhi)",
@@ -3905,6 +3932,15 @@
    "van_tay_nguon": "9e6d859ccdd641ccdcfe62a312e3430d8b10ba50305a612c5745cb9fea31b588",
    "duyet": {
     "da-duyet": 1
+   }
+  },
+  {
+   "thu_muc": "80210",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -4399,6 +4435,19 @@
    "van_tay_nguon": "52a6077d09f2dd2b530151c2781b9eb12a8586bdb82e3d73746f8936b13665bb",
    "duyet": {
     "da-duyet": 1
+   }
+  },
+  {
+   "thu_muc": "82909",
+   "trang_thai": "xong",
+   "ten_le": "Các Tổng Lãnh Thiên Thần Micae, Gabriel và Raphael (29/9)",
+   "so_goi_y": 4,
+   "so_luan_diem": 12,
+   "so_bai_da_doc": 8,
+   "ghi_luc": "2026-12-20T23:00:15.025Z",
+   "van_tay_nguon": "879abfe2d8b1ed9476d0b1076b41f8140e0527803dfbb3075c8687d9016b0698",
+   "duyet": {
+    "draft": 4
    }
   },
   {
