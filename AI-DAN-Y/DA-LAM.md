@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T23:01:53.220Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T23:03:15.614Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 241 · ✅ Xong 348 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 241 · ✅ Xong 349 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -311,7 +311,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80158 | Tết Trung Thu (cầu cho thiếu nhi) | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80208 | Thánh Êusêbiô Vercelli, giám mục | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
-| 80210 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80210 | Các Thiên Thần Hộ Thủ (2/10) | ✅ Xong | 4 | 14 | 3 | draft: 4 | 2026-12-20 |
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
 | 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
