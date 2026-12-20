@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:09:43.709Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:10:51.296Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 291 · ✅ Xong 301.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 285 · ✅ Xong 302 · 🛠️ Đang làm 5.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -244,6 +244,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5201-I-II | Thứ Hai Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 23 | draft: 5 | 2026-12-20 |
 | 5202-I-II | Thứ Ba Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | draft: 5 | 2026-12-20 |
 | 5203-I-II | Thứ Tư Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 24 | draft: 5 | 2026-12-20 |
+| 5204-I-II | Thứ Năm tuần XX Thường Niên | ✅ Xong | 5 | 15 | 26 | draft: 5 | 2026-12-20 |
+| 5205-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5206-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5210 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5210-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
@@ -288,6 +293,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
+| 81908 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
