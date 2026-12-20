@@ -1,0 +1,814 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5220-B",
+ "celebrationCode": "5220",
+ "ten_le": "Chúa Nhật XXII Thường Niên năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Phê phán của Chúa Giêsu nhắm vào thói hình thức có thể có nơi mọi người, không nhằm kết án dân Do thái; Lề Luật là quà tặng được Đức Kitô kiện toàn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5220-B/056.md",
+   "dong": [
+    78,
+    80
+   ],
+   "ly_do": "Tiêu đề bài của Chúa Nhật sau, không thuộc ngày này."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đức Kitô kiện toàn Lề Luật",
+   "chu_de": "Đức Giêsu đưa Lề Luật về lại cội nguồn là thánh ý Thiên Chúa và lòng mến.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,8",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Vì các ngươi bỏ qua các giới răn Thiên Chúa, để nắm giữ tập tục loài người"
+   },
+   "luan_de": "Chúa Giêsu không chống lại Lề Luật; Người bảo vệ giới răn của Thiên Chúa khỏi bị điều phụ thuộc che khuất và đưa nó tới chỗ trọn vẹn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không huỷ bỏ nhưng kiện toàn",
+     "giai_thich": "Đức Kitô trả lại cho Lề Luật ý nghĩa ban đầu và nâng nó lên trong tình yêu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/085.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "không chỉ đến để trả lại cho lề luật Chúa cái ý nghĩa ban đầu",
+       "sha256": "8bd1e638e12d4aa0977e8d3f304ee41c8e7366529a2f3fa3efd3b3c7adc01e45",
+       "bam_dong": "34f559077d301bfffa1552ba679ef6443424bcaf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "577-582",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh ý Chúa trên tập tục",
+     "giai_thich": "Tập tục có giá trị khi phục vụ giới răn, không khi thế chỗ giới răn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "mối tương quan giữa tập truyền của tổ tiên và thánh ý của Thiên Chúa",
+       "sha256": "616d054eb547c0d8dcdefc23c20e736ab0c92fadc6aae523704c7e2f12817e96",
+       "bam_dong": "b00497454bf042225a6e8e5ce7477256272d982a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/052.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "giới răn Thiên Chúa được ban là để cứu rỗi con người",
+       "sha256": "284ca6bd74b556c01b554dee2a5fe01566c57309aa47feef20dfbc117ea3d5b0",
+       "bam_dong": "294f7d6f99edc2c6dbd6a06c3e2f3f2605e4005b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Luật mới ghi trong lòng",
+     "giai_thich": "Giao ước mới đặt luật vào lương tâm và đòi ta tiến mãi, không dừng ở việc làm đủ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/020.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "được ghi ngay trong tâm hồn, trong lương tâm mỗi người",
+       "sha256": "ae4ce53cf64345424bfc45dc8c392d61c793698523dfd7663ff19f14750e6b3c",
+       "bam_dong": "abf7da2f8e2ed48d152984629f034c4d42deef21"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1961-1974",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Luật giải phóng, không trói buộc",
+     "giai_thich": "Trở về điều cốt yếu, ta được tự do khỏi những gánh tự đặt ra và khỏi thói kết án nhau.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/068.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "giải phóng chúng ta khỏi ách nô lệ của những điều vụn vặt",
+       "sha256": "11aed64e819d282e77f3488ffe7b8fb1946227678fdd70d7e615952f725e2445",
+       "bam_dong": "af6f73c1e624a2f0eb34f6db8740ec41e4259d51"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/060.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Trách cứ họ theo lối vô đũa cả nắm là bất công",
+       "sha256": "0163cad5176a627984518fbde3a84404286c57916ba25b1adf731ed4ae266bd7",
+       "bam_dong": "55be29b6deb69f208a9a33e42185cf29c1baa95f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phụng vụ Lời Chúa đặt ta trước giới răn của Chúa; Thánh Thể ban sức sống giới răn ấy bằng lòng mến.",
+   "su_diep": "Giữ luật Chúa bằng cái lòng của người con.",
+   "ap_dung": [
+    "Xét lại một thói quen đạo đức: nó có giúp tôi mến Chúa yêu người hơn không?",
+    "Đừng lấy tập tục riêng làm thước đo lòng đạo của người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Rửa lòng trước khi rửa tay",
+   "chu_de": "Điều làm con người ra ô uế phát xuất từ bên trong.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,23",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Tất cả những sự xấu đó đều ở trong mà ra, và làm cho người ta ra ô uế"
+   },
+   "luan_de": "Sự dữ không chỉ ở ngoài kia. Ai muốn nên trong sạch phải để Chúa chạm tới cõi lòng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc khó hơn là rửa lòng",
+     "giai_thich": "Nghi thức bên ngoài dễ làm ta yên tâm mà né việc hoán cải.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/007.md",
+       "dong": [
+        184,
+        184
+       ],
+       "trich": "Rửa tay thì dễ chứ rửa tâm hồn mới thực là khó",
+       "sha256": "115787f36d2bcf05e16e137a34a6f5a1874d4f37b1dabc5aced4aba29519da20",
+       "bam_dong": "4e47776dfd096692f7605fa3ed315ee26d39465f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/074.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "cố gắng thành thật với chính mình và lo hoán cải sửa đổi bên trong",
+       "sha256": "1df560662b2d36b2ddda2107ca4ee314d37a4e2b6e1625faa72ff864f4f5fdab",
+       "bam_dong": "37b5e260d95253fb911aa3a56381179fd57f0047"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không cách ly được sự dữ",
+     "giai_thich": "Tránh người này nơi nọ chưa đủ, vì mầm xấu ở ngay trong ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/076.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúng ta không thể bảo vệ mình khỏi điều xấu bằng việc cách ly",
+       "sha256": "b047c1e2a4899ab490265f7126b08f3382495d181f54cd0fb2865dbb9404da04",
+       "bam_dong": "9c9bb4e8e77ca79d167b660c39ae98f80d0eee3f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/065.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "phải cẩn trọng, thành thật xét lại chính mình",
+       "sha256": "1405a6978344262ff5438b0cdec1115cc907b530af9855ee85a6314ff941ca11",
+       "bam_dong": "4f67bf1c16fb551c5a5615632df8d5e9ca1ad76f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xét mình hơn xét người",
+     "giai_thich": "Lời Chúa khiển trách trước hết là lời mời sửa chính mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/001.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "lo tu luyện bản thân hơn là để ý so sánh và phê phán người khác",
+       "sha256": "8bac92e1579bec0daa302ae96b0e124d2801dec5184cb5bae8074a8124683bb4",
+       "bam_dong": "ac457a045302a3a79b44f9c6586cd6708d063e0b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/067.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Do đó chúng ta không thể xét đoán Người anh em theo bề ngoài",
+       "sha256": "44be2e8441cf6f44f4512c72b4646cbc6de5c9696a152d58f98973acfbac9cf0",
+       "bam_dong": "5e30007ce2b0143ed38d1d630d9bcc5ddd85a656"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin một trái tim mới",
+     "giai_thich": "Ta không tự thay tim được; đó là ơn Chúa hứa ban.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,21",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "anh em hãy ngoan ngoãn nhận lãnh lời đã gieo trong lòng anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/058.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ta sẽ ban cho các ngươi một trái tim mới",
+       "sha256": "ab0b468bae582417233d87957cdd30e5e2ee95c3afe19623f45598b1b08eda2c",
+       "bam_dong": "c96fd4299e1b0478b6a73a8bf31969b30bc06d1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/071.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Thiên Chúa luôn luôn nhìn thấu suốt cõi lòng của bạn",
+       "sha256": "bbde8c6a79178825c916a394c0f993c122449f493e7246af383ecef6dd8c01e4",
+       "bam_dong": "d3a3ddcc26bdf84d6ab6a281d3d9de091161492e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nghi thức sám hối đầu lễ là lúc để Chúa rửa cõi lòng trước khi ta đến bàn tiệc.",
+   "su_diep": "Gọi đúng tên một điều xấu trong lòng và xin Chúa chữa.",
+   "ap_dung": [
+    "Mỗi tối xét một ý nghĩ, một lời nói phát xuất từ đâu.",
+    "Dọn mình xưng tội bằng cách nhìn vào động cơ, không chỉ vào việc làm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Môi miệng và trái tim",
+   "chu_de": "Thờ phượng đẹp lòng Chúa khi nghi lễ và cả con người cùng hướng về Người.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,6",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Dân này kính Ta ngoài môi miệng, nhưng lòng chúng ở xa Ta"
+   },
+   "luan_de": "Chúa không chê kinh lễ; Người buồn khi miệng đọc mà lòng vắng mặt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Có mặt bằng cả tâm hồn",
+     "giai_thich": "Đến nhà thờ mà lòng ở nơi khác thì mới chỉ góp tiếng nói.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/077.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tâm hồn có mặt, và lời nói tuôn trào từ tâm hồn",
+       "sha256": "bbb306fc4adabd75b962698bfb43c50044fe692c0b5fa32fb047d7391d769b85",
+       "bam_dong": "92221fd7f5f66d79b6aaeb9b47f931b5549152f0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/075.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sự thờ phượng của một người đặt hết tâm trí vào đó",
+       "sha256": "156822f6427974332a5a1cb656955482cd69ea73af4478296c6b8e31a60b784b",
+       "bam_dong": "732f0ee4fc110865e1ad0f479ad8a119df2d095e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đến vì yêu, không chỉ vì buộc",
+     "giai_thich": "Luật nhắc ta đến, lòng mến mới làm cuộc đến thành gặp gỡ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/084.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "không phải vì bổn phận, vì luật buộc",
+       "sha256": "08afa1951cb6dcabf49d33fc0381e999620d331cadec5d56c3bd49cbbbf7061a",
+       "bam_dong": "1bc59e6670647671feea536633cd52cd3892c5df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/059.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đạo Chúa là tình yêu",
+       "sha256": "50305ad5162dbb40f64c5e003e336efb2c61e7ae7e426b8f94a400dbe822b94f",
+       "bam_dong": "1501f9d845b3fe8ba43bcbb953c01b1e437f8adf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không bỏ hình thức",
+     "giai_thich": "Giả hình cũng có thể là viện cớ đạo tại tâm để khỏi giữ gì cả.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/052.md",
+       "dong": [
+        121,
+        121
+       ],
+       "trich": "Giả hình là khi ta chủ trương không cần lề luật",
+       "sha256": "284ca6bd74b556c01b554dee2a5fe01566c57309aa47feef20dfbc117ea3d5b0",
+       "bam_dong": "aee7b36e24cef787088a6932862bde3714e9b8c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/061.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "để tăng tình trạng chân thành bên trong",
+       "sha256": "efd839e4bc481844d412a9d26295afe27d3aa35987b0c4ccf991b45099718106",
+       "bam_dong": "2fc851f58cd9c498c1d0e89be6159bf9e4a0c55f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đo bằng đời sống ngoài lễ",
+     "giai_thich": "Lòng sốt sắng thật lộ ra khi rời nhà thờ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/061.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Có phải đời sống của chúng ta đã phản ảnh chân lý",
+       "sha256": "efd839e4bc481844d412a9d26295afe27d3aa35987b0c4ccf991b45099718106",
+       "bam_dong": "75afe7b05f844058ae57601e767459b3ecb096d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/019.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "tự nó không thể làm cho chúng ta trở nên thánh",
+       "sha256": "b70d7c97e7206ae1ce7268a98592c8679125f82607dda2732a201ee931d7e1df",
+       "bam_dong": "b5aa23062a3930d17ca8414feaea27c9b111d3ad"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời đáp trong Thánh lễ cần được cả lòng thưa lên, để việc dâng lễ thành việc dâng mình.",
+   "su_diep": "Tham dự Thánh lễ với một ý cầu nguyện thật.",
+   "ap_dung": [
+    "Đến sớm ít phút để thinh lặng trước lễ.",
+    "Chọn một lời trong lễ để sống trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đừng chỉ nghe suông",
+   "chu_de": "Lời đã gieo trong lòng phải trổ thành việc làm, nhất là cho người yếu thế.",
+   "loi_chua_nen": {
+    "ref": "Gc 1,22",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "Anh em hãy thực thi lời đã nghe, chứ đừng nghe suông mà lừa dối chính mình"
+   },
+   "luan_de": "Lòng trong sạch không khép mình; nó mở tay ra cho người đang cần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời gieo phải trổ hoa trái",
+     "giai_thich": "Đời sống mới của người đã chịu phép Rửa là hoa trái của Lời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/045.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "He must practise what he preaches",
+       "sha256": "5b23b0585bffec65e1faedc5143d2dd9e364b557a1bff04af6d2860141d9433f",
+       "bam_dong": "86d826e75d778941f16cfd245ecda5157b6e7add"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/007.md",
+       "dong": [
+        338,
+        338
+       ],
+       "trich": "đức tin mà không có việc làm là đức tin chết",
+       "sha256": "115787f36d2bcf05e16e137a34a6f5a1874d4f37b1dabc5aced4aba29519da20",
+       "bam_dong": "c51e5eeb365f71ca4b5f93d3bd92d420fbe3d4da"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đến với cô nhi quả phụ",
+     "giai_thich": "Lòng đạo tinh tuyền được đo nơi người không có ai bênh đỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,27",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "thăm viếng cô nhi quả phụ trong cơn quẫn bách, và giữ mình khỏi mọi ô uế đời này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/062.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhất là những cô nhi, quả phụ",
+       "sha256": "b7939ab7834917ff111b45d84c2765619aebd46486ed8209405ca1a43b129dbd",
+       "bam_dong": "82035bbeb38c8e2ba184b660b38c905b5f4d4612"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "by the way we take responsibility for our fellow human beings",
+       "sha256": "8a766d80cb5e1972114d0a39d1e1acc37e725ae7822957fe694ca10486a048d2",
+       "bam_dong": "3e1c301c104772dbb1a752c34f3547dba1a1d863"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bổn phận gần nhất",
+     "giai_thich": "Đừng lấy việc đạo làm cớ bỏ người thân; hiếu thảo phải trao khi cha mẹ còn sống.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/001.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "lấy cớ bận lo việc Chúa để trốn tránh bổn phận lo cho con người",
+       "sha256": "8bac92e1579bec0daa302ae96b0e124d2801dec5184cb5bae8074a8124683bb4",
+       "bam_dong": "b659943a5ffa964daa3da16e38f296012151e69e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/073.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "khi cha mẹ còn sống, thì lại hắt hủi",
+       "sha256": "3127c0ca06f047ae9b70c4722eabefd2955181515294001c453506349fc0ce74",
+       "bam_dong": "89223c0493ed6df7d4a73d027d1a028ea424f0c4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đạo tại tâm và tại tay",
+     "giai_thich": "Cốt tủy bên trong không hiện ra thành việc làm thì đáng ngờ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/079.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Hãy coi chừng cốt tủy kia chỉ là cốt tủy giả",
+       "sha256": "355ee3b34eb857a95ad7f83ebddfb6502aa0ca6b3a32e71ec82c8a41ac7bf43b",
+       "bam_dong": "74ab338073e68d960d3f05745886b53137963507"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It is not enough to hear",
+       "sha256": "c7e06408ca3f526a9f05a3290d7b33bdbd7301fe87fa065ce4e9c9ac6302e216",
+       "bam_dong": "11fd022421caf12749319e36001aa84196e4775d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rước Đấng tự hiến, ta được sai đi phục vụ.",
+   "su_diep": "Làm ngay một điều Lời Chúa đã nhắc.",
+   "ap_dung": [
+    "Thăm một người già neo đơn hay một gia đình khó khăn.",
+    "Dành giờ cụ thể cho cha mẹ trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Khôn ngoan của một dân có Chúa ở gần",
+   "chu_de": "Giới răn là quà tặng dẫn đến sự sống và làm chứng cho Chúa.",
+   "loi_chua_nen": {
+    "ref": "Đnl 4,6",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "vì đó là sự khôn ngoan và sáng suốt của các ngươi trước mặt muôn dân"
+   },
+   "luan_de": "Môsê trình bày Lề Luật như hồng ân: Chúa ở gần và chỉ đường cho dân sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa ở gần",
+     "giai_thich": "Trước khi là điều phải giữ, giới răn là dấu Chúa đến bên ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 4,7",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Không một dân tộc nào được các thần ở bên cạnh mình, như Chúa là Thiên Chúa chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/035.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "is a God who is very near to us",
+       "sha256": "19441243e52e3f635153d406796f06b62466cc762fb7c5cf3b108aad105e55ab",
+       "bam_dong": "33e3bdcb5aa513cb128d6b11f47b18211c25c1d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/090.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Through the observance of the Law they were brought near to God",
+       "sha256": "670b74b33dad15534d6170ff5a538650a7d7dc24da40cea0fc7ebdfac5d60799",
+       "bam_dong": "c2328ddfdcd3d73bd29ec66944226afb20b03822"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đường của tự do",
+     "giai_thich": "Giữ giới răn không làm con người mất tự do mà giúp sống thật.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/087.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "notion of commandment is truly liberating",
+       "sha256": "34e3b58d8b849b4b64ba8fc0555fd6afd86d666d56ef7b9c0e6268a19203448d",
+       "bam_dong": "0ddebce900494e46c7b8a9f757c38d5bd799c0bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/018.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "nhân loại phải hân hoan đón nhận, và tuân giữ với lòng yêu mến và biết ơn",
+       "sha256": "1180cecec05c4ef3aca62da6c66a05b7b290eca0efb94956d528971d3f94e4f4",
+       "bam_dong": "7df8ad40e0852d48493b36c4f31bcbd66007b117"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không thêm bớt theo ý mình",
+     "giai_thich": "Ta dễ cắt điều khó và thêm điều hợp ý; hãy để Lời Chúa xét ý riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 4,2",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Các ngươi chớ thêm bớt điều gì trong các điều ta đã truyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/019.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "không bao giờ chúng ta được phép coi những luật lệ ấy",
+       "sha256": "b70d7c97e7206ae1ce7268a98592c8679125f82607dda2732a201ee931d7e1df",
+       "bam_dong": "c3ede74bd85f363ec52b371e7f55d9d43924f17a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/072.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "tự ý thêm bớt đủ điều",
+       "sha256": "dc64d89dc9e9fc2d2a24d6be2f911091bd08943a717efee6365bae8ae7ea5e7a",
+       "bam_dong": "5254851f845ab031eab4cebb44d257ea03b8dd34"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm chứng và truyền lại",
+     "giai_thich": "Người ngoài và con cháu nhận ra Chúa qua cách ta sống giới răn.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 4,9",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Hãy dạy cho con cháu các ngươi biết các điều ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/038.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "it will help outsiders to understand God",
+       "sha256": "54c5dc431d92e698afbda85e64391a986837027a09e262a6ac287216f03ff0f3",
+       "bam_dong": "f8dcc2f219d8b8714d30dbb27e8d74095bc8a297"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-B/085.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "trách nhiệm của bề trên, Cha mẹ, thầy cô",
+       "sha256": "8bd1e638e12d4aa0977e8d3f304ee41c8e7366529a2f3fa3efd3b3c7adc01e45",
+       "bam_dong": "eb8a1ca3126e88beaa8078baeb4e9b8b5a207318"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cộng đoàn nghe Lời Chúa như dân xưa, để đem Lời ấy vào nhà và ra giữa đời.",
+   "su_diep": "Đón giới răn như quà tặng và truyền lại bằng đời sống.",
+   "ap_dung": [
+    "Đọc Mười Điều Răn cùng gia đình và chọn một điều để sống.",
+    "Làm một việc ngay thẳng nơi công việc để người khác thấy giá trị Tin Mừng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5220-B/loi-chua.json",
+  "sha256": "e5e3c9b58aac56f844e9353de7b0964c79d81f2cb1e3e8f118c38201df95e357",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 54,
+  "so_doc_lap": 49,
+  "van_tay": "7418e777e7d3ac5261a83670929cf6e9863bfe6fdda59cea32706f21c4c16584"
+ },
+ "van_tay_nguon": "4cc9abe421cf142c5d814d4440738208635f56f1ae0dff3e110dcce4577ae65d",
+ "ghi_luc": "2026-12-20T08:39:52.832Z"
+}
