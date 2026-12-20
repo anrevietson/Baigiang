@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:42:32.441Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:42:40.718Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 276 · ✅ Xong 316.
 
@@ -248,16 +248,16 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5205-I-II | Thứ Sáu tuần XX Thường Niên | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-20 |
 | 5206-I-II | Thứ Bảy tuần XX Thường Niên | ✅ Xong | 5 | 15 | 13 | da-duyet: 5 | 2026-12-20 |
 | 5210-B | Chúa Nhật XXI Thường Niên, năm B | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
-| 5211-I-II | Thứ Hai Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 17 | draft: 5 | 2026-12-20 |
-| 5213-I-II | Thứ Tư Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | draft: 5 | 2026-12-20 |
-| 5214-I-II | Thứ Năm Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 15 | draft: 5 | 2026-12-20 |
-| 5215-I-II | Thứ Sáu Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 29 | draft: 5 | 2026-12-20 |
-| 5216-I-II | Thứ Bảy Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | draft: 5 | 2026-12-20 |
-| 5220-B | Chúa Nhật XXII Thường Niên năm B | ✅ Xong | 5 | 20 | 54 | draft: 5 | 2026-12-20 |
-| 5221-I-II | Thứ Hai Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 21 | draft: 5 | 2026-12-20 |
-| 5222-I-II | Thứ Ba Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 24 | draft: 5 | 2026-12-20 |
-| 5223-I-II | Thứ Tư Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 20 | draft: 5 | 2026-12-20 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5211-I-II | Thứ Hai Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 17 | da-duyet: 5 | 2026-12-20 |
+| 5213-I-II | Thứ Tư Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | da-duyet: 5 | 2026-12-20 |
+| 5214-I-II | Thứ Năm Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 15 | da-duyet: 5 | 2026-12-20 |
+| 5215-I-II | Thứ Sáu Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 29 | da-duyet: 5 | 2026-12-20 |
+| 5216-I-II | Thứ Bảy Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | da-duyet: 5 | 2026-12-20 |
+| 5220-B | Chúa Nhật XXII Thường Niên năm B | ✅ Xong | 5 | 20 | 54 | da-duyet: 5 | 2026-12-20 |
+| 5221-I-II | Thứ Hai Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-20 |
+| 5222-I-II | Thứ Ba Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 24 | da-duyet: 5 | 2026-12-20 |
+| 5223-I-II | Thứ Tư Tuần XXII Thường Niên | ✅ Xong | 5 | 15 | 20 | da-duyet: 5 | 2026-12-20 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-20 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -306,7 +306,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
 | 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
-| 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | draft: 3 | 2026-12-20 |
+| 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | da-duyet: 3 | 2026-12-20 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
 | 82607 | Thánh Gioakim và thánh Anna, song thân Đức Maria | ✅ Xong | 1 | 4 | 2 | da-duyet: 1 | 2026-12-19 |
