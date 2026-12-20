@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T07:59:41.763Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T07:59:59.764Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 296 · ✅ Xong 296.
 
@@ -232,15 +232,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5180-B | Chúa Nhật XVIII Thường Niên năm B | ✅ Xong | 5 | 21 | 62 | da-duyet: 5 | 2026-12-19 |
 | 5181-I-II | Thứ Hai tuần XVIII Thường Niên | ✅ Xong | 4 | 14 | 9 | da-duyet: 4 | 2026-12-19 |
 | 5182-I-II | Thứ Ba tuần XVIII Thường Niên | ✅ Xong | 5 | 18 | 16 | da-duyet: 5 | 2026-12-19 |
-| 5183-I-II | Thứ Tư Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 18 | draft: 4 | 2026-12-20 |
-| 5184-I-II | Thứ Năm Tuần XVIII Mùa Thường Niên | ✅ Xong | 5 | 15 | 15 | draft: 5 | 2026-12-20 |
-| 5186-I-II | Thứ Bảy Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 10 | draft: 4 | 2026-12-20 |
-| 5190-B | Chúa Nhật XIX Mùa Thường Niên năm B | ✅ Xong | 5 | 15 | 64 | draft: 5 | 2026-12-20 |
-| 5191-I-II | Thứ Hai Tuần XIX Mùa Thường Niên | ✅ Xong | 4 | 12 | 11 | draft: 4 | 2026-12-20 |
-| 5193-I-II | Thứ Tư Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | draft: 5 | 2026-12-20 |
-| 5194-I-II | Thứ Năm Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | draft: 5 | 2026-12-20 |
-| 5195-I-II | Thứ Sáu Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | draft: 5 | 2026-12-20 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5183-I-II | Thứ Tư Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 18 | da-duyet: 4 | 2026-12-20 |
+| 5184-I-II | Thứ Năm Tuần XVIII Mùa Thường Niên | ✅ Xong | 5 | 15 | 15 | da-duyet: 5 | 2026-12-20 |
+| 5186-I-II | Thứ Bảy Tuần XVIII Mùa Thường Niên | ✅ Xong | 4 | 12 | 10 | da-duyet: 4 | 2026-12-20 |
+| 5190-B | Chúa Nhật XIX Mùa Thường Niên năm B | ✅ Xong | 5 | 15 | 64 | da-duyet: 5 | 2026-12-20 |
+| 5191-I-II | Thứ Hai Tuần XIX Mùa Thường Niên | ✅ Xong | 4 | 12 | 11 | da-duyet: 4 | 2026-12-20 |
+| 5193-I-II | Thứ Tư Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-20 |
+| 5194-I-II | Thứ Năm Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-20 |
+| 5195-I-II | Thứ Sáu Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | da-duyet: 5 | 2026-12-20 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-20 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -270,10 +270,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
-| 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | draft: 2 | 2026-12-20 |
+| 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
-| 81008 | Thánh Laurensô, Phó tế, Tử đạo | ✅ Xong | 3 | 9 | 4 | draft: 3 | 2026-12-20 |
+| 81008 | Thánh Laurensô, Phó tế, Tử đạo | ✅ Xong | 3 | 9 | 4 | da-duyet: 3 | 2026-12-20 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
 | 81106 | Thánh Barnaba, Tông Đồ | ✅ Xong | 3 | 11 | 3 | da-duyet: 3 | 2026-12-18 |
 | 81305 | Đức Mẹ Fatima (lễ tùy chọn) | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-17 |
