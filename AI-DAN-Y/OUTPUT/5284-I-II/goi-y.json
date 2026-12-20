@@ -1,0 +1,672 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5284-I-II",
+ "celebrationCode": "5284",
+ "ten_le": "Thứ Năm tuần XXVIII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 20 bài giảng của thư mục. Năm II (Ep 1,1-10) chỉ có hai chú giải tiếng Anh rất ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5284-I-II/038.md",
+   "ly_do": "Trùng 70% với bài 004"
+  },
+  {
+   "duong_dan": "5284-I-II/037.md",
+   "dong": [
+    43,
+    89
+   ],
+   "ly_do": "Nội dung của Thứ Sáu, không thuộc ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Xây mồ cho ngôn sứ xưa, chối ngôn sứ hôm nay",
+   "chu_de": "Việc xây mồ cho các ngôn sứ có thể là cách quay về quá khứ để trốn tránh hiện tại và từ chối Đấng đang ở giữa họ.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,47",
+    "doan": "gospel",
+    "trich": "các ngươi làm chứng và tán thành những hành động của tổ phụ các ngươi"
+   },
+   "luan_de": "Chúa không trách việc xây mộ, mà trách sự mâu thuẫn: tôn kính ngôn sứ đã chết mà chống Đấng đang nói với họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quay về quá khứ để che hiện tại",
+     "giai_thich": "Xây mồ cho tiên tri chỉ là việc làm quay về quá khứ để tạo ấn tượng tốt, che đậy cái bỉ ổi của hiện tại.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,47",
+       "doan": "gospel",
+       "trich": "các ngươi làm chứng và tán thành những hành động của tổ phụ các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "việc xây mồ mả cho các tiên tri, chẳng qua chỉ là một việc làm quay về với quá khứ để tạo nên những ấn tượng tốt cho mình",
+       "sha256": "d3815ba6ccf1a72ae3742cdffcdd369fd2fe9e7b810242a6a2f1dde066ac9d9f",
+       "bam_dong": "92aaea2cbbe581a397ba7b9e2b06ae1aa4d9744e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lương tâm an ổn nhờ quá vãng",
+     "giai_thich": "Dễ biết bao khi dựa vào quá vãng để có lương tâm an ổn: tổ tiên ta tốt, thời xưa mới có ngôn sứ thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/037.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "căn dựa vào quá vãng để tạo cho mình một lương tâm an ổn",
+       "sha256": "bce7509e53e80c02d7adeefd29951d9ac077c600c63a674689d29864024b3efd",
+       "bam_dong": "53609f3b379821e8fa284a07393ed13b150f2c2d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không nhận ra Đấng đang ở đó",
+     "giai_thich": "Người ta luyến tiếc ngôn sứ xa xưa mà không nhận ra vị Ngôn sứ cao cả duy nhất đang ở giữa họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/037.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Còn chính Người đang ở đó, là vị Ngôn sứ cao cả và duy nhất, thì họ lại không nhận ra",
+       "sha256": "bce7509e53e80c02d7adeefd29951d9ac077c600c63a674689d29864024b3efd",
+       "bam_dong": "80c39abbf7efa3d3a35363be0193ddf529bfc24d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xây lăng là tán thành",
+     "giai_thich": "Khi xây lăng, họ chứng tỏ chẳng ăn năn về việc tổ tiên giết mà còn tán thành; sứ điệp ngôn sứ chỉ còn là chuyện xa xưa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/036.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Khi người do thái thời Chúa Giêsu xây lăng cho các ngôn sứ thì họ chứng tỏ họ chẳng ăn năn gì",
+       "sha256": "87a93388cf360efaf6175b3b69a596a31548ca30a9201eb9788b6bc1b29cd3c2",
+       "bam_dong": "a287ec2a98233ad2911ae60658e8a508b31a9883"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bám vào thành công quá khứ",
+     "giai_thich": "Lời Chúa cảnh giác ta: nại vào đạo gốc mà quên sống đạo hôm nay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/004.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Bám vào những thành công trong quá khứ để rồi quên mất bổn phận trong hiện tại",
+       "sha256": "cfa7c23794fddf087157b904bac3dacc27e1aee97d97c07db4737d737dbb2b6c",
+       "bam_dong": "a2b1e40b731966541462a0303315faf21dec957f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 11,47-48, chung cho năm I và II. Năm II: kho chỉ có hai chú giải tiếng Anh rất ngắn về Ep 1,1-10, chưa đủ cho một gợi ý riêng.",
+   "su_diep": "Nghe tiếng Chúa hôm nay, đừng chỉ tôn kính người xưa.",
+   "ap_dung": [
+    "Tự hỏi: ai là “ngôn sứ” đang nói với tôi hôm nay mà tôi chưa chịu nghe?",
+    "Thay vì kể công cha ông, làm một việc đạo đức cụ thể hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Làm câm tiếng nói chân lý",
+   "chu_de": "Các ngôn sứ bị giết vì nói thật; ngày nay ta cũng có thể bịt miệng sự thật.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,49",
+    "doan": "gospel",
+    "trich": "Ta sẽ sai đến với chúng các tiên tri và các tông đồ, trong số các vị đó, người thì chúng giết đi, người thì chúng bách hại"
+   },
+   "luan_de": "Ngôn sứ đi ngược chiều dân chúng nên bị bách hại; nhưng cái chết của họ lại là sứ điệp hùng hồn. Ta tự hỏi mình đang làm im tiếng nói nào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngôn sứ đi ngược chiều",
+     "giai_thich": "Khi dân ăn chơi thì ngôn sứ báo động; vì đi ngược chiều, hầu hết bị bách hại và giết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/008.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Vì đi ngược chiều như thế, nên hầu hết các tiên tri đều bị bách hại và bị giết",
+       "sha256": "b3e7383352968aafcd022c62190bce16ff89a48761f703665cf6e30e5540277b",
+       "bam_dong": "7e0920ed8ee90c9e085c0a7c7f39b81ab17db7f0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con tim không đổi",
+     "giai_thich": "Ngày nay hơn xưa, người ta không tha thứ cho người nghĩ khác mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngày nay hơn xưa, người ta không tha thứ cho những người nghĩ khác mình",
+       "sha256": "96cc6c9ca08f903a848569335fdf1b88238c95225a6557d1ab006570f46992a2",
+       "bam_dong": "7eb1eea0f90621b974174547535e0e7c2fc28e63"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhốt chân lý vào tù",
+     "giai_thich": "Giết ngôn sứ và nhốt chân lý là hy vọng làm câm họng kẻ kêu gọi tình thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Khi hành quyết các ngôn sứ và nhốt tù chân lý, người ta hy vọng làm câm họng kẻ kêu gọi tình thương",
+       "sha256": "96cc6c9ca08f903a848569335fdf1b88238c95225a6557d1ab006570f46992a2",
+       "bam_dong": "0fa3b5eae8ee213e971d6a7e09c2d8ed704ab175"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời thật mất lòng",
+     "giai_thich": "Ta có thể phạm tội giết ngôn sứ nếu không tập lắng nghe sự thật Chúa nói trong lương tâm hay qua lời thật mất lòng của người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/036.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta ngày nay cũng có thể phạm tội giết ngôn sứ nếu như chúng ta không tập cho quen lắng nghe sự thật Chúa nói trong lương tâm",
+       "sha256": "87a93388cf360efaf6175b3b69a596a31548ca30a9201eb9788b6bc1b29cd3c2",
+       "bam_dong": "f0566afe8c2192780ee8271b66e2ed19d1c3265e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tiếng nói nào tôi muốn làm im?",
+     "giai_thich": "Câu hỏi xét mình: tôi có muốn triệt hạ ai không, tiếng nói nào tôi muốn làm cho im bặt?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/037.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "tiếng nói mà tôi muốn làm cho im bặt là tiếng nói nào",
+       "sha256": "bce7509e53e80c02d7adeefd29951d9ac077c600c63a674689d29864024b3efd",
+       "bam_dong": "505faadc2eda4254042ea8209b138b249d83b4ae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,49.",
+   "su_diep": "Hãy nghe cả những lời thật làm mình khó chịu.",
+   "ap_dung": [
+    "Lắng nghe một góp ý khó nghe mà không biện hộ.",
+    "Cầu nguyện cho những người can đảm nói sự thật."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chìa khóa hiểu biết: để phục vụ hay để cản trở",
+   "chu_de": "Các tiến sĩ luật cất giữ chìa khóa hiểu biết: không vào và còn ngăn người khác vào.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,52",
+    "doan": "gospel",
+    "trich": "các ngươi cất giữ chìa khoá sự hiểu biết. Chính các ngươi đã không được vào, mà những người muốn vào, các ngươi đã ngăn cản họ lại"
+   },
+   "luan_de": "Hiểu biết là ân ban để chia sẻ. Ai có trách nhiệm hướng dẫn người khác sẽ phải trả lẽ về cách mình dùng hiểu biết.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không vào, còn cản người vào",
+     "giai_thich": "Nhờ kiến thức Thánh Kinh, các luật sĩ nắm chìa khóa vào Nước Trời; nhưng thái độ họ khiến họ không vào mà còn cản người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/036.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chẳng những họ không vào đó được mà lại còn ngăn cản người khác vào",
+       "sha256": "87a93388cf360efaf6175b3b69a596a31548ca30a9201eb9788b6bc1b29cd3c2",
+       "bam_dong": "ebb64fcc53bb2ef79e0ad563cb613af8fcca5725"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dùng hiểu biết để bắt người phục vụ mình",
+     "giai_thich": "Thay vì phục vụ và hướng dẫn, họ dùng hiểu biết để bắt người khác phục vụ mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "họ đã sử dụng sự hiểu biết để bắt người khác phục vụ mình",
+       "sha256": "dd3d06f9955a5cfcc8d3a0b0149e0e3f427f15add25c49f426003c8a13ffe1f0",
+       "bam_dong": "11ecae402c925c48bba85831cf37162b8369caa2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Độc quyền giảng nghĩa",
+     "giai_thich": "Họ giữ độc quyền giảng nghĩa Kinh Thánh, đặt điều kiện khó khăn khiến người ta khó giữ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "họ giữ độc quyền giảng nghĩa Kinh Thánh",
+       "sha256": "cfa7c23794fddf087157b904bac3dacc27e1aee97d97c07db4737d737dbb2b6c",
+       "bam_dong": "2d5c31b7e9d7ce66d944652e123193035a993a29"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin là ân ban để chia sẻ",
+     "giai_thich": "Hiểu biết của đức tin là ánh sáng cho người khác; càng chia sẻ càng lớn mạnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đức tin là một ân ban để chia sẻ, càng chia sẻ, ân ban đức tin càng lớn mạnh",
+       "sha256": "dd3d06f9955a5cfcc8d3a0b0149e0e3f427f15add25c49f426003c8a13ffe1f0",
+       "bam_dong": "0eb0c20c064defc6526eb542d2bcb2ceacb9a16f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đời sống có sáng tỏ không?",
+     "giai_thich": "Ai cũng có trách nhiệm hướng dẫn kẻ khác; cuộc sống ta có sáng tỏ để người ta nhận ra chân lý đức tin không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cuộc sống hiện tại của chúng ta có sáng tỏ để người khác có thể nhận ra chân lý đức tin không",
+       "sha256": "dd3d06f9955a5cfcc8d3a0b0149e0e3f427f15add25c49f426003c8a13ffe1f0",
+       "bam_dong": "8e3191dbe4c6d4a7a44fefa68948c66b970cecc8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,52.",
+   "su_diep": "Biết là để trao cho người khác.",
+   "ap_dung": [
+    "Chia sẻ một điều mình hiểu về đức tin với người trẻ hơn.",
+    "Xem lại xem mình có đặt gánh nặng khiến người khác khó đến với Chúa không."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nợ máu và dòng máu cứu độ",
+   "chu_de": "Thế hệ này bị đòi nợ máu các ngôn sứ từ Aben đến Dacaria; nhưng máu Chúa Giêsu giải nợ máu.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,50",
+    "doan": "gospel",
+    "trich": "dòng giống này sẽ bị đòi nợ máu của tất cả các tiên tri đã đổ ra từ lúc tạo thành vũ trụ"
+   },
+   "luan_de": "Lịch sử có chuỗi dài máu người vô tội. Dòng máu của Chúa Giêsu không đòi nợ mà phá tan vòng hận thù.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ Aben đến Dacaria",
+     "giai_thich": "Hai tên ở đầu và cuối Kinh Thánh Do Thái có nghĩa là toàn bộ các tội giết người trong lịch sử dân Thánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Từ vụ sát hại A-bi-lê đến vụ sát hại sứ ngôn Gia-ca-ri-a",
+       "sha256": "cfa7c23794fddf087157b904bac3dacc27e1aee97d97c07db4737d737dbb2b6c",
+       "bam_dong": "abde79560597d701e84b9fd8e4a296a3f3823a3a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giống nòi sát nhân",
+     "giai_thich": "Giòng giống gian ác ở đây là giòng giống kẻ giết các ngôn sứ; cơn giận của họ cho thấy họ hiểu lời Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Gian ác ở đây là giòng giống của những kẻ sát nhân",
+       "sha256": "f443699691023f21170dd7c6dac9b5736f3058fe8c5866a1223bbddbf052863c",
+       "bam_dong": "bfd4e41b6af73ddd0cde67d7ba4d69082fbc5dc6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi thế hệ có phần",
+     "giai_thich": "Mỗi thế hệ dự phần vào sự dữ và người ta sẽ đòi nợ máu Đức Giêsu đã đổ ra cho mỗi thế hệ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/037.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Người ta sẽ đói nợ máu Đức Giêsu đã đổ ra cho mỗi thế hệ",
+       "sha256": "bce7509e53e80c02d7adeefd29951d9ac077c600c63a674689d29864024b3efd",
+       "bam_dong": "d9b11e95bdec9dde65a207af12013b32201872a5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Máu giải nợ",
+     "giai_thich": "Dòng máu từ thân xác Chúa Giêsu không đòi nợ máu mà giải nợ máu, vì chảy ra từ tình yêu và vâng phục.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/012.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Những dòng máu chảy từ thân xác Chúa Giêsu đã không đòi nợ máu, trái lại còn giải nợ máu",
+       "sha256": "451f2e9be22993222f098de14360e5a1bd7b0d9d7644f09c85c6926b4d965d9d",
+       "bam_dong": "86e8ba343ca2222b046ad5993eb77591b03b3e49"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phá tan hận thù",
+     "giai_thich": "Máu Chúa chảy trên Calvê và trên bàn thờ trở thành khí giới phá tan hận thù và bất công.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "những dòng máu chảy ra vì tình yêu, đã trở thành khí giới sắc bén phá tan hận thù, bất công",
+       "sha256": "451f2e9be22993222f098de14360e5a1bd7b0d9d7644f09c85c6926b4d965d9d",
+       "bam_dong": "fbebaff73f12b1ab1d1ecb4363ca407286a1b15e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,50-51.",
+   "su_diep": "Máu Chúa giải thoát ta khỏi vòng báo thù.",
+   "ap_dung": [
+    "Tha thứ một lỗi cũ thay vì nhắc lại.",
+    "Dự Thánh lễ và nhớ rằng Máu Chúa đổ ra cho hòa giải."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Công chính hóa nhờ đức tin: ơn nhưng không (Rm 3,21-30a)",
+   "chu_de": "Không ai tự mình công chính; sự công chính của Thiên Chúa ban cho người tin vào Đức Giêsu Kitô.",
+   "loi_chua_nen": {
+    "ref": "Rm 3,24",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "họ được công chính hoá cách nhưng không"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy biệt phái và luật sĩ tự cho mình đủ sức thì rỗng tuếch; ai cũng cần lòng thương xót của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cứu độ do lòng thương xót",
+     "giai_thich": "Người ta được cứu độ do lòng thương xót thể hiện nơi Chúa Giêsu nhập thể, chịu khổ nạn, phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 3,24",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "họ được công chính hoá cách nhưng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "người ta được ơn cứu độ là do lòng thương xót của Thiên Chúa",
+       "sha256": "f443699691023f21170dd7c6dac9b5736f3058fe8c5866a1223bbddbf052863c",
+       "bam_dong": "67bdc2285690d66d4ad0679fb62718d033ca8254"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Luật để ta ý thức về tội",
+     "giai_thich": "Luật là luật cho ta, để ý thức về tội và tránh tội, không phải để cậy mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Luật để ta ý thức về tội, để ta tránh tội cho ta",
+       "sha256": "f443699691023f21170dd7c6dac9b5736f3058fe8c5866a1223bbddbf052863c",
+       "bam_dong": "1ec3d73d4afb939d13d140f174e736b1955eeb3e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin, không phải việc làm theo luật",
+     "giai_thich": "Chú giải: sự công chính của con người là quà tặng thuần túy của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 3,28",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "con người nhờ đức tin mà được công chính hoá, chứ không phải bởi việc làm theo lề luật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "man's righteousness is a pure gift of God",
+       "sha256": "c312fb6cae3948f8f3293430b1b6f2ca741013eb5f5a285d7fbe9cda6de013a3",
+       "bam_dong": "b28353df33c4d238a66eb07e6c06d59c8c27f2c3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Con đường bình an",
+     "giai_thich": "Chỉ có một đường bình an: tin vào Chúa Giêsu, bám chặt vào Ngài, sống bằng lòng mến người con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/009.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Chỉ có một con đường bình an là ta tin vào Chúa Giêsu, bám chặt vào Ngài",
+       "sha256": "f443699691023f21170dd7c6dac9b5736f3058fe8c5866a1223bbddbf052863c",
+       "bam_dong": "d0f2fdec7a6a2237217484705081ef98872aa495"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đón nhận khiêm tốn",
+     "giai_thich": "Trước tình yêu và tha thứ của Chúa, chỉ có một đáp lại: đón nhận món quà ấy trong đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5284-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "humble acceptance of this gift in faith",
+       "sha256": "1a3d63087d307ea0c22078e97d48bd5a6960580f572b0f2fc18cd5f85622f2fe",
+       "bam_dong": "b3e3225a5edd478f414415a149c31fb230d58f74"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 3,21-30a). Năm II: kho chỉ có hai chú giải tiếng Anh rất ngắn về Ep 1,1-10, chưa đủ cho một gợi ý.",
+   "su_diep": "Ta được cứu nhờ ơn, không nhờ công.",
+   "ap_dung": [
+    "Cảm tạ Chúa về một ơn không xứng đáng mình đã nhận.",
+    "Bỏ một thái độ tự mãn về việc đạo đức của mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5284-I-II/loi-chua.json",
+  "sha256": "10cd31af563c6facf5c5620433f3495a69f6660274db7744743aedc10a9c6d23",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 20,
+  "so_doc_lap": 20,
+  "van_tay": "d64978757ea155a3c5fe0961b8f48aed95cd6976489469f151f8ac9531989c43"
+ },
+ "van_tay_nguon": "8bb5ac87d80ec718cdd3fb96122169ed251353d6e0f4aaf854c5fd4a49996bb0",
+ "ghi_luc": "2026-12-20T23:54:26.941Z"
+}
