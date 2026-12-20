@@ -1,0 +1,683 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5282-I-II",
+ "celebrationCode": "5282",
+ "ten_le": "Thứ Ba tuần XXVIII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 19 bài giảng của thư mục. Kho không có bài giảng về Gl 4,31b–5,6 (năm II). Các bài gắn với sự kiện và nhân vật cụ thể cùng các giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5282-I-II/037.md",
+   "ly_do": "Trùng 59% với bài 004"
+  },
+  {
+   "duong_dan": "5282-I-II/002-tach-02.md",
+   "ly_do": "Gắn với nhân vật và tin tức cụ thể"
+  },
+  {
+   "duong_dan": "5282-I-II/002-tach-03.md",
+   "ly_do": "Gắn với sự kiện và nhân vật cụ thể"
+  },
+  {
+   "duong_dan": "5282-I-II/007.md",
+   "ly_do": "Chủ yếu là các câu chuyện kể"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bên trong và bên ngoài: Chúa nhìn vào lòng",
+   "chu_de": "Người biệt phái ngạc nhiên vì Chúa không rửa tay; Chúa đưa ta về điều cốt yếu: tâm hồn trong sạch.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,39",
+    "doan": "gospel",
+    "trich": "các ông lau rửa bên ngoài chén đĩa, nhưng nội tâm các ông đầy tham lam và gian ác"
+   },
+   "luan_de": "Nghi thức có thể thành vỏ ngoài che đi lòng tham và gian ác. Đức Giêsu mời ta chú ý tới bên trong, nơi Thiên Chúa nhìn thấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ô uế bên trong mới đáng sợ",
+     "giai_thich": "Người ta không hư mất vì thiếu thanh tẩy bên ngoài; sự ô uế bên trong mới đáng sợ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,39",
+       "doan": "gospel",
+       "trich": "các ông lau rửa bên ngoài chén đĩa, nhưng nội tâm các ông đầy tham lam và gian ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "sự ô uế bên trong mới đáng sợ",
+       "sha256": "a7e0b23164bc3f9ac4f23d3151f0d430251c05f15c0216dacf369c081a87079d",
+       "bam_dong": "2eb9b2b38dbd2d897a3c380db5fcca5acddaa559"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chú trọng bề ngoài, bỏ quên bề trong",
+     "giai_thich": "Nhóm Pharisêu chỉ chú trọng việc tuân thủ nghi thức mà quên lòng đạo đức thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/036.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Nhóm pharisêu chỉ chú trọng tới cái bên ngoài và bỏ quên cái bên trong",
+       "sha256": "595b634ce2e06a2ffe301f6d4240e71ac69cbdf4e2d968467a5aa314a7be984f",
+       "bam_dong": "f570f7e91f46e7b508d82babe3d45365500e1858"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giá trị bên trong",
+     "giai_thich": "Câu trả lời của Chúa hướng ta tới sự trong sạch của lương tâm và tâm hồn, điều cốt yếu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Câu trả lời của Chúa Giêsu hướng con người vào những giá trị bên trong",
+       "sha256": "2184c8b08aba543f09a29e5b5813d49dbe511212d89381bc1299cfa2d63644cc",
+       "bam_dong": "73f45adbe04d3af37cf168fb9e28a4eb57301a69"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa nhìn thấu tâm hồn",
+     "giai_thich": "Ta dễ đánh giá người khác qua hành vi bên ngoài và lo mình hiện ra thế nào; Chúa chú ý thái độ bên trong.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God sees into the heart",
+       "sha256": "2a40c148f5f001cf785731dd2de605281496363e9842e967536023b713bfebab",
+       "bam_dong": "1139da155988203df880f8ecb6fe55daaef1063e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tinh thần hơn hình thức",
+     "giai_thich": "Cần quan tâm đến tinh thần và tính chất của việc đạo đức hơn là hình thức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/004.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "chúng ta cần quan tâm đến tinh thần và tính chất của việc đạo đức hơn là hình thức",
+       "sha256": "9689300d711c74add5f6973744cb42686b44d5d2813de142ff51b68b345a6ba0",
+       "bam_dong": "8e026b81d6e0f21929d746c42bc253e9eee6bafe"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 11,37-41, chung cho năm I và II. Năm II: kho chưa có bài giảng về Gl 4,31b–5,6.",
+   "su_diep": "Chúa nhìn vào lòng; hãy làm sạch từ bên trong.",
+   "ap_dung": [
+    "Trước khi dự lễ, dành một phút xét lòng.",
+    "Chọn một việc đạo đức quen thuộc và hỏi: tôi làm vì Chúa hay vì thói quen?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lột mặt nạ giả hình để sửa mình",
+   "chu_de": "Chúa lột mặt nạ nghi thức của biệt phái; lời ấy cũng nhắm tới ta.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,40",
+    "doan": "gospel",
+    "trich": "Hỡi những kẻ ngu dại, chớ thì"
+   },
+   "luan_de": "Bài Tin Mừng không chỉ nói về người xưa. Biết rõ mình là bước đầu để canh tân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mặt nạ của biệt phái",
+     "giai_thich": "Chiếc mặt nạ của họ là việc tuân giữ nghi thức bên ngoài; Chúa lột nó để lộ lòng tham lam và gian ác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/003.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Chiếc mặt nạ mà những Luật Sĩ và Biệt Phái thời đó đã mang, đó chính là việc tuân giữ một số những nghi thức bên ngoài",
+       "sha256": "b4a499264e72605ebb622c02acafd0eb4dd9eea3f3f3228ff67922e672b9b5ba",
+       "bam_dong": "40b912f33e1285950b25ae45bbb1140d54f71ef4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Siêng năng đi lễ mà bất công",
+     "giai_thich": "Có người siêng đi lễ, nói về đạo đức thông suốt nhưng lại gian tham bất công; ta nghĩ gì về điều đó?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/003.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Chúng ta nghĩ gì về những người rất siêng năng đi lễ, đi nhà thờ",
+       "sha256": "b4a499264e72605ebb622c02acafd0eb4dd9eea3f3f3228ff67922e672b9b5ba",
+       "bam_dong": "1a23aebf024717f7894c5ac2a5487387f77ce8e5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời trách nhắm tới ta",
+     "giai_thich": "Ta đã biết và tin Tin Mừng, nhưng đời sống có làm chứng không, hay cũng chỉ tẩy rửa bề ngoài?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Hay chúng ta cũng chỉ tẩy rửa bề ngoài chén dĩa",
+       "sha256": "f75f2105cab4a8e6a1ea1821d3e9633b6692f5a87b401b80965150d2f37807a2",
+       "bam_dong": "37e385bf5a3bc5356753fc973fb76316859ba2d6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tiếp đón theo dáng vẻ bên ngoài",
+     "giai_thich": "Ta cũng như biệt phái khi tiếp đón người khác theo dáng vẻ bên ngoài mà không quan tâm đến bên trong.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chẳng phải chúng ta cũng như biệt phái, đã nồng nhiệt tiếp đón người khác theo dáng vẻ bên ngoài",
+       "sha256": "a7e0b23164bc3f9ac4f23d3151f0d430251c05f15c0216dacf369c081a87079d",
+       "bam_dong": "ee2cf39b409fed22d11c962916ec79667fade3d6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhìn thật để sửa mình",
+     "giai_thich": "Nhìn thực trạng không để nản lòng mà để biết rõ mình, không ảo tưởng và sửa mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/003.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "để chúng ta biết rõ mình, để không có ảo tưởng về mình và để chúng ta sửa mình",
+       "sha256": "b4a499264e72605ebb622c02acafd0eb4dd9eea3f3f3228ff67922e672b9b5ba",
+       "bam_dong": "6a4a252faa02ae2f5e69207ca8ec4c8c22db0d68"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,39-40.",
+   "su_diep": "Biết rõ mình để đổi mới.",
+   "ap_dung": [
+    "Cuối ngày xét một lần: có chỗ nào tôi “đeo mặt nạ”?",
+    "Xin lỗi một người mà mình đã đối xử theo dáng vẻ bề ngoài."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bố thí và bác ái làm ta nên sạch",
+   "chu_de": "Chúa chỉ cách thanh tẩy thật: lòng bác ái. Hãy đem những cái bên trong ra mà bố thí.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,41",
+    "doan": "gospel",
+    "trich": "Hãy đem những cái bên trong ra mà bố thí, thì mọi sự sẽ nên trong sạch cho các ông"
+   },
+   "luan_de": "Sám hối đích thực không dừng ở nghi thức mà đi kèm quyết tâm cải thiện, cụ thể là bác ái với người túng thiếu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sám hối đi kèm hành động cụ thể",
+     "giai_thich": "Trong tôn giáo nào, lòng sám hối cũng đi kèm quyết tâm cải thiện đời sống bằng việc làm cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,41",
+       "doan": "gospel",
+       "trich": "Hãy đem những cái bên trong ra mà bố thí, thì mọi sự sẽ nên trong sạch cho các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đi kèm với quyết tâm cải thiện",
+       "sha256": "b34307da5c50f53c97c2e364bde87115edb6d4aadc6c9397f842a3140e12386c",
+       "bam_dong": "fbb8e3c5202048d1821bce44a7f2867af364ca8b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bố thí làm cho mọi sự tinh sạch",
+     "giai_thich": "Bố thí có thể thay thế các quy định lề luật: ai bố thí cho kẻ nghèo thì mọi cái đều tinh sạch.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/036.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đối với người bố thí cho kẻ nghèo thì mọi cái đều tinh sạch",
+       "sha256": "595b634ce2e06a2ffe301f6d4240e71ac69cbdf4e2d968467a5aa314a7be984f",
+       "bam_dong": "f8792631b69690f1bb88b4a009cff62c4d496c3f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giá trị của của bố thí",
+     "giai_thich": "Của bố thí có giá trị tẩy rửa vì nó diễn tả tình yêu đích thực đối với tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/004.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "của bố thí có giá trị tẩy rửa trong mức độ nó diễn tả tình yêu đích thực đối với tha nhân",
+       "sha256": "9689300d711c74add5f6973744cb42686b44d5d2813de142ff51b68b345a6ba0",
+       "bam_dong": "aad8249943bdd73f75aa4bc4d4c5ea14989fc42e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu thanh tẩy tận cõi lòng",
+     "giai_thich": "Khi đầy lòng mến Chúa, ta hiến thân giúp người không vụ lợi; tình yêu Thiên Chúa và tha nhân thanh tẩy tận cõi lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính tình yêu Thiên Chúa và tha nhân có sức thanh tẩy tận cõi lòng",
+       "sha256": "a7e0b23164bc3f9ac4f23d3151f0d430251c05f15c0216dacf369c081a87079d",
+       "bam_dong": "8fb01859a4e56e9945cc1c4d71844ab13e49d966"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vượt qua ranh giới để chăm sóc người cần",
+     "giai_thich": "Chú giải: điều khiến người ta nên sạch trước mặt Chúa là vượt ranh giới để chăm sóc người cần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "what renders one clean in God's sight is crossing boundaries to care for those in need",
+       "sha256": "a41f452784c98c94994644e77c90543f1d6ca7bbbfe62e8ddf1e6087cce5329b",
+       "bam_dong": "5485bc9ed5741d2d09686d04fa7e8e2a44a52134"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,41.",
+   "su_diep": "Cho đi từ trái tim là cách rửa sạch thật.",
+   "ap_dung": [
+    "Dành một khoản nhỏ hay một giờ cho người cần giúp trong tuần.",
+    "Cho đi mà không mong đền đáp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cái nhìn toàn diện: ý hướng và việc làm đi liền nhau",
+   "chu_de": "Chúa không tách bên trong khỏi bên ngoài, thánh khỏi phàm; ta cần thống nhất đức tin và việc làm.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,40",
+    "doan": "gospel",
+    "trich": "Ðấng đã tạo thành cái bên ngoài, lại chẳng tạo thành cả cái bên trong sao"
+   },
+   "luan_de": "Lời Chúa không biện minh cho luân lý chỉ nhìn ý hướng. Đức tin được nuôi bằng cầu nguyện, Bí tích và biểu lộ bằng việc làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thống nhất ý hướng và hành động",
+     "giai_thich": "Điều Chúa muốn là hòa hợp giữa đức tin và việc làm, không chỉ có ý tốt mà không bắt tay làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cần phải có sự thống nhất trong ý hướng và hành động",
+       "sha256": "ecf1c5a158591761f1b29fcc217b7cba4eada9c9c362d63575f9ff56678b67a2",
+       "bam_dong": "60f3b8aac3874189f3ac7174d05bf37f08c160eb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa quan tâm cả hai",
+     "giai_thich": "Thiên Chúa quan tâm đến cái bên trong lẫn cái bên ngoài; mọi sinh hoạt đời sống đều có giá trị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa quan tâm đến cái bên trong lẫn cái bên ngoài",
+       "sha256": "ecf1c5a158591761f1b29fcc217b7cba4eada9c9c362d63575f9ff56678b67a2",
+       "bam_dong": "83f73cb8a531593ddca2a477b4607e54d4f97e26"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh thiêng trong phàm tục",
+     "giai_thich": "Đức tin được nuôi dưỡng bằng cầu nguyện, Bí tích và thể hiện bằng việc làm: cái nhìn của người Kitô hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Một cái nhìn toàn diện để thấy được cái thánh thiêng trong cái phàm tục",
+       "sha256": "ecf1c5a158591761f1b29fcc217b7cba4eada9c9c362d63575f9ff56678b67a2",
+       "bam_dong": "970c72706514de14132727528b230fbeabb8668f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không đối lập bên trong với bên ngoài",
+     "giai_thich": "Chỉ trích biệt phái không có nghĩa chỉ lo bên trong; cần cái nhìn toàn diện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/036.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Phải có sự thống nhất trong ý hướng và hành động",
+       "sha256": "595b634ce2e06a2ffe301f6d4240e71ac69cbdf4e2d968467a5aa314a7be984f",
+       "bam_dong": "b346ab4edaa461fefd87f2c5fed5c083278f79d0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dễ dừng ở bề ngoài",
+     "giai_thich": "Dễ dàng ở lại mức bề ngoài; Chúa mời ta chuyển sự chú ý vào điều xảy ra trong tim.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It is so much easier to remain at the level of externals",
+       "sha256": "fc74c4d8865022e62b06c47d27a1097e80fa735f83e997a3c037f320d62c2efd",
+       "bam_dong": "864324fe44ddbb3e601be451a076988012fba0f7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,38-41.",
+   "su_diep": "Sống đạo là làm cho đời sống phù hợp với niềm tin.",
+   "ap_dung": [
+    "Chọn một việc bên ngoài (lần hạt, đi lễ) và gắn nó với một việc bác ái.",
+    "Cầu nguyện trước khi làm một việc phục vụ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Phúc Âm là sức mạnh cứu độ: sự thật giải thoát",
+   "chu_de": "Rm 1,16-25: Phaolô không hổ thẹn vì Phúc Âm, còn người cầm giữ chân lý trong đường tà thì lầm lạc; bài đọc soi vào lời trách của Chúa.",
+   "loi_chua_nen": {
+    "ref": "Rm 1,16",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "tôi không hổ thẹn đạo Phúc Âm"
+   },
+   "luan_de": "Bài đọc I soi sáng Tin Mừng: người biết Chúa mà không tôn vinh Người sẽ lầm lạc. Chỉ Tin Mừng và đức tin giải thoát.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phúc Âm là sức mạnh cứu độ",
+     "giai_thich": "Phaolô không hổ thẹn vì Phúc Âm, sức mạnh cứu độ kẻ có lòng tin; đời sống là cuộc chiến giữa chân thật và dối trá.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 1,16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "tôi không hổ thẹn đạo Phúc Âm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Phúc âm là sức mạnh cứu độ kẻ có lòng tin",
+       "sha256": "f75f2105cab4a8e6a1ea1821d3e9633b6692f5a87b401b80965150d2f37807a2",
+       "bam_dong": "e77a2428276c50b37cc3d0083975b50e8504589b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mắt tâm hồn trong sáng",
+     "giai_thich": "Thánh Phaolô nói tới sự trong sáng của tâm hồn để thấy điều Thiên Chúa tỏ bày qua công trình tạo dựng.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 1,20",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "qua những loài thụ tạo, họ đã có thể nhìn nhận, hiểu biết những sự không trông thấy được của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thánh Phaolô trong thư Rôma cũng nói tới sự trong sáng của tâm hồn",
+       "sha256": "f75f2105cab4a8e6a1ea1821d3e9633b6692f5a87b401b80965150d2f37807a2",
+       "bam_dong": "74beda371b192120d3074340150ff32709dc3165"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con người một mình bóp méo sự thật",
+     "giai_thich": "Chú giải: không có Đức Kitô, theo bản năng ta bóp méo sự thật và dựng nên thay thế giả cho Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Left to our own instincts we distort truth",
+       "sha256": "a10e732311e16811671aa6f50f4fb455dd85991b6841dceb7aff9d0874839531",
+       "bam_dong": "5972fcdc266cd8259858f88ddd978056adedd11d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin đặt ta vào quan hệ đúng với Thiên Chúa",
+     "giai_thich": "Tin Mừng của Phaolô: người ta nay vào quan hệ đúng với Thiên Chúa nhờ đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/032.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "men now enter into right relationship",
+       "sha256": "4ce63ada703c797384fd47298bd55c9cfcc1de338316b71b94990069bbd412fc",
+       "bam_dong": "01e529c42d55beb3c8f554a5012da34d4ba31f11"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không nhận Thiên Chúa là Đấng Tạo Hóa",
+     "giai_thich": "Tội của dân ngoại là từ chối nhận Thiên Chúa là Đấng Tạo Hóa dù Ngài đã tỏ mình rõ ràng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5282-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The sin of the Gentiles is their refusal to acknowledge God as their Creator",
+       "sha256": "67a0f2650c14680a2b7d3061250c6916e9b01170a441906c8efa2b7810e6a62e",
+       "bam_dong": "5953b2745a689573fd9671f02e634c769fa3381b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 1,16-25). Năm II: kho chưa có bài giảng về Gl 4,31b–5,6.",
+   "su_diep": "Chân lý của Tin Mừng giải thoát ta khỏi dối trá.",
+   "ap_dung": [
+    "Đọc chậm Rm 1,16-17.",
+    "Nhìn thiên nhiên và tạ ơn Đấng dựng nên."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5282-I-II/loi-chua.json",
+  "sha256": "9439d613233b7f9f88fe73faa0c51406de79f2d77019a14de17a1fdf44d96d1d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 19,
+  "van_tay": "249cd4df08e7db5a005ebd651134707ad17784d79e14c319c2c15455de5ad9a2"
+ },
+ "van_tay_nguon": "ba4efe99a07bbc306abe870a5d59342fb94177800fe2c3b1eaee6641c989e3d0",
+ "ghi_luc": "2026-12-20T23:50:30.501Z"
+}
