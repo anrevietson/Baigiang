@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T09:56:55.666Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T09:58:35.093Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 263 · ✅ Xong 329.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 262 · ✅ Xong 330.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -309,6 +309,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81309 | Thánh Gioan Kim Khẩu, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 2 | 6 | 2 | draft: 2 | 2026-12-20 |
 | 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | da-duyet: 3 | 2026-12-17 |
 | 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-19 |
+| 81409 | Suy Tôn Thánh Giá | ✅ Xong | 5 | 15 | 26 | draft: 5 | 2026-12-20 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
