@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-19T09:21:43.601Z",
+ "cap_nhat": "2026-12-20T07:51:16.626Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 306,
-  "xong": 286
+  "chua": 296,
+  "xong": 287,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -2919,17 +2920,92 @@
    }
   },
   {
+   "thu_muc": "5183-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Tư Tuần XVIII Mùa Thường Niên",
+   "so_goi_y": 4,
+   "so_luan_diem": 12,
+   "so_bai_da_doc": 18,
+   "ghi_luc": "2026-12-20T07:51:12.788Z",
+   "van_tay_nguon": "d18126a8d4f14e5e36b9f5779d2a784c3ba13afde6ba0356305abf811116e54e",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
+   "thu_muc": "5184-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5186-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5190-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5191-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5193-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5194-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5195-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-19T09:21:39.845Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -3310,6 +3386,15 @@
    }
   },
   {
+   "thu_muc": "80608-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "80803",
    "trang_thai": "xong",
    "ten_le": "Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn)",
@@ -3333,6 +3418,15 @@
    "van_tay_nguon": "c9dfa872e53a19da670017204995afc084e06c5bc44219b0e4c9629bc5026850",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "81008",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
