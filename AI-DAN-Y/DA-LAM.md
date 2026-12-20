@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:37:12.644Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:37:55.352Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 281 · ✅ Xong 311.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 280 · ✅ Xong 312.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -252,6 +252,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5213-I-II | Thứ Tư Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | draft: 5 | 2026-12-20 |
 | 5214-I-II | Thứ Năm Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 15 | draft: 5 | 2026-12-20 |
 | 5215-I-II | Thứ Sáu Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 29 | draft: 5 | 2026-12-20 |
+| 5216-I-II | Thứ Bảy Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | draft: 5 | 2026-12-20 |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
