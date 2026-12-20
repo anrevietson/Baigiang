@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:13:49.961Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:14:00.779Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 285 · ✅ Xong 306 · 🛠️ Đang làm 1.
 
@@ -240,16 +240,16 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5193-I-II | Thứ Tư Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-20 |
 | 5194-I-II | Thứ Năm Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-20 |
 | 5195-I-II | Thứ Sáu Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | da-duyet: 5 | 2026-12-20 |
-| 5196-I-II | Thứ Bảy Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 15 | draft: 5 | 2026-12-20 |
-| 5201-I-II | Thứ Hai Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 23 | draft: 5 | 2026-12-20 |
-| 5202-I-II | Thứ Ba Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | draft: 5 | 2026-12-20 |
-| 5203-I-II | Thứ Tư Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 24 | draft: 5 | 2026-12-20 |
-| 5204-I-II | Thứ Năm tuần XX Thường Niên | ✅ Xong | 5 | 15 | 26 | draft: 5 | 2026-12-20 |
-| 5205-I-II | Thứ Sáu tuần XX Thường Niên | ✅ Xong | 5 | 15 | 21 | draft: 5 | 2026-12-20 |
-| 5206-I-II | Thứ Bảy tuần XX Thường Niên | ✅ Xong | 5 | 15 | 13 | draft: 5 | 2026-12-20 |
+| 5196-I-II | Thứ Bảy Tuần XIX Mùa Thường Niên | ✅ Xong | 5 | 15 | 15 | da-duyet: 5 | 2026-12-20 |
+| 5201-I-II | Thứ Hai Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 23 | da-duyet: 5 | 2026-12-20 |
+| 5202-I-II | Thứ Ba Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 19 | da-duyet: 5 | 2026-12-20 |
+| 5203-I-II | Thứ Tư Tuần XX Mùa Thường Niên | ✅ Xong | 5 | 15 | 24 | da-duyet: 5 | 2026-12-20 |
+| 5204-I-II | Thứ Năm tuần XX Thường Niên | ✅ Xong | 5 | 15 | 26 | da-duyet: 5 | 2026-12-20 |
+| 5205-I-II | Thứ Sáu tuần XX Thường Niên | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-20 |
+| 5206-I-II | Thứ Bảy tuần XX Thường Niên | ✅ Xong | 5 | 15 | 13 | da-duyet: 5 | 2026-12-20 |
 | 5210 |  | 🛠️ Đang làm |  |  |  |  |  |
-| 5210-B | Chúa Nhật XXI Thường Niên, năm B | ✅ Xong | 5 | 15 | 49 | draft: 5 | 2026-12-20 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5210-B | Chúa Nhật XXI Thường Niên, năm B | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-20 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -289,11 +289,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | da-duyet: 3 | 2026-12-17 |
 | 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-19 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
-| 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | draft: 5 | 2026-12-20 |
+| 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
-| 81908 | Thánh Gioan Êuđê, linh mục | ✅ Xong | 2 | 6 | 1 | draft: 2 | 2026-12-20 |
+| 81908 | Thánh Gioan Êuđê, linh mục | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-20 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
