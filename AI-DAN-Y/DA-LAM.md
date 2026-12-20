@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T23:50:39.683Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T23:51:43.094Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 230 · ✅ Xong 359 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 227 · ✅ Xong 360 · 🛠️ Đang làm 5.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -292,6 +292,8 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5276-I-II | Thứ Bảy tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 13 | draft: 5 | 2026-12-20 |
 | 5281-I-II | Thứ Hai tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 14 | draft: 5 | 2026-12-20 |
 | 5282-I-II | Thứ Ba tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 19 | draft: 5 | 2026-12-20 |
+| 5283-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5284-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
@@ -339,6 +341,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | da-duyet: 3 | 2026-12-17 |
 | 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-19 |
 | 81409 | Suy Tôn Thánh Giá | ✅ Xong | 5 | 15 | 26 | da-duyet: 5 | 2026-12-20 |
+| 81410 | Thánh Callistô I, giáo hoàng, tử đạo | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-20 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 81509 | Đức Mẹ Sầu Bi | ✅ Xong | 3 | 9 | 8 | da-duyet: 3 | 2026-12-20 |

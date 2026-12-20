@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-20T23:50:39.683Z",
+ "cap_nhat": "2026-12-20T23:51:43.094Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 230,
-  "xong": 359,
-  "dang-lam": 3
+  "chua": 227,
+  "xong": 360,
+  "dang-lam": 5
  },
  "da_lam": [
   {
@@ -3692,6 +3692,24 @@
    }
   },
   {
+   "thu_muc": "5283-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5284-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
@@ -4296,6 +4314,19 @@
    "van_tay_nguon": "d7247a0198df96f4358d2cfc375be02bcdfe42d20ea744a48e9c0bc67b000a8e",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "81410",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Callistô I, giáo hoàng, tử đạo",
+   "so_goi_y": 1,
+   "so_luan_diem": 4,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-20T23:51:33.641Z",
+   "van_tay_nguon": "19ad2becc4525ebdf9e2c71426f95744984005c2b693d68d7c70b5cdc575c033",
+   "duyet": {
+    "draft": 1
    }
   },
   {
