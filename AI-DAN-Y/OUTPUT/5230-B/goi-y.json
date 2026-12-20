@@ -1,0 +1,811 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5230-B",
+ "celebrationCode": "5230",
+ "ten_le": "Chúa Nhật XXIII Thường Niên năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Số GLHTCG lấy theo Phụ lục I Kim Chỉ Nam, chưa đối chiếu nguyên văn."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đôi tay Thầy thuốc còn chạm đến ta",
+   "chu_de": "Đức Kitô chữa lành toàn thể con người, ngày nay qua các dấu chỉ bí tích.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,33",
+    "doan": "gospel",
+    "trich": "đặt ngón tay vào tai anh và bôi nước miếng vào lưỡi anh"
+   },
+   "luan_de": "Đức Giêsu chữa bằng cử chỉ của thân xác: kéo riêng ra, chạm, ngước mắt, thở dài; lòng thương xót của Thiên Chúa đến gần như thế.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người gặp từng người một",
+     "giai_thich": "Kéo riêng anh ra khỏi đám đông là cử chỉ của sự ưu ái cá vị.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/042.md",
+       "dong": [
+        138,
+        138
+       ],
+       "trich": "Lối Người hành động không có tính cách xa xôi, vô danh, tổng quát",
+       "sha256": "b62b2515d1d86fc2f01fab3054b38b68227dad2a332718cdb66e09c07316b4ac",
+       "bam_dong": "22ae687aca44a45a49261db7d0db8265bbc45158"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/013.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "chúng ta gác bỏ tất cả để gặp gỡ riêng Ngài",
+       "sha256": "818a86f7bfbf991f003cf8e5c50c61bd7160b877d46aa11024e40b9cc45f44f2",
+       "bam_dong": "a979d8279d7173b6167c1fa0a8da6ef2ed976742"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1503-1505",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ hữu hình mang ơn vô hình",
+     "giai_thich": "Thiên Chúa dùng những gì thuộc thân xác để trao ơn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/044.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đều là những cử chỉ \"thuộc thân xác\"",
+       "sha256": "08ffc0ccc76e6430c8060dd26ec5f3fd374caf66d6c8991505709ce78e10ee6f",
+       "bam_dong": "316b5878183a942117ac157dcfc81fd762799b24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-05.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Chúa đem nhân tính hiển- vinh của Người tiếp xúc với chúng ta",
+       "sha256": "e562030ca408e7fbc74ff4afa1f4ec1dd52ab568130a7b9bc81200ebc01bc6d7",
+       "bam_dong": "dcda62e23ec62dbe021810a1def2cd3fe16b2d34"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1151-1152",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng thương xót chạm đến đau khổ",
+     "giai_thich": "Chúa không đứng xa nỗi khổ của con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 7,34",
+       "doan": "gospel",
+       "trich": "Người thở dài và bảo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa thở dài để nói lên sự cảm thông",
+       "sha256": "3780813b8bd53c58244609705614187b99ddd977c4b9816b9cebdfe5839c2206",
+       "bam_dong": "ceaf599227cef91b146ded0cd007acabfa64c8f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/016.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "người Kitô hữu càng không thể dửng dưng",
+       "sha256": "e900f61e62bb4b5d8e81deeed14cf89023bae06bb08ffe329ec58b664eb6405a",
+       "bam_dong": "6c45fe3158c5a4788e8408806190716cc6c54179"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "270-271",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận mình cần được chữa",
+     "giai_thich": "Khiêm tốn nhận bệnh là bước đầu để được lành.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/042.md",
+       "dong": [
+        131,
+        131
+       ],
+       "trich": "bước đầu của niềm tin là nhận biết mình bất lực",
+       "sha256": "b62b2515d1d86fc2f01fab3054b38b68227dad2a332718cdb66e09c07316b4ac",
+       "bam_dong": "ddea665aeab4fae1dee74c00d8c6cf3c8e95f873"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/049.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta cần phải khiêm tốn để lắng nghe Lời Chúa",
+       "sha256": "068e0692bcf8136e2c407654cfcbc19a430e8dbb7b31b85ac7649952f47862f5",
+       "bam_dong": "63d37691ec7210f34325a9290ca58f8050ff5325"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong Thánh lễ, Chúa vẫn chạm đến ta bằng Lời và Mình Máu Người.",
+   "su_diep": "Để Chúa chạm đến chỗ đang đóng kín.",
+   "ap_dung": [
+    "Đến với bí tích Hoà giải.",
+    "Rước lễ cách ý thức, thinh lặng sau đó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hãy mở tai",
+   "chu_de": "Đức tin bắt đầu từ việc lắng nghe Lời Chúa và lắng nghe nhau.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,35",
+    "doan": "gospel",
+    "trich": "tức thì tai anh ta mở ra"
+   },
+   "luan_de": "Tai thính chưa chắc đã nghe; ta cần được Chúa mở để đón Lời và đón anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Điếc vì cứng lòng",
+     "giai_thich": "Nghe Lời Chúa cần mở lòng chứ không chỉ mở tai.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-03.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "không nghe được Lời Chúa vì cứng lòng",
+       "sha256": "555a59e45037ae742f333a5aad0cb489ed74b107090d0ee3d8ba51e5b5c5f8fd",
+       "bam_dong": "5c780012bc1834e3423288376794bea3cd65daac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/005.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "chúng ta cũng điếc và ngọng",
+       "sha256": "baec1e7af61e3b2766cdfeeaf75975225530715711545e6bbf8d5385b24bd539",
+       "bam_dong": "a445370455139f26c3d2224760eebfc647b845aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điếc vì thành kiến và cái tôi",
+     "giai_thich": "Định kiến và ý mình khiến lời người khác không lọt vào.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-03.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Có thứ điếc vì định kiến",
+       "sha256": "555a59e45037ae742f333a5aad0cb489ed74b107090d0ee3d8ba51e5b5c5f8fd",
+       "bam_dong": "8b24ca63ac04919ca647cd793f72318dc205f18b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/013.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "vứt bỏ những cái cũ của chúng ta",
+       "sha256": "818a86f7bfbf991f003cf8e5c50c61bd7160b877d46aa11024e40b9cc45f44f2",
+       "bam_dong": "94a86b21d3167c1248e171a9b8d698e88ad0d364"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghe bằng trái tim trong nhà mình",
+     "giai_thich": "Gia đình hạnh phúc hơn khi vợ chồng cha con biết nghe nhau.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-02.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Cần lắng nghe bằng cả trái tim",
+       "sha256": "53349a698564dcdde8e8b89a95499326181e1976f1ae10b045636b552a1fbe41",
+       "bam_dong": "7d23d1768ef767837cd2c720850bc6fa70f21d51"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/045.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hãy bình tĩnh nghe con trai, con gái bạn",
+       "sha256": "0432e30a38923e09775bcd37eaba5bcde694811190a9462ae366ff43742cc03a",
+       "bam_dong": "62059a6dab1050cb0f31c561da3685ee67b24da9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dành thinh lặng cho Chúa",
+     "giai_thich": "Không tĩnh lại thì khó nghe tiếng Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/045.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ít phút thinh lặng sau khi rước lễ",
+       "sha256": "0432e30a38923e09775bcd37eaba5bcde694811190a9462ae366ff43742cc03a",
+       "bam_dong": "15532f25151b24fcae21d4f735648c6e6c6df150"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/017.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "hãy xả trống mọi cản ngăn",
+       "sha256": "ba5bed2a7b7e0771fda94941a7f7452486e1cb5849597ba9191615a01dbaaa76",
+       "bam_dong": "0af1d9946245fbfecb92305126ac0037d4695cd3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phụng vụ Lời Chúa là giờ tai ta được mở.",
+   "su_diep": "Xin ơn nghe trước khi nói.",
+   "ap_dung": [
+    "Đọc lại bài Tin Mừng ở nhà.",
+    "Nghe một người thân nói hết mà không ngắt lời."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Lưỡi được tháo cởi để làm gì",
+   "chu_de": "Ơn nói được dành để ca tụng Chúa, nói sự thật và xây dựng người khác.",
+   "loi_chua_nen": {
+    "ref": "Mc 7,35",
+    "doan": "gospel",
+    "trich": "lưỡi anh ta được tháo gỡ, và anh nói được rõ ràng"
+   },
+   "luan_de": "Người được chữa nói được rõ ràng; người đã chịu phép rửa cũng được mở miệng cho Chúa và cho anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thưa với Chúa là Cha",
+     "giai_thich": "Phép rửa cho ta khả năng cầu nguyện và chúc tụng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-06.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "khả năng nói, được ban cho ta là sự cầu nguyện",
+       "sha256": "bc6956764c2a31551851b07e68681492181dc100b490c5ef2e4908d19cb69b32",
+       "bam_dong": "d6b9c87254dc26cf239079a0094d541efb5b6c50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chúng ta cũng phải lắng nghe tiếng Chúa qua những giây phút thinh lặng",
+       "sha256": "b6fc47777e878ade5da17ae65aceb87d85105a9489795fa936dfcc941aba1368",
+       "bam_dong": "be6ec2d543f269ac9efba3a10614744f996d9085"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng làm thinh trước bất công",
+     "giai_thich": "Sợ thiệt thòi có thể biến ta thành người câm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/013.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "đã làm thinh trước những bất công",
+       "sha256": "818a86f7bfbf991f003cf8e5c50c61bd7160b877d46aa11024e40b9cc45f44f2",
+       "bam_dong": "bf8e576020492d0fd154dd3e8eb73e474469c000"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-03.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Vì sợ sệt, ta không dám nói lên sự thật",
+       "sha256": "555a59e45037ae742f333a5aad0cb489ed74b107090d0ee3d8ba51e5b5c5f8fd",
+       "bam_dong": "b94d4605d891123ee7dd09ca2e9a9b5c3c47c627"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời hiệp thông, không lời chia rẽ",
+     "giai_thich": "Miệng lưỡi có thể nối kết hay phá đổ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-04.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tai và miệng thay vì dẫn đến sự hiệp thông",
+       "sha256": "8cc48ff826e7b7a0b4e2c62db169648dc0dc0c495655e709ec2b99a936ca067a",
+       "bam_dong": "4457337925816f1b9b6c93a26efe05d7bc23445a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/019.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "thích nghe chuyện xấu của kẻ khác",
+       "sha256": "555840842d19dfd272748f69830d4745a50a9c918ee393e77ad91054926c072e",
+       "bam_dong": "6e0cd16ef577cd8ffd59f26ffd3bc5d2a9187d10"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho người khác mượn miệng lưỡi",
+     "giai_thich": "Tiếp nối việc chữa lành bằng cách nói thay người không có tiếng nói.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/012-tach-04.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chúng ta cho người không biết nói mượn miệng lưỡi của chúng ta",
+       "sha256": "8cc48ff826e7b7a0b4e2c62db169648dc0dc0c495655e709ec2b99a936ca067a",
+       "bam_dong": "e1d31c3c599716cb349feb30e93a7e63ccb27486"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/043.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "thấp cổ bé miệng",
+       "sha256": "bc636bd99afea6b51948d8d687b2a07ea7594d4836849c6db57abcf9a225e418",
+       "bam_dong": "d001550b76c047ecf9b0932d1f04da44e21a4a30"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời đáp và tiếng hát trong Thánh lễ tập cho lưỡi ta ca tụng.",
+   "su_diep": "Dùng tiếng nói cho Chúa và cho người yếu thế.",
+   "ap_dung": [
+    "Mỗi ngày nói một lời khích lệ.",
+    "Dám nói đúng sự thật khi người khác bị oan."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Can đảm lên, Thiên Chúa đến",
+   "chu_de": "Phép lạ cho thấy lời hứa đã đến: một cuộc sáng tạo mới.",
+   "loi_chua_nen": {
+    "ref": "Is 35,4",
+    "doan": "firstReading",
+    "trich": "Can đảm lên, đừng sợ!"
+   },
+   "luan_de": "Lời ngôn sứ nói với dân xao xuyến được thực hiện nơi Đức Giêsu, Đấng làm mọi sự tốt đẹp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hy vọng cho người tuyệt vọng",
+     "giai_thich": "Thiên Chúa đến với người đang mất lối.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Those who are despairing can once more find hope",
+       "sha256": "3e1fa8304dc3cb49a345a99c82803f7097659bf061c855a68a056e0093fca633",
+       "bam_dong": "e15962109fd9e5d6b5de28802939dbd5f0950fd5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "deep trust that God is preparing the earth",
+       "sha256": "bfedb00c184170e946356f64bc5b3fcedca85e0318ada111a549f27e41cbda85",
+       "bam_dong": "a67ec9088356f594f13aded2ce7f4211d9a50cc4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng phải đến đã đến",
+     "giai_thich": "Lời tung hô của đám đông nhận ra thời cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 7,37",
+       "doan": "gospel",
+       "trich": "Người làm cho kẻ điếc nghe được và người câm nói được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/042.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Đấng sắp đến đã đến rồi",
+       "sha256": "b62b2515d1d86fc2f01fab3054b38b68227dad2a332718cdb66e09c07316b4ac",
+       "bam_dong": "d7e9422ed6ffec50759ed4d5bcf4defa134e23fd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/003.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "dấu chỉ về sự sáng tạo mới",
+       "sha256": "3e4167093679a21baffac3d3675867538378b5f1f8a68a4df8981562cc94cb85",
+       "bam_dong": "9cef5e51f34010cf193d71be752b038c1643f38f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin cả khi còn thập giá",
+     "giai_thich": "Đau khổ chưa hết ngay; Chúa ban sức để vác.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/005.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "ban thêm sức cho ta có thể vác nổi",
+       "sha256": "baec1e7af61e3b2766cdfeeaf75975225530715711545e6bbf8d5385b24bd539",
+       "bam_dong": "262a057212cb4b094b1b0f82dada30b201a1f75e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/042.md",
+       "dong": [
+        126,
+        126
+       ],
+       "trich": "Đức tin không thể rút lấy ánh sáng từ con người",
+       "sha256": "b62b2515d1d86fc2f01fab3054b38b68227dad2a332718cdb66e09c07316b4ac",
+       "bam_dong": "0e21c782094c66f7ac74e3d11f0d890714428d1a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được mở ra để loan báo",
+     "giai_thich": "Hết bị trói buộc, người tin hăng say nói về ơn đã nhận.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/018.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "không còn bị ràng buộc bởi những sự sợ hãi",
+       "sha256": "1d0b533d404de988baad2241ac070695035357413cc29f82037afaf5873e2546",
+       "bam_dong": "c9823c105b8fd4dafc2f8f3a26e72161ae4c4c90"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/047.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "qua một đời sống đức tin và phục vụ tận tụy",
+       "sha256": "048796a22e7dc95fd860432dfa101876b5bf12a2058c442a68f17023122a3fd9",
+       "bam_dong": "94e1c3263f0d1a2f6ec11fa6866eb37b6874a5d7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh lễ là lời tạ ơn vì công trình tốt đẹp của Chúa.",
+   "su_diep": "Đừng sợ: Chúa đang làm lại điều đã hư.",
+   "ap_dung": [
+    "Nói một lời nâng đỡ người đang nản.",
+    "Tạ ơn Chúa vì một điều Người đã chữa lành."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đức tin không thiên vị",
+   "chu_de": "Cộng đoàn tin Đức Kitô phải nhìn người nghèo bằng cái nhìn của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Gc 2,1",
+    "doan": "secondReading",
+    "trich": "anh em đừng thiên vị"
+   },
+   "luan_de": "Thánh Giacôbê đặt đức tin trước một chỗ ngồi trong cộng đoàn; Thiên Chúa đã chọn người nghèo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phán đoán theo Thiên Chúa",
+     "giai_thich": "Trọng giàu khinh nghèo là theo tiêu chuẩn thế gian.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "otherwise he is a",
+       "sha256": "cc4da3387b380d66843d3460d1516936ce22677e39b1bd125535880c406743be",
+       "bam_dong": "0ebd586c718e4282ec75f6c78f0cb1fcbf58dbcb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/050.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "totally at variance with God",
+       "sha256": "69a048bddf93483f0cb3f715622e688bb75689d8779f55437030416e39a3d11d",
+       "bam_dong": "9e018d0df32a5054b15c33fedee5fca4a2477a8f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người nghèo được Chúa chọn",
+     "giai_thich": "Ưu ái của Thiên Chúa dành cho kẻ bị gạt ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,5",
+       "doan": "secondReading",
+       "trich": "Không phải Thiên Chúa chọn người nghèo trước mắt thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/015.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "bị gạt ra ngoài lề xã hội nên được Thiên Chúa ưu tiên",
+       "sha256": "aad53fd7ba330e259f46da61b21735b10323ed6d7105029d8453818e36385cf5",
+       "bam_dong": "e886b5cd0a8c23d0bca183afaee92feab43588db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "to vindicate the oppressed",
+       "sha256": "8df3e2b42af4688d8c2233409ff4af09c87d3b0666590a63edf26ab2f3287e3e",
+       "bam_dong": "f5344da75af1e9c87613d9e04917a37c16a31a4e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cộng đoàn không theo thước đo tiền của",
+     "giai_thich": "Cơ cấu Hội Thánh không để của cải chi phối.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "must never dictate the structure of the Church",
+       "sha256": "17d3312598895ff414ae076de76029f44dda962b8024884f8712163837622bcd",
+       "bam_dong": "55722da8c94d4b7a999bc130ac23aa7997e16cb6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/044.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Trong bàn tiệc chúng ta có những một ít chỗ cho người ngoại quốc",
+       "sha256": "08ffc0ccc76e6430c8060dd26ec5f3fd374caf66d6c8991505709ce78e10ee6f",
+       "bam_dong": "32d6da27b28f6e8f9a3ad35331c0fb9a252668e4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trả lại phẩm giá bằng việc làm",
+     "giai_thich": "Đón người khuyết tật và kẻ bị bỏ rơi vào đời sống chung.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/016.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "đã giúp họ có công ăn việc làm",
+       "sha256": "e900f61e62bb4b5d8e81deeed14cf89023bae06bb08ffe329ec58b664eb6405a",
+       "bam_dong": "2d7d85c4be2214035b9a044ba1d3487c3789d335"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-B/048.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "quyền sống với mọi người",
+       "sha256": "b7549265fd953c86070ff3e154c6f671dd77441f8008ec0f774b1f88d91d8502",
+       "bam_dong": "6e258f0ca724c0d437e4717964a1c4629d91b5cc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cùng một bàn tiệc, không ai là khách hạng hai.",
+   "su_diep": "Dành chỗ tốt cho người ít được để ý.",
+   "ap_dung": [
+    "Chào hỏi người đứng riêng ở nhà thờ.",
+    "Giúp một người khuyết tật trong xóm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5230-B/loi-chua.json",
+  "sha256": "20cb204f936e44317ef81149d696042ee01999c021ae8bab2279e39b69aabcb8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 33,
+  "so_doc_lap": 32,
+  "van_tay": "52e6be3c21569cae33f1861e23f054fece7d9e9e62deb37b644634dfa81b8128"
+ },
+ "van_tay_nguon": "e3aade777166579314c1008eaa4517517bde23e8cf76b66c1035192ee27add31",
+ "ghi_luc": "2026-12-20T09:31:03.376Z"
+}
