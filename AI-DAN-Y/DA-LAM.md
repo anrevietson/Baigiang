@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T23:06:21.580Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T23:09:04.399Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 241 · ✅ Xong 350 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 237 · ✅ Xong 351 · 🛠️ Đang làm 4.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -247,7 +247,6 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5204-I-II | Thứ Năm tuần XX Thường Niên | ✅ Xong | 5 | 15 | 26 | da-duyet: 5 | 2026-12-20 |
 | 5205-I-II | Thứ Sáu tuần XX Thường Niên | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-20 |
 | 5206-I-II | Thứ Bảy tuần XX Thường Niên | ✅ Xong | 5 | 15 | 13 | da-duyet: 5 | 2026-12-20 |
-| 5210 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5210-B | Chúa Nhật XXI Thường Niên, năm B | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 5211-I-II | Thứ Hai Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 17 | da-duyet: 5 | 2026-12-20 |
 | 5213-I-II | Thứ Tư Tuần XXI Thường Niên | ✅ Xong | 5 | 15 | 16 | da-duyet: 5 | 2026-12-20 |
@@ -283,6 +282,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5261-I-II | Thứ Hai tuần XXVI Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-20 |
 | 5262-I-II | Thứ Ba tuần XXVI Thường Niên | ✅ Xong | 5 | 20 | 15 | da-duyet: 5 | 2026-12-20 |
 | 5264-I-II | Thứ Năm tuần XXVI Thường Niên (lễ nhớ tùy chọn thánh Giêrônimô) | ✅ Xong | 5 | 23 | 19 | draft: 5 | 2026-12-20 |
+| 5266-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5270-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5271-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5272-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
@@ -315,6 +318,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
 | 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
+| 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | draft: 4 | 2026-12-20 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |

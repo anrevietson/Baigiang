@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-20T23:06:21.580Z",
+ "cap_nhat": "2026-12-20T23:09:04.399Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 241,
-  "xong": 350,
-  "dang-lam": 1
+  "chua": 237,
+  "xong": 351,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -3115,15 +3115,6 @@
    }
   },
   {
-   "thu_muc": "5210",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 16,
-    "trich_y": false,
-    "ban_nhap": false
-   }
-  },
-  {
    "thu_muc": "5210-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXI Thường Niên, năm B",
@@ -3579,6 +3570,42 @@
    }
   },
   {
+   "thu_muc": "5266-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5270-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5271-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5272-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5321-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXII Mùa Thường Niên",
@@ -3992,6 +4019,19 @@
    "van_tay_nguon": "5513ae1a9030a27abea5e449857f3d93d2a49c3af20f62b8e4cea72d6ccdfa81",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "80410",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Phanxicô Assisi, linh mục (4/10)",
+   "so_goi_y": 4,
+   "so_luan_diem": 16,
+   "so_bai_da_doc": 2,
+   "ghi_luc": "2026-12-20T23:08:40.470Z",
+   "van_tay_nguon": "a84a000041bb2be71ef14048f8847864b235c9401b62a50680261bb240e47de0",
+   "duyet": {
+    "draft": 4
    }
   },
   {
