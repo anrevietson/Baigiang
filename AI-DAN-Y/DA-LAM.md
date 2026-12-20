@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T09:32:46.263Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T09:33:32.439Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 270 · ✅ Xong 322.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 269 · ✅ Xong 323.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -295,6 +295,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
+| 80809 | Sinh Nhật Đức Trinh Nữ Maria | ✅ Xong | 3 | 9 | 4 | draft: 3 | 2026-12-20 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
 | 81008 | Thánh Laurensô, Phó tế, Tử đạo | ✅ Xong | 3 | 9 | 4 | da-duyet: 3 | 2026-12-20 |
 | 81102 | Đức Mẹ Lộ Đức. Ngày Quốc tế Bệnh nhân (lễ nhớ tùy chọn) | ✅ Xong | 1 | 3 | 8 | da-duyet: 1 | 2026-12-11 |
