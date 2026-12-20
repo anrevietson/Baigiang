@@ -1,0 +1,601 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5215-I-II",
+ "celebrationCode": "5215",
+ "ten_le": "Thứ Sáu Tuần XXI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tin Mừng dùng chung năm I và II; gợi ý dựa bài đọc I ghi rõ năm."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đèn có dầu",
+   "chu_de": "Được mời chưa đủ: đức tin cần thành việc làm yêu thương để sáng khi Chúa đến.",
+   "loi_chua_nen": {
+    "ref": "Mt 25,3",
+    "doan": "gospel",
+    "trich": "khờ dại mang đèn mà không đem dầu theo"
+   },
+   "luan_de": "Mười cô đều cầm đèn và đều chờ. Khác nhau ở điều đã chuẩn bị bên trong.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mang danh chưa bảo đảm",
+     "giai_thich": "Có tên trong Hội Thánh không tự cho ta chiếc đèn sáng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/027.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "tự xưng mình là Kitô hữu thôi cũng chưa đủ",
+       "sha256": "ad4db5802d1d98eefdef2bfad6302bf290cfd4867831d6c247e47b7aa39ff411",
+       "bam_dong": "5819643771858d13c4238209a0748c539ac34bde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/033.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "không phải có tên trong Giáo Hội",
+       "sha256": "90f7a49f56f5584f6161050de257e3daadfe3368e2454fbd3db2fb90ab374dae",
+       "bam_dong": "6a759c55a52ceb0173d120741a3d7145740c692d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dầu là tình yêu thành việc",
+     "giai_thich": "Sự khôn ngoan của dụ ngôn lộ ra trong hành động tin và yêu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/005.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "sự khôn ngoan phải thể hiện ra bằng việc làm",
+       "sha256": "f34d2c5cd2daae6dfeb859aef5d300693d91701e705d22b5444d5085857d0ed5",
+       "bam_dong": "dc2c3e6020ff13fcbedc4973455df880f2250d02"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/029.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Đức tin đích thực phải được thể hiện thành tình yêu",
+       "sha256": "62d47aad1c8fcb06109f544b8de3f55a2b2a3399aa49ad3958aa9921dac2031f",
+       "bam_dong": "28c3f82b753111a995ab9f7aba3ed150b42eaac7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đổ thêm mỗi ngày",
+     "giai_thich": "Cầu nguyện, Lời Chúa và những việc lành nhỏ giữ đèn khỏi cạn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/028.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "những giếng dầu tiếp tế cho đèn",
+       "sha256": "fbd861157ec400cfd1a78724be851d77ae6f90239ff7639031d48c236ec85039",
+       "bam_dong": "6de47c1aefd62a8508b4d9c6d51ea5762a6004e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/037.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "những việc lành nho nhỏ",
+       "sha256": "d798ec32a8026cdba892a2cc5ef80e34c6e9eff9ba694fb789f22f00a582cb62",
+       "bam_dong": "2845f49c505a4fc85a1230e3d943ffb956e19dff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh lễ là nơi đèn được tiếp dầu trước khi ta ra về.",
+   "su_diep": "Đừng để đèn chỉ là chiếc vỏ.",
+   "ap_dung": [
+    "Mỗi ngày một việc bác ái cụ thể.",
+    "Đọc một đoạn Lời Chúa trước khi ngủ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Phần dầu không ai cho mượn",
+   "chu_de": "Mỗi người phải tự đáp lại Chúa; điều đó không xoá bổn phận giúp nhau lúc này.",
+   "loi_chua_nen": {
+    "ref": "Mt 25,9",
+    "doan": "gospel",
+    "trich": "E không đủ cho chúng em và các chị, các chị ra (nhà) hàng mà mua thì hơn"
+   },
+   "luan_de": "Câu trả lời của các cô khôn không dạy ích kỷ. Có những điều trong đời không ai làm thay được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin của riêng mình",
+     "giai_thich": "Cha mẹ, cộng đoàn nâng đỡ, nhưng không tin thay ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chứ không thể vay mượn hay nhờ người khác làm thay được",
+       "sha256": "a1633993344e0fce6ad53dc8e7a9447cd22ebf9734fb31c8a97fcb877591f019",
+       "bam_dong": "73ac6ec21522415fdbdccf4efe8541bd79588056"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/034.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "không ai có thể giúp ai được",
+       "sha256": "1383b10a7c9a81bb9b6cbd3b3c6f52f98f94155bc8fbfe3402b6184a8fa7d7d5",
+       "bam_dong": "2242da9c16617b0f4ebea542457459b0dc0216ff"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chuẩn bị khi còn thời gian",
+     "giai_thich": "Thời gian Chúa ban là cơ hội hoán cải, đừng để đến phút cuối.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/027.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "là cơ hội cho chúng ta hoán cải đổi đời",
+       "sha256": "ad4db5802d1d98eefdef2bfad6302bf290cfd4867831d6c247e47b7aa39ff411",
+       "bam_dong": "3c335d78ccd125d82ac635d558e144b193bd8f30"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/045.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cách sống của những người gần chết mới nghĩ tới việc linh hồn",
+       "sha256": "5e31802d49d3c01d9e5522cfceb651ac53b74657c8cc58bc0d41b25ee7bcebc7",
+       "bam_dong": "2bc1657c4a6130720e8fe6af23600c773058648f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giúp nhau cho đúng",
+     "giai_thich": "Điều giúp được bây giờ là đánh thức và nâng người khác đứng lên.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/014.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "giúp họ đứng lên",
+       "sha256": "2b3f4d50b2f28a4de59941e2e8aa370183138a0216a970fc52bfe194881e0426",
+       "bam_dong": "9185bd971be54a3307d08e2e3786046676798986"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nên phải luôn sẵn sàng",
+       "sha256": "36b321fdd72531c315a1c62c4ddb663070c232d754d4d183422cd679073789fa",
+       "bam_dong": "60aa3e3fc061a442b625142254547a18c0226fe7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cộng đoàn cùng tuyên xưng, mà mỗi người đều thưa “Tôi tin”.",
+   "su_diep": "Lo phần mình và thức anh em dậy khi còn kịp.",
+   "ap_dung": [
+    "Đi xưng tội nếu đã hoãn lâu.",
+    "Mời một người thân cùng cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chờ Chàng Rể trong yêu thương",
+   "chu_de": "Kitô hữu chờ một Đấng mình yêu, bằng cách chu toàn việc hằng ngày.",
+   "loi_chua_nen": {
+    "ref": "Mt 25,10",
+    "doan": "gospel",
+    "trich": "Những trinh nữ đã sẵn sàng, thì theo chàng rể cùng vào tiệc cưới"
+   },
+   "luan_de": "Chàng rể đến chậm, ai cũng thiếp đi. Đích của sự chờ là tiệc cưới chứ không phải nỗi sợ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đợi chờ là thử tình yêu",
+     "giai_thich": "Chúa đến như người thân đến thăm, ta dọn lòng vì mến.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đợi chờ chính là một cuộc thử nghiệm của tình yêu",
+       "sha256": "0789bc6dacca85ee271c76cec7cddef4550dcc4fdc85444dc32141e613853262",
+       "bam_dong": "dbc957ba1acb1b4e1642631e9e80cdbc1560c487"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/046.md",
+       "dong": [
+        112,
+        112
+       ],
+       "trich": "vì ta mong ước chú rể đến",
+       "sha256": "9222b2e0ab1543af5e5489d522a8fd0c4f40cbf2ae5d5ce4fe7da717decbb491",
+       "bam_dong": "7f2da1e6862961392d75699a995873fdf7948069"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bổn phận cũng là cách chờ",
+     "giai_thich": "Vẫn được nghỉ ngơi; điều cần là làm tròn trách nhiệm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/045.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tỉnh thức là chu toàn trách nhiệm",
+       "sha256": "5e31802d49d3c01d9e5522cfceb651ac53b74657c8cc58bc0d41b25ee7bcebc7",
+       "bam_dong": "8e3b3c53642ad340493ca2ce914a289b3c2ce9bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/036.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "cũng là một cách chuẩn bị đón Chúa",
+       "sha256": "82dbacdd9daf983dd24f04981a5889a201f63fd597d3bc59f71addecf522ecd0",
+       "bam_dong": "6b997bec5ab277a19ad1479b61eb3ac2f307d41c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đối diện cái chết với hy vọng",
+     "giai_thich": "Người sẵn sàng nhìn giờ sau hết như cuộc gặp gỡ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đổi mắt lạc quan tin tưởng và hy vọng",
+       "sha256": "8607d35822bb7670d24438dfa8181cbe639109c59dd236a859bddecfd2ecdc21",
+       "bam_dong": "6d54c2bcaf5622d2eb751d6e6fb84c3b46a060fe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/039.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Sự chết sẽ đặt ta trước cửa Nước Trời",
+       "sha256": "9d01735455580516d7f6ae360b656afc397d917d50ea6b2d485a83366d04e142",
+       "bam_dong": "45e307811f1ccce468541a43dc98ad73ef347c91"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tiệc Thánh Thể là nếm trước tiệc cưới ta đang đợi.",
+   "su_diep": "Làm việc nhỏ hôm nay như đang đợi người mình yêu.",
+   "ap_dung": [
+    "Xét mình và phó thác trước khi ngủ.",
+    "Thăm một người bệnh hay già yếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Nên thánh cả trong thân xác",
+   "chu_de": "Ý Chúa là ta thánh thiện, biết tự chủ và không lợi dụng người khác.",
+   "loi_chua_nen": {
+    "ref": "1 Tx 4,3",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "đây là thánh ý Thiên Chúa, và cũng là sự nên thánh của anh em"
+   },
+   "luan_de": "Sẵn sàng đón Chúa không chỉ là chuyện đời sau; nó chạm đến cách ta đối xử với thân xác mình và người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin là bước đi tới",
+     "giai_thich": "Sống đẹp lòng Chúa rồi vẫn được mời tiến thêm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/046.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đời sống Kitô hữu là đi về phía trước",
+       "sha256": "9222b2e0ab1543af5e5489d522a8fd0c4f40cbf2ae5d5ce4fe7da717decbb491",
+       "bam_dong": "d413a02f03ba9ee9082c39eb26b57ad26c13b206"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu biết kính trọng",
+     "giai_thich": "Tự chủ giúp yêu mà không biến người khác thành đồ dùng, cả trong hôn nhân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/046.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Tình yêu chân thực là đường nên thánh",
+       "sha256": "9222b2e0ab1543af5e5489d522a8fd0c4f40cbf2ae5d5ce4fe7da717decbb491",
+       "bam_dong": "314550ca95859bfb132238cd69396c239864d512"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/030.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Trong sạch có nghĩa là yêu nhau không vì mình",
+       "sha256": "3e079925a8583396f862789d0e7028666b749617a7a719ab9cf372f51e1e9f5b",
+       "bam_dong": "3d14c504c184b130da4f66e488a80d3e2d1f71c3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không xâm phạm anh em",
+     "giai_thich": "Gian dâm, lường gạt, thống trị đều gây bất công; người bị hại cần được bảo vệ.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 4,6",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "đừng ai xâm phạm hay lường gạt quyền lợi anh em mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/046.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "dục tính có thể là một sự \"bóc lột\" người khác",
+       "sha256": "9222b2e0ab1543af5e5489d522a8fd0c4f40cbf2ae5d5ce4fe7da717decbb491",
+       "bam_dong": "6183950bd62038792c85e1eedcf78cf5b10c403d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thân xác rước Chúa vào được gọi trở nên nơi thánh.",
+   "su_diep": "Giữ mình để yêu cho thật.",
+   "ap_dung": [
+    "Dứt một thói quen làm mình mất tự do.",
+    "Ai bị xâm hại hãy tìm người tin cậy giúp đỡ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Khôn ngoan của thập giá",
+   "chu_de": "Điều thế gian cho là dại lại là sức mạnh và khôn ngoan của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 1,23",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "chúng tôi rao giảng Chúa Kitô chịu đóng đinh trên thập giá"
+   },
+   "luan_de": "Dụ ngôn hỏi ai khôn ai dại; thánh Phaolô cho thước đo là Đức Kitô chịu đóng đinh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái khôn bị đảo lộn",
+     "giai_thich": "Tính toán có lợi trước mắt chưa hẳn là khôn trước mặt Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/035.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Sự khôn ngoan của Thiên Chúa thì vô cùng khác với sự ma ranh",
+       "sha256": "31dbbe46809b6741552759b1749b047359c2557d08e44cf74c0eeade9a6a2e78",
+       "bam_dong": "c2354cf52c05b48bc46b3f4315b728186297d987"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/037.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhiều cái dại dột trước mắt người đời lại là cái khôn ngoan trước mặt Thiên Chúa",
+       "sha256": "d798ec32a8026cdba892a2cc5ef80e34c6e9eff9ba694fb789f22f00a582cb62",
+       "bam_dong": "253e1c0b2fc8fba01df892497add55caff8e0861"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lý trí khiêm tốn",
+     "giai_thich": "Thông minh là ơn Chúa; tự mãn mới làm ta đóng cửa trước mầu nhiệm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/046.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Điều mà Phaolô lên án, chính là lòng tự mãn",
+       "sha256": "9222b2e0ab1543af5e5489d522a8fd0c4f40cbf2ae5d5ce4fe7da717decbb491",
+       "bam_dong": "da427acd2af30b9536f9d68919d4e547762815c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống theo lời ban khôn ngoan",
+     "giai_thich": "Yêu và thực hành lời Chúa làm người ta nên khôn.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 1,25",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "sự điên dại của Thiên Chúa thì vượt hẳn sự khôn ngoan của loài người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5215-I-II/032.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Sự khôn ngoan đích thực là sống theo luật Thiên Chúa",
+       "sha256": "dd3c522c763ce7f66b22e61dfea90501fb351d40fcb3a2d7f8c0bea0cf0f6d02",
+       "bam_dong": "67d712f94c34870eb3a79d111b05bbfbf8a67f5d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trên bàn thờ ta tưởng niệm thập giá, nguồn khôn ngoan của người tin.",
+   "su_diep": "Chọn điều đẹp lòng Chúa dù bị cho là dại.",
+   "ap_dung": [
+    "Đứng trước thánh giá vài phút và lắng nghe.",
+    "Chia sẻ đức tin bằng lời đơn sơ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5215-I-II/loi-chua.json",
+  "sha256": "ef66e69357d04b575f68bc46e86b989941b2116d3b5396395a8353d809da3961",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 25,
+  "van_tay": "2d886b7ed36bd169518ac38ce9a4e608e5fad6019fac92eaecce1b47c28a3590"
+ },
+ "van_tay_nguon": "7614c52367b46b4e54dca6d9a14856842895e4111ecf6b2ea961ef55d7e7f6ab",
+ "ghi_luc": "2026-12-20T08:37:08.472Z"
+}
