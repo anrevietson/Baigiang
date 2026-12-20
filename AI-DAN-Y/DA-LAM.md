@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-20T08:34:26.579Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-20T08:34:54.937Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 285 · ✅ Xong 307.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 284 · ✅ Xong 308.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -298,6 +298,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
 | 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
+| 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | draft: 3 | 2026-12-20 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
 | 82607 | Thánh Gioakim và thánh Anna, song thân Đức Maria | ✅ Xong | 1 | 4 | 2 | da-duyet: 1 | 2026-12-19 |
