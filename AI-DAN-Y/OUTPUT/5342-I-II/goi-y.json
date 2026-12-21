@@ -1,0 +1,726 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5342-I-II",
+ "celebrationCode": "5342",
+ "ten_le": "Thứ Ba tuần XXXIV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc II năm II chủ yếu từ bài Quesson và chú giải tiếng Anh ngắn. Chuyện kể và tin tức không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5342-I-II/002.md",
+   "ly_do": "Thư Hội đồng Giám mục, chuyện linh mục truyền giáo"
+  },
+  {
+   "duong_dan": "5342-I-II/003.md",
+   "dong": [
+    16,
+    20
+   ],
+   "ly_do": "Thống kê thầy bói và chuyện Tổng thống"
+  },
+  {
+   "duong_dan": "5342-I-II/006.md",
+   "ly_do": "Ý trùng bài 012"
+  },
+  {
+   "duong_dan": "5342-I-II/007.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Tin thời sự"
+  },
+  {
+   "duong_dan": "5342-I-II/011.md",
+   "dong": [
+    30,
+    34
+   ],
+   "ly_do": "Chuyện Huxley"
+  },
+  {
+   "duong_dan": "5342-I-II/025.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5342-I-II/027.md",
+   "ly_do": "Chú giải ngắn về diễn từ cánh chung"
+  },
+  {
+   "duong_dan": "5342-I-II/028.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5342-I-II/030.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5342-I-II/032.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5342-I-II/040.md",
+   "ly_do": "Trùng bài 011"
+  },
+  {
+   "duong_dan": "5342-I-II/041.md",
+   "ly_do": "Trùng bài 011"
+  },
+  {
+   "duong_dan": "5342-I-II/042.md",
+   "ly_do": "Trùng bài 005"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng sợ, đừng bị lừa: làm chứng giữa biến cố",
+   "chu_de": "Chúa dặn các môn đệ coi chừng kẻ mạo danh và đừng sợ chiến tranh, loạn lạc.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,9",
+    "doan": "gospel",
+    "trich": "các con đừng sợ"
+   },
+   "luan_de": "Những biến cố chưa phải là hết; Kitô hữu sống không sợ hãi, làm chứng và nhìn mọi sự trong mầu nhiệm Vượt qua.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng theo dấu chỉ giả",
+     "giai_thich": "Chúa không cho biết dấu chỉ rõ ràng và khuyên chớ tin những dấu chỉ người ta đưa ra về tận thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,8",
+       "doan": "gospel",
+       "trich": "Các con hãy ý tứ kẻo bị người ta lừa dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài khuyên người ta chớ tin vào những dấu chỉ mà người này người nọ đưa ra cho rằng sắp tận thế",
+       "sha256": "55657858329584070e247c591b4744781d9c4a15163b25bcd79c68b706e65c1a",
+       "bam_dong": "b83b1e84b7a0c7debdaebf2ccf141ef04e31b575"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không bị lừa phỉnh",
+     "giai_thich": "Mỗi ngày sống trong thái độ không bị lừa bởi những cứu thế giả.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        126,
+        126
+       ],
+       "trich": "không để mình bị lừa phỉnh bởi những thứ cứu thế giả",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "b43f9e0269ccfee50610001b67bb83c45348b433"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống để không phải sợ",
+     "giai_thich": "Chắc chắn có ngày Chúa trở lại; điều cần là sống sao để ngày ấy không làm ta sợ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,9",
+       "doan": "gospel",
+       "trich": "các con đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/003.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "chắc chắn có ngày Chúa trở lại, và phải biết sống thế nào đề ngày đó đến với chúng ta mà chúng ta không phải sợ hãi",
+       "sha256": "bd82646e6c997e27ba80c368af5e2b14a47900a521dc1a6bb6c1de4c6119ae9c",
+       "bam_dong": "558ac00b79d8bc890d4ed1c83b140a69a9b65913"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dấn thân làm chứng",
+     "giai_thich": "Thời hiện tại là thời Kitô hữu làm chứng cho Chúa bất chấp gian nan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Thời gian hiện tại là thời gian người Kitô hữu phải dấn thân làm chứng cho Chúa",
+       "sha256": "e09a9aac713d0f8a2612511a552f10b7ab8ba1f769be9543e3f3b0d2dd4804ca",
+       "bam_dong": "73861a9faed0d2a77da1bb140143618f14b6c963"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Định luật Vượt qua",
+     "giai_thich": "Nhìn nghịch cảnh trong mầu nhiệm Vượt qua: có đau khổ mới vinh quang, có chết mới sống lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Có đau khổ mới vinh quang, có chết mới sống lại, đó là định luật của Vượt qua",
+       "sha256": "c3d28c9019cd91a9ff661ac56e44576b82d83b9119a8c5def19bbe09361bd626",
+       "bam_dong": "b0e68703d98b0218918a1f5d34174540a86d31cb"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,8-11, chung cho năm I và II.",
+   "su_diep": "Không sợ, không bị lừa, làm chứng.",
+   "ap_dung": [
+    "Từ chối chia sẻ tin đồn về ngày tận thế, thay vào đó cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không còn hòn đá nào trên hòn đá nào: xây trên nền đá đức tin",
+   "chu_de": "Đền thờ tráng lệ cũng bị tàn phá.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,6",
+    "doan": "gospel",
+    "trich": "Những gì các con nhìn ngắm đây, sau này sẽ đến ngày không còn hòn đá nào nằm trên hòn đá nào mà chẳng bị tàn phá"
+   },
+   "luan_de": "Mọi công trình đẹp nhất của con người đều mong manh; chỉ vẻ đẹp tâm hồn và niềm tin vào Thiên Chúa mới bền.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đền thờ vững chắc vẫn đổ",
+     "giai_thich": "Đền thờ là nơi nương tựa vững chắc, mà Chúa nói sẽ có ngày bị tàn phá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thế mà Chúa Giêsu lại tuyên bố sẽ có ngày nó bị tàn phá, không còn tảng đá nào trên tảng đá nào",
+       "sha256": "b4c83fa7db9c86f4d2deeff83d19ea03ea3c6891f034207774f5455bcc0b988d",
+       "bam_dong": "b2c1e337572596a050c0147b35068b1fc8acc54e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công trình đẹp cũng mong manh",
+     "giai_thich": "Cảnh đền thờ là biểu tượng sự mỏng manh của những công trình đẹp nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "Đây là biểu tượng sự mỏng manh, già cỗi của những công trình đẹp đẽ nhất do con người thiết lập",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "d55baadbceec2d78e7500e1dc1998e65d9e94f17"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chẳng có gì bền ở thế gian",
+     "giai_thich": "Mọi công trình, kể cả Đền thờ, đều có ngày sụp đổ; nên nghĩ đến những vấn đề cuối cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Mọi công trình con người xây dựng, dù cho kiên cố và quý giá đến đâu đi nữa, kể cả Đền thờ Giêrusalem... tất cả đều sẽ có ngày sụp đổ",
+       "sha256": "55657858329584070e247c591b4744781d9c4a15163b25bcd79c68b706e65c1a",
+       "bam_dong": "755480e654520c9c59a36a1ae50e9d3a8887e1e5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nền đá đức tin",
+     "giai_thich": "Phải xây cuộc đời trên nền đá đức tin chứ không trên đá của con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta phải xây dựng cuộc đời trên nền đá đức tin",
+       "sha256": "98b48335bb5cf3187d124e3a1ebde1d0ee69483b27329f9be25acf5739529908",
+       "bam_dong": "b5fb9e909b59b89d8a52b60690847ea5f2733cc4"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vẻ đẹp tâm hồn",
+     "giai_thich": "Chỉ vẻ đẹp tâm hồn và sự thánh thiện mới không có gì phá huỷ, được tô điểm bằng yêu thương và phục vụ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/011.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Chỉ có vẻ đẹp của tâm hồn, chỉ có sự thánh thiện mới không có gì phá huỷ",
+       "sha256": "55657858329584070e247c591b4744781d9c4a15163b25bcd79c68b706e65c1a",
+       "bam_dong": "8885cfc2db15dc62f756c0bd956181ef7d1c8cc2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,5-6.",
+   "su_diep": "Xây đời trên điều không phai.",
+   "ap_dung": [
+    "Xét xem mình đang bám vào điều gì dễ phai tàn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đền thờ mới: Chúa phục sinh và tâm hồn mỗi người",
+   "chu_de": "Đền thờ bị phá để Chúa hiện rõ trong chính Con của Ngài.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,6",
+    "doan": "gospel",
+    "trich": "Những gì các con nhìn ngắm đây, sau này sẽ đến ngày không còn hòn đá nào nằm trên hòn đá nào mà chẳng bị tàn phá"
+   },
+   "luan_de": "Đền thờ cũ qua đi vì khước từ Đấng Thiên Sai; đền thờ mới là Đức Kitô phục sinh và mỗi Kitô hữu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vì khước từ Đấng được sai đến",
+     "giai_thich": "Chúa Giêsu tiên báo đền thờ tan hoang vì dân khước từ Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đến lượt Chúa Giêsu tiên báo Đền thờ bị phá hủy tan hoang vì Do Thái khước từ Người là Đấng được Thiên Chúa sai đến",
+       "sha256": "044a9f638a265eac421bd3b01891eefdd385a87351ef03ef56c2202a43ea6e29",
+       "bam_dong": "9e020515931b5ad1f0cfd17e62c081a95729a66c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đền thờ mới và duy nhất",
+     "giai_thich": "Chúa Giêsu phục sinh là đền thờ mới và duy nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đức Giê-su phục sinh là đền thờ, đền thờ mới và duy nhất",
+       "sha256": "1f48c63fe176c3756c217b284e5e1cf967795add1ef20c07345660c585c2bfd5",
+       "bam_dong": "6ec0fc439ca56be9eda34938c98218c1a3b41f90"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi Kitô hữu là đền thờ",
+     "giai_thich": "Mỗi Kitô hữu và toàn Giáo hội là đền thờ mới Thiên Chúa ngự.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Mỗi Ki-tô hữu và toàn bộ mọi Ki-tô hữu hình thành Giáo hội, là đền thờ mới để Thiên Chúa ngự",
+       "sha256": "1f48c63fe176c3756c217b284e5e1cf967795add1ef20c07345660c585c2bfd5",
+       "bam_dong": "4bd6e0a82803e1859687d623dec547e47070451c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tìm Chúa nơi con tim",
+     "giai_thich": "Phải tìm Thiên Chúa trong con tim mỗi người trước hết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chính trong con tim mỗi người phải đi tìm Thiên Chúa trước hết",
+       "sha256": "1f48c63fe176c3756c217b284e5e1cf967795add1ef20c07345660c585c2bfd5",
+       "bam_dong": "882e0a5f504649378f9228232ec8939b90a4b52e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bàn tiệc Thánh Thể",
+     "giai_thich": "Bàn tiệc Thánh Thể là mầu nhiệm của lịch sử bước chân Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Bàn tiệc Thánh thể là mầu nhiệm của lịch sử bước chân Ngài",
+       "sha256": "98b48335bb5cf3187d124e3a1ebde1d0ee69483b27329f9be25acf5739529908",
+       "bam_dong": "6267034f55756df127911fb984185e48cf0bff0c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,5-6.",
+   "su_diep": "Chúa ngự nơi ta.",
+   "ap_dung": [
+    "Dành vài phút tĩnh lặng cầu nguyện nơi tâm hồn như nơi đền thờ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Tảng đá làm đổ bức tượng (Đn 2,31-45)",
+   "chu_de": "Các đế quốc đều đổ trước tảng đá không do tay người làm.",
+   "loi_chua_nen": {
+    "ref": "Đn 2,34",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "tảng đá ấy rớt trúng chân tượng nửa sắt nửa sành, làm nó đổ nát tan tành"
+   },
+   "luan_de": "Các đế quốc trần gian rực rỡ nhưng chân bằng đất; Thiên Chúa dựng nước đời đời, và Chúa Giêsu là đá ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đế quốc chân đất sét",
+     "giai_thich": "Các đế quốc tự tin vững chắc nhưng chân đất sét, một tảng đá nhỏ cũng đủ làm đổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Đn 2,34",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "tảng đá ấy rớt trúng chân tượng nửa sắt nửa sành, làm nó đổ nát tan tành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Các đế quốc trần gian tự tin là rất vững chắc",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "68dc407acde64961428eaa7ee6894aebdb1a0193"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa dẫn dắt lịch sử",
+     "giai_thich": "Dầu việc gì xảy ra, Thiên Chúa vẫn dẫn dắt lịch sử.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Dầu việc gì xảy ra, Thiên Chúa vẫn dẫn dắt lịch sử, và chương trình của Người vẫn tiến hành và sẽ thành công",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "b60b34eedc4a2766db3d32daf85383f646bfc8ce"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vương quốc vĩnh cửu",
+     "giai_thich": "Các vương quốc nối tiếp chuẩn bị cho vương quốc đời đời của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Sự nối tiếp nhau của các vương quốc trần gian, chuẩn bị một",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "9464544e85124c7a384d2079181931534182b443"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa Giêsu là đá",
+     "giai_thich": "Chúa Giêsu đã dùng sấm ngôn này cho chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Chúa Giêsu đã biết sấm ngôn này. Người dùng nó cho mình",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "664602a3f8bae57b091a2fb9f9155511a5f5f8eb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đặt lòng tin vào Chúa bất biến",
+     "giai_thich": "Sự bền vững là lòng tin và trung kiên đặt vào Thiên Chúa trường tồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nếu không phải là lòng tin, sự trung kiên của chúng ta đặt vào một Thiên Chúa trường tồn bất biến",
+       "sha256": "98b48335bb5cf3187d124e3a1ebde1d0ee69483b27329f9be25acf5739529908",
+       "bam_dong": "5413d507b37d859382eb8466990d7b9c9cedda74"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Đn 2,31-45); bài 005 và 009 nối bài đọc I với Tin Mừng.",
+   "su_diep": "Nước của Chúa tồn tại mãi.",
+   "ap_dung": [
+    "Phó thác một lo lắng chính trị hay xã hội cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Mùa gặt cuối năm (Kh 14,14-19)",
+   "chu_de": "Đấng như Con Người ngồi trên mây cầm liềm gặt mùa đã chín.",
+   "loi_chua_nen": {
+    "ref": "Kh 14,14",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "trên đám mây có ai ngồi giống như Con Người, đầu đội triều thiên bằng vàng và tay cầm liềm sắc bén"
+   },
+   "luan_de": "Hình ảnh gặt lúa và hái nho nói về phán xét; cuối năm là lúc nhìn lại chất lượng đời sống và đức tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đám mây của Thiên Chúa",
+     "giai_thich": "Đám mây tượng trưng sự hiện diện của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 14,14",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "trên đám mây có ai ngồi giống như Con Người, đầu đội triều thiên bằng vàng và tay cầm liềm sắc bén"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đám mây tượng trưng cho sự hiện diện của Thiên Chúa",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "d5271c4d2426c5b136a112591ba542a1e46e78c6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin sai thợ gặt",
+     "giai_thich": "Xin Chúa sai thợ đến mùa gặt và biến ta thành thợ gặt ngay nơi mình sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Lạy Chúa, xin sai các thợ đến mùa gặt của Người!",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "1f7e13617381d4bc7b0ec660bc48b1b01597f3d7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mùa gặt và mùa nho",
+     "giai_thich": "Hai biểu tượng trái nghịch: người lành gặt trong hoan lạc, kẻ dữ bị nghiền nát.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/005.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Các kẻ lành được gặt hái trong niềm hoan lạc. Còn các kẻ dữ bị nghiền nát, phải lãnh án phạt",
+       "sha256": "1cc3b0f0899e431995327553a9b87d8e016dacd3ef5ed6397e9af2858a297734",
+       "bam_dong": "087f204a237ef97b8d8467c66bf2f3c672c544bf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cuối năm phụng vụ",
+     "giai_thich": "Chú giải: cuối năm khiến ta dừng lại xem đời sống và đức tin sẽ đặt ta vào đâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The end of the year is the time that makes us all pause and ponder",
+       "sha256": "42072c643eaaa50f94aadc8dd42532010d75275ae33f0866036995eba3db7408",
+       "bam_dong": "44aa050c4d7e26c1f099eeb8a59eb21608bbe0f8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thiên Chúa của lòng thương xót ở đâu",
+     "giai_thich": "Chú giải: hình ảnh bàn đạp nho làm ta tự hỏi về Thiên Chúa của lòng thương xót.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5342-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Where is the God of mercy?",
+       "sha256": "42fce0ddc2146d3ba89130fae3100b226de98e0665d2d115178b90b0a7c336fd",
+       "bam_dong": "93c263ceedbe05e012d8149e8734f88fdc2af3da"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Kh 14,14-19); bài 005 là Quesson, 029 và 031 là chú giải tiếng Anh ngắn.",
+   "su_diep": "Sống đời xứng với mùa gặt của Chúa.",
+   "ap_dung": [
+    "Cuối năm, xét lại điều mình sẽ mang đến mùa gặt."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5342-I-II/loi-chua.json",
+  "sha256": "8192ac6fc19731cbb47c7aee2f2f81a3615be62192b4aa7e8fcbc9b778c309e0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 18,
+  "van_tay": "e3a1ae52f0ca3774023a391a5e032da1d5b15241e72c5aebe286887b0c426844"
+ },
+ "van_tay_nguon": "5de0f58a48853672466d5159eed871a8fb602f4e8aa9a5f814072bf1f2a7bb42",
+ "ghi_luc": "2026-12-21T02:44:30.340Z"
+}
