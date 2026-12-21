@@ -1,0 +1,750 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5341-I-II",
+ "celebrationCode": "5341",
+ "ten_le": "Thứ Hai tuần XXXIV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Chuyện kể và tin tức không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5341-I-II/002.md",
+   "ly_do": "Chuyện Phật, Tổng thống Wilson, tấm thảm; không dùng"
+  },
+  {
+   "duong_dan": "5341-I-II/003.md",
+   "ly_do": "Bài đặt vào Năm Thánh 1999, tin thời sự"
+  },
+  {
+   "duong_dan": "5341-I-II/001.md",
+   "dong": [
+    22,
+    22
+   ],
+   "ly_do": "Chuyện hai em thiếu nhi"
+  },
+  {
+   "duong_dan": "5341-I-II/004.md",
+   "dong": [
+    18,
+    36
+   ],
+   "ly_do": "Chuyện Tổng thống Wilson"
+  },
+  {
+   "duong_dan": "5341-I-II/006.md",
+   "dong": [
+    82,
+    126
+   ],
+   "ly_do": "Trùng bài 037"
+  },
+  {
+   "duong_dan": "5341-I-II/008.md",
+   "dong": [
+    16,
+    16
+   ],
+   "ly_do": "Tin tham nhũng Hàn Quốc"
+  },
+  {
+   "duong_dan": "5341-I-II/009.md",
+   "dong": [
+    14,
+    16
+   ],
+   "ly_do": "Trùng bài 008"
+  },
+  {
+   "duong_dan": "5341-I-II/035.md",
+   "dong": [
+    25,
+    26
+   ],
+   "ly_do": "Chuyện em bé 13 tuổi"
+  },
+  {
+   "duong_dan": "5341-I-II/036.md",
+   "dong": [
+    13,
+    16
+   ],
+   "ly_do": "Chuyện Tổng thống Wilson"
+  },
+  {
+   "duong_dan": "5341-I-II/036.md",
+   "dong": [
+    21,
+    49
+   ],
+   "ly_do": "Các bài khác trong bài"
+  },
+  {
+   "duong_dan": "5341-I-II/037.md",
+   "dong": [
+    35,
+    49
+   ],
+   "ly_do": "Bài của ngày hôm sau"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cho đi tất cả: lòng quảng đại thật",
+   "chu_de": "Bà góa nghèo bỏ hai đồng tiền nhỏ, nhiều hơn mọi người vì bà dâng tất cả những gì bà có.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,3",
+    "doan": "gospel",
+    "trich": "bà goá nghèo khó này đã bỏ vào hòm tiền nhiều hơn mọi người"
+   },
+   "luan_de": "Quảng đại không đo bằng số tiền, mà bằng việc cho đi cả điều mình cần để sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cho mà không tính toán",
+     "giai_thich": "Cử chỉ của bà góa là một định nghĩa cụ thể của lòng quảng đại: trao ban chính bản thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,4",
+       "doan": "gospel",
+       "trich": "bà đã dâng tất cả những gì bà có để nuôi sống mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "quảng đại chính là cho mà không tính toán",
+       "sha256": "eb9ff883e603a9abd82da714ffc819b61e8eb22d322bda07f311ac6645142843",
+       "bam_dong": "2017db1c95cf61cd9d31efdb1bb97899e94842ae"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho khi túng thiếu",
+     "giai_thich": "Lòng quảng đại đáng giá nhất là cho lúc chính mình đang thiếu thốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Lòng quảng đại đáng giá thật khi cho lúc lâm cảnh túng quẫn",
+       "sha256": "15ee3304293650af1257a22946f7f10d661db26783df4bb4915f7ea7f02aa046",
+       "bam_dong": "103e132d5056ec6468796f9f059b472b87c49c27"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho điều mình cần",
+     "giai_thich": "Cho đi không phải của dư thừa mà là điều đang cần thiết, đó cũng là cho chính bản thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,4",
+       "doan": "gospel",
+       "trich": "mọi người kia lấy của dư thừa mà dâng cho Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/035.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Cho đi không phải của dư thừa mà là chính cái mình đang cần thiết",
+       "sha256": "7fd28dadd4aa03b6eff4d5835bdbe945cef13ce9f4d69a76ece109d1603bed35",
+       "bam_dong": "ce8962f0305ad094ff60aba0a7c7058e75748a5e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đồng xu cuối cùng",
+     "giai_thich": "Bà là gương cho người nghèo hôm nay: tuy nghèo vẫn cố gắng yêu mến Chúa hết mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "dâng cho Chúa đến đồng xu cuối cùng, những đồng xu cần thiết cho cuộc sống",
+       "sha256": "f7d9ee57fe18366a87019dc69d18065f6f8804297a7a7970b2e54c6b765d359a",
+       "bam_dong": "389826ee32824798129eb39cd72e05c6de1eefcc"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Báo trước hy lễ của Chúa",
+     "giai_thich": "Chú giải: bà góa dâng cả kế sinh nhai báo trước hy lễ của chính Chúa Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The widow who puts in her whole living, prefigures the sacrifice of Jesus himself",
+       "sha256": "20018acf93e34e52cb6b9feb82120829104dceb0c2d5890a8d65d21f7e3c1592",
+       "bam_dong": "47719275ca50852ba10c769e198e2201f07c8239"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,1-4, chung cho năm I và II.",
+   "su_diep": "Cho đến hết.",
+   "ap_dung": [
+    "Dành một phần thật sự cần thiết của mình cho người túng thiếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa nhìn khác: của ít lòng nhiều",
+   "chu_de": "Chúa Giêsu nhìn lòng người, không nhìn số tiền.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,1-3",
+    "doan": "gospel",
+    "trich": "bà goá nghèo khó này đã bỏ vào hòm tiền nhiều hơn mọi người"
+   },
+   "luan_de": "Thiên Chúa đánh giá khác ta; việc nhỏ làm vì mến trở nên lớn lao.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bề ngoài hay làm ta lầm",
+     "giai_thich": "Người quảng đại nhất không hẳn là người bỏ nhiều tiền nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Những người quảng đại nhất không hẳn là những người bỏ nhiều tiền nhất vào thùng dâng cúng",
+       "sha256": "15ee3304293650af1257a22946f7f10d661db26783df4bb4915f7ea7f02aa046",
+       "bam_dong": "b2f4d55fcdfcc3c1ee4716842e8b31954edb1560"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái nhìn của Thiên Chúa",
+     "giai_thich": "Người giàu có vẻ dâng lễ vật lớn hơn, nhưng Chúa Giêsu thấy bà góa bỏ nhiều hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/037.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa nhìn khác chúng ta",
+       "sha256": "ca2ca987577fe75822ee37da993da74b013e518bc3fc1790c610076a55075e16",
+       "bam_dong": "18121a80e6098476faca539c93a540f73602a97f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mặc lấy cái nhìn của Chúa",
+     "giai_thich": "Ta cần đổi cách nhìn từng chút để mặc lấy cái nhìn của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/037.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chúng ta cần thay đổi cách nhìn để dần dần mặc lấy cái nhìn của Thiên Chúa",
+       "sha256": "ca2ca987577fe75822ee37da993da74b013e518bc3fc1790c610076a55075e16",
+       "bam_dong": "0b6ac9c3572098e576e1bdf6ac80fd94856eeb5e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc nhỏ thành phi thường",
+     "giai_thich": "Việc tầm thường làm vì lòng mến chân thành sẽ trở nên lớn lao.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/004.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "những việc tầm thường nhỏ bé đó sẽ trở nên phi thường và lớn lao, nếu chúng ta biết làm vì lòng mến chân thành",
+       "sha256": "a4c6d283b305eab4d3b3a6f903c3d5d6d6ee13f35eaddeb02bf1b991760c0d6c",
+       "bam_dong": "c4354b9ced4774401dd7536b88fb08969d588d44"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lễ vật nhỏ, giá trị lớn",
+     "giai_thich": "Lễ vật càng đơn sơ dưới mắt đời càng có giá trị trước mắt Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/036.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Những lễ vật càng đơn sơ nhỏ bé dưới mắt người đời lại càng có giá trị trước mắt Thiên Chúa",
+       "sha256": "48a88549af46a63b98ef6f7b0f39dde13385c155804cd97733e9f893bcfeeb1c",
+       "bam_dong": "5b92003414651d5fda59ae926d5e8329e8a73667"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,1-4.",
+   "su_diep": "Chúa nhìn thấu tấm lòng.",
+   "ap_dung": [
+    "Làm một việc nhỏ âm thầm hôm nay chỉ vì mến Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thiên Chúa quảng đại: cho mà không tính toán",
+   "chu_de": "Bà góa là hình ảnh của chính Thiên Chúa, Đấng trao ban cả bản thân.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,4",
+    "doan": "gospel",
+    "trich": "bà đã dâng tất cả những gì bà có để nuôi sống mình"
+   },
+   "luan_de": "Đối nghịch với cho để được cho lại, Thiên Chúa trao chính Ngài; ta được mời làm nhân chứng của tình yêu ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cho để được cho lại",
+     "giai_thich": "Hối lộ và tham nhũng đều do động lực cho để được cho lại, làm tình người khô héo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "cả hai đều được thúc đẩy bởi cùng một động lực là cho để được cho lại",
+       "sha256": "eb9ff883e603a9abd82da714ffc819b61e8eb22d322bda07f311ac6645142843",
+       "bam_dong": "0c383b5fbad7281a31e8022b4cddb8c98df37ad4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thích nhận hơn cho",
+     "giai_thich": "Con người thường thích nhận hơn cho; có cho cũng để nhận lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/035.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Con người thường thích nhận hơn cho ; có cho thì cũng để nhận lại",
+       "sha256": "7fd28dadd4aa03b6eff4d5835bdbe945cef13ce9f4d69a76ece109d1603bed35",
+       "bam_dong": "54e4bb472b237f2c549e8dcfea58747e58d124ae"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa trao chính Ngài",
+     "giai_thich": "Bà góa là hình ảnh của Thiên Chúa, Đấng không chỉ ban của cải mà còn trao chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ngài không chỉ ban tặng cho chúng ta của cải và ân huệ mà còn trao ban chính Ngài cho chúng ta",
+       "sha256": "eb9ff883e603a9abd82da714ffc819b61e8eb22d322bda07f311ac6645142843",
+       "bam_dong": "07a346ec80bdb4bce5d6a37912233701ce1c7a8c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu đến bị tổn thương",
+     "giai_thich": "Mẹ Têrêsa nhắc: yêu thương đích thực là yêu đến độ bị tổn thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Yêu thương đích thực là yêu thương đến độ bị tổn thương",
+       "sha256": "253944fe86bcc9e57ba8ee5033cdc9e9813bca08f3a3344e5d87311b7a6bf895",
+       "bam_dong": "b7c3f478d629f0714b387f265dceeafd2cd8f264"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Người giàu có dâng quá dư thừa?",
+     "giai_thich": "Tự hỏi bao nhiêu người giàu dâng cúng nhiều hơn phần dư thừa của họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/011.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Có bao nhiêu người giàu dâng cúng nhiều hơn cái dư thừa của họ",
+       "sha256": "15ee3304293650af1257a22946f7f10d661db26783df4bb4915f7ea7f02aa046",
+       "bam_dong": "3b6b2851ab289e45d74cbe5339e9d04c790a0aca"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,1-4.",
+   "su_diep": "Trao ban như Thiên Chúa.",
+   "ap_dung": [
+    "Tập cho đi một lần không mong được đáp lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Trung thành với Chúa như bốn thiếu niên (Đn 1)",
+   "chu_de": "Bốn thiếu niên Giuđa chọn lương thực là lề luật Chúa thay vì cao lương mỹ vị của vua.",
+   "loi_chua_nen": {
+    "ref": "Đn 1,15",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Sau mười ngày, nét mặt bốn cậu trở nên xinh tươi béo tốt hơn mọi thiếu niên dùng lương thực của nhà vua"
+   },
+   "luan_de": "Như bà góa dâng cả những gì mình có, bốn thiếu niên chọn sống theo Lời Chúa; cách sống ấy không làm ta thiệt thòi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bốn thiếu niên và bà góa",
+     "giai_thich": "Thái độ của bốn thiếu niên được lặp lại đơn giản hơn nơi bà góa.",
+     "kinh_thanh": [
+      {
+       "ref": "Đn 1,15",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Sau mười ngày, nét mặt bốn cậu trở nên xinh tươi béo tốt hơn mọi thiếu niên dùng lương thực của nhà vua"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thái độ của bốn thiếu niên ấy được lặp lại dưới một hình thái đơn giản hơn trong thái độ của người đàn bà góa",
+       "sha256": "12194120f56f8508048c60c24b80ede8024b95dea499a921a147237ab68e6274",
+       "bam_dong": "5836d9fc6fe0bc75b43789ce9c71d4b728ef3b6e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chứng nhận trong từng quyết định",
+     "giai_thich": "Họ được giải thoát nhờ Chúa chứng nhận trong từng quyết định của đời họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Bốn thiếu niên đã được giải thoát không phải bởi sự can thiệp kỳ diệu nào",
+       "sha256": "12194120f56f8508048c60c24b80ede8024b95dea499a921a147237ab68e6274",
+       "bam_dong": "e52cfbe41e0f6f272d94ee63f70730f12ae7eeae"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cậy vào ân huệ Chúa",
+     "giai_thich": "Họ tin quyền năng Chúa hơn của ăn của uống do vua ấn định.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/010.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Họ tin vào quyền năng của Thiên Chúa, cậy dựa vào ân huệ của Thiên Chúa để sống hơn là vào của ăn của uống do nhà vua ấn định",
+       "sha256": "12194120f56f8508048c60c24b80ede8024b95dea499a921a147237ab68e6274",
+       "bam_dong": "1774be34d657c4d17b6bc83f1362c39e2f4af37c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chi tiết ta dễ nhượng bộ",
+     "giai_thich": "Tự hỏi hôm nay ta bị cám dỗ chấp nhận chi tiết nào trong việc thường ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/006.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Đâu là những chi tiết tôi bị cám dỗ chấp nhận",
+       "sha256": "53b924ddc3d82dd3aa31cbaf0ec8c28ddc07c61f17cb156daa6232256f37f713",
+       "bam_dong": "dd38069a9818984f3f8bb7374b9dbdd90daaf245"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sống theo Chúa không thiệt thòi",
+     "giai_thich": "Cách sống theo Chúa Kitô làm người ta triển nở, không hạn chế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/006.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "chính cách sống ấy kiến tạo cho con người đàn ông và đàn bà thành những người",
+       "sha256": "53b924ddc3d82dd3aa31cbaf0ec8c28ddc07c61f17cb156daa6232256f37f713",
+       "bam_dong": "a68db1e6534e409fb48c49b198d12d2644b6fc43"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Đn 1,1-20); bài 010 và 006 nối bài đọc I với Tin Mừng.",
+   "su_diep": "Trung thành trong chi tiết nhỏ.",
+   "ap_dung": [
+    "Chọn một thói quen nhỏ để tỏ lòng trung thành với Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Những người theo Con Chiên (Kh 14,1-5)",
+   "chu_de": "Một trăm bốn mươi tư ngàn người mang tên Con Chiên và Cha Con Chiên trên trán.",
+   "loi_chua_nen": {
+    "ref": "Kh 14,1",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "có một trăm bốn mươi tư ngàn người mang tên của Con Chiên và tên Cha Con Chiên viết trên trán họ"
+   },
+   "luan_de": "Những người được chuộc theo Con Chiên: mỗi thánh lễ là dấu chỉ hy lễ của Ngài; cuộc sống ta hát bài ca nào?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con Chiên Vượt Qua",
+     "giai_thich": "Mỗi thánh lễ là dấu chỉ cuộc hy sinh chính mình của Chúa vì thương yêu ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 14,1",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "có một trăm bốn mươi tư ngàn người mang tên của Con Chiên và tên Cha Con Chiên viết trên trán họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "mỗi thánh lễ là một dấu chỉ cuộc hy sinh chính mình Người, vì thương yêu chúng ta",
+       "sha256": "53b924ddc3d82dd3aa31cbaf0ec8c28ddc07c61f17cb156daa6232256f37f713",
+       "bam_dong": "876210947f780ee497415456937b0cc29bf2120c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Israel mới",
+     "giai_thich": "Con số tượng trưng chỉ dân Thiên Chúa mới đông vô số kể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tôi thấy Israel mới, dân Thiên Chúa, đông vô số kể",
+       "sha256": "53b924ddc3d82dd3aa31cbaf0ec8c28ddc07c61f17cb156daa6232256f37f713",
+       "bam_dong": "07a2807eedba47646b9876de96555a48efc5b5aa"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mang danh Chúa trên trán",
+     "giai_thich": "Ước gì ta ngẩng trán và để danh Chúa được ghi dấu.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 14,5",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Miệng họ không nói lời gian dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/006.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "con muốn ngẩng trán lên để danh Người được ghi dấu",
+       "sha256": "53b924ddc3d82dd3aa31cbaf0ec8c28ddc07c61f17cb156daa6232256f37f713",
+       "bam_dong": "7f3c84f1b7c28de312908cd20ec6f8d20eb5baa4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bài ca của đời sống",
+     "giai_thich": "Chú giải: đời ta loan báo bài ca nào qua hành động.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "What song does the witness of our lives proclaim?",
+       "sha256": "4af29dc1a6e7a6a18f7a559d93d4f422b672728a61ed8af2928e1274f2fc942d",
+       "bam_dong": "c7e0569d58ceeca71c52bd6612ad077a07990cca"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Theo Con Chiên cách tự nguyện",
+     "giai_thich": "Chú giải: những người được cứu theo Con Chiên không bị ép buộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5341-I-II/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "There is no suggestion of coercion here, those redeemed follow willingly",
+       "sha256": "d9031665131d46e8d75d1dc87fd391793d63dbf99037f68cce1c128ec2290ef2",
+       "bam_dong": "b95edbe10144238d991d55546874547e24d672f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Kh 14,1-5); phần chú giải 023, 034 bằng tiếng Anh ngắn.",
+   "su_diep": "Theo Con Chiên đến cùng.",
+   "ap_dung": [
+    "Dự thánh lễ với ý thức mình thuộc về Con Chiên."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5341-I-II/loi-chua.json",
+  "sha256": "b24e0910594cbec162522eb13dfe09ed82832d1c56f343397203397d4cad779f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 16,
+  "van_tay": "3807cfc4608a2c523e4ee10dffcf1e9be071a23c0aea9d2414ffdb4a1dee46fa"
+ },
+ "van_tay_nguon": "2bdc1b10b09610dd41d2a6fa73dbc9d710a2f2d36dfb059e11dc99217bd3e7c7",
+ "ghi_luc": "2026-12-21T02:43:04.999Z"
+}
