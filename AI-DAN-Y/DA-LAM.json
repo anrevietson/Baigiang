@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-21T00:25:35.797Z",
+ "cap_nhat": "2026-12-21T00:27:02.379Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 215,
-  "xong": 374,
-  "dang-lam": 3
+  "chua": 213,
+  "xong": 375,
+  "dang-lam": 4
  },
  "da_lam": [
   {
@@ -4251,6 +4251,19 @@
    }
   },
   {
+   "thu_muc": "80311",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Martinô Porres, tu sĩ",
+   "so_goi_y": 1,
+   "so_luan_diem": 5,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-21T00:26:53.227Z",
+   "van_tay_nguon": "c0887f3b5084cf83336e2f1cd032a94f5712a3591d278519ec191723aa03b169",
+   "duyet": {
+    "draft": 1
+   }
+  },
+  {
    "thu_muc": "80312",
    "trang_thai": "xong",
    "ten_le": "Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12)",
@@ -4504,6 +4517,15 @@
    "van_tay_nguon": "9c927bb678f3efcd8a01f69d6eef86cf7032d6c8a7e7e86610fa8aec2f95df8b",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "81511",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
