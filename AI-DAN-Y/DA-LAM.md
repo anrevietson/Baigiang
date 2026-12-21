@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T02:55:25.601Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T02:56:44.924Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 198 · ✅ Xong 391 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 197 · ✅ Xong 392 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -387,6 +387,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82607 | Thánh Gioakim và thánh Anna, song thân Đức Maria | ✅ Xong | 1 | 4 | 2 | da-duyet: 1 | 2026-12-19 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
+| 82712 | Thánh Gioan Tông Đồ, Thánh Sử | ✅ Xong | 5 | 25 | 17 | draft: 5 | 2026-12-21 |
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82810 | Thánh Simon và Thánh Giuđa, Tông đồ | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-12-21 |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | da-duyet: 4 | 2026-12-03 |

@@ -1,0 +1,723 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "82712",
+ "celebrationCode": "82712",
+ "ten_le": "Thánh Gioan Tông Đồ, Thánh Sử",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Chuyện kể không dùng làm nguồn; chú giải tiếng Anh ngắn chỉ dùng khi bổ sung."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "82712/001.md",
+   "dong": [
+    20,
+    20
+   ],
+   "ly_do": "Truyền thuyết vạc dầu"
+  },
+  {
+   "duong_dan": "82712/001.md",
+   "dong": [
+    21,
+    23
+   ],
+   "ly_do": "Chuyện chàng thiếu niên thành cướp"
+  },
+  {
+   "duong_dan": "82712/009.md",
+   "dong": [
+    12,
+    12
+   ],
+   "ly_do": "Chuyện ông già Noel"
+  },
+  {
+   "duong_dan": "82712/010.md",
+   "ly_do": "Chủ đề đức đồng trinh, ngoài trọng tâm bài đọc"
+  },
+  {
+   "duong_dan": "82712/011.md",
+   "dong": [
+    29,
+    30
+   ],
+   "ly_do": "Chuyện cá nhân"
+  },
+  {
+   "duong_dan": "82712/013.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "82712/016.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "82712/017.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "82712/018.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "82712/027.md",
+   "dong": [
+    16,
+    32
+   ],
+   "ly_do": "Bài cho các ngày 28-30/12"
+  },
+  {
+   "duong_dan": "82712/029.md",
+   "ly_do": "Trùng bài 031"
+  },
+  {
+   "duong_dan": "82712/030.md",
+   "ly_do": "Quá ngắn"
+  },
+  {
+   "duong_dan": "82712/031.md",
+   "ly_do": "Trùng bài 011"
+  },
+  {
+   "duong_dan": "82712/033.md",
+   "ly_do": "Trùng bài 031"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Mồ trống và những dấu chỉ nghèo nàn",
+   "chu_de": "Gioan thấy khăn liệm xếp gọn và tin: đức tin nhìn xuyên qua trống rỗng.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,8",
+    "doan": "gospel",
+    "trich": "ông đã thấy và đã tin"
+   },
+   "luan_de": "Mọi sự đều nằm trong mầu nhiệm Chúa Kitô; từ máng cỏ đến mồ trống, đức tin nhìn xuyên qua dấu chỉ khiêm tốn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mọi sự trong mầu nhiệm Chúa Kitô",
+     "giai_thich": "Ba ngày sau Giáng sinh, Giáo hội đặt mầu nhiệm Nhập thể, Thập giá và Phục sinh bên nhau; ngày lễ Gioan nói về Phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,8",
+       "doan": "gospel",
+       "trich": "ông đã thấy và đã tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Mọi sự đều nằm trong mầu nhiệm của Chúa Kitô",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "03cd16129d1f9fc15b6a4a49d45f4e4eb08e9104"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu hiệu nghèo nàn, tầm thường",
+     "giai_thich": "Gioan chỉ thấy khăn liệm và khăn che mặt, những dấu hiệu rất khiêm tốn mà ông đã tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Những dấu hiệu nghèo nàn ! Những dấu hiệu rất tầm thường và khiêm tốn",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "fc9eefae10b88ce0a0eb70fac497ecf6c3b89a37"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bước nhảy qua trống rỗng",
+     "giai_thich": "Đức tin là nhìn xuyên suốt qua cái trống rỗng của mồ trống và của máng cỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/009.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đức tin luôn là một bước nhảy vượt qua cái trống rỗng ấy",
+       "sha256": "4ce4f7f83901c5dd8a7db950f21f8527c841aef16ec166fdde0ff0cf5bbeb402",
+       "bam_dong": "556bcaebb8be1e8ba797a566911a1739ac758937"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phục sinh nâng đỡ đức tin vào Hài Nhi",
+     "giai_thich": "Giáo Hội cho ta nghĩ tới giai đoạn kết thúc để hiểu đúng bước khởi đầu nơi máng cỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/027.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "để hỗ trợ cho đức tin của chúng ta, Giáo Hội đề nghị cho chúng ta biết lượng giá bước khởi đầu bằng cách nghĩ đến giai đoạn kết thúc",
+       "sha256": "1f40a82b111076bc6dd9e2bd90ea570ba17361a309319d632c11af902f9c3085",
+       "bam_dong": "db2ca127203ed2615739c90c40daef5b031db432"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dấu chỉ trong đời ta",
+     "giai_thich": "Chúa cũng đặt trong đời ta những dấu chỉ khiêm tốn; ta xin biết đọc chúng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Ngay trong đời sống chúng ta, cũng luôn hiện diện những dấu chỉ mà Thiên Chúa thực hiện cho ta",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "2fee59c8af2e588c9d71c161348940043d339f47"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,2-8; bài đọc I (1 Ga 1,1-4) nói về điều tông đồ đã thấy và sờ đến.",
+   "su_diep": "Tin từ những dấu chỉ khiêm tốn.",
+   "ap_dung": [
+    "Tìm trong tuần này một dấu chỉ nhỏ Chúa đang gửi cho mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Môn đệ được thương mến: yêu để tin",
+   "chu_de": "Gioan biết mình được Chúa yêu và chính tình yêu giúp ông tin sớm hơn.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,8",
+    "doan": "gospel",
+    "trich": "ông đã thấy và đã tin"
+   },
+   "luan_de": "Đức mến hỗ trợ đức tin: ai biết mình được yêu thì nhận ra dấu chỉ của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được thương mến cả khách quan lẫn chủ quan",
+     "giai_thich": "Gioan không chỉ được Chúa yêu mà còn biết mình được yêu: điều này rất quan trọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Điều này đúng một cách khách quan (vì Chúa Giêsu thương mến ngài thật), và cũng đúng cách chủ quan (ngài biết Chúa Giêsu thương mình)",
+       "sha256": "a5180ec6138e61ea5b24ea96136fb8b9c4695ffe5d5ed7fe87f1663620a2e3fb",
+       "bam_dong": "31023ecf23dbe1c933c3e55e0e6438ded06c51cc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức mến hỗ trợ đức tin",
+     "giai_thich": "Lòng yêu mến giúp Gioan sớm nhận ra ý nghĩa mồ trống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,8",
+       "doan": "gospel",
+       "trich": "ông đã thấy và đã tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đức mến hỗ trợ cho đức tin",
+       "sha256": "a5180ec6138e61ea5b24ea96136fb8b9c4695ffe5d5ed7fe87f1663620a2e3fb",
+       "bam_dong": "2724f1340975d3f4485837a8ef7e9b3b47857720"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vì em yêu anh",
+     "giai_thich": "Người yêu tin người mình yêu dù chưa kiểm chứng: tình yêu hỗ trợ cho niềm tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/011.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Tình yêu hỗ trợ cho niềm tin",
+       "sha256": "a5180ec6138e61ea5b24ea96136fb8b9c4695ffe5d5ed7fe87f1663620a2e3fb",
+       "bam_dong": "eeb2b8cdb3f9c386a67208eb17b42917365852c3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được tình yêu soi sáng",
+     "giai_thich": "Khi Chúa hiện ra bên hồ, chính Gioan nhận ra Ngài trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Được tình yêu soi sáng, GIOAN đã nhận ra thày",
+       "sha256": "d026872dfa3b0a52a53b31a3e68df2ae3a1ed78d3ed8f38693050931ca4078b1",
+       "bam_dong": "c06580af4c689529bfa62c2700e7272320054a6e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ơn gọi làm kẻ được Chúa yêu",
+     "giai_thich": "Gioan nhận ơn gọi là người được Chúa yêu; mỗi người cũng được mời sống như vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Gioan đã nhận ơn gọi làm",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "cfe1a7925fd7a2e9d3f34a3813bf4741df57b8a1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,2-8.",
+   "su_diep": "Biết mình được yêu thì dễ tin.",
+   "ap_dung": [
+    "Mỗi sáng nhắc mình: Chúa thương mến con."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Gioan và Phêrô: ơn gọi khác nhau trong Hội Thánh",
+   "chu_de": "Gioan chạy nhanh hơn nhưng nhường Phêrô vào trước.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,4",
+    "doan": "gospel",
+    "trich": "môn đệ kia chạy nhanh hơn Phê-rô và đến mộ trước ông"
+   },
+   "luan_de": "Trong Hội Thánh có chức vụ điều hành và có tác động nội tâm; cả hai đều cần, và ta không so đo hơn kém.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn gọi đặc thù",
+     "giai_thich": "Những chọn lựa của Chúa là bí hiểm: mỗi người nhận một ơn gọi riêng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Những chọn lựa của Thiên Chúa thật bí hiểm và không thể hiểu được : mỗi người nhận lãnh một ơn gọi đặc thù",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "114e7b49636742a4a147163385c1bedfc8a3aa70"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai phương diện của Giáo hội",
+     "giai_thich": "Phêrô lo điều hành; Gioan lo phần nội tâm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Phận sự mang trách nhiệm điều hành trong cơ chế Giáo hội. Phận sự tác động nội tâm trong Giáo hội",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "b8a150a31058bf45e59373f0dcaf73a946fbdd26"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhường chỗ, không chiếm đoạt",
+     "giai_thich": "Trong Giáo hội người ta không chiếm địa vị mà lãnh nhận chứng từ Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Trong Giáo hội, người ta không chiếm đoạt địa vị. Người ta lãnh nhận chứng từ Thiên Chúa",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "9a28f67c72139f65b2ab97634ae2245843c719da"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tôn trọng trưởng nhóm",
+     "giai_thich": "Dù biết mình được yêu, Gioan vẫn nhường Phêrô vào trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "ngài vẫn tôn trọng Phêrô là trưởng nhóm 12",
+       "sha256": "a5180ec6138e61ea5b24ea96136fb8b9c4695ffe5d5ed7fe87f1663620a2e3fb",
+       "bam_dong": "fafe0d6ad9a11d0ba1696cba11f95cd08ddc1a58"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng so đo hơn kém",
+     "giai_thich": "Lời cầu: tin vào giá trị mọi ơn gọi, từ cao cả đến âm thầm nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Xin giúp con không nên so đo hơn kém, nhưng tin vào giá trị của mọi ơn gọi",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "48eacf22c9f221b4cfb3728709c50e333b14ea7f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,3-8.",
+   "su_diep": "Mỗi ơn gọi đều cần.",
+   "ap_dung": [
+    "Cảm ơn một người đang phục vụ âm thầm trong giáo xứ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Làm chứng về Lời sự sống",
+   "chu_de": "Điều tông đồ đã nghe, đã thấy, đã sờ đến: Lời sự sống để niềm vui được trọn vẹn.",
+   "loi_chua_nen": {
+    "ref": "1 Ga 1,1-4",
+    "doan": "firstReading",
+    "trich": "điều chúng tôi đã nghe, điều chúng tôi đã thấy tận mắt, điều chúng tôi đã ngắm nhìn và tay chúng tôi đã sờ đến về Ngôi Lời hằng sống"
+   },
+   "luan_de": "Gioan làm chứng tận mắt: ở lại với Chúa tới thánh giá và dạy ta yêu thương nhau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thư thứ nhất: hiệp thông",
+     "giai_thich": "Chú giải: thư viết để các Kitô hữu sống hiệp thông với Chúa Cha, Chúa Con và nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 1,4",
+       "doan": "firstReading",
+       "trich": "Chúng tôi viết các điều này để các con vui mừng và niềm vui của các con được trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/026.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Written to encourage Christians to live in fellowship with God the Father and with his Son Jesus Christ and with one another",
+       "sha256": "0193d9c8a02a1a1486e93b147724d938493e583eb2e86b3826be8446c17dbc87",
+       "bam_dong": "379197f45788805d91374fdaac7dd4c8935c552b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kinh nghiệm cá nhân là nền đức tin",
+     "giai_thich": "Chú giải: Lời sự sống hiện ra trong thân xác con người và trở thành đối tượng của kinh nghiệm các tông đồ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This direct personal experience is the basis for the writer",
+       "sha256": "e6e7a3a68c924d58c592d584c6a3375d686dd444d0a4ef23717dc363dfd9c2c3",
+       "bam_dong": "cf5f95ca0382bd7dea2c6f9ca745e68c8d36bba2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Theo Chúa đến thánh giá",
+     "giai_thich": "Chỉ một mình Gioan trong Nhóm Mười Hai đứng bên Mẹ Maria dưới thánh giá: một chứng nhân trung thành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chỉ có một mình GIOAN trong số 12 tông đồ trung thành theo Chúa Giêsu tới thánh giá",
+       "sha256": "d026872dfa3b0a52a53b31a3e68df2ae3a1ed78d3ed8f38693050931ca4078b1",
+       "bam_dong": "793c4a6002ef8095128d3d74b43b39858d1c4ae7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thư tóm tắt mạc khải",
+     "giai_thich": "Thư thứ nhất tóm tắt: Thiên Chúa là tình yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bức thư thứ I tóm tắt trọn mạc khải",
+       "sha256": "d026872dfa3b0a52a53b31a3e68df2ae3a1ed78d3ed8f38693050931ca4078b1",
+       "bam_dong": "e01d171fa3afb245adefab933d3098372f2b8e12"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lệnh truyền: hãy yêu thương nhau",
+     "giai_thich": "Về già Gioan chỉ lặp lại một điều; vì đó là lệnh Chúa và như thế là đủ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đó là lệnh truyền của Chúa, và như vậy là đủ",
+       "sha256": "d026872dfa3b0a52a53b31a3e68df2ae3a1ed78d3ed8f38693050931ca4078b1",
+       "bam_dong": "a0a2440e1c2855e1388bb1474d68df5b7a580a30"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I 1 Ga 1,1-4, nối với Tin Mừng.",
+   "su_diep": "Làm chứng và yêu thương.",
+   "ap_dung": [
+    "Dành một việc cụ thể hôm nay để yêu thương ai đó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Máng cỏ và mồ trống",
+   "chu_de": "Giữa tuần bát nhật Giáng sinh, mồ trống soi vào máng cỏ.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,8",
+    "doan": "gospel",
+    "trich": "ông đã thấy và đã tin"
+   },
+   "luan_de": "Máng cỏ trơ trụi và mồ trống cùng nói rằng Thiên Chúa đến qua những điều nhỏ bé, và ta trở nên giàu có khi biết trao ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Niềm tin bừng dậy từ trống rỗng",
+     "giai_thich": "Sứ điệp Gioan gửi ta khi chiêm ngắm Hài Nhi nơi máng cỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/009.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "đó là sứ điệp Gioan muốn gửi đến chúng ta",
+       "sha256": "4ce4f7f83901c5dd8a7db950f21f8527c841aef16ec166fdde0ff0cf5bbeb402",
+       "bam_dong": "c607d5cc8026cb53fc81d253a1296d285ff7f4cf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghèo nàn mà giàu có",
+     "giai_thich": "Nhìn cảnh nghèo nàn ở máng cỏ, ta thấy mình đã giàu có thật sự vì biết trao ban.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "niềm tin cũng nói với chúng ta rằng chúng ta đã trở nên giàu có thật sự",
+       "sha256": "4ce4f7f83901c5dd8a7db950f21f8527c841aef16ec166fdde0ff0cf5bbeb402",
+       "bam_dong": "0ba86145e9c2388e481e263a0399ee0908a353e6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ánh sáng từ mồ trống chiếu vào Giáng Sinh",
+     "giai_thich": "Chuyện mồ trống là ánh sáng chiếu trên lễ Giáng Sinh: Hài Nhi sẽ vượt qua biên giới sự chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Câu chuyên Gioan viếng mồ trống hiện ra như một ánh sáng vị lai chiếu dọi trên lễ Giáng Sinh",
+       "sha256": "1f40a82b111076bc6dd9e2bd90ea570ba17361a309319d632c11af902f9c3085",
+       "bam_dong": "b53616c98a37cba342d0c2c092c2dd35841c5cb0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng dừng lại ở Chúa Giêsu bé thơ",
+     "giai_thich": "Giáo hội nhấn mạnh để ta không dừng lại ở Chúa Giêsu bé thơ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Thực sự Giáo hội luôn nhấn mạnh để chúng ta không dừng lại ở",
+       "sha256": "76e8bc3c1ba07cd17c17a084960d1157296c715d55247dea700e1cb1c04600cb",
+       "bam_dong": "d432cfb271f47d34ea2284815cd91e2640963c50"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ máng cỏ đến mồ trống",
+     "giai_thich": "Chú giải: bài mồ trống xuất hiện ngay sau Giáng sinh, và chứng tá của Gioan hướng ta tới Chúa phục sinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82712/019.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "From the womb to the tomb in three days",
+       "sha256": "194c239a39fb80630444f71a07bab3f6ea05097019131b27342496c158bf70d2",
+       "bam_dong": "25d47228116674d1e500f59898de1b621511ad43"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,2-8 trong tuần bát nhật Giáng sinh.",
+   "su_diep": "Máng cỏ dẫn tới mồ trống.",
+   "ap_dung": [
+    "Nhìn hang đá nhà mình và cầu nguyện về Phục sinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/82712/loi-chua.json",
+  "sha256": "c20683883205878fc6532a89e696cac24db417b5b65ce90cce7127a3320c0648",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 15,
+  "van_tay": "759a69c060e04ca94c5e4f925caf25063cfddfff73f29b98d87637fc4efbbe26"
+ },
+ "van_tay_nguon": "9373cad3f82c8f353df1d910d178bf8987e5520035b24762058fdbbf7a1b48ee",
+ "ghi_luc": "2026-12-21T02:56:39.881Z"
+}
