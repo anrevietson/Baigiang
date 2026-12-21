@@ -1,0 +1,675 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5292-I-II",
+ "celebrationCode": "5292",
+ "ten_le": "Thứ Ba tuần XXIX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 19 bài giảng của thư mục. Bài đọc I năm I và năm II chỉ có các chú giải tiếng Anh ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5292-I-II/039.md",
+   "ly_do": "Trùng 81% với bài 004"
+  },
+  {
+   "duong_dan": "5292-I-II/012.md",
+   "ly_do": "Mở đầu bằng một cuốn truyện cụ thể"
+  },
+  {
+   "duong_dan": "5292-I-II/030.md",
+   "ly_do": "Chú giải ngắn, trùng ý bài 028"
+  },
+  {
+   "duong_dan": "5292-I-II/040.md",
+   "ly_do": "Chỉ có phần mở đầu, chưa vào nội dung"
+  },
+  {
+   "duong_dan": "5292-I-II/006.md",
+   "dong": [
+    20,
+    24
+   ],
+   "ly_do": "Giai thoại, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5292-I-II/007.md",
+   "dong": [
+    14,
+    16
+   ],
+   "ly_do": "Giai thoại, không dùng làm nguồn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thắt lưng, thắp đèn: sẵn sàng khi chủ về",
+   "chu_de": "Người môn đệ sống trong tư thế sẵn sàng, vì không biết giờ chủ về.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,35",
+    "doan": "gospel",
+    "trich": "Các con hãy thắt lưng, hãy cầm đèn cháy sáng trong tay"
+   },
+   "luan_de": "Thắt lưng là sẵn sàng làm việc, thắp đèn là sống đức tin sáng ngời; ai tỉnh thức đến cùng sẽ được ngồi bàn với Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tư thế sẵn sàng của người môn đệ",
+     "giai_thich": "Thắt lưng cho gọn, thắp đèn cho sẵn nói lên tư thế sẵn sàng; cả đời Kitô hữu hướng về Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,35",
+       "doan": "gospel",
+       "trich": "Các con hãy thắt lưng, hãy cầm đèn cháy sáng trong tay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hình ảnh này nói lên cái tư thế sẵn sàng của người môn đệ",
+       "sha256": "268abb5dc8ee79365c1399d419a2406dc4dd718ff02d74d79816e42b380bc805",
+       "bam_dong": "1b5870b741f41767c948331e6a1b37d04f93dce1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bỏ điều cản trở sức sống thiêng liêng",
+     "giai_thich": "Nghĩa bóng của thắt lưng là loại bỏ những gì cản trở đời sống thiêng liêng, như đam mê bất chính.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "phải sẵn sàng, tức là loại bỏ tất cả những gì làm cản trở sức sống thiêng liêng của ta",
+       "sha256": "1c7fe369202f12c635e94b7ea810bc7af3349df522123d9d336f9a6329a48626",
+       "bam_dong": "688f0f548fd7f86f48aa94224ca418258b49d191"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sẵn sàng đi kèm nhanh nhạy",
+     "giai_thich": "Vì không biết chủ về lúc nào nên phải sẵn sàng luôn và nhanh nhạy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/038.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Như thế tỉnh thức đi kèm với sẵn sàng và nhanh nhạy",
+       "sha256": "bc5cb684dfe4de6458d8dc32ec015d9558395730b9fcf0c547dc3414dfaa81e7",
+       "bam_dong": "47f85521028a3753c6e235a56340a2a13be62677"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Điều quan trọng không là giờ",
+     "giai_thich": "Không biết giờ chủ về cũng không sao; điều quan trọng là mình có sẵn sàng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "What matters is whether people will be ready when the Messiah returns",
+       "sha256": "87a58c8cb461ee63dad3012a3d1ca1df56e9aca8c8409b1e88d8d8688ed74338",
+       "bam_dong": "30319b5f07cdddce8f58f4437452e838649cb6d1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phần thưởng cho người tỉnh thức",
+     "giai_thich": "Ai tỉnh thức tới cùng sẽ được mời đồng bàn với Chúa và chia sẻ vinh quang của Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,37",
+       "doan": "gospel",
+       "trich": "Phúc cho những đầy tớ nào khi chủ về còn thấy tỉnh thức"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Những người vẫn luôn luôn tỉnh thức tới cùng sẽ được mời vào đồng bàn với Chúa",
+       "sha256": "7c4ce771b4509f87057a2bb6c45e429b5621949b0d33d0dead410df1c4494e4e",
+       "bam_dong": "0f65fea706bef7d28e9962a2a2e5bc6e29c4a15e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,35-38, chung cho năm I và II.",
+   "su_diep": "Sống như người đang đợi Chúa về.",
+   "ap_dung": [
+    "Bỏ bớt một thói quen làm mình uể oải thiêng liêng.",
+    "Giữ ngọn đèn đức tin: một việc lành hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tỉnh thức là phục vụ: ông chủ hầu bàn",
+   "chu_de": "Chủ thắt lưng, mời đầy tớ ngồi bàn và hầu hạ họ: một cuộc đảo lộn của tình yêu.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,37",
+    "doan": "gospel",
+    "trich": "chủ sẽ thắt lưng, xếp chúng vào bàn ăn, và đi lại hầu hạ chúng"
+   },
+   "luan_de": "Tỉnh thức đích thực là phục vụ. Chúa Giêsu phục vụ đến thập giá, và đảo lộn chủ tớ để ban bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tỉnh thức đích thực là phục vụ",
+     "giai_thich": "Hình ảnh đầy tớ nói rằng tỉnh thức đích thực là phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,37",
+       "doan": "gospel",
+       "trich": "chủ sẽ thắt lưng, xếp chúng vào bàn ăn, và đi lại hầu hạ chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tỉnh thức đích thực là phục vụ",
+       "sha256": "268abb5dc8ee79365c1399d419a2406dc4dd718ff02d74d79816e42b380bc805",
+       "bam_dong": "00e34dc8bf60e43bc059cdc0fc11678c87b3bd2f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đảo lộn chủ tớ",
+     "giai_thich": "Chiều sâu của dụ ngôn là chủ hầu hạ tớ: một cuộc đảo lộn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thật là một cuộc đảo lộn, chủ tớ, tớ chủ",
+       "sha256": "b96a3e782cf0f3d312e35465625025b0013702d2a6e74c04f917023076ace920",
+       "bam_dong": "53f30b639179ca0c3a40820467a8d041cc498957"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tinh thần phục vụ đem bình an",
+     "giai_thich": "Chính tinh thần phục vụ tạo nên sự đảo lộn và đem lại bình an thực sự.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính tinh thần phục vụ đã tạo nên sự đảo lộn này",
+       "sha256": "b96a3e782cf0f3d312e35465625025b0013702d2a6e74c04f917023076ace920",
+       "bam_dong": "58509a5e4859920ca98affd3be536f78ba190905"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đỉnh cao là thập giá",
+     "giai_thich": "Cái chết trên thập giá là cao điểm phục vụ của Chúa Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Cái chết trên Thập Giá của Ngài là cao điểm của công tác phục vụ",
+       "sha256": "b96a3e782cf0f3d312e35465625025b0013702d2a6e74c04f917023076ace920",
+       "bam_dong": "2bd78aa780e6f9e705f2fcab4118bf9ae2580864"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Gợi bí tích Thánh Thể",
+     "giai_thich": "Ông chủ phục vụ trong bữa tiệc gợi ta nhớ đến bí tích Thánh Thể nơi Phúc Âm Luca.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Hình ảnh ông chủ phục vụ trong bữa tiệc là một chi tiết gợi chúng ta nhớ đến bí tích Thánh Thể",
+       "sha256": "09f119a8228eedc3ff17db0123dfa5e452b8864bdff2e042ce6f0717b5f2ca53",
+       "bam_dong": "52796f8cd2fb85b77eef6d59f4827c670b381239"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,37.",
+   "su_diep": "Chúa hầu bàn cho ta; ta hầu bàn cho anh em.",
+   "ap_dung": [
+    "Phục vụ một người mà không chờ cảm ơn.",
+    "Chu toàn bổn phận hàng ngày như việc phục vụ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhận ra Chúa đến trong đời thường",
+   "chu_de": "Chúa có thể đến vào mọi lúc: lúc cầu nguyện, làm việc, phục vụ, hay lúc ta chết.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,38",
+    "doan": "gospel",
+    "trich": "Nếu canh hai hoặc canh ba, chủ trở về mà gặp thấy như vậy, thì phúc cho các đầy tớ ấy"
+   },
+   "luan_de": "Tỉnh thức là nhận ra tiếng Chúa trong những chuyện nhỏ thường ngày; ai đang sẵn sàng sẽ gặp được Ngài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời Chúa trong chuyện thường nhật",
+     "giai_thich": "Trong những cái thường nhật nhỏ bé, ta được mời nhận ra lời ngỏ của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,38",
+       "doan": "gospel",
+       "trich": "Nếu canh hai hoặc canh ba, chủ trở về mà gặp thấy như vậy, thì phúc cho các đầy tớ ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chính trong những cái thường nhật, nhỏ bé, độc điệu mỗi ngày, con người được mời gọi để nhận ra lời ngỏ của Chúa",
+       "sha256": "bd840fbd91aa186ebea3deb5899dcea7488b7051ee06a47431526860582b5126",
+       "bam_dong": "6d9f8f69d5e6810d08fae2638633ae5b16b7eb2f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thái độ cơ bản của Kitô hữu",
+     "giai_thich": "Tỉnh thức để đón nhận và gặp gỡ Chúa trong cuộc sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "luôn tỉnh thức để đón nhận và gặp gỡ Chúa trong cuộc sống",
+       "sha256": "bd840fbd91aa186ebea3deb5899dcea7488b7051ee06a47431526860582b5126",
+       "bam_dong": "f514c36709c0c3b0591f96f0089967bd8d767d6d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện là hình thức tỉnh thức cơ bản",
+     "giai_thich": "Cầu nguyện bao trùm cả cuộc sống, không chỉ trong bốn bức tường nhà thờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cầu nguyện là một trong những hình thức cơ bản nhất của sự tỉnh thức Kitô giáo",
+       "sha256": "268abb5dc8ee79365c1399d419a2406dc4dd718ff02d74d79816e42b380bc805",
+       "bam_dong": "0f1acda3d132c7b3550cbd198a62ccd6a71a7be5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đến nhiều lúc",
+     "giai_thich": "Chúa gặp ta ở thánh lễ, công việc, gia đình, lúc chết và khi phục vụ người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christ can and may meet us at the Eucharist, at work, at home, at death",
+       "sha256": "3c547d897e80a0edc505e8c91ab140e1ebe6c6460583f2251a5e68276744ed8e",
+       "bam_dong": "0b9ffa42f5fa286680e39be54936e0e7446c2869"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ba nghĩa của “chủ về”",
+     "giai_thich": "Ngày Chúa lại đến, ngày chết và những lúc Chúa đến viếng thăm ban ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nghĩa thứ hai là ngày chết của mỗi người",
+       "sha256": "bc5cb684dfe4de6458d8dc32ec015d9558395730b9fcf0c547dc3414dfaa81e7",
+       "bam_dong": "d3360142b9cd60729110a121785c79e449b45b83"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,38.",
+   "su_diep": "Chúa đến ngay trong việc nhỏ hôm nay.",
+   "ap_dung": [
+    "Dừng một phút để nhận ra Chúa trong cuộc gặp hôm nay.",
+    "Cầu nguyện ngay giữa công việc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ân sủng dư tràn hơn tội lỗi (Rm 5)",
+   "chu_de": "Một người đem tội lỗi vào thế gian, một người đem ân sủng dư tràn; nơi tội nhiều, ân sủng càng nhiều hơn.",
+   "loi_chua_nen": {
+    "ref": "Rm 5,20",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "ở đâu càng đầy tràn tội lỗi, thì ở đó càng tràn đầy dư dật ân sủng"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy nền của sự tỉnh thức: ta được công chính vì ân sủng, không vì công trạng. Kho chỉ có chú giải tiếng Anh về bài này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Công chính là quà của Chúa",
+     "giai_thich": "Chú giải: người Kitô hữu chỉ công chính nhờ quà tặng của Thiên Chúa; Đức Kitô là công trình của tình yêu Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 5,20",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ở đâu càng đầy tràn tội lỗi, thì ở đó càng tràn đầy dư dật ân sủng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the Christian is righteous only by God's gift",
+       "sha256": "1bd5bba288736b329fe82299a5e3c61c0bf161f9803a87f023421c940a60b990",
+       "bam_dong": "14c74cdd7e5a16def037bd4412c2c7c2fb1717c4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ nô lệ đến tự do",
+     "giai_thich": "Chú giải: kinh nghiệm giải phóng nơi Đức Kitô cho thấy tình trạng nô lệ trước đó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/036.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "The positive experience of liberation in Christ has as its necessary negative counterpart a previous state of slavery",
+       "sha256": "1bd5bba288736b329fe82299a5e3c61c0bf161f9803a87f023421c940a60b990",
+       "bam_dong": "6eb616fb10c668e69021f223628fd79a9b06d897"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ân sủng tràn hơn lỗi Ađam",
+     "giai_thich": "Chú giải: Phaolô nhấn mạnh quà tặng của Chúa trong Đức Kitô vượt hơn hậu quả lỗi của Ađam.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/036.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "He lays great stress on the superabundance of God's gift in Christ over the consequences of Adam's fault",
+       "sha256": "1bd5bba288736b329fe82299a5e3c61c0bf161f9803a87f023421c940a60b990",
+       "bam_dong": "f10e5989ec15dd75d57126b34600c33e50b3a5c2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 5,12.15b.17-19.20b-21); kho chỉ có chú giải tiếng Anh.",
+   "su_diep": "Ân sủng luôn nhiều hơn tội.",
+   "ap_dung": [
+    "Tin chắc vào lòng thương xót thay vì tự ái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Chúa phá bức tường ngăn cách (Ep 2,12-22)",
+   "chu_de": "Chính Chúa là bình an của ta; Ngài phá bức tường ngăn cách, làm hai bên nên một.",
+   "loi_chua_nen": {
+    "ref": "Ep 2,14",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Chính Người là sự bình an của chúng ta, Người đã làm cho đôi bên nên một, đã phá đổ bức tường ngăn cách"
+   },
+   "luan_de": "Bài đọc I năm II nói về bình an do Chúa Kitô: không ai được ưu đãi hơn ai, mọi người là một gia đình Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bức tường là tội lỗi",
+     "giai_thich": "Bức tường ngăn Thiên Chúa và con người là tội lỗi; Chúa Giêsu đã phá đổ để đem bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 2,14",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Chính Người là sự bình an của chúng ta, Người đã làm cho đôi bên nên một, đã phá đổ bức tường ngăn cách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Bức tường đó là tội lỗi và người đã phá đổ bức tường đó là Chúa Giêsu",
+       "sha256": "b96a3e782cf0f3d312e35465625025b0013702d2a6e74c04f917023076ace920",
+       "bam_dong": "65c08d09ca936adf4e2f3f92b2362c50f619ceeb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá hòa giải",
+     "giai_thich": "Chú giải: nhờ chết trên thập giá, Chúa Giêsu phá bỏ rào cản, đem hai phe vào gia đình Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "by his own death on a cross, Jesus was able to break down the barriers",
+       "sha256": "147cb9e22bbee65b227bbadd16e139162cb81703cc174b99ee1b8e6623b39f3b",
+       "bam_dong": "68b8dbcd8ee2498b7c7779e325d1e82bfc0b52f8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai được ưu đãi",
+     "giai_thich": "Không chủng tộc hay phe nhóm nào được ưu đãi đặc biệt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "no one race or sect is especially favoured",
+       "sha256": "4e1981226a9b0a1b8c8550d1a1c76298df28b93a72ad5ce7f886eb4b34022843",
+       "bam_dong": "966796e4722d64d5f0ceff98b90fed472c116585"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nay thuộc gia đình Thiên Chúa",
+     "giai_thich": "Nhờ điều Chúa Kitô làm, những người trước kia không có hy vọng nay là người nhà của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "because of what Christ has done in his life and death they are now part of the family of God",
+       "sha256": "b11a0a447e3f9a489367d3e97b340252dcb30ad69a37ea65b31c250be810225d",
+       "bam_dong": "7d679b0f6c13b0c9f94755ae41e6667f674187a9"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đặt ngang hàng",
+     "giai_thich": "Chúa Kitô đặt người Do Thái và dân ngoại ngang hàng, làm thành một thân thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5292-I-II/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Now Christ has set Jew and Gentile on equal footing",
+       "sha256": "2e2a692268a0be6e7a797fd50fb896698befe1d803d1044c64d77b17cf7faab8",
+       "bam_dong": "af022f8a043312cf7e0ab4dcfc6e31e2859a456d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 2,12-22); kho chỉ có chú giải tiếng Anh ngắn và một bài giảng có ý tưởng bức tường tội lỗi.",
+   "su_diep": "Chúa là bình an của ta.",
+   "ap_dung": [
+    "Làm một bước hòa giải với một người mình ngăn cách."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5292-I-II/loi-chua.json",
+  "sha256": "b8e824d4e4d526d33df08417d9248e384b93d5d3f5d735367cde43813ad294b6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 18,
+  "van_tay": "cbaa5ad2178ecf4dd0e30e2069f97cbd16b56dc5cd180ebd020676f2b43332e3"
+ },
+ "van_tay_nguon": "51c6329fc002372473958ff3fff61c33ecf4c1f84a5e4292f09ecd2181bbdee8",
+ "ghi_luc": "2026-12-21T00:00:06.883Z"
+}
