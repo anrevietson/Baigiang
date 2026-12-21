@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T00:00:16.050Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T00:00:43.355Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 223 · ✅ Xong 366 · 🛠️ Đang làm 3.
 
@@ -289,15 +289,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5273-I-II | Thứ Tư tuần XXVII Thường Niên | ✅ Xong | 5 | 20 | 12 | da-duyet: 5 | 2026-12-20 |
 | 5274-I-II | Thứ Năm tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-20 |
 | 5275-I-II | Thứ Sáu tuần XXVII Thường Niên | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-20 |
-| 5276-I-II | Thứ Bảy tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 13 | draft: 5 | 2026-12-20 |
-| 5281-I-II | Thứ Hai tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 14 | draft: 5 | 2026-12-20 |
-| 5282-I-II | Thứ Ba tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 19 | draft: 5 | 2026-12-20 |
-| 5283-I-II | Thứ Tư tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 15 | draft: 5 | 2026-12-20 |
-| 5284-I-II | Thứ Năm tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 20 | draft: 5 | 2026-12-20 |
-| 5285-I-II | Thứ Sáu tuần XXVIII Thường Niên | ✅ Xong | 5 | 24 | 21 | draft: 5 | 2026-12-20 |
-| 5286-I-II | Thứ Bảy tuần XXVIII Thường Niên | ✅ Xong | 5 | 22 | 21 | draft: 5 | 2026-12-20 |
-| 5292-I-II | Thứ Ba tuần XXIX Thường Niên | ✅ Xong | 5 | 23 | 19 | draft: 5 | 2026-12-21 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5276-I-II | Thứ Bảy tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 13 | da-duyet: 5 | 2026-12-20 |
+| 5281-I-II | Thứ Hai tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 14 | da-duyet: 5 | 2026-12-20 |
+| 5282-I-II | Thứ Ba tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-20 |
+| 5283-I-II | Thứ Tư tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 15 | da-duyet: 5 | 2026-12-20 |
+| 5284-I-II | Thứ Năm tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 20 | da-duyet: 5 | 2026-12-20 |
+| 5285-I-II | Thứ Sáu tuần XXVIII Thường Niên | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-20 |
+| 5286-I-II | Thứ Bảy tuần XXVIII Thường Niên | ✅ Xong | 5 | 22 | 21 | da-duyet: 5 | 2026-12-20 |
+| 5292-I-II | Thứ Ba tuần XXIX Thường Niên | ✅ Xong | 5 | 23 | 19 | da-duyet: 5 | 2026-12-21 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-21 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -344,12 +344,12 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81405 | Thánh Matthia, Tông đồ | ✅ Xong | 3 | 12 | 7 | da-duyet: 3 | 2026-12-17 |
 | 81407 | Thánh Camillô Lellis, linh mục | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-19 |
 | 81409 | Suy Tôn Thánh Giá | ✅ Xong | 5 | 15 | 26 | da-duyet: 5 | 2026-12-20 |
-| 81410 | Thánh Callistô I, giáo hoàng, tử đạo | ✅ Xong | 1 | 4 | 1 | draft: 1 | 2026-12-20 |
+| 81410 | Thánh Callistô I, giáo hoàng, tử đạo | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-20 |
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 81509 | Đức Mẹ Sầu Bi | ✅ Xong | 3 | 9 | 8 | da-duyet: 3 | 2026-12-20 |
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
-| 81810 | Thánh Luca, tác giả sách Tin Mừng | ✅ Xong | 4 | 16 | 2 | draft: 4 | 2026-12-20 |
+| 81810 | Thánh Luca, tác giả sách Tin Mừng | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 81908 | Thánh Gioan Êuđê, linh mục | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-20 |
