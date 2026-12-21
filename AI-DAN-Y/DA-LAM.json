@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-21T03:08:09.613Z",
+ "cap_nhat": "2026-12-21T07:10:47.892Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 193,
-  "xong": 396,
-  "dang-lam": 3
+  "xong": 397,
+  "dang-lam": 2
  },
  "da_lam": [
   {
@@ -3623,11 +3623,15 @@
   },
   {
    "thu_muc": "5270-B",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 5,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật XXVII Thường Niên — Năm B",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 46,
+   "ghi_luc": "2026-12-21T07:10:38.461Z",
+   "van_tay_nguon": "c4d673f4eae38bfd74cb0739f23833ad1b2746eb6ee26661c79a6933e9f278f2",
+   "duyet": {
+    "draft": 4
    }
   },
   {
@@ -3945,11 +3949,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-21T03:08:05.322Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
