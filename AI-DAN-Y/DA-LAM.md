@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T23:48:55.764Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T23:52:19.401Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 193 · ✅ Xong 398 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 193 · ✅ Xong 399.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -357,7 +357,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
-| 80710 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80710 | Đức Mẹ Mân Côi (7/10) | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-12-21 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80809 | Sinh Nhật Đức Trinh Nữ Maria | ✅ Xong | 3 | 9 | 4 | da-duyet: 3 | 2026-12-20 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |
