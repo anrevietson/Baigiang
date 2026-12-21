@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T03:05:36.389Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T03:07:43.948Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 194 · ✅ Xong 395 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 193 · ✅ Xong 396 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -332,6 +332,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5430-B | Lễ Mình và Máu Thánh Chúa Kitô — Năm B | ✅ Xong | 5 | 21 | 43 | da-duyet: 5 | 2026-12-18 |
 | 5440-B | Lễ Thánh Tâm Chúa Giêsu — Năm B | ✅ Xong | 4 | 16 | 7 | da-duyet: 4 | 2026-12-18 |
 | 6000-B | Lễ Chúa Hiển Linh — năm B | ✅ Xong | 5 | 21 | 42 | da-duyet: 5 | 2026-12-03 |
+| 6000-C | Lễ Chúa Hiển Linh — năm C | ✅ Xong | 5 | 25 | 14 | draft: 5 | 2026-12-21 |
 | 6001 | Thứ Hai sau lễ Hiển Linh | ✅ Xong | 3 | 11 | 18 | da-duyet: 3 | 2026-12-04 |
 | 6002 | Thứ Ba sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
 | 6003 | Thứ Tư sau lễ Hiển Linh | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
