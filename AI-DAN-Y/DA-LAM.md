@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T02:45:50.296Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T02:49:26.505Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 203 · ✅ Xong 386 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 202 · ✅ Xong 387 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -308,7 +308,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5306-I-II | Thứ Bảy tuần XXX Thường Niên | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-21 |
 | 5313-I-II | Thứ Ba tuần XXXI Thường Niên | ✅ Xong | 5 | 24 | 18 | da-duyet: 5 | 2026-12-21 |
 | 5314-I-II | Thứ Tư tuần XXXI Thường Niên | ✅ Xong | 5 | 23 | 17 | da-duyet: 5 | 2026-12-21 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-21 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5323-I-II | Thứ Tư tuần XXXII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-21 |
 | 5325-I-II | Thứ Sáu tuần XXXII Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-21 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
@@ -375,6 +375,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
+| 82311 | Thánh Clêmentê I, Giáo hoàng, tử đạo | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-21 |
 | 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
 | 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | da-duyet: 3 | 2026-12-20 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
