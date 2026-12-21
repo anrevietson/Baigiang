@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T00:27:12.017Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T00:27:38.681Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 213 · ✅ Xong 376 · 🛠️ Đang làm 3.
 
@@ -297,14 +297,14 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5285-I-II | Thứ Sáu tuần XXVIII Thường Niên | ✅ Xong | 5 | 24 | 21 | da-duyet: 5 | 2026-12-20 |
 | 5286-I-II | Thứ Bảy tuần XXVIII Thường Niên | ✅ Xong | 5 | 22 | 21 | da-duyet: 5 | 2026-12-20 |
 | 5292-I-II | Thứ Ba tuần XXIX Thường Niên | ✅ Xong | 5 | 23 | 19 | da-duyet: 5 | 2026-12-21 |
-| 5293-I-II | Thứ Tư tuần XXIX Thường Niên | ✅ Xong | 5 | 24 | 26 | draft: 5 | 2026-12-21 |
-| 5294-I-II | Thứ Năm tuần XXIX Thường Niên | ✅ Xong | 5 | 21 | 14 | draft: 5 | 2026-12-21 |
-| 5295-I-II | Thứ Sáu tuần XXIX Thường Niên | ✅ Xong | 5 | 22 | 25 | draft: 5 | 2026-12-21 |
-| 5296-I-II | Thứ Bảy tuần XXIX Thường Niên | ✅ Xong | 5 | 23 | 16 | draft: 5 | 2026-12-21 |
-| 5301-I-II | Thứ Hai tuần XXX Thường Niên | ✅ Xong | 5 | 23 | 25 | draft: 5 | 2026-12-21 |
-| 5302-I-II | Thứ Ba tuần XXX Thường Niên | ✅ Xong | 5 | 25 | 30 | draft: 5 | 2026-12-21 |
-| 5303-I-II | Thứ Tư tuần XXX Thường Niên | ✅ Xong | 5 | 24 | 18 | draft: 5 | 2026-12-21 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5293-I-II | Thứ Tư tuần XXIX Thường Niên | ✅ Xong | 5 | 24 | 26 | da-duyet: 5 | 2026-12-21 |
+| 5294-I-II | Thứ Năm tuần XXIX Thường Niên | ✅ Xong | 5 | 21 | 14 | da-duyet: 5 | 2026-12-21 |
+| 5295-I-II | Thứ Sáu tuần XXIX Thường Niên | ✅ Xong | 5 | 22 | 25 | da-duyet: 5 | 2026-12-21 |
+| 5296-I-II | Thứ Bảy tuần XXIX Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
+| 5301-I-II | Thứ Hai tuần XXX Thường Niên | ✅ Xong | 5 | 23 | 25 | da-duyet: 5 | 2026-12-21 |
+| 5302-I-II | Thứ Ba tuần XXX Thường Niên | ✅ Xong | 5 | 25 | 30 | da-duyet: 5 | 2026-12-21 |
+| 5303-I-II | Thứ Tư tuần XXX Thường Niên | ✅ Xong | 5 | 24 | 18 | da-duyet: 5 | 2026-12-21 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-21 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
@@ -335,7 +335,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80210 | Các Thiên Thần Hộ Thủ (2/10) | ✅ Xong | 4 | 14 | 3 | da-duyet: 4 | 2026-12-20 |
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
 | 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
-| 80311 | Thánh Martinô Porres, tu sĩ | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-21 |
+| 80311 | Thánh Martinô Porres, tu sĩ | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
@@ -356,7 +356,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81412 | Thánh Gioan Thánh Giá, linh mục, tiến sĩ Hội Thánh (14/12) | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-03 |
 | 81508 | Lễ Đức Mẹ Hồn Xác Lên Trời | ✅ Xong | 5 | 15 | 49 | da-duyet: 5 | 2026-12-20 |
 | 81509 | Đức Mẹ Sầu Bi | ✅ Xong | 3 | 9 | 8 | da-duyet: 3 | 2026-12-20 |
-| 81511 | Thánh Albertô Cả, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 5 | 1 | draft: 1 | 2026-12-21 |
+| 81511 | Thánh Albertô Cả, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
 | 81810 | Thánh Luca, tác giả sách Tin Mừng | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
@@ -374,7 +374,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
-| 82810 | Thánh Simon và Thánh Giuđa, Tông đồ | ✅ Xong | 3 | 12 | 1 | draft: 3 | 2026-12-21 |
+| 82810 | Thánh Simon và Thánh Giuđa, Tông đồ | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-12-21 |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | da-duyet: 4 | 2026-12-03 |
 | 82906 | Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 5 | 24 | 22 | draft: 5 | 2026-12-18 |
 | 82907 | Thánh Mácta, Maria và Ladarô | ✅ Xong | 1 | 3 | 2 | da-duyet: 1 | 2026-12-19 |
