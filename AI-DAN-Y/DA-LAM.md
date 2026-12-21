@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T02:51:55.069Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T02:53:20.918Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 200 · ✅ Xong 389 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 199 · ✅ Xong 390 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -322,6 +322,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5336-I-II | Thứ Bảy tuần XXXIII Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5341-I-II | Thứ Hai tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5342-I-II | Thứ Ba tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-21 |
+| 5345-I-II | Thứ Sáu tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 19 | draft: 5 | 2026-12-21 |
 | 5346-I-II | Thứ Bảy tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 23 | draft: 5 | 2026-12-21 |
 | 5420-B | Lễ Chúa Ba Ngôi — Năm B | ✅ Xong | 5 | 21 | 69 | da-duyet: 5 | 2026-12-18 |
 | 5430-B | Lễ Mình và Máu Thánh Chúa Kitô — Năm B | ✅ Xong | 5 | 21 | 43 | da-duyet: 5 | 2026-12-18 |
