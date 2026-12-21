@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T02:44:35.284Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T02:45:39.435Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 204 · ✅ Xong 385 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 203 · ✅ Xong 386 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -388,6 +388,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82906 | Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 5 | 24 | 22 | draft: 5 | 2026-12-18 |
 | 82907 | Thánh Mácta, Maria và Ladarô | ✅ Xong | 1 | 3 | 2 | da-duyet: 1 | 2026-12-19 |
 | 82909 | Các Tổng Lãnh Thiên Thần Micae, Gabriel và Raphael (29/9) | ✅ Xong | 4 | 12 | 8 | da-duyet: 4 | 2026-12-20 |
+| 83011 | Thánh Anrê, Tông đồ | ✅ Xong | 4 | 19 | 13 | draft: 4 | 2026-12-21 |
 | 83105 | Đức Maria Thăm viếng bà Êlisabét (31/5) | ✅ Xong | 2 | 7 | 4 | da-duyet: 2 | 2026-12-18 |
 | 83107 | Thánh Inhaxiô Loyola, linh mục | ✅ Xong | 2 | 7 | 1 | da-duyet: 2 | 2026-12-19 |
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |

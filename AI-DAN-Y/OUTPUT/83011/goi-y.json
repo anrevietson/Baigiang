@@ -1,0 +1,548 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "83011",
+ "celebrationCode": "83011",
+ "ten_le": "Thánh Anrê, Tông đồ",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc Rm 10,9-18 chỉ có chú giải tiếng Anh ngắn. Chuyện kể không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "83011/009.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "83011/014.md",
+   "ly_do": "Chú giải ngắn, ý đã có trong bài 023"
+  },
+  {
+   "duong_dan": "83011/023.md",
+   "dong": [
+    28,
+    29
+   ],
+   "ly_do": "Chuyện kể cá nhân"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hãy theo Ta: lời mời gọi và mệnh lệnh",
+   "chu_de": "Chúa Giêsu gọi Anrê và Phêrô, Giacôbê và Gioan; họ bỏ lưới theo Người ngay.",
+   "loi_chua_nen": {
+    "ref": "Mt 4,19",
+    "doan": "gospel",
+    "trich": "Các ngươi hãy theo Ta, Ta sẽ làm cho các ngươi trở thành những ngư phủ lưới người ta"
+   },
+   "luan_de": "Lời Chúa gọi vừa là vinh dự vừa là bổn phận; đáp lại là đi theo không tính toán, cho đến cả mạng sống như Thầy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời mời gọi và mệnh lệnh",
+     "giai_thich": "Hãy theo Ta vừa là mời gọi cùng bước đi, vừa là mệnh lệnh cho mọi ơn gọi qua bí tích Rửa tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,19",
+       "doan": "gospel",
+       "trich": "Các ngươi hãy theo Ta, Ta sẽ làm cho các ngươi trở thành những ngư phủ lưới người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/001.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "vừa là lời mời gọi vừa là một mệnh lệnh",
+       "sha256": "099d1afd0ebafdfd61952cf6b279530214e797d529050e0780981ba05b21a24f",
+       "bam_dong": "c9c7c31f60b0ba041c4d5490e3b9b53a26b9f158"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vinh dự được sống với Chúa",
+     "giai_thich": "Anrê càng ở với Chúa càng thấy vinh dự thật là được cùng phục vụ và sống với Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Và còn hơn thế nữa là được cùng phục vụ với Chúa Giêsu, sống với Người",
+       "sha256": "099d1afd0ebafdfd61952cf6b279530214e797d529050e0780981ba05b21a24f",
+       "bam_dong": "bee6cc0248eb044ce2256c0f5d7c399d3f719c5f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không tính toán",
+     "giai_thich": "Các ông đáp ngay lập tức, không tính toán, ly khai nghề nghiệp và gia đình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,22",
+       "doan": "gospel",
+       "trich": "Lập tức hai ông bỏ lưới và cha mình mà đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/020.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Các ông không tính toán",
+       "sha256": "274b8d0a3285181a5ee9caee7c7dfc44bfaaa5a284f410840a96458623e060b7",
+       "bam_dong": "73fa1f2caf0e3260e40e45987c662a68b867561a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không tìm lý do",
+     "giai_thich": "Họ không tìm lý do, không sợ khó khăn, cảm nghiệm bằng tình yêu nhanh hơn lý trí.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,20",
+       "doan": "gospel",
+       "trich": "Lập tức hai ông bỏ lưới đó mà theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/021.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Họ cũng không tìm lý do và cũng không sợ khó khăn",
+       "sha256": "45ed61567fbdc797e345da7cb4fcefac9a26ec44f6f2e6e756a39dfbd8d35ca0",
+       "bam_dong": "7dba87c1e9492f49167cebcd827911cdaba74b3f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hy sinh như Thầy",
+     "giai_thich": "Thi hành mệnh lệnh không dễ, cần hy sinh như Anrê và như chính Thầy Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "cần hy sinh như thánh Anrê đã phải hy sinh cả mạng sống mình như chính Thầy Giêsu cũng đã làm",
+       "sha256": "099d1afd0ebafdfd61952cf6b279530214e797d529050e0780981ba05b21a24f",
+       "bam_dong": "2d0e1848c59cef5508f532e1b64391015f34309c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 4,18-22 của lễ thánh Anrê.",
+   "su_diep": "Theo Chúa ngay, không tính toán.",
+   "ap_dung": [
+    "Nhìn lại ơn gọi Rửa tội và một việc cụ thể mình có thể làm hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Anrê đưa người khác đến với Chúa",
+   "chu_de": "Anrê nhận ra Đấng Thiên Sai và giới thiệu Chúa cho anh mình là Phêrô.",
+   "loi_chua_nen": {
+    "ref": "Mt 4,19",
+    "doan": "gospel",
+    "trich": "Các ngươi hãy theo Ta, Ta sẽ làm cho các ngươi trở thành những ngư phủ lưới người ta"
+   },
+   "luan_de": "Ơn gọi không chỉ giữ cho riêng mình; ai được gọi thì đưa người khác đến với Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giới thiệu Phêrô",
+     "giai_thich": "Anrê giới thiệu em mình là Phêrô để chính Chúa biến đổi Phêrô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thánh Anrê đã cũng đã giới thiệu em là Phêrô đến với Chúa Giêsu",
+       "sha256": "099d1afd0ebafdfd61952cf6b279530214e797d529050e0780981ba05b21a24f",
+       "bam_dong": "7f05b4ccee1ff5a2f52a2ed18f7ba4d7be7bbc45"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhận ra Đấng Thiên Sai",
+     "giai_thich": "Gặp Chúa Giêsu, Anrê nhận ra Đấng Thiên Sai rồi giới thiệu cho anh mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/022.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "An-rê đã giới thiệu Chúa Giêsu là Đấng Cứu Thế cho anh mình là Simon Phêrô",
+       "sha256": "1a7bde1fe187c4dffe3fafd6bb71ebd72631621a67ff50ad14877f96d2b48064",
+       "bam_dong": "e5e46b26d0f8cc5ceeb233654258f6b8a2f7d239"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thu phục người anh",
+     "giai_thich": "Anrê thu phục được Phêrô về cho Chúa Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ngài đã thu phục được người anh là Simon Phêrô về cho Chúa Giêsu",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "68bca8c3c8091e77863f58dda2132592477da766"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người thích giới thiệu",
+     "giai_thich": "Theo Tin Mừng Gioan, Anrê thích giới thiệu người khác đến với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thánh Anrê là người thích giới thiệu người khác đến với Chúa",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "bec9e537552e30c4748c1c1434797f631e49cbb3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được sai đi khắp nơi",
+     "giai_thich": "Chú giải: thành ngư phủ lưới người, Anrê đi khắp nơi loan báo ơn cứu độ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/013.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it was Andrew's job to go forth through all the earth and make known to everyone the offer of salvation",
+       "sha256": "2da320f94e6f128c02383e3e2666a80f6d7689d83ba3a35cebf36024274bd79a",
+       "bam_dong": "691f68bff75a5296f5be7fd36e48b16207c437fa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 4,18-22 và tiểu sử thánh Anrê.",
+   "su_diep": "Giới thiệu Chúa cho người thân.",
+   "ap_dung": [
+    "Mời một người thân đến gặp Chúa qua thánh lễ hoặc một lời chia sẻ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Lòng tin do nghe: cần người rao giảng (Rm 10,9-18)",
+   "chu_de": "Tuyên xưng Chúa Giêsu bằng miệng và tin trong lòng thì được cứu.",
+   "loi_chua_nen": {
+    "ref": "Rm 10,10",
+    "doan": "firstReading",
+    "trich": "tin trong lòng thì sẽ được công chính, tuyên xưng ngoài miệng sẽ được cứu rỗi"
+   },
+   "luan_de": "Đức tin đến nhờ nghe Lời Chúa trong cộng đoàn, vì vậy cần những người như thánh Anrê. Kho chỉ có các chú giải tiếng Anh ngắn cho bài đọc này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tuyên xưng Chúa",
+     "giai_thich": "Chú giải: ơn cứu độ chờ những ai tuyên xưng Chúa Giêsu là Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 10,10",
+       "doan": "firstReading",
+       "trich": "tin trong lòng thì sẽ được công chính, tuyên xưng ngoài miệng sẽ được cứu rỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/008.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Salvation awaits those who confess Jesus as Lord",
+       "sha256": "c57f2eb4495c0fe40bc47be91a53a8930e6fe6dbed9fbbc80aea8cdcf6b17c86",
+       "bam_dong": "68bcd4e374c97d1863f611323f57d67d1ef3795c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tin vào Lời và tuyên xưng",
+     "giai_thich": "Chú giải: ơn cứu độ đến từ tin vào Lời Chúa và tuyên xưng; Lời ấy mở ra cho mọi dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 10,17",
+       "doan": "firstReading",
+       "trich": "Vậy lòng tin có là nhờ nghe, còn nghe thì dựa vào lời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/012.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul's view of salvation is that it comes from believing in the word of the Lord and confessing it",
+       "sha256": "b2bf47d42265c2b8842b69a4797f60c8ab536f260e900370debecf46392e2f93",
+       "bam_dong": "0ada4a31d187cc14b29f5224e8c70d7749a8a9cd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời sống động trong cộng đoàn",
+     "giai_thich": "Chú giải: Lời Chúa đến với ta trong một cộng đoàn sống động của những người đã nghe và chia sẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/010.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The living Word of God comes to us a message of salvation within a living community of those who have heard God's word",
+       "sha256": "1071ef4a81e1cdcbfa86bd8ba2baa3896a23d77558e39dcf019c62327bd8559e",
+       "bam_dong": "2a3abbe9db4370fca3a7ffbf5440106daa561264"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Anrê rao giảng",
+     "giai_thich": "Chú giải: Anrê rao giảng Tin Mừng trong và ngoài Palestina, làm chứng cho Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/017.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "St Andrew proved energetic in preaching the Gospel both within Palestine and else where",
+       "sha256": "3261c29be29707345afe4eb82a8dbacf909e6c28668a659d104284cc39c054a0",
+       "bam_dong": "a3584861bebf766a0b2c50446bea3f6849b95eef"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc Rm 10,9-18 của lễ thánh Anrê; chỉ có các chú giải tiếng Anh ngắn, nên gợi ý chỉ 4 luận điểm.",
+   "su_diep": "Nghe, tin và loan báo.",
+   "ap_dung": [
+    "Đọc một đoạn Lời Chúa mỗi ngày rồi chia sẻ với một người."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chúa gọi trong việc thường ngày",
+   "chu_de": "Chúa gọi các ông ngay khi đang chài lưới, và còn gọi ta nhiều lần.",
+   "loi_chua_nen": {
+    "ref": "Mt 4,18",
+    "doan": "gospel",
+    "trich": "Người thấy hai anh em là Simon, cũng gọi là Phêrô, và Anrê, em ông, cả hai đang thả lưới dưới biển"
+   },
+   "luan_de": "Tiếng gọi vang lên trong việc làm hằng ngày; đáp lại đòi từ bỏ và lòng quảng đại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gọi giữa công việc thường ngày",
+     "giai_thich": "Chúa gọi Anrê ngay lúc ông đang làm công việc thường ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa gọi ông ngay trong lúc ông đang làm công việc thường ngày",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "be8c971d87dff89399f6b9a6a6259bc236b216b9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Muốn theo phải từ bỏ",
+     "giai_thich": "Điều trước hết để làm môn đệ là từ bỏ; ta có gì chưa bỏ hẳn?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,20",
+       "doan": "gospel",
+       "trich": "Lập tức hai ông bỏ lưới đó mà theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Muốn theo làm môn đệ Chúa thì điều trước hết là phải từ bỏ",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "767ca4f0f3877b22d4f09338f80019cbd125e851"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa gọi nhiều lần",
+     "giai_thich": "Ngoài tiếng gọi chính thức, Chúa còn gọi trong đời sống hằng ngày; ta có nghe không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa còn gọi tôi nhiều lần, ngay nơi tôi đang sống và trong những việc làm hằng ngày của tôi",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "709ba515bfc0d238f204976ddca8b2649a5ae66b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đã thật sự quảng đại chưa?",
+     "giai_thich": "Lời mời gọi khẩn thiết và sự đáp trả dứt khoát của các tông đồ mời ta tự kiểm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/023.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tôi đã thực sự quảng đại chưa",
+       "sha256": "2e0ef87e1235355c143e43dceceaef5e0926751b880d77191f7d2af9571a92a7",
+       "bam_dong": "8f5f5f2f697b730e8353a42b31aa8249d6b804f6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sức hấp dẫn của Chúa",
+     "giai_thich": "Chú giải: làm sao người theo Chúa hôm nay có thể giúp người khác thấy sức hấp dẫn ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "83011/011.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "How can Christ's followers today recapture in themselves an attitude and a spirit that draws people to commit themselves generously to following Christ?",
+       "sha256": "1e9b7cab756efed0c3936890d1475c71a4ed154a9c4fa08ec4bc4aa902d09412",
+       "bam_dong": "2f5307cacb4db78d876b6a7ff72919260c3d8fe4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 4,18-22.",
+   "su_diep": "Nghe tiếng Chúa trong từng ngày.",
+   "ap_dung": [
+    "Dừng lại giữa công việc mỗi ngày để lắng nghe Chúa gọi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/83011/loi-chua.json",
+  "sha256": "09c1a935f195da0684d6fd55e3c6d25173c65bb2b2df20e6fd6ca1a2de675aa1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 13,
+  "van_tay": "5474833f1ae3184c28423b7d9bd5c76e5f12fab01a07fd4696f06ecaa633975f"
+ },
+ "van_tay_nguon": "94dba812beb6436bc508545df6e00fce044a0e41a48dd1beb5110d3144caae13",
+ "ghi_luc": "2026-12-21T02:45:34.492Z"
+}
