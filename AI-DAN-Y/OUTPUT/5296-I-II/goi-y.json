@@ -1,0 +1,664 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5296-I-II",
+ "celebrationCode": "5296",
+ "ten_le": "Thứ Bảy tuần XXIX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục. Bài đọc I năm I và năm II chủ yếu chỉ có chú giải tiếng Anh ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5296-I-II/026.md",
+   "ly_do": "Trùng 63% với bài 024"
+  },
+  {
+   "duong_dan": "5296-I-II/003.md",
+   "dong": [
+    16,
+    22
+   ],
+   "ly_do": "Chuyện nghệ sĩ, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5296-I-II/007.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện người đàn bà và con gà, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5296-I-II/001.md",
+   "dong": [
+    24,
+    26
+   ],
+   "ly_do": "Nhắc Đức Mẹ hiện ra và một nhân vật cụ thể, không dùng làm nguồn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng vội xét đoán tai họa: nhìn bằng niềm tin",
+   "chu_de": "Chúa bác bỏ ý nghĩ “ác giả ác báo”: nạn nhân không tội lỗi hơn người khác.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,2",
+    "doan": "gospel",
+    "trich": "Các ngươi tưởng rằng mấy người xứ Galilê đó bị ngược đãi như vậy là những người tội lỗi hơn tất cả những người khác ở xứ Galilê ư"
+   },
+   "luan_de": "Kết án người gặp họa là tự mãn và quên thân phận yếu hèn của mình; người có niềm tin nhìn biến cố trong tình yêu của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quan niệm nông cạn",
+     "giai_thich": "Chúa Giêsu bác bỏ quan niệm coi tai họa là hình phạt dành cho kẻ tội lỗi hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,2",
+       "doan": "gospel",
+       "trich": "Các ngươi tưởng rằng mấy người xứ Galilê đó bị ngược đãi như vậy là những người tội lỗi hơn tất cả những người khác ở xứ Galilê ư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Đức Giê-su bác bỏ quan niệm nông cạn này",
+       "sha256": "724664d82b6605986cdf8c200df740ef1989cea7c94e75185b7417a55f2480d0",
+       "bam_dong": "9fb5219eb0f52b1fde1d9b492e00d91cf0252d28"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phán đoán thường sai",
+     "giai_thich": "Những phán đoán “Trời phạt” như thế thường sai và làm oan cho Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Thường thì hầu hết những phán đoán như thế đều sai cả",
+       "sha256": "e08ed6403dbe64795f0c4f3a9414095b92400574349782e7ba4e92229ce81e43",
+       "bam_dong": "fd764915ece89c865cb271d1f53d0176e9ac31d5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kết án người khác, quên mình",
+     "giai_thich": "Khi nói “Chúa phạt”, ta vừa gán cho Chúa hình ảnh sai về công bình, vừa kết án người khác mà quên thân phận mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "vừa vô tình kết án người khác mà quên đi thân phận yếu hèn của mình",
+       "sha256": "b927364cdacd2f544b4ff284319a511a4acd25563f96bd209872191ed16b0fbb",
+       "bam_dong": "6de1ad4a57e532cca537a2b95191b4e8636c31c6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn với niềm tin vào tình yêu Chúa",
+     "giai_thich": "Chúa mời ta nhìn mọi biến cố với niềm tin đặt vào tình yêu của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "với tất cả niềm tin tưởng đặt vào tình yêu của Thiên Chúa",
+       "sha256": "e08ed6403dbe64795f0c4f3a9414095b92400574349782e7ba4e92229ce81e43",
+       "bam_dong": "b7c660d9b8ac11cfddb659eedb20687d10e7d0d3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mỗi khoảnh khắc là dấu chứng tình yêu",
+     "giai_thich": "Dù thử thách, ta vẫn thấy ý nghĩa cuộc sống và đón mỗi khoảnh khắc như dấu chứng tình yêu Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đón nhận mỗi khoảnh khắc như dấu chứng tình yêu Thiên Chúa đối với chúng ta",
+       "sha256": "adf8d0245eb11006539eab34e40923d0473b9706626959d0668c85f2db023d90",
+       "bam_dong": "eae2c2bc50f01bd77c5fc56d702e08bebfb27638"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,1-3, chung cho năm I và II.",
+   "su_diep": "Thương người gặp họa thay vì xét đoán.",
+   "ap_dung": [
+    "Bỏ một câu “họ đáng đời” trong lòng hay trên môi.",
+    "Cầu nguyện cho một người đang gặp tai họa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hãy sám hối ngay: cái chết đến bất ngờ",
+   "chu_de": "Ai cũng có tội nên ai cũng cần sám hối, và phải sám hối ngay.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,3",
+    "doan": "gospel",
+    "trich": "nếu các ngươi không ăn năn hối cải, thì tất cả các ngươi cũng sẽ bị huỷ diệt như vậy"
+   },
+   "luan_de": "Hai biến cố thời sự là lời cảnh tỉnh: cái chết xảy ra bất ngờ nên cần sẵn sàng, và sám hối là hành động cụ thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sám hối ngay",
+     "giai_thich": "Chúa khuyến cáo phải sám hối ngay vì Chúa không chờ đợi mãi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,3",
+       "doan": "gospel",
+       "trich": "nếu các ngươi không ăn năn hối cải, thì tất cả các ngươi cũng sẽ bị huỷ diệt như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cần phải ăn năn sám hối và phải sám hối ngay, vì Chúa không chờ đợi mãi đâu",
+       "sha256": "724664d82b6605986cdf8c200df740ef1989cea7c94e75185b7417a55f2480d0",
+       "bam_dong": "4ae5ca39923bf97b4950653b67310556291a5323"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái chết bất ngờ là dấu chỉ",
+     "giai_thich": "Chúa nhận ra một dấu chỉ: cái chết xảy ra bất ngờ, nên phải luôn sẵn sàng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu nhận ra một dấu chỉ, đó là cái chết xảy ra bất ngờ",
+       "sha256": "6f896e722d9b0e77d67767decde865eeda66dee6d372841fca91e4f33d3e450a",
+       "bam_dong": "2f765170d6694e47fb9b222c7d24e3587e3da6b8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thân phận mỏng manh",
+     "giai_thich": "Cái chết nhắc ta về thân phận mỏng manh bất toàn của con người và sự lệ thuộc vào Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đó là thân phận mỏng manh bất toàn của con người",
+       "sha256": "6f896e722d9b0e77d67767decde865eeda66dee6d372841fca91e4f33d3e450a",
+       "bam_dong": "98a8a2811f3b675b27a9adf45059bfed0555758a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tội không chỉ là trộm cướp",
+     "giai_thich": "Nhiều người nghĩ mình không có tội; nhưng sống ích kỷ, không chia sẻ giúp đỡ cũng là có tội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "sống ích kỷ là có tội, không chia sẻ giúp đỡ là có tội",
+       "sha256": "8ddf5fd233733a301fcc169ef5b7e8b1ba8e6ddf7b391808a522ea677955bffe",
+       "bam_dong": "0d1dc0e373f3e5e537dc67fc2ab21ca83e5ce7b2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thống hối là hành động cụ thể",
+     "giai_thich": "Thống hối không chỉ là lời kinh hay cảm tình phôi phai mà là hành động và quyết tâm đổi mới mỗi ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thống hối không chỉ là một lời kinh, một cảm tình phôi phai, nhưng phải là một hành động cụ thể",
+       "sha256": "8ddf5fd233733a301fcc169ef5b7e8b1ba8e6ddf7b391808a522ea677955bffe",
+       "bam_dong": "f494c60a2f2097e61b8a34eeef0d9a410cf0857c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,3-5.",
+   "su_diep": "Sám hối là việc của hôm nay.",
+   "ap_dung": [
+    "Xét mình về một tội lỗi “thường quen” và dứt bỏ.",
+    "Đi xưng tội nếu đã lâu không đi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cây vả: Chúa nhẫn nại chờ ta sinh trái",
+   "chu_de": "Người làm vườn xin chủ cho cây một năm nữa để vun xới.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,8",
+    "doan": "gospel",
+    "trich": "xin để cho nó một năm nay nữa, tôi sẽ đào đất chung quanh và bón phân"
+   },
+   "luan_de": "Dụ ngôn cho thấy lòng nhẫn nại lạ lùng của Chúa và tính khẩn trương của việc hối cải: thời gia hạn không vô tận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa nhân lành, thương xót, nhẫn nại",
+     "giai_thich": "Dù dân không trở lại, Chúa Giêsu còn xin thêm một năm ơn huệ; Chúa cũng kiên nhẫn với mỗi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,8",
+       "doan": "gospel",
+       "trich": "xin để cho nó một năm nay nữa, tôi sẽ đào đất chung quanh và bón phân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/004.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Chúa Giêsu quả là Đấng nhân lành, thương xót và nhẫn nại",
+       "sha256": "724664d82b6605986cdf8c200df740ef1989cea7c94e75185b7417a55f2480d0",
+       "bam_dong": "21f2820c10f1fcd8be1596911a8af23195034e07"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lòng nhẫn nại của chủ vườn",
+     "giai_thich": "Dụ ngôn cho thấy lòng nhẫn nại lạ lùng của Thiên Chúa và tính cách khẩn trương của việc hối cải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài vừa cho thấy lòng nhẫn nại lạ lùng của người chủ vườn là Thiên Chúa",
+       "sha256": "0b78ac227e7c5f6ca3aaf362c27ff1185f651fb1754760b2d2ac82acfe7c6e25",
+       "bam_dong": "9db1f2d8955ac870bc1fa912d69ae8ccd3271349"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đáp lại sự chờ đợi",
+     "giai_thich": "Ta đang sống trong hiện tại đầy tình thương, được Chúa kiên nhẫn chờ đợi một sự đáp trả tương xứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đang được Thiên Chúa kiên nhẫn chờ đợi một sự đáp trả tương xứng",
+       "sha256": "0b78ac227e7c5f6ca3aaf362c27ff1185f651fb1754760b2d2ac82acfe7c6e25",
+       "bam_dong": "731fd0cc1d9b1d97bc639676233117c7289ea353"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cây vô ích",
+     "giai_thich": "Cây không sinh trái kéo lê đời sống vô ích đối với nước trời; điều ấy cảnh báo ta đừng sống chỉ cho mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nó kéo lê cuộc sống vô ích đối với nước trời",
+       "sha256": "121ca1a6820cdd92aa64a12239964bb53e485d85e64395527196fa0d77d5a5f2",
+       "bam_dong": "2c5b5f45a4ab8fc56b35d0e314d028cc13682bfa"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tận dụng thời giờ",
+     "giai_thich": "Chúa ban kỳ hạn để ta cải thiện đời sống và làm việc lành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta có cố gắng lợi dụng tốt thời giờ mà Thiên Chúa ban cho chúng ta không",
+       "sha256": "121ca1a6820cdd92aa64a12239964bb53e485d85e64395527196fa0d77d5a5f2",
+       "bam_dong": "4ee09a862a67361f37ba83ce3784edfa6c799f9d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,6-9.",
+   "su_diep": "Chúa còn cho ta thêm một năm; hãy sinh trái.",
+   "ap_dung": [
+    "Chọn một việc bác ái cụ thể để “ra trái” trong tháng này.",
+    "Cảm tạ Chúa vì đã kiên nhẫn với tôi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Sống trong Thánh Thần (Rm 8,1-11)",
+   "chu_de": "Không còn án phạt cho những ai ở trong Đức Kitô; luật của Thánh Thần ban sự sống.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "giờ đây không còn gì là án phạt dành cho những ai ở trong"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy ơn thương xót mà Tin Mừng nhắc: Thánh Thần cho ta sức để đổi đời. Kho có các chú giải tiếng Anh ngắn và một bài giảng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bước ngoặt của thư Rôma",
+     "giai_thich": "Chú giải: sau khi tả hậu quả của tội, Phaolô cho thấy Chúa đã làm gì nhờ Đức Kitô và Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "giờ đây không còn gì là án phạt dành cho những ai ở trong"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Having shown very vividly the effect that sin has on the human person, Paul now shows what God has done for this same person",
+       "sha256": "f2301b371e41049b91ce19e8cfc4c7bbd1e43ef0245db91f98e70b036b23dca9",
+       "bam_dong": "a07cba5ee20175213a86d588c93313f8c71e7309"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thần được ban ở Rửa tội",
+     "giai_thich": "Chú giải: nhờ Thánh Thần tuôn đổ ở Rửa tội mà con người ở trong Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It is by the Spirit poured in his heart at baptism that a man is in Christ",
+       "sha256": "f876c6418778400d27b477fa96dac8d2107199af5feda420532b19eb8944be0b",
+       "bam_dong": "6fbc0ab4bf186b01590e7ee5b00ece82d1aeab0f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Luật của Thánh Thần",
+     "giai_thich": "Chú giải: thay luật Môsê, Kitô hữu có luật của Thánh Thần làm quy tắc sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the Christian now has the 'law' of the Spirit as his rule of life",
+       "sha256": "37d1b5804e72d8b7600ab63c174a79a126cea50ac346fe53a3c6846626b4d464",
+       "bam_dong": "d0fdb909f6f849d1efef5d6052571c8cd679bccb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Công chính thành tựu nơi ta",
+     "giai_thich": "Thiên Chúa sai Con đến để xóa sự tội và làm cho sự công chính thành tựu nơi ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "để xóa tan sự tội nơi xác thịt và làm cho sự công chính thành tựu nơi chúng ta",
+       "sha256": "0b78ac227e7c5f6ca3aaf362c27ff1185f651fb1754760b2d2ac82acfe7c6e25",
+       "bam_dong": "b02dacab40d3b2a6530d02c44348958fef0ec7d8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thuộc về Đức Kitô",
+     "giai_thich": "Chỉ ai có Thánh Thần của Đức Kitô mới thuộc về Ngài và sống lại trong đời sống mới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chỉ ai có Thánh Thần của đức Kitô mới thuộc về đức Kitô",
+       "sha256": "0b78ac227e7c5f6ca3aaf362c27ff1185f651fb1754760b2d2ac82acfe7c6e25",
+       "bam_dong": "cbd9af5586d39c8993daa2fb1a4c3e0a0355244b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 8,1-11).",
+   "su_diep": "Thánh Thần cho ta sức bắt đầu lại.",
+   "ap_dung": [
+    "Xin Thánh Thần giúp bỏ một thói quen xác thịt."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Các ơn cho cộng đoàn (Ep 4,7-16)",
+   "chu_de": "Đức Kitô ban các ơn khác nhau để xây dựng thân thể Ngài trong đức mến.",
+   "loi_chua_nen": {
+    "ref": "Ep 4,15",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "chúng ta hãy thực hiện chân lý theo đức ái"
+   },
+   "luan_de": "Bài đọc I năm II nói tới cách mỗi người sinh trái bằng ơn mình nhận; kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn để phục vụ",
+     "giai_thich": "Chú giải: Đức Kitô ban nhiều ơn cho những người phục vụ nhu cầu của tín hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4,15",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "chúng ta hãy thực hiện chân lý theo đức ái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christ gives various gifts to those who are to serve the needs of the faithful",
+       "sha256": "2e3d5e07b1496820f5db8449354741ba10b93e3a26588990a8ae787d3f00beae",
+       "bam_dong": "99f80a6b7d948dcf6cb9864712301c6cdca25dc2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mọi người đều được ban ơn",
+     "giai_thich": "Chú giải: mọi tín hữu đều được ban ơn riêng để tham dự công trình của Chúa như phần thân thể Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the faithful have all been given individual gifts",
+       "sha256": "c8fb6a8ef91d3c31f60a202f26f91302436aae229c7c8ee3fdc5d2c0e4fa6a97",
+       "bam_dong": "c1d6117e85c10ba1db2c67c477cf469244dbe0e7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quản gia vì lợi ích mọi người",
+     "giai_thich": "Chú giải: người chia sẻ ơn là quản gia vì lợi ích mọi người, và đức mến là động lực xây dựng cộng đoàn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5296-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The members who share their gifts function as stewards for the benefit of all",
+       "sha256": "6696ba6b3b72d06891321deac83aa27c5595da69786404962a31a18f3a2b6134",
+       "bam_dong": "df8a6322562074504c9c7a5c43bf5ff82dbe96fb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 4,7-16); kho chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Cây vả đúng nghĩa là cây có trái cho người khác.",
+   "ap_dung": [
+    "Nhận ra một ơn mình có và dùng nó cho cộng đoàn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5296-I-II/loi-chua.json",
+  "sha256": "2fb0b3dca40ea8a3ac8415c95f353329e83de2ab78fc99cd8c99484d4ffb723b",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 16,
+  "van_tay": "81935340d9ea5512f2d8ca1f7c4820092c1920b6c0e5e91c9ad2a7c3a40eddb0"
+ },
+ "van_tay_nguon": "8c32da76912eea517a37d5b5ec79ce68993805ac863dfb8484219a4559ba3a1f",
+ "ghi_luc": "2026-12-21T00:19:08.326Z"
+}
