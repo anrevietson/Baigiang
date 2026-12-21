@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T23:52:19.401Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T23:54:45.964Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 193 · ✅ Xong 399.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 192 · ✅ Xong 399 · 🛠️ Đang làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -288,11 +288,12 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5266-I-II | Thứ Bảy tuần XXVI Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-20 |
 | 5270-B | Chúa Nhật XXVII Thường Niên — Năm B | ✅ Xong | 4 | 14 | 46 | da-duyet: 4 | 2026-12-21 |
 | 5271-I-II | Thứ Hai tuần XXVII Thường Niên | ✅ Xong | 5 | 18 | 10 | da-duyet: 5 | 2026-12-20 |
-| 5272-I-II | Thứ Ba Tuần XXVII Mùa Thường Niên | ✅ Xong | 4 | 16 | 19 | draft: 4 | 2026-12-21 |
+| 5272-I-II | Thứ Ba Tuần XXVII Mùa Thường Niên | ✅ Xong | 4 | 16 | 19 | da-duyet: 4 | 2026-12-21 |
 | 5273-I-II | Thứ Tư tuần XXVII Thường Niên | ✅ Xong | 5 | 20 | 12 | da-duyet: 5 | 2026-12-20 |
 | 5274-I-II | Thứ Năm tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-20 |
 | 5275-I-II | Thứ Sáu tuần XXVII Thường Niên | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-20 |
 | 5276-I-II | Thứ Bảy tuần XXVII Thường Niên | ✅ Xong | 5 | 23 | 13 | da-duyet: 5 | 2026-12-20 |
+| 5280-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5281-I-II | Thứ Hai tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 14 | da-duyet: 5 | 2026-12-20 |
 | 5282-I-II | Thứ Ba tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-20 |
 | 5283-I-II | Thứ Tư tuần XXVIII Thường Niên | ✅ Xong | 5 | 25 | 15 | da-duyet: 5 | 2026-12-20 |
@@ -357,7 +358,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
-| 80710 | Đức Mẹ Mân Côi (7/10) | ✅ Xong | 5 | 20 | 18 | draft: 5 | 2026-12-21 |
+| 80710 | Đức Mẹ Mân Côi (7/10) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-21 |
 | 80803 | Thánh Gioan Thiên Chúa, tu sĩ (8/3, lễ nhớ tùy chọn) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-11 |
 | 80809 | Sinh Nhật Đức Trinh Nữ Maria | ✅ Xong | 3 | 9 | 4 | da-duyet: 3 | 2026-12-20 |
 | 80812 | Đức Maria Vô Nhiễm Nguyên Tội (8/12) | ✅ Xong | 4 | 16 | 28 | da-duyet: 4 | 2026-12-02 |

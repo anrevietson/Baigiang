@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-21T23:52:19.401Z",
+ "cap_nhat": "2026-12-21T23:54:45.964Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 193,
-  "xong": 399
+  "chua": 192,
+  "xong": 399,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -3656,7 +3657,7 @@
    "ghi_luc": "2026-12-21T23:48:45.992Z",
    "van_tay_nguon": "a542a05664462305ce62dc42f732f153f0dff26fbfc0fd36eae1c2f07d3f656e",
    "duyet": {
-    "draft": 4
+    "da-duyet": 4
    }
   },
   {
@@ -3709,6 +3710,15 @@
    "van_tay_nguon": "041af6cbf5c83914fcf8c5df90ff29bdd14925ccb5573766a23fb7723cbad3a7",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5280-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": true,
+    "ban_nhap": false
    }
   },
   {
@@ -4553,7 +4563,7 @@
    "ghi_luc": "2026-12-21T23:52:09.533Z",
    "van_tay_nguon": "ff65cf4f11a9ff0e188f2d05a0fc61a50f60f49edd8f90b5cd0071d78093e5e7",
    "duyet": {
-    "draft": 5
+    "da-duyet": 5
    }
   },
   {
