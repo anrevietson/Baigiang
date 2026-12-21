@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T03:01:21.173Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T03:03:55.843Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 196 · ✅ Xong 393 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 195 · ✅ Xong 394 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -324,6 +324,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5336-I-II | Thứ Bảy tuần XXXIII Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5341-I-II | Thứ Hai tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5342-I-II | Thứ Ba tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-21 |
+| 5344-I-II | Thứ Năm tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 26 | draft: 5 | 2026-12-21 |
 | 5345-I-II | Thứ Sáu tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 19 | draft: 5 | 2026-12-21 |
 | 5346-I-II | Thứ Bảy tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 23 | draft: 5 | 2026-12-21 |
 | 5420-B | Lễ Chúa Ba Ngôi — Năm B | ✅ Xong | 5 | 21 | 69 | da-duyet: 5 | 2026-12-18 |
