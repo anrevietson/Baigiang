@@ -1,0 +1,578 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5031-I-II",
+ "celebrationCode": "5031",
+ "ten_le": "Thứ Hai tuần III Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Chuyện kể không dùng làm nguồn. Bài đọc I (Dt 9 năm I; 2 Sm 5 năm II) chỉ có chú giải một dòng trong kho nên không lập gợi ý riêng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5031-I-II/001.md",
+   "dong": [
+    32,
+    38
+   ],
+   "ly_do": "Chuyện hai em nhỏ"
+  },
+  {
+   "duong_dan": "5031-I-II/003.md",
+   "dong": [
+    30,
+    44
+   ],
+   "ly_do": "Chuyện cha Viccardi"
+  },
+  {
+   "duong_dan": "5031-I-II/046.md",
+   "dong": [
+    33,
+    73
+   ],
+   "ly_do": "Bài đọc ngày Thứ Ba"
+  },
+  {
+   "duong_dan": "5031-I-II/028.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5031-I-II/035.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5031-I-II/037.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "5031-I-II/043.md",
+   "ly_do": "Chú giải ngắn 2 Sm 5"
+  },
+  {
+   "duong_dan": "5031-I-II/044.md",
+   "ly_do": "Chú giải ngắn 2 Sm 5"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa Giêsu mạnh hơn kẻ mạnh",
+   "chu_de": "Chúa Giêsu trói người mạnh để cướp nhà nó: Ngài chiến thắng Satan, không đứng về phía quỷ.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,27",
+    "doan": "gospel",
+    "trich": "Chẳng ai có thể vào nhà một người khoẻ mạnh và cướp của y, nếu không trói được y trước đã"
+   },
+   "luan_de": "Lời tố cáo của kinh sư là vô lý: Chúa Giêsu không theo quỷ mà đang giao chiến và chiến thắng, và đòi ta chọn theo Ngài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chiến thắng và đòi hỏi thái độ dứt khoát",
+     "giai_thich": "Chúa chiến thắng ma quỷ và tội lỗi, đồng thời đòi người theo Ngài một thái độ dứt khoát.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,27",
+       "doan": "gospel",
+       "trich": "Chẳng ai có thể vào nhà một người khoẻ mạnh và cướp của y, nếu không trói được y trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu đã chiến thắng ma quỉ và tội lỗi, đồng thời Ngài cũng đòi hỏi những kẻ theo Ngài một thái độ dứt khoát",
+       "sha256": "aa1464f1ade16fd23276d307ac2d937ebffccd8ebcec3e9f80c0536760a6db6a",
+       "bam_dong": "e4e6fdc9127e9a88a625187136e909deeb5e317c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sứ vụ như một cuộc chiến",
+     "giai_thich": "Chúa giới thiệu sứ vụ của mình như cuộc chiến chống Satan, kẻ đối nghịch với Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/046.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa Giêsu giới thiệu sứ vụ của Người như một cuộc chiến, chiến đấu chống lại Satan",
+       "sha256": "4744416d06c148ac79fe66d8ac3e4e1cc4a713b3231cc9d2a99f5362e156b06d",
+       "bam_dong": "9dbbed7c055d8a306a162efdc38011df3c48b076"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quỷ mạnh nhưng Chúa mạnh hơn",
+     "giai_thich": "Satan quả có hoạt động mạnh trong thế giới và trong mỗi người, nhưng Chúa Giêsu mạnh hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nhưng quả thật, Chúa Giêsu mạnh hơn",
+       "sha256": "90a2dab7142da796bb8ff926c94278fcaf16eb47ff74f3678dad791a25ee5cd4",
+       "bam_dong": "661856b8fc868fe7d564f0b27cf3fad256f1acd3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kẻ bại trận không thể là chỗ dựa",
+     "giai_thich": "Thế lực Satan đã bị đánh bại; lẽ nào Chúa dựa vào kẻ bại trận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/049.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thế lực của Xa-tan đã bị đánh bại (x. 1,24), lẽ nào Đức Giê-su lại dựa vào thế của kẻ bại trận",
+       "sha256": "a9c3b7a5f4cae341a5658606318ac5079d13fe0fd2bc07b8c5848478824d96c2",
+       "bam_dong": "1bb96a01c494f092ce39b5502c7932a788ab2dbf"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dồn sức mạnh tình yêu vào việc cứu độ",
+     "giai_thich": "Chúa dùng cả con người và sức mạnh tình yêu để cứu con người; chiến thắng ấy được hoàn tất nơi thập giá và phục sinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/050.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Đức Giêsu dùng toàn con người của Người, và dồn tất cả sức mạnh vô song của tình yêu vào việc cứu độ con người",
+       "sha256": "d6869a330d097eb17116ae69600a27edaeeaee53ef6b8cd1df85f7e96952f45f",
+       "bam_dong": "132aaf3c65761881804abd3e65035a59f3cd975b"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 3,22-30, chung cho năm I và II. Bài đọc I (Dt 9,15.24-28 năm I; 2 Sm 5,1-7.10 năm II) không có bài giảng trong kho nên không lập gợi ý riêng.",
+   "su_diep": "Chúa mạnh hơn mọi sự dữ.",
+   "ap_dung": [
+    "Khi bị cám dỗ, gọi tên Chúa Giêsu và nhớ Ngài mạnh hơn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nước chia rẽ không đứng vững",
+   "chu_de": "Chúa dùng hình ảnh nước và nhà chia rẽ để chứng minh Ngài không mâu thuẫn.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,24",
+    "doan": "gospel",
+    "trich": "Nếu một nước mà tự chia rẽ nhau, thì nước đó tồn tại làm sao được"
+   },
+   "luan_de": "Chia rẽ là tan vỡ, trong gia đình và cộng đoàn; Chúa không mâu thuẫn, còn ta phải sống nhất quán với niềm tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chia rẽ là chết",
+     "giai_thich": "Chia rẽ là bất ổn, tan vỡ; ma quỷ tự chia rẽ cũng không tồn tại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,24",
+       "doan": "gospel",
+       "trich": "Nếu một nước mà tự chia rẽ nhau, thì nước đó tồn tại làm sao được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chia rẽ là chết, là bất ổn, là tan vỡ",
+       "sha256": "bfddb6c9abe64f6422a763e4f511afdf94e58f85af449045c7e3c8b4ce7fee1e",
+       "bam_dong": "6dc033c5bc001f2d8052843ab5ca753b81b55da4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gia đình chia rẽ sinh ác quả",
+     "giai_thich": "Cha mẹ con cái bất hòa gây hậu quả về luân lý, đức tin, tâm lý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Một gia đình mà cha mẹ con cái chia rẽ bất hòa thì chúng ta biết xảy ra biết bao nhiêu ác quả chua xót",
+       "sha256": "bfddb6c9abe64f6422a763e4f511afdf94e58f85af449045c7e3c8b4ce7fee1e",
+       "bam_dong": "75822271ffe4092d9e5d1d540cb924faf2d14742"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thành kiến phá hợp tác",
+     "giai_thich": "Thành kiến, tự ái và định kiến làm tôi không tin thiện chí của người khác và cuộc sống trở nên nghèo nàn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/001.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Trong cuộc sống, khi cộng tác với người khác, tôi thường có những thành kiến, không tin vào thiện chí của họ",
+       "sha256": "90a2dab7142da796bb8ff926c94278fcaf16eb47ff74f3678dad791a25ee5cd4",
+       "bam_dong": "8d6462497e2f7df7376c0a34481612ebf67683f3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nơi Chúa không có mâu thuẫn",
+     "giai_thich": "Chúa cho thấy không ai tự hủy diệt mình; việc chữa người bị quỷ ám chứng tỏ Ngài có quyền trên thần ô uế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đáp lại những lời tố cáo của các kinh sư, Chúa Giêsu cho họ thấy nơi Người không có gì là mâu thuẫn cả",
+       "sha256": "73f361801facc5a5e99aaed4cec7c8f3cba61ba5f58bd4dc102d9019b6d06b45",
+       "bam_dong": "16ea48f6a1f23327bea3a6a50d576bb7db1313d8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bạn theo ai?",
+     "giai_thich": "Người tín hữu cũng bị chất vấn và phải sống đi đôi lời nói với việc làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Đến lượt mình, người tín hữu cũng sẽ bị người đời chất vấn : bạn theo ai",
+       "sha256": "73f361801facc5a5e99aaed4cec7c8f3cba61ba5f58bd4dc102d9019b6d06b45",
+       "bam_dong": "fea56ec3916fd6b48a7dbf1991f1650a5cce07a6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 3,23-26.",
+   "su_diep": "Sống nhất quán, hiệp nhất.",
+   "ap_dung": [
+    "Làm hòa với một người trong gia đình hoặc cộng đoàn trước khi hết tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tội phạm đến Chúa Thánh Thần: khép lòng trước ân sủng",
+   "chu_de": "Mọi tội đều được tha trừ tội chống Chúa Thánh Thần: không phải Chúa không tha mà người ấy không muốn được tha.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,29",
+    "doan": "gospel",
+    "trich": "kẻ nào nói phạm đến Chúa Thánh Thần, sẽ muôn đời không bao giờ được tha"
+   },
+   "luan_de": "Tội chống Thánh Thần là cố tình gán việc của Chúa cho ma quỷ và đóng kín lòng; ai còn ăn năn thì vẫn được tha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không muốn được tha",
+     "giai_thich": "Chúa Thánh Thần soi lương tâm để ta thấy tội và sám hối; từ chối sự thật thì không được tha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 3,29",
+       "doan": "gospel",
+       "trich": "kẻ nào nói phạm đến Chúa Thánh Thần, sẽ muôn đời không bao giờ được tha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không được tha không phải vì Chúa không tha mà vì mình không muốn được tha",
+       "sha256": "90a2dab7142da796bb8ff926c94278fcaf16eb47ff74f3678dad791a25ee5cd4",
+       "bam_dong": "5b1e4b0d43be205e08b8ecd3fecd0dfbc42d5be2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gán việc Chúa cho ma quỷ",
+     "giai_thich": "Tội này là qui việc của Thiên Chúa cho ma quỷ, đồng hóa Chúa với Satan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "tội phạm đến Chúa Thánh Thần là tội qui về cho ma quỉ, những việc của Thiên Chúa",
+       "sha256": "66e826fe3f9785990b19eb4ef0797577b0020fc484ef6182da6288077523ce23",
+       "bam_dong": "547d4f23715060b35fa9b74ecd58920917a20273"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho điều thiện là ác",
+     "giai_thich": "Người coi thiện là ác, ác là thiện thì không thể ăn năn và không thể được tha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "việc cho điều thiện là ác và cho ác là thiện",
+       "sha256": "66e826fe3f9785990b19eb4ef0797577b0020fc484ef6182da6288077523ce23",
+       "bam_dong": "586b2f892b9eb7288dd41901294833fd3672e3f5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mất lòng cậy trông thì không ăn năn",
+     "giai_thich": "Người không còn tin tưởng, cậy trông thì không thống hối nên không được tha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/003.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Người phạm đến Chúa Thánh Thần, không còn tin tưởng và cậy trông nữa, nên không ăn năn thống hối, vì thế không được tha thứ",
+       "sha256": "66e826fe3f9785990b19eb4ef0797577b0020fc484ef6182da6288077523ce23",
+       "bam_dong": "6ceee1df1cb43930c8dcf752bae2451cc4a2e1a7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đóng kín tâm hồn",
+     "giai_thich": "Thiên Chúa tha mọi tội nhưng không cứu được người cứ đóng kín lòng trước ân sủng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa quyền năng có thể tha thức mọi tội lỗi, nhưng Ngài không thể cứu con người, nếu con người cứ đóng kín tâm hồn mình trước ân sủng và sự soi sáng của Thiên Chúa",
+       "sha256": "6a655d3e58d133645481bc9c20f20f4d6d46359a8e25c50acbb3097389c32e31",
+       "bam_dong": "d4d1ac1835c0108c197c7d88a5582ed4b7cfc635"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 3,28-30.",
+   "su_diep": "Giữ lòng mở trước ân sủng.",
+   "ap_dung": [
+    "Xưng tội thường xuyên và không để sự thất vọng lấn át lòng cậy trông."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng sợ Lời Chúa, hãy tin tưởng và tỉnh thức",
+   "chu_de": "Kinh sư sợ Chúa làm đảo lộn đời họ; ta cũng dễ khép lòng trước Lời Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 3,22",
+    "doan": "gospel",
+    "trich": "Chính nhờ tướng quỷ mà ông ấy trừ quỷ"
+   },
+   "luan_de": "Lời Chúa luôn cật vấn; ai đặt tin tưởng nơi Chúa, kiên trì trong đức tin thì không phải lo sợ trước cám dỗ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sợ Lời Chúa đảo lộn",
+     "giai_thich": "Các kinh sư sợ Chúa làm đảo lộn đời họ; ta có sợ Lời Chúa bảo tha thứ, chia sẻ, từ bỏ không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúng ta có sợ Lời Chúa đến làm đảo lộn cuộc sống của chúng ta không",
+       "sha256": "f9540e896ce1ee8135782a6fa5bdcc4ff6bb56334f310779883cdc394f58adc7",
+       "bam_dong": "d5c13ec14680459b1e7b703879ef306227466bb8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Chúa luôn cật vấn",
+     "giai_thich": "Có người nhắm mắt, có người biện hộ, có người biết ý Chúa mà vẫn làm ngược.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lời Chúa luôn luôn cật vấn chúng ta",
+       "sha256": "f9540e896ce1ee8135782a6fa5bdcc4ff6bb56334f310779883cdc394f58adc7",
+       "bam_dong": "86a6e760fb79b2485903f21bde5eab06e5d0b4ca"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không phải lo sợ nếu kết hiệp với Chúa",
+     "giai_thich": "Ma quỷ rảo quanh như sư tử nhưng ta không phải lo nếu kiên trì đức tin và kết hiệp mật thiết với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "cho dù ma quỉ có như sư tử rảo quanh tìm mồi cắn xé chúng ta cũng không phải lo sợ, nếu chúng ta biết kiên trì trong đức tin và sống kết hiệp mật thiết với Thiên Chúa",
+       "sha256": "aa1464f1ade16fd23276d307ac2d937ebffccd8ebcec3e9f80c0536760a6db6a",
+       "bam_dong": "ea94c1914b20997dc827ff2a0baa0ca29e97f651"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khi quỷ thôi cám dỗ",
+     "giai_thich": "Khi quỷ thôi cám dỗ là lúc nó tìm cách đánh úp: phải luôn tỉnh thức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/001.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Nên khi quỉ thôi cám dỗ ta, chính là lúc nó đang tìm cách để đánh úp ta",
+       "sha256": "90a2dab7142da796bb8ff926c94278fcaf16eb47ff74f3678dad791a25ee5cd4",
+       "bam_dong": "0d6538ec116b616078ca81e712c1008b0b141466"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhận ra sức mạnh trong Chúa Kitô",
+     "giai_thich": "Muốn dự phần chiến thắng của Chúa Kitô phải thuận theo Chúa Thánh Thần và nhận ra sức mạnh đang hoạt động nơi Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5031-I-II/046.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cần nhận ra sức mạnh đang hoạt động trong Chúa Kitô",
+       "sha256": "4744416d06c148ac79fe66d8ac3e4e1cc4a713b3231cc9d2a99f5362e156b06d",
+       "bam_dong": "fb62402f302098b650b15b3e5680ea5edf57646e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 3,22-30.",
+   "su_diep": "Mở lòng đón Lời Chúa và tin tưởng.",
+   "ap_dung": [
+    "Đọc Lời Chúa mỗi ngày và hỏi: Lời này đòi tôi thay đổi điều gì?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5031-I-II/loi-chua.json",
+  "sha256": "48cf4bde2817d733a0d63c97b27d7e939f508b12f2e6cd95e129b53e8e962ae1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 15,
+  "van_tay": "d8b82de13ec1ae6aa7f3784b0d9af4b5d08d4cd0611ac707b95d47d9e1896980"
+ },
+ "van_tay_nguon": "c42967fefdf5af871698457f4ed3233231f048bd79218da93db386650b7922d8",
+ "ghi_luc": "2026-12-21T03:05:26.451Z"
+}
