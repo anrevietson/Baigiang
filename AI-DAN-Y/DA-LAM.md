@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-21T02:49:26.505Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-21T02:50:37.704Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 202 · ✅ Xong 387 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 201 · ✅ Xong 388 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -38,6 +38,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 21712 | Ngày 17 tháng 12 | ✅ Xong | 4 | 18 | 25 | da-duyet: 4 | 2026-12-03 |
 | 21812 | Ngày 18 tháng 12 | ✅ Xong | 4 | 19 | 19 | da-duyet: 4 | 2026-12-03 |
 | 21912 | Ngày 19 tháng 12 | ✅ Xong | 4 | 18 | 17 | da-duyet: 4 | 2026-12-03 |
+| 22012 | Ngày 20 tháng 12, Mùa Vọng | ✅ Xong | 5 | 25 | 5 | draft: 5 | 2026-12-21 |
 | 22112 | Ngày 21 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 4 | 16 | 19 | da-duyet: 4 | 2026-12-03 |
 | 22212 | Ngày 22 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | da-duyet: 5 | 2026-12-03 |
 | 22312 | Ngày 23 tháng 12 (Tuần IV Mùa Vọng) | ✅ Xong | 5 | 18 | 26 | da-duyet: 5 | 2026-12-03 |
