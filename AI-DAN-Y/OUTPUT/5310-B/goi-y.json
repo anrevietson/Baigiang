@@ -1,0 +1,723 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5310-B",
+ "celebrationCode": "5310",
+ "ten_le": "Chúa Nhật XXXI Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục 5310-B và bộ Lời Chúa năm B của catholic-cal-vn (Đnl 6,2-6; Tv 17; Dt 7,23-28; Mc 12,28b-34). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Thirty-first Sunday in Ordinary Time. Các dữ kiện, giai thoại và nhân vật trong bài giảng chỉ được dẫn lại kèm nguồn, không khẳng định đã kiểm chứng. Bỏ các bản trùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5310-B/003.md",
+   "ly_do": "Trùng 91% với 034.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5310-B/004.md",
+   "ly_do": "Trùng 100% với 040.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5310-B/036.md",
+   "ly_do": "Trùng 90% với 040.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5310-B/046.md",
+   "ly_do": "Trùng 94% với 040.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5310-B/047.md",
+   "ly_do": "Trùng 89% với 040.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5310-B/019.md",
+   "ly_do": "Bàn kinh nghiệm cận tử và thơ Hàn Mặc Tử, không bàn Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5310-B/029.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5310-B/031.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Lời đáp bằng tình yêu: giới răn thứ nhất và Vị Thượng Tế đời đời",
+   "chu_de": "Phụ lục I Kim Chỉ Nam gợi ba chủ đề cho Chúa nhật XXXI: các giới răn là lời mời đáp lại bằng tình yêu, giới răn thứ nhất, và chức tư tế của Đức Kitô trong kế hoạch cứu độ. Bài đọc I dạy yêu mến Chúa duy nhất, bài đọc II nói về Thượng Tế đời đời, Tin Mừng nói về hai giới răn lớn nhất.",
+   "loi_chua_nen": {
+    "ref": "Đnl 6,5",
+    "doan": "firstReading",
+    "trich": "Hãy yêu mến Chúa là Thiên Chúa ngươi hết lòng, hết linh hồn và hết sức ngươi"
+   },
+   "luan_de": "Giới răn không phải gánh nặng mà là lời mời đáp lại tình yêu của Chúa. Điều đáng để ta dành cả đời cho là yêu mến Chúa duy nhất, và ta làm được nhờ Vị Thượng Tế đời đời đã hiến dâng chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Các giới răn là lời đáp bằng tình yêu",
+     "giai_thich": "Một bài giảng nhấn mạnh tình yêu là giới răn đứng hàng đầu và mọi lề luật đều hướng về đó. Nhờ vậy giữ luật không còn là chuyện nặng nề mà là cách đáp lại Đấng đã yêu ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 6,6",
+       "doan": "firstReading",
+       "trich": "Những lời tôi truyền cho ngươi hôm nay, phải ghi tạc vào lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/049.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tình yêu là giới răn đứng hàng đầu trong các giới răn",
+       "sha256": "c1b8e37437c226573fdea23e3cecba2be58270f4821091e5264f38057e52172b",
+       "bam_dong": "33ab0e8f31dbff2d877c595093a788cc81d430db"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2083",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa duy nhất không phải chỉ vì chỉ có một mình Ngài",
+     "giai_thich": "Bài giảng cho rằng Chúa là duy nhất vì Ngài là Đấng duy nhất thương yêu ta bằng lòng trìu mến vô biên. Vì thế giới răn thứ nhất là lời đáp xứng hợp.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 6,4",
+       "doan": "firstReading",
+       "trich": "Chúa là Thiên Chúa chúng ta, là Chúa độc nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/057.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa là Chúa duy nhất, không những vì chỉ có mình Ngài mà thôi",
+       "sha256": "5004256bf8d3f03ff6b2b324916868493a59bb8b6948f3a2e1f4e3f9768c989b",
+       "bam_dong": "327b08d1af01eb3d9a74a78f119ced0e8e5928a0"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2052, 2093-2094",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thượng Tế vừa là tư tế vừa là lễ vật",
+     "giai_thich": "Thư Do Thái nói về chức tư tế hằng hữu của Đức Kitô. Một bài giảng giải thích Người vừa là Thầy Tư tế vừa là Lễ vật nên khác hẳn các tư tế xưa.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 7,24",
+       "doan": "secondReading",
+       "trich": "Người có một chức tư tế hằng hữu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/016.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu vừa là Thầy Tư tế vừa là Lễ vật",
+       "sha256": "58787a6a7668a13725e20c54934849771c4e03361f8202fad16cd5792b4ae473",
+       "bam_dong": "a6001cada16c3c9f88da492fed7deb0ad9b2ef9f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1539-1547",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chức tư tế xưa mất đi khi chết, chức tư tế của Người đời đời",
+     "giai_thich": "Bài giảng so sánh thượng tế Do Thái chỉ có một đời người với Đức Giêsu là Thượng Tế đời đời. Nhờ Người hằng sống chuyển cầu, ta có chỗ dựa để đến với Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 7,25",
+       "doan": "secondReading",
+       "trich": "Người hằng sống để chuyển cầu cho chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/040.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Chức thượng tế do thái chỉ có một đời người, khi chết rồi thì mất",
+       "sha256": "ba302268119391907fda4630984eb8b66531d7b8032e242efb02984404116d95",
+       "bam_dong": "b310950171cc3da9216c3c0803ac5cc9744aaeae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Đnl 6,2-6) dạy yêu mến Chúa duy nhất; Đáp ca (Tv 17) nói lòng yêu mến Chúa là sức mạnh; Bài đọc II (Dt 7,23-28) nói về Thượng Tế đời đời; Tin Mừng (Mc 12,28b-34) nêu hai giới răn lớn nhất. Đây là gợi ý theo Phụ lục I Kim Chỉ Nam, không phải dàn ý chính thức.",
+   "su_diep": "Giới răn là lời mời đáp lại tình yêu; ta làm được nhờ Vị Thượng Tế đời đời.",
+   "ap_dung": [
+    "Đọc lại Đnl 6,4-6 và ghi tạc một câu vào lòng trong tuần này.",
+    "Dâng Thánh Lễ cùng Đức Kitô là Thượng Tế, xin ơn yêu mến Chúa hơn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Phụ lục I Kim Chỉ Nam; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nghe đây, hỡi Israel: yêu mến Chúa hết lòng, hết sức",
+   "chu_de": "Chúa Giêsu mở đầu câu trả lời bằng lời kinh Shema của người Do Thái. Các bài giảng hỏi Chúa đứng ở đâu trong đời ta, vì sao ta yêu Ngài và yêu bằng bao nhiêu phần con người mình.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,29",
+    "doan": "gospel",
+    "trich": "Thiên Chúa, Chúa chúng ta, là Chúa duy nhất"
+   },
+   "luan_de": "Yêu Chúa không phải là cảm xúc thoáng qua mà là dành cho Ngài chỗ ưu tiên một. Ta yêu vì Ngài yêu ta trước và yêu bằng cả lòng, cả sức.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dành ưu tiên một cho Chúa",
+     "giai_thich": "Một bài suy niệm giải thích sống giới răn thứ nhất là đặt Chúa lên trên hết giữa những ưu tiên của ta. Ta tự hỏi mình xếp Chúa ở đâu.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 6,5",
+       "doan": "firstReading",
+       "trich": "Hãy yêu mến Chúa là Thiên Chúa ngươi hết lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/042.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Sống điều răn thứ nhất là đặt Chúa lên trên hết, là dành ưu tiên một cho Chúa",
+       "sha256": "312aa85e81081dd6617c5a52809d383997f84a8c9e2494456c0f7023000846e3",
+       "bam_dong": "991b1e20c0b6139364ab859f806ec5ac521b7256"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta yêu vì Chúa đã yêu ta trước",
+     "giai_thich": "Bài giảng dẫn lời thánh Gioan: ta yêu mến vì Ngài đã yêu thương ta trước. Lòng kính mến ấy là lòng tri ân và là năng lực Chúa Thánh Thần đặt trong ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 6,4",
+       "doan": "firstReading",
+       "trich": "Chúa là Thiên Chúa chúng ta, là Chúa độc nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/057.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chúng ta phải yêu mến vì Ngài đã yêu thương chúng ta trước",
+       "sha256": "5004256bf8d3f03ff6b2b324916868493a59bb8b6948f3a2e1f4e3f9768c989b",
+       "bam_dong": "37728fb0123ebc01ebeb42e7fca2221971353caf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu bằng tất cả con người mình",
+     "giai_thich": "Việc lặp lại nhiều chữ hết cho thấy Chúa không muốn ta giữ lại gì. Bài suy niệm nói đó là đòi hỏi quyết liệt nhưng cũng là lời mời gọi.",
+     "kinh_thanh": [
+      {
+       "ref": "Đnl 6,5",
+       "doan": "firstReading",
+       "trich": "hết lòng, hết linh hồn và hết sức ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài muốn ta yêu Ngài bằng tất cả con người mình",
+       "sha256": "312aa85e81081dd6617c5a52809d383997f84a8c9e2494456c0f7023000846e3",
+       "bam_dong": "894bdd43f3938dd792cf0838a22c76cca960944b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu hết sức lực là điều cụ thể nhất",
+     "giai_thich": "Một bài giảng nhận xét sức lực là thì giờ, tiền bạc, sức khỏe nên rất hạn chế và cụ thể. Chính việc yêu hết sức lực chứng tỏ ta yêu hết lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,33",
+       "doan": "gospel",
+       "trich": "Mến Chúa hết lòng, hết trí khôn, hết sức mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "vì lực là một cái gì mang tính vật chất, rất cụ thể, và rất hạn chế",
+       "sha256": "9027bf85b32ece164f1af7fd6248932434a2590da867608b67c2826b2a32cc2f",
+       "bam_dong": "950854e26da3257bd98cabcc7a9e9febb82841b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Đnl 6,2-6) là lời kinh Shema Chúa Giêsu trích lại; Đáp ca (Tv 17) tuyên xưng lòng yêu mến Chúa là sức mạnh; Tin Mừng (Mc 12,29-30) nêu giới răn thứ nhất.",
+   "su_diep": "Dành cho Chúa chỗ ưu tiên một và yêu Ngài bằng cả lòng, cả sức, vì Ngài đã yêu ta trước.",
+   "ap_dung": [
+    "Tự hỏi: nếu xếp hạng các ưu tiên của tuần này thì Chúa ở đâu?",
+    "Dành một khoảng thì giờ cụ thể mỗi ngày cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5310-B."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hai điều răn, một tình yêu",
+   "chu_de": "Chúa Giêsu ghép giới răn mến Chúa với giới răn yêu người thành một tình yêu. Các bài giảng bàn vì sao không thể tách hai điều này và vì sao yêu anh em là cách ta đáp lại Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,31",
+    "doan": "gospel",
+    "trich": "Không có giới răn nào trọng hơn hai giới răn đó"
+   },
+   "luan_de": "Yêu Chúa và yêu người không phải hai việc cạnh tranh nhau mà là hai mặt của một tình yêu. Ta không thể bỏ một điều mà giữ điều kia.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Điều mới Chúa Giêsu làm là ghép hai điều răn",
+     "giai_thich": "Bài chú giải của Barclay nhắc cả hai điều răn đều đã có trong Cựu Ước. Điều mới là Chúa ghép chúng lại với nhau, chưa rabi nào làm như vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,31",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu mến tha nhân như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/035.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Điều mới lạ mà Chúa Giêsu làm là ghép chung hai điều răn này lại với nhau",
+       "sha256": "128b1322d681a4c3d911b291fbca87901d5af7e93c9850f35acb241b3ea2a0c9",
+       "bam_dong": "5b3eeb22e991885f6c64f3ce3aa950fa372331bc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu người là cách chứng minh yêu Chúa",
+     "giai_thich": "Chúa vô hình nên khó kiểm chứng ta có yêu Ngài không. Bài giảng nói cách duy nhất để chứng minh là yêu thương người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,33",
+       "doan": "gospel",
+       "trich": "và yêu tha nhân như chính mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/035.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "phương pháp duy nhất để người ta chứng minh được mình yêu mến Thiên Chúa là yêu thương người khác",
+       "sha256": "128b1322d681a4c3d911b291fbca87901d5af7e93c9850f35acb241b3ea2a0c9",
+       "bam_dong": "01a200ef2e88e1cb4aff235a8869e40267339e9b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không để điều răn thứ hai thay chỗ điều răn thứ nhất",
+     "giai_thich": "Quesson cảnh báo nếu gộp hai điều làm một cách cẩu thả thì Chúa bị biến thành nhà đạo đức xã hội. Hai điều răn khác nhau và Thiên Chúa phải đứng trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,29",
+       "doan": "gospel",
+       "trich": "Thiên Chúa, Chúa chúng ta, là Chúa duy nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/034.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Điều răn thứ hai không thể thay",
+       "sha256": "4f001a2669909c96fde6623ab51d610603453e7f4ccc09011ba80c58a3d54aab",
+       "bam_dong": "a18761ab4df01d9dcad447c4e63572dd2cba597e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa muốn ta yêu anh em để đáp lại tình Ngài",
+     "giai_thich": "Một bài giảng nói Chúa không cần ta yêu Ngài kiểu trả ơn, nhưng mời ta cùng Ngài yêu anh em. Cách trả ơn thật là yêu anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,31",
+       "doan": "gospel",
+       "trich": "Không có giới răn nào trọng hơn hai giới răn đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/052.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thiên Chúa không đến chinh phục tôi cho Ngài, nhưng chinh phục tôi cho anh em tôi",
+       "sha256": "4e70b24fba5a37c43018bce514db54d67af7982f1160f2f8673cd6ff0e4548e5",
+       "bam_dong": "f13012263f3f79b92a37100ef88ff1f9e8d3e3f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Đnl 6,4-5) nêu giới răn thứ nhất; Tin Mừng (Mc 12,29-31) thêm giới răn yêu người thân cận lấy từ sách Lêvi.",
+   "su_diep": "Yêu Chúa và yêu người là một tình yêu; bỏ một bên thì cả hai đều đáng ngờ.",
+   "ap_dung": [
+    "Nhớ một người khó thương và làm cho họ một cử chỉ nhỏ như dâng cho Chúa.",
+    "Đừng dùng việc đạo đức để né tránh người ở gần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5310-B."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Yêu bằng việc làm, hơn mọi lễ toàn thiêu",
+   "chu_de": "Kinh sư nói yêu Chúa và yêu người hơn mọi lễ toàn thiêu và hy lễ, và Chúa xác nhận ông khôn ngoan. Các bài giảng hỏi ta lễ nghi và đạo đức có đưa ta đến yêu thương thật không, nhất là trong gia đình và với người lân cận.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,33",
+    "doan": "gospel",
+    "trich": "thì hơn mọi lễ vật toàn thiêu và mọi lễ vật hy sinh"
+   },
+   "luan_de": "Lễ nghi, kinh nguyện và bí tích là phương tiện đưa ta đến yêu thương. Nếu chúng không làm ta yêu hơn thì cần xét lại, bắt đầu từ gia đình và những người ở gần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc đạo đức là phương tiện, tình yêu là mục đích",
+     "giai_thich": "Một bài suy tư nói nhiều Kitô hữu tưởng đọc kinh đi lễ là cốt yếu. Thật ra chúng chỉ giúp ta thực hiện giới răn mến Chúa yêu người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,33",
+       "doan": "gospel",
+       "trich": "thì hơn mọi lễ vật toàn thiêu và mọi lễ vật hy sinh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/056.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "tất cả những thứ ấy chỉ là phương tiện để giúp người Kitô hữu thực hiện được giới răn quan trọng nhất",
+       "sha256": "9027bf85b32ece164f1af7fd6248932434a2590da867608b67c2826b2a32cc2f",
+       "bam_dong": "4c64ab1b22080130a5cd2da316a21de457f5160b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều tệ nhất là thờ ơ",
+     "giai_thich": "Bài giảng nhận xét tội lớn nhất không phải là ghét mà là không thèm biết đến người lân cận. Sự lãnh đạm khiến ta không thể làm người lân cận của họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,31",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu mến tha nhân như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tội lớn nhất của chúng ta không phải là chúng ta không yêu thương người lân cận mà là chúng ta không thèm biết đến họ",
+       "sha256": "323e634f86f18f0c49435c9cd643f75db62aee7a88492ad9acfdb04933f7cb96",
+       "bam_dong": "9331a5705d5f79f33be821d8e81332d2dc589169"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phục vụ người nghèo không phải là bỏ Chúa",
+     "giai_thich": "Thánh Vinhsơn Phaolô dạy bỏ giờ kinh để giúp người nghèo vẫn là phục vụ Chúa. Bài chú giải dùng ví dụ này để áp dụng lời Chúa cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,33",
+       "doan": "gospel",
+       "trich": "và yêu tha nhân như chính mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/035.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Phải qúy việc phục vụ người nghèo hơn hết và phải thực hiện ngay không được trì hoãn",
+       "sha256": "128b1322d681a4c3d911b291fbca87901d5af7e93c9850f35acb241b3ea2a0c9",
+       "bam_dong": "f28b247444c5339f94875a5ed57849672b439743"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu từ gia đình",
+     "giai_thich": "Bài giảng nhắc có người tốt với người ngoài mà thiếu sót trong gia đình, và ngược lại. Yêu người là trắc nghiệm chắc chắn về lòng yêu Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,31",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu mến tha nhân như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/050.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hãy sống điều răn yêu thương Chúa dạy từ trong gia đình và với những người chung quanh",
+       "sha256": "924ac8b76b3b2cb5a52c05f51d396f94abd6789cc50616eee7212ffa3a683d9f",
+       "bam_dong": "025ed536f0c8e68dc2a1497fe8322e47029a1dca"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 12,33) có lời kinh sư về lễ toàn thiêu; Bài đọc II (Dt 7,26-27) nói hy lễ duy nhất của Đức Kitô, Người hiến dâng chính mình.",
+   "su_diep": "Lễ nghi chỉ có giá trị khi dẫn ta đến yêu thương cụ thể, trước hết với người ở gần.",
+   "ap_dung": [
+    "Xét mình tối nay: hôm nay tôi thờ ơ với ai?",
+    "Làm một việc giúp người trong nhà hoặc hàng xóm mà không chờ ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5310-B."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ông không còn xa Nước Thiên Chúa: bước thứ hai là thực hành",
+   "chu_de": "Chúa khen kinh sư không còn xa Nước Thiên Chúa. Các bài giảng mô tả ông như người khắc khoải tìm ý nghĩa của đức tin, và nhắc rằng biết hai giới răn mới là bước đầu, còn phải bước thêm một bước nữa.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,34",
+    "doan": "gospel",
+    "trich": "Ông không còn xa Nước Thiên Chúa bao nhiêu"
+   },
+   "luan_de": "Hiểu đúng điều quan trọng nhất đã đưa ta đến gần Nước Thiên Chúa. Bước còn lại là thực hành, và Nước ấy đã đến trong chính Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết là bước đầu, thực hành là bước thứ hai",
+     "giai_thich": "Bài giảng cho rằng ta cũng không còn xa Nước Thiên Chúa. Chỉ cần thêm một bước là đem điều đã biết ra thực hành, và ta cần Chúa chạm tay vào tâm hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,34",
+       "doan": "gospel",
+       "trich": "Ông không còn xa Nước Thiên Chúa bao nhiêu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/054.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Biết rõ về hai giới răn quan trọng nhất là bước đầu tiên",
+       "sha256": "1761e4318b22ee97109976bf5b0dbe59f0f456286f0c8fc8f259852a3c676520",
+       "bam_dong": "4cb1497c67e81dab5a44fc8184efb82e86871088"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khắc khoải tâm linh dẫn đến câu hỏi đúng",
+     "giai_thich": "Một bài giảng mô tả kinh sư như người không thỏa mãn với nghi thức máy móc nên đi tìm. Thái độ tra vấn đức tin là khôn ngoan.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,28",
+       "doan": "gospel",
+       "trich": "Trong các giới răn điều nào trọng nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/039.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Khắc khoải tâm linh trong ông cứ từng ngày lớn lên",
+       "sha256": "965177b294ac1d1b96384ca604df6358164c3363fb6c4ecbc3113bb30e795c0a",
+       "bam_dong": "d0147ab26457843444e0864fb56da6ed9b708d9e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nước Thiên Chúa đã đến trong chính Đức Giêsu",
+     "giai_thich": "Quesson giải thích Nước Thiên Chúa được chuẩn bị qua nhiều thế kỷ đã đến, và đó là chính Đức Giêsu. Không xa Nước Thiên Chúa là không xa Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,34",
+       "doan": "gospel",
+       "trich": "Ông không còn xa Nước Thiên Chúa bao nhiêu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/034.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "giờ đây đã đến, đó là chính Đức Giêsu",
+       "sha256": "4f001a2669909c96fde6623ab51d610603453e7f4ccc09011ba80c58a3d54aab",
+       "bam_dong": "2dda15aeb402876691b48aa870e38e624774479e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa nhìn ông bằng ánh mắt yêu thương",
+     "giai_thich": "Barclay hình dung Chúa nhìn kinh sư bằng ánh mắt yêu thương và mời ông đi cho trọn con đường. Lời khen của Chúa cũng là lời mời.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,34",
+       "doan": "gospel",
+       "trich": "Ông không còn xa Nước Thiên Chúa bao nhiêu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-B/035.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Chúa Giêsu đã nhìn ông bằng ánh mắt đầy yêu thương",
+       "sha256": "128b1322d681a4c3d911b291fbca87901d5af7e93c9850f35acb241b3ea2a0c9",
+       "bam_dong": "37c6025e8efa8334ee8a51c0b0c5cc3402db8453"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 12,34) kết bằng lời Chúa khen kinh sư và việc không ai dám hỏi thêm; Bài đọc I (Đnl 6,6) mời ghi tạc lời Chúa vào lòng để đem ra thực hành.",
+   "su_diep": "Ta không còn xa Nước Thiên Chúa, chỉ còn thiếu bước thực hành.",
+   "ap_dung": [
+    "Chọn một điều mình đã biết về yêu thương và quyết tâm làm ngay trong tuần.",
+    "Hỏi chính mình: ý nghĩa thật của việc đi lễ của tôi là gì."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5310-B."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5310-B/loi-chua.json",
+  "sha256": "449254d8fd8db91a696ed230bdc66bc0f3354302648aeee0adf6d5381e2c6723",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 38,
+  "so_doc_lap": 33,
+  "van_tay": "935509d1748feaf104f77e008c082d626946f5ab54e6c69cb7b959a75d059904"
+ },
+ "van_tay_nguon": "cbc079168fc911dbab66d54e76cd6619a87f639398ac233d5f999bee9ca7204f",
+ "ghi_luc": "2026-12-22T02:35:16.938Z"
+}
