@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-22T02:40:44.503Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-22T02:41:06.949Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 188 · ✅ Xong 404.
 
@@ -350,7 +350,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80101 | Đức Maria, Mẹ Thiên Chúa (ngày 1 tháng 1) | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-11 |
 | 80105 | Thánh Giuse Thợ (1/5, lễ tùy chọn) | ✅ Xong | 3 | 13 | 4 | da-duyet: 3 | 2026-12-17 |
 | 80110 | Thánh Têrêxa Hài Đồng Giêsu, trinh nữ, tiến sĩ Hội Thánh, bổn mạng các xứ truyền giáo (1/10) | ✅ Xong | 4 | 13 | 4 | da-duyet: 4 | 2026-12-20 |
-| 80111 | Lễ Các Thánh Nam Nữ (1/11) | ✅ Xong | 5 | 22 | 45 | draft: 5 | 2026-12-22 |
+| 80111 | Lễ Các Thánh Nam Nữ (1/11) | ✅ Xong | 5 | 22 | 45 | da-duyet: 5 | 2026-12-22 |
 | 80158 | Tết Trung Thu (cầu cho thiếu nhi) | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
 | 80208 | Thánh Êusêbiô Vercelli, giám mục | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
