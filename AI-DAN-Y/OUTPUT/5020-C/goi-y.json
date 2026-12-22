@@ -1,0 +1,1057 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5020-C",
+ "celebrationCode": "5020",
+ "ten_le": "Chúa nhật II Thường niên (năm C)",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Soạn từ các bài giảng thư mục 5020-C và bộ Lời Chúa năm C (Is 62,1-5; Tv 95; 1 Cr 12,4-11; Ga 2,1-11). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5020-C/025.md",
+   "ly_do": "Hướng dẫn cử hành phụng vụ bằng tiếng Anh, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5020-C/026.md",
+   "ly_do": "Hướng dẫn cử hành phụng vụ bằng tiếng Anh, không phải bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Cana: dấu chỉ đầu tiên của Chú Rể và Hiền Thê",
+   "chu_de": "Ở Cana, Đức Giêsu bày tỏ vinh quang để người ta tin Người là Đấng Messia, Con Thiên Chúa. Người là Chú Rể, Hội Thánh là Hiền Thê; Người nâng tình yêu hôn nhân thành bí tích, Mẹ Maria chuyển cầu, và các ơn Chúa Thánh Thần được ban để phục vụ ích chung.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,11",
+    "doan": "gospel",
+    "trich": "đã tỏ vinh quang Người và các môn đệ Người tin Người"
+   },
+   "luan_de": "Dấu chỉ Cana không chỉ là một phép lạ giúp đám cưới: đó là lời loan báo Thiên Chúa kết hôn với nhân loại trong Đức Kitô, và mời mỗi người dùng ơn mình nhận để phục vụ tiệc cưới ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu chỉ để tin Người là Messia, Con Thiên Chúa",
+     "giai_thich": "Gioan gọi phép lạ này là dấu chỉ, nghĩa là điều chỉ về một thực tại lớn hơn: Thiên Chúa đang tỏ mình ra. Gioan thuật lại để người tín hữu tin Đức Giêsu là Messia, Con Thiên Chúa, và nhờ tin mà có sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,11",
+       "doan": "gospel",
+       "trich": "đã tỏ vinh quang Người và các môn đệ Người tin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tác giả thuật lại dấu lạ này để người tín hữu tin Đức Giêsu là Đấng Mê-si-a, là Con Thiên Chúa",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "72cb4619e850617b889597836e4175f8b8054b1c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thực tại ở đây là Thiên Chúa tỏ mình ra cho loài người",
+       "sha256": "e4637cfd013401f53f7f7307ba816bddb87cde440930adb2ef8ea67ab15a4982",
+       "bam_dong": "99c74ada138c508e50a6ddf558ad56e52d2d87a9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "528",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chú Rể là Đức Giêsu, Hiền Thê là Hội Thánh",
+     "giai_thich": "Kinh Thánh dùng hình ảnh tiệc cưới để nói về thời Messia. Ở Cana, Đức Giêsu hiện ra như Chú Rể thật, và Hội Thánh là cô dâu Người sửa soạn cho thánh thiện. Lời Isaia về Thiên Chúa vui mừng vì dân Người được ứng nghiệm trong Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,5",
+       "doan": "firstReading",
+       "trich": "người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi sẽ vui mừng vì ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/041.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chàng rể là chính Đức Giêsu. Cô dâu chính là Hội thánh",
+       "sha256": "b3b7bfe2c9c8c87726731f6c4909108579bce11fc3bbba0e110dae1ac6222401",
+       "bam_dong": "269be41b080bb217f646f71d9d64f9c0a1c0ab76"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/033.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Ngài là vị hôn phu thần linh sửa soạn cho vị hôn thê thiêng liêng",
+       "sha256": "74c2f71d901e293ce39ad3b67a58aaf1ea3740d29c6191b8ed0a866ae5ee91d8",
+       "bam_dong": "ea2d52b5640d6c39c7d87296c5358e883563ef07"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "796",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hôn nhân trong Chúa: Người hiện diện trong tình yêu vợ chồng",
+     "giai_thich": "Đức Giêsu đến dự tiệc cưới và ban rượu ngon, nên hôn nhân tự nhiên được nâng lên thành bí tích: vợ chồng gặp được chính Đức Kitô trong tình yêu của mình. Ai lập gia đình mà không cần ơn Chúa thì dễ thất bại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,10",
+       "doan": "gospel",
+       "trich": "Còn ông, ông lại giữ rượu ngon tới giờ này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "đã nâng hôn phối tự nhiên trong đạo cũ thành bí tích hôn phối trong đạo mới",
+       "sha256": "4868d1d5a09d77724d9a2b9a8cc864568e58e2b7150272ef3ccceab39976cbb1",
+       "bam_dong": "0641305161344efefa0de012d13497fee90e483c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/045.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Bí tích hôn phối chính là sự hiện diện của Chúa trong đời sống gia đình",
+       "sha256": "9c0dad3cee13a2e020108586ab9c2a649b8625aa8c43832f0a70c2d1256d18ae",
+       "bam_dong": "2e6330cccfe07551447e04b724706d0a37e7da06"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1612-1617",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mẹ Maria chuyển cầu: \"Họ hết rượu rồi\"",
+     "giai_thich": "Mẹ thấy chỗ thiếu của người khác trước khi họ xin và đem đến cho Con. Đức Maria đưa chúng ta đến với Đức Giêsu, và Hội Thánh học nơi Mẹ cách cầu xin: trình bày hoàn cảnh rồi tin tưởng để Chúa quyết định.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,3",
+       "doan": "gospel",
+       "trich": "Họ hết rượu rồi"
+      },
+      {
+       "ref": "Ga 2,5",
+       "doan": "gospel",
+       "trich": "Hễ Người bảo gì, thì phải làm theo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/042.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "mẹ chuyển giúp những lời chúng ta xin lên Chúa Giêsu",
+       "sha256": "4868d1d5a09d77724d9a2b9a8cc864568e58e2b7150272ef3ccceab39976cbb1",
+       "bam_dong": "1ded32d55338e43197b9a71cf66ead5d556d8283"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/031.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đức Maria đưa chúng ta đến với Đức Giêsu",
+       "sha256": "e78f2f0b4e2e23cc9b0894d05d4ec34b3aa844a2fdf6e680f04f47c97687bc3e",
+       "bam_dong": "ca0888cbf0f6d4af9343b9b27d986202b0c81efe"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2618",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ơn Chúa Thánh Thần ban để phục vụ ích chung",
+     "giai_thich": "Phaolô nhắc: mọi tài năng đều do Chúa Thánh Thần ban, mỗi người một khác, và tất cả để phục vụ Hội Thánh. Như gia nhân ở Cana góp việc nhỏ là múc nước, mỗi người góp phần mình để niềm vui tiệc cưới được trọn.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 12,4",
+       "doan": "secondReading",
+       "trich": "có những hồng ân khác nhau, nhưng vẫn là một Thánh Thần"
+      },
+      {
+       "ref": "1 Cr 12,7",
+       "doan": "secondReading",
+       "trich": "Ơn Thánh Thần ban cho mỗi người mỗi khác, cốt để mưu cầu công ích"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/041.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Thần khí tỏ mình ra nơi mỗi người một cách, là vì ích chung",
+       "sha256": "b3b7bfe2c9c8c87726731f6c4909108579bce11fc3bbba0e110dae1ac6222401",
+       "bam_dong": "6c3d8c84ada3757a69c2a76ee771059f6b7650f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/027.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "tất cả mọi tài năng đều là do Chúa Thánh Thần ban",
+       "sha256": "42ef01bec516d2035de4c1ec4cb80f60b798091a74479b7b61d3eb974c19f427",
+       "bam_dong": "cec73688f2fab1c46177b6af0c752bfe9f971288"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "799-801, 951, 2003",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Is 62,1-5) loan báo Thiên Chúa như chú rể vui mừng vì dân; Tin Mừng (Ga 2,1-11) cho thấy lời ấy thành sự thật nơi Đức Giêsu; Bài đọc II (1 Cr 12,4-11) cho biết mỗi người được ơn để phục vụ tiệc cưới ấy. Phụ lục I nối bốn mầu nhiệm: Messia, Hiền Thê, hôn nhân và sự chuyển cầu của Mẹ.",
+   "su_diep": "Chúa Giêsu là Chú Rể của tôi; tôi dùng ơn Người ban để phục vụ niềm vui chung.",
+   "ap_dung": [
+    "Xin Mẹ Maria chuyển cầu cho một nhu cầu cụ thể của một người quanh mình, rồi làm điều Chúa gợi ra.",
+    "Xác định một ơn mình được nhận và dùng nó phục vụ cộng đoàn hoặc gia đình trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Mẹ Maria ở Cana: \"Họ hết rượu rồi… Người bảo gì, cứ làm theo\"",
+   "chu_de": "Ở Cana, Đức Maria nhìn thấy cái thiếu của người khác, trình bày với Con cách tín thác, và chỉ cho gia nhân một lời duy nhất: làm theo Người. Đó là bài học cầu nguyện và vâng nghe cho mỗi Kitô hữu.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,5",
+    "doan": "gospel",
+    "trich": "Hễ Người bảo gì, thì phải làm theo"
+   },
+   "luan_de": "Cầu nguyện như Mẹ là nhìn thấy nhu cầu, trình bày không áp đặt, rồi vâng làm điều Chúa bảo dù nhỏ như đổ đầy chum nước.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mẹ nhìn thấy chỗ thiếu vì yêu thương",
+     "giai_thich": "Người ta hết rượu mà chưa ai lên tiếng, nhưng Mẹ đã thấy. Tình yêu khiến Mẹ nhạy bén trước nhu cầu, nỗi khó khăn và cả niềm vui của người khác. Chúng ta cũng hãy hỏi mình có thật quan tâm đến nhu cầu của người thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,3",
+       "doan": "gospel",
+       "trich": "Họ hết rượu rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/029.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Tình yêu thương ấy đã khiến Đức Mẹ trở nên hết sức nhậy bén trước nhu cầu",
+       "sha256": "c025166dd0ee8259ecc601d6f3d62b5da1f846a7e44d48b50e0f72963cde81f9",
+       "bam_dong": "cf264459617f2bd51a3fa5c9768dda2390784707"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/039.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "bà mẹ nhạy cảm với những bệnh tật, thiếu thốn của con cái",
+       "sha256": "db2684fc186bfac2e82d7111b930cfcfbfc5411dad4f5676dc3685f31f615a5d",
+       "bam_dong": "d96825a4012e50c1835e955ca22d7dbad8ba98cf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trình bày hoàn cảnh, không áp đặt cho Chúa",
+     "giai_thich": "Mẹ không xin Chúa làm gì, chỉ nói \"họ hết rượu rồi\". Khi cầu nguyện, ta cũng đem hoàn cảnh của mình đến với Chúa, tin rằng Chúa hiểu và có cách giúp, chứ không đòi hỏi hay áp đặt cách giải quyết.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,3",
+       "doan": "gospel",
+       "trich": "Họ hết rượu rồi"
+      },
+      {
+       "ref": "Ga 2,4",
+       "doan": "gospel",
+       "trich": "giờ Con chưa đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Xem ra Người không xin gì cả",
+       "sha256": "0868bd355d2683ac73b2ce917e313394b89e5843ddca10dad0729829ad320376",
+       "bam_dong": "8acebcd67229194f561195696dcbc5ed28a3724f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/002.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "tôi không đòi hỏi hay áp đặt cho Chúa bất cứ cách giải quyết nào",
+       "sha256": "0868bd355d2683ac73b2ce917e313394b89e5843ddca10dad0729829ad320376",
+       "bam_dong": "a819733bcf165aa6aeceee9f3edb369ccf0a8d55"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chỉ một lời của Mẹ: hãy làm theo Người",
+     "giai_thich": "Đây là lời duy nhất Mẹ nói với gia nhân. Mẹ giới thiệu Con và bảo họ tuyệt đối tuân theo lời Người. Nhờ đó Mẹ trở thành người môn đệ đầu tiên, đưa chúng ta đến với Chúa chứ không giữ chúng ta lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,5",
+       "doan": "gospel",
+       "trich": "Hễ Người bảo gì, thì phải làm theo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/042.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức Mẹ bảo họ phải tuyệt đối tuân theo lời Chúa chỉ dạy",
+       "sha256": "4868d1d5a09d77724d9a2b9a8cc864568e58e2b7150272ef3ccceab39976cbb1",
+       "bam_dong": "552a97f05fe558273289270bfd7d93617c672280"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/003.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Đức Maria đã vượt khoảng cách để trở thành người môn đệ đầu tiên",
+       "sha256": "cafff4f658c12664b4b046c2bbaa9b8fd29157be238387f8a5d107af2db483ee",
+       "bam_dong": "07efe33eb96c07370cc0d45cea37160ed12f5fac"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc nhỏ làm vì vâng lời sinh hiệu quả lớn",
+     "giai_thich": "Gia nhân chỉ múc nước đổ vào chum, một việc tầm thường, mà nước hóa thành rượu ngon. Chúa cũng bảo ta làm những việc rất nhỏ; nếu làm vì vâng lời và tin tưởng, kết quả sẽ vượt ngoài sức ta nghĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,7",
+       "doan": "gospel",
+       "trich": "Hãy đổ nước đầy các chum"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "những việc tầm thường ấy nếu được làm vì vâng lời và tin tưởng thì sẽ sinh ra những hiệu quả kỳ diệu không ngờ",
+       "sha256": "0868bd355d2683ac73b2ce917e313394b89e5843ddca10dad0729829ad320376",
+       "bam_dong": "2351d8a0182186dc165fd2d02d43622024354e86"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/038.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "không múc nước đổ vào chum thì làm sao có được rượu ngon",
+       "sha256": "c9a31ba61c31714fee4072fa417e76079a82a79d60a45207cda040c9d0a6e99b",
+       "bam_dong": "49a83409f9258664cff55518e61e78c12ba18586"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Ga 2,3-7) cho thấy ba động tác của Mẹ: nhìn thấy nhu cầu, trình bày với Con, bảo gia nhân vâng lời; mỗi động tác là một bài học cầu nguyện.",
+   "su_diep": "Tôi cầu nguyện như Mẹ: thấy nhu cầu, trình bày với Chúa, rồi làm điều Người bảo.",
+   "ap_dung": [
+    "Dành vài phút kể với Chúa một hoàn cảnh khó, không xin cách giải quyết cụ thể.",
+    "Làm một việc nhỏ Chúa gợi ra cho tôi hôm nay, dù thấy tầm thường."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Từ nước đến rượu: Giao Ước mới và Thánh Thể",
+   "chu_de": "Sáu chum đá dùng cho việc thanh tẩy của người Do Thái tượng trưng thế giới cũ. Đức Giêsu biến nước thành rượu ngon nhất, mở ra Giao Ước mới, và dấu chỉ ấy báo trước giờ thập giá và bàn tiệc Thánh Thể.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,10",
+    "doan": "gospel",
+    "trich": "Còn ông, ông lại giữ rượu ngon tới giờ này"
+   },
+   "luan_de": "Đức Giêsu không vá víu thế giới cũ mà đem đến rượu mới; rượu ấy là chính Người, trao ban trọn vẹn trên thập giá và mỗi ngày trên bàn thờ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chum thanh tẩy cũ nhường chỗ rượu mới",
+     "giai_thich": "Nước trong sáu chum biểu tượng một thể chế tôn giáo thiên về nghi thức. Đức Giêsu đến để biến nước ấy thành rượu: thế giới cũ nhường chỗ cho thế giới mới. Giữ luật, giữ giới răn, đọc kinh vẫn chưa đủ nếu thiếu bàn tay Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,6",
+       "doan": "gospel",
+       "trich": "Ở đó có sáu chum đá, dùng vào việc thanh tẩy của người Do-thái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Giờ đây Đức Giêsu đến để biến nước ấy thành rượu",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "6f37943d6e09a69e9b9c7e14bc39aef4b7c1def2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/044.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Giữ lề luật, giới răn, kinh hạt không đủ",
+       "sha256": "46037f86c07d5bd08f9fb56aab8fb7b48efeaf5d0fcc20cbb27bcf821a58c62e",
+       "bam_dong": "781c21ceaa090298aa3ee05a1615c32419f038c7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Rượu ngon giữ lại đến bây giờ",
+     "giai_thich": "Rượu Cana không chỉ đủ dùng mà dư dật. Câu khen của ông quản tiệc nói điều lớn hơn ông biết: Thiên Chúa dành điều tốt nhất đến lúc này. Mối tương giao của Ngài với chúng ta không bủn xỉn hay bấp bênh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,10",
+       "doan": "gospel",
+       "trich": "Còn ông, ông lại giữ rượu ngon tới giờ này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/040.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Mối tương giao của Ngài với chúng ta không bủn xỉn, bấp bênh",
+       "sha256": "e4637cfd013401f53f7f7307ba816bddb87cde440930adb2ef8ea67ab15a4982",
+       "bam_dong": "631d053539a8bc0b1ca343eae44a975df06f04f5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đó chính là ơn cứu chuộc, là sự sống",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "51f8ba31d0a55e38ac7036eabd099019a6d76841"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "\"Giờ\" của Người: từ Cana đến thập giá",
+     "giai_thich": "Khi Mẹ nói, Đức Giêsu nhắc rằng giờ của Người chưa đến. \"Giờ\" ấy là lúc Người được tôn vinh khi chịu chết trên thập giá. Cana khai mở và báo trước điều sẽ được hoàn tất ở đó: tiệc cưới giữa Thiên Chúa và nhân loại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,4",
+       "doan": "gospel",
+       "trich": "giờ Con chưa đến"
+      },
+      {
+       "ref": "Ga 2,11",
+       "doan": "gospel",
+       "trich": "đã tỏ vinh quang Người và các môn đệ Người tin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "là lúc Đức Giêsu được vinh quang khi chịu chết trên Thập giá",
+       "sha256": "0868bd355d2683ac73b2ce917e313394b89e5843ddca10dad0729829ad320376",
+       "bam_dong": "afff09f82949ad9a2d032b31080ed98378a5bf3f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Giờ đã điểm mở đầu cho giờ chung cuộc là Đức Giêsu đổ máu ra trên thập giá",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "f275c88e91f6ed5b7bae966317c1353c9e79668e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rượu của bàn thờ: Cana ngày nay",
+     "giai_thich": "Dấu lạ nước hóa rượu báo trước bí tích Thánh Thể, giao ước mới ký bằng Máu Chúa. Chúng ta đã được uống thứ rượu ấy; Thánh Thể cho ta lý do để cử hành mọi buồn vui trên đường lữ thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,10",
+       "doan": "gospel",
+       "trich": "Còn ông, ông lại giữ rượu ngon tới giờ này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/044.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "báo hiệu chúng ta ở đây cử hành bí tích Thánh Thể",
+       "sha256": "46037f86c07d5bd08f9fb56aab8fb7b48efeaf5d0fcc20cbb27bcf821a58c62e",
+       "bam_dong": "bd54bef2f10ada368a231012513435a38f7b5b7d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/040.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Hiện thời chúng ta có rượu Thánh Thể",
+       "sha256": "e4637cfd013401f53f7f7307ba816bddb87cde440930adb2ef8ea67ab15a4982",
+       "bam_dong": "2f4931dc46b49da955f523cf51ae4c4c6ff5f34d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dấu chỉ dẫn đến đức tin",
+     "giai_thich": "Các thực khách chưa biết Con Thiên Chúa ngồi cùng bàn. Mầu nhiệm được mạc khải cho người bé mọn như gia nhân và cho các môn đệ; họ tin không vì phép lạ phi thường mà vì dấu chỉ dẫn tới Nước Thiên Chúa giữa trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,11",
+       "doan": "gospel",
+       "trich": "đã tỏ vinh quang Người và các môn đệ Người tin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/041.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Mầu nhiệm chỉ được mạc khải cho những người bé mọn, điển hình là các gia nhân",
+       "sha256": "b3b7bfe2c9c8c87726731f6c4909108579bce11fc3bbba0e110dae1ac6222401",
+       "bam_dong": "5715f07766f9fabfd1ea65a50348db16aa773275"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chưa biết rằng Con Thiên Chúa đang ngồi cùng bàn với họ",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "e04c083e98e97d056768344c62676b8ee91731a3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Ga 2,6-11) kể sáu chum, rượu ngon và đức tin của môn đệ; bài đọc I cho thấy Thiên Chúa vui mừng vì dân như chú rể, nên rượu ấy là dấu chỉ của hôn ước mới.",
+   "su_diep": "Chúa dành rượu ngon nhất cho tôi: Người là của ăn của uống tôi nhận mỗi Chúa nhật.",
+   "ap_dung": [
+    "Dự lễ Chúa nhật với ý thức đón nhận \"rượu ngon\" Chúa dành cho mình.",
+    "Nhìn lại một thói quen đạo đức chỉ còn hình thức và xin Chúa đổi thành sức sống mới."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Gia đình cũng hết rượu: mời Chúa vào cả đời hôn nhân",
+   "chu_de": "Tiệc cưới Cana thiếu rượu là hình ảnh nhiều gia đình khi tình yêu nguội dần. Điều cứu họ là mời Chúa hiện diện không chỉ trong ngày cưới mà suốt cuộc sống, và cùng quên mình, lắng nghe lời Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 2,3",
+    "doan": "gospel",
+    "trich": "Họ hết rượu rồi"
+   },
+   "luan_de": "Rượu tình yêu cạn thì hôn nhân thành gánh nặng; có Chúa và Mẹ, biết quên mình và nghe lời Chúa, nước lã tình yêu thành rượu ngọt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gia đình nào cũng có lúc hết rượu",
+     "giai_thich": "Dù chuẩn bị kỹ, tiệc Cana vẫn thiếu rượu. Hết rượu là hết niềm vui, hạnh phúc và ơn nghĩa; vợ chồng sống đồng sàng dị mộng, coi nhau là gánh nặng. Nhìn thẳng thực tế ấy là bước đầu để xin Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,3",
+       "doan": "gospel",
+       "trich": "Họ hết rượu rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/038.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tiệc đang vui thì thiếu rượu",
+       "sha256": "c9a31ba61c31714fee4072fa417e76079a82a79d60a45207cda040c9d0a6e99b",
+       "bam_dong": "12898aa58b12a8895442df72067c255e418e70db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/045.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Hết rượu là hết niềm vui hết hạnh phúc hết ơn nghĩa trong gia đình",
+       "sha256": "9c0dad3cee13a2e020108586ab9c2a649b8625aa8c43832f0a70c2d1256d18ae",
+       "bam_dong": "95fd050a15981d21d0cd63023c08067f86798650"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mời Chúa hiện diện cả cuộc sống gia đình",
+     "giai_thich": "Chỉ mời Chúa trong ngày cưới thì chưa đủ. Nếu không có Chúa hiện diện, hạnh phúc gia đình dễ cạn như tiệc hết rượu giữa chừng. Chúa muốn đến, nhưng còn tùy ý muốn của chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,5",
+       "doan": "gospel",
+       "trich": "Hễ Người bảo gì, thì phải làm theo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/030.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Mời Chúa tham dự chỉ trong tiệc cưới không thôi chưa đủ, còn cần Chúa hiện diện trong cả cuộc sống gia đình",
+       "sha256": "ce2c5a2855069d9dd14c4e58a178aa2e7ae471a2eddac88aef2761dc11a601e1",
+       "bam_dong": "3a6b24e7d50dd56c82de1930564662291ee263b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/032.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "nếu không có Chúa hiện diện thì không xong rồi",
+       "sha256": "5db119aa40e193c08c788bd9972b12ffaac7c413c1414551efc9aed505999935",
+       "bam_dong": "70ba1236407e08109899850c7cc311fe9f1de3d1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu thật là quên mình",
+     "giai_thich": "Tình yêu hạnh phúc khi là tình yêu của Chúa, mẫu mực là quên mình và hy sinh. Vợ chồng nghĩ đến nhau, biết cám ơn, xin lỗi, khen tặng; nhờ ơn Chúa, tình yêu nước lã thành tình yêu mật ngọt.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,5",
+       "doan": "firstReading",
+       "trich": "người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi sẽ vui mừng vì ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/045.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thước đo tình yêu chính là sự quên mình",
+       "sha256": "9c0dad3cee13a2e020108586ab9c2a649b8625aa8c43832f0a70c2d1256d18ae",
+       "bam_dong": "d0d38157bf04cad58efb28bb3edc6cc37caa8238"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/044.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "luôn sống yêu thương, thủy chung với nhau",
+       "sha256": "46037f86c07d5bd08f9fb56aab8fb7b48efeaf5d0fcc20cbb27bcf821a58c62e",
+       "bam_dong": "0fee7e64275c37dce409b3d5982b38f8b05f10f0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bí quyết vượt thử thách: lắng nghe và thực hiện ý Chúa",
+     "giai_thich": "Gia đình nào cũng có thử thách. Bí quyết Đức Mẹ trao là lắng nghe lời Chúa và thực hiện ý Chúa. Người hiện diện trong đám cưới của bạn và đang chờ bạn xin, nhất là qua Đức Maria.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,5",
+       "doan": "gospel",
+       "trich": "Hễ Người bảo gì, thì phải làm theo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/038.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Lắng nghe lời Chúa và thực hiện ý Chúa",
+       "sha256": "c9a31ba61c31714fee4072fa417e76079a82a79d60a45207cda040c9d0a6e99b",
+       "bam_dong": "2bd9cdbe75915251a7a8d24b9fe0876fc5dc9a10"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/035.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu có mặt trong đám cưới của bạn",
+       "sha256": "6263aa635ad7ce312bd17edff4a5ae17035f17cd46329bcadd5562cd7a595629",
+       "bam_dong": "b5079ef435ebed285c3e3b398226ee9bedf7e63b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hôn nhân nằm trong kế hoạch của Chúa",
+     "giai_thich": "Ngay từ đầu Chúa muốn nam nữ nên một tổ ấm. Giữa thời đại khủng hoảng tình yêu vợ chồng, hôn nhân là dấu chỉ Thiên Chúa là Tình Quân; Kitô hữu cần giữ gìn và tôn vinh nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,5",
+       "doan": "firstReading",
+       "trich": "người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi sẽ vui mừng vì ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/029.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa muốn họ sống với nhau thành một tổ ấm, một gia đình",
+       "sha256": "c025166dd0ee8259ecc601d6f3d62b5da1f846a7e44d48b50e0f72963cde81f9",
+       "bam_dong": "4a163c40f7ebd7750a896cdc00a4e8ba6f04ee9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/028.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "khủng hoảng của tình yêu vợ chồng trở nên bi đát",
+       "sha256": "5fa383df6411ff4ad7dadcb59c61346178a36c60f98c9ad9028ea1e01fe69515",
+       "bam_dong": "cd7229c81578820550e98ba4d6ec8f9feac8b98d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Ga 2,1-11) đặt câu chuyện trong một đám cưới thiếu rượu; Bài đọc I (Is 62,5) dùng chính hình ảnh vợ chồng để nói về tình yêu Thiên Chúa, nên tình yêu hôn nhân có ý nghĩa thánh.",
+   "su_diep": "Tôi mời Chúa vào gia đình mình mỗi ngày, không chỉ trong ngày cưới.",
+   "ap_dung": [
+    "Vợ chồng nói lời cám ơn hoặc xin lỗi nhau hôm nay, và cùng cầu nguyện ít phút.",
+    "Khi gia đình gặp khủng hoảng, cầu xin Chúa và Mẹ trước khi tìm cách giải quyết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thiên Chúa là Tân Lang của nhân loại (Is 62)",
+   "chu_de": "Isaia dùng hình ảnh hôn ước để nói về tình yêu Thiên Chúa dành cho dân Người: tên mới, giao ước mới, niềm vui của Chú Rể vì cô dâu. Ở Cana, Thiên Chúa không còn ở xa nhưng ngồi chung bàn tiệc với con người.",
+   "loi_chua_nen": {
+    "ref": "Is 62,5",
+    "doan": "firstReading",
+    "trich": "người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi sẽ vui mừng vì ngươi"
+   },
+   "luan_de": "Thiên Chúa đã chọn nhân loại làm hiền thê, đổi tên chúng ta từ bị ruồng bỏ thành người được Ngài ưa thích, và đến ngồi giữa tiệc của chúng ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa ngỏ lời tỏ tình và đặt tên mới",
+     "giai_thich": "Qua ngôn sứ Isaia, Thiên Chúa ngỏ lời tỏ tình với loài người. Trong Kinh Thánh, đổi tên là đổi căn cước: dân bị lãng quên, hoang tàn nay được gọi bằng tên của người được yêu mến.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,4",
+       "doan": "firstReading",
+       "trich": "ngươi sẽ không còn gọi là kẻ bị ruồng bỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/027.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thiên Chúa ngỏ lời \"tỏ tình\" với loài người chúng ta",
+       "sha256": "42ef01bec516d2035de4c1ec4cb80f60b798091a74479b7b61d3eb974c19f427",
+       "bam_dong": "cfba5005757db6d722fb62ea4ac480ffb5e9aa45"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/044.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Trong Kinh Thánh, việc thay đổi tên ám chỉ căn cước mới",
+       "sha256": "46037f86c07d5bd08f9fb56aab8fb7b48efeaf5d0fcc20cbb27bcf821a58c62e",
+       "bam_dong": "d9c32d7d285bd7f7246193cf4c0b203b33c16df9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa là tân lang của dân suốt Kinh Thánh",
+     "giai_thich": "Từ Ôsê đến Nhã Ca, Thiên Chúa luôn được trình bày là tân lang của dân Người; giao ước giữa Ngài và Israel là giao ước hôn nhân bền chặt, không thể huỷ bỏ. Isaia nối tiếp truyền thống ấy và Cana hoàn tất nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,5",
+       "doan": "firstReading",
+       "trich": "người chồng sẽ vui mừng vì vợ, Thiên Chúa ngươi sẽ vui mừng vì ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thiên Chúa luôn được trình bày như tân lang của dân Người là Israel",
+       "sha256": "cafff4f658c12664b4b046c2bbaa9b8fd29157be238387f8a5d107af2db483ee",
+       "bam_dong": "0129d6cb4692c184981f06ea53855470a5d31753"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/040.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "dân tộc Do Thái sẽ có một giao ước mới với Đức Chúa",
+       "sha256": "e4637cfd013401f53f7f7307ba816bddb87cde440930adb2ef8ea67ab15a4982",
+       "bam_dong": "22f4e6030be57dfa4a4d5c89e79ee3618e2137a8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa trả bất cứ giá nào cho tình yêu",
+     "giai_thich": "Việc phục hồi là do Thiên Chúa. Ngài như người tình mê đắm và trung kiên; khi chúng ta bẻ gãy giao ước vì tội, Ngài không tuyệt vọng mà tìm kiếm, kêu mời, lôi kéo ta về.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 62,4",
+       "doan": "firstReading",
+       "trich": "ngươi sẽ không còn gọi là kẻ bị ruồng bỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/044.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Đức Chúa Trời sẽ trả bất cứ giá nào để thề hứa, làm giao ước tình yêu với chúng ta",
+       "sha256": "46037f86c07d5bd08f9fb56aab8fb7b48efeaf5d0fcc20cbb27bcf821a58c62e",
+       "bam_dong": "28856546cf0f76140362f79f743dc8d04d3553e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/040.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nhưng việc phục hồi là do Thiên Chúa",
+       "sha256": "e4637cfd013401f53f7f7307ba816bddb87cde440930adb2ef8ea67ab15a4982",
+       "bam_dong": "f8a5793dcb898cf525051fbc9af7e1390b15f6fc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa ngồi cùng bàn với chúng ta",
+     "giai_thich": "Người Do Thái trả lời Thiên Chúa ở Giêrusalem, nơi Đền Thờ. Ở Cana câu trả lời khác đi: Thiên Chúa đang ở trong tiệc cưới, cùng bàn với thực khách. Người không đến như vị khách xa lạ mà chia sẻ niềm vui của con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 2,11",
+       "doan": "gospel",
+       "trich": "đã tỏ vinh quang Người và các môn đệ Người tin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/043.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Thiên Chúa đang ở trong tiệc cưới, cùng bàn với những thực khách",
+       "sha256": "759e70a6e969b5969d5c94e46121623ede0cbf4f4af829d267675d0893491593",
+       "bam_dong": "43d8b563c823042ad887be7ef9d53e0241f5b7af"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5020-C/039.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa đi vào trần gian không phải như một vị khách",
+       "sha256": "db2684fc186bfac2e82d7111b930cfcfbfc5411dad4f5676dc3685f31f615a5d",
+       "bam_dong": "a41040eb3050a25f7d992ad7612d108986784c8f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Is 62,1-5) là lời tỏ tình của Thiên Chúa với dân Người; Tin Mừng (Ga 2,1-11) cho thấy Người đến ngồi vào tiệc cưới và ban rượu mới, nên hai bài đọc là hai nửa của cùng một hôn ước.",
+   "su_diep": "Thiên Chúa vui mừng vì tôi như chú rể vui vì cô dâu; tôi không còn là kẻ bị ruồng bỏ.",
+   "ap_dung": [
+    "Đọc lại Is 62,1-5 và nhận lời ấy như lời Chúa nói riêng với mình.",
+    "Nhớ rằng Chúa đang hiện diện trong những buổi họp mặt vui buồn của gia đình và cộng đoàn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5020-C/loi-chua.json",
+  "sha256": "1e794c6224802afe9f84f248c8fffac37ee6277d16ca71140122963827abb7ea",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 27,
+  "so_doc_lap": 27,
+  "van_tay": "6996b7d0717ff74e20cd0559702b9fe7206d141f4877627c24f89dfc5a3cb8a7"
+ },
+ "van_tay_nguon": "4eea405407c6ef5fe6ae7aaf8b12548bfe9be5c7d2496b31d32c0d509ee7284d",
+ "ghi_luc": "2026-12-22T09:45:10.705Z"
+}
