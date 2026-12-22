@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-22T07:55:08.081Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-22T07:59:55.247Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 180 · ✅ Xong 410 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 180 · ✅ Xong 411 · 🛠️ Đang làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -398,7 +398,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82311 | Thánh Clêmentê I, Giáo hoàng, tử đạo | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
 | 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | da-duyet: 3 | 2026-12-20 |
-| 82411 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 82411 | Các Thánh Tử đạo Việt Nam (24/11) | ✅ Xong | 5 | 20 | 20 | draft: 5 | 2026-12-22 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
 | 82607 | Thánh Gioakim và thánh Anna, song thân Đức Maria | ✅ Xong | 1 | 4 | 2 | da-duyet: 1 | 2026-12-19 |
