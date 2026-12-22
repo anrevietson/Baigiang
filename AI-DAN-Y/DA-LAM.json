@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-22T03:33:48.063Z",
+ "cap_nhat": "2026-12-22T07:51:21.697Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 184,
-  "xong": 408
+  "chua": 180,
+  "xong": 409,
+  "dang-lam": 3
  },
  "da_lam": [
   {
@@ -4115,6 +4116,15 @@
    }
   },
   {
+   "thu_muc": "5330-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5331-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XXXIII Mùa Thường Niên",
@@ -4190,6 +4200,15 @@
    "van_tay_nguon": "1faddfee4225592ec847216e3896a69a7a161d8339f93d2cb4cffcb0aae8f3b7",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5340-B",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -4713,6 +4732,19 @@
    }
   },
   {
+   "thu_muc": "80911",
+   "trang_thai": "xong",
+   "ten_le": "Cung hiến Thánh đường Latêranô (9/11)",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 29,
+   "ghi_luc": "2026-12-22T07:51:11.682Z",
+   "van_tay_nguon": "05a827ec473fcc66258d45a11ecb9bf1c48c10d24526b237df719feeda023353",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
    "thu_muc": "81008",
    "trang_thai": "xong",
    "ten_le": "Thánh Laurensô, Phó tế, Tử đạo",
@@ -5035,6 +5067,15 @@
    "van_tay_nguon": "124424760f1b8d20cbd223bcb96da03177295639dcd68db1aa5e4330e27b381b",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "82411",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
