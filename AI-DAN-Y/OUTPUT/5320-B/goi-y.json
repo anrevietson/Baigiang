@@ -1,0 +1,866 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5320-B",
+ "celebrationCode": "5320",
+ "ten_le": "Chúa Nhật XXXII Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Bản nháp do AI biên soạn từ các bài giảng của thư mục 5320-B và bộ Lời Chúa năm B của catholic-cal-vn (1 V 17,10-16; Tv 145; Dt 9,24-28; Mc 12,38-44). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Thirty-second Sunday in Ordinary Time. Các dữ kiện, giai thoại và nhân vật trong bài giảng chỉ được dẫn lại kèm nguồn, không khẳng định đã kiểm chứng. Bỏ các bản trùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5320-B/003.md",
+   "ly_do": "Trùng 88% với 048.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5320-B/017.md",
+   "ly_do": "Trùng 98% với 019.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5320-B/049.md",
+   "ly_do": "Trùng 95% với 033.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5320-B/059.md",
+   "ly_do": "Trùng 52% với 046.md, lặp lại bản chính."
+  },
+  {
+   "duong_dan": "5320-B/060.md",
+   "ly_do": "Trùng 85% với 044.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5320-B/028.md",
+   "ly_do": "Bài tiếng Anh chú giải Dt 9, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5320-B/029.md",
+   "ly_do": "Bài tiếng Anh ngắn chú giải Dt 9, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5320-B/030.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5320-B/031.md",
+   "ly_do": "Bài tiếng Anh chú giải Dt 9, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5320-B/032.md",
+   "ly_do": "Bài tiếng Anh chú giải Dt 9, không phải bài giảng."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nghèo khó trong lòng: bà góa, ngôn sứ Êlia và Đức Kitô hiến mạng",
+   "chu_de": "Phụ lục I Kim Chỉ Nam gợi năm chủ đề cho Chúa nhật XXXII năm B: Đức Kitô hiến mạng vì ta, nghèo khó trong lòng, bố thí, Êlia và việc hoán cải nội tâm, và cuộc phán xét riêng. Tất cả quy về bà góa dâng hết những gì bà có để sống, và Đức Kitô là Đấng hiến dâng trọn vẹn hơn bà.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,44",
+    "doan": "gospel",
+    "trich": "còn bà này đang túng thiếu, đã bỏ tất cả những gì mình có để nuôi sống mình"
+   },
+   "luan_de": "Bà góa nghèo cho thấy nghèo khó trong lòng là dám dâng cả cái cần để sống. Gương ấy chỉ trọn nơi Đức Kitô, Đấng hiến chính mình một lần, và mỗi người sẽ được Chúa nhìn vào lòng khi bị phán xét.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Kitô hiến dâng mạng sống mình",
+     "giai_thich": "Một bài giảng thấy trong cử chỉ bà góa lời báo trước việc Đức Giêsu sẽ hiến dâng mạng sống mình. Thư Do Thái nói Người chỉ xuất hiện một lần để tế lễ chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 9,26",
+       "doan": "secondReading",
+       "trich": "Người chỉ xuất hiện một lần tế lễ chính mình để huỷ diệt tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/053.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ngài cũng sẽ hiến dâng mạng sống mình",
+       "sha256": "d8e6c5ec979301d56370b37240c6bff636919c252b237e3f9ab5de9b7adeb410",
+       "bam_dong": "c4c59c469d9f7b43db8dd464a6e7204c420d0f47"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "519-521",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghèo khó trong lòng của bà góa",
+     "giai_thich": "Một bài giảng nhận xét hai bà góa nghèo về của cải nhưng có tâm hồn rộng mở, dám cho cả tấm bánh cuối cùng và đồng xu còn lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,42",
+       "doan": "gospel",
+       "trich": "Chợt có một bà goá nghèo đến bỏ hai đồng tiền là một phần tư xu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/018.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Chỉ có tấm bánh cuối cùng cho sự sống mà vẫn dám cho đi",
+       "sha256": "81e3871f7106ec87d6884fb9c20494a8e526018d9899a8168a9f91d6da975522",
+       "bam_dong": "23591e94173483d76ffae97e13151b49a15ff916"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2544-2547",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bố thí kín đáo cho Chúa thấy",
+     "giai_thich": "Bài giảng nhắc làm phúc bố thí để cho Chúa biết, Chúa thấy mới là điều quan trọng. Người ta không thấy nhưng Cha thấu suốt nơi kín nhiệm sẽ thưởng công.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "đã bỏ tất cả những gì mình có để nuôi sống mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/052.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "làm phúc bố thí để cho Chúa biết, Chúa thấy",
+       "sha256": "5169c575fe06e29b565fc09797ecbfe3cd8b7adcc6e3eecd85ccb561dff95c66",
+       "bam_dong": "aaf20fc9ae7e4cd69801e9fa837dc4d18a207e3c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1434, 1438, 1753, 1969, 2447",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Êlia và sự đền bù của Chúa",
+     "giai_thich": "Bà góa Sarépta nhường khẩu phần cuối cùng cho ngôn sứ Êlia và Chúa trả ơn bằng hũ bột không cạn. Một bài giảng kết luận lòng quảng đại dâng hiến sẽ được Thiên Chúa đền bù gấp bội.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 145,9",
+       "doan": "psalms",
+       "trich": "Thiên Chúa nâng đỡ những người mồ côi quả phụ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/043.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Lòng quảng đại dâng hiến sẽ được Thiên Chúa đền bù gấp bội",
+       "sha256": "8798e14ceebd1aa0c67abf761e2a63d7b5fc06b8dced3415559cf18a0c57df98",
+       "bam_dong": "49d189fb6605b9740d90762415b526eecb5b4263"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2581-2584",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không lừa dối được Chúa khi Người xét xử",
+     "giai_thich": "Một bài giảng nhắc Chúa sẽ càng khắt khe với ai nhận nhiều, vì ta không lừa dối được Người. Thư Do Thái nhắc con người chết một lần rồi chịu phán xét.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 9,27",
+       "doan": "secondReading",
+       "trich": "người ta chỉ chết một lần thế nào, sau đó là phán xét"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/048.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chúng ta không thể lừa dối Thiên Chúa",
+       "sha256": "3fd1548dd656e3d8ceb774b9baa6bbffcf2a20e80cfe9910399db28bacd00ee4",
+       "bam_dong": "f9ab9cfb17dad68a95b552754b796d34aa063b2b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1021-1022",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 V 17,10-16): bà góa Sarépta dâng chiếc bánh cuối cùng cho ngôn sứ Êlia; Đáp ca (Tv 145) ca ngợi Chúa nâng đỡ cô nhi quả phụ; Bài đọc II (Dt 9,24-28): Đức Kitô hiến tế chính mình một lần; Tin Mừng (Mc 12,38-44): bà góa nghèo bỏ vào thùng tất cả những gì bà có. Gợi ý theo Phụ lục I Kim Chỉ Nam, không phải dàn ý chính thức.",
+   "su_diep": "Nghèo khó trong lòng là dám trao cho Chúa cả điều mình cần, vì Đức Kitô đã trao cả mạng sống cho ta.",
+   "ap_dung": [
+    "Tự hỏi tuần này mình đã cho đi điều gì thật sự cần thiết với mình.",
+    "Làm một việc bố thí kín đáo, không cho ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý theo Phụ lục I Kim Chỉ Nam; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Của ít lòng nhiều: Thiên Chúa nhìn vào tấm lòng",
+   "chu_de": "Chúa Giêsu ngồi trước thùng tiền và khen bà góa dâng hai đồng xu hơn mọi người. Các bài giảng nói Thiên Chúa không đo bằng số lượng hay bề ngoài mà bằng ý hướng và tấm lòng của người dâng.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,43",
+    "doan": "gospel",
+    "trich": "Trong những người đã bỏ tiền vào hòm, bà goá nghèo này đã bỏ nhiều hơn hết"
+   },
+   "luan_de": "Giá trị của lễ dâng không ở nhiều hay ít mà ở lòng người dâng. Chúa nhìn ý hướng, chất lượng, và đón nhận những đồng xu nhỏ như báu vật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ý hướng quan trọng hơn việc làm",
+     "giai_thich": "Một bài giảng phân biệt việc làm và lý do làm, nói ý hướng quan trọng hơn. Của cho không bằng tấm lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "Vì tất cả những người kia bỏ của mình dư thừa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/007.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "ý hướng quan trọng hơn đối tượng",
+       "sha256": "40a23fe4ecb78fd66fead8003f820e3a4d7cafcf4d12a075ac708ad08abc8867",
+       "bam_dong": "ce6a327e737936bf353c7684c9d37a1f20ba33d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đánh giá chất lượng, không khối lượng",
+     "giai_thich": "Bài giảng của Đức Tổng Giám mục nói Chúa không nhìn bề ngoài mà nhìn vào tấm lòng của bà góa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "bà goá nghèo này đã bỏ nhiều hơn hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/040.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa đánh giá không dựa theo khối lượng nhưng dựa theo chất lượng",
+       "sha256": "7b2b6c390cb23ab1175b5e012a4c70277eb986efaf34e6018335502b8dd4f378",
+       "bam_dong": "170af551bba9d1ac61a5a0312fa87b63066c0431"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa cất giữ đồng xu nhỏ như báu vật",
+     "giai_thich": "Chuyện Tổng thống Wilson giữ đồng xu của cậu bé minh họa việc Thiên Chúa đón nhận những đồng xu nhỏ của lòng thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,42",
+       "doan": "gospel",
+       "trich": "bỏ hai đồng tiền là một phần tư xu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/043.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thiên Chúa đón nhận và cất giữ như báu vật",
+       "sha256": "8798e14ceebd1aa0c67abf761e2a63d7b5fc06b8dced3415559cf18a0c57df98",
+       "bam_dong": "2256f1fa3a0544648eaed4a0baa7eb57d080e638"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giá trị tùy tính cần thiết, không tùy ít hay nhiều",
+     "giai_thich": "Một bài giảng rút sứ điệp: lễ dâng càng cần thiết cho đời sống người dâng thì càng có giá trị trước Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu ngồi đối diện với hòm tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/015.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Giá trị của lễ dâng không tùy thuộc vào số lượng ÍT hay NHIỀU",
+       "sha256": "e5e85ce5b0718de2751a49989f91d1fd9cd00388067e8bda2683ea72b112ce46",
+       "bam_dong": "e3bdc9508f490edb01179b0aff16b90a21882096"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa ít để ý giá trị bề ngoài của lễ vật",
+     "giai_thich": "Bài giảng áp dụng: ý thức hơn về việc phục vụ và từ thiện vì Thiên Chúa chú ý tấm lòng nhiệt thành quảng đại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "còn bà này đang túng thiếu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/036.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thiên Chúa ít để ý đến giá trị của dâng bề ngoài cho bằng tấm lòng nhiệt thành quảng đại của người dâng",
+       "sha256": "06ea208741041d7e99a4e78feadeb930a37f9566bc55dc430725b53dfbf7ed45",
+       "bam_dong": "15e4ebab5fe7ffa76e2e87b4f8c69a954e5cb738"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 V 17,10-16): bà góa Sarépta dâng chiếc bánh cuối cùng cho ngôn sứ Êlia; Đáp ca (Tv 145) ca ngợi Chúa nâng đỡ cô nhi quả phụ; Bài đọc II (Dt 9,24-28): Đức Kitô hiến tế chính mình một lần; Tin Mừng (Mc 12,38-44): bà góa nghèo bỏ vào thùng tất cả những gì bà có.",
+   "su_diep": "Của ít lòng nhiều: điều Chúa đòi là tấm lòng, không phải con số.",
+   "ap_dung": [
+    "Dâng Chúa một việc nhỏ trong tuần với tất cả tấm lòng.",
+    "Đừng so sánh lễ dâng của mình với người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5320-B."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Cho cái mình cần, cho đến khi thấy mất mát",
+   "chu_de": "Bà góa bỏ vào thùng cả cái để sống chứ không phải của dư. Các bài giảng, qua chuyện Mẹ Têrêxa và người ăn xin, nói quà tặng đo bằng sự mất mát của người cho.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,44",
+    "doan": "gospel",
+    "trich": "còn bà này đang túng thiếu, đã bỏ tất cả những gì mình có để nuôi sống mình"
+   },
+   "luan_de": "Cho thật là cho điều mình cần, cho đến khi thấy tổn thiệt. Đó là tình yêu đang hành động và là cách đáp lại Đấng đã cho đi tất cả.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quà tặng đo bằng mất mát của người cho",
+     "giai_thich": "Một bài giảng nói người ta trắc nghiệm quà tặng không bằng số lượng mà bằng sự mất mát mà người cho phải chịu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "Vì tất cả những người kia bỏ của mình dư thừa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/056.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Người ta trắc nghiệm một quà tặng không phải bằng số lượng của nó, nhưng bằng sự mất mát mà người cho phải chịu",
+       "sha256": "250bcff4544ac5e083e06614aff0cb28cda6c5d80d75f9f1fc5956b4a4c23a9a",
+       "bam_dong": "5a0bea250ca7562aba689052ec8419cc542fc3e6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho đến khi thành mất mát",
+     "giai_thich": "Mẹ Têrêxa nói nếu cái ta cho người khác không là mất mát đối với ta thì chưa phải món quà.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "đã bỏ tất cả những gì mình có để nuôi sống mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/022.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nếu cái bạn cho người khác không là một mất mát đối với bạn",
+       "sha256": "2a7de4c9eca2c78daeeca18bef2e151ad6c0c1c3748c0850733014b94afd535f",
+       "bam_dong": "c7e2c0ae65aa0e110207851476cf9072bd0eb1ea"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho cái không thể thiếu",
+     "giai_thich": "Bài giảng khuyên cho cả cái mà ta không thể sống nếu thiếu nó, vì cách cho này đòi hy sinh nhưng là cho với cả tấm lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "bà goá nghèo này đã bỏ nhiều hơn hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/004.md",
+       "dong": [
+        152,
+        152
+       ],
+       "trich": "không phải chỉ cho cái mà chúng ta có thể sống mà không có nó, mà là cho cái mà chúng ta không thể sống nếu thiếu nó",
+       "sha256": "d020dcf0c10bfa92c4c99642db386949ecfe41e18337e33928a1c0b6fcc71172",
+       "bam_dong": "7c4d7d8fd7ca174a6a23fe96895ad3e7b487f4a8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xem còn lại gì sau khi cho đi",
+     "giai_thich": "Bài giảng nói muốn biết lòng quảng đại của ai thì xem người ấy còn lại gì sau khi cho đi, và kể chuyện vị tuyên úy cho hết nước và áo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "còn bà này đang túng thiếu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/051.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hãy xem người ấy còn lại những gì sau khi đã cho đi",
+       "sha256": "4470a6618f4f5eb39326f5f719150d74541370865131599368710e06d6efb62b",
+       "bam_dong": "f883b0ba238c21721fd7a3ee29159f5f14f7ba01"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hào hiệp chân chính là dâng đến khi mình thiệt",
+     "giai_thich": "Bài viết của Barclay nói vấn đề là cái giá người dâng phải trả chứ không là tầm cỡ lễ vật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "Thầy nói thật với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/046.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Lòng hào hiệp chân chính là dâng hiến cho đến khi nào chính mình phải chịu tổn thiệt",
+       "sha256": "515dcfeeaa60d409e7a18d16950b73b66dab7b125f5d2378c8e12cb506c89a81",
+       "bam_dong": "ee6ef36d42067bca0efc79a442aa3cf99d7ec457"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 V 17,10-16): bà góa Sarépta dâng chiếc bánh cuối cùng cho ngôn sứ Êlia; Đáp ca (Tv 145) ca ngợi Chúa nâng đỡ cô nhi quả phụ; Bài đọc II (Dt 9,24-28): Đức Kitô hiến tế chính mình một lần; Tin Mừng (Mc 12,38-44): bà góa nghèo bỏ vào thùng tất cả những gì bà có.",
+   "su_diep": "Chỉ cho khi thấy mất mát mới là cho thật.",
+   "ap_dung": [
+    "Chọn một thứ mình thật sự cần và chia cho người đang thiếu.",
+    "Cho đi thời giờ, không chỉ tiền bạc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5320-B."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hình thức và tâm tình: đừng đóng kịch trước Chúa",
+   "chu_de": "Ở phần dài của Tin Mừng (Mc 12,38-40), Chúa cảnh báo về những người ưa áo thụng, chỗ nhất và kinh dài để nuốt tài sản các bà góa. Các bài giảng hỏi: hình thức hay tâm tình, và ta có đóng kịch trước Chúa không.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,41",
+    "doan": "gospel",
+    "trich": "có lắm người giàu bỏ nhiều tiền"
+   },
+   "luan_de": "Hình thức cần nhưng chỉ có ý nghĩa khi biểu lộ tâm tình thật. Giả hình đánh lừa được người nhưng không đánh lừa được Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hình thức biểu lộ và nuôi dưỡng tâm tình",
+     "giai_thich": "Một bài giảng nói tâm tình trọng hơn hình thức, nhưng hình thức cũng cần vì nó biểu lộ và nuôi dưỡng tâm tình. Ai chủ trương bất cần hình thức là ngụy biện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu ngồi đối diện với hòm tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/004.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "tuy hình thức không quan trọng bằng tâm tình, nhưng nó cũng rất cần",
+       "sha256": "d020dcf0c10bfa92c4c99642db386949ecfe41e18337e33928a1c0b6fcc71172",
+       "bam_dong": "96c7375ec67ae3d160f8c00c4aba1f94a7333419"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giả hình: dạy một đàng, làm một nẻo",
+     "giai_thich": "Bài giảng nói đồ giả cũng có nơi con người: người giả hình dạy một đàng làm một nẻo và đạo đức không thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "Vì tất cả những người kia bỏ của mình dư thừa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/038.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Có loại người giả hình dạy một đàng, làm một nẻo",
+       "sha256": "3c53d9729a5262adb1574767fad0500972ecd988574065edcdc80157b5caa6f5",
+       "bam_dong": "aca443a62d5514aa00d2610f54aa96007a392850"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đề cao cái tôi nên phải đóng kịch",
+     "giai_thich": "Một bài giảng nói con người theo bản tính thích đề cao cái tôi nên thường phải đóng kịch, trong khi chân lý bao giờ cũng thắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "quan sát dân chúng bỏ tiền vào hòm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/019.md",
+       "dong": [
+        123,
+        123
+       ],
+       "trich": "Con người ta theo bản tính tự nhiên ai cũng thích đề cao cái tôi và muốn đề cao như thế thường phải đóng kịch",
+       "sha256": "cd407278fc94282f0c3abf23098745c2975d28ab44b514410ef945896b8c03b8",
+       "bam_dong": "4e4da30293eae89adc3c78e986df4d43f4c350ab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đánh lừa được người, không đánh lừa được Chúa",
+     "giai_thich": "Bài giảng nói ba tật chuộng hư danh, tham lam, giả đạo đức cấu kết nhau vì muốn tự đề cao trước mắt người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "còn bà này đang túng thiếu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/041.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người ta không thể đánh lừa Thiên Chúa, mà chỉ có thể đánh lừa kẻ khác",
+       "sha256": "d01509715071ea1cec7aaeb0f81b54a15ef2132b90ad44463512eb5c0eb219d9",
+       "bam_dong": "1c33416930bce3c73fcfbb31c66481640ea75781"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lợi dụng tôn giáo để tìm tư lợi",
+     "giai_thich": "Bài của Barclay nói ngày nay vẫn có thể lợi dụng tôn giáo để tìm tư lợi và chức vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,41",
+       "doan": "gospel",
+       "trich": "và có lắm người giàu bỏ nhiều tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/046.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Ngày nay, thiên hạ vẫn có thể lợi dụng tôn giáo để tìm tư lợi",
+       "sha256": "515dcfeeaa60d409e7a18d16950b73b66dab7b125f5d2378c8e12cb506c89a81",
+       "bam_dong": "4c2f079be56020ad82d389bdbf18fd11e2e866aa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 V 17,10-16): bà góa Sarépta dâng chiếc bánh cuối cùng cho ngôn sứ Êlia; Đáp ca (Tv 145) ca ngợi Chúa nâng đỡ cô nhi quả phụ; Bài đọc II (Dt 9,24-28): Đức Kitô hiến tế chính mình một lần; Tin Mừng (Mc 12,38-44): bà góa nghèo bỏ vào thùng tất cả những gì bà có.",
+   "su_diep": "Sống đạo bằng tâm tình thật, có hình thức nhưng không đóng kịch trước Chúa.",
+   "ap_dung": [
+    "Xét xem việc đạo đức nào mình làm để được người khen.",
+    "Làm một việc tốt mà không ai biết."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5320-B."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hai bà góa: phó thác vào Chúa, và Chúa không chịu thua lòng quảng đại",
+   "chu_de": "Phụng vụ đặt cạnh nhau bà góa Sarépta và bà góa trong đền thờ. Cả hai dám cho cái cần thiết nhất vì tin vào Chúa; các bài giảng nói Chúa đáp lại gấp bội và cho mà không mất.",
+   "loi_chua_nen": {
+    "ref": "Mc 12,42",
+    "doan": "gospel",
+    "trich": "Chợt có một bà goá nghèo đến bỏ hai đồng tiền là một phần tư xu"
+   },
+   "luan_de": "Hai bà góa dâng cả cái cần để sống vì tin vào Chúa, và Chúa không chịu thua lòng quảng đại: ai cho thì nhận lại và không mất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cho cả chiếc bánh cuối cùng",
+     "giai_thich": "Bài giảng nêu điều đáng suy gẫm: bà Sarépta cho ngôn sứ không phải của dư mà là chiếc bánh cuối cùng, vì tin lời hứa của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "đã bỏ tất cả những gì mình có để nuôi sống mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/004.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Bà đã cho ngôn sứ Êlia không phải những cái bà dư thừa, mà chính chiếc bánh cuối cùng của mẹ con bà",
+       "sha256": "d020dcf0c10bfa92c4c99642db386949ecfe41e18337e33928a1c0b6fcc71172",
+       "bam_dong": "4e9b94b1c6713486bbdf54adfa844b93f379a6d3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa không chịu thua lòng quảng đại",
+     "giai_thich": "Một bài giảng dẫn Thánh Augustinô: Thiên Chúa không chịu thua lòng quảng đại của chúng ta, nên Chúa không phụ bà góa: hũ bột không vơi.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 145,7",
+       "doan": "psalms",
+       "trich": "Thiên Chúa trả lại quyền lợi cho người bị áp bức, và ban cho những kẻ đói được cơm ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thiên Chúa không chịu thua lòng quảng đại của chúng ta",
+       "sha256": "3daab3513e9ef47d982521bd0213d6961128802d7a2d4a306d9b6cb9d17ff8b9",
+       "bam_dong": "19dbfc545f140615ddc413dfd4dc2db3309893da"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Điểm chung của hai bà góa",
+     "giai_thich": "Bài giảng nêu điểm giống nhau: cả hai dâng điều cần thiết nhất cho cuộc sống của mình và gia đình vì lòng mến Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,44",
+       "doan": "gospel",
+       "trich": "đã bỏ tất cả những gì mình có để nuôi sống mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/050.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "các bà đã dâng hiến cả những cái cần thiết nhất cho cuộc sống của mình và gia đình",
+       "sha256": "3bf6e5e33a8be20ce59a01574121cbb5a3e3063929afe424432622891cc785cc",
+       "bam_dong": "8044039d2ea8aa7b0d95fb86273ef2275674a071"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho mà không mất",
+     "giai_thich": "Một bài giảng giải thích câu chuyện hũ bột có nghĩa là có thể cho mà không mất, vì cho là một cách để có.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 12,43",
+       "doan": "gospel",
+       "trich": "Thầy nói thật với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/057.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Điểm quan trọng ở đây là có thể cho mà không mất",
+       "sha256": "6d5df95febd524ee669e307339ad559c6f315ae7ec5b846c0edc8dca8c826b84",
+       "bam_dong": "48dfdaf41160d4469d421c9acaf5f86a35064757"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cha của ngày mai cũng là Cha của hôm nay",
+     "giai_thich": "Bài giảng gợi lời thánh Cottolengo để vượt nỗi sợ thiếu hụt ngày mai, vì chỉ đức tin mới đủ mạnh để cho đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 145,9",
+       "doan": "psalms",
+       "trich": "Thiên Chúa nâng đỡ những người mồ côi quả phụ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-B/022.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Cha của ngày mai sẽ cũng là Cha của hôm nay",
+       "sha256": "2a7de4c9eca2c78daeeca18bef2e151ad6c0c1c3748c0850733014b94afd535f",
+       "bam_dong": "52280335a5e44cd83758e8dcf7d0b1add4045c68"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 V 17,10-16): bà góa Sarépta dâng chiếc bánh cuối cùng cho ngôn sứ Êlia; Đáp ca (Tv 145) ca ngợi Chúa nâng đỡ cô nhi quả phụ; Bài đọc II (Dt 9,24-28): Đức Kitô hiến tế chính mình một lần; Tin Mừng (Mc 12,38-44): bà góa nghèo bỏ vào thùng tất cả những gì bà có.",
+   "su_diep": "Tin vào Chúa thì dám cho, và Chúa không chịu thua lòng quảng đại của ta.",
+   "ap_dung": [
+    "Tập tin cậy Chúa mỗi khi lo lắng về ngày mai.",
+    "Trao ban điều gì đó mà không tính toán."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5320-B."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5320-B/loi-chua.json",
+  "sha256": "443516129926b4ae0e8b346bd686e7319e7f98ff1d9d3ac93523eae290cc6d38",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 47,
+  "so_doc_lap": 43,
+  "van_tay": "7a2fc1553e6ffcf0533cbdf9537e620705678b58ea35ea94334014ad0f4d2bbc"
+ },
+ "van_tay_nguon": "d84ff1103cb59934609b36b52de663f9e9ed43941168925d54736ea3631e102e",
+ "ghi_luc": "2026-12-22T03:33:15.193Z"
+}
