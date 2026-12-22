@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-22T09:32:47.302Z",
+ "cap_nhat": "2026-12-22T09:37:36.156Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 177,
-  "xong": 415
+  "chua": 175,
+  "xong": 416,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -319,6 +320,15 @@
    }
   },
   {
+   "thu_muc": "1040-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "2010-B",
    "trang_thai": "xong",
    "ten_le": "Lễ Thánh Gia (năm B)",
@@ -329,6 +339,19 @@
    "van_tay_nguon": "ed542c774b1c111112cc59fdcb412ffdbac8ed9e5fcab2efa5dd11d51377eb13",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "2010-C",
+   "trang_thai": "xong",
+   "ten_le": "Lễ Thánh Gia Chúa Giêsu, Đức Mẹ và thánh Giuse (năm C)",
+   "so_goi_y": 5,
+   "so_luan_diem": 21,
+   "so_bai_da_doc": 28,
+   "ghi_luc": "2026-12-22T09:37:25.668Z",
+   "van_tay_nguon": "b0614ffa397ee31cffdee8a77f9bd8de8cb7a92a688dee14f87395525b589e89",
+   "duyet": {
+    "draft": 5
    }
   },
   {

@@ -1,0 +1,1013 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "2010-C",
+ "celebrationCode": "2010",
+ "ten_le": "Lễ Thánh Gia Chúa Giêsu, Đức Mẹ và thánh Giuse (năm C)",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Soạn từ các bài giảng thư mục 2010-C và bộ Lời Chúa năm C (Hc 3,3-7.14-17a; Tv 127; Cl 3,12-21; Lc 2,41-52). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (Lễ Thánh Gia năm C)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "2010-C/036.md",
+   "ly_do": "Suy niệm Đức Mẹ thương khó, không thuộc bài đọc lễ Thánh Gia"
+  },
+  {
+   "duong_dan": "2010-C/037.md",
+   "ly_do": "Suy niệm Đức Mẹ dưới chân thánh giá, không thuộc bài đọc lễ này"
+  },
+  {
+   "duong_dan": "2010-C/038.md",
+   "ly_do": "Bảng mục lục các bài Tin Mừng năm C, không phải bài giảng"
+  },
+  {
+   "duong_dan": "2010-C/039.md",
+   "ly_do": "Tài liệu chú giải tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thánh Gia: gia đình thật của Con Thiên Chúa và của chúng ta",
+   "chu_de": "Con Thiên Chúa đã chọn lớn lên trong một gia đình bình thường, với cha mẹ, bổn phận và cả những lo âu. Từ Nadarét, mỗi gia đình Kitô hữu học cách trở thành Hội Thánh tại gia, và mỗi người học biết mình là con cái Thiên Chúa, đang chờ ngày thấy Người tận mắt.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,51",
+    "doan": "gospel",
+    "trich": "Người vâng phục hai ông bà. Maria mẹ Người ghi nhớ những việc đó trong lòng"
+   },
+   "luan_de": "Thánh Gia không phải bức tranh tô son vẽ phấn mà là một gia đình thật; ở đó mỗi người sống bổn phận của mình, Chúa Giêsu lo việc của Cha, và nhờ đó chúng ta học làm con cái Thiên Chúa trong gia đình mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con Thiên Chúa sống trong một gia đình bình thường",
+     "giai_thich": "Chúa Giêsu không đến sống trong cung điện mà trong một mái nhà Nadarét như trăm ngàn gia đình khác. Chính mái ấm ấy là cái nôi gìn giữ ơn cứu độ, và vì thế gia đình Kitô hữu cũng được gọi là Hội Thánh tại gia.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,51",
+       "doan": "gospel",
+       "trich": "Người vâng phục hai ông bà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "các ngài sinh hoạt bình thường như trăm ngàn gia đình khác",
+       "sha256": "9b091db578ff8fe4c5969ecd332f95c1609ff65f868cc5d5bf56840c82f68ab3",
+       "bam_dong": "c911e16996ddeb590e6f3acc1ee47e9190b65710"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/043.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mái ấm đó đã trở thành cái nôi gìn giữ ơn cứu độ",
+       "sha256": "0282099e4b12216430e67e10418a94a31fa73fb0de07f962414dfdfa2d11d313",
+       "bam_dong": "3f25285e7f203e3ac1315dc0c5c08cbe1081ac8a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "531-534",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1655-1658, 2204-2206",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mỗi người trong gia đình có bổn phận của mình",
+     "giai_thich": "Thánh Phaolô xin con cái vâng lời cha mẹ và xin cha mẹ đừng làm con nổi giận. Ở Nadarét, mọi người chu toàn bổn phận của mình: Giuse lo gia đình, Maria nuôi dạy, Chúa Giêsu vâng phục. Mỗi bổn phận là một cách yêu thương cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,20",
+       "doan": "secondReading",
+       "trich": "hãy vâng lời cha mẹ trong mọi sự"
+      },
+      {
+       "ref": "Cl 3,21",
+       "doan": "secondReading",
+       "trich": "đừng nổi cơn phẫn nộ với con cái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Những người con học được với Chúa Giê-su đức vâng lời, lòng tôn kính, biết ơn",
+       "sha256": "ba8b1772b4d016c1df681ef9f8c7696c10f9fb904224e012f9b252841933d9d8",
+       "bam_dong": "445c86303c4ee29c5201846fa4ca9322bb98ca41"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "các thành viên trong gia đình đều đóng góp vai trò và chu toàn các bổ phận của mình",
+       "sha256": "76f00490de12fa010cfe68f91b30377de7a42018da963546950866ef678dbc3e",
+       "bam_dong": "ee227e69f8512191bc5409d893b27a1822c42791"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2214-2233",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tìm thấy trong Đền Thờ: Con phải lo việc của Cha",
+     "giai_thich": "Lời đầu tiên của Chúa Giêsu trong Tin Mừng là một mặc khải chứ không phải một lời xin lỗi: Người thuộc về Cha. Cha mẹ Người không hiểu hết nhưng vẫn đưa Người về Nadarét. Gia đình Kitô hữu cũng được mời đặt Chúa lên trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,46",
+       "doan": "gospel",
+       "trich": "đang ngồi giữa các thầy tiến sĩ, nghe và hỏi các ông"
+      },
+      {
+       "ref": "Lc 2,49",
+       "doan": "gospel",
+       "trich": "Cha mẹ không biết rằng Con phải lo công việc của"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/042.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Câu trả lời không phải là xin tha thứ mà là một mặc khải",
+       "sha256": "9b091db578ff8fe4c5969ecd332f95c1609ff65f868cc5d5bf56840c82f68ab3",
+       "bam_dong": "59e50d516c8bba4588952768e89d9a905de2f5e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Đây là câu nói đầu tiên mà Đức Giêsu thốt lên trong Tin Mừng",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "066ce98771c622bb2a4cf81e2f070ae4986606c4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "534, 583, 2599",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Anna dâng Samuen: con cái là ơn Chúa ban",
+     "giai_thich": "Bài đọc Samuen cho thấy cha mẹ biết con là ơn ban của Chúa nên dâng con cho Chúa. Đó cũng là thái độ của Maria và Giuse khi tôn trọng ơn gọi của Con mình. Cha mẹ nuôi con để con thuộc về Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Sm 1,20-22.24-28",
+       "qua": {
+        "duong_dan": "2010-C/031.md",
+        "dong": [
+         25,
+         25
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/031.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "sinh được đứa con trai, đặt tên là Samuel",
+       "sha256": "ac26599ba7ae3a11b1383549b43d3442497f3fbed0eca15919c41007941c84a3",
+       "bam_dong": "31cb9acd56e232c5c81cd45f723f6b9946e95db7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/031.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "con cái là ơn ban của Chúa",
+       "sha256": "ac26599ba7ae3a11b1383549b43d3442497f3fbed0eca15919c41007941c84a3",
+       "bam_dong": "e15c2d814bb57920d58223010dcb277d6691bb42"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "64, 489, 2578",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúng ta là con Thiên Chúa và sẽ thấy Người tận mắt",
+     "giai_thich": "Thánh Gioan nhắc rằng ngay bây giờ chúng ta đã là con Thiên Chúa, và sẽ thấy Người như Người là. Ơn gọi làm con ấy làm nên một gia đình lớn hơn máu mủ: Hội Thánh. Mọi gia đình Kitô hữu sống bổn phận hôm nay trong niềm hy vọng ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,1-2",
+       "qua": {
+        "duong_dan": "2010-C/031.md",
+        "dong": [
+         27,
+         27
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/031.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Đừng quên mình là con Thiên Chúa",
+       "sha256": "ac26599ba7ae3a11b1383549b43d3442497f3fbed0eca15919c41007941c84a3",
+       "bam_dong": "1ca94bfad504b8ab732b9efaa42bdf8f6fb6505e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/045.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "hiện giờ chúng ta là con Thiên Chúa",
+       "sha256": "9af714d290a9975030c4e9b66f8b48e000819bc2d0a175224e55788c23853edc",
+       "bam_dong": "36ed8e5f9f144fb83f65db4ba7ac94f8ed18c273"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1, 104, 239, 1692, 1709, 2009, 2736",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "163, 1023, 1161, 2519, 2772",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Hc 3,3-7.14-17a) và Bài đọc II (Cl 3,12-21) nói bổn phận trong gia đình; Tin Mừng (Lc 2,41-52) cho thấy Thánh Gia sống những bổn phận ấy dưới sự dẫn dắt của ý Cha. Đối chiếu Phụ lục I cho thấy cùng một mầu nhiệm: Nadarét, Đền Thờ, Samuen và ơn làm con.",
+   "su_diep": "Gia đình tôi cũng là Nadarét: nơi tôi sống bổn phận, học làm con Thiên Chúa và chờ ngày thấy Người.",
+   "ap_dung": [
+    "Mỗi người trong gia đình chọn một bổn phận cụ thể của mình và thực hiện trong tuần này.",
+    "Cùng đọc một đoạn Tin Mừng và cầu nguyện chung ít phút mỗi ngày."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Gia đình là trường học của tình yêu và đức tin",
+   "chu_de": "Bài đọc II liệt kê những tâm tình của người được Chúa chọn: từ bi, nhân hậu, khiêm cung, nhẫn nại và tha thứ, trên hết là yêu thương. Gia đình là nơi những điều ấy được học và sống trước hết, và là trường đức tin đầu tiên.",
+   "loi_chua_nen": {
+    "ref": "Cl 3,14",
+    "doan": "secondReading",
+    "trich": "anh em hãy có đức yêu thương, đó là dây ràng buộc điều toàn thiện"
+   },
+   "luan_de": "Tình yêu là chất keo của gia đình; tha thứ là cách yêu hằng ngày; cầu nguyện và đức tin biến tổ ấm thành Hội Thánh tại gia.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu là dây ràng buộc",
+     "giai_thich": "Thiếu tình yêu, mái nhà chỉ còn là nơi trú ngụ. Tình yêu giữa vợ chồng mở ra với con cái và là nền tảng của gia đình, nên mỗi người có trách nhiệm giữ cho tình yêu ấy sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,14",
+       "doan": "secondReading",
+       "trich": "anh em hãy có đức yêu thương, đó là dây ràng buộc điều toàn thiện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "gia đình là một cộng đồng yêu thương",
+       "sha256": "adfb56dc907a9ea4b15e1796369e47c2964f044462f7eefc3465985c0a3e957e",
+       "bam_dong": "c58cc5cf278a37a5bb10666d3acc9a777f58cef1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/043.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính tình yêu là chất keo liên kết những người cùng sống dưới một mái nhà",
+       "sha256": "0282099e4b12216430e67e10418a94a31fa73fb0de07f962414dfdfa2d11d313",
+       "bam_dong": "c24b4349f14d2cc5a232024caae447e0adc15125"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha thứ và nhẫn nại mỗi ngày",
+     "giai_thich": "Sống chung thì không tránh khỏi va chạm. Vì vậy gia đình cần sự sẵn sàng cảm thông, khoan dung, tha thứ và hòa giải, đúng như lời Phaolô: mặc lấy lòng từ bi, nhẫn nại và tha thứ cho nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,12",
+       "doan": "secondReading",
+       "trich": "anh em hãy mặc lấy những tâm tình từ bi, nhân hậu, khiêm cung, ôn hoà, nhẫn nại"
+      },
+      {
+       "ref": "Cl 3,13",
+       "doan": "secondReading",
+       "trich": "hãy tha thứ cho nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/047.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Làm sao có thể thoát khỏi những tiêu cực đó, nếu không biết tha thứ cho nhau",
+       "sha256": "ee7a815622299e5c18f1b90371254474d4ed037589b8617d95da5511957776a2",
+       "bam_dong": "ef9e6534697d20babbea6605eaeff8911acca4ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/044.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "cảm thông với nhau, khoan dung với nhau, tha thứ cho nhau, hòa giải với nhau",
+       "sha256": "ba8b1772b4d016c1df681ef9f8c7696c10f9fb904224e012f9b252841933d9d8",
+       "bam_dong": "05dff531b2a0f6fc70e6a6b1e1752515d070262d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trường học đầu tiên của đức tin",
+     "giai_thich": "Gia đình là nơi con trẻ cảm nghiệm lần đầu những mối liên hệ yêu thương và học cầu nguyện. Gia đình trở thành trường dạy tình yêu thuận lợi và hữu hiệu nhất, rồi từ đó tình yêu lan ra bên ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,16",
+       "doan": "secondReading",
+       "trich": "Nguyện cho lời Chúa Kitô cư ngụ dồi dào trong anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "gia đình Kitô giáo là trường học đầu tiên của đức tin",
+       "sha256": "adfb56dc907a9ea4b15e1796369e47c2964f044462f7eefc3465985c0a3e957e",
+       "bam_dong": "09a911e2d0f6e3a16d128c6f40a5b39fb93beec7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/044.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "gia đình là trường dạy tình yêu thuận lợi và hữu hiệu nhất",
+       "sha256": "ba8b1772b4d016c1df681ef9f8c7696c10f9fb904224e012f9b252841933d9d8",
+       "bam_dong": "0c81122419653c0bdb1ddb9b56cb266abec63bf4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện và làm việc trong nhà có mái che",
+     "giai_thich": "Phaolô xin mọi lời nói và việc làm đều nhân danh Chúa Giêsu. Cầu nguyện mà không làm thì thiếu, làm mà không cầu nguyện cũng thiếu. Gia đình không cầu nguyện là nhà không có mái che.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,17",
+       "doan": "secondReading",
+       "trich": "Và tất cả những gì anh em làm, trong lời nói cũng như trong hành động"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chúng ta cần phải cầu nguyện với Chúa Giêsu, Đức Mẹ và thánh Cả Giuse, nhưng chúng ta cũng cần có hành động",
+       "sha256": "2a7fe3b6399515bccfafc2d5012994668d85ab55833c1b97b57dfd1c8b1e8f02",
+       "bam_dong": "b52be2c1de6584dc3f35356e4523112f09089aa5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/034.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "nhà không có mái che",
+       "sha256": "6d6ed0f426f3f715f483d89cc47f08ec5e0823c1ae542f8e2f77a0aa2497e53e",
+       "bam_dong": "39b7d6afe4d6e3867f90e4a619152b424f4f6262"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (Cl 3,12-21) là trọng tâm; Bài đọc I (Hc 3) nói hiếu kính cha mẹ như một cách yêu thương; Tin Mừng cho thấy Nadarét đã sống điều ấy.",
+   "su_diep": "Tôi làm cho gia đình mình thành trường học của yêu thương bằng việc tha thứ và cầu nguyện chung.",
+   "ap_dung": [
+    "Cuối ngày, mỗi người tự hỏi: hôm nay tôi đã mang gì về cho gia đình, và xin lỗi nếu cần.",
+    "Chọn giờ cầu nguyện chung ngắn trong ngày."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lạc mất và đi tìm Chúa: ba ngày của Maria và Giuse",
+   "chu_de": "Maria và Giuse đau lòng đi tìm con suốt ba ngày. Chuyện ấy báo trước Vượt Qua, và là hình ảnh của những lúc chúng ta lạc mất Chúa. Điều đáng hỏi là chúng ta có lo đi tìm hay không.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,46",
+    "doan": "gospel",
+    "trich": "gặp thấy Người trong đền thờ đang ngồi giữa các thầy tiến sĩ, nghe và hỏi các ông"
+   },
+   "luan_de": "Đức tin là đi tìm Thiên Chúa; có lúc Ngài như ẩn khuất, nhưng ai tiếp tục tìm sẽ gặp Ngài và hiểu ra rằng mọi sự quy về Vượt Qua.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lạc mất Chúa mà không lo đi tìm",
+     "giai_thich": "Maria và Giuse lo lắng đi tìm con. Còn chúng ta, có khi lạc mất Chúa vì yếu đuối hay tội lỗi mà không thấy cần tìm lại. Câu hỏi của bài Tin Mừng là chúng ta có coi Chúa là quan trọng không.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,46",
+       "doan": "gospel",
+       "trich": "gặp thấy Người trong đền thờ đang ngồi giữa các thầy tiến sĩ, nghe và hỏi các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta có lo lắng đi tìm Chúa như thế không",
+       "sha256": "ffe6d282a75c5c09c5bce8dc3a1a509c00fafa2f1a2ec8a9a976564670931d02",
+       "bam_dong": "4aa47dd232066cd4ee485cbb195527409adf2358"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "toàn bộ Kinh Thánh dùng từ \"tìm thấy\" để nói về sự đi tìm kiếm Thiên Chúa",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "99a71be1f6d81b66eefe6960cca9ac3c43683469"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ba ngày: báo trước Vượt Qua",
+     "giai_thich": "Thánh Luca xác định rõ \"sau ba ngày\" như một dấu chỉ kín đáo nối Giáng Sinh với mầu nhiệm cứu độ. Việc mất rồi gặp lại vào ngày thứ ba báo trước Chúa sống lại, nên nỗi đau mất con chứa niềm hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,46",
+       "doan": "gospel",
+       "trich": "gặp thấy Người trong đền thờ đang ngồi giữa các thầy tiến sĩ, nghe và hỏi các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "khoảng thời gian tìm gặp lại Đức Giêsu đã được thánh sử Luca minh nhiên xác định",
+       "sha256": "b9410610072708c2b4e2d5d75c27574e3497ca17f190afb36c3ce1a15f983931",
+       "bam_dong": "052a79938209702102974ed304fab2db97ee9ec8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đi lên cho ta một lễ vượt qua khác sau này",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "848ea34cfc7866b15f62628615ad6ad6941e3a96"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi Chúa ẩn khuất vẫn phải tìm",
+     "giai_thich": "Có lúc đời sống thiêng liêng khô khan, tối tăm, Chúa như lẩn tránh lời cầu nguyện. Khi ấy đừng bỏ cuộc: Chúa Giêsu hứa sẽ để chúng ta gặp lại Ngài, và việc tìm kiếm chính là đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,49",
+       "doan": "gospel",
+       "trich": "Cha mẹ không biết rằng Con phải lo công việc của"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/032.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "cảm thấy Chúa Giêsu dường như ẩn khuất và lẩn tránh lời cầu nguyện của chúng ta",
+       "sha256": "d62d0ed180f2e1248d608ee27203777a6bf1d442bdf243d327695d6e5c431ed1",
+       "bam_dong": "306c8b87f3d4cce0ac7d8a1fb6cc8fc616a6546c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "họ phải tiếp tục tìm kiếm Người hơn nữa",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "7a5a1f3e92bf537e96996d740057e88fa9f6acdb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Biết ngạc nhiên và ghi nhớ trong lòng",
+     "giai_thich": "Maria ghi giữ mọi kỷ niệm trong lòng chờ ngày sáng tỏ. Biết ngạc nhiên trước việc Chúa làm là điều quan trọng, và sự im lặng của Chúa trong mười tám năm nói lên giá trị của việc hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,51",
+       "doan": "gospel",
+       "trich": "Maria mẹ Người ghi nhớ những việc đó trong lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Biết ngạc nhiên trong cuộc sốùng nhiều khi lại là điều quan trọng",
+       "sha256": "ffe6d282a75c5c09c5bce8dc3a1a509c00fafa2f1a2ec8a9a976564670931d02",
+       "bam_dong": "48182c8684710bcc6ccfac06560ff84d5b570d90"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Đức Maria ghi giữ mọi kỷ niệm ấy trong lòng",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "24e68391cf9c3e012dfb4f513b7b715ea346cca7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 2,41-52) là nguồn chính; Bài đọc I (Hc 3) nhắc đừng làm phiền lòng cha mẹ, đặt nỗi lo của Maria và Giuse trong ánh sáng ấy.",
+   "su_diep": "Tôi lo đi tìm Chúa như Maria và Giuse đã lo tìm Con, và tin rằng ai tìm sẽ gặp.",
+   "ap_dung": [
+    "Xét xem mình đã lạc xa Chúa ở điểm nào và quay lại bằng bí tích hòa giải.",
+    "Dành vài phút thinh lặng mỗi ngày để ghi nhớ và suy gẫm Lời Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vâng phục và tự do: cha mẹ trao con cho Chúa",
+   "chu_de": "Chúa Giêsu vâng phục cha mẹ vì biết họ đại diện Chúa Cha, và cũng chính Người thuộc về Cha trên hết. Hiếu kính cha mẹ và tôn trọng ơn gọi của con là hai mặt của cùng một trật tự yêu thương.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,52",
+    "doan": "gospel",
+    "trich": "Còn Chúa Giêsu thì tiến tới trong sự khôn ngoan, tuổi tác và ân sủng"
+   },
+   "luan_de": "Con cái hiếu kính cha mẹ, cha mẹ tôn trọng và dẫn con đến với Chúa; cả hai bên đều quy về ý Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vâng phục vì thấy nơi cha mẹ hình ảnh Chúa Cha",
+     "giai_thich": "Dù là Con Thiên Chúa, Chúa Giêsu vâng phục Maria và Giuse như một đứa con bình thường, vì Người biết họ đại diện Chúa Cha. Nhờ hiếu thảo, Người trưởng thành về mọi mặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,51",
+       "doan": "gospel",
+       "trich": "Người vâng phục hai ông bà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/047.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "vì Người biết Đức Mẹ và Thánh Giuse là những vị đại diện Chúa Cha",
+       "sha256": "ee7a815622299e5c18f1b90371254474d4ed037589b8617d95da5511957776a2",
+       "bam_dong": "9c69307c745f5b1e99517eca69ffb40c0d603548"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/010.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "như một đứa con bình thường",
+       "sha256": "ffe6d282a75c5c09c5bce8dc3a1a509c00fafa2f1a2ec8a9a976564670931d02",
+       "bam_dong": "431695a19f06990eeb4bde3e473c0046054dfffe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiếu kính cha mẹ là chăm sóc tuổi già",
+     "giai_thich": "Huấn ca nói thảo kính cha là được vui mừng trong con cái, và dặn gánh lấy tuổi già cha mẹ. Con cái có thể chăm sóc cha mẹ, còn cha mẹ thì ân tình quá lớn: đừng để cha mẹ già thành gánh nặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 3,5",
+       "doan": "firstReading",
+       "trich": "Ai thảo kính cha mình, sẽ được vui mừng trong con cái"
+      },
+      {
+       "ref": "Hc 3,14",
+       "doan": "firstReading",
+       "trich": "hãy gánh lấy tuổi già cha ngươi, chớ làm phiền lòng người khi người còn sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/007.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "chúng ta đừng trở nên gánh nặng cho người khác",
+       "sha256": "76f00490de12fa010cfe68f91b30377de7a42018da963546950866ef678dbc3e",
+       "bam_dong": "865bbafbdeeb29c0e6cc76d6073599415ed50a25"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/031.md",
+       "dong": [
+        130,
+        130
+       ],
+       "trich": "Một người mẹ có thể chăm sóc cho 10 đứa con",
+       "sha256": "ac26599ba7ae3a11b1383549b43d3442497f3fbed0eca15919c41007941c84a3",
+       "bam_dong": "b7b808f87ffbe7dd50942b4a557164d1b9d99190"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tập cho con đi để con đi một mình",
+     "giai_thich": "Chúa Giêsu cũng phải được dạy đi, rồi một ngày bước đi riêng theo sứ mệnh của Cha. Cha mẹ có thể gặp bế tắc khi cứ giữ con bám tay mình; giáo dục là chuẩn bị để con tự chọn hướng sống trong tay Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,49",
+       "doan": "gospel",
+       "trich": "Cha mẹ không biết rằng Con phải lo công việc của"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/047.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Tập cho con đi là để con có thể đi một mình",
+       "sha256": "ee7a815622299e5c18f1b90371254474d4ed037589b8617d95da5511957776a2",
+       "bam_dong": "cea781417268c9d83cf55d07e376ed608d7f614b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/032.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Sứ mệnh của Chúa Giêsu giả thiết một sự vượt qua các đòi hỏi thiết yếu của gia đình",
+       "sha256": "d62d0ed180f2e1248d608ee27203777a6bf1d442bdf243d327695d6e5c431ed1",
+       "bam_dong": "29ce1d616abf41a65ee9f1ac6642d6e3c9602608"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Con cần tình thương hơn tiện nghi",
+     "giai_thich": "Nhiều cha mẹ mải kiếm tiền, cho con đủ thứ nhưng thiếu quan tâm. Con cái nói rằng chúng không cần những thứ ấy mà cần tình thương. Thánh Gia là gương cho việc giáo dục: cha mẹ phải dành mình cho con.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,21",
+       "doan": "secondReading",
+       "trich": "đừng nổi cơn phẫn nộ với con cái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/042.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "phải lấy Thánh Gia làm gương mẫu cho việc giáo dục con cháu mình",
+       "sha256": "9b091db578ff8fe4c5969ecd332f95c1609ff65f868cc5d5bf56840c82f68ab3",
+       "bam_dong": "e95eefa49d995da104fa8fc95f58224ab04dd39d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/046.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng không cần những thứ ấy mà chúng cần tình thương",
+       "sha256": "7fe1f22f05646f5ed6bf0ad769ec513d429027b828c72b1ccf44548ca2df2ac5",
+       "bam_dong": "650ae8ac4d91b51d63bc414c339ab92602b177cd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Hc 3) nói hiếu kính cha mẹ; Bài đọc II (Cl 3,20-21) nói bổn phận hai chiều giữa cha mẹ và con; Tin Mừng (Lc 2,49.51-52) cho thấy Chúa Giêsu vâng phục mà vẫn thuộc về Cha.",
+   "su_diep": "Tôi hiếu kính cha mẹ và, nếu là cha mẹ, tôi trao con cho Chúa bằng tình thương.",
+   "ap_dung": [
+    "Dành một cuộc gọi hay một buổi thăm cha mẹ, ông bà trong tuần.",
+    "Cha mẹ chọn một buổi trò chuyện không điện thoại với con."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Nadarét giữa đời thường: lao động, thinh lặng và mở ra thế giới",
+   "chu_de": "Đừng tô son vẽ phấn Thánh Gia: các ngài lao động, lo cơm áo, gặp nghịch cảnh. Chính trong những điều thường nhật ấy mà Chúa Giêsu lớn lên và thánh hóa lao động. Từ tổ ấm ấy, gia đình được mời mở ra để làm chứng cho thế giới.",
+   "loi_chua_nen": {
+    "ref": "Lc 2,52",
+    "doan": "gospel",
+    "trich": "Còn Chúa Giêsu thì tiến tới trong sự khôn ngoan, tuổi tác và ân sủng"
+   },
+   "luan_de": "Thánh Gia dạy ta thánh hóa cuộc sống thường ngày bằng lao động, thinh lặng và yêu thương, rồi mở cửa nhà ra cho thế giới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lao động của Thánh Gia",
+     "giai_thich": "Nhờ lao động, Thánh Gia tồn tại và Chúa Giêsu học nếp sống tự lập. Chúa muốn thánh hóa lao động, tình yêu gia đình và muôn ngàn chi tiết của cuộc sống thường nhật.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,17",
+       "doan": "secondReading",
+       "trich": "Và tất cả những gì anh em làm, trong lời nói cũng như trong hành động"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/047.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Nhờ lao động, Thánh Gia Thất mới tồn tại và phát triển",
+       "sha256": "ee7a815622299e5c18f1b90371254474d4ed037589b8617d95da5511957776a2",
+       "bam_dong": "05da04c325e1851c88d913a22ebe11663dc0277a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/032.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Nhưng Ngài cũng muốn thánh hóa lao động, tình yêu gia đình",
+       "sha256": "d62d0ed180f2e1248d608ee27203777a6bf1d442bdf243d327695d6e5c431ed1",
+       "bam_dong": "16ccf3211a98d8f34065c1250648a5c24b1be86c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thinh lặng giữa gia đình",
+     "giai_thich": "Bài học đầu tiên của Nadarét là thinh lặng nội tâm. Mẹ Maria nhờ đó suy gẫm và khắc sâu các biến cố, và gia đình hôm nay cần một khoảng thinh lặng để nhận ra giá trị chìm sâu trong đời sống chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,51",
+       "doan": "gospel",
+       "trich": "Maria mẹ Người ghi nhớ những việc đó trong lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/047.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Bài học trước tiên là sự thinh lặng",
+       "sha256": "ee7a815622299e5c18f1b90371254474d4ed037589b8617d95da5511957776a2",
+       "bam_dong": "06fdac1643f57af703a045090d39d4e4a8c37d1b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/033.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "khoảng không gian tự do",
+       "sha256": "08e087e961381486db7fe8700bb8e7549f7172cfb8bc759d7e1e8c66068b44a5",
+       "bam_dong": "07d8d4c3bfa7bfaff2cb4388f5b245fe8b81f2c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ánh sáng và bóng tối trong gia đình hôm nay",
+     "giai_thich": "Gia đình hôm nay vừa có những dấu hiệu tích cực vừa có ly dị, phá thai, xa cách. Thánh Gia cho ta nhìn thật gia đình mình và xin Chúa giúp đẩy lui bóng tối.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3,12",
+       "doan": "secondReading",
+       "trich": "hãy tha thứ cho nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/044.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "ánh sáng và bóng tối pha trộn",
+       "sha256": "ba8b1772b4d016c1df681ef9f8c7696c10f9fb904224e012f9b252841933d9d8",
+       "bam_dong": "c840977cb496e11b76698a0faef4a146d076fe7c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tình trạng ly dị ở các gia đình, đặc biệt là gia đình trẻ đang ở mức báo động",
+       "sha256": "7fe1f22f05646f5ed6bf0ad769ec513d429027b828c72b1ccf44548ca2df2ac5",
+       "bam_dong": "c63f683b62c327602eb43b2fda6729542f07aca5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ tổ ấm ra quảng trường thế giới",
+     "giai_thich": "Gia đình tốt không đóng kín: một gia đình công giáo tốt sống giữa người khác đã loan Tin Mừng. Muốn canh tân thế giới, phải canh tân gia đình trước, vì gia đình hòa thuận góp vào hòa bình chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 2,52",
+       "doan": "gospel",
+       "trich": "Còn Chúa Giêsu thì tiến tới trong sự khôn ngoan, tuổi tác và ân sủng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/034.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng tôi gởi đến đấy một gia đình công giáo tốt",
+       "sha256": "6d6ed0f426f3f715f483d89cc47f08ec5e0823c1ae542f8e2f77a0aa2497e53e",
+       "bam_dong": "ddd83d45d3cf49fb65c7edbe00621996b14df87b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "2010-C/043.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "gia đình hồ thuận tạo nên hồ bình thế giới",
+       "sha256": "0282099e4b12216430e67e10418a94a31fa73fb0de07f962414dfdfa2d11d313",
+       "bam_dong": "dfc8c6bcca5290eeb6fe005a3c6d5c470390e430"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 2,51-52) cho thấy mười tám năm ẩn dật; Bài đọc II (Cl 3,17) xin làm mọi sự nhân danh Chúa; Bài đọc I nhắc đạo hiếu như một nét sống thường ngày.",
+   "su_diep": "Chúa làm nên thánh thiện trong những việc rất thường của gia đình tôi.",
+   "ap_dung": [
+    "Làm một việc nhà quen thuộc với ý hướng dâng cho Chúa.",
+    "Mời một gia đình lân cận hay một người cô đơn dùng bữa chung."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/2010-C/loi-chua.json",
+  "sha256": "d2a556807f4eea0177a2713a6e55a89d8f0a006dad945a86ed780c3766a09bee",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 28,
+  "so_doc_lap": 28,
+  "van_tay": "410fcc1603240d972d16e6c1579cf90d705587ca9837206cffaac18a1cd231d5"
+ },
+ "van_tay_nguon": "b0614ffa397ee31cffdee8a77f9bd8de8cb7a92a688dee14f87395525b589e89",
+ "ghi_luc": "2026-12-22T09:37:25.668Z"
+}
