@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-26T03:18:18.679Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-26T03:20:53.158Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 138 · ✅ Xong 454.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 137 · ✅ Xong 455.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -26,6 +26,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 1024 | Thứ Năm tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 22 | da-duyet: 4 | 2026-12-02 |
 | 1025 | Thứ Sáu tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 23 | da-duyet: 4 | 2026-12-02 |
 | 1026 | Thứ Bảy tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 21 | da-duyet: 4 | 2026-12-02 |
+| 1030-A | Chúa Nhật III Mùa Vọng | ✅ Xong | 5 | 25 | 72 | draft: 5 | 2026-12-26 |
 | 1030-B | Chúa Nhật III Mùa Vọng — Năm B | ✅ Xong | 5 | 15 | 75 | da-duyet: 5 | 2026-12-11 |
 | 1030-C | Chúa nhật III Mùa Vọng C | ✅ Xong | 5 | 20 | 45 | da-duyet: 5 | 2026-12-22 |
 | 1031 | Thứ Hai Tuần III Mùa Vọng | ✅ Xong | 5 | 20 | 23 | da-duyet: 5 | 2026-12-03 |
