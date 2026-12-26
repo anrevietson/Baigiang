@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-26T03:09:13.880Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-26T03:18:18.679Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 139 · ✅ Xong 453.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 138 · ✅ Xong 454.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -17,6 +17,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 1014 | Thứ Năm Tuần I Mùa Vọng | ✅ Xong | 3 | 9 | 26 | da-duyet: 3 | 2026-11-13 |
 | 1015 | Thứ Sáu Tuần I Mùa Vọng | ✅ Xong | 3 | 12 | 20 | da-duyet: 3 | 2026-11-13 |
 | 1016 | Thứ Bảy Tuần I Mùa Vọng | ✅ Xong | 3 | 11 | 17 | da-duyet: 3 | 2026-11-13 |
+| 1020-A | Chúa Nhật II Mùa Vọng | ✅ Xong | 5 | 25 | 57 | draft: 5 | 2026-12-26 |
 | 1020-B | Chúa Nhật II Mùa Vọng năm B | ✅ Xong | 5 | 21 | 62 | da-duyet: 5 | 2026-12-11 |
 | 1020-C | Chúa nhật II Mùa Vọng C | ✅ Xong | 5 | 20 | 50 | da-duyet: 5 | 2026-12-22 |
 | 1021 | Thứ Hai tuần II Mùa Vọng | ✅ Xong | 4 | 16 | 24 | da-duyet: 4 | 2026-12-02 |
@@ -354,7 +355,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5315-I-II | Thứ Sáu Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 26 | da-duyet: 5 | 2026-12-22 |
 | 5316-I-II | Thứ Bảy Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 29 | da-duyet: 5 | 2026-12-22 |
 | 5320-B | Chúa Nhật XXXII Thường Niên — Năm B | ✅ Xong | 5 | 25 | 47 | da-duyet: 5 | 2026-12-22 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-26 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5323-I-II | Thứ Tư tuần XXXII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-21 |
 | 5324-I-II | Thứ Năm tuần XXXII Thường Niên | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-21 |
 | 5325-I-II | Thứ Sáu tuần XXXII Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-21 |
