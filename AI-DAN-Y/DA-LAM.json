@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-26T02:50:35.362Z",
+ "cap_nhat": "2026-12-26T02:56:29.363Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 149,
-  "xong": 443
+  "chua": 139,
+  "xong": 444,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -657,6 +658,15 @@
    }
   },
   {
+   "thu_muc": "3010-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3011",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai tuần I Mùa Chay",
@@ -748,6 +758,24 @@
    }
   },
   {
+   "thu_muc": "3020-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "3021",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3022",
    "trang_thai": "xong",
    "ten_le": "Thứ Ba tuần II Mùa Chay",
@@ -823,6 +851,15 @@
    "van_tay_nguon": "ab04daa85460d480d4f12e27a35f127baccdfa92af2aeddc3bcd3d3f421bb556",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "3030-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -917,6 +954,15 @@
    }
   },
   {
+   "thu_muc": "3040-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3041",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai tuần IV Mùa Chay",
@@ -1008,6 +1054,15 @@
    }
   },
   {
+   "thu_muc": "3050-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3051",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai tuần V Mùa Chay",
@@ -1060,6 +1115,15 @@
    }
   },
   {
+   "thu_muc": "3055",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3056",
    "trang_thai": "xong",
    "ten_le": "Thứ Bảy tuần V Mùa Chay",
@@ -1083,6 +1147,15 @@
    "van_tay_nguon": "432a27b2e366a544e0cc2d4c4ff45461efed0b1d864678c81dc387cce944a0b3",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "3060-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -2409,6 +2482,15 @@
    "van_tay_nguon": "0d8b5882e824bf6ce0a77dc00b3a438340b0a70f1e683582e0225fbfea69ecd4",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5080-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 3,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -4394,11 +4476,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-26T02:50:32.882Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -5348,6 +5429,19 @@
    "van_tay_nguon": "6f03b6f0ac742cd155f49d5d842de189a9df4f513cbde6b9c1c5718e166504f6",
    "duyet": {
     "da-duyet": 2
+   }
+  },
+  {
+   "thu_muc": "82102",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Phêrô Đamianô, giám mục, tiến sĩ Hội Thánh",
+   "so_goi_y": 2,
+   "so_luan_diem": 8,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-26T02:56:23.457Z",
+   "van_tay_nguon": "08d3205ce0e04cb7549dba709539bcbf8da798017d34847e6c558d737d7cacdc",
+   "duyet": {
+    "draft": 2
    }
   },
   {

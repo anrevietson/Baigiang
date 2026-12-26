@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-26T02:50:35.362Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-26T02:56:29.363Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 149 · ✅ Xong 443.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 139 · ✅ Xong 444 · 🛠️ Đang làm 9.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -58,6 +58,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3006 | Thứ Sáu sau lễ Tro | ✅ Xong | 3 | 10 | 14 | da-duyet: 3 | 2026-12-11 |
 | 3007 | Thứ Bảy sau lễ Tro | ✅ Xong | 3 | 10 | 18 | da-duyet: 3 | 2026-12-11 |
 | 3010-B | Chúa Nhật I Mùa Chay — Năm B | ✅ Xong | 4 | 15 | 64 | da-duyet: 4 | 2026-12-11 |
+| 3010-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3011 | Thứ Hai tuần I Mùa Chay | ✅ Xong | 3 | 10 | 17 | da-duyet: 3 | 2026-12-11 |
 | 3012 | Thứ Ba tuần I Mùa Chay | ✅ Xong | 3 | 10 | 13 | da-duyet: 3 | 2026-12-11 |
 | 3013 | Thứ Tư tuần I Mùa Chay | ✅ Xong | 3 | 10 | 16 | da-duyet: 3 | 2026-12-11 |
@@ -65,12 +66,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3015 | Thứ Sáu tuần I Mùa Chay | ✅ Xong | 3 | 12 | 18 | da-duyet: 3 | 2026-12-11 |
 | 3016 | Thứ Bảy tuần I Mùa Chay | ✅ Xong | 3 | 12 | 15 | da-duyet: 3 | 2026-12-11 |
 | 3020-B | Chúa Nhật II Mùa Chay — Năm B | ✅ Xong | 5 | 21 | 55 | da-duyet: 5 | 2026-12-11 |
+| 3020-C |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3021 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3022 | Thứ Ba tuần II Mùa Chay | ✅ Xong | 3 | 12 | 18 | da-duyet: 3 | 2026-12-11 |
 | 3023 | Thứ Tư tuần II Mùa Chay | ✅ Xong | 3 | 12 | 23 | da-duyet: 3 | 2026-12-11 |
 | 3024 | Thứ Năm tuần II Mùa Chay | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-11 |
 | 3025 | Thứ Sáu tuần II Mùa Chay | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-11 |
 | 3026 | Thứ Bảy tuần II Mùa Chay | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-11 |
 | 3030-B | Chúa Nhật III Mùa Chay — Năm B | ✅ Xong | 5 | 23 | 51 | da-duyet: 5 | 2026-12-11 |
+| 3030-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3031 | Thứ Hai tuần III Mùa Chay | ✅ Xong | 3 | 12 | 22 | da-duyet: 3 | 2026-12-11 |
 | 3032 | Thứ Ba tuần III Mùa Chay | ✅ Xong | 3 | 12 | 11 | da-duyet: 3 | 2026-12-11 |
 | 3033 | Thứ Tư tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
@@ -78,6 +82,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3035 | Thứ Sáu tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
 | 3036 | Thứ Bảy tuần III Mùa Chay | ✅ Xong | 3 | 12 | 12 | da-duyet: 3 | 2026-12-11 |
 | 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | da-duyet: 4 | 2026-12-11 |
+| 3040-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | da-duyet: 3 | 2026-12-11 |
 | 3042 | Thứ Ba tuần IV Mùa Chay | ✅ Xong | 3 | 13 | 22 | da-duyet: 3 | 2026-12-11 |
 | 3043 | Thứ Tư tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 29 | da-duyet: 3 | 2026-12-11 |
@@ -85,12 +90,15 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3045 | Thứ Sáu tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 25 | da-duyet: 3 | 2026-12-11 |
 | 3046 | Thứ Bảy tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 23 | da-duyet: 3 | 2026-12-11 |
 | 3050-B | Chúa Nhật V Mùa Chay — Năm B | ✅ Xong | 5 | 22 | 60 | da-duyet: 5 | 2026-12-11 |
+| 3050-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3051 | Thứ Hai tuần V Mùa Chay | ✅ Xong | 3 | 11 | 7 | da-duyet: 3 | 2026-12-11 |
 | 3052 | Thứ Ba tuần V Mùa Chay | ✅ Xong | 4 | 15 | 25 | da-duyet: 4 | 2026-12-11 |
 | 3053 | Thứ Tư tuần V Mùa Chay | ✅ Xong | 5 | 16 | 25 | da-duyet: 5 | 2026-12-11 |
 | 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | da-duyet: 5 | 2026-12-11 |
+| 3055 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3056 | Thứ Bảy tuần V Mùa Chay | ✅ Xong | 4 | 12 | 17 | da-duyet: 4 | 2026-12-15 |
 | 3060-B | Chúa Nhật Lễ Lá (Thương khó Chúa Giêsu) | ✅ Xong | 5 | 21 | 49 | da-duyet: 5 | 2026-12-15 |
+| 3060-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 3061 | Thứ Hai Tuần Thánh | ✅ Xong | 5 | 15 | 25 | da-duyet: 5 | 2026-12-15 |
 | 3062 | Thứ Ba Tuần Thánh | ✅ Xong | 5 | 15 | 21 | da-duyet: 5 | 2026-12-15 |
 | 3063 | Thứ Tư Tuần Thánh | ✅ Xong | 5 | 15 | 17 | da-duyet: 5 | 2026-12-15 |
@@ -193,6 +201,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5074-I-II | Thứ Bảy tuần VII Thường Niên | ✅ Xong | 5 | 22 | 11 | da-duyet: 5 | 2026-12-17 |
 | 5075-I-II | Thứ Sáu Tuần VII Mùa Thường Niên | ✅ Xong | 4 | 18 | 18 | da-duyet: 4 | 2026-12-18 |
 | 5076-I-II | Thứ Bảy Tuần VII Mùa Thường Niên | ✅ Xong | 5 | 23 | 12 | da-duyet: 5 | 2026-12-18 |
+| 5080-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5081-I-II | Thứ Hai Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 22 | 11 | da-duyet: 5 | 2026-12-18 |
 | 5082-I-II | Thứ Ba Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-18 |
 | 5083-I-II | Thứ Tư Tuần VIII Mùa Thường Niên | ✅ Xong | 5 | 23 | 17 | da-duyet: 5 | 2026-12-18 |
@@ -345,7 +354,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5315-I-II | Thứ Sáu Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 26 | da-duyet: 5 | 2026-12-22 |
 | 5316-I-II | Thứ Bảy Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 29 | da-duyet: 5 | 2026-12-22 |
 | 5320-B | Chúa Nhật XXXII Thường Niên — Năm B | ✅ Xong | 5 | 25 | 47 | da-duyet: 5 | 2026-12-22 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-26 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5323-I-II | Thứ Tư tuần XXXII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-21 |
 | 5324-I-II | Thứ Năm tuần XXXII Thường Niên | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-21 |
 | 5325-I-II | Thứ Sáu tuần XXXII Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-21 |
@@ -419,6 +428,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 81908 | Thánh Gioan Êuđê, linh mục | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-20 |
+| 82102 | Thánh Phêrô Đamianô, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 2 | 8 | 1 | draft: 2 | 2026-12-26 |
 | 82109 | Thánh Mát-thêu, tông đồ, tác giả sách Tin Mừng | ✅ Xong | 3 | 10 | 2 | da-duyet: 3 | 2026-12-20 |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
