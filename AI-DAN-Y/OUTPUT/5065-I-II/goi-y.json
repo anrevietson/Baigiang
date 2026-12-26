@@ -1,0 +1,735 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5065-I-II",
+ "celebrationCode": "5065",
+ "ten_le": "Thứ Sáu tuần 6 Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Gợi ý 1–3 dùng chung cho cả hai năm (chỉ bám Tin Mừng); gợi ý 4 cho năm I, gợi ý 5 cho năm II."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Mất để được sống",
+   "chu_de": "Nghịch lý Tin Mừng chỉ sáng tỏ nơi cái chết và sự sống lại của Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,34-39",
+    "doan": "gospel",
+    "trich": "Còn ai chịu mất mạng sống mình vì Ta và vì Phúc Âm, thì sẽ cứu được mạng sống mình"
+   },
+   "luan_de": "Ai cùng chết với Đức Kitô cho chính mình thì được sống; từ bỏ không nhằm huỷ diệt mà nhằm sống dồi dào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ bỏ để được sống",
+     "giai_thich": "Hy sinh Kitô giáo có đích là sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,34-39",
+       "doan": "gospel",
+       "trich": "ai muốn cứu mạng sống mình, thì sẽ mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        114,
+        114
+       ],
+       "trich": "Trong tư tưởng của Đức Giêsu, sự từ bỏ là để được sống",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "02cbb220d478175fb93bea593b5fcce4da8c8411"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/005.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "từ bỏ để được sống, sống phong phú, dồi dào",
+       "sha256": "1ab7b7ada206c671219ae77870fa9550c4e1ae20c08e18ca754fa72adbfbba04",
+       "bam_dong": "e8a727693f0bcb3a0adcecdf7d421b16a0ad3ed8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sự sống lại bảo đảm lời mời",
+     "giai_thich": "Người đòi mất mạng sống vì Người có quyền cứu sống.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "thực sự đối với đức Giêsu,  cũng như đối với các môn đệ, đó là sự sống lại",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "734c56132cd74e8dbae5ce8b9e09296d7a2429fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đó là con đường dẫn đến sự sống thật",
+       "sha256": "7d495c81d48a9dca4b81d85a65207a9b5372a73c58d0224c4622e3b6fff3dce2",
+       "bam_dong": "a6aa5f93f109ef644f69fa92053d55e4580f1f8d"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái lợi cả thế gian không đổi được",
+     "giai_thich": "Phần lời trần thế không mua được sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,34-39",
+       "doan": "gospel",
+       "trich": "được lời lãi cả thế gian mà mất mạng sống mình, thì nào được ích gì?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "người ấy cũng sẽ không có thể dùng tiền mua được cho mình sự sống của Thiên Chúa",
+       "sha256": "179495b79f9af89ef761d1f65f192473550c4e82f171e5e5267d2b929f20fad1",
+       "bam_dong": "cd42337f5297afbb272d9ee138bd92c630c67e53"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/013.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Có “bỏ” thì mới “được”",
+       "sha256": "1d659e6085ea594b23f350113cea191c83bceadabd502d1e342e950b5135e15f",
+       "bam_dong": "17a8cf1229e72bd3d4d9c6b152dcd0584177ec44"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trên bàn thờ, Đức Kitô hiến mình; ta đặt đời mình vào đó để được sống với Người.",
+   "su_diep": "Cho đi vì Chúa thì không mất.",
+   "ap_dung": [
+    "Bớt một điều riêng tư để phục vụ ai đó.",
+    "Khi dâng lễ vật, kèm một hy sinh cụ thể."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vác thập giá của hôm nay",
+   "chu_de": "Theo Đấng đã vác trước, mỗi ngày một khúc củi.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,34-39",
+    "doan": "gospel",
+    "trich": "Ai muốn theo Ta, hãy từ bỏ mình, vác thập giá mình mà theo Ta"
+   },
+   "luan_de": "Thập giá không phải đi tìm mà là đón lấy điều đã có, với tình yêu và bước theo Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người đã vác trước",
+     "giai_thich": "Chúa không đòi điều chính Người không làm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chính Ngài đã từng vác một cây như thế",
+       "sha256": "c6fc34a077432fd936570f4838bf5c70175746249ed4653da0cea4420ef9e6c0",
+       "bam_dong": "3190cec1f2f3498a5739920bdf3e11decd058d8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ngài cũng đã run  rẩy xin với Chúa Cha",
+       "sha256": "8bba1805379ee1436f29b8c5556f5db73ff7c07b1b1c5b11557d21aacb961726",
+       "bam_dong": "a529225c0fec829cc62e302ea78f670508068cd8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá đã có sẵn",
+     "giai_thich": "Bệnh tật, lo âu, thất bại của đời thường.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "mà Ngài chỉ có ý bảo chúng ta hãy vác lấy Thập Giá đã có sẵn cho mỗi người",
+       "sha256": "1ab7b7ada206c671219ae77870fa9550c4e1ae20c08e18ca754fa72adbfbba04",
+       "bam_dong": "48d3ac698199e3877ac65b45871751e9b29f6206"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "do Thiên Chúa quan phòng gửi đến như bệnh tật",
+       "sha256": "37160d9e0d872d974ad899c98aa9cb2d9910a37b8ac9671567607af7d9912ab7",
+       "bam_dong": "506db17e4e00776cc39ce98fc61139e8b20f5b57"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi ngày một khúc củi",
+     "giai_thich": "Đừng gánh luôn cả hôm qua và ngày mai.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/028.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chia nó ra để mỗi ngày chỉ chất lên vai ta một khúc thôi",
+       "sha256": "91ae7fa283a59fb241c2291429ace229364a39ce0288b49118d301feb6bcd00e",
+       "bam_dong": "b0c3b3b95ae1ab7c87157a9747c375a6ef555306"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu làm thập giá có nghĩa",
+     "giai_thich": "Không có yêu, đau khổ chỉ đè bẹp.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,34-39",
+       "doan": "gospel",
+       "trich": "mà theo Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không có yêu thương thì đau khổ vẫn luôn là một sức nặng đè bẹp con người",
+       "sha256": "3422fc050999cc7875ad60cdea4c88fbd17813c5ebd2fe31d4801f91ae523138",
+       "bam_dong": "db198b260678cf08a3abd39a97c085d3e89bcbdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "nhưng để bước theo Ngài lên đỉnh Núi Sọ",
+       "sha256": "3422fc050999cc7875ad60cdea4c88fbd17813c5ebd2fe31d4801f91ae523138",
+       "bam_dong": "7bc122739deaf09f4ddacf81bbb3d9d0d8fa3c0f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đi đàng Thánh Giá ngày Thứ Sáu giúp ta nối gánh mình với gánh của Chúa.",
+   "su_diep": "Chỉ cần vác phần của hôm nay, sau lưng Chúa.",
+   "ap_dung": [
+    "Gọi tên một thập giá hôm nay và dâng cho Chúa.",
+    "Đỡ một tay cho người đang mang nặng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không hổ thẹn vì Người",
+   "chu_de": "Đức tin không phải chiếc áo lúc mặc lúc cởi.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,34-39",
+    "doan": "gospel",
+    "trich": "Ai hổ thẹn vì Ta và vì lời Ta trong thế hệ ngoại tình và tội lỗi này, thì Con Người cũng sẽ hổ thẹn từ khước nó"
+   },
+   "luan_de": "Người môn đệ được mời đứng về phía Chúa công khai, kể cả khi thiệt thòi, và đòi hỏi này dành cho mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cho tất cả, không chỉ cho ít người",
+     "giai_thich": "Không có hai loại Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,34-39",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu tập họp dân chúng cùng các môn đệ lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Yêu sách này không chỉ được truyền dạy cho Nhóm Mười hai, nhưng cho cả dân chúng nữa",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "7e1abd39880357c0ecc060e247d873b1a964a6a8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin lên tiếng",
+     "giai_thich": "Bày tỏ niềm tin giữa nhà, sở làm, bạn bè.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Lòng tin của người môn đệ không phải là một chuyện riêng tư",
+       "sha256": "179495b79f9af89ef761d1f65f192473550c4e82f171e5e5267d2b929f20fad1",
+       "bam_dong": "5e06e77d112c91d7e123a2da6e5e0ea7479564cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/012.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúng ta có dám đứng về phía Chúa Giêsu Kitô",
+       "sha256": "179495b79f9af89ef761d1f65f192473550c4e82f171e5e5267d2b929f20fad1",
+       "bam_dong": "45d201903317c0c8086dbdcd9a368716da634bd0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chịu thiệt để giữ đức tin",
+     "giai_thich": "Lời cảnh cáo cũng là lời hứa đón nhận.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chấp nhận khó khăn vì đời sống đức tin của mình cũng như của con cái",
+       "sha256": "851fcb24394c2c9903b4fce545df932f7f781843444a74a5c01b381855ce7871",
+       "bam_dong": "0b6ad784bcc03438e491fd855102a2927caa35cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đây là một lời cảnh cáo đồng thời là một lời hứa",
+       "sha256": "851fcb24394c2c9903b4fce545df932f7f781843444a74a5c01b381855ce7871",
+       "bam_dong": "6487361f9a413ade0ecddb3898e1726c2a28c139"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giáo hội làm chứng cho giá trị tuyệt đối",
+     "giai_thich": "Đừng bỏ quên tiếng nói ngôn sứ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/014.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "làm người phát ngôn bảo vệ các giá trị tuyệt đối của Tin mừng",
+       "sha256": "45303343a28106d24243e90dcfed7b894c8086885aa89b6274c9b670bfb22ca6",
+       "bam_dong": "3ce32a4624778168c67b264b86101a56091ec774"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kinh Tin Kính đọc ở nhà thờ cần được sống giữa đời.",
+   "su_diep": "Hãy nhận mình là người của Chúa.",
+   "ap_dung": [
+    "Làm dấu thánh giá khi dùng bữa nơi công cộng.",
+    "Nói một lời bênh vực điều ngay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Tên tuổi riêng hay tiếng nói chung",
+   "chu_de": "Babel: tự tôn thì tản mác, hiệp nhất chỉ có trong Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "St 11,1-9",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "chúng ta hãy tạo cho ta một tên tuổi"
+   },
+   "luan_de": "Kiêu ngạo muốn tự làm chủ trời đất làm người ta không còn hiểu nhau; Chúa Thánh Thần quy tụ họ lại trong tôn trọng khác biệt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giấc mơ làm chúa",
+     "giai_thich": "Xây tháp để tạo tên tuổi.",
+     "kinh_thanh": [
+      {
+       "ref": "St 11,1-9",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "xây một thành với một cây tháp mà ngọn nó chạm tới trời"
+      },
+      {
+       "ref": "Tv 32,10-11.12-13.14-15",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Chúa phá tan ý định của các nước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Luôn luôn đây là giấc mơ xưa đòi làm chúa, coi mình như Chúa",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "baa0efc6d71876159057cfbd2ccd406f942a221f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Babel hôm nay",
+     "giai_thich": "Cha mẹ, con cái, vợ chồng không hiểu nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "St 11,1-9",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "để người này không còn hiểu tiếng nói của người kia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Babel chính là HÔM NAY",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "3c04a6c43fd3a78394e529c6c29c6d99510726aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chủ nghĩa chủng tộc đủ loại",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "871ef3557d10b4d41ee6f8194b52f2dce1e339db"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiện Xuống đảo ngược Babel",
+     "giai_thich": "Hội Thánh là nơi người khác biệt được thông hiệp.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Dự hiệp nhất đích thực của loài người chỉ được thực hiện trong Thiên Chúa",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "cfa2ef8b02b38ec34902d73b843a59e6a499d767"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "bởi cùng một Thánh Thần",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "07cc83c6302f0d26ae56d79a0ced9633e2df6fc7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bỏ \"cái tôi\" như Tin Mừng dạy cũng là cách phá tháp Babel trong nhà.",
+   "su_diep": "Tìm danh Chúa thay vì tên tuổi mình thì hiểu nhau.",
+   "ap_dung": [
+    "Nghe hết lời người khác trước khi đáp.",
+    "Cầu xin Chúa Thánh Thần cho gia đình hoà hợp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Đức tin có đôi tay",
+   "chu_de": "Lời chúc \"đi bình an\" không thay được cơm áo.",
+   "loi_chua_nen": {
+    "ref": "Gc 2,14-24.26",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "đức tin không việc làm là đức tin chết"
+   },
+   "luan_de": "Đức tin sống biểu lộ thành việc bác ái; việc lành không mua ơn cứu độ nhưng là đáp trả ơn ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời tốt mà tay không",
+     "giai_thich": "Tâm tình đẹp không đủ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,14-24.26",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "mà anh em lại không cho họ những gì cần dùng cho thân xác, thì nào có ích gì?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Những tâm tình tốt đẹp không thể làm Thiên Chúa mãn nguyện",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "d25d999d5a88bede207b687d0ad546e223569e4e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Thực hành đức tin không phải nguyên một việc đi dự lễ Chúa nhật",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "151c556b75d37eec7b5a3a859fc1e1e192692362"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Abraham: đức tin hành động",
+     "giai_thich": "Tin và làm cùng đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,14-24.26",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "đức tin hợp tác với việc làm"
+      },
+      {
+       "ref": "Tv 111,1-2.3-4.5-6",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "biết quản lý tài sản mình theo đức công bình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "con người đón nhận nó như một ơn nhưng không của Thiên Chúa",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "8964dba7312b7b37a68d3b700627216ad083e713"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Thiên Chúa thi ân, nhưng con người phải  cộng tác và đáp ứng",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "71ca6cc015346fd77f3965871589421c3d70b465"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hơi thở của thân xác",
+     "giai_thich": "Đức tin là linh hồn của ngày sống.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/008.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Phải chăng đức tin của tôi là linh hồn của cuộc sống thường ngày của tôi?",
+       "sha256": "ca7cd55b18cc9678705cf13a96efdfcaeab73beb911d7973920a62f94617807b",
+       "bam_dong": "943ce95b28fac6fde8de8386b2749d9c5a43b554"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "marked out by good works inspired by the faith",
+       "sha256": "4e7548e5a2cfece63bf1876d3fbd50168f2b9e824f6c286a4fc24e14f4e5741a",
+       "bam_dong": "dc00ac17c731a4d4cc396e453a23949c3ede65c9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Của cải mang theo được",
+     "giai_thich": "Chỉ việc lành đi cùng ta đến toà Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5065-I-II/013.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Người bạn thứ ba là các việc lành",
+       "sha256": "1d659e6085ea594b23f350113cea191c83bceadabd502d1e342e950b5135e15f",
+       "bam_dong": "0254423ae4b8d5bc3d2f9482a0f177155ffde174"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rước Chúa rồi ra đi, đem cơm áo và thời giờ cho người thiếu.",
+   "su_diep": "Tin thật thì làm thật.",
+   "ap_dung": [
+    "Giúp cụ thể một người đang thiếu.",
+    "Gắn một việc bác ái vào ngày Chúa nhật."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5065-I-II/loi-chua.json",
+  "sha256": "d042812ded2bdeae310575bf2aa80d194a9abed3839648ef5de2d72132c43dd9",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 13,
+  "van_tay": "76ca46e83fe86efe181509b57d9d024ae9b875e07bc5cf33b87efa31ac28ff37"
+ },
+ "van_tay_nguon": "9b20957e6a6b9bf04c8420cb429d0a60a763e6c157d5ee9f8a6aad98117dd673",
+ "ghi_luc": "2026-12-26T02:47:46.010Z"
+}
