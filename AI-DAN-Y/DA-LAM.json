@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-26T02:40:33.787Z",
+ "cap_nhat": "2026-12-26T02:42:08.576Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 159,
-  "xong": 433
+  "chua": 149,
+  "xong": 434,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -2214,6 +2215,100 @@
    "van_tay_nguon": "1860b7a521d6acc1b3402edb89b0065dd149e1cb9545cfd31d64ef4046425d57",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5056-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Bảy tuần 5 Thường Niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 20,
+   "so_bai_da_doc": 24,
+   "ghi_luc": "2026-12-26T02:42:02.449Z",
+   "van_tay_nguon": "31af67be0fb882e55077e597b28d82b2750c92b9d515b55aa10ef708ec55d68d",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
+   "thu_muc": "5060-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5061-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5062-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5063-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5064-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5065-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5066-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5070-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5071-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
