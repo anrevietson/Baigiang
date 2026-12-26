@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-26T02:23:44.176Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-26T02:26:17.630Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 168 · ✅ Xong 424.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 165 · ✅ Xong 426 · 🛠️ Đang làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -165,7 +165,9 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-04 |
 | 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-04 |
 | 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | da-duyet: 4 | 2026-12-11 |
+| 5040-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | da-duyet: 4 | 2026-12-10 |
+| 5042-I-II | Thứ Ba tuần 4 Thường Niên | ✅ Xong | 5 | 19 | 13 | draft: 5 | 2026-12-26 |
 | 5043-I-II | Thứ Tư Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | da-duyet: 5 | 2026-12-10 |
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
@@ -422,6 +424,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82907 | Thánh Mácta, Maria và Ladarô | ✅ Xong | 1 | 3 | 2 | da-duyet: 1 | 2026-12-19 |
 | 82909 | Các Tổng Lãnh Thiên Thần Micae, Gabriel và Raphael (29/9) | ✅ Xong | 4 | 12 | 8 | da-duyet: 4 | 2026-12-20 |
 | 83011 | Thánh Anrê, Tông đồ | ✅ Xong | 4 | 19 | 13 | da-duyet: 4 | 2026-12-21 |
+| 83101 | Thánh Gioan Bosco, linh mục | ✅ Xong | 2 | 8 | 2 | draft: 2 | 2026-12-26 |
 | 83105 | Đức Maria Thăm viếng bà Êlisabét (31/5) | ✅ Xong | 2 | 7 | 4 | da-duyet: 2 | 2026-12-18 |
 | 83107 | Thánh Inhaxiô Loyola, linh mục | ✅ Xong | 2 | 7 | 1 | da-duyet: 2 | 2026-12-19 |
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |

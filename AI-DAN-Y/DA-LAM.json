@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-26T02:23:44.176Z",
+ "cap_nhat": "2026-12-26T02:26:17.630Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 168,
-  "xong": 424
+  "chua": 165,
+  "xong": 426,
+  "dang-lam": 1
  },
  "da_lam": [
   {
@@ -2048,6 +2049,15 @@
    }
   },
   {
+   "thu_muc": "5040-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5041-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần IV Mùa Thường Niên",
@@ -2058,6 +2068,19 @@
    "van_tay_nguon": "575d35a74b91a28be0e1ef31428c550a599d553180a24c93032f528847b38a8c",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "5042-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Ba tuần 4 Thường Niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 19,
+   "so_bai_da_doc": 13,
+   "ghi_luc": "2026-12-26T02:26:06.722Z",
+   "van_tay_nguon": "08d15707cfaac5468bb658558d7480aff090c86150c5eea518a72ffc8905cab0",
+   "duyet": {
+    "draft": 5
    }
   },
   {
@@ -5386,6 +5409,19 @@
    "van_tay_nguon": "94dba812beb6436bc508545df6e00fce044a0e41a48dd1beb5110d3144caae13",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "83101",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Gioan Bosco, linh mục",
+   "so_goi_y": 2,
+   "so_luan_diem": 8,
+   "so_bai_da_doc": 2,
+   "ghi_luc": "2026-12-26T02:24:38.398Z",
+   "van_tay_nguon": "b36124da749070af8956f55cf0db10b8358a241b2627bc10666647be6a827f5c",
+   "duyet": {
+    "draft": 2
    }
   },
   {
