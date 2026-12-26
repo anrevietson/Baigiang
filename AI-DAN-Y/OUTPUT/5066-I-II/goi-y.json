@@ -1,0 +1,643 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5066-I-II",
+ "celebrationCode": "5066",
+ "ten_le": "Thứ Bảy tuần 6 Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Gợi ý 1–3 dùng chung cho cả hai năm (chỉ bám Tin Mừng); gợi ý 4 cho năm I, gợi ý 5 cho năm II."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vinh quang bên kia thập giá",
+   "chu_de": "Ánh sáng trên núi là lời báo trước Phục Sinh.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,1-12",
+    "doan": "gospel",
+    "trich": "Chúa Giêsu ra lệnh cho các ông đừng thuật lại cho ai những điều vừa xem thấy, trước khi Con Người từ cõi chết sống lại"
+   },
+   "luan_de": "Biến Hình cho thấy trước vinh quang để các môn đệ đứng vững trước thập giá; đau khổ cùng Đức Kitô là đường vào sự sống lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sáng cho lúc tối",
+     "giai_thich": "Chúa củng cố đức tin trước khổ nạn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1-12",
+       "doan": "gospel",
+       "trich": "Người biến hình trước mặt các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa biến hình là để củng cố niềm tin cho các môn đệ trước khi Ngài đi chịu nạn chịu chết",
+       "sha256": "263e4ae12ca1f8ababeb3fb4544cb39d9e77ed95239188577a15fea619fb1baa",
+       "bam_dong": "e5071ad4f34f90909de1ee08d97c4e58489ec57b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/010.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "sau Thập giá là Phục sinh",
+       "sha256": "d0bd33a557c1d5f27296a2cf226e65cc52155716d40a747e5a76c44edc7d228b",
+       "bam_dong": "334b4e1d90c80c34c7cd43f5bc4f5d1f8abdee69"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cả Kinh Thánh hướng về thập giá",
+     "giai_thich": "Môsê và Êlia chứng cho đường của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1-12",
+       "doan": "gospel",
+       "trich": "Êlia cùng Môsê hiện ra và đàm đạo với Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cả lịch sử đều dẫn đến thập giá",
+       "sha256": "af81ebaacc7c0620d74e7011b939e9aaeda4e7b2b1dc973110c0bf894ce956cc",
+       "bam_dong": "9059ec57ce2ed6c186d675415b69aedf1ba942cc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu phải thực hiện một cuộc xuất hành mới",
+       "sha256": "3d65a93d9c6c7169016b2b9bb94d8214b3e3826a292165fb9f49d324a847eb03",
+       "bam_dong": "c8f76be0709e56fe43ff92e948a08d643e2098e6"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đau khổ không phải cùng đích",
+     "giai_thich": "Cùng chịu với Người thì cùng được biến hình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đau khổ không thể là cùng đích của con người",
+       "sha256": "ce43f1d531a620bd786d4e12e4d7ea9b48d768743b7df320f33d5f3eb3587e18",
+       "bam_dong": "2b29907341a535a890858cd399393744739c4b95"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúng ta cũng sẽ được biến hình như Chúa",
+       "sha256": "ce43f1d531a620bd786d4e12e4d7ea9b48d768743b7df320f33d5f3eb3587e18",
+       "bam_dong": "34583d7011dc9ac4fff8a994665c0a139c94a9b2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong Thánh lễ ta loan truyền cái chết và tuyên xưng sự sống lại trước khi được dự vinh quang.",
+   "su_diep": "Giữ lấy ánh sáng để đi qua đêm tối.",
+   "ap_dung": [
+    "Nhớ lại một ơn đã nhận để vững lòng lúc khó.",
+    "Cầu xin: Lạy Chúa, xin thêm đức tin cho con."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hãy nghe lời Người",
+   "chu_de": "Chúa Cha trả lời câu hỏi Đức Giêsu là ai và dạy phải làm gì.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,1-12",
+    "doan": "gospel",
+    "trich": "Ðây là Con Ta rất yêu dấu, các ngươi hãy nghe lời Người"
+   },
+   "luan_de": "Người môn đệ đón nhận Đấng Kitô như Thiên Chúa sai đến và vâng nghe Người cả khi Người nói về thập giá.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu trả lời đầy đủ của Chúa Cha",
+     "giai_thich": "Hơn cả lời Phêrô tuyên xưng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ở đây, Thiên Chúa Cha cho câu trả lời đầy đủ",
+       "sha256": "3d65a93d9c6c7169016b2b9bb94d8214b3e3826a292165fb9f49d324a847eb03",
+       "bam_dong": "335787c0f03da475525a8e2b4b0b1eefdfb6adf2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghe cả điều khó nghe",
+     "giai_thich": "Dễ nghe lời vinh quang hơn lời thập giá.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/025.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nghe lời một Đức Giêsu vinh quang thì dễ hơn nghe lời một Đức Giêsu thập giá nhiều",
+       "sha256": "6cd44649dfc2e0c66c0e5dc01b816f5bc9dc4e20de68cc44a5d0c796e8eee32e",
+       "bam_dong": "32fe33d10a10872af5e4cc52517cc1d4e3de9086"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời đem ra thực hành",
+     "giai_thich": "Nghe là làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1-12",
+       "doan": "gospel",
+       "trich": "Bỗng nhìn chung quanh, các ông không còn thấy ai khác, chỉ còn một mình Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "vậy mà tôi lại xem thường không để tâm thực hành trong cuộc sống",
+       "sha256": "d0bd33a557c1d5f27296a2cf226e65cc52155716d40a747e5a76c44edc7d228b",
+       "bam_dong": "4850be72009ac26d0633672b2c47509c1ae21064"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa Giêsu không bao giờ hành động theo ý riêng",
+       "sha256": "af81ebaacc7c0620d74e7011b939e9aaeda4e7b2b1dc973110c0bf894ce956cc",
+       "bam_dong": "93ab4b45f9a915ec365c0fdf7119bf9c53efaa0d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phụng vụ Lời Chúa là nơi tiếng Cha còn vang: hãy nghe lời Người.",
+   "su_diep": "Đức Giêsu là Lời để ta nghe và theo.",
+   "ap_dung": [
+    "Đọc bài Tin Mừng ngày mai trước khi đi lễ.",
+    "Chọn một lời của Chúa để thực hiện trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lên núi rồi xuống núi",
+   "chu_de": "Không dựng lều; ánh sáng nhận được là để đi tiếp.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,1-12",
+    "doan": "gospel",
+    "trich": "Lạy Thầy, chúng con được ở đây thì tốt lắm"
+   },
+   "luan_de": "Giờ cầu nguyện và Thánh lễ biến đổi ta để trở về đời thường như những người làm chứng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không được dựng lều",
+     "giai_thich": "Chúa dẫn môn đệ xuống núi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1-12",
+       "doan": "gospel",
+       "trich": "chúng con xin làm ba lều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "người ta không lên núi cao để ở lại đó, mà là để nhìn rõ hơn con đường phải đi",
+       "sha256": "df461bf7d908994245fa2cadd0d7fc8c66579d1262498f78e8e100e31d10983b",
+       "bam_dong": "69b5135cd2d2ef478b374dd359534fac2c24b872"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "muốn lên thiêng đàng trước đó phải vác Thập giá theo Chúa",
+       "sha256": "d0bd33a557c1d5f27296a2cf226e65cc52155716d40a747e5a76c44edc7d228b",
+       "bam_dong": "b4001d4226a2bf3b141f2fd7a904eb96edad1b32"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Núi của Thánh lễ",
+     "giai_thich": "Trở lại với gặp gỡ từng ngày và người bất toàn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "núi cao của Thánh lễ",
+       "sha256": "df461bf7d908994245fa2cadd0d7fc8c66579d1262498f78e8e100e31d10983b",
+       "bam_dong": "14e15d763c410dda5d8f079a6c31ac895e0fd3f0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhận ra Thiên Chúa qua bổn phận của mỗi người",
+       "sha256": "ce43f1d531a620bd786d4e12e4d7ea9b48d768743b7df320f33d5f3eb3587e18",
+       "bam_dong": "9dea1ca74ea78f44693f1fa29b0531bdf38c1743"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được biến đổi và ra đi",
+     "giai_thich": "Mỗi quyết định là một bước đổi đời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tôi có thực sự muốn được biến hình không?",
+       "sha256": "c3403a645d52c62970558dcfb1ee644cc511fa299b914d5c3e43a9814e5165e2",
+       "bam_dong": "30aacc1241c3134f8ce11a39af7f71009e4b0675"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Cuộc biến hình nào cũng là một cuộc trẩy đi, một cuộc đổi đời",
+       "sha256": "c3403a645d52c62970558dcfb1ee644cc511fa299b914d5c3e43a9814e5165e2",
+       "bam_dong": "5f7a59315094a3d01bd7e2888a26102e706c65f2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm chứng điều đã thấy",
+     "giai_thich": "Câu chuyện giấu trong lòng sẽ được kể.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chứng nhân là người thấy sau đó bày tỏ ra",
+       "sha256": "af81ebaacc7c0620d74e7011b939e9aaeda4e7b2b1dc973110c0bf894ce956cc",
+       "bam_dong": "856034837e5ccdc4c5eb3ee2e73bdf954ecb1752"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời giải tán cuối lễ đưa ta xuống núi.",
+   "su_diep": "Gặp Chúa để trở lại với anh em.",
+   "ap_dung": [
+    "Sau lễ, làm một việc tử tế cụ thể.",
+    "Dành ít phút thinh lặng mỗi ngày để \"lên núi\"."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Đôi mắt thấy điều vô hình",
+   "chu_de": "Các tiền nhân đẹp lòng Chúa nhờ đức tin.",
+   "loi_chua_nen": {
+    "ref": "Dt 11,1-7",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ðức tin là nền tảng của những điều hy vọng, là bằng chứng cho những thực tại vô hình"
+   },
+   "luan_de": "Đức tin nhận ra Thiên Chúa đang hoạt động từ đầu và làm ta sống công chính, như Abel, Henoch, Noe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa hoạt động từ đầu",
+     "giai_thich": "Vũ trụ do lời Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,1-7",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "vũ trụ do lời Thiên Chúa mà cấu thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God was at work from the beginning of history",
+       "sha256": "0a694bc0d2e388f65d14341f8359bec339e368f9d46c636d2f75308e710a9dba",
+       "bam_dong": "d0fc7847cd12e5b09ff5e171fdbe26005f331049"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống công chính nhờ tin",
+     "giai_thich": "Những người đi trước làm gương.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,1-7",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Nhờ đức tin, Noe được Chúa cho biết những điều chưa hề thấy"
+      },
+      {
+       "ref": "Tv 144,2-3.4-5.10-11",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Thế hệ này rao giảng cho thế hệ kia hay công việc Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "through which the just men of past generations lived",
+       "sha256": "21252a403a0f871fade305d34e737e807802e1ab13b7d9f58583de810ab2eba9",
+       "bam_dong": "a1b7aff015defdad97301f159faba73c0868edbf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin qua thử thách",
+     "giai_thich": "Lửa thử vàng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "niềm tin vào Thiên Chúa đã giúp họ vượt qua mọi thử thách",
+       "sha256": "263e4ae12ca1f8ababeb3fb4544cb39d9e77ed95239188577a15fea619fb1baa",
+       "bam_dong": "958c867524b30e6d846c3d09d6776493d226a607"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chính những thử thách ấy lại giúp đức tin ta trưởng thành hơn",
+       "sha256": "263e4ae12ca1f8ababeb3fb4544cb39d9e77ed95239188577a15fea619fb1baa",
+       "bam_dong": "119e1dc73584556aeae9d60a9a50811b92d14695"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ba môn đệ thấy trong chốc lát điều mà đức tin giữ mãi.",
+   "su_diep": "Tin là bước đi như thấy Đấng vô hình.",
+   "ap_dung": [
+    "Kể cho con cháu một điều Chúa đã làm cho gia đình.",
+    "Khi không thấy đường, vẫn trung thành cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Bánh lái nhỏ, ngọn lửa nhỏ",
+   "chu_de": "Cái lưỡi vừa chúc tụng vừa có thể chúc dữ.",
+   "loi_chua_nen": {
+    "ref": "Gc 3,1-10",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Với cái lưỡi, chúng ta chúc tụng Thiên Chúa là Cha; với cái lưỡi, chúng ta chúc dữ con người đã được tạo thành giống hình ảnh Thiên Chúa"
+   },
+   "luan_de": "Miệng đã ca tụng Cha thì không được làm tổn thương con cái của Người; ta xin Chúa canh giữ lời nói.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sức mạnh của vật nhỏ",
+     "giai_thich": "Lời nói điều khiển cả đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 3,1-10",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Lưỡi cũng là ngọn lửa, là cả một thế giới gian ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúng ta cũng thường biến hình, nhưng biến từ hình ảnh Thiên Chúa mới tạo dựng thành hình ảnh méo mó",
+       "sha256": "d0bd33a557c1d5f27296a2cf226e65cc52155716d40a747e5a76c44edc7d228b",
+       "bam_dong": "a9410c8a83a40ca87599ee36cba816f2fb51ef7a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ơn nói là để làm điều lành",
+     "giai_thich": "Không để thành công cụ sự dữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 3,1-10",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Hỡi anh em, đừng để xảy ra như thế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the gift of speech is to be used for good",
+       "sha256": "86f0e711d008483053eee5e98634ad37c9d929f2f12748ba519075834731d7e1",
+       "bam_dong": "2c95aead615b01fc7eba193df50ea52507dedefc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời Chúa chữa lưỡi người",
+     "giai_thich": "Đối lại môi gian giảo là lời chân thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 11,2-3.4-5.7-8",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "Lời của Chúa là những lời chân thật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5066-I-II/025.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Lời Chúa có sức mạnh ngàn lần",
+       "sha256": "6cd44649dfc2e0c66c0e5dc01b816f5bc9dc4e20de68cc44a5d0c796e8eee32e",
+       "bam_dong": "bb4123c2fbaf5f224459f692f6f30eb43469d7e9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Miệng đón Mình Thánh cũng là miệng nói với anh em.",
+   "su_diep": "Để lời Chúa dạy lời ta.",
+   "ap_dung": [
+    "Kiêng một lời nói xấu hôm nay.",
+    "Nói một lời khích lệ với người trong nhà."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5066-I-II/loi-chua.json",
+  "sha256": "d0aef82c7c67d76aa06f268890545fea8a1ff45bb4024a74017491869406375c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 11,
+  "so_doc_lap": 11,
+  "van_tay": "ebda6d10ffaaf6c236b764cc944c090b3959579888cab1f5f4e671653645458d"
+ },
+ "van_tay_nguon": "03814dcd8c49eb0bff35648626a9280943db6f3d56d6b623eefe451e4d048414",
+ "ghi_luc": "2026-12-26T02:48:26.901Z"
+}
