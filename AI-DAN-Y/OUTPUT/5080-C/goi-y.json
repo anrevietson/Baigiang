@@ -1,0 +1,752 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5080-C",
+ "celebrationCode": "5080",
+ "ten_le": "Chúa Nhật VIII Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Đã đọc 31 bài trong kho (bỏ 016, 031, 044 vì trùng; 018 là bản diễn ca). Gợi ý 1 theo Phụ lục I."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5080-C/016.md",
+   "ly_do": "trùng 96% với 001"
+  },
+  {
+   "duong_dan": "5080-C/018.md",
+   "ly_do": "bản diễn ca Tin Mừng, không thêm ý"
+  },
+  {
+   "duong_dan": "5080-C/031.md",
+   "ly_do": "trùng 89% với 029"
+  },
+  {
+   "duong_dan": "5080-C/044.md",
+   "ly_do": "trùng 82% với 041"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lòng đầy thì miệng mới nói ra",
+   "chu_de": "Lời và việc phát xuất từ cõi lòng; Đức Kitô đổi mới lòng ấy, giúp lương tâm biết phân định và dẫn ta qua sự chết.",
+   "loi_chua_nen": {
+    "ref": "Lc 6, 39-45",
+    "doan": "gospel",
+    "trich": "vì lòng đầy, thì miệng mới nói ra"
+   },
+   "luan_de": "Người môn đệ để Đức Kitô Phục Sinh biến đổi từ bên trong thì sinh hoa trái lành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cõi lòng là nơi lời xuất phát",
+     "giai_thich": "Lời nói không đứng ngoài con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 27, 5-8",
+       "doan": "firstReading",
+       "trich": "nghe lời nói cũng biết tư tưởng lòng người như thể ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2563",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/002.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Người truy nguyên lời nói từ trái tim",
+       "sha256": "6b718336b045811365169c2f77f3ab31ad92791180a7c96c13e441634a989fd2",
+       "bam_dong": "67da51efba1080c15f1df83a60cfb63f0adc4327"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cây và trái: việc làm tốt, xấu",
+     "giai_thich": "Hành động tốt đi cùng một tâm hồn tốt.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 6, 39-45",
+       "doan": "gospel",
+       "trich": "cứ xem trái thì biết cây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "1755-1756",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "một hành động là tốt, khi nó hợp với một tâm hồn tốt",
+       "sha256": "6a45106463658713a2315ca946228af41825c6f395f56da199472cca7ee46e8c",
+       "bam_dong": "60d149909f0fdfb4ec255aa3583bef4b5a3fffa2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lương tâm cần được đào tạo",
+     "giai_thich": "Con tim chỉ thật tốt khi đón nhận Lời Đức Kitô.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "1783-1794",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/057.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Một lương tâm được giáo dục đích thật là điều kiện tiên quyết",
+       "sha256": "2c980961e825aafc50cee8f0040523959e6ee55ffa4378a81ca9f126343f9860",
+       "bam_dong": "09a6091bd3047230d647e81b4fd78ba393929687"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cần người hướng dẫn sáng suốt",
+     "giai_thich": "Người linh hướng phải sống điều mình chỉ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 6, 39-45",
+       "doan": "gospel",
+       "trich": "Người mù có thể dẫn người mù được chăng?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2690",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/005.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "đời sống nội tâm của người hướng dẫn về tâm linh có sâu xa thì mới có khả năng hấp dẫn",
+       "sha256": "d1a86d5aa205d035b195eae484053363623299571ef5f3d2a81a431fa02e7194",
+       "bam_dong": "f2d3af1c4652da226ca4b7e15ebbbbd80786d24f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sự chết bị đánh bại",
+     "giai_thich": "Đời sinh quả được hoàn tất trong phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15, 54-58",
+       "doan": "secondReading",
+       "trich": "Cảm tạ ơn Thiên Chúa, Ðấng đã ban cho chúng ta chiến thắng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "1009-1013",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/049.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Baptism is a dying with Christ in order to rise with him to new life",
+       "sha256": "d16961edaff1b0dfd8cfa1e5ef50a9e7fbe3edfa8d5fac99206a38694ebd2931",
+       "bam_dong": "358358e7baa957a90608bd05c76aca924c8241fa"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca nghe lời để biết lòng; Tin Mừng xem quả để biết cây; Phaolô cho thấy Đấng làm cho cây sống.",
+   "su_diep": "Hãy để Chúa chữa lành cõi lòng.",
+   "ap_dung": [
+    "Xét mình mỗi tối về lời đã nói.",
+    "Tìm một người đồng hành thiêng liêng đáng tin."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lấy cái đà ra trước",
+   "chu_de": "Sửa lỗi nhau chỉ hữu ích khi mỗi người khiêm nhường sửa mình.",
+   "loi_chua_nen": {
+    "ref": "Lc 6, 39-45",
+    "doan": "gospel",
+    "trich": "hãy lấy cái đà ra khỏi mắt mình trước đã"
+   },
+   "luan_de": "Đức Giêsu không cấm giúp nhau nên tốt, nhưng cấm làm điều ấy bằng sự giả hình và thống trị.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai giỏ rác",
+     "giai_thich": "Lỗi người thì thấy, lỗi mình thì che.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/015.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "dỏ rác của mình thì mang sau lưng",
+       "sha256": "d484b4e3c965cec3c8070b24409c96699ad2545e8c1082f172ec932e278892e3",
+       "bam_dong": "189bc1894893d3fd1b6a31830c01600d20ce7b59"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cặp kính đầy bụi",
+     "giai_thich": "Mắt mình bẩn thì nhìn đâu cũng thấy bụi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/058.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "bà cụ mang cặp kính dính đầy bụi",
+       "sha256": "af4a5cc33fffd9be15e729a58da25067f165196115cbe49f0c22783c0c6b6140",
+       "bam_dong": "4211e87d8d4042bd1bb954e5458a41ebc1e6061c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sửa bảo mà không tự mãn",
+     "giai_thich": "Bổn phận vẫn còn, cách làm phải đổi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/057.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nếu ta không tự hào về sự công chính của mình và không bị thúc bách bởi tham vọng muốn thống trị",
+       "sha256": "2c980961e825aafc50cee8f0040523959e6ee55ffa4378a81ca9f126343f9860",
+       "bam_dong": "7eb641b3ca782f2fb314ecf5638ace0e965c1122"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/055.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đó là bổn phận của trách nhiệm “cảnh cáo anh em\"",
+       "sha256": "f5e9350172a2702e260d2df4ef8ce02e589584eb6c283ed07a89f883f8bb3f52",
+       "bam_dong": "a3e5ee186a04153f3114c1dbff81568bb551e720"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kín đáo và cầu nguyện",
+     "giai_thich": "Giữ phẩm giá người có lỗi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/020.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "bằng cách thế trực diện, kín đáo, tôn trọng nhân phẩm của kẻ có lỗi",
+       "sha256": "cf2bf8cfa6f52d3f9f3d7b431f21b53285caa3ec2fe385c3e6101404bb110231",
+       "bam_dong": "003e9813ae2c9a82929b8e02aa3ea0581461f437"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nâng đỡ hơn là vùi dập",
+     "giai_thich": "Lời khích lệ làm người ta đứng dậy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "bằng cách nâng đỡ khích lệ người khác",
+       "sha256": "485c579f47c2e0e8f23fe34239cdbca4c377c24327b3f2a26122278234e6b118",
+       "bam_dong": "9de5a41ddcc7211a15d944b86c79566c6a073b1f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca ví nết xấu như rác còn lại trên sàng: hãy sàng chính mình trước.",
+   "su_diep": "Khiêm nhường rồi mới giúp được anh em.",
+   "ap_dung": [
+    "Trước khi góp ý, kể ra một lỗi tương tự của mình.",
+    "Góp ý riêng, không nói sau lưng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lời nói thử lòng người",
+   "chu_de": "Lời có thể làm đổ vỡ hoặc dựng xây; người môn đệ tập nói từ lòng nhân hậu.",
+   "loi_chua_nen": {
+    "ref": "Hc 27, 5-8",
+    "doan": "firstReading",
+    "trich": "vì lời nói là sự thử thách của con người"
+   },
+   "luan_de": "Được Lời Chúa và Thánh Thể nuôi, miệng lưỡi trở nên khí cụ bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời cho biết ta là ai",
+     "giai_thich": "Sách khôn ngoan và Tin Mừng gặp nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 27, 5-8",
+       "doan": "firstReading",
+       "trich": "Ðừng ca tụng người nào trước khi nghe người ấy nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/048.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "what comes out in speech betrays what is in the heart",
+       "sha256": "0c3f7e7c8e9a76b8ed5fcc3847dd43409f34baebec13fe763e8f8c7a425ce395",
+       "bam_dong": "e1f1172ac02c2c92b9d5c46801ad20a55dc6ad19"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời có thể giết người",
+     "giai_thich": "Vu khống, châm biếm để lại vết thương.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/019.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "có thể làm tổn thương hay giết chết cả đời của một người",
+       "sha256": "4b43bd459c8fc9988b9518ac315d901119569a1b50053c51bc607a44e1b89540",
+       "bam_dong": "3c005df70beee82243b8e7f11c78362514edbe2f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời nói ra không gom lại được",
+     "giai_thich": "Chuyện lông vịt của thánh Philip Neri theo bài nguồn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/020.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "lời nói ra rồi gom lại không được đâu",
+       "sha256": "cf2bf8cfa6f52d3f9f3d7b431f21b53285caa3ec2fe385c3e6101404bb110231",
+       "bam_dong": "68cf11932a33d3c3ca4c474b44b3108b055eb015"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự xét lời mình",
+     "giai_thich": "Tôi hay chê hay khích lệ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/054.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Tôi thường phê bình chỉ trích hay khích lệ, ủi an ?",
+       "sha256": "4bc29554e4707859e4ef3c06343d1c2d3e1a89af2213cce5ff88ecdf95365ad2",
+       "bam_dong": "f4df199bcece16791eb0cfac12b80f4e6239760a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được nuôi để nói lời lành",
+     "giai_thich": "Lời Chúa và Mình Chúa đổi mới.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/054.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "nếu chúng ta được nuôi dưỡng bằng Mình Thánh Chúa",
+       "sha256": "4bc29554e4707859e4ef3c06343d1c2d3e1a89af2213cce5ff88ecdf95365ad2",
+       "bam_dong": "1cafcc16fec4fe817309261c0cd9eb2e2cd7552c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca mở miệng khen Chúa; cùng miệng ấy không được dùng để hạ nhục anh em.",
+   "su_diep": "Để mỗi lời nói đem lại sự sống.",
+   "ap_dung": [
+    "Một ngày không nói xấu ai.",
+    "Nói một lời khích lệ trong gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người dẫn đường phải sáng mắt",
+   "chu_de": "Ai hướng dẫn người khác phải không ngừng làm môn đệ của Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Lc 6, 39-45",
+    "doan": "gospel",
+    "trich": "nếu môn đệ được giống như Thầy, thì kể là hoàn hảo rồi."
+   },
+   "luan_de": "Cha mẹ, giáo lý viên, mục tử chỉ dẫn được người khác khi chính mình để Thầy đào tạo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ai cũng đang dẫn một ai",
+     "giai_thich": "Gia đình, nhóm, công việc.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/055.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chúng ta đều có trách nhiệm \"hướng dẫn\"",
+       "sha256": "f5e9350172a2702e260d2df4ef8ce02e589584eb6c283ed07a89f883f8bb3f52",
+       "bam_dong": "92e9f41d7c1f2c9fc7c1b6332e4e5d127a237031"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Học nơi Thầy duy nhất",
+     "giai_thich": "Chỉ trao được điều đã nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 6, 39-45",
+       "doan": "gospel",
+       "trich": "Môn đệ không trọng hơn Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/057.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Làm sao anh có thể lãnh trách nhiệm với người khác nếu anh đã không thực sự được giáo huấn",
+       "sha256": "2c980961e825aafc50cee8f0040523959e6ee55ffa4378a81ca9f126343f9860",
+       "bam_dong": "5dfc12755ba3f656b82c55e0e257c584d34673e0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phaolô được mở mắt",
+     "giai_thich": "Gặp Đấng Phục Sinh mới biết mình mù.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "lúc ấy ông mới biết mình mù",
+       "sha256": "b2558714bf5db3082c4a38bf5451d0bd35dfe2d59a1a30f01267fc6df1672756",
+       "bam_dong": "d88157000a9005242ab1bfd11e2fe9d70277839f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giảng cho mình trước",
+     "giai_thich": "Người rao giảng không đứng ngoài lời mình nói.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/014.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "giảng cho chính mình trước khi rao giảng cho người khác",
+       "sha256": "2b2cef0736dd37e62776d75a9afa6050f7a14f44961f6da8ba1133b11bec5913",
+       "bam_dong": "5f496914200de3031a660d38d6cfcf45ead6f4e2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dạy bằng gương sống",
+     "giai_thich": "Lời hay không thay được việc tốt.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "They must teach both by precept and example.",
+       "sha256": "16e5f986558a05b25e837d76bdf7a8a7503ef6e7c6c9c6fb833cfa5cd6aaf315",
+       "bam_dong": "58b8666be61e496380c7a5cbdae06545282aafdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/005.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "phải nhìn vào hành động của họ",
+       "sha256": "d1a86d5aa205d035b195eae484053363623299571ef5f3d2a81a431fa02e7194",
+       "bam_dong": "ac472be72897553363c65258182138b77a787ea9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca: gian nan thử người công chính; người dẫn đường được thử bằng đời sống.",
+   "su_diep": "Ở lại làm môn đệ để khỏi thành người dẫn mù.",
+   "ap_dung": [
+    "Dành giờ học hỏi Lời Chúa mỗi tuần.",
+    "Cha mẹ làm trước điều mình dạy con."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Công khó không uổng phí",
+   "chu_de": "Đức Kitô đã thắng tội và sự chết, nên việc hoán cải bền bỉ có hy vọng.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 15, 54-58",
+    "doan": "secondReading",
+    "trich": "công lao khó nhọc của anh em không phải là uổng phí trong Chúa"
+   },
+   "luan_de": "Niềm tin phục sinh cho sức bền để sinh quả lành dù chậm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự chết mất nọc",
+     "giai_thich": "Chiến thắng thuộc về Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15, 54-58",
+       "doan": "secondReading",
+       "trich": "Sự chết đã tiêu tan trong chiến thắng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/052.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Christ is risen.",
+       "sha256": "98c1f0dc8558f2de865a374cd9da90bba6650cbb5b840e81954e8e9426a3de86",
+       "bam_dong": "40e25efcc6f910e675fbdae8d8510d0a9128024b"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thắng tội ngay đời này",
+     "giai_thich": "Ân sủng nâng cuộc chiến đấu hằng ngày.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/043.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Through God's grace we are already conquering sin here on earth",
+       "sha256": "aa82419d48e52d78214dfc557321c51e0ce3fcbf14e454e14ad8f2249f583d34",
+       "bam_dong": "c167f641530ed562bbaa6ef821c8a647e1839165"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vết nứt thành bông hoa",
+     "giai_thich": "Đừng nản vì lỗi mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/006.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "chúng ta đừng nản lòng thất vọng vì những vết nứt trong tâm hồn mình",
+       "sha256": "485c579f47c2e0e8f23fe34239cdbca4c377c24327b3f2a26122278234e6b118",
+       "bam_dong": "477aa0c16285f49e6dbf290a425663d3ad35199f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cây thập giá sinh trái",
+     "giai_thich": "Đức Kitô hiến mình thành nguồn sống.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-C/060.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính Đức Kitô, cây trường sinh đã đơm bông và đậu quả phúc nơi đồi cao núi Sọ",
+       "sha256": "902cefb0e0d03cfcb1d0582f07ea92243d1c1a7661bfb582694f63bf3dd95d36",
+       "bam_dong": "1f2f1812d8e0d06a8cd141832b2160d0516a6a95"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca: người công chính tuổi già còn sinh trái; Bài đọc II cho biết vì sao không uổng công.",
+   "su_diep": "Cứ bền đỗ làm việc của Chúa.",
+   "ap_dung": [
+    "Trở lại toà giải tội khi vấp ngã.",
+    "Kiên trì một việc phục vụ âm thầm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5080-C/loi-chua.json",
+  "sha256": "4eeeb8d76d5b10e2da2afbbb50d2fcedbd0dfd435a86d3ec34fb1b798ba6cd52",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 31,
+  "so_doc_lap": 28,
+  "van_tay": "fee9a56a861d7f7a689631fa4f751fb5e331b6e4d25060554cff40964489cf5f"
+ },
+ "van_tay_nguon": "67678c2bdb9a1861eb54092955ab334de972b8ed095f7ca703b45a5da0229400",
+ "ghi_luc": "2026-12-26T02:58:54.113Z"
+}
