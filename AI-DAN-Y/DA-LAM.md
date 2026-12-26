@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-26T03:24:33.889Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-26T03:26:51.522Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 135 · ✅ Xong 457.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 134 · ✅ Xong 458.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -37,6 +37,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 1040-A | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 25 | 65 | draft: 5 | 2026-12-26 |
 | 1040-B | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 22 | 68 | da-duyet: 5 | 2026-12-11 |
 | 1040-C | Chúa Nhật IV Mùa Vọng | ✅ Xong | 5 | 15 | 54 | da-duyet: 5 | 2026-12-23 |
+| 2010-A | Lễ Thánh Gia Thất | ✅ Xong | 5 | 25 | 69 | draft: 5 | 2026-12-26 |
 | 2010-B | Lễ Thánh Gia (năm B) | ✅ Xong | 5 | 25 | 96 | da-duyet: 5 | 2026-12-11 |
 | 2010-C | Lễ Thánh Gia Chúa Giêsu, Đức Mẹ và thánh Giuse (năm C) | ✅ Xong | 5 | 21 | 28 | da-duyet: 5 | 2026-12-22 |
 | 20201 | Ngày 2 tháng 1 (trước lễ Hiển Linh) | ✅ Xong | 4 | 16 | 23 | da-duyet: 4 | 2026-12-04 |
