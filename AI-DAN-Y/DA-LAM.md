@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T02:09:26.805Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T02:10:30.344Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 114 · ✅ Xong 478.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 113 · ✅ Xong 479.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -464,6 +464,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82411 | Các Thánh Tử đạo Việt Nam (24/11) | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-12-22 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
+| 82504 | Thánh Marcô, tác giả sách Tin Mừng | ✅ Xong | 3 | 9 | 2 | draft: 3 | 2026-12-27 |
 | 82607 | Thánh Gioakim và thánh Anna, song thân Đức Maria | ✅ Xong | 1 | 4 | 2 | da-duyet: 1 | 2026-12-19 |
 | 82612 | Thánh Stêphanô, tử đạo tiên khởi (26/12) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-11-13 |
 | 82701 | Thánh Angêla Mêrici, trinh nữ | ✅ Xong | 1 | 3 | 1 | da-duyet: 1 | 2026-12-04 |
