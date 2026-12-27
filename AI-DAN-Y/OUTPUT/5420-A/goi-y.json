@@ -1,0 +1,922 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5420-A",
+ "celebrationCode": "5420",
+ "ten_le": "LỄ CHÚA BA NGÔI",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": "Soạn từ 6 gói đọc của 5420-A."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5420-A/024.md",
+   "ly_do": "Bản trùng 97% với 003"
+  },
+  {
+   "duong_dan": "5420-A/036-tach-07.md",
+   "ly_do": "Bản trùng 85% với 070"
+  },
+  {
+   "duong_dan": "5420-A/036-tach-13.md",
+   "ly_do": "Bản trùng 96% với 008"
+  },
+  {
+   "duong_dan": "5420-A/036.md",
+   "ly_do": "Bản trùng 97% với 065"
+  },
+  {
+   "duong_dan": "5420-A/053.md",
+   "ly_do": "Chỉ tóm tắt bài đọc"
+  },
+  {
+   "duong_dan": "5420-A/054.md",
+   "ly_do": "Chỉ tóm tắt Tin Mừng"
+  },
+  {
+   "duong_dan": "5420-A/058.md",
+   "ly_do": "Chú giải ngắn lời chào, đã có trong 061"
+  },
+  {
+   "duong_dan": "5420-A/067.md",
+   "ly_do": "Giới thiệu tuần san"
+  },
+  {
+   "duong_dan": "5420-A/072.md",
+   "ly_do": "Chỉ một câu tóm tắt bài đọc"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Được đưa vào sự sống Ba Ngôi",
+   "chu_de": "Mầu nhiệm Ba Ngôi trong đức tin, phụng vụ, kinh nguyện và gia đình",
+   "loi_chua_nen": {
+    "ref": "2 Cr 13, 11-13",
+    "doan": "secondReading",
+    "nam": "A",
+    "trich": "Nguyện xin ân sủng Ðức Giêsu Kitô, Chúa chúng ta, và tình yêu của Chúa Cha, và ơn thông hiệp của Chúa Thánh Thần ở cùng tất cả anh em"
+   },
+   "luan_de": "Ba Ngôi không phải một bài toán để giải, mà là sự sống Thiên Chúa tỏ ra và mời ta bước vào, qua Hội Thánh, lời cầu nguyện và mái nhà.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mầu nhiệm do Chúa tỏ cho biết",
+     "giai_thich": "Trí khôn không tự dò ra được Ba Ngôi; ta biết nhờ Đức Kitô mạc khải và Thánh Thần soi sáng, nên thái độ đầu tiên là đón nhận và thờ lạy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Thiên Chúa đã yêu thế gian đến nỗi đã ban Con Một Người để tất cả những ai tin ở Con của Người, thì không phải hư mất, nhưng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "202, 232-260, 684, 732",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "muốn am hiểu, yêu mến Thiên Chúa Ba Ngôi chúng ta không thể cậy vào sức suy nghĩ của loài người, nhưng phải tựa vào mạc khải của Đức Kitô và ơn soi sáng của Thánh Thần",
+       "sha256": "55c186694b12f505b26f1486035f079ac7fe3c40236e14a8866dda3eebcfec45",
+       "bam_dong": "b0b984e7f83f7ecf1be0d47fb055580557ac79ae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/036-tach-02.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "thái độ thích hợp nhất đối với mỗi người chúng ta, đó là im lặng, khiêm tốn và thờ lạy",
+       "sha256": "a99263038a3fd242362bc108f880672c33c08053269b63f65c901b8c70eebd71",
+       "bam_dong": "e89e2835b86a42ca196b762bf2f3dda485ec2b0c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hội Thánh sống bằng lời chúc Ba Ngôi",
+     "giai_thich": "Lời chào đầu lễ lấy từ thư thánh Phaolô: ân sủng, tình yêu, ơn thông hiệp. Hội Thánh được dựng nên để phản chiếu chính tương quan ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "Nguyện xin ân sủng Ðức Giêsu Kitô, Chúa chúng ta, và tình yêu của Chúa Cha, và ơn thông hiệp của Chúa Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "249, 813, 950, 1077-1109, 2845",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/073.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa Ba Ngôi vừa là nguồn gốc vừa là khuôn mẫu của sự sống của Giáo Hội",
+       "sha256": "e613a69bd84a771a5e474967867d217acbb92d322f67e878615f3d2a48b9f6bf",
+       "bam_dong": "5e141866cd8efd8076dc3bec8b1eb9f3018af4f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/018.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Làm dấu Thánh giá, lắng nghe lời chào của chủ tế lúc đầu Thánh lễ",
+       "sha256": "f087c3d1a526245d4e6b3775d94da4953189f8c7c195a43bdc47e7c26db3021b",
+       "bam_dong": "ad3d5a315080f915fe3eb6531f6857052e391244"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện với Cha, Con và Thánh Thần",
+     "giai_thich": "Dấu thánh giá mỗi ngày là lời cầu nguyện ngắn nhất về Ba Ngôi; làm chậm và có ý thức, ta đặt cả ngày sống vào trong Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 34, 4b-6. 8-9",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Môsê vội vã sấp mình xuống đất thờ lạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2655, 2664-2672",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/036-tach-10.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "mỗi khi làm dấu thánh giá chúng ta sẽ làm một cách ý thức và tôn kính",
+       "sha256": "d6850e25f8f65754ed884c07c8b57b1442207f085a0ecc97b4b29da1ef67d9ac",
+       "bam_dong": "6be4d4738e365247a7911db674b1780f26326dfc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Có lẽ không có ngày nào trôi qua mà chúng ta không đôi lần làm dấu Thánh Giá",
+       "sha256": "1e0eb5a599b6198130b682f924d47edb63dc36264860127f61c7a0400c2bf0f2",
+       "bam_dong": "c7ba12e79a4d57314df455ff1ae897b50e829ea7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gia đình là hình ảnh Ba Ngôi",
+     "giai_thich": "Vợ chồng, cha mẹ, con cái khác nhau mà nên một nhờ yêu thương; hoà thuận trong nhà là cách làm chứng dễ thấy nhất về Ba Ngôi.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "hãy đồng tâm nhất trí, và hoà thuận với nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2205",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/013.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "để bắt chước và áp dụng gương ấy trong gia đình",
+       "sha256": "c874ddac3d576ccceae3359b0bafcde295a527ee2dee2604da425f8928da6275",
+       "bam_dong": "e8cfdd9ab5655150fc0fd3ad54e874f058d08eff"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/032.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "các anh chị đang sống ơn gọi trở nên một giống như Thiên Chúa Ba Ngôi",
+       "sha256": "da29bc28518aa0eb11594a5ef63d5754248ea47c3ef06b17d682552b454097e0",
+       "bam_dong": "1c41dbf0df2223c512761b172f400998805a4170"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tối nay cả nhà làm dấu thánh giá chung, chậm rãi, rồi mỗi người cảm ơn Chúa một điều.",
+   "su_diep": "Ta đã được rửa trong Danh Ba Ngôi; hãy sống như người trong nhà của Chúa.",
+   "ap_dung": [
+    "Thánh lễ cộng đoàn",
+    "Huấn giáo người lớn"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đức Chúa từ bi đi cùng dân cứng đầu",
+   "chu_de": "Lòng thương xót của Thiên Chúa tỏ Danh cho Môsê",
+   "loi_chua_nen": {
+    "ref": "Xh 34, 4b-6. 8-9",
+    "doan": "firstReading",
+    "nam": "A",
+    "trich": "“Ðức Chúa! Ðức Chúa! Thiên Chúa thương xót và từ nhân, bao dung, đầy nhân nghĩa và tín thành”"
+   },
+   "luan_de": "Thiên Chúa tự giới thiệu là Đấng thương xót; vì thế kẻ có tội không phải trốn, mà dám xin Người đi cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa tự xưng tên mình",
+     "giai_thich": "Danh Chúa không phải một nhãn hiệu mà là cách Người cư xử: thương xót, bao dung, giữ lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 34, 4b-6. 8-9",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Chúa đi qua trước mặt ông và hô: “Ðức Chúa! Ðức Chúa! Thiên Chúa thương xót và từ nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài lại \"chạnh thương, huệ ái, bao dung, đầy nhân nghĩa",
+       "sha256": "55c186694b12f505b26f1486035f079ac7fe3c40236e14a8866dda3eebcfec45",
+       "bam_dong": "e5785686fb25ad3f27307e59ac2be6808a3a78d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tội của dân lại mở ra lòng tha thứ",
+     "giai_thich": "Ngay sau vụ bò vàng, Chúa không bỏ dân; sự bất trung của họ lại làm lộ rõ lòng thành tín của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 34, 4b-6. 8-9",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "xin xoá mọi gian ác và tội lỗi chúng con, xin nhận chúng con làm cơ nghiệp của Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/050.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the Israelites' sin, far from driving the Lord away from them, serves, paradoxically, to bring about the revelation of the Lord's merciful fidelity",
+       "sha256": "478251fc4736e3a569a98e7320b6478ee7e43c48b3bf78ef9e8baeb495f0240d",
+       "bam_dong": "d8ed76b3f9c92ff37335ffb5f4d57db5a06bc0e0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin Chúa cùng đi",
+     "giai_thich": "Môsê không xin cho dân khỏi mọi khó khăn, chỉ xin Chúa đi cùng. Đó cũng là lời cầu hợp nhất cho giáo xứ hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 34, 4b-6. 8-9",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "thì xin Chúa hãy đi cùng với chúng con, (vì dân này là dân cứng đầu)"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/019.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "qua lời chuyển cầu của ông Mô-sê, Chúa vẫn tỏ lòng nhân hậu từ bi",
+       "sha256": "a9fa3f96f07292796a3437a95f41324cbef851017fc40617e779f0758242ac10",
+       "bam_dong": "29d6e50e6ec421dbc92c01616033326864e10a17"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/037.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Lạy Chúa, xin cùng đi với chúng con",
+       "sha256": "79be027687d8aff14ee5accce19ff5111d436b02cd88041fcbb988fd59679727",
+       "bam_dong": "3bf574ea895e08fd72c395ba265cf723cb777d9d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đỉnh cao: đến ở giữa chúng ta",
+     "giai_thich": "Điều Môsê xin được đáp vượt mong ước: Thiên Chúa sai Con đến ở với người tội lỗi để cứu họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Thiên Chúa không sai Con của Người giáng trần để luận phạt thế gian, nhưng để thế gian nhờ Con của Người mà được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/019.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "phương thức Thiên Chúa đồng hành với ta cách sống động và cụ thể nhất",
+       "sha256": "a9fa3f96f07292796a3437a95f41324cbef851017fc40617e779f0758242ac10",
+       "bam_dong": "5819f3cf96b165492a4a2dc9f9cf99b82c046f65"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người lâu ngày bỏ xưng tội có thể bắt đầu lại bằng đúng câu của Môsê: xin Chúa cùng đi với con.",
+   "su_diep": "Chúa không chờ ta hết cứng đầu mới thương.",
+   "ap_dung": [
+    "Phụng vụ sám hối",
+    "Tĩnh tâm"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Yêu đến nỗi đã ban Con Một",
+   "chu_de": "Tình yêu đi bước trước và lời đáp của đức tin",
+   "loi_chua_nen": {
+    "ref": "Ga 3, 16-18",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Thiên Chúa đã yêu thế gian đến nỗi đã ban Con Một Người để tất cả những ai tin ở Con của Người, thì không phải hư mất, nhưng được sống đời đời"
+   },
+   "luan_de": "Chúa Cha yêu trước và trao điều quý nhất; phần của con người là mở lòng tin nhận ngay hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người yêu trước, dù ta chẳng dễ yêu",
+     "giai_thich": "Tình yêu của Chúa không đến sau công trạng của ta; chính tình yêu ấy làm ta nên đáng yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "đã ban Con Một Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Thiên Chúa yêu thương tôi vì Ngài là tình yêu chứ không phải vì tôi dễ yêu",
+       "sha256": "f4d6dc4095616b6ed4d32cf0cc89f197eae1d01b145c352bea0dbb54deef5708",
+       "bam_dong": "5457c39b9aec08bd49896d616139ad7f45a40e69"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/070.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thiên Chúa yêu thương mọi người",
+       "sha256": "6683de19259d513624db089a623e307b1b87ac01138d610ab96d42c6b0a458c6",
+       "bam_dong": "eb901e275a5c0c6bb0201722628ca5ec28d4ecab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đến để cứu, không để lên án",
+     "giai_thich": "Thập giá không phải cơn thịnh nộ mà là tình yêu chung của Cha và Con dành cho cả thế gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Thiên Chúa không sai Con của Người giáng trần để luận phạt thế gian, nhưng để thế gian nhờ Con của Người mà được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/017.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Mục đích Thiên Chúa đến với nhân loại qua Con Một Người không phải để lên án, nhưng để cứu vớt",
+       "sha256": "326fc5be333202f677d8dc3a606e733505f45195ab3e4ca8f2e8051b565550e6",
+       "bam_dong": "4f154c95d9f96b016d38049b38b1494b9ee0fe92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/073.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Con và Cha hiệp thông với nhau trong cùng một tình yêu đối với thế gian",
+       "sha256": "e613a69bd84a771a5e474967867d217acbb92d322f67e878615f3d2a48b9f6bf",
+       "bam_dong": "4f9d3e0246527b100278dddc086a8ecfb21c0a07"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin là mở lòng, không bị ép",
+     "giai_thich": "Chúa không cứu ta bằng cách độc đoán; Người đề nghị và đợi ta đưa tay ra đón.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Ai tin Người Con ấy, thì không bị luận phạt. Ai không tin thì đã bị luận phạt rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/017.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Còn phần của ta là nhận, là tin",
+       "sha256": "326fc5be333202f677d8dc3a606e733505f45195ab3e4ca8f2e8051b565550e6",
+       "bam_dong": "ff2d31da2d4ec2b39dc22cfc96057cfa5fd080e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tối thiểu phải đưa tay cho người trên bờ kéo mình lên",
+       "sha256": "f4d6dc4095616b6ed4d32cf0cc89f197eae1d01b145c352bea0dbb54deef5708",
+       "bam_dong": "2af464182e720fb553a1e2f6bd0c04d44b76cd00"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sự sống đời đời bắt đầu từ bây giờ",
+     "giai_thich": "Tin vào Con là tín thác và nghe lời Người; nhờ đó ta sống tương quan với Cha ngay ở đời này.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "nhưng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/051.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "This eternal life is not something which lies in the future; it is a relationship with God the Father which the believer enjoys here and now, precisely through believing in the Son",
+       "sha256": "9981e6104fa4f9c92b3b34f8d04e823d90ebca7754eee71278730cbba5027249",
+       "bam_dong": "771fb4e6490e8383c250c8ae5b69c8fbb9d7be89"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/073.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đòi hỏi một câu trả lời tự do của con người",
+       "sha256": "e613a69bd84a771a5e474967867d217acbb92d322f67e878615f3d2a48b9f6bf",
+       "bam_dong": "6ceb59bb775b165a32d7bab40fd2961436b34020"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Với người thân chưa tin, ta không xét đoán mà cầu nguyện và sống sao cho họ thấy mình được yêu.",
+   "su_diep": "Đã được yêu đến thế, đừng để lời đáp dang dở.",
+   "ap_dung": [
+    "Lớp tân tòng",
+    "Giới trẻ"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Cộng đoàn mang khuôn mặt Ba Ngôi",
+   "chu_de": "Hiệp nhất trong khác biệt, hoà thuận và bình an",
+   "loi_chua_nen": {
+    "ref": "2 Cr 13, 11-13",
+    "doan": "secondReading",
+    "nam": "A",
+    "trich": "hãy vui lên, hãy nên trọn lành, hãy khuyến khích nhau, hãy đồng tâm nhất trí, và hoà thuận với nhau, thì Thiên Chúa, nguồn sự bình an và tình yêu, sẽ ở với anh em"
+   },
+   "luan_de": "Giáo xứ chỉ làm chứng được cho Ba Ngôi khi khác nhau mà không chia rẽ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khác mà vẫn là một",
+     "giai_thich": "Ba Ngôi phân biệt mà không tách rời; hiệp nhất không đòi mọi người phải giống hệt nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "hãy đồng tâm nhất trí"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/013.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Ba Ngôi chính là một mẫu gương tuyệt vời cho nhân loại về sự hiệp nhất trong đa dạng",
+       "sha256": "c874ddac3d576ccceae3359b0bafcde295a527ee2dee2604da425f8928da6275",
+       "bam_dong": "da48b8ccbcb5ba7225b9c37a259ac9289bdd7ab5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/013.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "sẵn sàng cưỡng ép mọi người theo mục đích ấy",
+       "sha256": "c874ddac3d576ccceae3359b0bafcde295a527ee2dee2604da425f8928da6275",
+       "bam_dong": "fc343d545a43b4cf92d61efd0dfb9f5657b71906"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhìn nhận tài năng của nhau",
+     "giai_thich": "Muốn hoà thuận thì bớt chê trách, biết vui vì điều tốt nơi người khác và cùng góp sức.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "hãy khuyến khích nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/029.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hãy đón nhận và nhìn nhận giá trị phẩm chất và tài năng của người khác",
+       "sha256": "51a4e23a8616e049cbf30d8130493033ea3188b861112978c61bc3714facf731",
+       "bam_dong": "24fd098ca17707a398ef25ba7035ec65b5bbbef9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/019.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "hay là tôi thường phê bình chỉ trích hoặc nói xấu nói hành anh chị em",
+       "sha256": "a9fa3f96f07292796a3437a95f41324cbef851017fc40617e779f0758242ac10",
+       "bam_dong": "a0bc21a449c3d45ec61159d81192945cbcd06de3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúc bình an thì phải bỏ đố kỵ",
+     "giai_thich": "Cử chỉ chúc bình an trong lễ chỉ thật khi lòng đã sẵn làm hoà.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "Anh em hãy chào nhau bằng cái hôn thánh thiện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/003.md",
+       "dong": [
+        114,
+        114
+       ],
+       "trich": "đừng hôn nhau mà lòng còn đố kî nhau",
+       "sha256": "7ab2fdf86df146c779edb9bd0b890ef1c4008181be0bb420349bbb1aeb70e240",
+       "bam_dong": "fbc818fe4cc6dd00503673341ff5ea4710337b96"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh Thần khai thông chỗ bế tắc",
+     "giai_thich": "Sức người không đủ để giữ hiệp thông; ta phải xin Thánh Thần, Đấng nối kết Cha và Con.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "ơn thông hiệp của Chúa Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/016.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không thể “đồng tâm nhất trí và ăn ở thuận hòa,”",
+       "sha256": "bcdf12784e1d68248028fbd1a97a44e15850b6ca25871bb59a166b40e468c14e",
+       "bam_dong": "155a38b07ef3740fb52d1f8f631d30a8c810020d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/016.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nhân loại đang cần đến Thánh Linh để có thể khai thông nhiều bế tắc",
+       "sha256": "bcdf12784e1d68248028fbd1a97a44e15850b6ca25871bb59a166b40e468c14e",
+       "bam_dong": "261a9e53de6533835eadf4340381e26b23a80584"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chọn một người trong hội đoàn đang khó hợp, chủ động chào và nhờ họ góp một việc.",
+   "su_diep": "Bớt một lời chê, thêm một lời khích lệ: Chúa bình an ở với chúng ta.",
+   "ap_dung": [
+    "Hội đồng mục vụ",
+    "Họp hội đoàn"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nên giống Thiên Chúa bằng trao ban",
+   "chu_de": "Con người hình ảnh Ba Ngôi được gọi sống cho người khác",
+   "loi_chua_nen": {
+    "ref": "Ga 3, 16-18",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Thiên Chúa đã yêu thế gian đến nỗi đã ban Con Một Người"
+   },
+   "luan_de": "Thiên Chúa là trao ban và đón nhận; ai sống khép kín thì làm mờ hình ảnh Người nơi mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được dựng nên để yêu",
+     "giai_thich": "Vì Thiên Chúa là tình yêu, ta chỉ sống đầy đủ khi hiệp thông và cho đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "đã yêu thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/028.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "ơn gọi đích thực của con người cũng là ơn gọi sống yêu thương",
+       "sha256": "ff0fb7f8a7ac4493035817a7fdd97052271732273acb419925f2518c113a4e42",
+       "bam_dong": "910622b4a727388f312837a0c34b4e8c7f57968a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/030.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngài không đơn độc một mình",
+       "sha256": "c7351d213026ef1b7ef89bffb6acaf493e51788490110837e60e480a832bf7ca",
+       "bam_dong": "e1da3264e7a19b47d19ff862147e3b04b2fbdcf8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho đi và cũng biết đón nhận",
+     "giai_thich": "Nơi Ba Ngôi, mỗi Ngôi sống cho Ngôi khác; trong nhà và ngoài đời, ta cũng cần cả hai nhịp ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "đã ban Con Một Người để tất cả những ai tin ở Con của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/036-tach-04.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "yêu thương không chỉ là cho đi nhưng còn là nhận lãnh",
+       "sha256": "f7bdd831cc23bda855fbdc3657bd3c11572b980b2967e4370e7c3edd30381dcd",
+       "bam_dong": "e8104d86ea3c9bd3fa9d1079158d4616827eff34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/020.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Mỗi ngôi vị sống cho các ngôi khác không kém gì sống cho chính mình",
+       "sha256": "3a840298d34e64f36b0b82e84e8c0f6ddb549914d4f4443cb9236b303ae2bc73",
+       "bam_dong": "e85191d84895f1a7ae63161f8aa85137285fdd27"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ai cũng có điều để tặng",
+     "giai_thich": "Giá trị con người không ở của cải giữ được mà ở tấm lòng trao đi.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 13, 11-13",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "Thiên Chúa, nguồn sự bình an và tình yêu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "giá trị đích thực của con người không hệ tại ở những gì họ có mà chính là ở những gì họ trao tặng",
+       "sha256": "240a39868e7ee5093caf74f296a2d0c2d3d3bea4024af42132287bc7c5786995",
+       "bam_dong": "41a021f965c2bc0c4bca86e657c8a8ead3dd6531"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bàn tiệc còn một ghế trống",
+     "giai_thich": "Tình yêu Ba Ngôi mở ra cho mọi người, nên người tin cũng chừa chỗ cho người bị quên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 16-18",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "để thế gian nhờ Con của Người mà được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/003.md",
+       "dong": [
+        120,
+        120
+       ],
+       "trich": "Ba Ngôi sẵn sàng đón tiếp bất cứ ai đến thông chia sự thân mật",
+       "sha256": "7ab2fdf86df146c779edb9bd0b890ef1c4008181be0bb420349bbb1aeb70e240",
+       "bam_dong": "37bad80fffe36d22c71ce90c5e92b59ed03446fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-A/008.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "lẽ nào người tín hữu còn sống ích kỷ",
+       "sha256": "8ceec37a79cd33a94ff7cea30584b0d5b35b8587a41eaf09834c8c20395cf756",
+       "bam_dong": "0fa1ba817027b7865ba146790f1aef310db3af9e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tuần này dành một buổi thăm người đang cô đơn, nghe họ nói trước khi giúp.",
+   "su_diep": "Càng quên mình mà yêu, càng giống Đấng đã dựng nên ta.",
+   "ap_dung": [
+    "Giới trẻ",
+    "Gia đình"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5420-A/loi-chua.json",
+  "sha256": "fe7c70f1868f4aa35da1f2b1d1dc489ead8627447b9d41ee26c2fcaad8777881",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 64,
+  "so_doc_lap": 60,
+  "van_tay": "91f3f999a2dfaa632370abb5de5acdce4a46e4cb78f2bc9edafb049e0966a6f8"
+ },
+ "van_tay_nguon": "6ae5416e4654a50b1cf6567e34d2899ac0e949ba33fb49a5e3df59ac0dbb2430",
+ "ghi_luc": "2026-12-27T04:08:50.713Z"
+}
