@@ -1,0 +1,690 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5180-A",
+ "celebrationCode": "5180",
+ "ten_le": "Chúa Nhật XVIII Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5180-A/046.md",
+   "ly_do": "Trùng 011"
+  },
+  {
+   "duong_dan": "5180-A/064.md",
+   "ly_do": "Chú giải tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/065.md",
+   "ly_do": "Bài tiếng Anh, không dùng"
+  },
+  {
+   "duong_dan": "5180-A/068.md",
+   "ly_do": "Lời dẫn tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/069.md",
+   "ly_do": "Chú thích tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/070.md",
+   "ly_do": "Chú thích tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/071.md",
+   "ly_do": "Bài tiếng Anh, không dùng"
+  },
+  {
+   "duong_dan": "5180-A/072.md",
+   "ly_do": "Chú thích tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/073.md",
+   "ly_do": "Chú thích tiếng Anh ngắn"
+  },
+  {
+   "duong_dan": "5180-A/079.md",
+   "ly_do": "Trùng 76% với 006"
+  },
+  {
+   "duong_dan": "5180-A/080.md",
+   "ly_do": "Chỉ so sánh hai trình thuật"
+  },
+  {
+   "duong_dan": "5180-A/086.md",
+   "ly_do": "Trùng 082"
+  },
+  {
+   "duong_dan": "5180-A/092.md",
+   "ly_do": "Gần trùng 090"
+  },
+  {
+   "duong_dan": "5180-A/094.md",
+   "ly_do": "Một câu tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lương thực hằng ngày cho mọi người",
+   "chu_de": "Xin cho chúng con hôm nay lương thực là xin cho cả gia đình nhân loại, và nhận phần việc của mình trong lời xin ấy.",
+   "loi_chua_nen": {
+    "ref": "Mt 14,16",
+    "doan": "gospel",
+    "trich": "Họ chẳng cần phải đi, các con hãy cho họ ăn"
+   },
+   "luan_de": "Lời xin trong kinh Lạy Cha đi liền với lệnh truyền cho kẻ đói được ăn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Xin với lòng con thảo",
+     "giai_thich": "Ta xin lương thực như con xin Cha, tin Cha biết điều con cần và cộng tác với sự quan phòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/020.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Xin cho chúng con hôm nay lương thực hằng ngày",
+       "sha256": "75e83e290c24b92119bf64833c716d4cc07d993f85ed258467065f4835912590",
+       "bam_dong": "9cff15d800c2527449fa0d0da56498610e490165"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2828-2837",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin cho chúng con, không chỉ cho con",
+     "giai_thich": "Chữ chúng con mở lời cầu ra tới mọi người đang đói trên trái đất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/083.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Hãy cầu xin lương thực cho tất cả chúng ta, tất cả nhân loại",
+       "sha256": "c3ad06c31361531ebd3b70f1ae222447a4a4ac9c129bb8f120c6bcac4934ef0f",
+       "bam_dong": "b3794986656da001d219e9b3ca7d538c79a759d7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện lay động đôi tay",
+     "giai_thich": "Lời xin chân thành thúc đẩy cá nhân và tập thể làm điều cần thiết để người đói có ăn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/083.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "các cá nhân và tập thể sẽ bị lay động để làm những gì thiết yếu",
+       "sha256": "c3ad06c31361531ebd3b70f1ae222447a4a4ac9c129bb8f120c6bcac4934ef0f",
+       "bam_dong": "173b2e89edd6d07cdac3505eb8e07f9b01b68417"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trái đất đủ ăn khi biết chia",
+     "giai_thich": "Phép lạ cho thấy điều Chúa muốn: phân phát công bằng những gì Thiên Chúa đã ban dư dật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/011.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "mọi người đều có thể no đủ, miễn là con người biết chia xẻ cho nhau",
+       "sha256": "1b82fa5b96e713ca55e3b265c6fc86b3330ed95e6404076adb82f6abd199a527",
+       "bam_dong": "8a1641cab29d21ee137aa7cc8e588bfa576e4025"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/084.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "khi người ta biết chia bánh cho nhau, thì thế giới sẽ không còn nạn đói",
+       "sha256": "74b2a8827add77e2c38c050e0988941987166ff8c3d010f9e871cd47e781c454",
+       "bam_dong": "8b0838a4f46caffe0cc09f87d328d544946ed5e3"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1335",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 55 mời người không tiền đến mà ăn; Tv 144 ca tụng Chúa mở tay cho mọi sinh vật no nê.",
+   "su_diep": "Đọc kinh Lạy Cha thật lòng là sẵn sàng làm một phần câu trả lời.",
+   "ap_dung": [
+    "Đọc chậm lời xin lương thực trước mỗi bữa ăn, nhớ đến một người đang thiếu.",
+    "Trong tuần, bớt một khoản tiêu không cần thiết để góp vào quỹ bác ái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chạnh lòng thương rồi làm gì?",
+   "chu_de": "Lòng thương theo gương Đức Giêsu không dừng ở cảm xúc mà đi tới một việc làm cụ thể.",
+   "loi_chua_nen": {
+    "ref": "Mt 14,14",
+    "doan": "gospel",
+    "trich": "thì thương xót họ, và chữa những người bệnh tật trong họ"
+   },
+   "luan_de": "Đang cần nghỉ ngơi, Đức Giêsu vẫn để nỗi khổ của dân đổi chương trình của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thương là hành động",
+     "giai_thich": "Nơi Đức Giêsu, chạnh lòng là động lực thúc Người chữa bệnh và cho ăn ngay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/017.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "một động lực mạnh thúc đẩy Ngài đi đến hành động tức khắc",
+       "sha256": "2d673fb2be09372b32e1443647e1b1f029ce135f4225f8e81601e547623f8c32",
+       "bam_dong": "1e7021a5407821504728e8363d606559617913c1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiếu người biết thương",
+     "giai_thich": "Cái đói kéo dài không chỉ vì thiếu lương thực mà vì thiếu người biết động lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/014.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "thiếu những con người biết chạnh lòng thương",
+       "sha256": "26d8a4e9170bac3f5ba9b7542cdfc10a019da2fc43c4ba6f0afb4fb71bf1e72d",
+       "bam_dong": "b53867d4fd54248c6fcfc93fe526816730d9cd30"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không giải tán cho xong",
+     "giai_thich": "Môn đệ đề nghị để dân tự lo; Chúa đòi họ nhận lấy trách nhiệm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/089.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính anh em hãy cho họ ăn” là những lời nêu lên trách nhiệm của mục tử",
+       "sha256": "6ab5f792238fe15f60cb1f0dd778625a38e26347b96991654539a65b48135e9e",
+       "bam_dong": "47cf0e9674ba6a001a9388aaec8e6c66b48a96ba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phải theo suy nghĩ của tình thương",
+       "sha256": "3f32e85250e58d5ea64b96fd951832746242c39ac0595d30fdbc03ec6b0d9766",
+       "bam_dong": "0245026069ba97ca8e1bd51acbb6c5e79cb623c9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho cả sự hiện diện",
+     "giai_thich": "Khi không có nhiều của cải, ta vẫn còn chính mình để trao cho người đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/095.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đó là sự hiện diện của bản thân mình",
+       "sha256": "9083208997342863448c84e75890afe4957f16fc4e787f9c796fccc4c32034d6",
+       "bam_dong": "fe2e0a08acff9fb248567831c6bf49a63e2a21f6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 55 và Rm 8 cho thấy Thiên Chúa không bỏ mặc người khốn khổ; Tin Mừng trao tình thương ấy vào tay môn đệ.",
+   "su_diep": "Thấy, thương, rồi làm: ba bước không tách rời.",
+   "ap_dung": [
+    "Thăm một người bệnh hoặc người già neo đơn trong khu xóm.",
+    "Khi thấy một nhu cầu, hỏi mình có thể làm gì ngay thay vì đẩy cho người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chỉ có năm chiếc bánh",
+   "chu_de": "Chúa không đòi nhiều; Người đòi ta trao cho Người phần ít ỏi đang có.",
+   "loi_chua_nen": {
+    "ref": "Mt 14,17",
+    "doan": "gospel",
+    "trich": "Ở đây chúng con chỉ có năm chiếc bánh và hai con cá"
+   },
+   "luan_de": "Trước nhu cầu quá lớn, ta dễ viện cớ mình chẳng có gì.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đưa cho Người, đừng giữ",
+     "giai_thich": "Phần ít ỏi đặt vào tay Chúa trở thành ích lợi cho nhiều người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/006.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "hãy đưa cho Ngài để Ngài làm phép lạ giúp ích cho nhiều người",
+       "sha256": "3f32e85250e58d5ea64b96fd951832746242c39ac0595d30fdbc03ec6b0d9766",
+       "bam_dong": "db5c121c03bfe1b8eed3ffc678d44757e5cc961c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa muốn ta cộng tác",
+     "giai_thich": "Người có thể làm mọi sự, nhưng muốn khởi đi từ đóng góp của con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/090.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Mỗi phép lạ luôn là sự cộng tác quảng đại của con người",
+       "sha256": "36159dce0294e1bae698d27cb0e8282f6a34194d7d41c9a17db3e8138a38f32d",
+       "bam_dong": "817e6c957e0c556a44d120c14cb78d7dda8b08e8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/096.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Thiên Chúa muớn chúng ta dự phần vào việc Ngài làm",
+       "sha256": "bc983046108ede1558ab079fb455c32c87c0a671d9fc6a20dcfc99ebe88defc1",
+       "bam_dong": "3016d6cedf502fcefbd9d849386b14592702213d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Điều trong tầm tay",
+     "giai_thich": "Không chờ làm việc lớn; bắt đầu từ khả năng hiện có.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "phải biết cho những gì nằm trong tầm tay, nằm trong khả năng của mình",
+       "sha256": "38b3fe07bb88ed357b67a6ad1328b6cb421a287e7431caed75700e444d66d18a",
+       "bam_dong": "95ba7b04a9079761cea62f74b90824c8940539bc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng đợi có dư",
+     "giai_thich": "Tình yêu cho ngay cả khi mình còn thiếu, cho cả công sức và thời giờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/012.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Tình yêu không đợi phải có đủ, có dư mới cho",
+       "sha256": "bf17a7a1541f2a7fd5157e0e5cb8418d4cabc3dd631441064bdf49f467c6252e",
+       "bam_dong": "f4d540025d9fcb9768af615628b130f7ddf7e6c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/009.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Chúa không bảo chờ \"lúc khác\"",
+       "sha256": "f21ae11e06f629194c136f4be500a349b4fae40207403bb3581d2df833bed60d",
+       "bam_dong": "ab0dc0b629ee2d2c12f38f2d61391c2853052d04"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Một người cũng đổi được cục diện",
+     "giai_thich": "Cùng với Đức Giêsu, một người quảng đại có thể làm khác đi cả hoàn cảnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/082.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "một người cũng có thể thay đổi được cục diện",
+       "sha256": "736effd1794a2affec8e5bc636b7d53d13c904b6a620b2eaf1730a722134576c",
+       "bam_dong": "2b6ec719d28edf6849af1a71990525c93d624270"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người không tiền trong Is 55 vẫn được mời; phần nhỏ của ta cũng nhận được dư dật từ Chúa.",
+   "su_diep": "Ít trong tay mình, đủ trong tay Chúa.",
+   "ap_dung": [
+    "Chọn một khả năng hoặc một giờ trong tuần để dành cho việc chung của giáo xứ.",
+    "Dạy trẻ trong nhà chia một phần quà cho bạn đang thiếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Tấm bánh bẻ ra trên bàn thờ và giữa đời",
+   "chu_de": "Đón nhận Bánh Thánh Thể thì cũng phải để mình được bẻ ra và trao đi.",
+   "loi_chua_nen": {
+    "ref": "Mt 14,19",
+    "doan": "gospel",
+    "trich": "Người cầm lấy năm chiếc bánh và hai con cá, ngước mắt lên trời, đọc lời chúc tụng, bẻ ra và trao cho các môn đệ"
+   },
+   "luan_de": "Những cử chỉ trong hoang địa báo trước bữa Tiệc Ly.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phép lạ hướng về Thánh Thể",
+     "giai_thich": "Cầm lấy, chúc tụng, bẻ ra, trao ban: Đức Giêsu chuẩn bị cho dân hiểu quà tặng lớn hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/018.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ðộng từ \"trao cho\", được Chúa dùng để nói đến sứ vụ của Ngài là trao ban",
+       "sha256": "be916263c481775091a58659c743350a5241b2ef7c36e03d2bdbc017cd6f2a36",
+       "bam_dong": "7a1edfa856d2d36febc80b0d83228c1e68d569ed"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1335",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nuôi sống linh hồn",
+     "giai_thich": "Thánh Thể là lương thực đi đường, giúp ta nhận ra Chúa trong anh chị em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "nhất là nhìn thấy Người trong anh chị em chúng ta",
+       "sha256": "f21ae11e06f629194c136f4be500a349b4fae40207403bb3581d2df833bed60d",
+       "bam_dong": "1dd17dc202203e3dbbaacd12c3f4ad9dd8214188"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1391-1401",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận rồi phải chia",
+     "giai_thich": "Bánh Hằng Sống không để giữ riêng; rước lễ đưa ta đến chỗ chia sẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/014.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "chúng ta không thể giữ lấy cho riêng mình",
+       "sha256": "26d8a4e9170bac3f5ba9b7542cdfc10a019da2fc43c4ba6f0afb4fb71bf1e72d",
+       "bam_dong": "364355c97d51afa94d00c67661a2fc8756c3e6f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/077.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "mỗi bữa tiệc Thánh Thể phải trả chúng ta về những bổn phận chia sẻ trong tình huynh đệ",
+       "sha256": "06f68870863179daf3de426e703640324d53cc83888921857ccf849db48c3da4",
+       "bam_dong": "f0027333c8aa9527c357bb48c29e839af169f26d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi người đều có phần",
+     "giai_thich": "Người có trách nhiệm, kể cả cha mẹ, dẫn người mình coi sóc đến bàn tiệc Mình Chúa và Lời Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/074.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "giáo dân cũng được tham dự vào theo cách thế riêng",
+       "sha256": "35aec9d9d0285b948383671d3ea3ad5a9eb73dfdbdc77a38bbe0074b190abd3d",
+       "bam_dong": "8a0f8a89d50b0beb45370c94893ee3b8c32c3637"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 55 hứa một giao ước vĩnh cửu và bữa ăn không mất tiền; Đức Kitô thực hiện nơi bàn tiệc của Người.",
+   "su_diep": "Thánh lễ kết thúc ở nhà thờ và tiếp tục nơi bàn ăn của người nghèo.",
+   "ap_dung": [
+    "Dọn lòng trước khi rước lễ, rồi chọn một người cụ thể để chia sẻ trong tuần.",
+    "Xin thừa tác viên đem Mình Thánh đến cho người ốm không tới nhà thờ được."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ai tách được chúng ta khỏi Đức Kitô?",
+   "chu_de": "Đói khát, gian truân không tách được ta khỏi tình yêu Chúa; chỉ ta mới tự rời xa Người.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,35",
+    "doan": "secondReading",
+    "trich": "ai sẽ tách biệt chúng ta ra khỏi lòng yêu mến của Ðức Kitô được?"
+   },
+   "luan_de": "Khi khổ, người ta dễ tưởng Chúa đã quên mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu bất khuất",
+     "giai_thich": "Chính trong lúc ta yếu, tình yêu của Đức Kitô giữ ta đứng vững.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/076.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chính tình yêu bất khuất của Người khiến chúng ta không chịu thua",
+       "sha256": "fa1b0868fdf62c0d7264a156e72b42addee5b4b33469718d36e12dd80c24e36a",
+       "bam_dong": "408f0123553e83d9f95c5e94c8b4d862f12bd348"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trung thành vô biên",
+     "giai_thich": "Thánh Phaolô tin vì đã cảm nghiệm mình được yêu, nên dám tín thác giữa mọi thử thách.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/022.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "tình yêu vững bền, trung thành, vô biên và vĩnh cửu",
+       "sha256": "0545bf0200f453ac8b6197194e1acae2e22f1dd47265b0e8ec3d328c507c38c7",
+       "bam_dong": "878e322b1454710268011d2a232d54f29c33139a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phần của ta",
+     "giai_thich": "Không sức mạnh bên ngoài nào thắng được, nếu ta còn thật lòng yêu mến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/011.md",
+       "dong": [
+        140,
+        140
+       ],
+       "trich": "Nếu chúng ta thực lòng yêu mến Chúa thì không",
+       "sha256": "1b82fa5b96e713ca55e3b265c6fc86b3330ed95e6404076adb82f6abd199a527",
+       "bam_dong": "73b6bba2435ed8cce840c1ffb2a656d7eff5d983"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón lấy rồi sống xứng đáng",
+     "giai_thich": "Rước Mình Thánh là đón tình yêu ấy, để sống không tội lỗi và góp xây hạnh phúc cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-A/076.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "đời sống chúng ta không những không tội lỗi mà còn có nhiều đóng góp xây dựng hạnh phúc cho mọi người",
+       "sha256": "fa1b0868fdf62c0d7264a156e72b42addee5b4b33469718d36e12dd80c24e36a",
+       "bam_dong": "95ee136e2eddf95b107147ba83dba54bbdc8f82c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1391-1401",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người được yêu như thế có thể nghe lời mời của Is 55 và đến cùng Chúa dù tay trắng.",
+   "su_diep": "Tin mình được yêu thì đủ sức đi qua ngày khó.",
+   "ap_dung": [
+    "Khi gặp chuyện buồn, đọc lại Rm 8,38-39 thay lời cầu nguyện.",
+    "Nói một lời nâng đỡ với người đang nghĩ mình bị Chúa bỏ rơi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5180-A/loi-chua.json",
+  "sha256": "10f7aaa7beb5e14314ced44a2c32c1956c861af4e130b3850352c024ca506ed9",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 44,
+  "so_doc_lap": 42,
+  "van_tay": "d5eab660b3b1d7a028470c5ed3a3a2f4c8400b3b17237ac67180f94a8bd7d256"
+ },
+ "van_tay_nguon": "55847f9d3685637e45a4604b3873572565301b4363bc700d22708e0451b7ee70",
+ "ghi_luc": "2026-12-27T23:55:17.449Z"
+}
