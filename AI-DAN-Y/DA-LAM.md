@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T01:19:07.094Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T01:19:33.502Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 473.
 
@@ -83,7 +83,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3024 | Thứ Năm tuần II Mùa Chay | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-11 |
 | 3025 | Thứ Sáu tuần II Mùa Chay | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-11 |
 | 3026 | Thứ Bảy tuần II Mùa Chay | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-11 |
-| 3030-A | Chúa Nhật III Mùa Chay — Năm A | ✅ Xong | 5 | 21 | 90 | draft: 5 | 2026-12-27 |
+| 3030-A | Chúa Nhật III Mùa Chay — Năm A | ✅ Xong | 5 | 21 | 90 | da-duyet: 5 | 2026-12-27 |
 | 3030-B | Chúa Nhật III Mùa Chay — Năm B | ✅ Xong | 5 | 23 | 51 | da-duyet: 5 | 2026-12-11 |
 | 3030-C | Chúa Nhật III Mùa Chay | ✅ Xong | 5 | 25 | 57 | da-duyet: 5 | 2026-12-26 |
 | 3031 | Thứ Hai tuần III Mùa Chay | ✅ Xong | 3 | 12 | 22 | da-duyet: 3 | 2026-12-11 |
@@ -92,7 +92,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3034 | Thứ Năm tuần III Mùa Chay | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-11 |
 | 3035 | Thứ Sáu tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
 | 3036 | Thứ Bảy tuần III Mùa Chay | ✅ Xong | 3 | 12 | 12 | da-duyet: 3 | 2026-12-11 |
-| 3040-A | Chúa Nhật IV Mùa Chay — Năm A | ✅ Xong | 5 | 20 | 43 | draft: 5 | 2026-12-27 |
+| 3040-A | Chúa Nhật IV Mùa Chay — Năm A | ✅ Xong | 5 | 20 | 43 | da-duyet: 5 | 2026-12-27 |
 | 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | da-duyet: 4 | 2026-12-11 |
 | 3040-C | Chúa Nhật IV Mùa Chay | ✅ Xong | 5 | 25 | 39 | da-duyet: 5 | 2026-12-26 |
 | 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | da-duyet: 3 | 2026-12-11 |
@@ -101,7 +101,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3044 | Thứ Năm tuần IV Mùa Chay | ✅ Xong | 3 | 15 | 29 | da-duyet: 3 | 2026-12-11 |
 | 3045 | Thứ Sáu tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 25 | da-duyet: 3 | 2026-12-11 |
 | 3046 | Thứ Bảy tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 23 | da-duyet: 3 | 2026-12-11 |
-| 3050-A | Chúa Nhật V Mùa Chay — Năm A | ✅ Xong | 5 | 21 | 66 | draft: 5 | 2026-12-27 |
+| 3050-A | Chúa Nhật V Mùa Chay — Năm A | ✅ Xong | 5 | 21 | 66 | da-duyet: 5 | 2026-12-27 |
 | 3050-B | Chúa Nhật V Mùa Chay — Năm B | ✅ Xong | 5 | 22 | 60 | da-duyet: 5 | 2026-12-11 |
 | 3050-C | Chúa Nhật V Mùa Chay | ✅ Xong | 5 | 25 | 49 | da-duyet: 5 | 2026-12-26 |
 | 3051 | Thứ Hai tuần V Mùa Chay | ✅ Xong | 3 | 11 | 7 | da-duyet: 3 | 2026-12-11 |
@@ -110,7 +110,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | da-duyet: 5 | 2026-12-11 |
 | 3055 | Thứ Sáu tuần V Mùa Chay | ✅ Xong | 5 | 20 | 19 | da-duyet: 5 | 2026-12-26 |
 | 3056 | Thứ Bảy tuần V Mùa Chay | ✅ Xong | 4 | 12 | 17 | da-duyet: 4 | 2026-12-15 |
-| 3060-A | Chúa Nhật Lễ Lá — Năm A | ✅ Xong | 5 | 20 | 72 | draft: 5 | 2026-12-27 |
+| 3060-A | Chúa Nhật Lễ Lá — Năm A | ✅ Xong | 5 | 20 | 72 | da-duyet: 5 | 2026-12-27 |
 | 3060-B | Chúa Nhật Lễ Lá (Thương khó Chúa Giêsu) | ✅ Xong | 5 | 21 | 49 | da-duyet: 5 | 2026-12-15 |
 | 3060-C | Chúa Nhật Lễ Lá - Tưởng niệm cuộc Thương Khó | ✅ Xong | 5 | 21 | 33 | da-duyet: 5 | 2026-12-26 |
 | 3061 | Thứ Hai Tuần Thánh | ✅ Xong | 5 | 15 | 25 | da-duyet: 5 | 2026-12-15 |
@@ -170,7 +170,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5014-I-II | Thứ Năm Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 15 | da-duyet: 5 | 2026-12-04 |
 | 5015-I-II | Thứ Sáu Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 15 | da-duyet: 4 | 2026-12-04 |
 | 5016-I-II | Thứ Bảy Tuần I Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-04 |
-| 5020-A | Chúa Nhật II Thường Niên — Năm A | ✅ Xong | 4 | 13 | 83 | draft: 4 | 2026-12-27 |
+| 5020-A | Chúa Nhật II Thường Niên — Năm A | ✅ Xong | 4 | 13 | 83 | da-duyet: 4 | 2026-12-27 |
 | 5020-B | Chúa Nhật II Mùa Thường Niên — Năm B | ✅ Xong | 4 | 19 | 39 | da-duyet: 4 | 2026-12-04 |
 | 5020-C | Chúa nhật II Thường niên (năm C) | ✅ Xong | 5 | 23 | 27 | da-duyet: 5 | 2026-12-22 |
 | 5021-I-II | Thứ Hai Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 14 | da-duyet: 3 | 2026-12-04 |
@@ -179,7 +179,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5024-I-II | Thứ Năm Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-04 |
 | 5025-I-II | Thứ Sáu Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 17 | da-duyet: 3 | 2026-12-04 |
 | 5026-I-II | Thứ Bảy Tuần II Mùa Thường Niên | ✅ Xong | 3 | 12 | 20 | da-duyet: 3 | 2026-12-04 |
-| 5030-A | Chúa Nhật III Thường Niên — Năm A | ✅ Xong | 5 | 15 | 96 | draft: 5 | 2026-12-27 |
+| 5030-A | Chúa Nhật III Thường Niên — Năm A | ✅ Xong | 5 | 15 | 96 | da-duyet: 5 | 2026-12-27 |
 | 5030-B | Chúa Nhật III Thường Niên — Năm B (Chúa Nhật Lời Chúa) | ✅ Xong | 5 | 16 | 43 | da-duyet: 5 | 2026-12-04 |
 | 5030-C | Chúa Nhật III Thường Niên (Chúa Nhật Lời Chúa) — Năm C | ✅ Xong | 5 | 20 | 43 | da-duyet: 5 | 2026-12-24 |
 | 5031-I-II | Thứ Hai tuần III Thường Niên | ✅ Xong | 4 | 20 | 15 | da-duyet: 4 | 2026-12-21 |
@@ -188,7 +188,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | da-duyet: 5 | 2026-12-04 |
 | 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-04 |
 | 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-04 |
-| 5040-A | Chúa Nhật IV Thường Niên — Năm A | ✅ Xong | 5 | 15 | 62 | draft: 5 | 2026-12-27 |
+| 5040-A | Chúa Nhật IV Thường Niên — Năm A | ✅ Xong | 5 | 15 | 62 | da-duyet: 5 | 2026-12-27 |
 | 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | da-duyet: 4 | 2026-12-11 |
 | 5040-C | Chúa Nhật 4 Thường Niên năm C | ✅ Xong | 5 | 20 | 49 | da-duyet: 5 | 2026-12-26 |
 | 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | da-duyet: 4 | 2026-12-10 |
@@ -197,7 +197,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5044-I-II | Thứ Năm Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 18 | 17 | da-duyet: 5 | 2026-12-10 |
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
 | 5046-I-II | Thứ Bảy tuần 4 Thường Niên | ✅ Xong | 5 | 17 | 14 | da-duyet: 5 | 2026-12-26 |
-| 5050-A | Chúa Nhật V Thường Niên — Năm A | ✅ Xong | 5 | 20 | 47 | draft: 5 | 2026-12-27 |
+| 5050-A | Chúa Nhật V Thường Niên — Năm A | ✅ Xong | 5 | 20 | 47 | da-duyet: 5 | 2026-12-27 |
 | 5050-C | Chúa Nhật 5 Thường Niên năm C | ✅ Xong | 5 | 19 | 30 | da-duyet: 5 | 2026-12-26 |
 | 5051-I-II | Thứ Hai tuần 5 Thường Niên | ✅ Xong | 5 | 18 | 22 | da-duyet: 5 | 2026-12-26 |
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
@@ -205,7 +205,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5054-I-II | Thứ Năm tuần 5 Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-12-26 |
 | 5055-I-II | Thứ Sáu tuần 5 Thường Niên | ✅ Xong | 5 | 20 | 16 | da-duyet: 5 | 2026-12-26 |
 | 5056-I-II | Thứ Bảy tuần 5 Thường Niên | ✅ Xong | 5 | 20 | 24 | da-duyet: 5 | 2026-12-26 |
-| 5060-A | Chúa Nhật VI Thường Niên — Năm A | ✅ Xong | 5 | 18 | 29 | draft: 5 | 2026-12-27 |
+| 5060-A | Chúa Nhật VI Thường Niên — Năm A | ✅ Xong | 5 | 18 | 29 | da-duyet: 5 | 2026-12-27 |
 | 5060-C | Chúa Nhật 6 Thường Niên – Năm C | ✅ Xong | 5 | 20 | 38 | da-duyet: 5 | 2026-12-26 |
 | 5061-I-II | Thứ Hai tuần 6 Thường Niên | ✅ Xong | 5 | 20 | 22 | da-duyet: 5 | 2026-12-26 |
 | 5062-I-II | Thứ Ba tuần 6 Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-12-26 |
@@ -422,7 +422,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80311 | Thánh Martinô Porres, tu sĩ | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
-| 80602 | Thánh Phaolô Miki và các bạn tử đạo | ✅ Xong | 2 | 6 | 1 | draft: 2 | 2026-12-27 |
+| 80602 | Thánh Phaolô Miki và các bạn tử đạo | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-27 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80710 | Đức Mẹ Mân Côi (7/10) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-21 |
