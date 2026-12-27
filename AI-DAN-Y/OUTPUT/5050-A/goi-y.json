@@ -1,0 +1,746 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5050-A",
+ "celebrationCode": "5050",
+ "ten_le": "Chúa Nhật V Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": "Đã đọc đủ 6 gói của 5050-A. Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE A — Fifth Sunday in Ordinary Time (782; 2044-2046; 2443-2449; 1243; 272)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5050-A/055.md",
+   "ly_do": "Chú giải tiếng Anh ngắn, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5050-A/057.md",
+   "ly_do": "Chú giải tiếng Anh ngắn, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5050-A/059.md",
+   "ly_do": "Chú giải tiếng Anh ngắn, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5050-A/073.md",
+   "ly_do": "Truyện một vị tử đạo, không chú giải bài đọc."
+  },
+  {
+   "duong_dan": "5050-A/081.md",
+   "ly_do": "Lời dẫn lễ và lời nguyện tiếng Anh."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Một dân được thắp sáng để soi cho đời",
+   "chu_de": "Dân Thiên Chúa nhận ánh sáng Đức Kitô khi chịu Phép Rửa và được sai làm muối, ánh sáng bằng đời sống, lòng thương người nghèo và sự khôn ngoan của Thập giá.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,14",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Các con là sự sáng thế gian"
+   },
+   "luan_de": "Muối và ánh sáng là căn tính chung của Hội Thánh: được ban cho trong Phép Rửa và lộ ra trong cách sống trước mặt mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cả cộng đoàn là thành trên núi",
+     "giai_thich": "Chúa nói \"các con\": không phải vài cá nhân xuất sắc mà cả dân Người. Hội Thánh, từ giáo phận đến xóm đạo, được đặt ở chỗ ai cũng nhìn thấy để dẫn người ta đến Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Một thành phố xây dựng trên núi, không thể che giấu được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/066.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Hội Thánh luôn phải là ánh sáng dẫn đường cho muôn dân đến gặp Thiên Chúa là nguồn sáng.",
+       "sha256": "16bf3767b3a93f3f4f14e3b506a6cf2752fbcd9df3659057407af609d7b5bbc7",
+       "bam_dong": "b4d0595386de7012e4029d13b47f1b24e8d90427"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "782",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời sống là lời rao giảng",
+     "giai_thich": "Nói về Tin Mừng mà sống ngược lại thì lời nói mất sức thuyết phục. Sự công bình, trung thực, thủy chung của người tín hữu là điều người chung quanh đọc trước tiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Sự sáng của các con cũng phải chiếu giãi ra trước mặt thiên hạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/094.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Nếu đời sống của ta ngược lại với Tin Mừng, làm sao ta có thể làm \"muối cho đời\" để đời khỏi hư hỏng được? làm sao ta có thể làm cho đời tốt đẹp lên được?",
+       "sha256": "229d28f22baf4357a5d255cee76ff1b3ce30189e7bca77d7d5913331bb794a1f",
+       "bam_dong": "42158bc4b527325d960dfeb80aea42b85b5e0a2d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2044-2046",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sáng lên khi chia bánh cho người đói",
+     "giai_thich": "Isaia nói rõ lúc nào ánh sáng bừng lên: khi ta chia cơm, mở cửa, cho áo, thôi nói xấu và đe dọa. Người nghèo không đứng ngoài đức tin; họ là chỗ đức tin lộ ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,7",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Hãy chia bánh của ngươi cho kẻ đói, hãy tiếp nhận vào nhà ngươi những kẻ bất hạnh không nhà ở"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/062.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "không gương sáng nào sáng bằng tình thương ; không việc làm nào chiếu sáng bằng việc yêu thương.",
+       "sha256": "ad2083745377d07b5f2a3922dc832327f176cfc96c9c2cb3ca0fb1bcdc1298f4",
+       "bam_dong": "73d79d036e58d285bc1b4184630401c9b39de8ef"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2443-2449",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngọn nến nhận trong Phép Rửa",
+     "giai_thich": "Cây nến thắp từ nến Phục sinh nhắc rằng ta không tự mình sáng. Người đã được Đức Kitô chiếu soi thì đi trong ánh sáng ấy và trao lại cho con cái, cho người chung quanh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,15",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "người ta cũng không thắp đèn rồi để dưới đáy thùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/064.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngày chịu phép Rửa tội; chúng ta được trao cây nến sáng, thắp từ ngọn nến Phục sinh biểu hiệu Đức Kitô sống lại, để chúng ta đi trong ánh sáng và soi sáng mọi người mọi nơi.",
+       "sha256": "ea9367de41dda8d285f88cfd0bd4cf1c2c77e4734acf548552ce4c0707c72b1d",
+       "bam_dong": "7024baea33ebb0ceb5333d81f6d5ce03ecc7e7fe"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1243",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khôn ngoan của Thập giá",
+     "giai_thich": "Phaolô không muốn biết gì ngoài Đức Kitô chịu đóng đinh. Vị mặn của Kitô hữu không phải sự khôn khéo hơn người, mà là tình yêu dám chịu thiệt của Đấng đã hiến mạng.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 2,2",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "tôi không cho là tôi biết điều gì khác giữa anh em, ngoài Chúa Giêsu Kitô chịu đóng đinh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/064.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "điều mà thánh Phaolô gọi là sự khôn ngoan là sức mạnh của Thiên Chúa. Đó chính là Thánh giá Chúa Kitô.",
+       "sha256": "ea9367de41dda8d285f88cfd0bd4cf1c2c77e4734acf548552ce4c0707c72b1d",
+       "bam_dong": "c270a19bf5e68783dea04c5467b0964f8a4b9aa6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "272",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 58 chỉ việc phải làm để ánh sáng bừng lên; Tv 111 ca ngợi người công chính như ánh sáng; 1 Cr 2 cho thấy nguồn sức mạnh là Thập giá.",
+   "su_diep": "Được thắp sáng là để soi cho người khác.",
+   "ap_dung": [
+    "Nhớ lại ngày Rửa tội và cây nến đã nhận; đọc lại lời hứa Rửa tội trong gia đình.",
+    "Giáo xứ chọn một việc chung giúp người nghèo trong khu vực."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Muối: tan đi mà không lạt",
+   "chu_de": "Người môn đệ hiện diện khiêm nhường, quên mình giữa đời mà vẫn giữ vị mặn nhờ gắn bó với Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,13",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Các con là muối đất. Nếu muối đã lạt, người ta biết lấy gì mà ướp cho mặn lại?"
+   },
+   "luan_de": "Muối có ích khi vừa hòa vào thức ăn vừa còn là muối: ở giữa đời, không tách biệt, cũng không tan loãng vào thói đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhỏ bé và âm thầm",
+     "giai_thich": "Không ai khen hạt muối trên bàn tiệc, nhưng thiếu nó mọi món đều nhạt. Phần lớn việc tốt của người Kitô hữu cũng vậy: ở vai phụ, chẳng ai để ý.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Các con là muối đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/084.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hạt muối thật bé nhỏ. Chẳng ai chú ý tới sự hiện diện của nó. Bên cạnh thịt, cá, rau cỏ, muối chỉ đóng vai phụ.",
+       "sha256": "94a81153ab75505db5369d77be3cfd66a27488fa8057d2eec25ca15c823e5055",
+       "bam_dong": "9521d20452666018294eab5da68b59b2c227b850"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tan ra mới thấm được",
+     "giai_thich": "Muối đóng cục nằm yên thì chẳng ướp được gì. Đến với người khác đòi mất thời giờ, mất phần hơn, bớt cái tôi; chính lúc ấy sự hiện diện mới có ích.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,10",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "khi ngươi hy sinh cho người đói rách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/084.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chỉ khi tan biến đi, hoà tan vào thịt, cá, rau cỏ, muối mới có ích lợi.",
+       "sha256": "94a81153ab75505db5369d77be3cfd66a27488fa8057d2eec25ca15c823e5055",
+       "bam_dong": "95a506d37008e11ee2f3e00427dd86db0577d486"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hòa đồng mà không đánh mất mình",
+     "giai_thich": "Sống giữa mọi người không có nghĩa là ai sao tôi vậy. Giữ vị mặn là giữ tinh thần các mối phúc và trung tín với Tin Mừng, ngay khi chung quanh làm khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Muối đó không còn sử dụng vào việc chi nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/082.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phải giữ cho mình đừng bị lạt đi, phải giữ được vị mặn là sống Bát Phúc và trung tín với chính mình, với sứ điệp Phúc Âm.",
+       "sha256": "67ac2bb141e844dcd3534706b9f7f5f08d8197c241a19bacd7d72e2391f19e51",
+       "bam_dong": "1486e0b040d46e6bc479346c46e937281f47c296"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vị mặn đến từ sự gắn bó với Đức Kitô",
+     "giai_thich": "Chúng ta không khác người nhờ bản tính tốt hơn. Muối lạt khi đời ta không còn quy chiếu về Người; cầu nguyện và Thánh Thể là kho muối phải trở lại mỗi ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,13",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "người ta biết lấy gì mà ướp cho mặn lại?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/061.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chúng ta ra lạt khi không còn liên kết với Đức Kitô, khi không còn qui chiếu về Ngài",
+       "sha256": "37e25b9f1064be213f41554ee7b4ee5f2525795891a6f2a4caa76bffbc50cc43",
+       "bam_dong": "9e995bf84b6f82592616b2380cd99420edd8891b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời \"khi ngươi hy sinh cho người đói rách\" (Is 58) nói cùng một điều với hạt muối hòa tan.",
+   "su_diep": "Ở giữa đời, đừng nhạt đi.",
+   "ap_dung": [
+    "Làm một việc phục vụ trong nhà mà không nói cho ai biết.",
+    "Chỉ ra một thói quen đang làm mình \"giống hệt mọi người\" theo hướng xấu và bỏ nó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người yếu đuối vẫn phản chiếu được ánh sáng",
+   "chu_de": "Ánh sáng không phải tài giỏi của ta: Chúa chiếu qua người yếu hèn để người ta tôn vinh Cha.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 2,3",
+    "doan": "secondReading",
+    "nam": "A",
+    "trich": "Phần tôi, chính trong sự yếu hèn, sợ hãi và run rẩy mà tôi đã đến với anh em"
+   },
+   "luan_de": "Không cần hoàn hảo mới làm chứng được; chỉ cần để việc Chúa làm nơi mình được nhìn thấy và đừng giành lấy vinh quang.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự yếu kém không làm ngọn đèn vô dụng",
+     "giai_thich": "Phaolô đến Côrintô sau thất bại, run sợ, vậy mà đức tin đã nảy sinh. Quyền năng Thần Khí lộ rõ ở nơi con người không còn chỗ để khoe.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 2,4",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "lời tôi nói và việc tôi rao giảng không dựa vào những lời quyến rũ của sự khôn ngoan loài người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/076.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Một người yếu kém, sợ sệt và run rẩy mà lôi cuốn thính giả được như vậy quả là một bằng chứng xác thực của Thần Khí và quyền năng Thiên Chúa.",
+       "sha256": "212fbb8625a928f6b8ae58b1d5e2707189f533d4e06c7ce8868bf8228a8ae88f",
+       "bam_dong": "cabe783255551b3778a553634cdd97e3744584b8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vết thương được chữa thành lời chứng",
+     "giai_thich": "Người từng hận thù mà học được tha thứ, người từng nô lệ tiền bạc mà được giải thoát: nhìn thấy thế, kẻ khác hiểu mình cũng còn hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,8",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "sự sáng của ngươi tỏ rạng như hừng đông, các vết thương của ngươi sẽ lành nhanh chóng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/063.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Nhưng nếu bạn là một người yếu đuối mà Thiên Chúa làm cho mạnh mẽ, một kẻ tội lỗi mà Thiên Chúa cứu độ",
+       "sha256": "47588008f10e547ea45e3f64c9c2fb2783ee5a9b99ed805110244b8115ece93b",
+       "bam_dong": "1d1240eaaea2a978de1b88a51ddb138332383441"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng để người ta lầm ta với nguồn sáng",
+     "giai_thich": "Việc đạo đức có thể thành nơi tôn cái tôi. Chúa Giêsu đặt đích rõ ràng: để người ta ngợi khen Cha, không phải ngợi khen người cầm đèn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "để họ xem thấy những việc lành của các con mà ngợi khen Cha các con trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/088.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Làm sao để họ không lầm Ánh sáng đích thực là Chúa Giêsu với những tia sáng leo lét là chúng ta.",
+       "sha256": "a6524c52de6996e3518115426b1acf859bbe700b46d0cfdebea82252c6839db9",
+       "bam_dong": "d1745045d53eb5f76ded7fadd6f2e856a6016ff0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II là chìa khóa để đọc Tin Mừng: người môn đệ sáng nhờ Đấng chịu đóng đinh chứ không nhờ tài khéo.",
+   "su_diep": "Đèn đất vẫn soi được cả nhà.",
+   "ap_dung": [
+    "Kể khiêm tốn cho một người đang nản một điều Chúa đã nâng đỡ mình.",
+    "Khi được khen, thầm dâng lời khen ấy cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đèn không chỉ sáng trong nhà thờ",
+   "chu_de": "Đức tin được đem ra gia đình, nơi làm việc và xã hội bằng công bằng và bác ái.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,15",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "đặt nó trên giá đèn, hầu soi sáng cho mọi người trong nhà"
+   },
+   "luan_de": "Kinh lễ nuôi ngọn đèn, nhưng chỗ ngọn đèn phải tỏa sáng là đời thường, bắt đầu từ những người ở gần nhất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống đạo ngoài khuôn viên nhà thờ",
+     "giai_thich": "Ngọn đèn giữa trưa nắng chẳng giúp ai. Nếu chỉ biết có mình, có nhà thờ, có giờ cầu nguyện thì ánh sáng chưa đến được chỗ đang tối.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,14",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Các con là sự sáng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/090.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đời sống đạo của chúng ta cũng thế, nếu chúng ta chỉ biết có mình, có nhà thờ, có những buổi cầu nguyện mà không đem ra sống với xã hội thì chưa phải là ánh sáng trần gian mà Thiên Chúa muốn",
+       "sha256": "1b40bee4eb51adced939e23beee218746a6a2cc7c594b91739bd155a023ef8d2",
+       "bam_dong": "0ded027892f905a3e923d69e0bf19e7076659e2f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đạo đức mà thiếu công bằng là đèn tắt",
+     "giai_thich": "Đi lễ, đọc kinh nhiều mà buôn bán gian lận, đối xử bất công thì người chung quanh không thấy gì để ca ngợi Thiên Chúa. Isaia đặt việc loại bỏ áp bức ngay bên việc đạo.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,9",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Nếu ngươi loại bỏ khỏi ngươi xiềng xích, cử chỉ hăm doạ, lời nói xấu xa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/083.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Nhiều người tưởng rằng việc lành phúc đức chỉ là những việc đạo đức đối với Chúa, như đọc kinh lần hạt, đi nhà thờ dự lễ, ăn chay kiêng thịt… Những việc ấy tuy rất tốt, nhưng nếu thiếu các việc lành đối với tha nhân như công bằng, bác ái thì cũng trở thành vô ích.",
+       "sha256": "203dd71af75fcefd43928faa106e86d2a1a5b83c24adfc25f9ee466ad41f4902",
+       "bam_dong": "22dbfd60fd5fdd58e2116f6b61b464d0a5b81874"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bắt đầu từ gia đình và sở làm",
+     "giai_thich": "Không cần đi xa hay làm việc lớn. Căn nhà, chỗ làm, cộng đoàn là chén canh cần muối, gian phòng cần đèn trước hết.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 111,5",
+       "doan": "psalms",
+       "nam": "A",
+       "trich": "Phước đức cho người biết xót thương và cho vay, biết quản lý tài sản mình theo đức công bình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/077.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "hãy bắt đầu từ chính gia đình ta, sở làm, cộng đoàn của ta.",
+       "sha256": "69637d5fa2d81c8df922480df862e41bd6c7f1df57eb78defb2209e49e4711c9",
+       "bam_dong": "c28c66366b1e4285749d71286df5ae67cdb05018"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Một gia đình tốt là một Tin Mừng",
+     "giai_thich": "Một mái nhà thuận hòa, trung thực, biết giúp hàng xóm thuyết phục hơn nhiều sách vở. Cha mẹ sống gương mẫu là cách truyền đức tin cho con.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,15",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "soi sáng cho mọi người trong nhà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/088.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Gương lành của gia đình đó chính là lời công bố mạnh mẽ nhất về Tin mừng hơn tất cả các sánh vở trên thế giới",
+       "sha256": "a6524c52de6996e3518115426b1acf859bbe700b46d0cfdebea82252c6839db9",
+       "bam_dong": "880aa9501c21c416fa14c6c7afa030af7852b625"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 58 và Tv 111 cùng gắn ánh sáng với công bình và lòng xót thương trong đời sống hằng ngày.",
+   "su_diep": "Đạo đi theo ta về nhà và đến chỗ làm.",
+   "ap_dung": [
+    "Rà lại một việc trong công việc, buôn bán chưa công bằng và sửa.",
+    "Gia đình dành một buổi tối không màn hình để nghe nhau và cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Thắp một ngọn đèn nhỏ cho người đang tối",
+   "chu_de": "Ánh sáng của Chúa đến với người đói, người cô đơn qua những cử chỉ cụ thể của tình thương.",
+   "loi_chua_nen": {
+    "ref": "Is 58,10",
+    "doan": "firstReading",
+    "nam": "A",
+    "trich": "ánh sáng của ngươi sẽ bừng lên trong bóng tối, và bóng tối sẽ trở thành như giữa ban ngày"
+   },
+   "luan_de": "Thay vì than trách bóng tối, mỗi người góp một đốm sáng: nhìn thấy người đang cần và làm ngay điều nhỏ mình làm được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đêm hay ngày tùy mắt ta thấy ai",
+     "giai_thich": "Câu chuyện vị thầy dạy môn đệ: còn chưa nhận ra người anh em khốn khó thì vẫn là đêm. Bước đầu của bác ái là chịu nhìn.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 58,7",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "nếu ngươi gặp một người trần truồng, hãy cho họ mặc đồ vào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/010.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Nếu các người không thấy  người anh em mình đang gặp khốn khó và giúp đỡ, thì đó là  đêm. Còn sống tình thương với họ đó là ngày",
+       "sha256": "70299c6742289c21162ede4f6200b87582b3025596cab3a4744745c5c78283fb",
+       "bam_dong": "2f755eac39953a33453bb42023ae42cf3f135628"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngọn đèn cho người già cô đơn",
+     "giai_thich": "Mẹ Têrêsa lau cây đèn bỏ quên trong căn nhà tối và thắp nó lên. Điều cụ già giữ lại không chỉ là ánh đèn mà là có người đã đến với mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 111,4",
+       "doan": "psalms",
+       "nam": "A",
+       "trich": "Trong u tối người xuất hiện như sự sáng soi kẻ lòng ngay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/021.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Mẹ lục lọi tìm ra chiếc đèn, lau chùi, mua dầu cho vào và đốt lên. Mặt cụ tươi tỉnh.",
+       "sha256": "175ebad4618684e4b25475589f4ac82eab884e330c5f0342a12329d56c5916f0",
+       "bam_dong": "23b726352d2382eee8498453d09abd3a70dc9ed3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gom những hạt muối nhỏ",
+     "giai_thich": "Một nụ cười, lời nhã nhặn, kiên nhẫn lắng nghe, tha thứ: ai cũng có sẵn. Nhiều hạt góp lại thì cả nhà, cả xóm đổi vị.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,16",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "họ xem thấy những việc lành của các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/092.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Những hạt muối nhỏ đó, những giọt dầu đó là những việc nho nhỏ mà chúng ta thực hiện trong đời sống hằng ngày: những nụ cười, lời nói nhã nhặn, lịch thiệp, những cử chỉ bác ái, khiêm nhường, kiên nhẫn, biết lắng nghe, tha thứ, biết nghĩ đến người khác",
+       "sha256": "8e67943dd87d905f1f248bbbea6b8eea1b042f7b6594cbfe7e2531b0434d1e04",
+       "bam_dong": "4a2c1c0c687f56c100772a9183b8c082dcbe4bba"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến chỗ đang cần ánh sáng",
+     "giai_thich": "Viện dưỡng lão, bệnh viện, những người đang bị đau khổ đè nặng đang chờ. Chúa gọi mỗi người một kiểu tùy hoàn cảnh và bậc sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 111,9",
+       "doan": "psalms",
+       "nam": "A",
+       "trich": "người ban phát và bố thí cho những kẻ nghèo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-A/091.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đem ánh sáng bình an hy vọng cho những tâm hồn cô đơn trong những viện dưỡng lão, hay những tâm hồn sầu khổ và bệnh tật trong các bệnh viện",
+       "sha256": "d3c43dbdde4c81d04f078db92e248375af5e36452d0e496e58382519e9c72558",
+       "bam_dong": "c808e778edc146f607d8c6f6e4d2d377025df170"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I và Đáp ca là khung cảnh tự nhiên cho hướng này: ánh sáng bừng lên khi chia sẻ.",
+   "su_diep": "Đừng chỉ rủa bóng tối, hãy thắp đèn.",
+   "ap_dung": [
+    "Thăm một người già, người bệnh trong tuần này.",
+    "Trích một khoản nhỏ đều đặn cho người thiếu ăn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5050-A/loi-chua.json",
+  "sha256": "e25139f435e923587527b627a80d7ac601bed51d5844c3adebe303e7bea55ace",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 47,
+  "so_doc_lap": 45,
+  "van_tay": "7857cd80f9ebf4e53f767ffb8703ba54b47be9ba7dd89feb055fb36d846dd5a0"
+ },
+ "van_tay_nguon": "fe7bcb680c34673d1b1f73ec544ed956d4aa41164b3c31fb96a0b8eabde06e08",
+ "ghi_luc": "2026-12-27T01:06:03.390Z"
+}
