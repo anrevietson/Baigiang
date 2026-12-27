@@ -56,12 +56,25 @@ export function resolveReadingSource(code, cycle) {
 
 /** Bản sao getReadings (readings.ts): chặn tổ hợp nguồn/chu kỳ không hợp lệ. */
 export function layBoBaiDoc(source, code, cycle) {
-  if (source === 'easterVigil') return undefined;
+  if (source === 'easterVigil') return boVongPhucSinh(code, cycle);
   if ((source === 'ordinary1' && cycle !== 'I') || (source === 'ordinary2' && cycle !== 'II') ||
     (source === 'sunday' && !['A', 'B', 'C'].includes(cycle)) ||
     (!['ordinary1', 'ordinary2', 'sunday'].includes(source) && cycle !== null)) return undefined;
   const d = nguonLoiChua(source);
   return source === 'sunday' ? d[code]?.[cycle] : d[code];
+}
+
+/**
+ * Lễ Vọng Phục Sinh lưu dạng danh sách "parts" (7 bài Cựu Ước + đáp ca, Thánh Thư + đáp ca) và Tin Mừng theo năm.
+ * Trải phẳng thành các khóa: firstReading/psalms (bài I), reading2…7 + psalm2…7, epistle + psalm8, gospel.
+ */
+function boVongPhucSinh(code, cycle) {
+  const d = nguonLoiChua('easterVigil')[code];
+  const gospel = d?.gospel?.cycles?.[cycle];
+  if (!gospel) return undefined;
+  const khoa = ['firstReading', 'psalms', ...[2, 3, 4, 5, 6, 7].flatMap((i) => [`reading${i}`, `psalm${i}`]), 'epistle', 'psalm8'];
+  if (d.parts.length !== khoa.length) throw new Error(`easterVigil.json: cần ${khoa.length} phần, có ${d.parts.length}`);
+  return { ...Object.fromEntries(d.parts.map((p, i) => [khoa[i], p])), gospel };
 }
 
 // ---------------- lịch: celebrationCode → readingCode ----------------
@@ -134,7 +147,11 @@ export function doiChieuThuMuc(tm) {
   return { thu_muc: tm, celebrationCode: p.ma, chu_ky: p.chuKy, cach, ghi_chu: ghiChu, bo };
 }
 
-export const DOAN_BAI_DOC = { firstReading: 'Bài đọc I', psalms: 'Đáp ca', secondReading: 'Bài đọc II', alleluia: 'Tung hô Tin Mừng', gospel: 'Tin Mừng' };
+export const DOAN_BAI_DOC = { firstReading: 'Bài đọc I', psalms: 'Đáp ca', secondReading: 'Bài đọc II', alleluia: 'Tung hô Tin Mừng', gospel: 'Tin Mừng',
+  // chỉ Lễ Vọng Phục Sinh
+  reading2: 'Bài đọc II', psalm2: 'Đáp ca II', reading3: 'Bài đọc III', psalm3: 'Đáp ca III', reading4: 'Bài đọc IV', psalm4: 'Đáp ca IV',
+  reading5: 'Bài đọc V', psalm5: 'Đáp ca V', reading6: 'Bài đọc VI', psalm6: 'Đáp ca VI', reading7: 'Bài đọc VII', psalm7: 'Đáp ca VII',
+  epistle: 'Thánh Thư', psalm8: 'Đáp ca Thánh Thư' };
 
 /** Danh sách thư mục bài giảng */
 export function dsThuMuc(root = LIB_ROOT) {

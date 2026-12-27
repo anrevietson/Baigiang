@@ -5,12 +5,12 @@ import { join } from 'node:path';
 import { createHash } from 'node:crypto';
 import { timThamChieu } from '../../TIM-KIEM/lib/kinh-thanh.mjs';
 import { boDau } from '../../TIM-KIEM/lib/tieng-viet.mjs';
-import { AI_DIR, LIB_ROOT, OUTPUT, REPORTS, NGUON, docJson, chuanVanBan, sha256 } from './chung.mjs';
+import { AI_DIR, LIB_ROOT, OUTPUT, REPORTS, NGUON, docJson, chuanVanBan, sha256, DOAN_BAI_DOC } from './chung.mjs';
 
 const sha1 = (s) => createHash('sha1').update(s).digest('hex');
 const LOAI_NGUON = ['kim-chi-nam-phu-luc', 'kim-chi-nam-nguyen-tac', 'bai-giang'];
 const TRANG_THAI = ['draft', 'da-duyet', 'can-sua', 'tu-choi'];
-const DOAN = ['firstReading', 'psalms', 'secondReading', 'alleluia', 'gospel'];
+const DOAN = Object.keys(DOAN_BAI_DOC);
 /** chuẩn để so trích dẫn: như chuanVanBan + bỏ ký hiệu Markdown */
 const chuanTrich = (s) => chuanVanBan(String(s ?? '').replace(/[*_#>`]/g, '')).replace(/\s*([,.;:!?])/g, '$1');
 
