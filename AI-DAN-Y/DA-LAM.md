@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T04:13:44.143Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T04:16:18.615Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 101 · ✅ Xong 491.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 100 · ✅ Xong 492.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -261,6 +261,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5114-I-II | Thứ Năm Tuần XI Mùa Thường Niên | ✅ Xong | 5 | 25 | 9 | da-duyet: 5 | 2026-12-18 |
 | 5115-I-II | Thứ Sáu tuần XI Thường niên | ✅ Xong | 5 | 20 | 17 | da-duyet: 5 | 2026-12-18 |
 | 5116-I-II | Thứ Bảy tuần XI Thường niên | ✅ Xong | 5 | 20 | 12 | da-duyet: 5 | 2026-12-18 |
+| 5120-A | Chúa Nhật XII Thường Niên A | ✅ Xong | 5 | 23 | 54 | draft: 5 | 2026-12-27 |
 | 5120-B | Chúa nhật XII Thường niên — Năm B | ✅ Xong | 5 | 23 | 26 | da-duyet: 5 | 2026-12-18 |
 | 5121-I-II | Thứ Hai tuần XII Thường niên | ✅ Xong | 5 | 23 | 18 | da-duyet: 5 | 2026-12-18 |
 | 5122-I-II | Thứ Ba tuần XII Thường niên | ✅ Xong | 5 | 23 | 19 | da-duyet: 5 | 2026-12-18 |
