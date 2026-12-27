@@ -1,0 +1,661 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5140-A",
+ "celebrationCode": "5140",
+ "ten_le": "Chúa Nhật XIV Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5140-A/012.md",
+   "ly_do": "Trùng 99% với 062"
+  },
+  {
+   "duong_dan": "5140-A/013.md",
+   "ly_do": "Trùng 100% với 050"
+  },
+  {
+   "duong_dan": "5140-A/041.md",
+   "ly_do": "Trùng 99% với 062"
+  },
+  {
+   "duong_dan": "5140-A/048.md",
+   "ly_do": "Trùng 96% với 079"
+  },
+  {
+   "duong_dan": "5140-A/055.md",
+   "ly_do": "Chỉ có lời dẫn lễ và lời nguyện"
+  },
+  {
+   "duong_dan": "5140-A/057.md",
+   "ly_do": "Chỉ có lời dẫn lễ và lời nguyện"
+  },
+  {
+   "duong_dan": "5140-A/066.md",
+   "ly_do": "Bài lễ cầu cho các linh hồn (02/11), khác ngày"
+  },
+  {
+   "duong_dan": "5140-A/077.md",
+   "ly_do": "Một câu tiếng Anh tóm tắt Rm 8, không có ý mới"
+  },
+  {
+   "duong_dan": "5140-A/086.md",
+   "ly_do": "Tài liệu nghi thức nhận chức, không phải bài giảng cho ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chỉ Con mới cho ta biết Cha",
+   "chu_de": "Đức Giêsu mở cho kẻ bé mọn tương quan của Người với Cha, mời họ học nơi Người và hứa sự sống nhờ Thần Khí.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,27",
+    "doan": "gospel",
+    "trich": "không ai biết Cha, trừ ra Con và kẻ Con muốn mạc khải cho"
+   },
+   "luan_de": "Biết Thiên Chúa là Cha không phải thành tích của trí tuệ mà là quà Đức Giêsu trao, để ta sống như con và được sống lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "“Biết” là hiệp thông",
+     "giai_thich": "Theo nghĩa Kinh Thánh, biết là cảm nghiệm và yêu mến. Nhờ Con, người bé mọn được bước vào tương quan giữa Cha và Con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/063.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "\" Biết \" ở đây đồng nghĩa với yêu mến",
+       "sha256": "0e9233b9d68e583eb3cc4b31826795adba249a3111dfd0fc53db8204d89b1b66",
+       "bam_dong": "8ec89f73be2f4ae06756114e34450a7975ac5996"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/079.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "họ bước vào tương quan với Chúa Cha và Chúa Con",
+       "sha256": "8b26b2df90f62727530f5fb7888e4f57f25a052f25446cc4ebf544ac67179144",
+       "bam_dong": "499e689fd0f8f5490bed2bdaf897ad85ee9695ad"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "238-242",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thưa “Lạy Cha” trong mọi cảnh huống",
+     "giai_thich": "Lời cầu của Chúa Giêsu trở thành lời cầu của ta: khi khó khăn, khi nghĩ đến cái chết, khi chịu bất công.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/069.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi đề nghị là chúng ta cầu nguyện như Chúa Giêsu đã làm với Cha của Ngài và Cha của chúng ta.",
+       "sha256": "8c991cf53232904e50b0b90db251a2e3425534f746cffb6b76ca9ba2a7113ba2",
+       "bam_dong": "95068250faf3ed6663a7b53550cdf5df79637a48"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Học nơi mầu nhiệm đời Người",
+     "giai_thich": "Chúa nói “hãy học cùng Ta”: hiền lành của Người thấy được qua cách Người yêu thương, nâng đỡ, không lên án.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 11,29",
+       "doan": "gospel",
+       "trich": "hãy học cùng Ta, vì Ta dịu hiền và khiêm nhượng trong lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/062.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "lời nói và hành động của Ngài luôn tỏa ra sự dịu dàng, nâng đỡ, khích lệ, ủi an",
+       "sha256": "b40c0670b7aff7971294570d7010534f3b980f3dc25175f9966603390908d114",
+       "bam_dong": "a5029ba51004f19f0de70d3e1fbc926c51e7eb4c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "514-521",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cả thân xác cũng được sống",
+     "giai_thich": "Thần Khí đã làm cho Đức Kitô sống lại cũng làm cho thân xác hay chết của ta được sống. Đây là niềm hy vọng cho người đang mang gánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,11",
+       "doan": "secondReading",
+       "trich": "cũng cho xác phàm hay chết của anh em được sống, nhờ Thánh Thần Người ngự trong anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/079.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chính Thần Khí đã làm cho Ðức Giêsu vượt qua cái chết",
+       "sha256": "8b26b2df90f62727530f5fb7888e4f57f25a052f25446cc4ebf544ac67179144",
+       "bam_dong": "79799dcccfcc7c68e901525386c3b7d30edabdd5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "989-990",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (Rm 8) cho thấy Thần Khí làm ta sống đời con cái mà Tin Mừng mạc khải.",
+   "su_diep": "Hãy để Đức Giêsu dạy ta gọi Thiên Chúa là Cha.",
+   "ap_dung": [
+    "Đọc chậm kinh Lạy Cha, dừng ở hai chữ đầu.",
+    "Đem một nỗi khó khăn cụ thể thưa với Cha."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Mạc khải cho những kẻ bé mọn",
+   "chu_de": "Cửa vào mầu nhiệm là lòng khiêm tốn, không phải học vị hay thành tích.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,25",
+    "doan": "gospel",
+    "trich": "mà lại mạc khải cho những kẻ bé mọn"
+   },
+   "luan_de": "Chúa không chê trí tuệ nhưng cảnh giác sự tự mãn làm lòng người hết chỗ cho Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải tội của trí khôn",
+     "giai_thich": "Điều bị lên án là kiêu căng trí thức; người học rộng mà khiêm tốn vẫn đón nhận được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/068.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài không lên án năng lực trí thức nhưng điều Ngài đang lên án là sự kiêu căng trí thức.",
+       "sha256": "7f2e7514e6016d5d296df4a45220c1dbf7335e8948066cead8cbc4a8a4077e41",
+       "bam_dong": "9d1e6fb14b44e7ae8e6ad9e1bc803b2844a5ce71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/067.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Họ là những người to lớn về trí tuệ, mà lại bé mọn về tâm hồn.",
+       "sha256": "fe54c520a57f323228b7496e91d89e88b83992ad2f28c4a6f58cfc4df008516a",
+       "bam_dong": "e137f5c36220152e81d6c2830ee533ca8c89f31a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chén đầy không rót thêm được",
+     "giai_thich": "Phải để trống lòng thì Thiên Chúa mới tìm được chỗ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/061.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "phải có một tấm lòng trống trải để Thiên Chúa tìm được chỗ cho Người",
+       "sha256": "0e1c33613809f90dcaa3cde5451bbbc3c1004b07b18dd5b26d030cec63101d97",
+       "bam_dong": "e76ab319144ff4468bf6e8b425248ac6e63ea7c8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đo cái tôi của mình",
+     "giai_thich": "Cách ta phản ứng khi bị chạm tự ái cho thấy “cái tôi” lớn đến đâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/018.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "hãy xét xem phản ứng của ta thế nào khi ta bị xúc phạm",
+       "sha256": "c9778203df7265b09f2a491d69e82087a17e7aedf5e049766c271458624e5ac5",
+       "bam_dong": "6a7b1d87c3ec3d7119cab60a6aaf8ced74f21a1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón nhận như ân ban",
+     "giai_thich": "Không ai tự lập luận mà tới được Thiên Chúa; chỉ người chấp nhận điều Người bày tỏ mới hiểu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/081.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Mặc khải này chỉ dành cho những người khiêm tốn",
+       "sha256": "d0fbf26081859fc593b3d2ad189069c5b4215256fe049d2542edbb279c018a37",
+       "bam_dong": "5c6abb22e440f2b771ebf72c3295c6eb8b2b012c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Vua khiêm tốn trong Dcr 9 chỉ được nhận ra bởi người không tìm uy thế.",
+   "su_diep": "Muốn hiểu Chúa, hãy bớt đầy mình.",
+   "ap_dung": [
+    "Hôm nay hỏi ý một người mà mình thường coi nhẹ.",
+    "Khi bị trái ý, dừng lại trước khi đáp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "“Hãy đến với Ta”",
+   "chu_de": "Đức Giêsu không hứa cất hết gánh nặng nhưng nâng đỡ và bổ sức cho người đến với Người.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,28",
+    "doan": "gospel",
+    "trich": "Tất cả hãy đến với Ta, hỡi những ai khó nhọc và gánh nặng, Ta sẽ nâng đỡ bổ sức cho các ngươi"
+   },
+   "luan_de": "Ai cũng có gánh; điều quyết định là ta mang đến đâu và mang với ai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gánh thật của đời thường",
+     "giai_thich": "Mưu sinh, tuổi già, bệnh tật, đam mê và tội lỗi đều là gánh Chúa nhìn thấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/075.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "những gánh nặng của đam mê, dục vọng, tội lỗi chồng chất",
+       "sha256": "c0a3891c37bd8ae4cc32d9c3ab3cbcf7858962c09675452c8158b704319b9505",
+       "bam_dong": "e5d8040d062bcfb6d464d5599cb187aeedf81063"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta đã tìm đến ai?",
+     "giai_thich": "Một câu xét mình: trước gánh nặng, ta chạy đến Chúa hay đến những lối thoát giả?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/076.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chúng ta đã tìm đến với ai?",
+       "sha256": "619b6d6b3eaadb220ef453b0fd672cb8dac1eb5af0b638445f925521d13d018e",
+       "bam_dong": "9c5237cc7242374a2e4186f7ab4370ddc3160422"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khó càng phải đến",
+     "giai_thich": "Lúc khủng hoảng đừng bỏ cầu nguyện, vì đó là lúc cần sự nâng đỡ nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/083.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chúng ta càng phải đến với Chúa mau hơn và nhiều hơn",
+       "sha256": "51979bbd71d27982297f8bb280f4cb33c8f7da4a000799703cab06d573ab6bfd",
+       "bam_dong": "91dc3894a2754758f62e6b8198f7d36a6c8ee6f8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn và phần của mình",
+     "giai_thich": "Chúa giúp ta mang nổi gánh, nhưng không thay ta làm điều mình phải làm, kể cả nhờ những phương tiện bình thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/082.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ngài giúp đỡ để chúng ta mang nổi gánh nặng của mình",
+       "sha256": "3da6731cff68ee6d0b3b60de8fa37179e9932b0852afef9dd1508c0578514403",
+       "bam_dong": "bb5cd3702e9ebf721dfca5e60568f248ec97e41f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/082.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Chúa thường hoạt động trong đời sống chúng ta xuyên qua những phương tiện bình thường",
+       "sha256": "3da6731cff68ee6d0b3b60de8fa37179e9932b0852afef9dd1508c0578514403",
+       "bam_dong": "f0d289df1b5221fb940187fb277bb5a56fe5838c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca Tv 144: Chúa nâng đỡ những ai sa ngã và cho kẻ khòm lưng đứng thẳng lên.",
+   "su_diep": "Đến với Chúa rồi đứng dậy làm phần mình.",
+   "ap_dung": [
+    "Viết ra một gánh đang mang và dâng trong Thánh lễ.",
+    "Xin giúp đỡ đúng nơi cho một việc đang quá sức."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ách êm, gánh nhẹ",
+   "chu_de": "Chúa thay ách lề luật bị chất nặng bằng luật yêu thương vừa với từng người.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,30",
+    "doan": "gospel",
+    "trich": "Vì ách của Ta thì êm ái, và gánh của Ta thì nhẹ nhàng"
+   },
+   "luan_de": "Theo Chúa vẫn có ách, nhưng tình yêu đổi ách thành tương quan sống động.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khi tôn giáo thành gánh",
+     "giai_thich": "Con người thêm thắt vào luật tốt lành khiến người đơn sơ không sao giữ nổi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/080.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "các kinh sư và biệt phái đã biến tôn giáo thành một núi lề luật",
+       "sha256": "a6391a1e168e56b0d672d1ab1cab009ba294b8b1fc11c2f0084062f73c9743c2",
+       "bam_dong": "6ca7cbf92ec3bb914387564d02f5be095f76960d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/003.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Nhưng con người đã thêm thắt vào lề luật.",
+       "sha256": "d67f2e121f25123e746e60c99bf09d103f70b5442ae195f44f47cef6010e9362",
+       "bam_dong": "6504fb1fbbcae817f79b497372355a2663f53705"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ách vừa vặn",
+     "giai_thich": "Hình ảnh người thợ đo cổ bò rồi bào ách cho vừa gợi ý rằng ơn gọi Chúa trao hợp với từng người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/068.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "tiếng dễ chịu, êm ái trong tiếng Hi lạp có nghĩa là vừa vặn, sít sao",
+       "sha256": "7f2e7514e6016d5d296df4a45220c1dbf7335e8948066cead8cbc4a8a4077e41",
+       "bam_dong": "628cf45edad515b63164d7a4b3a325565a77ee8b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu làm nên nhẹ",
+     "giai_thich": "Cậu bé cõng em không coi em là gánh. Gánh được trao và mang trong tình yêu thì nhẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/068.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "nó đâu phải là gánh nặng, nó là đứa em nhỏ của cháu mà",
+       "sha256": "7f2e7514e6016d5d296df4a45220c1dbf7335e8948066cead8cbc4a8a4077e41",
+       "bam_dong": "b2085263071f96d0884e35004a66a8a020612a3a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/019.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "“ách” của Chúa Giê-su là luật yêu thương, luật mến Chúa yêu người",
+       "sha256": "95aa4c2b915410aa6d13cc75d20f7af4236164fcc850f471eb569959d1d5b40c",
+       "bam_dong": "c72799a23a3dc9423ab557145493b42494e159b9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người đã gánh trước",
+     "giai_thich": "Đức Giêsu mời ta vì chính Người đã nhận lấy gánh của nhân loại; hiệp thông với Người, đau khổ có ý nghĩa mới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/081.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "trong đó, gánh nặng nhất chính là sự chết và tội lỗi",
+       "sha256": "d0fbf26081859fc593b3d2ad189069c5b4215256fe049d2542edbb279c018a37",
+       "bam_dong": "afcf6435868da44ac788bfa32480d742d0e341de"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rm 8: không còn mắc nợ xác thịt nhưng sống theo Thần Khí, một lối sống tự do.",
+   "su_diep": "Yêu nhiều hơn thì gánh nhẹ hơn.",
+   "ap_dung": [
+    "Chọn một bổn phận đang làm miễn cưỡng và làm vì một người cụ thể.",
+    "Tránh chất thêm đòi hỏi vô ích lên người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Vị vua hiền lành cỡi lừa",
+   "chu_de": "Đức Giêsu chiến thắng bằng hiền lành và khiêm nhường, và mời môn đệ học cùng cách ấy.",
+   "loi_chua_nen": {
+    "ref": "Dcr 9,9",
+    "doan": "firstReading",
+    "trich": "Người khiêm tốn ngồi trên lừa con"
+   },
+   "luan_de": "Hiền lành không phải yếu nhược mà là sức mạnh đã được làm chủ, xây hòa bình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vua của hòa bình",
+     "giai_thich": "Lừa thay cho chiến mã: Người đến để dẹp chiến tranh và thù địch.",
+     "kinh_thanh": [
+      {
+       "ref": "Dcr 9,10",
+       "doan": "firstReading",
+       "trich": "Người sẽ công bố hoà bình cho các dân tộc."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/019.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngựa biểu tượng cho chiến tranh và cho kiêu căng, còn lừa biểu tượng cho hòa bình và cho khiêm nhu.",
+       "sha256": "95aa4c2b915410aa6d13cc75d20f7af4236164fcc850f471eb569959d1d5b40c",
+       "bam_dong": "04c4002603b701b1623cd34be5bc7d4810a81254"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiền lành là gì",
+     "giai_thich": "Là dịu dàng, không thô bạo, cả trong lòng lẫn trong cách phản ứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/062.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "\"hiền lành\" bao gồm một tâm thế bên trong và một cách phản ứng bên ngoài",
+       "sha256": "b40c0670b7aff7971294570d7010534f3b980f3dc25175f9966603390908d114",
+       "bam_dong": "3fe5a99034edc52f3785d4a814c8d44253239e8e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "ý nghĩa của sự hiền lành là tự chủ, kiên nhẫn, chịu đựng và tha thứ hết lòng",
+       "sha256": "c2e9852f8459b41656c584d059025a1d5cfdf038951ab7f5e11714f75e024e1a",
+       "bam_dong": "38d5919ccf7859fa0dbe393ad041a3499d7d3cbb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mặt trời hơn gió",
+     "giai_thich": "Sự ấm áp mở được điều mà ép buộc chỉ làm người ta khép chặt hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-A/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Bạn có thể thành công nhờ sự hiền từ dễ thương hơn là nhờ bạo lực",
+       "sha256": "eb51f0de863fa8debbe082328471c8d36f7622ca290347563fb370e9d44eb838",
+       "bam_dong": "1daf1bea93ec12a954cdf289e43de19f03ee212d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I và Tin Mừng cùng phác một chân dung: Đấng cứu độ khiêm tốn.",
+   "su_diep": "Sức mạnh của người môn đệ là sự hiền lành.",
+   "ap_dung": [
+    "Hạ giọng trong một cuộc tranh cãi ở nhà.",
+    "Chủ động làm hòa với một người đang căng thẳng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5140-A/loi-chua.json",
+  "sha256": "5a31b126d12be9c9de87b0968e8e4ebcadc3a058a1680fe46180dd9f9570f5a7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 47,
+  "so_doc_lap": 43,
+  "van_tay": "3be8172199106b03cd0362f088bcb69e58eced4eeaf54dd1035a7e6f451a3261"
+ },
+ "van_tay_nguon": "3fa496ea42e6e10e0cf951f23f9882e0d31bcb38fabca47b32e43a5b892d1403",
+ "ghi_luc": "2026-12-27T23:46:38.280Z"
+}
