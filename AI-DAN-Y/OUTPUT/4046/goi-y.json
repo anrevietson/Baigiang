@@ -1,0 +1,720 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4046",
+ "celebrationCode": "4046",
+ "ten_le": "Thứ Bảy Tuần IV Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": ""
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4046/039.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/040.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/041.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/042.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/043.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/044.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/045.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/046.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/047.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/051.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/052.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/062.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/064.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4046/065.md",
+   "ly_do": "Bài tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ai thấy Thầy là thấy Cha",
+   "chu_de": "Chúa Cha tỏ mình nơi lời nói và việc làm của Đức Giêsu",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 7-14",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Ai thấy Thầy là xem thấy Cha"
+   },
+   "luan_de": "Muốn biết Thiên Chúa là ai, hãy nhìn Đức Giêsu: nơi Người, Cha ở giữa chúng ta và làm việc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Giêsu là nơi gặp gỡ Chúa Cha",
+     "giai_thich": "Thiên Chúa không còn chỉ tỏ mình qua sấm chớp hay thị kiến. Người đến trong một con người có thể gặp, nghe và đi theo.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Nếu các con biết Thầy, thì cũng biết Cha Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chỉ còn một nơi duy nhất",
+       "sha256": "0f1512f30ed885c1952cc7005bf93a5934b8158b0a74640ab74c55d47d8cc301",
+       "bam_dong": "734f59966c3606aa650532bdcca3b384b3041b03"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khuôn mặt của Cha là khuôn mặt nhân từ",
+     "giai_thich": "Đức Giêsu gần người đau khổ, khoan dung với người tội lỗi. Ai còn sợ một Thiên Chúa khắc nghiệt cần nhìn lại những trang Tin Mừng.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4",
+       "doan": "psalms",
+       "nam": null,
+       "trich": "Người đã nhớ lại lòng nhân hậu và trung thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/013.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nhân từ, hiền hậu, gần gũi với những người đau khổ",
+       "sha256": "9b7d9aa964c2971cb2bd69aeb695d2082fa10446123337c45197ba425a6c9268",
+       "bam_dong": "4dd0e5cd461713c87772a1aac0d7d02287cee2be"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời và việc của Đức Giêsu là của Cha",
+     "giai_thich": "Người không tự mình mà nói. Vì thế tin vào Người là đón nhận chính Thiên Chúa, và khám phá ấy không bao giờ đến cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chính Cha ở trong Thầy, Ngài làm mọi việc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/006.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "không bao giờ thôi khám phá về Người",
+       "sha256": "c3403f0f0972cddcc24c3e60aa40943e0a5133e5b5eded9b64b4103014f7b8d5",
+       "bam_dong": "37a322ee1c4b31f4d17ea226acadd157c1ae3021"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "việc làm của ngài là việc làm của Chúa Cha",
+       "sha256": "6b9602fcb34b90a5bda4967623c0b7045b01da5935507899b6a3a19c0bd5db88",
+       "bam_dong": "668648bdb761145fc87618bd2ecc0ff32c38c11f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nhiều người hình dung Thiên Chúa theo nỗi sợ hay theo kinh nghiệm buồn của mình. Tin Mừng cho một điểm tựa khác.",
+   "su_diep": "Hãy nhìn Đức Giêsu để biết Cha yêu bạn thế nào.",
+   "ap_dung": [
+    "Đọc một đoạn Tin Mừng mỗi ngày và hỏi: đoạn này cho tôi biết gì về Chúa Cha.",
+    "Bỏ một hình ảnh sai về Thiên Chúa đang làm mình xa Người.",
+    "Đối xử nhân từ với một người đã làm mình phiền lòng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ở với Thầy bấy lâu mà chưa biết Thầy",
+   "chu_de": "Từ quen biết bên ngoài đến cảm nghiệm trong lòng",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 7-14",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Thầy ở với các con bấy lâu rồi, thế mà con chưa biết Thầy ư?"
+   },
+   "luan_de": "Sự quen thuộc có thể che khuất Đấng đang ở giữa ta; cần đức tin, suy niệm và lắng nghe để thật sự biết Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quen quá nên không còn ngạc nhiên",
+     "giai_thich": "Các môn đệ sống bên Thầy mà còn đòi một điều khác lạ. Ta cũng dễ tìm dấu lạ xa xôi mà bỏ qua Thánh Thể và ơn lành hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Lạy Thầy, xin tỏ cho chúng con xem thấy Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/008.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "đừng để những nét quen thuộc bên ngoài che mất thực tại bên trong",
+       "sha256": "aa14b3af920e33d2a58000574638e5150429fc02f354f4256321c8f8b8070280",
+       "bam_dong": "84169f4c1d3d3d7cc751d46a76a013bd7472b18f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiến thức mới là bước đầu",
+     "giai_thich": "Biết về Đức Giêsu qua sách vở chưa đủ. Cần cầu nguyện cá nhân để điều đã học trở thành gặp gỡ và dấn thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Các con hãy tin rằng Thầy ở trong Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "cần phải đi xa hơn nữa",
+       "sha256": "5b2fc50bf49825d57ae4ffd355a920b3a402fd18d432c53cb8b60e4f12de15f6",
+       "bam_dong": "bcd925233d07c21f0fcae3b7195d3c312e30d5c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/030.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúng ta chỉ nhận biết cái vẻ ngoài của Ngài",
+       "sha256": "14d4beae28a39dd9e4ed771993106597e8f7851df6ee90d46ec257b8fe3d74f9",
+       "bam_dong": "41463d784747cd87704cee4156d293a2f204525f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người ở ngay nơi những người bên cạnh",
+     "giai_thich": "Ta rộng lời khen người xa mà hà tiện với người gần. Không nhận ra Chúa thường bắt đầu từ việc không nhận ra anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Philipphê, Thầy ở với các con bấy lâu rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chưa nhận ra Ta đói khát, cô đơn, hất hủi",
+       "sha256": "0f1512f30ed885c1952cc7005bf93a5934b8158b0a74640ab74c55d47d8cc301",
+       "bam_dong": "77af0ee4aebeda8cd1c7075f0e3ac54e640a23bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/059.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "hà tiện khen ngợi người sống bên cạnh mình",
+       "sha256": "822749c7cb6851f24bd082ea247cfbb16cbf127ec05efcb2b814501d5848ac24",
+       "bam_dong": "1338245b91e7c0f6e363f92c5be0b844fc775567"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người trong một nhà có thể sống chung nhiều năm mà không thật hiểu nhau. Với Chúa cũng có thể như vậy.",
+   "su_diep": "Chúa đang ở gần; hãy mở lòng để nhận ra Người.",
+   "ap_dung": [
+    "Dự một Thánh lễ với sự chú tâm vào lời truyền phép.",
+    "Dành vài phút thinh lặng sau khi đọc Lời Chúa.",
+    "Nói một lời ghi nhận với người thân đang bị coi là chuyện đương nhiên."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Để người khác nhìn thấy Chúa nơi chúng ta",
+   "chu_de": "Chứng tá bằng đời sống của Hội Thánh và mỗi Kitô hữu",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 7-14",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Ai tin vào Thầy, người ấy sẽ làm được những việc Thầy đã làm"
+   },
+   "luan_de": "Đức Giêsu làm cho người ta thấy Cha; người tin được mời sống sao cho người khác thấy Đức Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mỗi người đã chịu phép rửa là Hội Thánh hữu hình",
+     "giai_thich": "Người ta không còn thấy Đức Giêsu bằng xương thịt nhưng gặp những người mang tên Người. Chứng tá không dành riêng cho giáo sĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13, 44-52",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Ta đặt ngươi làm ánh sáng muôn dân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/005.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Ai thấy tôi là thấy Đức Kitô",
+       "sha256": "a08edef3e028e8bcab5b47da6ec9908bc10d57c1ce2fcb80eb74c11242385390",
+       "bam_dong": "5a558cefe5df8fc373e1a072f1fbdd88ace62b34"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Việc nhỏ làm với tình yêu cũng tỏ lộ Cha",
+     "giai_thich": "Một nụ cười, một lời khích lệ, một lời cầu nguyện đúng lúc có thể mở đường cho đức tin của người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "vì các việc Thầy đã làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/030.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một lời nói, một nụ cười, cử chỉ khích lệ",
+       "sha256": "14d4beae28a39dd9e4ed771993106597e8f7851df6ee90d46ec257b8fe3d74f9",
+       "bam_dong": "cfd838a64827229f097d5022e8f3577a1097d66b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chính cuộc sống của gia đình đó đã phản chiếu lại tình yêu",
+       "sha256": "14d4beae28a39dd9e4ed771993106597e8f7851df6ee90d46ec257b8fe3d74f9",
+       "bam_dong": "5c275cc5e83801fd33e2f2879aa54a5d4088a215"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chiếu sáng mà không kéo sự chú ý về mình",
+     "giai_thich": "Làm chứng là chỉ về Đức Kitô. Người phục vụ khiêm tốn mong việc lành được thực hiện hơn là được biết đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "để Cha được vinh hiển trong Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/058.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "xin cho mọi việc thiện được thực hiện qua tôi mà tôi không hề hay biết",
+       "sha256": "607c4015a04e892ab8f27294b74e0ff7e7009f676676ea828ada861fb523ad64",
+       "bam_dong": "1d457086bdc25f0b9130aaf3b8e81a09abedece8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta làm chứng về tình yêu nào?",
+       "sha256": "5b2fc50bf49825d57ae4ffd355a920b3a402fd18d432c53cb8b60e4f12de15f6",
+       "bam_dong": "597bc52aecb680f291f80d882fc4efe07928ed44"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người ngoài đánh giá đạo qua cách người có đạo buôn bán, nói năng và đối xử trong nhà.",
+   "su_diep": "Đời sống của bạn có thể là trang Tin Mừng duy nhất một người đọc được.",
+   "ap_dung": [
+    "Chọn một việc phục vụ âm thầm trong gia đình.",
+    "Xét lại cách mình nói chuyện với người khác đạo.",
+    "Cầu nguyện cho một người đang tìm hiểu đức tin."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nhân danh Thầy mà xin, nhân danh Thầy mà làm",
+   "chu_de": "Cầu nguyện và hoa trái của sứ vụ",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 7-14",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "điều gì các con nhân danh Thầy mà xin Cha, Thầy sẽ làm"
+   },
+   "luan_de": "Người tin được mời xin với lòng tin và làm việc trong sự kết hiệp với Đức Kitô, biết rằng hoa trái đến từ Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa muốn ban, Người chờ ta tin",
+     "giai_thich": "Lời hứa thúc ta đến với Cha trong tin tưởng của con cái. Xin nhân danh Đức Kitô là xin trong tâm tình và đường lối của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Nếu điều gì các con nhân danh Thầy mà xin cùng Thầy, Thầy sẽ làm cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Điều kiện để được Chúa ban cho là lòng tin",
+       "sha256": "6b9602fcb34b90a5bda4967623c0b7045b01da5935507899b6a3a19c0bd5db88",
+       "bam_dong": "b107bae7e1fe21128040ad8defc080ec1f6623c7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kết hiệp làm cho lời cầu nguyện và việc làm sinh hoa trái",
+     "giai_thich": "Môn đệ được sai đi như Thầy đã được sai. Khó khăn không thiếu nhưng sức mạnh đến từ việc ở trong Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 7-14",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "người ấy còn làm được những việc lớn lao hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/059.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "một khi sống hiệp nhất với Chúa, họ sẽ nhận được sức mạnh thần linh",
+       "sha256": "822749c7cb6851f24bd082ea247cfbb16cbf127ec05efcb2b814501d5848ac24",
+       "bam_dong": "136813313c24e62174ff20665baa204aa865c663"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/003.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "được thể hiện trong việc làm bằng việc làm chứng cho Chúa",
+       "sha256": "5193128278cc252bc07bc0e20c536b64a32f5e07f2f9b05d10e0045aa4b35a6b",
+       "bam_dong": "4473445d9d9912092e28e436fdb740cb834aba97"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thành công khiến ta khiêm hạ",
+     "giai_thich": "Việc lớn qua tay ta không phải do ta. Nhớ điều ấy thì không tự mãn khi được việc và không ngã lòng khi thấy mình yếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4",
+       "doan": "psalms",
+       "nam": null,
+       "trich": "Người đã làm nên những điều huyền diệu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/060.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "sống khiêm hạ trước những thành công, kết quả của ta",
+       "sha256": "2c7081cd8ed8129ab6f5999ef5c12a23ec09e6c590353dd3e1a914757b6656e2",
+       "bam_dong": "8bf73e59c7dace01353640880843874038f78271"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/006.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Những kết quả của việc tông đồ là do cầu nguyện và ân sủng của Chúa",
+       "sha256": "c3403f0f0972cddcc24c3e60aa40943e0a5133e5b5eded9b64b4103014f7b8d5",
+       "bam_dong": "21116c49f563710af719733767b91496f2a6cae0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ban hành giáo, hội đoàn dễ lo tổ chức mà quên cầu nguyện.",
+   "su_diep": "Hãy xin trước khi làm, và tạ ơn sau khi làm.",
+   "ap_dung": [
+    "Mở đầu mỗi công việc chung bằng lời cầu nguyện thật lòng.",
+    "Mỗi ngày dâng một ý xin cho người khác nhân danh Chúa Giêsu.",
+    "Tạ ơn Chúa về một việc đã thành công thay vì nhận công."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tin Mừng không để giữ riêng",
+   "chu_de": "Mở ra cho muôn dân và hân hoan giữa chống đối",
+   "loi_chua_nen": {
+    "ref": "Cv 13, 44-52",
+    "doan": "firstReading",
+    "nam": null,
+    "trich": "thì đây chúng tôi quay về phía các dân ngoại"
+   },
+   "luan_de": "Bị từ chối, Phaolô và Barnaba mở sang hướng mới; người tín hữu cũng được mời trao Tin Mừng cho người bên ngoài mà không để chống đối dập tắt niềm vui.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn cứu độ dành cho mọi người",
+     "giai_thich": "Lòng ghen tương muốn giữ Thiên Chúa cho riêng nhóm mình. Đức tin đã nhận là trách nhiệm phải trao đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4",
+       "doan": "psalms",
+       "nam": null,
+       "trich": "Khắp nơi bờ cõi địa cầu đã nhìn thấy ơn cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/060.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Giữ cho mình ơn Thiên Chúa là một sai lầm",
+       "sha256": "2c7081cd8ed8129ab6f5999ef5c12a23ec09e6c590353dd3e1a914757b6656e2",
+       "bam_dong": "86ea263c491250cc87f144393b098d7512a48cf8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/060.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đây là một trách nhiệm",
+       "sha256": "2c7081cd8ed8129ab6f5999ef5c12a23ec09e6c590353dd3e1a914757b6656e2",
+       "bam_dong": "9c11a266e551e56f3cbf96d28a3b281fff1f4c78"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cộng đoàn khép kín làm cản Tin Mừng",
+     "giai_thich": "Khi chỉ quanh quẩn với người quen, ta dựng chướng ngại cho người đang tìm. Sự dửng dưng chung quanh là lời mời ra khỏi mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13, 44-52",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Các người Do-thái thấy đám đông dân chúng, thì đâm ghen tương"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/060.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "đừng đóng khung lại với nhau",
+       "sha256": "2c7081cd8ed8129ab6f5999ef5c12a23ec09e6c590353dd3e1a914757b6656e2",
+       "bam_dong": "e7c213ee5c03d3cd7489f6441879e277201ed6d5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cửa này đóng thì tìm lối khác trong niềm vui",
+     "giai_thich": "Bị trục xuất mà các môn đồ vẫn đầy hân hoan và Thánh Thần. Thất bại không nhất thiết là dấu chấm hết; Thánh Thần dùng cả điều trái ý.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13, 44-52",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Còn các môn đồ thì đầy hân hoan và Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4046/060.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Khi một con đuờng khép  lại trước mặt, tôi lại không bị cám dỗ thành thất vọng sao ?",
+       "sha256": "2c7081cd8ed8129ab6f5999ef5c12a23ec09e6c590353dd3e1a914757b6656e2",
+       "bam_dong": "9490e85314e7ef861b5c9f41a4ae65f074dddfaa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mời ai đến với Chúa mà bị lạnh nhạt, nhiều người thôi luôn. Các tông đồ thì đi tiếp.",
+   "su_diep": "Hãy rộng lòng trao Tin Mừng và giữ niềm vui dù gặp từ chối.",
+   "ap_dung": [
+    "Chào hỏi và đón tiếp một người lạ ở nhà thờ.",
+    "Chia sẻ Tin Mừng với một người bằng sự quan tâm thật.",
+    "Khi bị từ chối, cầu nguyện cho họ thay vì trách móc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4046/loi-chua.json",
+  "sha256": "5788bc14e7e9bb580145990ecbc526649585e6961dec09d2478a93e76a01c87e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 33,
+  "so_doc_lap": 26,
+  "van_tay": "beadeff529eb72a84eb8a25878fc2f4fef524b605000bdcd5bcc5f7b41953db5"
+ },
+ "van_tay_nguon": "31c650af834fb0e578151757aba7e2c7b7dfbb885201a561f67bebfeb6df3624",
+ "ghi_luc": "2026-12-27T02:11:23.632Z"
+}
