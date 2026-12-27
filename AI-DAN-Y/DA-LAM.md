@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T01:01:30.811Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T01:03:25.829Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 465 · 🛠️ Đang làm 8.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 466 · 🛠️ Đang làm 7.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -188,7 +188,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5034-I-II | Thứ Năm Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 20 | da-duyet: 5 | 2026-12-04 |
 | 5035-I-II | Thứ Sáu Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 14 | da-duyet: 5 | 2026-12-04 |
 | 5036-I-II | Thứ Bảy Tuần III Mùa Thường Niên | ✅ Xong | 5 | 15 | 18 | da-duyet: 5 | 2026-12-04 |
-| 5040-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5040-A | Chúa Nhật IV Thường Niên — Năm A | ✅ Xong | 5 | 15 | 62 | draft: 5 | 2026-12-27 |
 | 5040-B | Chúa Nhật IV Thường Niên | ✅ Xong | 4 | 14 | 30 | da-duyet: 4 | 2026-12-11 |
 | 5040-C | Chúa Nhật 4 Thường Niên năm C | ✅ Xong | 5 | 20 | 49 | da-duyet: 5 | 2026-12-26 |
 | 5041-I-II | Thứ Hai Tuần IV Mùa Thường Niên | ✅ Xong | 4 | 13 | 19 | da-duyet: 4 | 2026-12-10 |
