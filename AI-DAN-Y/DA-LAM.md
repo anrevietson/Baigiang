@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T01:10:43.362Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T01:13:13.215Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 470 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 471 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -92,7 +92,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3034 | Thứ Năm tuần III Mùa Chay | ✅ Xong | 3 | 12 | 19 | da-duyet: 3 | 2026-12-11 |
 | 3035 | Thứ Sáu tuần III Mùa Chay | ✅ Xong | 3 | 12 | 13 | da-duyet: 3 | 2026-12-11 |
 | 3036 | Thứ Bảy tuần III Mùa Chay | ✅ Xong | 3 | 12 | 12 | da-duyet: 3 | 2026-12-11 |
-| 3040-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3040-A | Chúa Nhật IV Mùa Chay — Năm A | ✅ Xong | 5 | 20 | 43 | draft: 5 | 2026-12-27 |
 | 3040-B | Chúa Nhật IV Mùa Chay — Năm B | ✅ Xong | 4 | 18 | 60 | da-duyet: 4 | 2026-12-11 |
 | 3040-C | Chúa Nhật IV Mùa Chay | ✅ Xong | 5 | 25 | 39 | da-duyet: 5 | 2026-12-26 |
 | 3041 | Thứ Hai tuần IV Mùa Chay | ✅ Xong | 3 | 14 | 24 | da-duyet: 3 | 2026-12-11 |
