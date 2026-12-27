@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T01:15:50.346Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T01:19:07.094Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 472 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 473.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -110,7 +110,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3054 | Thứ Năm tuần V Mùa Chay | ✅ Xong | 5 | 17 | 22 | da-duyet: 5 | 2026-12-11 |
 | 3055 | Thứ Sáu tuần V Mùa Chay | ✅ Xong | 5 | 20 | 19 | da-duyet: 5 | 2026-12-26 |
 | 3056 | Thứ Bảy tuần V Mùa Chay | ✅ Xong | 4 | 12 | 17 | da-duyet: 4 | 2026-12-15 |
-| 3060-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3060-A | Chúa Nhật Lễ Lá — Năm A | ✅ Xong | 5 | 20 | 72 | draft: 5 | 2026-12-27 |
 | 3060-B | Chúa Nhật Lễ Lá (Thương khó Chúa Giêsu) | ✅ Xong | 5 | 21 | 49 | da-duyet: 5 | 2026-12-15 |
 | 3060-C | Chúa Nhật Lễ Lá - Tưởng niệm cuộc Thương Khó | ✅ Xong | 5 | 21 | 33 | da-duyet: 5 | 2026-12-26 |
 | 3061 | Thứ Hai Tuần Thánh | ✅ Xong | 5 | 15 | 25 | da-duyet: 5 | 2026-12-15 |
