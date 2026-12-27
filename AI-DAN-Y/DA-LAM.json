@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-27T04:19:21.003Z",
+ "cap_nhat": "2026-12-27T23:41:46.550Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 98,
-  "xong": 494
+  "chua": 88,
+  "xong": 495,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -3439,6 +3440,19 @@
    }
   },
   {
+   "thu_muc": "5132-I-II",
+   "trang_thai": "xong",
+   "ten_le": "Thứ Ba Tuần XIII Mùa Thường Niên",
+   "so_goi_y": 5,
+   "so_luan_diem": 17,
+   "so_bai_da_doc": 16,
+   "ghi_luc": "2026-12-27T23:41:34.008Z",
+   "van_tay_nguon": "9cd6f227222d8242df59fc0e678c46d54dc15494b86eeb6a3864c19c88b8e2a9",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
    "thu_muc": "5133-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Tư tuần XIII Thường niên",
@@ -3475,6 +3489,24 @@
    "van_tay_nguon": "60f501b257b77d6893947c4121333614c6809b006bdf118b06e70674195545bb",
    "duyet": {
     "draft": 5
+   }
+  },
+  {
+   "thu_muc": "5136-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5140-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -3569,6 +3601,15 @@
    }
   },
   {
+   "thu_muc": "5150-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5150-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XV Mùa Thường Niên",
@@ -3660,6 +3701,15 @@
    }
   },
   {
+   "thu_muc": "5160-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 8,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5160-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XVI Mùa Thường Niên",
@@ -3712,6 +3762,15 @@
    }
   },
   {
+   "thu_muc": "5164-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5165-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Sáu Tuần XVI Mùa Thường Niên",
@@ -3735,6 +3794,15 @@
    "van_tay_nguon": "23e32387436e885cccd489c4b3cd777a881759e5313c6af7980f9d8945c6052e",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5170-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -3826,6 +3894,15 @@
    "van_tay_nguon": "64816b15c36211110041dbdeb444a5b1df91e9a4191ff7266f1430d1bb770d23",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5180-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -5675,6 +5752,15 @@
    }
   },
   {
+   "thu_muc": "80608-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "80608-B",
    "trang_thai": "xong",
    "ten_le": "Lễ Chúa Hiển Dung",
@@ -6140,6 +6226,15 @@
    "van_tay_nguon": "e0115fd94294057e1e5e95c1c5ced02b6d870f1b9bec5adecc1625eaba8668dc",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "82507",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
