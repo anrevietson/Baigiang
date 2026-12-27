@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-26T03:33:41.294Z",
+ "cap_nhat": "2026-12-27T00:58:09.167Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 129,
-  "xong": 463
+  "chua": 119,
+  "xong": 464,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -982,6 +983,15 @@
    }
   },
   {
+   "thu_muc": "3030-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 10,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3030-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật III Mùa Chay — Năm B",
@@ -1083,6 +1093,15 @@
    "van_tay_nguon": "25b991d9568488287045df0ff57ae63f717826a54849c2ef363f840c874225be",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "3040-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -1190,6 +1209,15 @@
    }
   },
   {
+   "thu_muc": "3050-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 9,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "3050-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật V Mùa Chay — Năm B",
@@ -1291,6 +1319,15 @@
    "van_tay_nguon": "fecbc0bb9fe04f8aca0630f4c43af8b46a4674edc8e45d664dcf195639d55f8d",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "3060-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 10,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -2061,6 +2098,19 @@
    }
   },
   {
+   "thu_muc": "5020-A",
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật II Thường Niên — Năm A",
+   "so_goi_y": 4,
+   "so_luan_diem": 13,
+   "so_bai_da_doc": 83,
+   "ghi_luc": "2026-12-27T00:58:03.049Z",
+   "van_tay_nguon": "24fe0321ea389908a84610b6359fa28e248bb37051b58ce407796c791697afb2",
+   "duyet": {
+    "draft": 4
+   }
+  },
+  {
    "thu_muc": "5020-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật II Mùa Thường Niên — Năm B",
@@ -2162,6 +2212,15 @@
    "van_tay_nguon": "bb9ed58f690cc6cc648b5046d768ebaf98207bc5516d838368e74b10643b9859",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "5030-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 9,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -2269,6 +2328,15 @@
    }
   },
   {
+   "thu_muc": "5040-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5040-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật IV Thường Niên",
@@ -2373,6 +2441,15 @@
    }
   },
   {
+   "thu_muc": "5050-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5050-C",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật 5 Thường Niên năm C",
@@ -2461,6 +2538,15 @@
    "van_tay_nguon": "31af67be0fb882e55077e597b28d82b2750c92b9d515b55aa10ef708ec55d68d",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5060-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 3,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -4641,11 +4727,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-26T03:33:36.057Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -5270,6 +5355,15 @@
    "van_tay_nguon": "a84a000041bb2be71ef14048f8847864b235c9401b62a50680261bb240e47de0",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "80602",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
