@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T01:03:25.829Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T01:04:15.509Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 466 · 🛠️ Đang làm 7.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 119 · ✅ Xong 467 · 🛠️ Đang làm 6.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -422,7 +422,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80311 | Thánh Martinô Porres, tu sĩ | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
-| 80602 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 80602 | Thánh Phaolô Miki và các bạn tử đạo | ✅ Xong | 2 | 6 | 1 | draft: 2 | 2026-12-27 |
 | 80607 | Thánh Maria Gôretti, trinh nữ, tử đạo | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-19 |
 | 80608-B | Lễ Chúa Hiển Dung | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80710 | Đức Mẹ Mân Côi (7/10) | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-21 |
