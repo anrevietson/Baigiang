@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-27T23:41:46.550Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-27T23:42:06.659Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 88 · ✅ Xong 495 · 🛠️ Đang làm 9.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 88 · ✅ Xong 496 · 🛠️ Đang làm 8.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -276,7 +276,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5133-I-II | Thứ Tư tuần XIII Thường niên | ✅ Xong | 5 | 24 | 24 | draft: 5 | 2026-12-18 |
 | 5134-I-II | Thứ Năm tuần XIII Thường niên | ✅ Xong | 5 | 25 | 24 | draft: 5 | 2026-12-18 |
 | 5135-I-II | Thứ Sáu tuần XIII Thường niên | ✅ Xong | 5 | 25 | 22 | draft: 5 | 2026-12-18 |
-| 5136-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5136-I-II | Thứ Bảy Tuần XIII Mùa Thường Niên | ✅ Xong | 5 | 18 | 24 | draft: 5 | 2026-12-27 |
 | 5140-A |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5140-B | Chúa nhật XIV Thường niên — Năm B | ✅ Xong | 5 | 16 | 50 | da-duyet: 5 | 2026-12-19 |
 | 5141-I-II | Thứ Hai Tuần XIV Mùa Thường Niên | ✅ Xong | 5 | 17 | 19 | da-duyet: 5 | 2026-12-19 |
