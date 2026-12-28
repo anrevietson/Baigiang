@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-28T02:11:32.104Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-28T02:12:52.558Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 75 · ✅ Xong 517.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 74 · ✅ Xong 518.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -148,6 +148,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4036 | Thứ Bảy tuần III Phục Sinh | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-15 |
 | 4040-A | Chúa Nhật IV Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 86 | da-duyet: 5 | 2026-12-27 |
 | 4040-B | Chúa nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 25 | 62 | da-duyet: 5 | 2026-12-15 |
+| 4040-C | Chúa Nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 21 | 53 | draft: 5 | 2026-12-28 |
 | 4041 | Thứ Hai tuần IV Phục Sinh | ✅ Xong | 3 | 15 | 18 | da-duyet: 3 | 2026-12-17 |
 | 4042 | Thứ Ba tuần IV Phục Sinh | ✅ Xong | 4 | 20 | 33 | da-duyet: 4 | 2026-12-17 |
 | 4043 | Thứ Tư tuần IV Phục Sinh | ✅ Xong | 5 | 23 | 33 | da-duyet: 5 | 2026-12-17 |
