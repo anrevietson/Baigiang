@@ -1,0 +1,698 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4060-C",
+ "celebrationCode": "4060",
+ "ten_le": "Chúa Nhật VI Phục Sinh",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4060-C/004.md",
+   "ly_do": "Trùng 005-tach-06"
+  },
+  {
+   "duong_dan": "4060-C/007.md",
+   "ly_do": "Trùng 005-tach-02"
+  },
+  {
+   "duong_dan": "4060-C/008.md",
+   "ly_do": "Trùng 005-tach-03"
+  },
+  {
+   "duong_dan": "4060-C/014.md",
+   "ly_do": "Trùng 073"
+  },
+  {
+   "duong_dan": "4060-C/043.md",
+   "ly_do": "Trùng 048"
+  },
+  {
+   "duong_dan": "4060-C/047.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "4060-C/067.md",
+   "ly_do": "Trùng 005-tach-05"
+  },
+  {
+   "duong_dan": "4060-C/068.md",
+   "ly_do": "Trùng 005"
+  },
+  {
+   "duong_dan": "4060-C/100.md",
+   "ly_do": "Trùng 036"
+  },
+  {
+   "duong_dan": "4060-C/036.md",
+   "dong": [
+    39,
+    45
+   ],
+   "ly_do": "Phần bình luận thời sự chính trị, không phải gợi ý bài giảng"
+  },
+  {
+   "duong_dan": "4060-C/052.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ"
+  },
+  {
+   "duong_dan": "4060-C/056.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ"
+  },
+  {
+   "duong_dan": "4060-C/074.md",
+   "ly_do": "Bài cho Chúa Nhật khác (Têphanô, lời nguyện Ga 17)"
+  },
+  {
+   "duong_dan": "4060-C/088.md",
+   "ly_do": "Chỉ một câu tóm lược bằng tiếng Anh"
+  },
+  {
+   "duong_dan": "4060-C/089.md",
+   "ly_do": "Chỉ một câu tóm lược bằng tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Di chúc trong Tiệc Ly cho Hội Thánh đang đi tới",
+   "chu_de": "Chúa đi mà vẫn ở lại",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 23-29",
+    "doan": "gospel",
+    "trich": "Thầy đi, rồi Thầy trở lại với các con"
+   },
+   "luan_de": "Gần lễ Lên Trời và Hiện Xuống, Chúa để lại lời dặn: giữ lời, đón Thánh Thần, nhận bình an. Công vụ và Khải Huyền cho thấy di chúc ấy đang được sống và sẽ được hoàn tất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời dặn lúc chia tay",
+     "giai_thich": "Chúa không để lại của cải, Người hứa một sự hiện diện cho ai yêu mến và giữ lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 23-29",
+       "doan": "gospel",
+       "trich": "Ai yêu mến Thầy, sẽ giữ lời Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/075.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Giữ lời Chúa theo thánh Gioan hiểu tức là yêu mến quí trọng và sống nhờ được nuôi dưỡng bằng lời Chúa",
+       "sha256": "2c0a0e43bb30361c540d01ea068a13df6d3ae2933ea8e00d0e757973adecbf42",
+       "bam_dong": "b8aa6022b05f9670f35e53607c03f869778bd9a0"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2746-2751",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng dạy và nhắc nhớ",
+     "giai_thich": "Thánh Thần không chỉ lặp lại, nhưng giúp hiểu lời Chúa dưới ánh sáng Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 23-29",
+       "doan": "gospel",
+       "trich": "chính Người sẽ dạy các con mọi điều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/073.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Không phải chỉ là ôn lại, nhưng theo cách nói của Kinh Thánh, là khám phá ra ý nghĩa những lời nói và cử chỉ của Đức Giêsu",
+       "sha256": "1318ed003e17462f2427afc5ea72c29a09691ada7f208c14eae9cc75d25e5411",
+       "bam_dong": "67fd14361160af3a0ccd25e6d9074ca8688721cc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "243, 388, 692, 729, 1433, 1848",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không chất thêm gánh",
+     "giai_thich": "Công đồng Giêrusalem nhận ra ơn cứu độ đến từ Đức Kitô, nên mở cửa cho dân ngoại và chỉ giữ vài điều vì đời sống chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15, 1-2. 22-29",
+       "doan": "firstReading",
+       "trich": "Thánh Thần và chúng tôi xét rằng không nên đặt thêm cho anh em gánh nặng nào khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/069.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "niềm tin vào Đức Kitô là điều kiện cơ bản để được cứu rỗi, chứ không phải việc tuân giữ Luật của Môsê",
+       "sha256": "f3ae05354048648d9192346891a6fd1e1ac743fed3a8f326e09b0eaddfadaf96",
+       "bam_dong": "821de70faf7b8f5b0935be60641e4155caee47d3"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1965-1974",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thành mở cửa trên nền tông đồ",
+     "giai_thich": "Hội Thánh đón mọi người và đứng vững trên lời chứng các tông đồ, hướng về thành thánh trọn vẹn.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 21, 10-14. 22-23",
+       "doan": "secondReading",
+       "trich": "Tường thành xây trên mười hai móng có khắc tên mười hai tông đồ của Con Chiên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/069.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Hội thánh được xây dựng trên niềm tin và lời chứng của 12 Tông đồ",
+       "sha256": "f3ae05354048648d9192346891a6fd1e1ac743fed3a8f326e09b0eaddfadaf96",
+       "bam_dong": "2d87ef09b673a792c854500510362bf8ba7f75f5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "865, 869, 1045, 1090, 1198, 2016",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I cho thấy Thánh Thần hướng dẫn một quyết định cụ thể; bài đọc II cho thấy đích đến; Tin Mừng cho biết nguồn: Chúa ở lại với người giữ lời.",
+   "su_diep": "Hội Thánh sống di chúc của Chúa khi để Thánh Thần dẫn đi.",
+   "ap_dung": [
+    "Mỗi ngày trong tuần đọc lại một câu Tin Mừng và xin Thánh Thần giúp hiểu.",
+    "Cầu nguyện cho các vị mục tử khi phải quyết định điều khó."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thiên Chúa muốn ở nhà mình",
+   "chu_de": "Con người là đền thờ",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 23-29",
+    "doan": "gospel",
+    "trich": "Chúng Ta sẽ đến và ở trong người ấy"
+   },
+   "luan_de": "Thành thánh không có đền thờ. Tin Mừng nói Cha và Con đến ở trong người yêu mến. Điều hứa cho ngày cuối đã bắt đầu hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ xa cách đến chung một mái nhà",
+     "giai_thich": "Ở Xinai dân đứng xa; nơi Đức Giêsu, Thiên Chúa đến ở cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/094.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Con người lại được chung sống với Thiên Chúa trong cùng một mái nhà.",
+       "sha256": "076b68d096be72f3fa58e4d24ea26c401a0d02a08c2991a81c1a0a7ac2b12a9f",
+       "bam_dong": "a1254812db2f6158a6d8ec94fb3214528e256d39"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không đợi tới đời sau",
+     "giai_thich": "Sự hiện diện ấy không phải thị kiến ngoạn mục, mà là hiệp thông ngay bây giờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/073.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ngay từ bây giờ, là sự hiệp thông nghĩa thiết với Thiên Chúa trong mầu nhiệm Ba Ngôi",
+       "sha256": "1318ed003e17462f2427afc5ea72c29a09691ada7f208c14eae9cc75d25e5411",
+       "bam_dong": "79d2908b79589b00417e042f1bf70e0beddd2a3f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đền thờ của thành",
+     "giai_thich": "Khải Huyền không thấy đền thờ vì Thiên Chúa hiện diện trực tiếp giữa dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 21, 10-14. 22-23",
+       "doan": "secondReading",
+       "trich": "Thiên Chúa toàn năng và Con Chiên là đền thờ của thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/069.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiên Chúa hiện diện ngay trong lòng mọi người, nên không cần có điện thờ bằng đá, bằng gạch nữa.",
+       "sha256": "f3ae05354048648d9192346891a6fd1e1ac743fed3a8f326e09b0eaddfadaf96",
+       "bam_dong": "90f31866ea13849170846a3282533ca981580f8b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Anh em cũng là đền thờ",
+     "giai_thich": "Ý thức Chúa ở trong mình kéo theo sự kính trọng người bên cạnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/069.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "chúng ta phải thực sự kính trọng mỗi anh chị em chúng ta, như những đền thờ sống động của",
+       "sha256": "f3ae05354048648d9192346891a6fd1e1ac743fed3a8f326e09b0eaddfadaf96",
+       "bam_dong": "7cb5e89789e612a7d43708c800288c9bdc5c7046"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng và bài đọc II cùng nói một điều: Thiên Chúa ở giữa và ở trong dân Người.",
+   "su_diep": "Người nào giữ lời Chúa thì trở thành nơi Chúa ở.",
+   "ap_dung": [
+    "Dành vài phút thinh lặng mỗi ngày, nhớ rằng Chúa đang ở trong mình.",
+    "Đối xử kính trọng với người mình hay coi thường."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "“Không như thế gian ban tặng”",
+   "chu_de": "Bình an của Chúa",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 23-29",
+    "doan": "gospel",
+    "trich": "Thầy để lại bình an cho các con, Thầy ban bình an của Thầy cho các con"
+   },
+   "luan_de": "Chúa nói về bình an ngay đêm bị nộp. Đó không phải cảnh yên ổn bề ngoài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bình an nhờ sợ hãi thì không bền",
+     "giai_thich": "Trật tự do kẻ mạnh áp đặt chỉ che đi bất an.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/093.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đó chỉ là bình an vì sợ hãi, bình an \"của thế gian ban tặng\".",
+       "sha256": "9f40e6336a69045507057b345c02945eb4f3ee85225e0004c7820a702a17d817",
+       "bam_dong": "ba922517734cddf2998394e774eb19cae57d914b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tổ chim bên thác",
+     "giai_thich": "Bình an không đòi mọi sự phải lặng, vì nó đến từ hiệp thông với Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 23-29",
+       "doan": "gospel",
+       "trich": "Lòng các con đừng xao xuyến và đừng sợ hãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/071.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "người ta vẫn có thể sống bình an ngay khi ở giữa những ồn ào huyên náo của cuộc sống.",
+       "sha256": "892c9412eb0b800d469a1bac51842411c4ecf78ffc86423806d715ca669e4834",
+       "bam_dong": "4cbf431ee0fc4d0640ca2300a0507d71ee79edf2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/071.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Bình an đó là sự hiệp thông với Thiên Chúa.",
+       "sha256": "892c9412eb0b800d469a1bac51842411c4ecf78ffc86423806d715ca669e4834",
+       "bam_dong": "e24deb106214d595ab227f3b35640f5e480584bb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ân sủng để trao lại",
+     "giai_thich": "Nhận bình an rồi thì không giữ riêng, cũng không trút xáo trộn của mình lên người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/070.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Bình an là ân sủng Chúa ban tặng cho chúng ta, nhưng đó cũng là quà tặng của ta trao ban cho anh chị em.",
+       "sha256": "53bf1492d112d862e180bac564a0443af205ac8a036ecadad4bf0bf488dee31f",
+       "bam_dong": "9e5e908731efdf6e42d14772399de839ab982667"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xây hòa bình từ trong lòng",
+     "giai_thich": "Lòng còn hận thù, ganh ghét thì khó làm hòa với ai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/078.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Bình an nội tâm là điều kiện tiên quyết để xây dựng hoà bình.",
+       "sha256": "65a89af483b1daf399794a52595332a01a9e127d5bb412ce7ea9565a81cce758",
+       "bam_dong": "4ec0d4e151d4d72d4f68cf58cf371bad2c6ba13c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cộng đoàn trong bài đọc I đang xao xuyến được trấn an bằng một quyết định trong Thánh Thần; Tin Mừng cho biết nguồn bình an ấy.",
+   "su_diep": "Bình an của Chúa đứng được giữa sóng gió và lan sang người khác.",
+   "ap_dung": [
+    "Trao một lo lắng cụ thể cho Chúa trong giờ kinh tối.",
+    "Chủ động làm hòa trong nhà trước khi nói chuyện hòa bình ngoài xã hội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Yêu thì làm",
+   "chu_de": "Giữ lời là bằng chứng",
+   "loi_chua_nen": {
+    "ref": "Ga 14, 23-29",
+    "doan": "gospel",
+    "trich": "Kẻ không yêu mến Thầy, thì không giữ lời Thầy"
+   },
+   "luan_de": "Chúa đo lòng yêu mến bằng một dấu rất thực: có giữ lời Người hay không.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu là thái độ sống",
+     "giai_thich": "Cảm xúc qua đi; điều còn lại là cách sống theo lời Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/005-tach-04.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "tình yêu không phải là một từ, một ước mơ, một rung động con tim, nhưng là một thái độ sống",
+       "sha256": "697731359b588f4fedc7b001cc8ed969c82b4b5317eb730d979269babd8c448b",
+       "bam_dong": "3b57380ff2c6365158fd63de26480b569b8db4f2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu và giữ giới răn đi đôi",
+     "giai_thich": "Không thể nói yêu rồi làm điều người mình yêu không muốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/076.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Không phải là vấn đề cái này hay cái kia",
+       "sha256": "bc2c5ed54076592b0fbc9de1feabf1ef3535de62e4d33306829809bfd8ec6f83",
+       "bam_dong": "ca18c3eefa85bbf904e58aa5bb79b995bc850f0f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không giữ một mình được",
+     "giai_thich": "Tha thứ, chia sẻ, chống bất công là việc khó; Chúa ban Thánh Thần để trợ lực.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14, 23-29",
+       "doan": "gospel",
+       "trich": "Ðấng Phù Trợ là Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/096.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúng ta cần đến sự trợ lực của Chúa Thánh Thần.",
+       "sha256": "f932759113638b4f54e108e0b5a9f2927797d46bb4b43499477ee3fe371f25dc",
+       "bam_dong": "13c20f51e9a6cafe1a47c01b4cb24d8ba8ed26ab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mang Lời ra khỏi nhà thờ",
+     "giai_thich": "Lời nghe trong phụng vụ dễ bị quên khi bước ra đường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/099.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "khi bước ra ngồi xã hội, Lời ấy nhanh chóng bị quên lãng",
+       "sha256": "d15548337c3e15b87f08dc0a856851e4c24c4daad9811c279c90a246b42d23d5",
+       "bam_dong": "081083f0c1705927aeef158d9e783a54e944c8bc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng đặt điều kiện là yêu mến; lời hứa Thánh Thần cho ta sức thực hiện.",
+   "su_diep": "Yêu Chúa được thấy trong việc làm hằng ngày.",
+   "ap_dung": [
+    "Chọn một lời Chúa để làm trong tuần.",
+    "Tối về xét xem hôm nay lời ấy đã thành việc gì."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "“Thánh Thần và chúng tôi”",
+   "chu_de": "Phân định trong Hội Thánh",
+   "loi_chua_nen": {
+    "ref": "Cv 15, 1-2. 22-29",
+    "doan": "firstReading",
+    "trich": "Thánh Thần và chúng tôi xét rằng"
+   },
+   "luan_de": "Vấn đề cắt bì từng làm cộng đoàn chia rẽ. Cách họ giải quyết vẫn là bài học cho giáo xứ hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngồi lại và lắng nghe",
+     "giai_thich": "Không ai cầm sẵn câu trả lời; các nhóm khác nhau được nói và được nghe.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/095.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Họ bàn bạc và lắng nghe nhau cho dù có nhiều ý kiến đối nghịch",
+       "sha256": "66741a75925a3dce355acdee76b722323edffaca85b6fdb50973b67aee2ff092",
+       "bam_dong": "ae2ea21129c6ec757432476a34ed40b8bf7422d8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trong cầu nguyện, không lấy quyền lấn át",
+     "giai_thich": "Đối thoại cần khiêm tốn và để Thánh Thần soi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/077.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "không phải là thái độ cả vú lấp miệng em, dùng quyền bính mà ra lệnh hay hô hào hiệp nhất",
+       "sha256": "a770eeae6c79db0c032c1e487bd37371241832c127f8e682ebdacdff9e053c85",
+       "bam_dong": "1559e3e4bb2cd7592049c8ab2c03f1c7f5a15b2a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ điều thừa, giữ điều vì bác ái",
+     "giai_thich": "Có điều được tự do vẫn nhường để người yếu khỏi vấp.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15, 1-2. 22-29",
+       "doan": "firstReading",
+       "trich": "giữ mình khỏi các điều đó là anh em làm phải"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/092.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "sắc lệnh nhằm duy trì tình bác ái",
+       "sha256": "7e62ca66b9301302d1a3f656f4b0fefb943d4c670c4673280d9674fa1e8c4c7c",
+       "bam_dong": "6b40725d38f51d2ceeb9c3550b9ccd4f16d8927b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/092.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "những người mạnh mẽ trong đức tin phải năng lưu ý đến anh em yếu đuối hơn.",
+       "sha256": "7e62ca66b9301302d1a3f656f4b0fefb943d4c670c4673280d9674fa1e8c4c7c",
+       "bam_dong": "f5fca574e7de04ad394f29ef8f1f79b5eedf16d7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cửa mở hơn",
+     "giai_thich": "Một quyết định hẹp hòi đã có thể giữ Hội Thánh mãi trong ranh giới cũ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4060-C/095.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Giáo hội sẽ chẳng bao giờ vượt khỏi ranh giới do thái và các vùng phụ cận",
+       "sha256": "66741a75925a3dce355acdee76b722323edffaca85b6fdb50973b67aee2ff092",
+       "bam_dong": "ae2ea21129c6ec757432476a34ed40b8bf7422d8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I là việc Thánh Thần dạy và nhắc nhớ mà Tin Mừng đã hứa.",
+   "su_diep": "Hiệp nhất đến từ cùng nhau nghe Thánh Thần.",
+   "ap_dung": [
+    "Trong buổi họp giáo xứ, gia đình, nghe hết ý người khác trước khi đáp.",
+    "Đọc kinh Chúa Thánh Thần trước khi bàn việc chung."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4060-C/loi-chua.json",
+  "sha256": "b028f682dca1a10d1bb6d13b86723c6885f1b8084a738f7dd83dfb80d04d3646",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 55,
+  "so_doc_lap": 46,
+  "van_tay": "eeb21e003ef532da0f868899e487d37d31b23e00b9ec993b52c3179628815321"
+ },
+ "van_tay_nguon": "f9a570ac25204c1a5307577c4a2730c70611f26b987abc65a622cdac15cf6ec4",
+ "ghi_luc": "2026-12-28T02:16:14.418Z"
+}
