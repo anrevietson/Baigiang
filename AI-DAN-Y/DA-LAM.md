@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-28T00:28:40.233Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-28T00:31:02.789Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 78 · ✅ Xong 510 · 🛠️ Đang làm 4.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 78 · ✅ Xong 511 · 🛠️ Đang làm 3.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -357,7 +357,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5234-I-II | Thứ Năm tuần XXIII Thường Niên | ✅ Xong | 5 | 15 | 9 | da-duyet: 5 | 2026-12-20 |
 | 5235-I-II | Thứ Sáu tuần XXIII Thường Niên | ✅ Xong | 5 | 15 | 20 | da-duyet: 5 | 2026-12-20 |
 | 5236-I-II | Thứ Bảy tuần XXIII Thường Niên | ✅ Xong | 5 | 15 | 15 | da-duyet: 5 | 2026-12-20 |
-| 5240-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5240-A | Chúa Nhật XXIV Thường Niên | ✅ Xong | 4 | 16 | 63 | draft: 4 | 2026-12-28 |
 | 5240-B | Chúa Nhật XXIV Thường Niên B | ✅ Xong | 5 | 20 | 49 | da-duyet: 5 | 2026-12-20 |
 | 5241-I-II | Thứ Hai tuần XXIV Thường Niên | ✅ Xong | 5 | 15 | 8 | da-duyet: 5 | 2026-12-20 |
 | 5243-I-II | Thứ Tư tuần XXIV Thường Niên | ✅ Xong | 5 | 15 | 19 | da-duyet: 5 | 2026-12-20 |
