@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-28T02:08:16.977Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-28T02:09:47.760Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 77 · ✅ Xong 515.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 76 · ✅ Xong 516.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -130,6 +130,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-15 |
 | 4020-A | Chúa Nhật II Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 75 | da-duyet: 5 | 2026-12-27 |
 | 4020-B | Chúa nhật II Phục Sinh (Chúa nhật Lòng Chúa Thương Xót) | ✅ Xong | 5 | 25 | 50 | da-duyet: 5 | 2026-12-15 |
+| 4020-C | Chúa Nhật II Phục Sinh (Lòng Thương Xót Chúa) | ✅ Xong | 5 | 22 | 44 | draft: 5 | 2026-12-28 |
 | 4021 | Thứ Hai tuần II Phục Sinh | ✅ Xong | 4 | 12 | 30 | da-duyet: 4 | 2026-12-27 |
 | 4022 | Thứ Ba tuần II Phục Sinh | ✅ Xong | 5 | 25 | 29 | da-duyet: 5 | 2026-12-15 |
 | 4023 | Thứ Tư tuần II Phục Sinh | ✅ Xong | 5 | 25 | 23 | da-duyet: 5 | 2026-12-15 |
