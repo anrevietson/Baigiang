@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-28T02:23:22.319Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-28T02:23:38.400Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ⬜ Chưa làm 68 · ✅ Xong 524.
 
@@ -121,7 +121,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3066-A | Vọng Phục Sinh | ✅ Xong | 5 | 20 | 9 | da-duyet: 5 | 2026-12-27 |
 | 4010-A | Chúa Nhật Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 59 | da-duyet: 5 | 2026-12-27 |
 | 4010-B | Chúa nhật Phục Sinh | ✅ Xong | 5 | 24 | 38 | da-duyet: 5 | 2026-12-15 |
-| 4010-C | Chúa Nhật Phục Sinh | ✅ Xong | 5 | 23 | 24 | draft: 5 | 2026-12-28 |
+| 4010-C | Chúa Nhật Phục Sinh | ✅ Xong | 5 | 23 | 24 | da-duyet: 5 | 2026-12-28 |
 | 4011 | Thứ Hai tuần bát nhật Phục Sinh | ✅ Xong | 5 | 23 | 23 | da-duyet: 5 | 2026-12-15 |
 | 4012 | Thứ Ba tuần bát nhật Phục Sinh | ✅ Xong | 4 | 18 | 22 | da-duyet: 4 | 2026-12-15 |
 | 4013 | Thứ Tư tuần bát nhật Phục Sinh | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-15 |
@@ -130,7 +130,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4016 | Thứ Bảy tuần bát nhật Phục Sinh | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-15 |
 | 4020-A | Chúa Nhật II Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 75 | da-duyet: 5 | 2026-12-27 |
 | 4020-B | Chúa nhật II Phục Sinh (Chúa nhật Lòng Chúa Thương Xót) | ✅ Xong | 5 | 25 | 50 | da-duyet: 5 | 2026-12-15 |
-| 4020-C | Chúa Nhật II Phục Sinh (Lòng Thương Xót Chúa) | ✅ Xong | 5 | 22 | 44 | draft: 5 | 2026-12-28 |
+| 4020-C | Chúa Nhật II Phục Sinh (Lòng Thương Xót Chúa) | ✅ Xong | 5 | 22 | 44 | da-duyet: 5 | 2026-12-28 |
 | 4021 | Thứ Hai tuần II Phục Sinh | ✅ Xong | 4 | 12 | 30 | da-duyet: 4 | 2026-12-27 |
 | 4022 | Thứ Ba tuần II Phục Sinh | ✅ Xong | 5 | 25 | 29 | da-duyet: 5 | 2026-12-15 |
 | 4023 | Thứ Tư tuần II Phục Sinh | ✅ Xong | 5 | 25 | 23 | da-duyet: 5 | 2026-12-15 |
@@ -139,7 +139,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4026 | Thứ Bảy tuần II Phục Sinh | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-15 |
 | 4030-A | Chúa Nhật III Phục Sinh — Năm A | ✅ Xong | 5 | 19 | 72 | da-duyet: 5 | 2026-12-27 |
 | 4030-B | Chúa nhật III Phục Sinh | ✅ Xong | 5 | 25 | 45 | da-duyet: 5 | 2026-12-15 |
-| 4030-C | Chúa Nhật III Phục Sinh | ✅ Xong | 5 | 20 | 34 | draft: 5 | 2026-12-28 |
+| 4030-C | Chúa Nhật III Phục Sinh | ✅ Xong | 5 | 20 | 34 | da-duyet: 5 | 2026-12-28 |
 | 4031 | Thứ Hai tuần III Phục Sinh | ✅ Xong | 5 | 25 | 30 | da-duyet: 5 | 2026-12-15 |
 | 4032 | Thứ Ba tuần III Phục Sinh | ✅ Xong | 5 | 25 | 29 | da-duyet: 5 | 2026-12-15 |
 | 4033 | Thứ Tư tuần III Phục Sinh | ✅ Xong | 5 | 25 | 28 | da-duyet: 5 | 2026-12-15 |
@@ -148,7 +148,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4036 | Thứ Bảy tuần III Phục Sinh | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-15 |
 | 4040-A | Chúa Nhật IV Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 86 | da-duyet: 5 | 2026-12-27 |
 | 4040-B | Chúa nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 25 | 62 | da-duyet: 5 | 2026-12-15 |
-| 4040-C | Chúa Nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 21 | 53 | draft: 5 | 2026-12-28 |
+| 4040-C | Chúa Nhật IV Phục Sinh (Chúa Chiên Lành) | ✅ Xong | 5 | 21 | 53 | da-duyet: 5 | 2026-12-28 |
 | 4041 | Thứ Hai tuần IV Phục Sinh | ✅ Xong | 3 | 15 | 18 | da-duyet: 3 | 2026-12-17 |
 | 4042 | Thứ Ba tuần IV Phục Sinh | ✅ Xong | 4 | 20 | 33 | da-duyet: 4 | 2026-12-17 |
 | 4043 | Thứ Tư tuần IV Phục Sinh | ✅ Xong | 5 | 23 | 33 | da-duyet: 5 | 2026-12-17 |
@@ -157,7 +157,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4046 | Thứ Bảy Tuần IV Phục Sinh | ✅ Xong | 5 | 15 | 33 | da-duyet: 5 | 2026-12-27 |
 | 4050-A | Chúa Nhật V Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 57 | da-duyet: 5 | 2026-12-27 |
 | 4050-B | Chúa Nhật V Phục Sinh — Năm B | ✅ Xong | 5 | 20 | 65 | da-duyet: 5 | 2026-12-18 |
-| 4050-C | Chúa Nhật V Phục Sinh | ✅ Xong | 5 | 20 | 39 | draft: 5 | 2026-12-28 |
+| 4050-C | Chúa Nhật V Phục Sinh | ✅ Xong | 5 | 20 | 39 | da-duyet: 5 | 2026-12-28 |
 | 4051 | Thứ Hai tuần V Phục Sinh | ✅ Xong | 4 | 20 | 27 | da-duyet: 4 | 2026-12-17 |
 | 4052 | Thứ Ba tuần V Phục Sinh | ✅ Xong | 5 | 25 | 27 | da-duyet: 5 | 2026-12-17 |
 | 4053 | Thứ Tư tuần V Phục Sinh | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-17 |
@@ -166,7 +166,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4056 | Thứ Bảy tuần V Phục Sinh | ✅ Xong | 4 | 20 | 28 | da-duyet: 4 | 2026-12-17 |
 | 4060-A | Chúa Nhật VI Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 70 | da-duyet: 5 | 2026-12-27 |
 | 4060-B | Chúa Nhật VI Phục Sinh — Năm B | ✅ Xong | 5 | 19 | 60 | da-duyet: 5 | 2026-12-18 |
-| 4060-C | Chúa Nhật VI Phục Sinh | ✅ Xong | 5 | 20 | 55 | draft: 5 | 2026-12-28 |
+| 4060-C | Chúa Nhật VI Phục Sinh | ✅ Xong | 5 | 20 | 55 | da-duyet: 5 | 2026-12-28 |
 | 4061 | Thứ Hai Tuần VI Phục Sinh | ✅ Xong | 4 | 15 | 24 | da-duyet: 4 | 2026-12-27 |
 | 4062 | Thứ Ba tuần VI Phục Sinh | ✅ Xong | 5 | 22 | 30 | da-duyet: 5 | 2026-12-17 |
 | 4063 | Thứ Tư tuần VI Phục Sinh | ✅ Xong | 4 | 17 | 18 | da-duyet: 4 | 2026-12-17 |
@@ -181,10 +181,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4076 | Thứ Sáu tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 25 | da-duyet: 5 | 2026-12-17 |
 | 4077-A | Lễ Chúa Thăng Thiên | ✅ Xong | 5 | 22 | 81 | da-duyet: 5 | 2026-12-27 |
 | 4077-B | Lễ Chúa Thăng Thiên — Năm B | ✅ Xong | 5 | 19 | 45 | da-duyet: 5 | 2026-12-18 |
-| 4077-C | Lễ Chúa Lên Trời | ✅ Xong | 5 | 19 | 41 | draft: 5 | 2026-12-28 |
+| 4077-C | Lễ Chúa Lên Trời | ✅ Xong | 5 | 19 | 41 | da-duyet: 5 | 2026-12-28 |
 | 4080-A | LỄ CHÚA THÁNH THẦN HIỆN XUỐNG | ✅ Xong | 5 | 20 | 76 | da-duyet: 5 | 2026-12-27 |
 | 4080-B | Lễ Chúa Thánh Thần Hiện Xuống — Năm B | ✅ Xong | 5 | 20 | 33 | da-duyet: 5 | 2026-12-18 |
-| 4080-C | Chúa Nhật Lễ Hiện Xuống | ✅ Xong | 5 | 20 | 33 | draft: 5 | 2026-12-28 |
+| 4080-C | Chúa Nhật Lễ Hiện Xuống | ✅ Xong | 5 | 20 | 33 | da-duyet: 5 | 2026-12-28 |
 | 5011-I-II | Thứ Hai Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-04 |
 | 5012-I-II | Thứ Ba Tuần I Mùa Thường Niên | ✅ Xong | 4 | 16 | 20 | da-duyet: 4 | 2026-12-04 |
 | 5013-I-II | Thứ Tư Tuần I Mùa Thường Niên | ✅ Xong | 5 | 20 | 18 | da-duyet: 5 | 2026-12-04 |
@@ -415,7 +415,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5315-I-II | Thứ Sáu Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 26 | da-duyet: 5 | 2026-12-22 |
 | 5316-I-II | Thứ Bảy Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 29 | da-duyet: 5 | 2026-12-22 |
 | 5320-B | Chúa Nhật XXXII Thường Niên — Năm B | ✅ Xong | 5 | 25 | 47 | da-duyet: 5 | 2026-12-22 |
-| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | draft: 1, da-duyet: 4 | 2026-12-28 |
 | 5323-I-II | Thứ Tư tuần XXXII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-21 |
 | 5324-I-II | Thứ Năm tuần XXXII Thường Niên | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-21 |
 | 5325-I-II | Thứ Sáu tuần XXXII Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-21 |
@@ -436,10 +436,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5346-I-II | Thứ Bảy tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 23 | da-duyet: 5 | 2026-12-21 |
 | 5420-A | LỄ CHÚA BA NGÔI | ✅ Xong | 5 | 20 | 64 | da-duyet: 5 | 2026-12-27 |
 | 5420-B | Lễ Chúa Ba Ngôi — Năm B | ✅ Xong | 5 | 21 | 69 | da-duyet: 5 | 2026-12-18 |
-| 5420-C | Chúa Nhật Lễ Chúa Ba Ngôi | ✅ Xong | 5 | 20 | 38 | draft: 5 | 2026-12-28 |
+| 5420-C | Chúa Nhật Lễ Chúa Ba Ngôi | ✅ Xong | 5 | 20 | 38 | da-duyet: 5 | 2026-12-28 |
 | 5430-A | LỄ MÌNH MÁU THÁNH CHÚA KITÔ | ✅ Xong | 5 | 20 | 17 | da-duyet: 5 | 2026-12-27 |
 | 5430-B | Lễ Mình và Máu Thánh Chúa Kitô — Năm B | ✅ Xong | 5 | 21 | 43 | da-duyet: 5 | 2026-12-18 |
-| 5430-C | Chúa Nhật Lễ Mình Máu Thánh Chúa Kitô | ✅ Xong | 5 | 20 | 38 | draft: 5 | 2026-12-28 |
+| 5430-C | Chúa Nhật Lễ Mình Máu Thánh Chúa Kitô | ✅ Xong | 5 | 20 | 38 | da-duyet: 5 | 2026-12-28 |
 | 5440-A | LỄ THÁNH TÂM CHÚA GIÊSU | ✅ Xong | 4 | 17 | 6 | da-duyet: 4 | 2026-12-27 |
 | 5440-B | Lễ Thánh Tâm Chúa Giêsu — Năm B | ✅ Xong | 4 | 16 | 7 | da-duyet: 4 | 2026-12-18 |
 | 6000-A | Chúa Hiển Linh — Năm A | ✅ Xong | 5 | 23 | 30 | da-duyet: 5 | 2026-12-24 |
