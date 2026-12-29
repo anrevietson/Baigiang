@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T04:54:06.848Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T04:59:05.899Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 590 · ⬜ Chưa làm 1 · 🛠️ Đang làm 1.
+Tổng 592 thư mục mã lễ: ✅ Xong 591 · ⬜ Chưa làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -593,7 +593,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |
 | 92406 | Lễ vọng Sinh nhật Thánh Gioan Tẩy Giả | ✅ Xong | 1 | 4 | 4 | da-duyet: 1 | 2026-12-19 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
-| 92512 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 92512 | Lễ Giáng Sinh – Thánh lễ Đêm | ✅ Xong | 5 | 21 | 111 | draft: 5 | 2026-12-29 |
 | 92906 | Lễ vọng Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 2 | 7 | 2 | da-duyet: 2 | 2026-12-19 |
 | 95001-A | Chúa Giêsu chịu phép rửa | ✅ Xong | 5 | 20 | 75 | da-duyet: 5 | 2026-12-26 |
 | 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |
