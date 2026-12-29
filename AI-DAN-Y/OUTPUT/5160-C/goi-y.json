@@ -1,0 +1,673 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5160-C",
+ "celebrationCode": "5160",
+ "ten_le": "Chúa Nhật XVI Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5160-C/037.md",
+   "ly_do": "Trùng 035"
+  },
+  {
+   "duong_dan": "5160-C/045.md",
+   "ly_do": "Trùng 001"
+  },
+  {
+   "duong_dan": "5160-C/052.md",
+   "ly_do": "Trùng 057-tach-02"
+  },
+  {
+   "duong_dan": "5160-C/054.md",
+   "ly_do": "Trùng 003"
+  },
+  {
+   "duong_dan": "5160-C/055.md",
+   "ly_do": "Trùng 050"
+  },
+  {
+   "duong_dan": "5160-C/058.md",
+   "ly_do": "Trùng 025"
+  },
+  {
+   "duong_dan": "5160-C/048.md",
+   "ly_do": "Chỉ giới thiệu nhân vật, không thêm ý"
+  },
+  {
+   "duong_dan": "5160-C/055-tach-02.md",
+   "ly_do": "Bản chữ lỗi nặng và lan man, ít liên quan bài đọc"
+  },
+  {
+   "duong_dan": "5160-C/055-tach-03.md",
+   "ly_do": "Cùng nội dung 051, bản chữ lỗi"
+  },
+  {
+   "duong_dan": "5160-C/055-tach-04.md",
+   "ly_do": "Cùng nội dung 079, bản chữ lỗi"
+  },
+  {
+   "duong_dan": "5160-C/055-tach-05.md",
+   "ly_do": "Trang rỗng"
+  },
+  {
+   "duong_dan": "5160-C/057-tach-03.md",
+   "ly_do": "Trang rỗng"
+  },
+  {
+   "duong_dan": "5160-C/057.md",
+   "ly_do": "Cùng nội dung 004"
+  },
+  {
+   "duong_dan": "5160-C/024.md",
+   "dong": [
+    44,
+    50
+   ],
+   "ly_do": "Lời nguyện giáo dân"
+  },
+  {
+   "duong_dan": "5160-C/039.md",
+   "dong": [
+    14,
+    51
+   ],
+   "ly_do": "Lời nguyện và nghi thức"
+  },
+  {
+   "duong_dan": "5160-C/042.md",
+   "dong": [
+    106,
+    112
+   ],
+   "ly_do": "Lời nguyện chung"
+  },
+  {
+   "duong_dan": "5160-C/044.md",
+   "dong": [
+    51,
+    57
+   ],
+   "ly_do": "Phần Chúa Nhật XVII"
+  },
+  {
+   "duong_dan": "5160-C/061.md",
+   "dong": [
+    36,
+    48
+   ],
+   "ly_do": "Lời nguyện chung"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tiếp đón Đấng đến thăm nhà ta",
+   "chu_de": "Từ lều Abraham đến nhà Martha: đón khách, nghe Lời, thông phần và hy vọng",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 38-42",
+    "doan": "gospel",
+    "trich": "có một phụ nữ tên là Martha rước Người vào nhà mình"
+   },
+   "luan_de": "Nếu hôm nay Chúa đến gõ cửa, ta sẽ làm gì trước: dọn bàn hay ngồi xuống?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đón khách mà gặp Thiên Chúa",
+     "giai_thich": "Abraham mở lều cho ba người lạ và được nghe lời hứa; lòng tin mở đường cho tình thân với Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "St 18, 1-10a",
+       "doan": "firstReading",
+       "trich": "xin đừng bỏ đi qua"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/079.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Chúa đã đến gặp Abraham qua hình ảnh ba người khách lạ.",
+       "sha256": "fd6edee9abdb2c55b5d0036eebbcf512a31ea80f870fccff1199e407a14549c0",
+       "bam_dong": "4f6d0fa43b44a6bb5539258a7dd579e8b7184a4d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2571",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người khách lạ hôm nay",
+     "giai_thich": "Ai đến nhờ cậy đều đáng được nhìn nhận phẩm giá và được giúp trong khả năng.",
+     "kinh_thanh": [
+      {
+       "ref": "St 18, 1-10a",
+       "doan": "firstReading",
+       "trich": "Chính ông đứng hầu các Ðấng dưới bóng cây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/050.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "mọi người khách đến với gia đình ta đều là hình ảnh của Thiên Chúa",
+       "sha256": "020f91cb23c7fe66569b0fa6abe4e04ab2783075cfd3fc07cf258cbffbabb697",
+       "bam_dong": "21f92cf553b8ed8821313a5a3fd860a04e3955c0"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2241",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngồi nhìn Chúa",
+     "giai_thich": "Suy niệm dẫn đến chiêm niệm: ở lại bên Đấng mình yêu, lắng nghe trong thinh lặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 38-42",
+       "doan": "gospel",
+       "trich": "ngồi bên chân Chúa mà nghe lời Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/032.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Con nhìn Chúa và Chúa nhìn con",
+       "sha256": "7f6b480c89846a40dd636d7673d99044efac217d786cad1859cc90ed7a13e244",
+       "bam_dong": "08338025f30860fb1b1f0c7875b19b7397f5770a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2709-2719",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thông phần thương khó",
+     "giai_thich": "Vất vả và bệnh đau kết hiệp với Đức Kitô sinh ích cho Hội thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 24-28",
+       "doan": "secondReading",
+       "trich": "Tôi bổ khuyết nơi thân xác tôi những gì còn thiếu sót trong cuộc thương khó của Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/077.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "thánh nhân tuyên bố ngài phải kết hiệp với Đức Kitô trong đau khổ",
+       "sha256": "37d52c11fd87d4f55d66af3793e05d1a9d0b93f85ed924d752b6f21b183f0dae",
+       "bam_dong": "153e411da10a754163d99144abc1417a99385738"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "618, 1508",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức Kitô ở giữa ta, niềm hy vọng vinh quang",
+     "giai_thich": "Vị Khách không chỉ ghé qua: Người ở trong Hội thánh và dẫn ta tới vinh quang.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 24-28",
+       "doan": "secondReading",
+       "trich": "Ðức Kitô trong anh em, Người là niềm hy vọng vinh quang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/024.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Đấng đang ở giữa cộng đoàn Hội Thánh",
+       "sha256": "b69ae416088c64ef2b5b6498472a4c1b2bba0614c78a18b7aeffa410f97aa5fc",
+       "bam_dong": "65d41e17757c3deaf06033b317648054977eb703"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "568, 772",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham đứng hầu khách, Maria ngồi nghe khách, Phaolô mang khổ vì Hội thánh: ba cách mở nhà cho cùng một Chúa.",
+   "su_diep": "Đón Chúa là dành cho Người cả bàn ăn, đôi tai và cả đời mình.",
+   "ap_dung": [
+    "Mời một người đang cô đơn dùng bữa trong tuần.",
+    "Ở lại trước Thánh Thể mười phút mà không xin gì."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Chọn phần tốt nhất",
+   "chu_de": "Nhận từ Chúa trước khi làm cho Chúa",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 38-42",
+    "doan": "gospel",
+    "trich": "Maria đã chọn phần tốt nhất và sẽ không bị ai lấy mất"
+   },
+   "luan_de": "Trong một ngày đầy việc, việc nào nếu bỏ đi ta sẽ mất chính mình?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được nhận trước khi trao",
+     "giai_thich": "Điều ta trao được tùy thuộc điều ta đã đón lấy nơi Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/009.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Điều cần thiết nhất không phải là làm được gì cho Chúa nhưng là nhận được gì từ Chúa.",
+       "sha256": "e8081c77bc48cbf2fee2e4d2af1efb94d437e57b7f8979f9ee804ecb26b2caa4",
+       "bam_dong": "d123c801f30859f873072df0866d4d981287529c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tập lãnh nhận",
+     "giai_thich": "Người chỉ quen cho đi dễ đóng cửa trước quà tặng của ân sủng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/060.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Macta không biết cách lãnh nhận, nhưng Maria thì biết.",
+       "sha256": "ddaf05933ef9e35e371041ccede1c05f180cc5f75dc8a0c63aea34e5294cff16",
+       "bam_dong": "ce68650e03b5a913951799b7cae88f50ab7951ad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chính Chúa là phần gia nghiệp",
+     "giai_thich": "Phần không bị lấy đi là chính Đấng đang nói, chứ không chỉ một khoảng giờ rảnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/047.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Phần tốt nhất là chính Chúa làm gia nghiệp.",
+       "sha256": "05912fbb50892884c35d4c919d52b0f292b59df0bccbf76759a52cee21c51de0",
+       "bam_dong": "66b0e89e0a18976199ef75077804582e319a2e49"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa hơn việc của Chúa",
+     "giai_thich": "Ngay công việc đạo đức cũng có thể chiếm chỗ của Đấng ta phục vụ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "biết phân biệt và chọn Chúa, thánh ý Chúa, chứ không phải công việc của Chúa",
+       "sha256": "5a1d3109a39cbfe9dd82183aec0c75f10a0a964a04fd790917e81a7555150a72",
+       "bam_dong": "6fca81d2c542115297603712fccbb9acb70885f9"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Việc gấp và việc cần",
+     "giai_thich": "Việc gấp kêu to, việc cần lại dễ bị hoãn đến cuối ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 38-42",
+       "doan": "gospel",
+       "trich": "Chỉ có một sự cần mà thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/059.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Giống như Macta, chúng ta có khuynh hướng ưu tiên cho những việc cấp bách.",
+       "sha256": "2750d618d35b5a381e8e9e9726fd28901c0fae873fe3487ec2be2213f5592b64",
+       "bam_dong": "306c84dcfa851180bdb9f8d52f53a699fa03e17f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Maria chọn nghe Đấng mà Phaolô gọi là niềm hy vọng vinh quang: phần ấy còn mãi khi mọi việc đã qua.",
+   "su_diep": "Phần tốt nhất là để Chúa nói trước.",
+   "ap_dung": [
+    "Đọc bài Tin Mừng trong ngày trước khi mở điện thoại.",
+    "Gạch một việc phụ để giữ giờ cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Phục vụ mà không bối rối",
+   "chu_de": "Giữ tấm lòng Martha, gỡ đi sự so đo và quy về mình",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 38-42",
+    "doan": "gospel",
+    "trich": "Martha, Martha, con lo lắng bối rối về nhiều chuyện"
+   },
+   "luan_de": "Vì sao đang làm việc tốt mà ta lại cau có với người bên cạnh?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không chê việc làm",
+     "giai_thich": "Lời nhắc nhắm vào lòng xao động, còn bữa ăn vẫn đáng quý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/025.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu không trách chị về các việc chị làm",
+       "sha256": "f7a8067c2e5ec144936f4f3958dd5f1d3350cd40e7a3d7bd5e424a06d155506e",
+       "bam_dong": "bd717d5ff35143ed1404f8237eaa6330c3741be2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bỏ thói so đo",
+     "giai_thich": "Nhìn sang người khác để đo công sức làm mất niềm vui phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 38-42",
+       "doan": "gospel",
+       "trich": "em con để con hầu hạ một mình mà Thầy không quan tâm sao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/051.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "phục vụ Ngài trong bình an, thanh thản, vui tươi không ganh tị, so đo",
+       "sha256": "f5c2177dbf6ae7bf826686fa5988ababf1c7bf864784a417fa3fbd407d462610",
+       "bam_dong": "ed821b7e047807149daf02358fa17af160b14987"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Coi chừng phục vụ chính mình",
+     "giai_thich": "Lời khen mong đợi có thể lặng lẽ thay chỗ của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/042.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "nhiều khi chúng ta tưởng mình phục vụ Chúa, nhưng hóa ra chúng ta phục vụ chính mình",
+       "sha256": "fcd2821b3771d925f762669b546bbc45db2a98c33583c877a0f18257631b9457",
+       "bam_dong": "8d7da11446146bf9dbeea928a8704719c26f16cc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hỏi xem khách cần gì",
+     "giai_thich": "Yêu thương là quên chương trình của mình để nghĩ đến nhu cầu người kia.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/063.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "trước hết chúng ta phải hiểu ý của người mà mình muốn giúp đỡ",
+       "sha256": "24df497dbd125dc5d9b33d714bbb524dc940d52e84f15fd1b01b983f2350bea5",
+       "bam_dong": "762e4970a19b8117f7bb992fb29755446c931cb2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nghe tốt để làm tốt",
+     "giai_thich": "Việc tay chân được định hướng nhờ đôi tai đã mở.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/044.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "không thể có hoạt động tốt nếu không lắng nghe tốt",
+       "sha256": "387a90d94dc8ff783442e2452a76a8c8712c2cbeb0cb021e3acb030e73fe983b",
+       "bam_dong": "4e37386368b2bf1b4742a0072a39634f01dc11ee"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham tất bật mà không đòi đáp trả; Martha cũng tất bật nhưng cần được gỡ khỏi lo âu để phục vụ như ông.",
+   "su_diep": "Phục vụ đẹp lòng Chúa khi lòng được bình an.",
+   "ap_dung": [
+    "Làm một việc trong nhà mà không kể công.",
+    "Hỏi người thân họ đang cần gì trước khi làm thay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hai mái chèo của đời môn đệ",
+   "chu_de": "Tập thinh lặng và cầu nguyện ngay giữa đời bận rộn",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 38-42",
+    "doan": "gospel",
+    "trich": "ngồi bên chân Chúa mà nghe lời Người"
+   },
+   "luan_de": "Thuyền đời ta đang tiến tới hay chỉ quay tròn?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cầu nguyện đi cùng làm việc",
+     "giai_thich": "Thiếu một bên, con thuyền chỉ xoay vòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Mái chèo bên phải là cầu nguyện. Mái chèo bên trái là làm việc.",
+       "sha256": "75c66c916ff54b99036a6878c1d617405d152a7afc91c925a110ea0eef7ad0a5",
+       "bam_dong": "9e7d9b6cbbc4a72ff7dc89bfa274962cbece7777"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời thiêng liêng cần giờ giấc",
+     "giai_thich": "Tình bạn với Chúa không lớn lên bằng những phút thừa vội vã.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/061.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nếu chúng ta không dành thời gian để sống với Chúa và lắng nghe lời Chúa",
+       "sha256": "96a0455a44b1085f1cd469e51cad24b973b21696897a4561559d04f61dd7aee0",
+       "bam_dong": "4083b6f5b8b56f20cee87b357cd9d5b4c779e163"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ít phút thinh lặng",
+     "giai_thich": "Giữa nhiều tiếng động, khoảng lặng nhỏ giúp nhận ra tiếng mời gọi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/075.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "chúng ta vẫn phải cố dành ra ít phút thinh lặng cho riêng mình",
+       "sha256": "910a9e9f0a2ea2790031b5d16286177c65583083ee41cf525cd8082d63779055",
+       "bam_dong": "a29ccc68968ebc464c0dde0ff36e94f01a5ae31b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dâng ngày, dâng việc",
+     "giai_thich": "Một lời nguyện ngắn biến việc bếp núc thành của lễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/064.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Bạn hãy khởi đầu một ngày bằng cách dâng lên Chúa một lời nguyện vắn tắt",
+       "sha256": "cd6d5fae331b39f74476a08aed6efd78bf48fc35a714e6c93f77985b25ebb0e1",
+       "bam_dong": "231f32c46d2d68ce492d64ee48b0b8ff3556fc12"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Người mẹ bận rộn vẫn đến với Chúa",
+     "giai_thich": "Bà Vaughan với mười ba người con xin Chúa dạy dỗ con mình mỗi ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-C/067.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tôi đến với Chúa, xin Ngài dạy dỗ",
+       "sha256": "76f641abd029067a0768168b0f5377d3af421df0d5c324452823b1c19e4374e2",
+       "bam_dong": "5e9faf5eeeb2231c012cc97d43ee78a33241cb3d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca hỏi ai được ở trên núi thánh; người ấy vừa nghe Lời bên chân Chúa vừa thực thi công chính giữa đời.",
+   "su_diep": "Cầu nguyện là linh hồn của việc làm.",
+   "ap_dung": [
+    "Định một giờ cố định mỗi ngày cho Lời Chúa.",
+    "Cả nhà đọc chung một đoạn Tin Mừng tối thứ Bảy."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5160-C/loi-chua.json",
+  "sha256": "958106e114af9e4971c9b54bc1f5a0a19cae5ce2bd00160753b57eeb53da17c4",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 53,
+  "so_doc_lap": 47,
+  "van_tay": "032e8d056df107c2d3bf3e29b1c204bcb471ae597cd7baeb6c2c4ff82955c42a"
+ },
+ "van_tay_nguon": "7b4d55d5f19c98e3ea91ff51c730781a97b9aa18bd486efe7d0ab1d4d4a65e01",
+ "ghi_luc": "2026-12-29T02:08:54.866Z"
+}
