@@ -1,0 +1,728 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5300-A",
+ "celebrationCode": "5300",
+ "ten_le": "Chúa Nhật XXX Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5300-A/002-tach-02.md",
+   "ly_do": "Trùng với 065."
+  },
+  {
+   "duong_dan": "5300-A/002-tach-04.md",
+   "ly_do": "Trùng với 101."
+  },
+  {
+   "duong_dan": "5300-A/002-tach-07.md",
+   "ly_do": "Lời nguyện gẫm Mân Côi, không chú giải bài đọc hôm nay."
+  },
+  {
+   "duong_dan": "5300-A/002-tach-08.md",
+   "ly_do": "Thư kêu gọi cứu trợ lũ lụt, thông tin thời sự."
+  },
+  {
+   "duong_dan": "5300-A/002-tach-09.md",
+   "ly_do": "Tin cứu trợ lũ lụt, thông tin thời sự."
+  },
+  {
+   "duong_dan": "5300-A/010.md",
+   "ly_do": "Trùng với 065."
+  },
+  {
+   "duong_dan": "5300-A/016.md",
+   "ly_do": "Trùng với 101."
+  },
+  {
+   "duong_dan": "5300-A/058.md",
+   "ly_do": "Chỉ có phần mở đầu, bài bị cắt."
+  },
+  {
+   "duong_dan": "5300-A/094.md",
+   "ly_do": "Trùng với 002-tach-03."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Mười Điều Răn dưới ánh sáng tình yêu",
+   "chu_de": "Đời sống luân lý là lời đáp trả Thiên Chúa đã yêu trước",
+   "loi_chua_nen": {
+    "ref": "Mt 22, 34-40",
+    "doan": "gospel",
+    "trich": "Toàn thể Lề luật và sách các Tiên tri đều tóm lại trong hai giới răn đó"
+   },
+   "luan_de": "Chúa Giêsu không bỏ các điều răn, Người cho thấy linh hồn của chúng: yêu Chúa và yêu người, để đáp lại Đấng đã yêu ta trước.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được yêu trước",
+     "giai_thich": "Ta yêu được vì đã được yêu; điều răn đến sau ân huệ, không đi trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 22, 21-27",
+       "doan": "firstReading",
+       "trich": "vì Ta là Ðấng thương xót"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/102.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chính vì chúng ta được Thiên Chúa yêu thương trước",
+       "sha256": "7687f5aa50c3d09243e9d7050d70e0c89f46e7fbc76d409e463912dcda4b28c4",
+       "bam_dong": "8a088f581171eff098b3a0ec7df91820a1436425"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2061-2063",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai tấm bia, một tình yêu",
+     "giai_thich": "Bia thứ nhất hướng về Thiên Chúa, bia thứ hai hướng về đồng loại; cả hai nằm trong hai giới răn yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Toàn thể Lề luật và sách các Tiên tri đều tóm lại trong hai giới răn đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/103.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Tấm bia thứ nhất dạy ta về tương quan đối với Thiên Chúa",
+       "sha256": "187254253a41dddb607e69c03fcc749ed03c50361c4f0b06ac57e3349e7f8e32",
+       "bam_dong": "450c81fde6f98c673114c929ce5a003b11de7517"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/103.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Tấm bia thứ hai dạy ta về tương quan đối với đồng loại",
+       "sha256": "187254253a41dddb607e69c03fcc749ed03c50361c4f0b06ac57e3349e7f8e32",
+       "bam_dong": "d47f6d7ed1d6d245573e94dc9b46aa066d82f3ca"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2052-2074",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Động lực của mọi điều răn",
+     "giai_thich": "Chúa Giêsu không hủy bỏ điều gì trong Luật, nhưng chỉ ra lý do sống bên trong của từng điều.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/054.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "là động lực nội tâm là lý do cho mọi điều răn khác",
+       "sha256": "1dc7d0d8041b7cbd71913d7ab518b16037a16c3ff9c82a13d328186cb437c624",
+       "bam_dong": "339e55adb7a1be73e8c344f6c43e8e6d35ad47fe"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2052-2074",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ gánh nặng đến đáp trả",
+     "giai_thich": "Khi đã chọn sống với Chúa trong tình mến, các điều luật thành lời nhắc bổn phận của người con.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu mến Chúa là Thiên Chúa ngươi hết lòng, hết linh hồn và hết trí khôn ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/091.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Các giới luật khác lúc đó không còn là gánh nặng",
+       "sha256": "8b8cb22613d75ad0cb25633b8cbf4a2bbdc2b0412f5679b7c5f4b6acaa7ef11a",
+       "bam_dong": "2ca5b9b1d129531a5774ee233f5963df0bc88412"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2061-2063",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi xét mình theo Mười Điều Răn, tôi chỉ đếm lỗi hay còn hỏi mình đã yêu ra sao?",
+   "su_diep": "Giữ điều răn là cách người được yêu yêu lại.",
+   "ap_dung": [
+    "Xét mình tối nay theo hai câu hỏi: tôi đã yêu Chúa, yêu người thế nào.",
+    "Tạ ơn Chúa vì một điều Người đã làm trước cho mình.",
+    "Chọn một điều răn đang giữ vì sợ và tập giữ vì mến."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Yêu Chúa bằng cả con người",
+   "chu_de": "Hết lòng, hết linh hồn, hết trí khôn",
+   "loi_chua_nen": {
+    "ref": "Mt 22, 34-40",
+    "doan": "gospel",
+    "trich": "Ngươi hãy yêu mến Chúa là Thiên Chúa ngươi hết lòng, hết linh hồn và hết trí khôn ngươi"
+   },
+   "luan_de": "Chữ “hết” được lặp lại để không còn góc nào trong đời bị giữ riêng ngoài tình yêu đối với Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dám dành thì giờ",
+     "giai_thich": "Lòng mến đo được bằng thì giờ, công việc và lợi lộc dám hy sinh cho Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu mến Chúa là Thiên Chúa ngươi hết lòng, hết linh hồn và hết trí khôn ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/012.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "khi chúng ta dám hy sinh thì giờ, công việc, lợi nhuận",
+       "sha256": "e53f0e60603400fec49ad5b16b730e103504e491643b44cd4b1715dd014d6f0c",
+       "bam_dong": "c07f54776468805f7f90c69165677c2e6b2f233c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gỡ những gì lấn chỗ",
+     "giai_thich": "Lo toan vật chất quá mức âm thầm đẩy Chúa ra khỏi trái tim.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/096.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Mối lo toan quá mức về cuộc sống vật chất làm đời sống thiêng liêng bị sa sút",
+       "sha256": "881e0a811f68c073349b57f752c858faa8cf81705022096b85cdc97c3fea5a01",
+       "bam_dong": "9df3107e1a63d14cc28ccb4e81079cd3d2dbd28a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng mến là ơn phải xin",
+     "giai_thich": "Ta cố gắng hết sức, nhưng trên hết phải cầu xin để được yêu mến Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 17, 2-3a. 3bc-4. 47 và 51ab",
+       "doan": "psalms",
+       "trich": "Lạy Chúa là dũng lực con, con yêu mến Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/090.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Yêu mến là một hồng ân do chính Thiên Chúa",
+       "sha256": "23f17af5a1c2f535b51326068a4423f3f9a161a7eea705d493e021733a0828b5",
+       "bam_dong": "57c7ae330e4afa304e410a463a1ad2fbbbf00540"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu đầu làm đẹp các tình yêu khác",
+     "giai_thich": "Đặt Chúa lên hàng đầu không làm nghèo tình gia đình, bạn bè mà làm cho sâu hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ðó là giới răn thứ nhất và trọng nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/098.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Tình yêu ưu tiên của chúng ta dành cho Thiên Chúa sẽ làm tăng chất lượng",
+       "sha256": "d5518ff763840025316708ca4252452111e43f7e86406d863632062a8ea7b6c6",
+       "bam_dong": "f32788fa1516100d8e32d170eef3e593770a9921"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phần nào trong thời gian, suy nghĩ, tình cảm của tôi chưa thuộc về Chúa?",
+   "su_diep": "Chúa không xin một phần dư, Người xin cả trái tim.",
+   "ap_dung": [
+    "Giữ một giờ cố định cầu nguyện mỗi ngày.",
+    "Xin ơn yêu mến Chúa trước khi bắt đầu công việc.",
+    "Dành Chúa Nhật cho Chúa và cho gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người ngoại kiều, cô nhi, quả phụ hôm nay",
+   "chu_de": "Yêu người bắt đầu từ người không tự bênh mình được",
+   "loi_chua_nen": {
+    "ref": "Xh 22, 21-27",
+    "doan": "firstReading",
+    "trich": "Các ngươi đừng làm hại cô nhi quả phụ"
+   },
+   "luan_de": "Sách Xuất hành đặt lòng đạo trước một phép thử rất cụ thể: cách ta đối xử với người yếu thế.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa đứng về phía họ",
+     "giai_thich": "Người nghe tiếng kêu của kẻ bị áp bức và coi quyền của họ là việc của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 22, 21-27",
+       "doan": "firstReading",
+       "trich": "vì Ta là Ðấng thương xót"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/040.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Người luôn bảo vệ “quyền” của những người sa cơ lỡ vận",
+       "sha256": "f994067c53c0d32890b6cdda357a6ef4a7c14c00153341be8e5ee15ff29abc0c",
+       "bam_dong": "e74e4ad2f314632d22aaf17b717a530308488bee"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhớ mình từng là khách lạ",
+     "giai_thich": "Ai đã nếm cảnh bị coi rẻ thì không được giáng cảnh đó lên người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 22, 21-27",
+       "doan": "firstReading",
+       "trich": "vì các ngươi cũng là khách ngoại kiều ngụ trong đất Ai-cập"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/061.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Họ không được áp bức người ngoại kiều vì chính họ cũng đã một lần là ngoại kiều",
+       "sha256": "3d8c1b700199a18e867ffb4786d15333fb9f3a4d01a4e1467ddd7df6c7abc533",
+       "bam_dong": "865024f2153af8dec9b225f917816a45c3fb0a2d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thương thôi chưa đủ",
+     "giai_thich": "Bác ái thật đòi công bình, chứ không chỉ ban phát.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/061.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Trao tặng cho họ tình thương thì chưa đủ, điều mà họ cần là sự công bình",
+       "sha256": "3d8c1b700199a18e867ffb4786d15333fb9f3a4d01a4e1467ddd7df6c7abc533",
+       "bam_dong": "d7a3176129552890a10b6d14d3193e12b33fc958"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người không ai để ý",
+     "giai_thich": "Người thân cận theo gương Chúa Giêsu gồm cả người bị bỏ quên và bị thành kiến.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu thương kẻ khác như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/081.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Người thân cận của Chúa Giêsu bao gồm những người không ai để ý đến",
+       "sha256": "663851c0ba50455e2d5c82b323a57a633afe54171f7f12d071305e52f690d20c",
+       "bam_dong": "ed2d3f3bf20bcb3d531a3230c2429e55bffd8341"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/098.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "quên đi khía cạnh chia sẻ trong yêu thương với những người nghèo",
+       "sha256": "d5518ff763840025316708ca4252452111e43f7e86406d863632062a8ea7b6c6",
+       "bam_dong": "db36142c736139807b560147a83fd62595c6bc4f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai quanh tôi đang kêu mà chưa được ai nghe?",
+   "su_diep": "Thờ phượng thật không đi qua mặt người đang khổ.",
+   "ap_dung": [
+    "Hỏi thăm một người đơn thân hay người nhập cư gần nhà.",
+    "Trả công và xử sự công bằng với người làm cho mình.",
+    "Cùng giáo xứ góp một phần thường xuyên cho người nghèo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Một tình yêu, hai hướng",
+   "chu_de": "Không thể mến Chúa mà bỏ anh em",
+   "loi_chua_nen": {
+    "ref": "Mt 22, 34-40",
+    "doan": "gospel",
+    "trich": "Ngươi hãy yêu thương kẻ khác như chính mình ngươi"
+   },
+   "luan_de": "Hai giới răn không đồng nhất, cũng không tách rời: bỏ một bên thì bên kia mất thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng sống nửa Tin Mừng",
+     "giai_thich": "Sốt sắng kinh lễ mà dửng dưng với người, hay lo cho đời mà quên Chúa, đều còn thiếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Toàn thể Lề luật và sách các Tiên tri đều tóm lại trong hai giới răn đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/059.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Những người như thế mới chỉ sống một nửa của Tin Mừng",
+       "sha256": "74d149ddbe9a113d8973c965d72db7c83cded8189f5268f2412fbf81999372d0",
+       "bam_dong": "ba3c70421fa3de8e71736ccc196023caffad6ca4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bằng chứng của lòng mến",
+     "giai_thich": "Chúa vô hình, nên lòng mến Chúa được kiểm chứng nơi người ta trông thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu thương kẻ khác như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/080.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không yêu mến đồng loại thì chẳng có bằng chứng nào yêu mến Thiên Chúa",
+       "sha256": "3f04df1c8a34f2fe60f0d7a4951a11eaee3b513374212b1048583ec0f2c79d49",
+       "bam_dong": "9264b599ee9d7e7bc52b461cc4a0881b63d1aecd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thanh dọc và thanh ngang",
+     "giai_thich": "Thập giá gom hai chiều: vươn lên Chúa và dang tay ra với mọi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nếu có \"mến Chúa” mà không có “yêu người\", thì chưa phải là Kitô hữu",
+       "sha256": "e53f0e60603400fec49ad5b16b730e103504e491643b44cd4b1715dd014d6f0c",
+       "bam_dong": "01d7ae218a6a8e72855d955ac5f7eacc54c57aec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/070.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hai chiều kích đó hợp lại thành cây Thánh giá",
+       "sha256": "841d0290f65ef7c6425ea3b87c9d3b3490949ae2bc477ca0515770d57c7d4421",
+       "bam_dong": "97ad9e6f53173cf30255c81d1babf56f5fac14fb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ nhà thờ ra chợ",
+     "giai_thich": "Ngoài đời ta gặp Chúa nơi anh em, trong nhà thờ ta gặp anh em nơi Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/096.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Người Kitô đi từ nhà thờ ra chợ rồi lại từ chợ vào nhà thờ",
+       "sha256": "881e0a811f68c073349b57f752c858faa8cf81705022096b85cdc97c3fea5a01",
+       "bam_dong": "08acc3aa17c3b2ca9278f4eb96adeae4c010c590"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đang nghiêng về bên nào, và bên nào đang bị bỏ quên?",
+   "su_diep": "Gần Chúa thật thì gần anh em hơn.",
+   "ap_dung": [
+    "Sau Thánh lễ, làm ngay một việc cho một người cụ thể.",
+    "Trước khi giúp ai, dâng việc ấy cho Chúa.",
+    "Làm hòa với người trong nhà đang giận."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đời yêu thương làm lời Chúa vang ra",
+   "chu_de": "Chứng từ của giáo đoàn Thêxalônica",
+   "loi_chua_nen": {
+    "ref": "1 Tx 1, 5c-10",
+    "doan": "secondReading",
+    "trich": "lời Chúa vang dội không những trong xứ Macêđônia và Akaia, mà còn trong mọi nơi"
+   },
+   "luan_de": "Người Thêxalônica không chỉ nghe; đời họ đổi khác đến mức người ngoài cũng kể cho nhau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bỏ tà thần, đổi nếp sống",
+     "giai_thich": "Trở về với Chúa là thôi đặt lòng tin vào của cải để đặt vào Thiên Chúa hằng sống.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 1, 5c-10",
+       "doan": "secondReading",
+       "trich": "anh em đã bỏ tà thần trở về với Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/075.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "từ nay họ đặt hết lòng tin vào Thiên Chúa",
+       "sha256": "27bf32de4664af67afaa3c70a9b94f69e992578bace2f12d341505c5fe19bed0",
+       "bam_dong": "60f95a788eb6f32744adf0c0dc8f2487db2dbb37"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu thương là truyền giáo",
+     "giai_thich": "Người ta cần thấy tình yêu trước khi nghe nói về Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/002-tach-03.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lòng yêu thương anh em là phương thế truyền giáo hữu hiệu",
+       "sha256": "28f0b52a3f9bf42f8114eea515d4642481efafb0aadfc6b1deeb0c673d2f1117",
+       "bam_dong": "0cbba2e6e61fe7377617a3a4278ac37b040b6d0f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn cách ta sống mà nhận ra Chúa",
+     "giai_thich": "Nhiều người không đến nhà thờ, nhưng đọc được Thiên Chúa qua cách các tín hữu đối xử với nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 1, 5c-10",
+       "doan": "secondReading",
+       "trich": "Và anh em đã noi gương chúng tôi và noi gương Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/083.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "người ta xem thấy cách chúng ta yêu thương nhau thật mà họ nhận ra Thiên Chúa của tình yêu",
+       "sha256": "7883b1594f79b894b11bc1d83912c87f97c9bd6999d1a96fdfa50aeae063f933",
+       "bam_dong": "bed360d319589e3960097ab4c59d784c91eb2ed8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm nhiều hơn nói",
+     "giai_thich": "Lời giảng về yêu thương đã nhiều, việc làm cụ thể thì luôn còn thiếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 22, 34-40",
+       "doan": "gospel",
+       "trich": "Ngươi hãy yêu thương kẻ khác như chính mình ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-A/002.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "còn những hành động yêu thương cụ thể, thì lúc nào cũng thiếu",
+       "sha256": "25ab829c1c20014c6b76edf74a7ba7dd3b716ca855d3ce11ba2207ce27c3b86b",
+       "bam_dong": "a817e93c9dffdca7ffcabb52ad0e7f4e2f0221c5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người ngoài nhìn vào gia đình, giáo xứ tôi thì biết gì về Thiên Chúa?",
+   "su_diep": "Một đời sống tử tế là bài giảng ai cũng hiểu.",
+   "ap_dung": [
+    "Làm một việc nhỏ giữ gìn lợi ích chung trong khu xóm.",
+    "Cư xử vui vẻ, độ lượng nơi làm việc.",
+    "Bớt một lời khuyên, thêm một việc giúp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5300-A/loi-chua.json",
+  "sha256": "513335854cf9885ebf14eebe491750b241d9a93811b0691cd55a89e17d1ec46b",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 59,
+  "so_doc_lap": 54,
+  "van_tay": "75e8b2305fa3c80fb892464d176c86180d9d867b23af5f5cd594e3475182b326"
+ },
+ "van_tay_nguon": "f90f0f757c79e90a729ac53b294e861dfae591b18ea01d956d584a1d51d94c5b",
+ "ghi_luc": "2026-12-29T04:12:50.226Z"
+}
