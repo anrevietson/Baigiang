@@ -1,0 +1,588 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5230-C",
+ "celebrationCode": "5230",
+ "ten_le": "Chúa Nhật XXIII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5230-C/030.md",
+   "ly_do": "chỉ một câu dẫn bài đọc, đã có trong 029"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đức Khôn Ngoan dạy đặt Đức Kitô trên hết",
+   "chu_de": "Ai nhận được ơn khôn ngoan thì biết Thiên Chúa là Đấng tuyệt đối và chọn Đức Kitô trước mọi sự.",
+   "loi_chua_nen": {
+    "ref": "Kn 9, 13-18",
+    "doan": "firstReading",
+    "trich": "Ai hiểu thấu Thánh ý của Chúa, nếu Chúa không ban sự khôn ngoan"
+   },
+   "luan_de": "Đòi hỏi gắt gao của Tin Mừng chỉ hiểu được dưới ánh sáng Thiên Chúa ban: Đấng vượt trên mọi sự xứng đáng được yêu trên mọi sự.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa là Đấng tuyệt đối",
+     "giai_thich": "Gia đình, công việc, của cải đều tốt, nhưng không thứ nào được đứng vào chỗ của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/036.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "chỉ một mình Thiên Chúa là Đấng Tuyệt Đối mà thôi",
+       "sha256": "ed7acdc3b6b83f86028bf93015b72d0d663405e18e24232ccfd7790dbbe8b399",
+       "bam_dong": "75bdc47a4d4023a1138fc90bad87b4af06452e26"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "273, 300, 314",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết ý Chúa là ơn Chúa ban",
+     "giai_thich": "Trí khôn loài người có giới hạn; phải xin Thần Khí soi dẫn mới biết điều đẹp lòng Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 9, 13-18",
+       "doan": "firstReading",
+       "trich": "những ý tưởng của loài hay chết thì mập mờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/029.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "God, the sage par excellence, does not leave man in his ignorance and uncertainty but gives him the gift of knowledge",
+       "sha256": "4d016f19aaa5850246040abbcb99307496a56fd48cdebf6fa44409d638fcd1d9",
+       "bam_dong": "5c7a7958a18815216b2c11f0b7072a345b4bf147"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "36-43",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu Chúa hơn cả người thân",
+     "giai_thich": "\"Bỏ\" không phải là ghét người nhà, mà là xếp mọi tình yêu sau tình yêu dành cho Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14, 25-33",
+       "doan": "gospel",
+       "trich": "Nếu ai đến với Ta mà không bỏ cha mẹ, vợ con, anh chị em và cả mạng sống mình, thì không thể làm môn đệ Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/013.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "yêu mến Ngài hơn tất cả những người khác, kể cả những người gần gũi với mình nhất",
+       "sha256": "8e64b8b98dda2c9b91d64aa5e1722ab67c66e94d3ed556cfc7346530054e8a9a",
+       "bam_dong": "3cf3dd8194fa862c1d52e31e2ccbab7df6c22c3b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2544",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đời thánh hiến làm chứng cho sự chọn lựa ấy",
+     "giai_thich": "Có người sống lời này theo sát chữ, để nhắc mọi người rằng Chúa đứng hàng đầu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "bỏ cha mẹ, gia đình, anh chị em để nhận nhà dòng làm gia đình",
+       "sha256": "ea4613f9c01bebeed51ed9b688d204c3047be3528b88b094473274abc285eda4",
+       "bam_dong": "a3e27acaf226b841470d015ef9dc1302d4cc7cdb"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "914-919, 931-932",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sách Khôn Ngoan và Thánh vịnh 89 xin biết đếm ngày giờ để được khôn ngoan; Tin Mừng cho thấy sự khôn ngoan ấy là theo Đức Kitô.",
+   "su_diep": "Đặt Chúa vào chỗ nhất thì các tình yêu khác được sắp đúng chỗ.",
+   "ap_dung": [
+    "Trước một quyết định trong tuần, cầu xin ơn khôn ngoan bằng lời Thánh vịnh 89.",
+    "Nhìn lại một ngày: điều gì đã chiếm chỗ của Chúa?"
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ngồi xuống tính toán rồi đi đến cùng",
+   "chu_de": "Theo Chúa là quyết định có ý thức, cần suy tính và bền chí.",
+   "loi_chua_nen": {
+    "ref": "Lc 14, 25-33",
+    "doan": "gospel",
+    "trich": "muốn xây tháp mà trước tiên không ngồi tính toán phí tổn cần thiết"
+   },
+   "luan_de": "Hai dụ ngôn mời mỗi người nhìn thẳng cái giá của đời môn đệ, để không dừng giữa đường.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không quảng cáo dễ dãi",
+     "giai_thich": "Người nói trước khó khăn để ai theo thì theo cách nghiêm túc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/034.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đức Giêsu đã không bao giờ tìm cách quảng cáo",
+       "sha256": "5b9e4c0160804cde28438d1babb732926561650200dbcf1163d41045245ae224",
+       "bam_dong": "68a546349482baeb03c900165476ff6a2f1d5478"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phải ngồi xuống mà suy",
+     "giai_thich": "Dành giờ tĩnh lặng nhận định đời mình trước mặt Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14, 25-33",
+       "doan": "gospel",
+       "trich": "xem có đủ để hoàn tất không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/035.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Cần ngồi để suy nghĩ",
+       "sha256": "72621ba6cd576526282ce2bd838851cc664a55a6d763f2b1eeb70c3b16fd3d90",
+       "bam_dong": "4a9d4689af37dc99abcb63fddebe8efbdb509bb5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dấn thân không nửa vời",
+     "giai_thich": "Bắt đầu rồi bỏ dở thì uổng công xây.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/013.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Hoặc là người ta sẵn sàng đi với Ngài trọn chuyến đi",
+       "sha256": "8e64b8b98dda2c9b91d64aa5e1722ab67c66e94d3ed556cfc7346530054e8a9a",
+       "bam_dong": "369e3cf3853698d44d555e12120886dea8d32f58"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vấp ngã vẫn được đứng dậy",
+     "giai_thich": "Các tông đồ cũng loạng choạng; Chúa không loại họ mà luôn cho làm lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/041.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tuy nhiên, Chúa Giêsu không loại bỏ họ",
+       "sha256": "db8feb6dd7d9196e0782108aca03abeb64222185ea784220374498ea33742d70",
+       "bam_dong": "727bb9ebe7f95cbf4fb5e4ebd958513c48e6488b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca xin Chúa củng cố sự nghiệp tay chúng con làm: công trình đời môn đệ chỉ đứng vững nhờ Người.",
+   "su_diep": "Hãy tính kỹ, rồi trao cả đời cho Đấng sẽ cùng ta hoàn tất.",
+   "ap_dung": [
+    "Chọn một giờ tĩnh lặng trong tuần để xét lại lời hứa rửa tội.",
+    "Hoàn tất một việc tốt đã bỏ dở."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Từ bỏ để được tự do",
+   "chu_de": "Chúa đòi buông những gì trói chân để người môn đệ bước đi thong dong.",
+   "loi_chua_nen": {
+    "ref": "Lc 14, 25-33",
+    "doan": "gospel",
+    "trich": "bất kỳ ai trong các ngươi không từ bỏ tất cả của cải mình có, thì không thể làm môn đệ Ta"
+   },
+   "luan_de": "Từ bỏ không làm nghèo đời sống; nó mở ra chỗ cho Thiên Chúa và cho tha nhân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giá của tự do",
+     "giai_thich": "Đòi hỏi dứt bỏ nhằm giải thoát khỏi vướng mắc tình cảm và của cải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/054.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Đức Giêsu chỉ muốn người môn đệ hoàn toàn tự do",
+       "sha256": "51ecc2c07abc8f81731645c8e784d510da5d9a7c28d463ef75a20d8628072cd2",
+       "bam_dong": "2ebe24754be506b90169b8ebff2d20bf3c8f68b9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hành trang gọn cho đường xa",
+     "giai_thich": "Như dân Chúa ra khỏi Ai cập, ai mang nặng thì không đến đích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/058.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nếu không nhẹ gánh, họ không thể lên đường nhắm thẳng tới Đất Hứa",
+       "sha256": "5a8d4ce782d60ed3dc31772a94e256d40effa05893c040acecb36ca3af10e114",
+       "bam_dong": "41aa67c5bf3f8bd12ea4aac7cd0d705e48518ac5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chủ động bỏ, không đợi mất",
+     "giai_thich": "Ta quen tìm thêm; người môn đệ tự chọn bớt đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/033.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Xưa nay chúng ta quen tìm kiếm để được thêm chứ ít khi nào chủ động từ bỏ",
+       "sha256": "c791efca0998187e14ba694746859831a65d38e566143fbf433a5f096791097a",
+       "bam_dong": "5cd469afde31517b99f26060dfa40ca47403426f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chọn lựa cụ thể cho người thiếu thốn",
+     "giai_thich": "Của cải buông ra trở thành phần giúp cho gia đình nghèo, trẻ mồ côi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/057.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "một két đầy vàng bạc hay một gia đình cần trợ giúp",
+       "sha256": "8d84ae61cf32c5603aef57d26938dc29bb855aa1646bb0d0555045eb06c63b5f",
+       "bam_dong": "2a95c2a9dc57364647846f58c2a07fc97011c8be"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh Phaolô trong cảnh xiềng xích vì Tin Mừng là người tự do nhất: không giữ gì làm của riêng.",
+   "su_diep": "Buông tay ra thì mới nắm được Đức Kitô.",
+   "ap_dung": [
+    "Cho đi một món mình còn tiếc.",
+    "Bớt một thói quen chiếm giờ cầu nguyện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vác thập giá mình mỗi ngày",
+   "chu_de": "Thập giá là phần hy sinh hôm nay, vác theo sau Đấng đã đi trước.",
+   "loi_chua_nen": {
+    "ref": "Lc 14, 25-33",
+    "doan": "gospel",
+    "trich": "ai không vác thập giá mình mà theo Ta, thì không thể làm môn đệ Ta"
+   },
+   "luan_de": "Thập giá không phải cớ để than, mà là cách tình yêu trung thành đi theo Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mỗi ngày một khúc củi",
+     "giai_thich": "Đừng gom cả hôm qua và ngày mai vào gánh hôm nay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chia nó ra để mỗi ngày chỉ chất lên vai ta một khúc thôi",
+       "sha256": "97af1b6c680fbf9e9c0bf03f706bc5789feffc1a9803e8be8ec0333924e5c3a4",
+       "bam_dong": "a76b8e70c90d2989e4308af68ab8360c9af17333"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng vác trước đang ở cạnh",
+     "giai_thich": "Khi ta lảo đảo dưới thử thách, Đức Giêsu đã đi qua con đường ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/034.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chính Người cũng đang lảo đảo trên con đường thập giá",
+       "sha256": "5b9e4c0160804cde28438d1babb732926561650200dbcf1163d41045245ae224",
+       "bam_dong": "3514f2fa1b86f75c41b6ac1cde4527b3a28d5903"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thập giá ở ngay trong nhà",
+     "giai_thich": "Trái ý nơi gia đình, công việc, bệnh tật là nơi theo Chúa cụ thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/049.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "nơi gia đình, con cái, trong công việc ruộng rãy, làm ăn",
+       "sha256": "7d6c346037713b8a96f9db2299f2edb0e27693c00cfb78d582c33939c4205be8",
+       "bam_dong": "9a30a3be4f39482fa344326836b33ebfdda06062"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giá của sự thật và công bằng",
+     "giai_thich": "Lên tiếng trước bất công, chịu phiền vì chọn ý Chúa, cũng là vác thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/014.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "tôi đã chọn việc tố cáo. Như thế là tôi đã chấp nhận vác Thập Giá",
+       "sha256": "755fe7aa0c34ad20108284a7cc7c071fd4abedebf6045e1c20471e0e8b5c83d2",
+       "bam_dong": "98c3cd68c8de578ab226f08289fba814ebb8c033"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thư gửi Philêmôn viết từ xiềng xích: thập giá được vác vì Tin Mừng vẫn sinh con cái mới.",
+   "su_diep": "Vác phần hôm nay, mắt nhìn Đấng đi trước.",
+   "ap_dung": [
+    "Đón một trái ý trong ngày mà không cằn nhằn.",
+    "Đỡ một phần gánh cho người trong nhà."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Gia đình mới: từ nô lệ thành anh em",
+   "chu_de": "Theo Đức Kitô là bước vào một gia đình nơi không ai còn bị coi là đồ vật hay người dưng.",
+   "loi_chua_nen": {
+    "ref": "Plm 1,16",
+    "doan": "secondReading",
+    "trich": "không phải như một người nô lệ, nhưng thay vì nô lệ, thì như một người anh em rất thân mến"
+   },
+   "luan_de": "Đặt Đức Kitô trên các mối dây máu mủ không làm ta mất gia đình, mà mở gia đình rộng ra.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phaolô xin cho Ônêsimô",
+     "giai_thich": "Người nô lệ trốn chủ được đón về như anh em trong đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Plm 1,10",
+       "doan": "secondReading",
+       "trich": "cha nài xin con cho Ônêsimô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/048.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đã trở thành người anh em của người chủ cũ của mình",
+       "sha256": "6924540e0433c2d8382da5278475a0f36094dd3efc96794b07476fb3c2bcc753",
+       "bam_dong": "20991cf13e0b2f7a27f29de3686d91b1865957b5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gia đình của những người nghe Lời",
+     "giai_thich": "Quan hệ mới không dựa vào máu mủ mà vào việc nghe Lời Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/053.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "không phải là quan hệ máu mủ, nhưng là quan hệ nghe lời Thiên Chúa",
+       "sha256": "054e05835524b20469d3b3456cc50e6d28e96393e5c0c0ab8f7037d23cdeac09",
+       "bam_dong": "e40bfaf30cfa1ba62a2c6965dc0f0b4e2ece42a0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Còn phân biệt là chưa từ bỏ",
+     "giai_thich": "Không còn nô lệ hay tự do, tất cả là một trong Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/054.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Còn phân biệt tức là chưa từ bỏ để hòa mình với mọi người",
+       "sha256": "51ecc2c07abc8f81731645c8e784d510da5d9a7c28d463ef75a20d8628072cd2",
+       "bam_dong": "4654d179fb9274ed89b21ce82e2f25762d9a091c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn người đồng bàn quanh bàn thánh",
+     "giai_thich": "Người không quen, khác hoàn cảnh, đang cùng ta làm thành một nhà.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5230-C/052.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "tất cả chúng ta đang thuộc về gia đình mới, gia đình của Chúa Giêsu",
+       "sha256": "271437238e5c92a426c756c8628d5a08f6da64bb099bd2dc0f92aa0c5f7015d0",
+       "bam_dong": "0729d43e0ceb517e419882adb2bb7cb0b2ff17a8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II cho thấy đời môn đệ đổi cả cách đối xử trong nhà: chủ và tớ thành anh em.",
+   "su_diep": "Ai đã là của Đức Kitô thì có thêm nhiều anh chị em.",
+   "ap_dung": [
+    "Đối xử với người giúp việc, người làm công như anh chị em.",
+    "Làm quen với một người mới trong giáo xứ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5230-C/loi-chua.json",
+  "sha256": "5a735320f752aa12c7c7d91aaaa227192e886b53f361c78187b0d02a1e294970",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 34,
+  "so_doc_lap": 34,
+  "van_tay": "2106b78a4b66b66fae7380e5e4be715b11a1c6233137a27afc60286ef6e54fca"
+ },
+ "van_tay_nguon": "c8e5117209e4e0e071979ef9c69d6ba9224377fcd58f78ed8cfc68418b6a69cf",
+ "ghi_luc": "2026-12-29T02:49:17.209Z"
+}
