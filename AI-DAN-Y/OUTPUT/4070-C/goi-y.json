@@ -1,0 +1,664 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4070-C",
+ "celebrationCode": "4070",
+ "ten_le": "Chúa Nhật VII Phục Sinh — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4070-C/014.md",
+   "ly_do": "lời dẫn và lời nguyện tiếng Anh"
+  },
+  {
+   "duong_dan": "4070-C/015.md",
+   "ly_do": "chú giải ngắn tiếng Anh về bài đọc II"
+  },
+  {
+   "duong_dan": "4070-C/016.md",
+   "ly_do": "lời dẫn và lời nguyện tiếng Anh"
+  },
+  {
+   "duong_dan": "4070-C/017.md",
+   "ly_do": "chú giải tiếng Anh về bài đọc II"
+  },
+  {
+   "duong_dan": "4070-C/023.md",
+   "ly_do": "trùng bài 001"
+  },
+  {
+   "duong_dan": "4070-C/024.md",
+   "ly_do": "dàn ý dở dang"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đấng cầu thay và sẽ đến",
+   "chu_de": "Chúa Giêsu cầu cho cả những kẻ tin sau này, ngự bên hữu Cha và hứa sẽ trở lại.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 20-26",
+    "doan": "gospel",
+    "trich": "Con không cầu xin cho chúng mà thôi, nhưng còn cho tất cả những kẻ nhờ lời chúng mà tin vào Con"
+   },
+   "luan_de": "Trước khi chịu khổ nạn, Người đã nghĩ đến từng người đang ngồi trong nhà thờ hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cả cuộc đời là cho ta",
+     "giai_thich": "Điều Người làm và cầu xin đều nhằm cho chúng ta được cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu ngước mắt lên trời cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúng ta được lời cầu nguyện của Chúa nâng đỡ",
+       "sha256": "d1ded689d1c583a36bf72d16e4d0c0b51d0d50224d78d9d50c44b740fe0d58d3",
+       "bam_dong": "622087c81ed25663c4c040244bac0c3d71de6f54"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "521",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngự bên hữu Thiên Chúa",
+     "giai_thich": "Vị Thượng tế đã vào cung thánh trên trời để giao hòa nhân loại với Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 7, 55-59ab",
+       "doan": "firstReading",
+       "trich": "Con Người đứng bên hữu Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/027.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Người về trời vô cùng cực thánh với hy lễ sự chết và sự Phục sinh",
+       "sha256": "9efa7a31ee63d4420aabe60f8821ef3cce40832a939a196bff5641b66732f4a1",
+       "bam_dong": "9ae51b141ebfdda8751b55ea01865428fc733f39"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "787-790, 795, 1044-1047",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vẫn ở cùng Hội Thánh",
+     "giai_thich": "Khuất mắt nhưng không vắng mặt: Người vẫn yêu thương săn sóc cho đến ngày trở lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 22, 12-14. 16-17. 20",
+       "doan": "secondReading",
+       "trich": "Này Ta đến ngay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/027.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Đấng Cứu Thế vẫn ở, là đèn soi sáng chúng ta",
+       "sha256": "9efa7a31ee63d4420aabe60f8821ef3cce40832a939a196bff5641b66732f4a1",
+       "bam_dong": "8b4532fa521c1404d4c62802a79523068688564f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Têphanô thấy Đấng cầu cho mình đứng bên hữu Cha; sách Khải Huyền cho nghe lời Người hẹn đến.",
+   "su_diep": "Chúng ta sống giữa lời cầu đã thưa và lời hứa sẽ đến.",
+   "ap_dung": [
+    "Mỗi tối thưa: \"Lạy Chúa Giêsu, xin hãy ngự đến\".",
+    "Phó thác một nỗi lo cho Đấng đang chuyển cầu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ân huệ được nên một",
+   "chu_de": "Hiệp nhất bắt nguồn từ Cha và Con, được ban trước khi được trao làm nhiệm vụ.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 20-26",
+    "doan": "gospel",
+    "trich": "để mọi người nên một, cũng như Cha ở trong Con và Con ở trong Cha"
+   },
+   "luan_de": "Chia rẽ có ngay trong gia đình và giáo xứ; chỉ cố gắng tự sức thì không đủ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn ban từ trên",
+     "giai_thich": "Phải xin và đón nhận, vì sự nên một này vượt tầm tay loài người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để cả chúng cũng nên một trong Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Nó là một ân huệ của Chúa Cha",
+       "sha256": "d1ded689d1c583a36bf72d16e4d0c0b51d0d50224d78d9d50c44b740fe0d58d3",
+       "bam_dong": "55b84b66cdb9306734befddc38381288ce5989d1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chia sẻ vinh quang",
+     "giai_thich": "Càng thông hiệp vào sự sống của Người qua bí tích, Lời và cầu nguyện, càng gần nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "Con đã ban cho chúng vinh hiển mà Cha đã ban cho Con, để chúng nên một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/002.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "thông hiệp vào vinh quang của Chúa Giêsu",
+       "sha256": "1fa87156c733cbab60ae0e59040880bb3ba686f7251abb75bf2d9cb399ab3fc5",
+       "bam_dong": "870e546cf84bb053844af794b34202b0cfa7e43c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đa dạng mà hiệp nhất",
+     "giai_thich": "Nên một không phải bắt mọi người giống hệt nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để chúng được hoàn toàn nên một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/004.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "trong sự tôn trọng những sự khác biệt chính đáng",
+       "sha256": "59bd7328f3574003345861f2f9789347c1d09abf9efc9039f20d4a998758dc80",
+       "bam_dong": "60c1272d1ff8ff8dce9fdca960c35694752eafd5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đối thoại và lắng nghe",
+     "giai_thich": "Cầu cho người khác ý, nghe lý lẽ của họ, tìm sự thật hơn tìm thắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "Con ở trong chúng, và Cha ở trong Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/026.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hãy lắng nghe lý do của họ, ý kiến của họ",
+       "sha256": "05ec357a95e168805d5e94aa13a74014cb41a02f71d66e8b1ff61873aaa55372",
+       "bam_dong": "bd9b3bba65853ad73ea71aeb4272c0165b626476"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả ba bài đọc cho thấy một Hội Thánh cùng hướng về một Chúa đang ngự trong vinh quang.",
+   "su_diep": "Cùng một bàn thờ thì không thể quay lưng với nhau.",
+   "ap_dung": [
+    "Cầu cho một người bất đồng quan điểm với mình.",
+    "Nghe hết câu người khác trước khi đáp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Để thế gian tin",
+   "chu_de": "Cộng đoàn yêu thương là dấu chứng thuyết phục rằng Cha đã sai Con.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 20-26",
+    "doan": "gospel",
+    "trich": "để thế gian tin rằng Cha đã sai Con"
+   },
+   "luan_de": "Người ngoài ít đọc sách giáo lý, nhưng họ đọc cách chúng ta đối xử với nhau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hiệp nhất biết truyền giáo",
+     "giai_thich": "Thấy tín hữu thương nhau, người ta được lôi cuốn đến đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để thế gian biết rằng Cha đã sai Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/020.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chính sự hiệp nhất có tác đụng Phúc âm hóa",
+       "sha256": "467b03003f83c00188074e890ce085a0bc941ffcb1e751a6eb837ed9e7e85bf5",
+       "bam_dong": "f3162f754a811b055bcc6daca99dd7dad7f278aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bỏ cái tôi",
+     "giai_thich": "Lời xin ấy thành sự khi ta chịu hy sinh tự mãn và ích kỷ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để chúng nên một như Chúng Ta là một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/020.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "từ bỏ những tự mãn, kiêu ngạo và ích kỷ",
+       "sha256": "467b03003f83c00188074e890ce085a0bc941ffcb1e751a6eb837ed9e7e85bf5",
+       "bam_dong": "8b7d568a9757943208cd0fe439f311e3961ba2b6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không hiệp nhất rẻ tiền",
+     "giai_thich": "Im lặng cho qua chưa phải là nên một; cần thẳng thắn và cùng theo chân lý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/021.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "dám chấp nhận những dị biệt và những lời góp ý thẳng thắn",
+       "sha256": "12fbc003cda7390d872f01ee92033471f1058bb8fd2b953a50c3e64b767366ab",
+       "bam_dong": "d3fb5b7defbf67acf06cc19d3a8ede26732b490f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Địa điểm Chúa tỏ mình",
+     "giai_thich": "Một nhóm nhỏ sống trong tình yêu cũng đủ để Thiên Chúa được nhận ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "và Con đã yêu mến chúng như Cha đã yêu mến Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/001.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "trở nên địa điểm cho Thiên Chúa tỏ mình cho thế gian",
+       "sha256": "d1ded689d1c583a36bf72d16e4d0c0b51d0d50224d78d9d50c44b740fe0d58d3",
+       "bam_dong": "850bcd9b3e56ada0dfd7716a0bb4bceb9dd7eded"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời hẹn của Khải Huyền \"Thần Trí và tân nương nói: Hãy đến\" cũng là lời mời mà Hội Thánh chuyển đến thế gian.",
+   "su_diep": "Chứng tá mạnh nhất là một cộng đoàn thật lòng thương nhau.",
+   "ap_dung": [
+    "Góp ý thẳng nhưng hiền hòa thay vì nói sau lưng.",
+    "Mời một người xa vắng cùng đi lễ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tha thứ như Têphanô",
+   "chu_de": "Người môn đệ đầu tiên đổ máu đã chết như Thầy: phó hồn và xin ơn tha cho kẻ giết mình.",
+   "loi_chua_nen": {
+    "ref": "Cv 7, 55-59ab",
+    "doan": "firstReading",
+    "trich": "Lạy Chúa, xin đừng trách cứ họ về tội lỗi này"
+   },
+   "luan_de": "Lời Chúa cầu cho mọi người được thấy rõ nơi một chứng nhân đang bị ném đá.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhìn lên trời",
+     "giai_thich": "Đầy Thánh Thần, Têphanô chiêm ngắm vinh quang và chính ông được biến đổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 7, 55-59ab",
+       "doan": "firstReading",
+       "trich": "Têphanô đầy Thánh Thần, nhìn lên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "được biến hình đổi dạng từ vinh quang này đến vinh quang khác",
+       "sha256": "1fa87156c733cbab60ae0e59040880bb3ba686f7251abb75bf2d9cb399ab3fc5",
+       "bam_dong": "b0d6e9045e183cbc0e912ea650b753b18d96cd30"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu cho kẻ chống đối",
+     "giai_thich": "Lòng Chúa mở ra cả với những người chưa biết và những người chống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "thế gian đã không biết Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/025.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cả những người chống lại Chúa",
+       "sha256": "6e8391544fc681ba381a060b6fdbb7f7601692004ba28f528ecf9b4e02f85fcb",
+       "bam_dong": "3d6a54686c45d8b5080f99e18f9f8a388176b6dd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chứng nhân thời nay",
+     "giai_thich": "Cha Brandsma trao tràng hạt cho chính người sắp chích thuốc độc cho mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/025.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "ước ao cho người giết mình được nhận biết Chúa",
+       "sha256": "6e8391544fc681ba381a060b6fdbb7f7601692004ba28f528ecf9b4e02f85fcb",
+       "bam_dong": "557df689a27749fa9c0fafc94bc68b05de32e5e0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khó nhất là người gần",
+     "giai_thich": "Cầu cho kẻ thù ở xa dễ hơn cầu cho người đáng lẽ phải yêu mến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/025.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "phải cầu nguyện cho những người gần gũi",
+       "sha256": "6e8391544fc681ba381a060b6fdbb7f7601692004ba28f528ecf9b4e02f85fcb",
+       "bam_dong": "d0f9362311cf69672ca58cfed4b0130b519344e6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời nguyện \"xin đón nhận tâm hồn con\" vang lại chính lời Chúa trên thập giá và hợp với Ga 17.",
+   "su_diep": "Tha thứ là chỗ hiệp nhất bắt đầu lại.",
+   "ap_dung": [
+    "Đọc một kinh cho người làm mình đau.",
+    "Chủ động nhắn một lời với người thân đang lạnh nhạt."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Con ở đâu chúng ở đấy",
+   "chu_de": "Ý muốn cuối cùng của Chúa là cho chúng ta ở với Người và chiêm ngưỡng vinh quang.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 20-26",
+    "doan": "gospel",
+    "trich": "Con ở đâu chúng cũng ở đấy với Con"
+   },
+   "luan_de": "Đời ta đi về đâu? Người Con đã thưa với Cha câu trả lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người tha thiết muốn",
+     "giai_thich": "Đó không chỉ là ước mong mà là ý muốn cương quyết vì yêu chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "những kẻ Cha ban cho Con thì Con muốn rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngài tha thiết với chúng ta dường nào",
+       "sha256": "1fa87156c733cbab60ae0e59040880bb3ba686f7251abb75bf2d9cb399ab3fc5",
+       "bam_dong": "c7826d70d03a88259b2edd83b000aad406ca1c7c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khởi đầu ngay bây giờ",
+     "giai_thich": "Chiêm ngưỡng mai sau phải được bắt đầu trong đời sống đức tin hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để chúng chiêm ngưỡng vinh quang mà Cha đã ban cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đã được khởi đầu trong cuộc đời người Kitô hữu",
+       "sha256": "d1ded689d1c583a36bf72d16e4d0c0b51d0d50224d78d9d50c44b740fe0d58d3",
+       "bam_dong": "ddaba67b9e54b29b14a9f6fc2520df78766f67c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được Cha yêu như Con",
+     "giai_thich": "Tin điều này giúp đứng vững trong cả những lúc đau thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 20-26",
+       "doan": "gospel",
+       "trich": "để tình Cha yêu Con ở trong chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/021.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Chúa Cha đã yêu thương tôi như đã yêu thương Chúa Giê-su",
+       "sha256": "12fbc003cda7390d872f01ee92033471f1058bb8fd2b953a50c3e64b767366ab",
+       "bam_dong": "2002d00fbc2a5ffd43919f3afa724e00413e855c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thấy Cha nơi Con",
+     "giai_thich": "Hạnh phúc đời sau là được chiêm ngưỡng chính Cha trong vinh quang của Người Con.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 22, 12-14. 16-17. 20",
+       "doan": "secondReading",
+       "trich": "ai khát, hãy đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-C/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chính Chúa Cha vinh hiển mà các môn đệ sẽ chiêm ngưỡng",
+       "sha256": "1fa87156c733cbab60ae0e59040880bb3ba686f7251abb75bf2d9cb399ab3fc5",
+       "bam_dong": "4a005f1dfb6f17abd3f50ab24b432effc0603b0c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phần thưởng và cây sự sống trong bài đọc II làm rõ lời xin của Chúa trong Tin Mừng.",
+   "su_diep": "Quê thật của ta là nơi Người đang ở.",
+   "ap_dung": [
+    "Viếng Thánh Thể vài phút, tập ở lại với Người.",
+    "Nói với người già yếu trong nhà về niềm hy vọng này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4070-C/loi-chua.json",
+  "sha256": "50dc6b816d024e0a3fc3b8469b00a4aaebb63e74cb89a0c9bc2a99236b61fdde",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 14,
+  "van_tay": "d4a7cb7de60f069884e276cdcee18cf67e369d87171ea2c8edc3c7da85f27ceb"
+ },
+ "van_tay_nguon": "773da32f11ef7e0d065e294b540cd423b3226ed4d3fe87935590833f1058c21a",
+ "ghi_luc": "2026-12-29T03:11:17.277Z"
+}
