@@ -1,0 +1,683 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5260-C",
+ "celebrationCode": "5260",
+ "ten_le": "Chúa Nhật XXVI Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5260-C/029.md",
+   "ly_do": "một câu dẫn tiếng Anh"
+  },
+  {
+   "duong_dan": "5260-C/030.md",
+   "ly_do": "lời dẫn phụng vụ tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "5260-C/031.md",
+   "ly_do": "lời dẫn phụng vụ tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "5260-C/032.md",
+   "ly_do": "chú giải Amos tiếng Anh, ngoài trọng tâm"
+  },
+  {
+   "duong_dan": "5260-C/045.md",
+   "ly_do": "chú giải Amos tiếng Anh, ngoài trọng tâm"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người nghèo trước cổng và sự sống mai sau",
+   "chu_de": "Liên đới với người đói nghèo hôm nay gắn liền với số phận đời đời.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 19-31",
+    "doan": "gospel",
+    "trich": "Lại có một người hành khất tên là Ladarô, nằm bên cổng nhà ông đó"
+   },
+   "luan_de": "Dụ ngôn đặt người anh em nghèo ngay trước cửa nhà ta và cho thấy cách ta đối xử với họ mang hệ quả vĩnh cửu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống liên đới và chia sẻ",
+     "giai_thich": "Người cùng khổ không phải chuyện ở xa; họ có quyền được ta chú ý và chia sẻ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "ước được những mụn bánh từ bàn ăn rớt xuống để ăn cho đỡ đói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/007.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "phải sống liên đới và chia sẻ với nhau",
+       "sha256": "bd20f8dd862d22a514e1057dd4590698cb8a7779d1839c4fd9c527e42c851881",
+       "bam_dong": "b31166d15ac7c5f58e62e0e2b9e2949698e93bcf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1939-1942",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu người nghèo, gần và xa",
+     "giai_thich": "Lòng yêu thương mở đến cả những dân tộc còn chậm phát triển.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 6, 1a. 4-7",
+       "doan": "firstReading",
+       "trich": "và chẳng thương hại gì đến nỗi băn khoăn của Giuse"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/038.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Đức Ki-tô đòi buộc ta phải mở rộng lòng với anh chị em sống trong khó nghèo",
+       "sha256": "841de1dade1799c083bd6ea29f51474e929530ffc0d3badc6472a69ec0255ffb",
+       "bam_dong": "cd2ac2d69d9d913a5311ed84d8c2de884fe802bb"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2437-2449",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Góp phần mình trước cái đói",
+     "giai_thich": "Một việc nhỏ cho một người cụ thể vẫn có giá trị trước nạn đói lớn.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 145, 7. 8-9a. 9bc-10",
+       "doan": "psalms",
+       "trich": "ban cho những người đói được cơm ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/033.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "nếu tôi không góp một giọt nước ấy thì đại dương sẽ thiếu đi một giọt",
+       "sha256": "1a7065cfb58abe5d0ea38034e3ea6efc860985ff0576a2f1afe5150d1189cbbd",
+       "bam_dong": "e09e624064959d7d6f9964af8cfa83cf53fc2824"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2831",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cái chết và số phận của Ladarô",
+     "giai_thich": "Giàu nghèo đều phải chết; Thiên Chúa đón lấy người không còn ai đỡ nâng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "được các Thiên Thần đem lên nơi lòng Abraham"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/008.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Đứng trước cái chết, ông nhà giàu và anh nhà nghèo bình đẳng",
+       "sha256": "fcddb1f579ec51adfc2af01077acde12ae366339386aac158fc374df53e9068d",
+       "bam_dong": "d1759efb7205b8e4cd721a6eba9be80a5b2af929"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "633, 1021, 2463, 2831",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khoảng cách tự mình đặt ra",
+     "giai_thich": "Khép lòng với Chúa và anh em có thể trở thành xa cách đời đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "giữa các ngươi và chúng tôi đây đã có sẵn một vực thẳm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/034.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "khoảng cách mà kẻ giàu có đã đặt ở giữa người ấy và Thiên Chúa",
+       "sha256": "ee337457bd2da09386ef41ce7d0be9576b3f1e805d5b047d42e1117a72167ff6",
+       "bam_dong": "e881a6f9dee5358ec614252f3940b039da9c58e1"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1033-1037",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Amos cảnh cáo những người hưởng thụ vô tâm; Thánh vịnh 145 ca ngợi Chúa bênh người bị áp bức; thư Timôthê mời đoạt lấy sự sống đời đời.",
+   "su_diep": "Người nghèo trước cửa là lời mời gọi không thể bỏ qua.",
+   "ap_dung": [
+    "Nhận ra một người cụ thể đang cần giúp gần nhà và đến với họ trong tuần.",
+    "Dành một phần chi tiêu cho người đói."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tội của sự dửng dưng",
+   "chu_de": "Không làm điều gì ác vẫn chưa đủ; bỏ qua người đang cần cũng là lỗi nặng.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 19-31",
+    "doan": "gospel",
+    "trich": "nhưng không ai thèm cho"
+   },
+   "luan_de": "Ông phú hộ không bị kể một tội ác nào, chỉ sống như thể Ladarô không tồn tại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hững hờ với người bên cạnh",
+     "giai_thich": "Ở sát bên mà không thấy nhau là dấu lòng đã đóng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "nằm bên cổng nhà ông đó, mình đầy ghẻ chốc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/033.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Tội của người phú hộ chính là tội hững hờ đó",
+       "sha256": "1a7065cfb58abe5d0ea38034e3ea6efc860985ff0576a2f1afe5150d1189cbbd",
+       "bam_dong": "d12d2cf4f87ad4a7e2018b84fad7f35d642f5f40"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiếu sót cũng là tội",
+     "giai_thich": "Xét mình không chỉ về điều đã làm mà cả điều đã bỏ qua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/035.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tội còn là vì thiếu sót không làm những điều tốt",
+       "sha256": "a17aebdeb62332c8f5799de78a7df9f2bfc3b8612eeaf8a31bfdac80beefb5aa",
+       "bam_dong": "0437d08f6f200696c24bf93f58b8e366465576ef"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hưởng thụ làm lẽ sống",
+     "giai_thich": "Khi chỉ còn lo cho sự thoải mái của mình, ta mất khả năng thấy người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 6, 1a. 4-7",
+       "doan": "firstReading",
+       "trich": "Các ngươi đã nằm ngủ trên giường ngà, mê đắm trên ghế dài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhằm lên án kẻ chỉ lấy hưởng thụ làm lẽ sống",
+       "sha256": "f554da2af686d14de1812a81b5edf72277de9e803e70834f90cce21351de5ce3",
+       "bam_dong": "283d9e055c87c2096c3515ce6f71027f24c7c1f4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cái nghèo của tâm hồn",
+     "giai_thich": "Người dư của mà thiếu lòng thương mới là người nghèo đáng tiếc.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "Hỡi con, suốt đời con, con được toàn sự lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/036.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "sự nghèo nàn của tâm hồn",
+       "sha256": "a92a64629c4769d6082c823e9e1f0c8de9adf3a60b7991e8fc7d7f197ca92fa3",
+       "bam_dong": "023586d49d777d95b9dfc0e8a3757e8ae6bd18c8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời Amos về những kẻ chẳng đoái đến cảnh đổ nát của dân soi vào thái độ của ông phú hộ.",
+   "su_diep": "Trái với yêu thương nhiều khi là làm ngơ.",
+   "ap_dung": [
+    "Xét mình về một điều tốt đã bỏ qua trong tuần.",
+    "Chào hỏi và lắng nghe một người thường bị mình lướt qua."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Từ vực thẳm đến nhịp cầu",
+   "chu_de": "Ra khỏi thế giới riêng để bắc cầu khi còn đang sống.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 19-31",
+    "doan": "gospel",
+    "trich": "khiến những kẻ muốn từ đây qua đó, không thể qua được"
+   },
+   "luan_de": "Vực thẳm đời sau bắt đầu từ cánh cổng không được mở ở đời này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vực thẳm đào từ đời này",
+     "giai_thich": "Mỗi lần khép cửa là mỗi lần khoét sâu khoảng cách.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/002.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "thực ra chỉ là sự nối dài của vực thẳm đã được đào sâu giữa cổng nhà",
+       "sha256": "0fa5828da55d6764172444434c45f1c95dfad959d8250d7a2ff9f51209c1d0d6",
+       "bam_dong": "7e36772e18171800abe34cec5b59000eb249f866"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bắt đầu từ người ngay cổng nhà",
+     "giai_thich": "Không cần chờ kế hoạch lớn; người gần nhất là điểm khởi đầu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/037.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ông có thể giúp đỡ được người ăn mày ngay cổng nhà của ông",
+       "sha256": "d5f70909e1dec9bdf41be659ef06ba0888c40856f81e5a9fa98bd8eb1c6bb046",
+       "bam_dong": "8149b3b2e59fae1e4b0e14e1cd8b9aaa384903d8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người nghèo có nhân phẩm",
+     "giai_thich": "Điều đổi đời họ không chỉ là quà mà là sự tôn trọng và gặp gỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 145, 7. 8-9a. 9bc-10",
+       "doan": "psalms",
+       "trich": "Chúa là Ðấng trả lại quyền lợi cho người bị ức"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/048-tach-03.md",
+       "dong": [
+        117,
+        117
+       ],
+       "trich": "Người nghèo là những con người. Họ có nhân phẩm và đáng được tôn trọng",
+       "sha256": "fd531ae4dd0e4a5150a3c25462f85b056b91b84efb9e8ed9827de1c26aaf1ac7",
+       "bam_dong": "bb053025a3dcab6333433492094a96b3fcd13b09"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chính Chúa bắc cầu trước",
+     "giai_thich": "Từ Thánh Thể, ta được sai đi phá các rào cản đã dựng lên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/048-tach-03.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Thiên Chúa đi bước trước trong việc xây cầu",
+       "sha256": "fd531ae4dd0e4a5150a3c25462f85b056b91b84efb9e8ed9827de1c26aaf1ac7",
+       "bam_dong": "980cd0efc185bdbf24262203c205452931db10a9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh vịnh cho thấy Chúa đứng về phía người yếu; ai thuộc về Người cũng bước đến với họ.",
+   "su_diep": "Chỉ khi còn sống ta mới mở được cánh cửa.",
+   "ap_dung": [
+    "Bước vào hoàn cảnh của một người nghèo bằng một cuộc thăm viếng.",
+    "Cùng cộng đoàn làm một việc bác ái có gặp gỡ trực tiếp."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Nghe Lời Chúa khi còn kịp",
+   "chu_de": "Hoán cải không chờ phép lạ; Lời Chúa đã đủ.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 19-31",
+    "doan": "gospel",
+    "trich": "Chúng đã có Môsê và các tiên tri, chúng hãy nghe các ngài"
+   },
+   "luan_de": "Điều ông phú hộ thiếu không phải là thông tin mà là con tim biết nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kinh Thánh chỉ đường sống",
+     "giai_thich": "Ý Chúa về người nghèo đã được nói rõ, không ai phải đoán.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/008.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ngài ban cho chúng ta những qui luật sống đúng đắn để đưa chúng ta đến đích",
+       "sha256": "fcddb1f579ec51adfc2af01077acde12ae366339386aac158fc374df53e9068d",
+       "bam_dong": "ef8fd230eb44c2eee6126597c18f9c18d4e12ead"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường lắng nghe hơn đòi dấu lạ",
+     "giai_thich": "Đức tin lớn lên từ việc nghe, không từ điều giật gân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 19-31",
+       "doan": "gospel",
+       "trich": "thì cho dù kẻ chết sống lại đi nữa, chúng cũng chẳng chịu nghe đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/034.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "sự khiêm nhường lắng nghe Lời Chúa",
+       "sha256": "ee337457bd2da09386ef41ce7d0be9576b3f1e805d5b047d42e1117a72167ff6",
+       "bam_dong": "3a3e8a91b9c9254a1b4bb3d431467777d64b68df"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai ép được lòng yêu mến",
+     "giai_thich": "Phép lạ cũng không thay được quyết định tự do của mỗi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/048.md",
+       "dong": [
+        115,
+        115
+       ],
+       "trich": "có thể buộc một người đang sống phải yêu mến",
+       "sha256": "fa54fee83651c4896361e1078450a10593fd3eebe9b82c19f89c8d780e1e4f73",
+       "bam_dong": "ede5705da40a6b7b213a94bde47807f93b20e03f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng đợi đến muộn",
+     "giai_thich": "Sám hối là việc của hôm nay, khi còn sửa được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đừng chờ đến khi chết, thấy rõ đâu là chỗ dựa vững chắc rồi mới sám hối",
+       "sha256": "e7addfbb7081f86f1361dc3efaca9a570a12acee5092f526aa2a2af1f2cb9e98",
+       "bam_dong": "13fc995c0a53529e643fb416e9c5a829d055071d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Amos đã lên tiếng như một tiên tri cảnh tỉnh; hôm nay lời ấy vẫn được công bố cho ta.",
+   "su_diep": "Lời Chúa nghe hôm nay có thể đổi số phận ngày mai.",
+   "ap_dung": [
+    "Đọc lại Tin Mừng Chúa nhật này và chọn một việc làm ngay.",
+    "Đừng hoãn một lời hòa giải hay một việc bác ái đã định."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người của Thiên Chúa và sự sống đời đời",
+   "chu_de": "Theo đuổi công chính, tin, mến và dùng của cải như phương tiện.",
+   "loi_chua_nen": {
+    "ref": "1 Tm 6, 11-16",
+    "doan": "secondReading",
+    "trich": "Hãy cố đoạt lấy sự sống đời đời mà con đã được kêu gọi tới"
+   },
+   "luan_de": "Lời khuyên cho Timôthê chỉ ra hướng ngược với lối sống của ông phú hộ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ân huệ kèm trách nhiệm",
+     "giai_thich": "Địa vị, khả năng, của cải đều là để tạo phúc cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 6, 11-16",
+       "doan": "secondReading",
+       "trich": "hãy theo đuổi đức công chính, lòng đạo hạnh, đức tin, đức ái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/042.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phải biết dùng chức quyền, địa vị và của cải mà Thiên Chúa ban cho",
+       "sha256": "cfc1a1b774659f63c580e3029e2d1b89e197b221461da96e258878386f3e132a",
+       "bam_dong": "b0cc0f16e19d3af40470e5d34b84ff3896181c0d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của cải và hạnh phúc vĩnh cửu",
+     "giai_thich": "Cách dùng tiền hôm nay có tương quan với đời sau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/048-tach-02.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "có sự tương quan giữa cách chúng ta sử dụng tiền của với hạnh phúc vĩnh cửu",
+       "sha256": "0f55696b87d01425a598b928941244cdfbf5382484ce8e86e15ec0df01c51683",
+       "bam_dong": "65fe1c8d7c3b76327119300ed096a57c67c73d6f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cậy trông giữa thiếu thốn",
+     "giai_thich": "Người nghèo cũng được mời sống công chính và tin tưởng, không chỉ cam chịu.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 6, 11-16",
+       "doan": "secondReading",
+       "trich": "đức nhẫn nại, đức hiền lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/044.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "một đàng vẫn cậy trông phó thác vào Chúa",
+       "sha256": "ada728043e3be1367ddc3d1efba27eb4c0f61e999c82332a0d67bca8a1960f3a",
+       "bam_dong": "573b75017c2a4cbfb0edbbb9fcf24990513d947a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chia sẻ cả của thiêng liêng",
+     "giai_thich": "Người được Lời Chúa và bí tích nuôi dưỡng cũng có điều phải trao lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-C/039.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "những người công giáo được dồi dào ơn huệ thiêng liêng, phải chia sớt",
+       "sha256": "32d0e4dc85163b59d63c430513951714938278a739cc5c188306b4a248034a3f",
+       "bam_dong": "d04d9a31d9813f33fe401975b50576c39a1f7850"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II đề ra đức tính của người theo Chúa, đối lại cảnh buông tuồng trong sách Amos.",
+   "su_diep": "Điều ta mang theo không phải của đã giữ mà là tình yêu đã sống.",
+   "ap_dung": [
+    "Chọn một đức tính trong thư Timôthê để tập trong tuần.",
+    "Chia sẻ Lời Chúa hay mời một người cùng đi dự lễ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5260-C/loi-chua.json",
+  "sha256": "b1a06f4da261eb22389ec862c6d6ddaf2655bb751887b478cfbfb4f03992d237",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 25,
+  "van_tay": "99fdb5468e518660d14acedfca4d1986e04f2da27bc8556def127f46ea967b26"
+ },
+ "van_tay_nguon": "349f9d1ab7c3e28dbe18b55e21a69c93ce36d24dd93c1ad78c3fbe2ab179d6eb",
+ "ghi_luc": "2026-12-29T02:55:41.523Z"
+}
