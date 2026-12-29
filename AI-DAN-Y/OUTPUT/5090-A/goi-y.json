@@ -1,0 +1,783 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5090-A",
+ "celebrationCode": "5090",
+ "ten_le": "Chúa Nhật IX Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5090-A/049.md",
+   "ly_do": "ý đã có ở 010 và 032, bài rất ngắn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ý Cha được thể hiện",
+   "chu_de": "Cầu nguyện dọn lòng thi hành ý Cha nhờ ơn công chính hoá",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-27",
+    "doan": "gospel",
+    "trich": "chỉ có người thực hiện ý Cha Ta ở trên trời, kẻ ấy mới được vào nước trời"
+   },
+   "luan_de": "Kêu \"Lạy Chúa\" là khởi đầu; Đức Giêsu đòi lời cầu nguyện trở thành đời sống theo ý Cha, điều ta làm được nhờ ơn Người ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cầu nguyện chuẩn bị con tim làm theo",
+     "giai_thich": "Đọc kinh nhiều mà không hỏi Chúa muốn gì thì lời cầu chưa đến đích.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-27",
+       "doan": "gospel",
+       "trich": "Không phải tất cả những ai nói với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "có một việc quan trọng hơn, thậm chí quan trọng nhất, đó là thực hành ý Chúa Cha",
+       "sha256": "dbc081fd0b5b33ee0c1b1d6b36000d6ac50e9ccb6cd1f46fece3f94025b67c5b",
+       "bam_dong": "63ed89c53605023202e2b38adc1f2166bc701dfd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa muốn tôi làm gì trong hoàn cảnh cụ thể này",
+       "sha256": "b1e10b6399345031ec309b9b06f2c1d5a091e73f7d60d4c0af98dfa4246635d0",
+       "bam_dong": "20fad2a3ff5b662d27b92389a0404c6c4bfe83c8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2611",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Theo gương Người Con",
+     "giai_thich": "Đức Giêsu sống từng chi tiết theo ý Cha; ta xin được như Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/054.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giêsu đã thực hiện đúng ý Chúa Cha",
+       "sha256": "e0f01188499ad9438a9c408e0a86a6fd1f4cc1b7063b4305f16de1f029e0fd38",
+       "bam_dong": "23270a0c0768275fa9f2dbf96f81f3fc6277aa55"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/022.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Thiên Chúa muốn tôi làm gì hôm nay?",
+       "sha256": "7116d030b7c354bb1bdeb70156067d43067ab6d7f3a26f407d2ebc838b4187cd",
+       "bam_dong": "1083bc68864a544e00728ea156ff4f23825c5a4e"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2822-2827",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ý Cha trong việc nhỏ hằng ngày",
+     "giai_thich": "Ý Chúa không xa: tha thứ, giúp đỡ, chu toàn bổn phận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/054.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta thực hiện những điều đó là chúng ta làm theo ý Chúa",
+       "sha256": "e0f01188499ad9438a9c408e0a86a6fd1f4cc1b7063b4305f16de1f029e0fd38",
+       "bam_dong": "25bf6545fd03a5680d17bcd56463162b60ee1e91"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/042.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đây là lời mời gọi thể hiện thật sự đức tin trong đời sống hằng ngày",
+       "sha256": "bb821d75dabaa21e25f74b6642e48426304302a9823b76033799cd46f4de155c",
+       "bam_dong": "ce4bd5d7b7eecbf5a533e554f6599a06d631bd05"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2822-2827",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn đi trước việc làm",
+     "giai_thich": "Ta không tự làm cho mình nên công chính; ơn Chúa đổi lòng để ta vâng theo.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 3, 21-25a. 28",
+       "doan": "secondReading",
+       "trich": "con người nhờ đức tin mà được công chính hoá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "vì ta chẳng bao giờ xứng đáng để Chúa phải cho ta được nên công chính",
+       "sha256": "66d81b9d39cfce6e2ca3c9c71e96f0d2fcbb6c8f8565e4d81d89530e3cd530f4",
+       "bam_dong": "56273dd7cd75747accd931ce0492c66c7e33472e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/032.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "The faith concerned is not the mere intellectual assent to truth but the abandonment of oneself",
+       "sha256": "e013cace7b2d9cdf9c0b7b1f922729413d370049f7f511426be22345ded4cc9a",
+       "bam_dong": "b7533d19b7e3edfa216870b4d3612c31e616cb1d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1987-1995",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời cầu nguyện của tôi có hỏi \"Chúa muốn gì\" hay chỉ trình bày \"con muốn gì\"?",
+   "su_diep": "Xin ơn, rồi làm theo: đó là đường vào Nước Trời.",
+   "ap_dung": [
+    "Mỗi sáng hỏi một câu: hôm nay Chúa muốn con làm gì?",
+    "Đọc chậm câu \"Ý Cha thể hiện\" trong kinh Lạy Cha.",
+    "Làm một việc bổn phận vì yêu mến Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nhà xây trên đá",
+   "chu_de": "Lời Chúa được thực hành làm nên nền vững trước thử thách",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-27",
+    "doan": "gospel",
+    "trich": "giống như người khôn ngoan đã xây nhà mình trên đá"
+   },
+   "luan_de": "Hai ngôi nhà trông giống nhau cho đến khi mưa lũ đến; nền chỉ lộ ra trong thử thách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời Chúa là đá tảng",
+     "giai_thich": "Đặt đời mình trên lời Đức Kitô là khôn ngoan của người tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 30, 2-3a. 3bc-4. 17 và 25",
+       "doan": "psalms",
+       "trich": "Xin Chúa trở thành núi đá cho con trú ẩn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/004.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Lời Chúa là đá tảng trên đó chúng ta phải xây  cuộc đời mình.",
+       "sha256": "4a5def430c37bdda6055c8c260c6b42e84aac2be5e6dc94c522463523f62eced",
+       "bam_dong": "62ab3699e7453ceba1132ad5bb26099a4abe151d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/033.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "A person who believes in Christ bases his whole life and existence upon his teaching",
+       "sha256": "6709be2a85cd181b619714734cd9061c978cfcbc21f27b4a1a0b8cdd2d6c3bbb",
+       "bam_dong": "87fd96415a5005d7137ff59a1adbe2974e8d876f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không được hứa thoát bão",
+     "giai_thich": "Người thực hành Lời Chúa vẫn gặp gian nan, nhưng không sụp.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-27",
+       "doan": "gospel",
+       "trich": "nhà vẫn không sập"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/043.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Chúa không hề hứa là ngôi nhà trên đá đó sẽ không bị mưa tuôn, sóng vỗ.",
+       "sha256": "5446df265289482e9108a9b75a5345342b2d2b8979cf58f9987a7a38ae6c005f",
+       "bam_dong": "6a0339590206cb0588fcc7440fca6aadfd3038d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/046.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "chỉ cuộc sống có nền tảng mới chịu được thử thách",
+       "sha256": "eaf20f909368a242d38de6c0c1a35f4d5cb96eeef14e0233223047d0d8df414f",
+       "bam_dong": "8a3a70a329e8d42c029ed7792c260f99962538b9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thử thách cho biết nền",
+     "giai_thich": "Khi khó khăn mới thấy ta đã dựa vào Chúa hay vào cảm xúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/041.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Chính cơn thử thách sẽ cho thấy bản chất đích thực của hai người.",
+       "sha256": "74ade2813af93d763355941cfb74a3105c33b1db7206dc3423dba20155295e14",
+       "bam_dong": "5e6578b93580d9b10b0bd4e9a62335876dc8134f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/045.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Muốn biết ngôi nhà đức tin của ta được xây trên cát hay trên đá",
+       "sha256": "026038ee11e4da851582d0451a1c2a352ebc214a0eef462a96a6646eb40a2291",
+       "bam_dong": "7465fca354d9e2f0b296dabb095a8e402400e6b7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Coi chừng nền cát",
+     "giai_thich": "Tình cảm sốt sắng và kết quả nhìn thấy không thay được niềm tin vào lời Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/041.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "họ đã xây nó trên tình cảm tôn giáo",
+       "sha256": "74ade2813af93d763355941cfb74a3105c33b1db7206dc3423dba20155295e14",
+       "bam_dong": "509c87860227e1562301417ab5a820dfffaa5d1d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đức tin và đức mến giúp ta luôn luôn thi hành thánh ý Chúa Cha",
+       "sha256": "33547a124bbbcd0cf97fb7535197afde8ddbd3382b44641166ec8e7ec195ff10",
+       "bam_dong": "67d3a54e917a79d58e11401f0e94a6c72508663a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cơn giông gần đây nhất cho tôi biết đời mình đang đặt trên gì?",
+   "su_diep": "Nghe và làm theo Lời Chúa là đặt móng trước khi mưa đến.",
+   "ap_dung": [
+    "Chọn một câu Tin Mừng tuần này để thực hành.",
+    "Dành mười phút mỗi ngày đọc Lời Chúa.",
+    "Khi gặp khó, cầu nguyện trước khi phản ứng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Tin và làm",
+   "chu_de": "Đức tin được công chính hoá là đức tin dấn thân",
+   "loi_chua_nen": {
+    "ref": "Rm 3, 21-25a. 28",
+    "doan": "secondReading",
+    "trich": "con người nhờ đức tin mà được công chính hoá"
+   },
+   "luan_de": "Thánh Phaolô và thánh Matthêu không chỏi nhau: ta được cứu nhờ tin, và niềm tin thật thì sinh hoa trái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai tiếng nói bổ túc nhau",
+     "giai_thich": "Phaolô nói về cửa vào đạo, Matthêu nói về đời người đã tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 3, 21-25a. 28",
+       "doan": "secondReading",
+       "trich": "con người nhờ đức tin mà được công chính hoá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/002.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Phaolô nói đến hành vi vào đạo; đang khi Matthêô nói với một cộng đoàn đã có đạo.",
+       "sha256": "9ee4e068f9de7a9c334c2aedfa4d97a084d66342c39992b607eea46046434bae",
+       "bam_dong": "4f74cf402186206a5be12651828e635272622b1d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/050.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "belief in him is not enough",
+       "sha256": "5c258bc3c797214d35785e5f7dcdea2734c8f97ae36f9f02d5f50c832df2da3e",
+       "bam_dong": "076bcbeea2c87f66fa62c01c4a41228c4a02ccd6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không chia đôi tin và làm",
+     "giai_thich": "Đức tin đích thực luôn đi tới hành động.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/029.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Không có việc chia cắt giữa đức tin và hành động.",
+       "sha256": "71205db3a0e13f3bdf2b11e26455bf179490c3b3ddc47e0871c4bd6d3f1de960",
+       "bam_dong": "9e71899b08c1daca8029766ecdd59becab0a32eb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "those whose faith is only superficial",
+       "sha256": "6709be2a85cd181b619714734cd9061c978cfcbc21f27b4a1a0b8cdd2d6c3bbb",
+       "bam_dong": "f2208c27ef69b1dfc068db36368d4b2a559bc4ff"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ đạo hơn là giữ nghi thức",
+     "giai_thich": "Kinh lễ cần nối liền với việc lắng nghe và thi hành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "giữ đạo không phải chỉ là đọc kinh xem lễ, nhưng nhất là lắng nghe Lời Chúa và thi hành ý Người",
+       "sha256": "9ee4e068f9de7a9c334c2aedfa4d97a084d66342c39992b607eea46046434bae",
+       "bam_dong": "95e48ab4edb86d2d231603224db99d1a1be96135"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/041.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "đời sống Ki-tô hữu không phải là một tôn giáo huyền bí",
+       "sha256": "74ade2813af93d763355941cfb74a3105c33b1db7206dc3423dba20155295e14",
+       "bam_dong": "45c07ed17afd71ce7615fd50e91a96a8be11d8f3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Niềm tin của tôi có thấy được trong công việc ngày thứ Hai không?",
+   "su_diep": "Tin là trao mình cho Chúa, nên tin cũng là làm theo Người.",
+   "ap_dung": [
+    "Đối chiếu một quyết định sắp tới với Tin Mừng.",
+    "Sau Thánh Lễ, chọn một việc cụ thể để làm.",
+    "Xét mình về khoảng cách giữa lời nói và việc làm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chọn con đường sống",
+   "chu_de": "Thiên Chúa đặt trước ta chúc lành và chúc dữ, và tôn trọng tự do",
+   "loi_chua_nen": {
+    "ref": "Ðnl 11, 18. 26-28",
+    "doan": "firstReading",
+    "trich": "sự chúc lành và sự chúc dữ"
+   },
+   "luan_de": "Môsê đòi dân chọn; Đức Giêsu cũng đặt người nghe trước hai cách xây nhà. Ơn Chúa mời gọi, không cưỡng ép.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tự do được tôn trọng",
+     "giai_thich": "Chúa muốn dân chọn đường sống nhưng không ép.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 11, 18. 26-28",
+       "doan": "firstReading",
+       "trich": "Ðây hôm nay ta đặt trước mặt các ngươi sự chúc lành và sự chúc dữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa kính trọng sự tự do của con người",
+       "sha256": "9ee4e068f9de7a9c334c2aedfa4d97a084d66342c39992b607eea46046434bae",
+       "bam_dong": "b3f12860516b30a57678d733fa7f9093f658a49a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/043.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Thiên Chúa nhân từ chẳng phạt ai cả.",
+       "sha256": "5446df265289482e9108a9b75a5345342b2d2b8979cf58f9987a7a38ae6c005f",
+       "bam_dong": "e208e04dab63c50d92b5039fb7caeff66e8a1498"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chọn lựa có giá phải trả",
+     "giai_thich": "Muốn được chúc phúc thì phải chấp nhận lối sống của giao ước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chọn lựa nào cũng phải trả cái giá của nó.",
+       "sha256": "66d81b9d39cfce6e2ca3c9c71e96f0d2fcbb6c8f8565e4d81d89530e3cd530f4",
+       "bam_dong": "cd55e82b8929b88c7141ee486d560f508432db4c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/051.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "By observing it, the people keep their side of this agreement.",
+       "sha256": "7853018c1950bea1007167aa29d231c3332186e628db57b53868019778f771ab",
+       "bam_dong": "bd33e99da1bef7cbabe89823dbe543467838484e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ghi lời vào lòng",
+     "giai_thich": "Giao ước sống nhờ ký ức: để lời Chúa luôn trước mắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 11, 18. 26-28",
+       "doan": "firstReading",
+       "trich": "Các ngươi hãy ghi lòng tạc dạ những lời này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/010.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "ta cần phải nghe không chỉ bằng đôi tai, nhưng còn bằng con tim nữa",
+       "sha256": "66d81b9d39cfce6e2ca3c9c71e96f0d2fcbb6c8f8565e4d81d89530e3cd530f4",
+       "bam_dong": "e5ebef7873e652124e881e1773b33b8adddd8a1d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/055.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "đem ra thực hành trong đời sống cho đến cùng",
+       "sha256": "773a9ad58b90629d603ee3815446314c0c99a31eeaa2497aad64bb5b3be0c140",
+       "bam_dong": "ad193058533da2bc81c192fae5d8cb0ef278160e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong ngày, tôi đã chọn theo Chúa hay theo tiện lợi ở những ngã rẽ nhỏ?",
+   "su_diep": "Mỗi ngày là một lần chọn sự sống.",
+   "ap_dung": [
+    "Ghi một câu Lời Chúa nơi dễ thấy.",
+    "Nói không với một điều biết là trái ý Chúa.",
+    "Bàn với gia đình một chọn lựa theo Tin Mừng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Yêu bằng việc làm",
+   "chu_de": "Dấu chỉ người môn đệ là bác ái cụ thể, không chỉ lời nói hay việc lạ",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-27",
+    "doan": "gospel",
+    "trich": "hãy lui ra khỏi mặt Ta"
+   },
+   "luan_de": "Ngay cả nhân danh Chúa làm việc lớn mà thiếu yêu thương cũng chưa phải là làm theo ý Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hành động thuyết phục hơn lời",
+     "giai_thich": "Gương sống cụ thể làm chứng rõ hơn bài giảng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/007.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Việc làm cụ thể thuyết phục hơn lời nói suông.",
+       "sha256": "db685bfcd99575838bc0f824fa6aaa30c29e196346d531493e08fa782bc600b8",
+       "bam_dong": "431199cf827e44ed227ca7eaa61619f46ea15435"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "bác ái không chỉ dùng nói suông, mà phải thực hành bằng những việc làm cụ thể",
+       "sha256": "598f2e1465a801949df3ca465aacecbf72ac701bf24f179ae1ea63777f26bf0e",
+       "bam_dong": "f887b5cf0049f3b742212d6e37faa62e2f4a9a0e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không tình yêu thì không nhận ra",
+     "giai_thich": "Việc lạ lùng không thay được lòng thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-27",
+       "doan": "gospel",
+       "trich": "Ta chẳng hề biết các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Một con người “không - tình yêu thương” không thể khoe rằng mình \"sống với\" Thiên Chúa",
+       "sha256": "bb821d75dabaa21e25f74b6642e48426304302a9823b76033799cd46f4de155c",
+       "bam_dong": "247647fb486513a44a2fef7409d8d0c581580d79"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/007.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "tình yêu chính là ngôn ngữ của thiên đường",
+       "sha256": "db685bfcd99575838bc0f824fa6aaa30c29e196346d531493e08fa782bc600b8",
+       "bam_dong": "bc18156ec9fd38f2892f200790d2be9de47b67e8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vâng lời vì yêu",
+     "giai_thich": "Vâng theo lời Chúa là bằng chứng của tình mến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/046.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chỉ có một bằng chứng duy nhất của tình yêu, đó là sự vâng lời.",
+       "sha256": "eaf20f909368a242d38de6c0c1a35f4d5cb96eeef14e0233223047d0d8df414f",
+       "bam_dong": "7589b4eac397563161a173e5fa72f2198a902bf1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/048.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "thực thi Lời Chúa mới làm nên giá trị thực của họ",
+       "sha256": "9d6d593b09f7703c4968ab421640ef0f51279ccda26b2e21a06290130b031561",
+       "bam_dong": "ce9a9d8d987ffc496532a2c53a0da91792dcf050"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu người trong những bất công cụ thể",
+     "giai_thich": "Lòng đạo gắn với công lý và anh em đang khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/056.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "bằng cách yêu thương anh chị em một cách cụ thể",
+       "sha256": "a61c891f4b61b5e73afa51420b66f54ea1bfde7b83691f9cd2378c6f2ac4b833",
+       "bam_dong": "d97e208930e02f1eee2b0a87dcaa05b3f349bddc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5090-A/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "cần phải lấy ý Chúa làm ý nghĩa và động lực cho mọi việc cầu nguyện và hy sinh",
+       "sha256": "a61c891f4b61b5e73afa51420b66f54ea1bfde7b83691f9cd2378c6f2ac4b833",
+       "bam_dong": "0fe9ea83f7a269e9dbd63e24298c100379d7c821"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai quanh tôi đang cần một việc làm hơn một lời nói?",
+   "su_diep": "Chúa nhận ra người của Người qua tình yêu thật.",
+   "ap_dung": [
+    "Làm một việc cho người đang khó thay vì chỉ hứa cầu nguyện.",
+    "Bênh vực một người bị đối xử bất công.",
+    "Xét xem việc phục vụ của mình có vì danh tiếng không."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5090-A/loi-chua.json",
+  "sha256": "9b1083cd1cb3931e76dca6253f5bab702051cd5241bf4fcaf7b91b24b4465aa8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 24,
+  "so_doc_lap": 24,
+  "van_tay": "7fcb01e208eb5e2baba994a7dca594167ef921a005b8e1e766b48a018e0f794f"
+ },
+ "van_tay_nguon": "2bba6b3b27e87e62c7f0f3f42c363140c9e71902e645d7f243bb8c94c35e0d59",
+ "ghi_luc": "2026-12-29T03:27:04.048Z"
+}
