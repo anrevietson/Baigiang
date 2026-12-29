@@ -1,0 +1,713 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4070-A",
+ "celebrationCode": "4070",
+ "ten_le": "Chúa Nhật VII Phục Sinh — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4070-A/004.md",
+   "ly_do": "chỉ là vài câu hỏi gợi ý"
+  },
+  {
+   "duong_dan": "4070-A/017.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "4070-A/019.md",
+   "ly_do": "lời nguyện và dẫn lễ tiếng Anh"
+  },
+  {
+   "duong_dan": "4070-A/020.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "4070-A/021.md",
+   "ly_do": "lời nguyện và dẫn lễ tiếng Anh"
+  },
+  {
+   "duong_dan": "4070-A/022.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lời nguyện trong Giờ của Chúa",
+   "chu_de": "Trước khổ nạn, Chúa Giêsu cầu xin cho vinh quang Cha và cho những kẻ thuộc về Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 1-11a",
+    "doan": "gospel",
+    "trich": "Lạy Cha, giờ đã đến, xin hãy làm vinh hiển Con Cha"
+   },
+   "luan_de": "Được nghe Người Con thưa với Cha, Hội Thánh học biết mình được mang trong lời cầu ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vị Thượng tế cầu thay",
+     "giai_thich": "Người thưa với Cha nhân danh mọi kẻ tin, hôm nay và mai sau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "Con cầu xin cho chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/023.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "đại diện cho những kẻ tin",
+       "sha256": "54a9a534a2b510a0a85984199e8506aaa5db4bfff507aa638aa11b70533bc4e0",
+       "bam_dong": "295604cd98dc423724c86b566255347eebaf15f6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2746-2751",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vinh quang qua thập giá",
+     "giai_thich": "Khổ nạn, sự chết và sống lại tỏ cho thấy tình Cha yêu loài người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "Con đã làm vinh hiển Cha dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/026.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đức Giêsu làm sáng tỏ vinh quang của Cha",
+       "sha256": "a127094913e424b1e0ac41b94ccaebd3eccc04535cd188e493681c3e7446134d",
+       "bam_dong": "ef464c97067acf20c6d5d29db1973c125b9b9dbe"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "312, 434, 648, 664",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người vẫn chuyển cầu",
+     "giai_thich": "Ai mỏi mệt vì đấu tranh vẫn được nâng đỡ: Người vắng mặt mà không bỏ rơi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "nhưng cho những kẻ Cha đã ban cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/023.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "một lời cầu bầu không ngừng cho hết thảy những ai",
+       "sha256": "54a9a534a2b510a0a85984199e8506aaa5db4bfff507aa638aa11b70533bc4e0",
+       "bam_dong": "813f970682d1fa05671ff8dd79f6211d863ca222"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2614, 2741",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện cùng Mẹ Maria",
+     "giai_thich": "Hội Thánh đáp lại lời nguyện của Con bằng việc cùng Mẹ khẩn cầu Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 12-14",
+       "doan": "firstReading",
+       "trich": "cùng với mấy người phụ nữ, và Bà Maria mẹ Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "với sự hiện diện và hiệp thông của Mẹ Ma-ri-a",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "9637549e092e77343d229568afc234192b14928f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "726, 2617-2619, 2673-2679",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Công vụ cho thấy các Tông đồ cầu nguyện với Mẹ; thư Phêrô nói về vinh quang đến qua đau khổ.",
+   "su_diep": "Chúng ta sống được là nhờ lời cầu của Người Con.",
+   "ap_dung": [
+    "Đọc chậm Ga 17 và đặt tên mình vào những kẻ Người cầu cho.",
+    "Trong tuần chờ lễ Hiện Xuống, lần chuỗi xin ơn Thánh Thần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Sự sống đời đời là nhận biết",
+   "chu_de": "Biết Cha và Đấng Cha sai là hiệp thông sống động, khởi đầu ngay lúc này.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 1-11a",
+    "doan": "gospel",
+    "trich": "Sự sống đời đời chính là chúng nhận biết Cha"
+   },
+   "luan_de": "Người ta có thể biết rất nhiều chuyện mà vẫn chưa biết Đấng ban sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết bằng cả con người",
+     "giai_thich": "Đó là kết hợp bằng trí khôn lẫn con tim, không chỉ là hiểu vài ý niệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "và biết đích thực rằng Con bởi Cha mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/023.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "sống này là \"nhận biết\" Thiên Chúa hằng sống",
+       "sha256": "54a9a534a2b510a0a85984199e8506aaa5db4bfff507aa638aa11b70533bc4e0",
+       "bam_dong": "ef7218c36c8ea483779d38465c0f21b73b26a67d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Qua Đức Giêsu",
+     "giai_thich": "Nhận biết Cha không tách khỏi nhận biết Người Con được sai đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "Con đã tỏ danh Cha cho mọi kẻ Cha đã đưa khỏi thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nếu không “nhận biết Đấng Cha đã sai đến",
+       "sha256": "ea8554205cb23a1d0169f292b8ab901d36aab99c9392b08a13295b75f7243c5d",
+       "bam_dong": "0a0fc2945145c60393ac24fd479971dd76efbe75"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trò chuyện và lắng nghe",
+     "giai_thich": "Muốn quen một người thì nói với họ và nghe họ nói; với Chúa cũng vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 26, 1.4.7-8a",
+       "doan": "psalms",
+       "trich": "Hãy tìm ra mắt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/032.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bạn nói chuyện với họ, lắng nghe khi họ nói chuyện với bạn",
+       "sha256": "13bcc38dae867e8b61d4bfc4b524739f2ad715085c41acf2cfa9fc9b8134c6ef",
+       "bam_dong": "de6962a156c165e69e710c05ff0e41a1d473748e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu từ bây giờ",
+     "giai_thich": "Sự sống ấy không đợi sau khi chết mới có.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "để con cũng ban sự sống đời đời cho mọi kẻ Cha đã giao phó cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/026.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "bắt đầu từ bây giờ trong cuộc sống hiện tại của người Kitô hữu",
+       "sha256": "a127094913e424b1e0ac41b94ccaebd3eccc04535cd188e493681c3e7446134d",
+       "bam_dong": "3fd86c1cada792f6deaa9e1a90926ff0d52fed10"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh vịnh 26 nói lên lòng khát khao ở trong nhà Chúa và tìm gặp mặt Người.",
+   "su_diep": "Ai càng ở gần Chúa càng biết Người, và càng sống.",
+   "ap_dung": [
+    "Dành mười phút mỗi ngày chỉ để nghe một đoạn Tin Mừng.",
+    "Sau rước lễ, thưa chuyện với Chúa bằng lời của riêng mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đồng tâm cầu nguyện chờ Thánh Thần",
+   "chu_de": "Việc đầu tiên của Hội Thánh sau khi Chúa lên trời là ở lại bên nhau mà cầu nguyện.",
+   "loi_chua_nen": {
+    "ref": "Cv 1, 12-14",
+    "doan": "firstReading",
+    "trich": "Mọi người đều đồng tâm kiên trì cầu nguyện"
+   },
+   "luan_de": "Trước khi ra đi làm việc lớn, các môn đệ chờ sức mạnh từ trên.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đồng tâm là sức mạnh",
+     "giai_thich": "Một gia đình hay giáo xứ vượt khó được khi cùng một lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 12-14",
+       "doan": "firstReading",
+       "trich": "Mọi người đều đồng tâm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đồng tâm nhất trí là một sức mạnh giúp ta thắng vượt được những khó khăn",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "22a5c585b22153ee8678c9141b4ee36e8771ae4c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thinh lặng trước sứ mạng",
+     "giai_thich": "Cầu nguyện đưa lòng trí về với lời và cung cách của Thầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 12-14",
+       "doan": "firstReading",
+       "trich": "các ông lên lầu gác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Một bầu không khí cầu nguyện sốt sắng",
+       "sha256": "e3ba9a8b53d5a98d6d4077281a9f48a7576df799e6cbe1f5cab4ff7709c22cea",
+       "bam_dong": "0ad679bdd0fd3b404d9338377b8aa3c83a9faf11"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp nhất trước hiểm nguy",
+     "giai_thich": "Chia rẽ làm nhau yếu đi; chính Chúa xin cho chúng ta nên một.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "phần Con, Con về cùng Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Khi chúng ta không đoàn kết hiệp nhất với nhau",
+       "sha256": "6a13277258236878c62ccfe1c0a84ffac63c1b07cbc383ba7bdf1ad694da51df",
+       "bam_dong": "651013b060d5bccf1882c9c91a504f7ffe42ee68"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cần ơn Thánh Thần",
+     "giai_thich": "Không có Người thì không đương đầu nổi với khó khăn.",
+     "kinh_thanh": [
+      {
+       "ref": "1Pr 4, 13-16",
+       "doan": "secondReading",
+       "trich": "chính Thánh Thần Người sẽ ngự trên anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "cần phải có ơn Chúa Thánh Thần thì mới có thể đối phó được",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "b85a8c9bcbd1cbddba1c809cb7321b05d1a43a9d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời nguyện của Chúa trong Tin Mừng được nối tiếp bằng lời nguyện của cộng đoàn ở phòng trên lầu.",
+   "su_diep": "Hội Thánh bắt đầu từ đầu gối quỳ.",
+   "ap_dung": [
+    "Đọc kinh chung trong gia đình mỗi tối cho đến lễ Hiện Xuống.",
+    "Cầu nguyện cho một người trong cộng đoàn mà mình đang bất hòa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Không hổ thẹn vì danh Kitô",
+   "chu_de": "Chia sẻ đau khổ của Chúa thì cũng được chia sẻ vinh quang của Người.",
+   "loi_chua_nen": {
+    "ref": "1Pr 4, 13-16",
+    "doan": "secondReading",
+    "trich": "nếu chỉ vì là kitô hữu thì đừng hổ thẹn"
+   },
+   "luan_de": "Thánh Phêrô không giấu rằng theo Chúa có thể bị chê cười, nhưng coi đó là mối phúc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Niềm vui nghịch lý",
+     "giai_thich": "Cái nhìn đức tin vượt quá đau đớn trước mắt để thấy phần thưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "1Pr 4, 13-16",
+       "doan": "secondReading",
+       "trich": "được thông phần vào các sự thống khổ của Chúa Kitô, anh em hãy vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/031.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đau khổ vì lẽ công chính, vì đại nghĩa luôn luôn có một ý nghĩa cao cả",
+       "sha256": "b765d88bec0770918d3b25051e5ec1dc3e6635caa9d9d82a43f02f5140678067",
+       "bam_dong": "b3680275e574167eb09491027ddad547c6ce3f0f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tử đạo âm thầm",
+     "giai_thich": "Ngày nay chứng tá thường là chịu thiệt thòi tinh thần lâu dài.",
+     "kinh_thanh": [
+      {
+       "ref": "1Pr 4, 13-16",
+       "doan": "secondReading",
+       "trich": "Nếu anh em bị xỉ nhục vì Danh Chúa Kitô, thì phúc cho anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/031.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tử đạo bằng những đau khổ tinh thần, âm thầm và cam go",
+       "sha256": "b765d88bec0770918d3b25051e5ec1dc3e6635caa9d9d82a43f02f5140678067",
+       "bam_dong": "30cb224db84c98831bed411a142061cf45039f3f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được Thánh Thần đỡ nâng",
+     "giai_thich": "Càng gặp chống đối, ơn sức mạnh và khôn ngoan càng được ban.",
+     "kinh_thanh": [
+      {
+       "ref": "1Pr 4, 13-16",
+       "doan": "secondReading",
+       "trich": "vì danh dự, vinh quang và sức mạnh của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thánh Thần sẽ đổ xuống trên ta ơn sức mạnh và khôn ngoan",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "6f2c87d1707ab1f345f3aaa491349c431d5f3bf0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống xứng với tên gọi",
+     "giai_thich": "Hiên ngang không phải khoe nhãn hiệu mà là sống đúng như con Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1Pr 4, 13-16",
+       "doan": "secondReading",
+       "trich": "hãy ca ngợi Thiên Chúa vì danh hiệu đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "sống sao cho xứng đáng với danh hiệu ấy",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "ac203a7bfb4e60d2ba9c105c4ed8c591aeed3144"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca \"tôi sợ chi ai\" hợp với lời khuyên đừng hổ thẹn; Tin Mừng đặt vinh quang ngay trong Giờ khổ nạn.",
+   "su_diep": "Mang danh Chúa là vinh dự, kể cả khi phải trả giá.",
+   "ap_dung": [
+    "Làm dấu Thánh Giá trước bữa ăn nơi công cộng.",
+    "Từ chối một việc gian dối dù bị người khác chê."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ở giữa thế gian mà tôn vinh Cha",
+   "chu_de": "Chúa không còn ở thế gian theo cách cũ; môn đệ ở lại để làm Người được tôn vinh.",
+   "loi_chua_nen": {
+    "ref": "Ga 17, 1-11a",
+    "doan": "gospel",
+    "trich": "Con không còn ở thế gian nữa, nhưng chúng vẫn còn ở thế gian"
+   },
+   "luan_de": "Lời Chúa cầu cho các môn đệ cũng là lời giao phó một trách nhiệm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giữ lời Cha",
+     "giai_thich": "Biết, thuộc về và tuân giữ là ba bước của người môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "chúng đã tuân giữ lời Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ta tuân giữ lời Cha khi ta thực hành những điều Chúa Giê-su dạy",
+       "sha256": "c315bdfef4c50df4cce7b3bc3af34c515bc8415767460efd04f66900969ca9dc",
+       "bam_dong": "425c1a8cdedab2375d7cc1d4420c9bd5d2bc40e3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chu toàn bổn phận",
+     "giai_thich": "Tôn vinh Chúa bằng việc làm người và làm con Chúa cho tử tế mỗi ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "Con đã chu toàn công việc mà Cha đã giao phó cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/029.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "qua việc thánh hóa bản thân và thánh hóa tha nhân mỗi ngày",
+       "sha256": "233767c7c6c2c34c909cfce10f1e886c5e0eb69d1d793cb0f5f2594ef0855202",
+       "bam_dong": "7a2c1b99d2da2b04fda4f234609097ddb077cbd2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chạy đến cùng Cha",
+     "giai_thich": "Giữa bao cạm bẫy, môn đệ không tự giữ mình nổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17, 1-11a",
+       "doan": "gospel",
+       "trich": "bởi vì chúng là của Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/030.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "cái thế gian có muôn vàn cạm bẫy",
+       "sha256": "6a13277258236878c62ccfe1c0a84ffac63c1b07cbc383ba7bdf1ad694da51df",
+       "bam_dong": "4570ccd0732e09dde742db3202b1e4fa46758dfb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu như Chúa đã cầu",
+     "giai_thich": "Trong thử thách, xin cho vinh quang Chúa và lợi ích anh em được giữ vẹn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4070-A/023.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "lời cầu nguyện đích thực là lời cầu xin cho vinh quang Thiên Chúa và lợi ích tha nhân",
+       "sha256": "54a9a534a2b510a0a85984199e8506aaa5db4bfff507aa638aa11b70533bc4e0",
+       "bam_dong": "eac0e5380eb77938c175e931e0a769109010d156"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I và II cho thấy cách sống giữa thế gian: cùng cầu nguyện và không hổ thẹn.",
+   "su_diep": "Đời sống tử tế của người tin là cách Chúa được tôn vinh hôm nay.",
+   "ap_dung": [
+    "Dâng công việc trong ngày như một lời tôn vinh.",
+    "Khi gặp khó, cầu cho người khác trước khi xin cho mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4070-A/loi-chua.json",
+  "sha256": "b9726d6b26b733a4ec474ef24024da4db739bec50a79c50523f135288bd83c16",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 15,
+  "van_tay": "932df74c8127aed8ee7fadc0e38a2c24f5cca4ae63639afd1f2c03cf62cffc5f"
+ },
+ "van_tay_nguon": "d4e1782104cf443a52e40ab4c56613f267e24c5d03b45529cd9e056c2264e796",
+ "ghi_luc": "2026-12-29T03:09:08.699Z"
+}

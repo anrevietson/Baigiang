@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T03:08:26.424Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T03:09:16.162Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 547 · 🛠️ Đang làm 7 · ⬜ Chưa làm 38.
+Tổng 592 thư mục mã lễ: ✅ Xong 548 · 🛠️ Đang làm 6 · ⬜ Chưa làm 38.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -176,7 +176,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4064 | Thứ Năm tuần VI Phục Sinh | ✅ Xong | 4 | 19 | 15 | da-duyet: 4 | 2026-12-17 |
 | 4065 | Thứ Sáu tuần VI Phục Sinh | ✅ Xong | 5 | 22 | 28 | da-duyet: 5 | 2026-12-17 |
 | 4066 | Thứ Bảy tuần VI Phục Sinh | ✅ Xong | 5 | 21 | 23 | da-duyet: 5 | 2026-12-17 |
-| 4070-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4070-A | Chúa Nhật VII Phục Sinh — Năm A | ✅ Xong | 5 | 20 | 15 | draft: 5 | 2026-12-29 |
 | 4070-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4070-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4071 | Thứ Hai tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 29 | da-duyet: 5 | 2026-12-17 |
