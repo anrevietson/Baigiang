@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T02:09:08.390Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T02:10:37.914Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 58 · ✅ Xong 531 · 🛠️ Đang làm 3.
+Tổng 592 thư mục mã lễ: ⬜ Chưa làm 58 · ✅ Xong 532 · 🛠️ Đang làm 2.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -316,7 +316,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5166-I-II | Thứ Bảy Tuần XVI Mùa Thường Niên | ✅ Xong | 5 | 21 | 15 | da-duyet: 5 | 2026-12-19 |
 | 5170-A | Chúa Nhật XVII Thường Niên | ✅ Xong | 5 | 25 | 51 | da-duyet: 5 | 2026-12-27 |
 | 5170-B | Chúa Nhật XVII Thường Niên | ✅ Xong | 5 | 20 | 53 | da-duyet: 5 | 2026-12-19 |
-| 5170-C |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5170-C | Chúa Nhật XVII Thường Niên — Năm C | ✅ Xong | 4 | 19 | 44 | draft: 4 | 2026-12-29 |
 | 5171-I-II | Thứ Hai tuần XVII Thường Niên | ✅ Xong | 5 | 16 | 20 | da-duyet: 5 | 2026-12-19 |
 | 5172-I-II | Thứ Ba tuần XVII Thường Niên | ✅ Xong | 5 | 17 | 27 | da-duyet: 5 | 2026-12-19 |
 | 5173-I-II | Thứ Tư tuần XVII Thường Niên | ✅ Xong | 4 | 14 | 19 | da-duyet: 4 | 2026-12-19 |
