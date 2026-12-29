@@ -1,14 +1,14 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T03:07:09.888Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T03:08:26.424Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: 🛠️ Đang làm 8 · ✅ Xong 546 · ⬜ Chưa làm 38.
+Tổng 592 thư mục mã lễ: ✅ Xong 547 · 🛠️ Đang làm 7 · ⬜ Chưa làm 38.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
 | Mã lễ | Tên lễ | Trạng thái | Gợi ý | Luận điểm | Bài đã đọc | Duyệt | Ghi lúc |
 |---|---|---|---|---|---|---|---|
-| 02512 |  | 🛠️ Đang làm |  |  |  |  |  |
+| 02512 | Lễ Giáng Sinh — Thánh Lễ Ban Ngày | ✅ Xong | 5 | 21 | 50 | draft: 5 | 2026-12-29 |
 | 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | da-duyet: 5 | 2026-12-11 |
 | 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | da-duyet: 3 | 2026-12-11 |
 | 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | da-duyet: 4 | 2026-12-11 |

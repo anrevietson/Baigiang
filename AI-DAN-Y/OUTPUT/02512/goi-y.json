@@ -1,0 +1,802 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "02512",
+ "celebrationCode": "02512",
+ "ten_le": "Lễ Giáng Sinh — Thánh Lễ Ban Ngày",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "02512/010.md",
+   "ly_do": "trùng với bài 057"
+  },
+  {
+   "duong_dan": "02512/056.md",
+   "ly_do": "trùng với bài 055"
+  },
+  {
+   "duong_dan": "02512/059.md",
+   "ly_do": "trùng với bài 008"
+  },
+  {
+   "duong_dan": "02512/036.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/038.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/039.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/043.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/044.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/045.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/046.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/047.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/048.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/049.md",
+   "ly_do": "lời nguyện và dẫn lễ tiếng Anh"
+  },
+  {
+   "duong_dan": "02512/050.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/051.md",
+   "ly_do": "chú giải tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "02512/058.md",
+   "ly_do": "nội dung Mùa Vọng, lạc đề"
+  },
+  {
+   "duong_dan": "02512/071.md",
+   "ly_do": "ghi chú bố cục bỏ dở"
+  },
+  {
+   "duong_dan": "02512/074.md",
+   "ly_do": "mục lục và nội dung Mùa Vọng, lạc đề"
+  },
+  {
+   "duong_dan": "02512/076.md",
+   "ly_do": "chỉ có câu hỏi gợi ý"
+  },
+  {
+   "duong_dan": "02512/078.md",
+   "ly_do": "trỏ sang bài khác, dàn ý dở"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ngôi Lời đã làm người",
+   "chu_de": "Con Thiên Chúa mang lấy xác phàm để cứu chúng ta và cho ta thấy Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 1, 1-18",
+    "doan": "gospel",
+    "trich": "Và Ngôi Lời đã hoá thành nhục thể, và Người đã cư ngụ giữa chúng tôi"
+   },
+   "luan_de": "Mầu nhiệm mừng hôm nay không dừng ở cảnh máng cỏ: Đấng nằm đó là Ngôi Lời hằng ở cùng Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Làm người vì chúng ta",
+     "giai_thich": "Người đến để giải thoát khỏi tội và thông ban sự sống của Ba Ngôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Ở nơi Người vẫn có sự sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-05.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "để chia sẻ chính sự sống thân tình của Ba Ngôi cho ta",
+       "sha256": "e4c0181bd5d1ba4b6a9860e4c69c6f00a36d36aeceefb63053b0062b17fa1e83",
+       "bam_dong": "5cacba1796d29a45e8b768c4d8612eb500e89b30"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "456-460, 466",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa thật và người thật",
+     "giai_thich": "Không phải một nửa này, một nửa kia: Người trọn vẹn là cả hai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Ngôi Lời vẫn là Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Đức Giêsu là Thiên Chúa thật và là người thật",
+       "sha256": "68f0ea6131b27a82118c2aed22e461be6bd29093959aad704c7e98bc409cc399",
+       "bam_dong": "da5c699ac95618473f05812fc2de875b1a62bac1"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "461-463, 470-478",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con vua Đavít trong phận nghèo",
+     "giai_thich": "Đấng Thiên Sai được hứa đến trong dáng một trẻ thơ, và người bé mọn đón Người trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Người đã đến nhà các gia nhân Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-06.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "miêu duệ David đã được người ngoại tộc đón nhận trước hết",
+       "sha256": "3ae77003597ea96e750d284379a0be602fd758ff756573e9d73c3484c1c10bee",
+       "bam_dong": "25c8fd8358649b7df99af1d0cc778a99f1bc8862"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "437, 525-526",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "439, 496, 559, 2616",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời trọn vẹn được thiên thần thờ lạy",
+     "giai_thich": "Nơi Người Con, Thiên Chúa đã nói hết; cả trời cao cúi mình trước Hài Nhi.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 1, 1-6",
+       "doan": "secondReading",
+       "trich": "Tất cả các thiên thần Chúa hãy thờ lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/079.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Người là mạc khải cuối cùng và toàn vẹn",
+       "sha256": "c612733b623c3120894940e145af3a6c13b31197e8604b1bd3b95fd516c0bf48",
+       "bam_dong": "e0378f7331e268820a3b07712a4d3888f1be0be3"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "65, 102",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "333",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng vô hình nay được thấy",
+     "giai_thich": "Vì Con đã làm người thật, Hội Thánh có thể vẽ và chiêm ngắm dung nhan Người để lòng được nâng lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "chúng tôi đã nhìn thấy vinh quang của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-05.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Người là Thiên Chúa vô hình đã trở nên hữu hình",
+       "sha256": "e4c0181bd5d1ba4b6a9860e4c69c6f00a36d36aeceefb63053b0062b17fa1e83",
+       "bam_dong": "ab1cced0861d84e39d6d5418f61ae19c87d10ca2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1159-1162, 2131, 2502",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia báo cõi đất sẽ thấy ơn cứu độ; thư Do Thái và lời tựa Gioan cho biết ơn ấy là chính Người Con làm người.",
+   "su_diep": "Thiên Chúa đã đến ở giữa chúng ta.",
+   "ap_dung": [
+    "Dừng lại trước hang đá và đọc chậm Ga 1,14.",
+    "Đặt ảnh Chúa Giáng Sinh ở nơi cả nhà cầu nguyện chung."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Lời sau cùng của Thiên Chúa",
+   "chu_de": "Thiên Chúa không còn nói từng phần; Người đã nói nơi Con của Người.",
+   "loi_chua_nen": {
+    "ref": "Dt 1, 1-6",
+    "doan": "secondReading",
+    "trich": "Trong những ngày sau hết đây, Ngài đã phán dạy chúng ta qua Người Con"
+   },
+   "luan_de": "Muốn biết Thiên Chúa là ai và muốn gì, hãy nhìn và nghe Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ các ngôn sứ đến Người Con",
+     "giai_thich": "Mọi lời trước đây là chuẩn bị; nay chính Con lên tiếng.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 1, 1-6",
+       "doan": "secondReading",
+       "trich": "Thiên Chúa đã phán dạy cha ông chúng ta qua các tiên tri"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/079.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nay vào thời sau hết, Người đã nói với ta nơi Con Một Người",
+       "sha256": "c612733b623c3120894940e145af3a6c13b31197e8604b1bd3b95fd516c0bf48",
+       "bam_dong": "a020d53240a90c7b88682c5a1f34d9590f9d5874"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời đầy sức sống",
+     "giai_thich": "Lời Chúa làm nên điều Lời nói, từ tạo dựng cho đến hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Mọi vật đều do Người làm nên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-03.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Lời là hiện thân của người nói",
+       "sha256": "a36d48433d5576e0618cf6836e734e9567d93c14e3ee9296f3321d17d1fe00ac",
+       "bam_dong": "f0ebadc4e64f8aa8145ba0968a105de41e2ec57c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khuôn mặt của Chúa Cha",
+     "giai_thich": "Cách Đức Giêsu sống cho thấy lòng dạ Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "chính Con Một Chúa, Ðấng ngự trong Chúa Cha, sẽ mạc khải cho chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/063.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong Chúa Giêsu, chúng ta thấy Thiên Chúa sống như đúng Thiên Chúa sẽ phải sống nếu Ngài làm người",
+       "sha256": "6e4e3784c1ad3a6d7748f81ddbb077a550ce54efa5d3dfc7bb8843489248c66c",
+       "bam_dong": "3efc49aed390d9d80f2337de1fdce3acf7eb6302"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe mỗi ngày",
+     "giai_thich": "Mừng Lời nhập thể thì cầm lấy Lời ấy mà đọc và cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-03.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "chúng ta quyết định chú ý lắng nghe và tuân theo lời Chúa hơn nữa mỗi ngày",
+       "sha256": "a36d48433d5576e0618cf6836e734e9567d93c14e3ee9296f3321d17d1fe00ac",
+       "bam_dong": "aca8062fb99191ae0d03a83f60fb2da0adfed9e5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thư Do Thái và Tin Mừng cùng tuyên xưng Người Con là Đấng nhờ Người mà vũ trụ được tác thành.",
+   "su_diep": "Thiên Chúa đã nói; đến lượt chúng ta nghe.",
+   "ap_dung": [
+    "Đọc mỗi ngày một đoạn Tin Mừng trong tuần Bát Nhật.",
+    "Tắt điện thoại mười phút để thinh lặng trước một câu Lời Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ánh sáng chiếu trong u tối",
+   "chu_de": "Ánh sáng của Hài Nhi vẫn đang chiếu vào đời ta và qua ta đến người khác.",
+   "loi_chua_nen": {
+    "ref": "Ga 1, 1-18",
+    "doan": "gospel",
+    "trich": "sự sáng chiếu soi trong u tối"
+   },
+   "luan_de": "Bóng tối là có thật, nhưng không phải tiếng nói cuối cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Soi tận đáy lòng",
+     "giai_thich": "Trước hết ánh sáng ấy chiếu vào những ngõ ngách ta giấu kín.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Vẫn có sự sáng thực, sự sáng soi tỏ cho hết mọi người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-02.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Người là ánh sáng xua tan mọi bóng tối",
+       "sha256": "e793fac7d8be505caa045ba3193c4d6bc0dabded5042cf46024b2d1f8f07b5eb",
+       "bam_dong": "fc265ecea4e5c553c5c26f39db327ad3bd3ff971"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ánh sáng kèm sức mạnh",
+     "giai_thich": "Người chỉ đường và còn đi cùng để ta đi nổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "thì Người cho họ được quyền trở nên con Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/057.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa đến không chỉ đem kiến thức mà đem cả quyền năng nữa",
+       "sha256": "c36514e84c9139ec544d09b00d37207538df4d89dc77a9b678b2e28d097988d7",
+       "bam_dong": "ddb7319ba9e82d5da61450c6a0fd4836d12fed23"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vẫn đang cháy",
+     "giai_thich": "Giữa chiến tranh, đau khổ, cô đơn, ánh sáng Bêlem không tắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "u tối đã không tiếp nhận sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/081.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "ánh sáng Chúa Giáng sinh đã thắp lên trong thế giới vẫn còn cháy sáng",
+       "sha256": "572445646cc7ea69fd6717f28a07a952ba7c76c716509664a8c8d4b62dd06d2a",
+       "bam_dong": "5daa30ec400b497891cc9ee1a23ce151b18029ae"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trời sáng khi thấy anh em",
+     "giai_thich": "Dấu người đã được soi là nhận ra nơi ai cũng có một người anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/009.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ta cũng nhận ra người ấy là anh em của mình",
+       "sha256": "48458bdc7c1aa573c3309369506d631a2699769ea164318702824d3746dead90",
+       "bam_dong": "5f1e12b9d21297ef7ff4a1aadebef6afa45ad33d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia kêu Giêrusalem hoang tàn hãy vui mừng; Tin Mừng cho thấy niềm vui ấy là ánh sáng đến trong thế gian.",
+   "su_diep": "Để Chúa soi mình, rồi soi cho nhau.",
+   "ap_dung": [
+    "Thăm một người đang sống cô đơn.",
+    "Làm hòa với người trong nhà mà mình vẫn tránh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đón Người để được làm con",
+   "chu_de": "Ai tiếp nhận Ngôi Lời thì được sinh ra bởi Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 1, 1-18",
+    "doan": "gospel",
+    "trich": "phàm bao nhiêu kẻ đã tiếp nhận Người, thì Người cho họ được quyền trở nên con Thiên Chúa"
+   },
+   "luan_de": "Lễ Giáng Sinh đặt ra một chọn lựa: mở cửa hay để Chúa đứng ngoài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đến rất tầm thường",
+     "giai_thich": "Người ta dễ bỏ lỡ vì chờ một Thiên Chúa sang trọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "các gia nhân Người đã không tiếp nhận Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/081.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Ngài lại đến trong hình dáng quá tầm thường của một đứa bé con nhà nghèo",
+       "sha256": "572445646cc7ea69fd6717f28a07a952ba7c76c716509664a8c8d4b62dd06d2a",
+       "bam_dong": "4c8f8da28ff13d2facb04cc8d3af961bd201d60d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sinh lại bằng đức tin",
+     "giai_thich": "Quyền làm con không do dòng máu mà do tin vào danh Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "cho những ai tin vào danh Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/055.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "người ta trở nên con Thiên Chúa nhờ đức tin khi người ta tin vào danh Đức Giêsu",
+       "sha256": "e129e60cf7a35451b1e902b10b2293b55debd5974dcde49756f80dae1de06187",
+       "bam_dong": "5866c25ea03984f0fbfc14d11e75167a35acb5e6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi ngày một lần sinh",
+     "giai_thich": "Bí tích Thánh Tẩy mở đầu; việc đón nhận còn tiếp diễn suốt đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "nhưng do Thiên Chúa mà sinh ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/008.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "mỗi ngày Người làm cho chúng ta sinh ra bởi Thiên Chúa",
+       "sha256": "15144852a8dbd7f4bddc99fb92767a05241ef2669e1d10b2cd559f4d78b49f78",
+       "bam_dong": "42965d4176870cffef11f9b87add0db533dacd3e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để Lời biến đổi mình",
+     "giai_thich": "Giáng Sinh thành thật khi Lời đi vào cách nghĩ và cách xử sự.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "Chính do sự sung mãn Người mà chúng ta hết thảy tiếp nhận ơn này tới ơn khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/068.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Có lễ giáng sinh khi chúng ta để cho Lời Ngài thấm nhập cuộc sống chúng ta và biến đổi chúng ta",
+       "sha256": "0efc2774de80f9cfcb2a65e167d8d169a10f9a68677ae9e55664a87fc10018fe",
+       "bam_dong": "ff2294a20e1607c67d1694e2edf29ce9c330d650"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thư Do Thái nói Người Con quét sạch tội lỗi; nhờ đó người tin được vào hàng con cái.",
+   "su_diep": "Cửa lòng mở ra thì Giáng Sinh bắt đầu.",
+   "ap_dung": [
+    "Xưng tội để đón Chúa nếu chưa làm trong Mùa Vọng.",
+    "Đọc kinh Lạy Cha chậm rãi như người con."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đẹp thay chân người đưa tin",
+   "chu_de": "Ai đã nhận Tin Mừng thì trở thành người mang tin đi.",
+   "loi_chua_nen": {
+    "ref": "Is 52, 7-10",
+    "doan": "firstReading",
+    "trich": "người rao tin thái bình, người rao tin mừng, người rao tin cứu độ"
+   },
+   "luan_de": "Niềm vui Isaia loan báo cần những đôi chân hôm nay đem đến cho người chưa nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhận Lời rồi nói Lời",
+     "giai_thich": "Cử hành Giáng Sinh gồm cả đón nghe và công bố.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4. 5-6",
+       "doan": "psalms",
+       "trich": "Chúa đã công bố ơn cứu độ của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/061.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "đó là nhận \"Lời\", và loan báo \"Lời\"",
+       "sha256": "6f3539833767dfc048281d01cb310d5d70724bf89d377abf95465893c7763923",
+       "bam_dong": "2482909c64392b3f75ed7e216f33337362296dd7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Như các mục đồng",
+     "giai_thich": "Người đơn sơ tin điều đã nghe và thành sứ giả đầu tiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 52, 7-10",
+       "doan": "firstReading",
+       "trich": "Chính mắt họ sẽ nhìn xem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-04.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "những vị tông đồ đầu tiên loan báo Tin Mừng cho nhân loại",
+       "sha256": "a8148eedd976b589452b316ff3467c41d558aa286d2796b9788bc70875a7be67",
+       "bam_dong": "8d0fd08472d8eabaf4f2af494d41d86995034d61"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cuộc đời làm chứng",
+     "giai_thich": "Câu hỏi của ngày lễ: đời ta có nói cùng một sứ điệp với máng cỏ không?",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 1, 1-18",
+       "doan": "gospel",
+       "trich": "đến để chứng minh về sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/055.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "bạn có phải là chứng nhân của lễ Giáng sinh không",
+       "sha256": "e129e60cf7a35451b1e902b10b2293b55debd5974dcde49756f80dae1de06187",
+       "bam_dong": "0b07a7094e257ca96451f9909b7afdce5fc0d976"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đem niềm vui đi",
+     "giai_thich": "Lời tạ ơn thành thật khi món quà được chia cho người đang buồn khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 52, 7-10",
+       "doan": "firstReading",
+       "trich": "Hỡi Giêrusalem hoang tàn, hãy vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "02512/011-tach-06.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "thắp sáng niềm tin cho những ai đang lầm lạc trong bóng tối",
+       "sha256": "3ae77003597ea96e750d284379a0be602fd758ff756573e9d73c3484c1c10bee",
+       "bam_dong": "a2b21750aabac051e85ab558a784b13e52693ebb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh vịnh mời toàn địa cầu reo mừng vì đã thấy ơn cứu độ; Tin Mừng cho thấy Gioan làm chứng để mọi người tin.",
+   "su_diep": "Tin vui chỉ trọn khi được trao đi.",
+   "ap_dung": [
+    "Mời một người lâu không đến nhà thờ cùng dự lễ.",
+    "Gửi một lời chúc có nhắc đến Chúa Giáng Sinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/02512/loi-chua.json",
+  "sha256": "a4606c3848cb9d8107fcdb4ec1d8823b8bcc6c0f9cc30af2ebb5a2357836c7c4",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 50,
+  "so_doc_lap": 46,
+  "van_tay": "58317e4b8da6929c1b2b6baa58be631606d5c9bc8588eae4d9bdf97882c0fffe"
+ },
+ "van_tay_nguon": "6f67430901c4ad5a66d33958c798d73852e57db909665985e9725802f087ae22",
+ "ghi_luc": "2026-12-29T03:08:19.130Z"
+}
