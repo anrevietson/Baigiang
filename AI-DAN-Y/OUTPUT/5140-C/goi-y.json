@@ -1,0 +1,752 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5140-C",
+ "celebrationCode": "5140",
+ "ten_le": "Chúa Nhật XIV Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5140-C/002.md",
+   "ly_do": "Trùng 006-tach-07"
+  },
+  {
+   "duong_dan": "5140-C/035.md",
+   "ly_do": "Trùng 006"
+  },
+  {
+   "duong_dan": "5140-C/036.md",
+   "ly_do": "Trùng 006-tach-03"
+  },
+  {
+   "duong_dan": "5140-C/037.md",
+   "ly_do": "Trùng 006-tach-05"
+  },
+  {
+   "duong_dan": "5140-C/038.md",
+   "ly_do": "Trùng 006-tach-06"
+  },
+  {
+   "duong_dan": "5140-C/039.md",
+   "ly_do": "Trùng 006-tach-02"
+  },
+  {
+   "duong_dan": "5140-C/057.md",
+   "ly_do": "Trùng 006-tach-08"
+  },
+  {
+   "duong_dan": "5140-C/058.md",
+   "ly_do": "Trùng 006-tach-04"
+  },
+  {
+   "duong_dan": "5140-C/034.md",
+   "ly_do": "Bài cho lễ thánh Luca, không thuộc Chúa Nhật này"
+  },
+  {
+   "duong_dan": "5140-C/023.md",
+   "dong": [
+    114,
+    119
+   ],
+   "ly_do": "Lời nguyện cộng đồng, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5140-C/031.md",
+   "dong": [
+    108,
+    121
+   ],
+   "ly_do": "Lời nguyện và lời dẫn phụng vụ"
+  },
+  {
+   "duong_dan": "5140-C/043.md",
+   "dong": [
+    28,
+    40
+   ],
+   "ly_do": "Lời nguyện chung, không phải bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Nước Thiên Chúa đã đến gần",
+   "chu_de": "Đức Giêsu quy tụ Hội Thánh và sai đi loan báo Nước Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+    "doan": "gospel",
+    "trich": "Nước Thiên Chúa đã đến gần các ngươi"
+   },
+   "luan_de": "Nước Thiên Chúa gần đến mức nào đối với người đang ở cạnh ta?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước Thiên Chúa nơi chính Đức Giêsu",
+     "giai_thich": "Loan báo Nước Trời là đưa người ta đến gặp một Đấng, không phải một lý thuyết.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "Nước Thiên Chúa đã đến gần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/032.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Triều đại của Thiên Chúa là gì ? Chính là Đức Giêsu.",
+       "sha256": "3666fc0a66454988b6255c6e9890e19026c94e7f3996c7ae877a0fb2c0e2d81b",
+       "bam_dong": "5a1cef5426eb6f1a19a7f36f8661ed7086e3e5cc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "541-546",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cùng một sự sống, cùng một sứ mạng",
+     "giai_thich": "Làm môn đệ là gánh chung việc Chúa Cha trao cho Con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/025.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "gánh vác cùng Ngài một sứ mạng",
+       "sha256": "fece87f14bcae8b6ba2f019c199b0beb6730dbb1cb609e074f3f297d610d8f17",
+       "bam_dong": "9d3be142205d09a0bb09a98ea65871349a1b1020"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "787, 858-859",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trao ban không vì tư lợi",
+     "giai_thich": "Người thợ nhận đủ sống, nhưng không biến việc Chúa thành mối lợi riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "thợ đáng được trả công"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/044.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "đầy tớ của Đấng chịu đóng đinh không thể là một kẻ say mê lạc thú",
+       "sha256": "174081795ffe4bccba16a0628f978b7244d2cc7acf27c9aacdb9b50e051dbc1b",
+       "bam_dong": "84aaf111ffd8f9dcef1a37c8824ae0529e42359c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2122",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin cho Nước Cha trị đến",
+     "giai_thich": "Lời kinh hằng ngày trở thành việc làm khi ta đem bình an đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/006-tach-06.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Sự bình an nầy chính là sự thể hiện Nước Chúa trên trần gian",
+       "sha256": "90d46ad52e57352df153c3eab8cd94b139ed168e33362bd11808fb7daef19644",
+       "bam_dong": "d5f0f020a858bfe55c5f646df6ac28738771344d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2816-2821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Con đường có thánh giá",
+     "giai_thich": "Chính người được sai cũng được Chúa thanh luyện qua thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 6, 14",
+       "doan": "secondReading",
+       "trich": "phần tôi, ước gì tôi đừng khoe mình về một điều gì khác, ngoại trừ về thập giá Ðức Giêsu Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/001.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "là Chúa gởi thánh giá đến",
+       "sha256": "1cfe40c4f4a2f65ac35a2b6affcce009caad61722d8634cab52aaa424e1d83ea",
+       "bam_dong": "a003d109b5fd6f630bb74963c87bbac5db5d504c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "555, 1816, 2015",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia hứa bình an như dòng sông; Phaolô nói tạo vật mới; Đức Giêsu sai bảy mươi hai người đi trước.",
+   "su_diep": "Mỗi người đã rửa tội đều được sai đến một nơi cụ thể.",
+   "ap_dung": [
+    "Đọc kinh Lạy Cha chậm ở lời \"Nước Cha trị đến\".",
+    "Chọn một người để đem tin vui trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Bình an cho nhà này",
+   "chu_de": "Người môn đệ mang theo sự an ủi của Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+    "doan": "gospel",
+    "trich": "Bình an cho nhà này"
+   },
+   "luan_de": "Khi ta bước vào một căn nhà, không khí ấm lên hay căng thêm?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời chúc có sức tạo nên",
+     "giai_thich": "Bình an là quà tặng đi kèm với người được sai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/040.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "mà là lời có sức mạnh tạo điều mà nó đã loan báo",
+       "sha256": "c601aa519de08e84ff4763057839d089f0e75cad102d38996d4b0063e6c7eb5a",
+       "bam_dong": "a779e3253a49d4ef3a1da929cff938d9dc50519f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bình an là chủ động",
+     "giai_thich": "Không chỉ tránh cãi vã mà mở cửa, hoà giải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/041.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Bình an không phải là thái độ tiêu cực.",
+       "sha256": "2f9224e6602891b65296af364b683362b7437da774a61c10438c7849eaa89f26",
+       "bam_dong": "fe6c7156e02cbaafa94c49fed9d33f6b0883cf2d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Có trong lòng mới trao được",
+     "giai_thich": "Người mang bình an trước hết phải sống nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/041.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "sự an bình trong chính nơi tâm hồn của ta",
+       "sha256": "2f9224e6602891b65296af364b683362b7437da774a61c10438c7849eaa89f26",
+       "bam_dong": "1afd466fe6c340e4965edd1cb50b1671f6e5bfb6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng để bị cướp mất",
+     "giai_thich": "Bị đối xử tệ là lúc dễ đánh mất bình an nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/041.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "chúng ta để cho người khác lấy mất đi sự bình an trong ta",
+       "sha256": "2f9224e6602891b65296af364b683362b7437da774a61c10438c7849eaa89f26",
+       "bam_dong": "8dea855a8ef781971a9b39d68a677efca2b8bc2d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thiên Chúa an ủi như mẹ",
+     "giai_thich": "Ta chỉ trao được sự dịu dàng đã nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 66, 13",
+       "doan": "firstReading",
+       "trich": "Ta sẽ vỗ về các ngươi như người mẹ nâng niu con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/052.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Quan niệm Thiên Chúa là một bà mẹ gây nên nhiều an ủi",
+       "sha256": "fa44ee57953b7d8f02f49b3e85548e3ffe34f1493df58baa6d0994fbad4d60a2",
+       "bam_dong": "a31e3cc28f9d6a61001794ba8bfba5c165f7ce6f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bình an như dòng sông trong Isaia nay đi vào từng nhà qua người môn đệ.",
+   "su_diep": "Gia đình là nơi đầu tiên cần được chúc bình an.",
+   "ap_dung": [
+    "Mở lời hoà giải với một người thân.",
+    "Chúc bình an trong lòng trước khi vào nhà hay chỗ làm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lên đường nhẹ hành trang",
+   "chu_de": "Khó nghèo, khẩn trương, hiền lành và cậy trông",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+    "doan": "gospel",
+    "trich": "Các con đừng mang theo túi tiền, bao bị, giầy dép"
+   },
+   "luan_de": "Điều gì đang làm bước chân ta nặng đến mức không muốn đi?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ỷ vào phương tiện",
+     "giai_thich": "Lối sống nghèo là phần đầu tiên của sứ điệp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/032.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Không nên ỷ vào các phương tiện của con người",
+       "sha256": "3666fc0a66454988b6255c6e9890e19026c94e7f3996c7ae877a0fb2c0e2d81b",
+       "bam_dong": "4c677eb504f7b7e0841604c11841d01984172506"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Việc gấp không chờ",
+     "giai_thich": "Dẹp bớt nhu cầu riêng để dồn sức cho người cần.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "đừng chào hỏi ai dọc đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/006.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "cần tập trung thì giờ và năng lực vào sứ mạng của mình",
+       "sha256": "50eed20509fd5f2d89325644f9ab5dc4a327b92c020d6f8f5ae4c0af8b697cc0",
+       "bam_dong": "ae6893c53a7b0b2faf338e10f2568ab157bfe611"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chiên con giữa sói",
+     "giai_thich": "Gặp chống đối mà hoá thành sói thì mất sứ điệp hoà bình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "Này Ta sai các con như con chiên ở giữa sói rừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/051.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "không bao giờ được phép chối bỏ bản chất \"chiên con\" của mình",
+       "sha256": "03f95851ddf5fd0d742088501eae77f173c9c9ee8516c1758d046ef18e8f23ea",
+       "bam_dong": "a42b90bcc0fe836aa4eedd7ab226e69136f39705"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cậy trọn vào Chúa",
+     "giai_thich": "Công việc và kết quả đều thuộc về Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/055.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "phải hòan tòan cậy nhờ vào Thiên Chúa",
+       "sha256": "502049f0a73c1ead18f9b343e77b180f6affd691fd7069a1e1344dc4f20cd97a",
+       "bam_dong": "51b33e44d73d3ef7e598d467f341abec41a850cd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô chỉ cậy vào thập giá; Đức Giêsu dạy đi mà không túi tiền.",
+   "su_diep": "Nghèo để tự do, hiền để được nghe.",
+   "ap_dung": [
+    "Bớt một thứ không cần trong tuần và chia sẻ.",
+    "Nhận lời một việc phục vụ dù thấy mình chưa đủ sức."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lúa chín chờ thợ gặt",
+   "chu_de": "Mọi tín hữu cầu nguyện và làm chứng bằng đời sống",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+    "doan": "gospel",
+    "trich": "Lúa chín đầy đồng mà thợ gặt thì ít"
+   },
+   "luan_de": "Ta xin Chúa sai thợ, còn chính ta có nằm trong số được sai?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc của cả Hội Thánh",
+     "giai_thich": "Không khoán cho linh mục, tu sĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "Chúa chọn thêm bảy mươi hai người nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/006-tach-02.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Đó là việc của toàn thể Giáo Hội",
+       "sha256": "04b7588da7fb189b77f6908e088938baab993e570f55a35c245169fb9f9af4a3",
+       "bam_dong": "45fc73f124f2a0924e037dc03a9b426dc2361f47"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu nguyện đi trước",
+     "giai_thich": "Ai cũng góp được phần này, kể cả người không đi xa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "các con hãy xin chủ ruộng sai thợ đến gặt lúa của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/054.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "cầu nguyện là linh hồn của hoạt động truyền giáo",
+       "sha256": "7ce4aa84046223613ff9562e09da038db8aeeef81f7e0d753bd7da1239297925",
+       "bam_dong": "1422bbc922daef82308b31c839bb15a5359a8bb2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời sống là lời giảng",
+     "giai_thich": "Gia đình và xóm ngõ là cánh đồng gần nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/054.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đây là cách truyền giáo tốt nhất và hữu hiệu nhất",
+       "sha256": "7ce4aa84046223613ff9562e09da038db8aeeef81f7e0d753bd7da1239297925",
+       "bam_dong": "b81d8e479f54434ad5c411dd3f7b1544970be1ad"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từng hai người",
+     "giai_thich": "Tình yêu thương giữa người được sai là một chứng từ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "sai các ông cứ từng hai người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/050.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "là hình ảnh yêu thương lẫn nhau",
+       "sha256": "9f07f5d2ae28b8ac7f1bfbe9d17342c5f531c9b7b44abf3abac8799dc750ee73",
+       "bam_dong": "03a54cc2c8edf3aa62b2f2d175e9afb817e9c9d1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Quan tâm trước, nói sau",
+     "giai_thich": "Người được chăm sóc mới mở lòng nghe.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/006.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "thì họ mới dám đặt niềm tin tưởng vào ta",
+       "sha256": "50eed20509fd5f2d89325644f9ab5dc4a327b92c020d6f8f5ae4c0af8b697cc0",
+       "bam_dong": "562fe2f8769c7a7b3f9e3d8ecdb1f70e3151731b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca mời cả đất nước reo mừng; mùa gặt là niềm vui ấy lan rộng.",
+   "su_diep": "Thợ gặt bắt đầu từ đầu gối và từ cửa nhà mình.",
+   "ap_dung": [
+    "Mỗi ngày xin Chúa sai thợ, nêu tên một người trẻ.",
+    "Cùng một người nữa đi thăm người đau yếu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tên đã ghi trên trời",
+   "chu_de": "Niềm vui của người mang dấu thập giá",
+   "loi_chua_nen": {
+    "ref": "Gl 6, 14-18",
+    "doan": "secondReading",
+    "trich": "điều quan trọng là trở nên một tạo vật mới"
+   },
+   "luan_de": "Ta vui vì việc mình làm được hay vì mình thuộc về Chúa?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mang dấu tích Đức Kitô",
+     "giai_thich": "Vất vả vì Tin Mừng là dấu người thuộc về Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 6, 17",
+       "doan": "secondReading",
+       "trich": "tôi mang trong mình tôi dấu thánh của Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/043.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tôi mang trên mình tôi những dấu tích của Đức Kitô",
+       "sha256": "16436bdf5cf985fd7aa9d63dc0b65576ae4b39a9da522a6574e71de7fe5029ca",
+       "bam_dong": "1f6e83b3be8b65821e0062da0eabc10337bcd47c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vết thương thành hy vọng",
+     "giai_thich": "Chúa phục sinh vẫn giữ dấu đinh, nên đau khổ của ta không vô ích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/043.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng trở thành nguồn hy vọng cho tất cả chúng ta",
+       "sha256": "16436bdf5cf985fd7aa9d63dc0b65576ae4b39a9da522a6574e71de7fe5029ca",
+       "bam_dong": "103af74050c7d5457f85cc75e7b90fbc143094fd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng dừng ở thành công",
+     "giai_thich": "Quyền phép là của Chúa ban, không phải cớ tự mãn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 1-9 {hoặc Lc 1-12. 17-20}",
+       "doan": "gospel",
+       "trich": "các con chớ vui mừng vì các thần phải vâng phục các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/044.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "vinh hiển lớn nhất của họ là được ghi tên vào sổ trên trời",
+       "sha256": "174081795ffe4bccba16a0628f978b7244d2cc7acf27c9aacdb9b50e051dbc1b",
+       "bam_dong": "42a3509c2cd38e8ab11d8d1382fa6c08d37cc3c8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thi hành ý Chúa",
+     "giai_thich": "Điều đáng kể không phải phép lạ mà là vâng theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5140-C/044.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "thi hành ý Ngài quan trọng hơn là phép lạ",
+       "sha256": "174081795ffe4bccba16a0628f978b7244d2cc7acf27c9aacdb9b50e051dbc1b",
+       "bam_dong": "0628f3cd11925ebfd84e34a24dfb1b72522362b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người môn đệ trở về vui mừng; Đức Giêsu dời niềm vui ấy sang ân huệ được ghi tên.",
+   "su_diep": "Được thuộc về Chúa là niềm vui không ai lấy được.",
+   "ap_dung": [
+    "Cuối ngày tạ ơn vì ơn làm con trước khi kể việc đã làm.",
+    "Dâng một nỗi đau đang mang để cầu cho người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5140-C/loi-chua.json",
+  "sha256": "86db8a209408ee5c76b8032fe93f1c24ef68304756644dcb8f2ca159d620fdd1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 41,
+  "so_doc_lap": 33,
+  "van_tay": "7c4ea459fd8a6b9c2f863a0c0c4523d647a6e084324d392ca353d1e32b61cc07"
+ },
+ "van_tay_nguon": "434a3c3e336b1e84475fcbb61b739a11f2705192096d8948e76d578ba7a9e8b1",
+ "ghi_luc": "2026-12-29T02:04:41.160Z"
+}
