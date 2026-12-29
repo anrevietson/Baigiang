@@ -41,10 +41,10 @@ Người nhận chỉ cần mở file này bằng Chrome, Edge, Firefox hoặc S
 - **Hiệu năng:** mở mất vài giây; trình duyệt dùng khoảng 500 MB bộ nhớ.
 - **Cập nhật:** mỗi khi thư viện thay đổi thì đóng gói lại và gửi lại file. File có toàn văn các bài, nên chỉ gửi trong nhóm.
 
-### Bản có gợi ý bài giảng (baigiang.html)
+### Bản có gợi ý bài giảng (index.html)
 
 ```bash
-node TIM-KIEM/dong-goi-html.mjs --goi-y --ra baigiang.html   # trang chính, kèm gợi ý
+node TIM-KIEM/dong-goi-html.mjs --goi-y --ra index.html   # trang chính, kèm gợi ý
 node TIM-KIEM/dong-goi-html.mjs --goi-y                  # bản thử local → baigiang-goi-y.html (trong .gitignore)
 ```
 

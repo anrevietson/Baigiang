@@ -1,5 +1,5 @@
 // Đọc ngân hàng gợi ý bài giảng (bảng goi_y* do AI-DAN-Y/CONG-CU/nap-csdl.mjs nạp) cho bản chạy server.
-// Cùng quy tắc chọn như baigiang.html (giao-dien/mot-file.html → boGoiY): theo mã lễ + năm, hoặc theo ngày.
+// Cùng quy tắc chọn như index.html (giao-dien/mot-file.html → boGoiY): theo mã lễ + năm, hoặc theo ngày.
 import { maTheoNgay } from './tim-kiem.mjs';
 
 const MA_TUONG_DUONG = { '95002': '5340' };   // Chúa Kitô Vua: lịch phát 95002, thư mục là 5340
