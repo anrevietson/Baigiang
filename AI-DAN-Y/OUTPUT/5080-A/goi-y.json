@@ -1,0 +1,798 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5080-A",
+ "celebrationCode": "5080",
+ "ten_le": "Chúa Nhật VIII Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5080-A/035.md",
+   "ly_do": "lặp nội dung 001"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Tìm Nước Thiên Chúa trước đã",
+   "chu_de": "Tin vào sự quan phòng mà không buông xuôi",
+   "loi_chua_nen": {
+    "ref": "Mt 6, 24-34",
+    "doan": "gospel",
+    "trich": "Tiên vàn các con hãy tìm kiếm nước Thiên Chúa và sự công chính của Người"
+   },
+   "luan_de": "Chúa Giêsu không bảo ngừng làm việc; Người đổi thứ tự mối lo: Nước Trời trước, phần còn lại được trao trong tay Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cha quan phòng mà vẫn trọng tự do",
+     "giai_thich": "Quan phòng không phải số mệnh định sẵn; đó là cách một người Cha dẫn con đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6, 24-34",
+       "doan": "gospel",
+       "trich": "Cha các con biết rõ các con cần đến những điều đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Quan phòng là việc của Người Cha khôn ngoan sáng suốt, đầy tình thương mến, hy sinh tận tụy lo toan cho con nhưng cũng rất tôn trọng tự do sáng kiến của con",
+       "sha256": "1f12f3890c1789e6056a10f65e44be87dec540ccba317076acd9127bf13ac802",
+       "bam_dong": "17309ced8965ab1e22fcf16622968706449f5637"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/030.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Một người cha biết yêu con cái không phải bao giờ cũng tránh cho con mình khỏi thử thách hay đau khổ",
+       "sha256": "713c5f52e23ae5e3e20e1de1f93360833359df750d0df0a41e9cf98c35aafcee",
+       "bam_dong": "1f63a79d9e9615ba2fe9083576cca3b7a5fc3eff"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "302-314",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của cải dễ thành ngẫu tượng",
+     "giai_thich": "Điều ta đặt trọn lòng tin cậy vào sẽ trở thành thần của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6, 24-34",
+       "doan": "gospel",
+       "trich": "Các con không thể làm tôi Thiên Chúa và tiền của được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/037.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Khi người ta đặt lòng tin cậy nơi vật chất thì nó trở thành thần tượng chứ không còn là phương tiện nữa.",
+       "sha256": "e554116c3d31841d67751fe391676eba8e1c7bd0e79ddcc715bd41bd681ff73c",
+       "bam_dong": "67e79dcf2b51a210df10da06ed8f36e3f4aa460f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chữ “Tiền Của” được viết hoa, ngụ ý đó là một thứ tà thần",
+       "sha256": "fb16739b57636a8e8122097fe507ee5adf13ba7e269da5d91c6cd98869461fe0",
+       "bam_dong": "5c283752007f5a2ee723635f4baf79a73b26d954"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2113-2115",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin Nước Cha trước mọi điều",
+     "giai_thich": "Lời cầu của người tin bắt đầu bằng Nước Chúa rồi mới đến cơm bánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/030.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Chữ \"trước tiên\" thật là nằm trong tinh thần kinh Lạy Cha",
+       "sha256": "713c5f52e23ae5e3e20e1de1f93360833359df750d0df0a41e9cf98c35aafcee",
+       "bam_dong": "145e6b9cfa660dd60d6ff4d444a0390a34d6e79b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/034.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đây là một việc làm chính và ưu tiên",
+       "sha256": "a22b0297bf0c7316093ca83ad774284359abd2aee77aabcce42933ebfd2475b3",
+       "bam_dong": "54c2edab73ca5f759e3bbddd6659274eaefbcd76"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2632",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phó thác không phải là khoanh tay",
+     "giai_thich": "Chim trời vẫn bay đi kiếm ăn; người tin vẫn làm việc hết mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/040.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nói là trông cậy Chúa chứ không phải là ỷ lại vào lòng thương xót Chúa để lười biếng lao động",
+       "sha256": "250ed4f52f209eee2774d5150cb549eb85eae0b2523f88678acbbaad8c777968",
+       "bam_dong": "68aa029339580f15a791846dee6d1a579a41456e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Sự tin tưởng vào Chúa quan Phòng, không có tính cách thụ động",
+       "sha256": "1f12f3890c1789e6056a10f65e44be87dec540ccba317076acd9127bf13ac802",
+       "bam_dong": "e151cf20208e3ee19bc38ba00f6ea6e3c2809a80"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2830",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mỗi sáng, mối lo nào đến với tôi trước tiên?",
+   "su_diep": "Đặt Chúa lên trước, rồi làm việc với lòng bình an.",
+   "ap_dung": [
+    "Bắt đầu ngày bằng kinh Lạy Cha đọc chậm.",
+    "Chọn một việc phục vụ Nước Chúa trong tuần.",
+    "Làm việc bổn phận cho tử tế như một cách cộng tác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người mẹ không quên con",
+   "chu_de": "Tình yêu của Thiên Chúa khi ta tưởng mình bị bỏ rơi",
+   "loi_chua_nen": {
+    "ref": "Is 49, 14-15",
+    "doan": "firstReading",
+    "trich": "Cho dù người mẹ đó có quên, nhưng Ta sẽ không quên ngươi đâu"
+   },
+   "luan_de": "Sion than bị quên lãng; Chúa đáp bằng hình ảnh người mẹ, rồi vượt cả hình ảnh ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời than của người đang tuyệt vọng",
+     "giai_thich": "Đau khổ kéo dài làm người ta tưởng Chúa đã bỏ; Kinh Thánh không giấu tiếng kêu ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 49, 14-15",
+       "doan": "firstReading",
+       "trich": "Chúa bỏ rơi tôi, Chúa đã quên tôi rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/031.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Vì phải sống kiếp lưu đày bên Babylon, chịu biết bao khổ cực, cay đắng, dân Israel nản lòng, đức tin yếu đi.",
+       "sha256": "72c63238bc5c9befea575c1651de837aff9480a7c5382c1e1c229a4b1cd2c4cc",
+       "bam_dong": "8cad30e97147446da0b93cb17af0cb5a7e1f7141"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/040.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "làm cho chúng ta hốt hoảng và mang theo tâm trạng thất vọng hoài nghi về tình thương Chúa",
+       "sha256": "250ed4f52f209eee2774d5150cb549eb85eae0b2523f88678acbbaad8c777968",
+       "bam_dong": "16773e4f46b1cc0d9f421df5cd00a4b56e6d4db9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu hơn cả lòng mẹ",
+     "giai_thich": "Tình mẹ là điều đáng tin nhất ta biết; Chúa còn đáng tin hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "nơi ông nó tha thiết sâu xa, vô vị lợi và êm ái như lòng mẹ",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "e81f3125d8bedae61b1d5cc8ff519177c283c0bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/029.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "If one can possibly imagine a mother forgetting her child, this can not hold true for the God of Israel.",
+       "sha256": "26d517722a171367463e85676f7f2c24e2e7d389db93fc7e4a0a38eeb4fd35e5",
+       "bam_dong": "09613df0876e6aa05b05aae87bfb337ca6b39eeb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không bỏ cả đứa con lạc đường",
+     "giai_thich": "Người mẹ vào tù thăm con vẫn chưa nói hết được lòng Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "nhưng nó vẫn là con của con, con không thể bỗ nó được",
+       "sha256": "c0f452da24923a071913bc86791e1adac5ed15cf9a26a53d82c192f0d34b4a54",
+       "bam_dong": "efa1bc39e74a6cb599f8ee461799e79ccf91a852"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Người đã sinh ra chúng ta, nên Người không thể bỏ và quên chúng ta được.",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "70793be09394681b2ee00445ca8591147a15300a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa chăm sóc qua tay con người",
+     "giai_thich": "Ai đã được Chúa nhớ đến thì được mời nhớ đến anh em đang thiếu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Đói khổ của phần lớn nhân loại ngày  nay không phải vì Thiên Chúa không thương yêu chăm sóc, mà vì Con người không biết  chia sẻ sự quan phòng của Chúa với đồng loại.",
+       "sha256": "c0f452da24923a071913bc86791e1adac5ed15cf9a26a53d82c192f0d34b4a54",
+       "bam_dong": "37914c52b78cf139255525dbe73978104feacca5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/028.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Eucharist both challenges and empowers us to be the agents of God's providence.",
+       "sha256": "2562d4bb1cf975ef5121755c8d60208dc11e64756fdf538a2f517dfd7e179a2a",
+       "bam_dong": "4400b138992bf95eaa09e683d24239aa5dc91dd0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lúc nào tôi từng nghĩ Chúa đã quên mình?",
+   "su_diep": "Bạn không bị quên; hãy để người khác cũng cảm thấy mình được nhớ.",
+   "ap_dung": [
+    "Ghi lại một lần Chúa đã đỡ mình qua cơn khó.",
+    "Gọi điện thăm một người đang cô đơn.",
+    "Góp một phần cụ thể cho người thiếu ăn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ai là chủ đời tôi?",
+   "chu_de": "Tiền là đầy tớ tốt, ông chủ xấu",
+   "loi_chua_nen": {
+    "ref": "Mt 6, 24-34",
+    "doan": "gospel",
+    "trich": "Không ai có thể làm tôi hai chủ"
+   },
+   "luan_de": "Chúa Giêsu không lên án đồng tiền; Người không chấp nhận để nó sai khiến ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phải chọn một",
+     "giai_thich": "Chân trong chân ngoài thì không theo được ai trọn vẹn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/036.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Làm tôi Thiên Chúa thì phải từ bỏ sự lo lắng về tiền của.",
+       "sha256": "54860ea6604cb28b62ce40534182d4ddd4fe05465fdb7185a1b8a8ba2d263888",
+       "bam_dong": "9b9c2e866c7ce3c8ba47e59ae872304142608d7b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/001.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Mình đúng là kẻ chân trong chân ngoài.",
+       "sha256": "fb16739b57636a8e8122097fe507ee5adf13ba7e269da5d91c6cd98869461fe0",
+       "bam_dong": "ac8b8f9e4201e48ca44ce374394866f2497a6217"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của cải tự nó không xấu",
+     "giai_thich": "Nó là phương tiện Chúa ban để sống và làm điều lành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tự bản chất tiền của là tốt, nó là hồng ân của Thiên Chúa tặng ban cho con người.",
+       "sha256": "2230a49a7e9348bd4fd359325f331bdbc8c387562c02ffb98b4c671bcff60f03",
+       "bam_dong": "60dd75948c6b5967b2debecd292e959729d10fdd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/032.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đức Giệsu không lên án tiền của tự thân",
+       "sha256": "0aa52eef7c8b6d133acbafda206b81b88d64b3a5eb78de64aeb4242488ec904c",
+       "bam_dong": "baef0884663e981d576ee07e64f82267df6ca881"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nô lệ thì mất cả đời sống",
+     "giai_thich": "Chạy theo lợi nhuận không nghỉ làm mất gia đình, sức khoẻ và cả Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "phải vắt cạn kiệt sức lực cho tới chết, mà không được mảy may hưởng dung",
+       "sha256": "2230a49a7e9348bd4fd359325f331bdbc8c387562c02ffb98b4c671bcff60f03",
+       "bam_dong": "78afeefa681ff688c5a4f5708c65975830e29c96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/039.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "người giầu thường ít chia sẻ với kẻ khác",
+       "sha256": "593efa2bac03782479a5b49a2f79de3e0d3bf60514a3ab0bf5d63c891dbd9b7e",
+       "bam_dong": "d457a597dceb955f7573d637d2d5879358840362"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi sự là của Chúa, ta giữ hộ",
+     "giai_thich": "Con người quý hơn đồ vật; của cải kèm theo trách nhiệm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/037.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "cái này thuộc về Chúa và tôi xử dụng nó theo ý Ngài",
+       "sha256": "e554116c3d31841d67751fe391676eba8e1c7bd0e79ddcc715bd41bd681ff73c",
+       "bam_dong": "998018dc7249bdd0975a2ab2fd5b602a63d6d2ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/037.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "con người luôn luôn quan trọng hơn sự vật",
+       "sha256": "e554116c3d31841d67751fe391676eba8e1c7bd0e79ddcc715bd41bd681ff73c",
+       "bam_dong": "f983278fce7e48c6a1f89e811bdf6c9612f74dd4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có khi nào tôi đặt tiền trên lễ Chúa nhật, trên anh em, trên lương tâm?",
+   "su_diep": "Hãy để tiền phục vụ, đừng phục vụ tiền.",
+   "ap_dung": [
+    "Làm bảng trắc nghiệm: tuần này tiền đã quyết định thay tôi điều gì.",
+    "Dành một khoản chia sẻ trước khi chi tiêu cho mình.",
+    "Giữ trọn ngày Chúa nhật."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Sống trọn hôm nay",
+   "chu_de": "Bớt áy náy về ngày mai",
+   "loi_chua_nen": {
+    "ref": "Mt 6, 24-34",
+    "doan": "gospel",
+    "trich": "Vậy các con chớ áy náy lo lắng về ngày mai"
+   },
+   "luan_de": "Lo lắng thái quá không thêm được một gang đời, chỉ cướp mất hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lo liệu khác lo lắng",
+     "giai_thich": "Chuẩn bị cho mai là việc hôm nay; hoảng sợ về mai thì không giúp gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/006.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Người khuyên chúng ta đừng lo lắng, chứ klông cản chúng ta lo liệu.",
+       "sha256": "2230a49a7e9348bd4fd359325f331bdbc8c387562c02ffb98b4c671bcff60f03",
+       "bam_dong": "76860f7d10469065094f05a47e864b1b459c200a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/033.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Đừng vội tích lũy lo lắng của ngày hôm sau",
+       "sha256": "061b25aabc43b08b261c4e788476f1f54bbf3cdc4f5398ff6f00da17daa86472",
+       "bam_dong": "dc1fb6d836294e8a2a782366d955a5f9b9e62187"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Có những mối lo không được bỏ",
+     "giai_thich": "Lo cho người mình có trách nhiệm là yêu thương, không phải thiếu tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/033.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Có những nỗi lo lắng phát xuất vì tình yêu thương kẻ khác",
+       "sha256": "061b25aabc43b08b261c4e788476f1f54bbf3cdc4f5398ff6f00da17daa86472",
+       "bam_dong": "459929144b5ca57438831461e22b835e53b16d3f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/032.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Con người theo Đức Giêsu không hề là một người \"vô lo\"... mà chính là con người đã thay đổi mối lo !",
+       "sha256": "0aa52eef7c8b6d133acbafda206b81b88d64b3a5eb78de64aeb4242488ec904c",
+       "bam_dong": "ba8784c0614a85a461d94f4933456567bb079c71"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giao ba khoảng thời gian cho Chúa",
+     "giai_thich": "Quá khứ cho lòng thương xót, hiện tại cho tình yêu, tương lai cho quan phòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/031.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Phó thác quá khứ cho lòng Thương xót của Chúa, hiện tại cho Tình yêu của Ngài, và tương lai cho sự Quan phòng của Ngài",
+       "sha256": "72c63238bc5c9befea575c1651de837aff9480a7c5382c1e1c229a4b1cd2c4cc",
+       "bam_dong": "77b4d2c6bbd04844420d092bb5b157e5694d972b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tin ở tình yêu quan phòng của Thiên Chúa có nghĩa là đón nhận từng giây phút hiện tại, sống sung mãn từng khoảnh khắc cuộc sống.",
+       "sha256": "fb16739b57636a8e8122097fe507ee5adf13ba7e269da5d91c6cd98869461fe0",
+       "bam_dong": "dc08de77e1436a80bd931e9b4d614d7bd6d827d7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được an nghỉ nơi Chúa",
+     "giai_thich": "Thánh vịnh mời lòng ta nghỉ yên nơi Đá Tảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 61, 2-3. 6-7. 8-9ab.",
+       "doan": "psalms",
+       "trich": "Duy nơi Thiên Chúa linh hồn tôi hãy nghỉ an"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "HoÏ không bị các lo lắng đời này lôi đi đến nỗi chưa hết hôm nay đã lo sang ngày mai",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "d84f5406266e05a1d1cb335db99fc0be8ff94014"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/040.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Khó khăn nhưng chúng ta không xao xuyến.",
+       "sha256": "250ed4f52f209eee2774d5150cb549eb85eae0b2523f88678acbbaad8c777968",
+       "bam_dong": "0bff9ef98dee31e7b601c40c09b8eb0ee57624d6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đang sống ở hôm nay hay ở nỗi sợ ngày mai?",
+   "su_diep": "Làm việc hôm nay cho tốt; ngày mai thuộc về Cha.",
+   "ap_dung": [
+    "Tối đến, trao lại cho Chúa một điều đang lo.",
+    "Dành vài phút ngắm một cảnh thiên nhiên và tạ ơn.",
+    "Làm ngay một việc đang trì hoãn vì lo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người quản lý, không phải quan toà",
+   "chu_de": "Trung tín và để Chúa xét xử",
+   "loi_chua_nen": {
+    "ref": "1 Cr 4, 1-5",
+    "doan": "secondReading",
+    "trich": "Ðấng đoán xét tôi chính là Chúa"
+   },
+   "luan_de": "Ta là người được uỷ thác; điều Chúa đòi là trung tín, còn phán xét thuộc về Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được trao mầu nhiệm để phân phát",
+     "giai_thich": "Ân huệ nhận được không để giữ riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4, 1-5",
+       "doan": "secondReading",
+       "trich": "mỗi người phải trung tín"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "tất cả chúng ta đều là những người quản lý các mầu nhiệm Thiên Chúa",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "ec8e7201046a6b31d9f9f65f12c120bfd1d04b91"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/028.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Here Paul describes a preacher as a steward of the mysteries of God.",
+       "sha256": "2562d4bb1cf975ef5121755c8d60208dc11e64756fdf538a2f517dfd7e179a2a",
+       "bam_dong": "8a925327c6c60569823494a074065ed3fecb2b31"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng để dư luận làm chủ lòng mình",
+     "giai_thich": "Làm đúng bổn phận rồi thì không cần sống theo lời khen chê.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Không phải những dư luận và đánh giá ấy làm cho người xao xuyến lo lắng.",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "cf24643735ad57a0597cd2e0d3a74d949051f910"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/002.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Người chỉ sợ vì thế mà đức tin ở Côrinthô sa sút và lầm lạc.",
+       "sha256": "0249114889258c021040f40a5769eeff8f4c35a5eafac1595e9cba74f25495a2",
+       "bam_dong": "8ebfd3a3df372c0b56bfdf4bd0a4f6c31fe6b801"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ta không thấy hết lòng người",
+     "giai_thich": "Muốn xét cho đúng cần biết nhiều điều mà ta ít khi biết.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4, 1-5",
+       "doan": "secondReading",
+       "trich": "anh em đừng đoán xét trước thời gian cho đến khi Chúa đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/031.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Chỉ có Thiên Chúa mới có quyền xét đoán, bởi vì duy có Ngài là biết rõ mọi sự trong đầu và trong tim mỗi người.",
+       "sha256": "72c63238bc5c9befea575c1651de837aff9480a7c5382c1e1c229a4b1cd2c4cc",
+       "bam_dong": "1e50c73fa085fe4f3ae6702368f41631cd6f0c34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5080-A/031.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Ngay cả các quan tòa làm việc rất nghiêm túc mà cũng có khi đưa ra những xét đoán sai lầm.",
+       "sha256": "72c63238bc5c9befea575c1651de837aff9480a7c5382c1e1c229a4b1cd2c4cc",
+       "bam_dong": "55195e588b8dcc4a884bda083d3c52d76cffae6a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi lo người ta nghĩ gì hơn hay lo mình có trung tín không?",
+   "su_diep": "Hãy trung tín; việc phán xét đã có Chúa.",
+   "ap_dung": [
+    "Bỏ một lời xét đoán trong các cuộc trò chuyện.",
+    "Làm kỹ một trách nhiệm không ai thấy.",
+    "Xét mình trước Chúa hơn là trước dư luận."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5080-A/loi-chua.json",
+  "sha256": "56654c515428c1f091c7c6b3c5172ed8c1fbbf9ccb561161b8be939a9d203c6a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 17,
+  "van_tay": "9feb34e58a6d4e10ee560285580a20d196e9d1b0ed75b6be971f0868f9d6d8ee"
+ },
+ "van_tay_nguon": "915929328051afe87bcb183ab62c5f247b3c7f1efd0301ce34ab26109292f4bb",
+ "ghi_luc": "2026-12-29T03:24:27.748Z"
+}
