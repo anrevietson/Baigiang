@@ -1,0 +1,910 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5260-A",
+ "celebrationCode": "5260",
+ "ten_le": "Chúa Nhật XXVI Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5260-A/002.md",
+   "ly_do": "Gần trùng 001 (cùng dàn ý)."
+  },
+  {
+   "duong_dan": "5260-A/015.md",
+   "ly_do": "Trùng 100% với 101."
+  },
+  {
+   "duong_dan": "5260-A/057.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn về bài đọc I."
+  },
+  {
+   "duong_dan": "5260-A/059.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ tiếng Anh."
+  },
+  {
+   "duong_dan": "5260-A/060.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn về bài đọc I."
+  },
+  {
+   "duong_dan": "5260-A/061.md",
+   "ly_do": "Lời dẫn phụng vụ tiếng Anh."
+  },
+  {
+   "duong_dan": "5260-A/062.md",
+   "ly_do": "Ghi chú tiếng Anh về bài đọc I."
+  },
+  {
+   "duong_dan": "5260-A/066.md",
+   "ly_do": "Trùng 99% với 094."
+  },
+  {
+   "duong_dan": "5260-A/067.md",
+   "ly_do": "Trùng 98% với 094."
+  },
+  {
+   "duong_dan": "5260-A/072.md",
+   "ly_do": "Chú giải quá ngắn."
+  },
+  {
+   "duong_dan": "5260-A/084.md",
+   "ly_do": "Gần trùng 082."
+  },
+  {
+   "duong_dan": "5260-A/093.md",
+   "ly_do": "Gắn với tranh chấp đất đai 2008, không hợp gợi ý giảng."
+  },
+  {
+   "duong_dan": "5260-A/097.md",
+   "ly_do": "Trùng 94% với 003."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ý Cha thể hiện: từ lời thưa đến việc làm trong vườn nho",
+   "chu_de": "thi hành ý Cha",
+   "loi_chua_nen": {
+    "ref": "Mt 21, 28-32",
+    "doan": "gospel",
+    "trich": "Ai trong hai người con đã làm theo ý cha mình?"
+   },
+   "luan_de": "Điều làm đẹp lòng Chúa Cha không phải là lời “vâng” trên môi mà là việc thi hành ý Người: trong sự công chính với tha nhân, theo gương Đức Giê-su là Chúa và nhờ ơn Chúa Thánh Thần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ý Cha được thi hành bằng việc làm",
+     "giai_thich": "Điều chính yếu để vào Nước Trời là vâng theo ý Thiên Chúa; lời xin “Ý Cha thể hiện” đòi một đời sống cụ thể, không dễ dàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "Nhưng sau nó hối hận và đi làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/101.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Tóm lại, điều chính yếu nhất để nên thánh và để vào nước Thiên Chúa chính là vâng theo thánh ý Thiên Chúa",
+       "sha256": "bd6668b84b10bfaadd61f931d068bb88471a1aafbe3d02f70307c1838a89a864",
+       "bam_dong": "0ca0407913a06138ab2e1c7b2572dc97f0c52bd6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/008.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Nhưng thực-thi Thánh-Ý Chúa không hẳn dễ-dàng đâu.",
+       "sha256": "0358cb7738dfb59462e4fde64fdb9e4b2ff566ce4e825b623b854d458c01cf78",
+       "bam_dong": "7326ea18d30efb574334fe2da88bb25465c69a16"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2822-2827",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức Giê-su là Chúa vì đã vâng phục đến cùng",
+     "giai_thich": "Người không vâng cho có: Người hạ mình vâng phục cho đến chết và được tôn vinh làm Chúa mọi loài. Tuyên xưng Người là Chúa là để Người làm chủ đời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "Người đã tự hạ mình mà vâng lời cho đến chết, và chết trên thập giá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/005.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Người đã hạ mình thấp hèn, trở thành vâng phục, không phải vâng phục bôi bác như con cái Israel nói Luật mà không làm Luật",
+       "sha256": "14267bf16c8bf8057e529b81715004d44da7de3cf9622843c99aec268e92dcd5",
+       "bam_dong": "7e661efeb81aae6e566d9ac23214539bf685bb98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/080.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "nghĩa là Người là Ðức Chúa, được tôn vinh làm Chủ Tể vạn vật, vượt trên hết muôn loài",
+       "sha256": "c7c4da45225cf8eaf792f7ccc8a47473ac4ee5011b12624fe4868ed0f4bac91e",
+       "bam_dong": "77b452cc6bf532def9db450882582463ce9faf4d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "446-461",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ý Cha là sự công chính đối với người khác",
+     "giai_thich": "Người công chính sống ngay thẳng với tha nhân. Làm vườn nho hôm nay gồm cả việc góp phần làm cho xã hội bớt bất công và bớt ích kỷ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 18, 25-28",
+       "doan": "firstReading",
+       "trich": "thực thi công bình chính trực"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/040.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Tôi đã và đang làm những gì để thế giới và xã hội hiện nay giảm bớt bất công và tội ác?",
+       "sha256": "113d73a1a6f8c9ae6aef3c1362d98f1edcfa7cf038931bbcee5311020eb25a16",
+       "bam_dong": "0dd3083e0c9e82c06c9b0a740d690eb5ee307643"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/098.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nhưng nó trở nên xấu khi con người ích kỷ, nghĩ đến mình nhiều quá",
+       "sha256": "0551dd6d33c1f29522087e5ae8a795cf3bdd5829411a261f67e475df35073aa0",
+       "bam_dong": "531b1e24c2bc7d7a74acb4135bdafa0eb71cdbd0"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1807",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1928-1930, 2425-2426",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa Thánh Thần cho ta cảm nghĩ như Đức Ki-tô",
+     "giai_thich": "Tự sức riêng ta dễ chỉ dừng ở lời hứa; chính Thánh Thần soi sáng cho nhận ra ý Chúa và thúc đẩy đổi thay.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "Anh em hãy cảm nghĩ trong anh em điều đã có trong Ðức Giêsu Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/087.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Giây phút này là tội nhân, giây phút sau có thể là thánh nếu tôi tích cực nghe theo ơn Chúa Thánh Thần thúc giục.",
+       "sha256": "51e8fb2f05d97b46fb94e9340d4c7f8acf6884b303deefd429ebef4b9c19b5c4",
+       "bam_dong": "10d4e4ff400c94f52cc9d00f002ea4dd640f4c5e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/092.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "xin Ngài soi sáng giúp chúng con nhận ra thánh ý Chúa",
+       "sha256": "e054b7cdb388df0c4bc23ed6049977f50df3c5892d92a8bbfd53a4a8f3587634",
+       "bam_dong": "bbb878880d86729469e3219e691769e899c829d4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2842",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong tuần qua, tôi đã thưa “vâng” với Chúa ở điều gì mà chưa làm?",
+   "su_diep": "Hãy để tiếng “vâng” của mình trở thành việc làm công chính theo gương Đức Ki-tô.",
+   "ap_dung": [
+    "Chọn một việc đã hứa với Chúa hay với người khác và làm ngay trong tuần.",
+    "Đọc chậm câu “Ý Cha thể hiện” mỗi ngày và xin ơn Chúa Thánh Thần.",
+    "Làm một việc cụ thể cho công bằng nơi chỗ mình sống hay làm việc."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Hối hận rồi đi làm: cửa trở về luôn mở",
+   "chu_de": "hoán cải",
+   "loi_chua_nen": {
+    "ref": "Ed 18, 25-28",
+    "doan": "firstReading",
+    "trich": "Nếu kẻ gian ác bỏ đàng gian ác nó đã đi, và thực thi công bình chính trực, nó sẽ được sống"
+   },
+   "luan_de": "Ngôn sứ Ê-dê-ki-en và người con thứ nhất cho thấy không ai bị quá khứ trói chặt: ai nhận trách nhiệm, hối hận và đổi hướng thì được sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mỗi người chịu trách nhiệm về đời mình",
+     "giai_thich": "Không thể đổ cho cha ông hay hoàn cảnh; nhận trách nhiệm là bước đầu để đổi thay.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 18, 25-28",
+       "doan": "firstReading",
+       "trich": "Nếu nó suy nghĩ và từ bỏ mọi tội ác nó đã phạm, nó sẽ sống chớ không phải chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "ai nấy đều có trách nhiệm về hành động của mình",
+       "sha256": "14267bf16c8bf8057e529b81715004d44da7de3cf9622843c99aec268e92dcd5",
+       "bam_dong": "3ad8c81652d8b371787279032a0faad64bf92158"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/090.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Nhưng điều quan trọng là biết dừng lại, biết hối hận và quyết tâm sửa đổi.",
+       "sha256": "61d4fb0154a1cf9ac3d5f6950bff16149c7aab1a2844961fb908bcd82bbb80de",
+       "bam_dong": "9cb68864c11f02230d205bdc1eb68e132b4d4080"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quá khứ không đóng đinh ai",
+     "giai_thich": "Chúa không giam ai trong những lần từ chối đã qua; vì thế cũng đừng dán nhãn cho người khác hay cho chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "những người thu thuế và gái điếm sẽ vào nước Thiên Chúa trước các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/065.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Dù quá khứ của chúng ta là gì, dù trước đó chúng ta từ chối điều gì một sự thay đổi là luôn luôn có thể.",
+       "sha256": "43492bc0c501d5111794d5548123c4a3c737dc1781c29de0b3a0f15d1a772d41",
+       "bam_dong": "80831afef2dbf6e31426db4dac29b9e53643ca3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/102.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Mỗi thánh nhân đều có một dĩ vãng. Mỗi tội nhân đều có một tương lai.",
+       "sha256": "0a90ec3fcd8d317e9bdabe19d70c82b114cc4de9a491f891f23cc9a779368654",
+       "bam_dong": "3d451e7c81a38703b5c2f99357fc8171baa88c82"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hoán cải là việc của mỗi ngày",
+     "giai_thich": "Một lần trở lại chưa đủ; hôm nay và ngày mai đều phải bắt đầu lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/063.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Sự thống hối cần có để vào Nước Trời chẳng bao giờ chỉ làm một lần là đủ.",
+       "sha256": "6c54efd5175c26485c42161984ac0069026643cb00d31ef4e3d9e1eb84340423",
+       "bam_dong": "0c09e57fc12005bb419ed8378b7a29874a5990fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/094.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "sự hối cải là một tiến trình",
+       "sha256": "0971cd2433f8e45e5d111292c7261b466314f151f9c10ad483bf60fcbec926a6",
+       "bam_dong": "edb31eef716237baa3c69120fbd953be12d91b4b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu bằng một việc cụ thể",
+     "giai_thich": "Xét mình hằng ngày và đến với bí tích Hòa giải biến lòng hối hận thành bước đi thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/021.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Năng xét mình hoặc xét mình hằng ngày là phương thức hiệu quả nhất giúp cho sám hối được kết quả.",
+       "sha256": "f4406483f5941bae9b414fa882226e8d4d7ad76c27039c687d81d7da8dd3451b",
+       "bam_dong": "8db8c23154a332f46460e6198c9e41f1eadacc27"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/094.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Có lẽ việc làm đầu tiên cực kỳ quan trọng hướng về cuộc sống mới là ra trình diện để được chữa lành trong Bí tích Cáo giải",
+       "sha256": "0971cd2433f8e45e5d111292c7261b466314f151f9c10ad483bf60fcbec926a6",
+       "bam_dong": "52d9ced7dff344efa942ac64db5b0a95b18ceddd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều gì trong quá khứ đang làm tôi nghĩ rằng mình không thể thay đổi?",
+   "su_diep": "Không bao giờ quá muộn để hối hận và đi làm vườn nho.",
+   "ap_dung": [
+    "Dành vài phút xét mình mỗi tối trong tuần.",
+    "Sắp xếp đi xưng tội.",
+    "Thôi nhắc lại lỗi cũ của một người đang cố sửa đổi."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Coi chừng tiếng “vâng” của người tự mãn",
+   "chu_de": "tự mãn và đạo bề ngoài",
+   "loi_chua_nen": {
+    "ref": "Mt 21, 28-32",
+    "doan": "gospel",
+    "trich": "Thưa cha, vâng, con đi"
+   },
+   "luan_de": "Nguy hiểm của người giữ đạo lâu năm là tưởng mình đã vâng, nên không còn thấy cần hối cải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tự mãn làm ta không còn thấy tội mình",
+     "giai_thich": "Giữ đạo thành nếp quen dễ sinh cảm giác mình không lỗi gì, và từ đó khép lòng trước lời mời hoán cải.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "các ông cũng không hối hận mà tin ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chỉ sống đạo theo thói quen. Việc giữ đạo lâu ngày trở thành một cái khuôn",
+       "sha256": "2e037acc5fb8947d96d39f63c231ef836f94ad0c59ed6f9676924dc1720f0472",
+       "bam_dong": "2a27ec9e667aa80ce5c8a40eee036149043b2b6e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/064.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "ai tự tin mình công chính, người ấy khó mà nhận mình tội lỗi",
+       "sha256": "d90b454c3e394b07a8460409d92342937c8a88a928774ed8994da8c74cbf5fb8",
+       "bam_dong": "e26b4bbba6472bbb82d442cdb040e15564d30761"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái vỏ đạo đức không thay được đời sống",
+     "giai_thich": "Lời kinh và dấu hiệu bên ngoài trở nên trống rỗng khi cách sống đi ngược lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "Nhưng nó lại không đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/027.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Miệng Lạy Chúa, nhưng giắt búa sau lưng",
+       "sha256": "4387362efa1281798875aa0a519c7283c2607920fd05b0c1b78322496f0cacf8",
+       "bam_dong": "98325658fb29cc01601053c7c29855af27729ebd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/006.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hay chúng ta chỉ có cái vỏ Ki-tô bên ngoài, mà bên trong chẳng có gì",
+       "sha256": "bbdcfd113e7b09e89b440d2fce7c1bb3c92abf171c56e07a084baa850b259ebc",
+       "bam_dong": "4ca958202268ace8f451ab89088ed91370e35a0e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xét mình thay vì xét người",
+     "giai_thich": "Đánh giá của Thiên Chúa khác của ta; việc của ta là tự hỏi mình đã sống theo ý Người chưa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 18, 25-28",
+       "doan": "firstReading",
+       "trich": "Có phải đường lối của Ta không chính trực ư? Hay trái lại đường lối của các ngươi không chính trực?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/003.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Chúng ta không có quyền xét đoán ai, mà hãy xét đoán chính mình",
+       "sha256": "2e037acc5fb8947d96d39f63c231ef836f94ad0c59ed6f9676924dc1720f0472",
+       "bam_dong": "9e0649af60b19ec610cd13d892dc50193647d988"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/018.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Tốt nhất là ta đừng tự đánh giá mình hay đánh giá người khác",
+       "sha256": "f44c333d8590b73711ff89df4c68aa0f161d587fbea80f379e87daaede2cc2ac",
+       "bam_dong": "cc677766b2988a5e7d9ac0f3902bffec0944845f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khiêm tốn để được cứu",
+     "giai_thich": "Ai biết mình thiếu sót mới đón được ơn Chúa; hãy kiểm thảo đức tin cách thành thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "Nhưng sau nó hối hận và đi làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/065.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Tội lỗi tệ hại nhất chính là lòng tự mãn",
+       "sha256": "43492bc0c501d5111794d5548123c4a3c737dc1781c29de0b3a0f15d1a772d41",
+       "bam_dong": "c0c8bf0d4e99307e509b09d11be3fd3c486e4c04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/100.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta hãy tự kiểm thảo cách thành thực đức tin của chúng ta",
+       "sha256": "d70813903bd8ea65ecbcee063d4c0ff470d3e5eebcd0f8e3db2841499eb71dbe",
+       "bam_dong": "0b6f13534be1017c02f96f93023146f7d33d4901"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có người nào tôi đang coi là kém đạo hơn mình không?",
+   "su_diep": "Bỏ tự mãn để tiếng “vâng” của mình thành thật.",
+   "ap_dung": [
+    "Xét lại một việc đạo đức đang làm chỉ vì thói quen.",
+    "Ngưng một lời phê phán người khác và cầu nguyện cho họ.",
+    "Xin Chúa chỉ cho thấy điều mình cần sửa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Có trong anh em tâm tình của Đức Ki-tô",
+   "chu_de": "khiêm nhường và hiệp nhất",
+   "loi_chua_nen": {
+    "ref": "Pl 2, 1-5 {hoặc 1-11}",
+    "doan": "secondReading",
+    "trich": "Anh em hãy cảm nghĩ trong anh em điều đã có trong Ðức Giêsu Kitô"
+   },
+   "luan_de": "Người Con vâng phục đã tự hạ; cộng đoàn nào mang lấy tâm tình ấy sẽ biết khiêm nhường và lo cho nhau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người đã tự hủy mình vì chúng ta",
+     "giai_thich": "Đức Ki-tô không giữ lấy địa vị nhưng nhận thân phận con người và tôi tớ.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "Người huỷ bỏ chính mình mà nhận lấy thân phận tôi đòi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/080.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Người từ bỏ vĩnh cửu và vô biên để chịu giới hạn trong thời gian và không gian.",
+       "sha256": "c7c4da45225cf8eaf792f7ccc8a47473ac4ee5011b12624fe4868ed0f4bac91e",
+       "bam_dong": "fdd85d552ff9d0a8558051cd5dfb9a5f936a0b2b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường gìn giữ hiệp nhất",
+     "giai_thich": "Kiêu căng là mầm chia rẽ trong giáo xứ, hội đoàn và gia đình; coi người khác hơn mình thì xích lại gần nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "hãy lấy lòng khiêm nhường mà coi kẻ khác vượt trổi hơn mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/080.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "kiêu căng tự phụ luôn là mầm mống gây chia rẽ",
+       "sha256": "c7c4da45225cf8eaf792f7ccc8a47473ac4ee5011b12624fe4868ed0f4bac91e",
+       "bam_dong": "1f2301e8680799a35464e910494cfb1f373c9a19"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/021.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "hãy có lòng khiêm nhường mà coi người khác hơn mình",
+       "sha256": "f4406483f5941bae9b414fa882226e8d4d7ad76c27039c687d81d7da8dd3451b",
+       "bam_dong": "91bde3ad7cb92d018e3029e2baea823ba50f476f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghĩ đến người khác bằng việc làm",
+     "giai_thich": "Tâm tình của Đức Ki-tô được thấy qua sự quảng đại, không chỉ lo phần mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "mỗi người đừng chỉ nghĩ đến những sự thuộc về mình, nhưng hãy nghĩ đến những sự thuộc về kẻ khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/098.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Thế giới hôm nay tỏa niềm hy vọng vì có nhiều tâm hồn quảng đại như thế.",
+       "sha256": "0551dd6d33c1f29522087e5ae8a795cf3bdd5829411a261f67e475df35073aa0",
+       "bam_dong": "98cfe687ce53de4e375c1d9edb63e80591ffd0ae"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rước lấy Người để nghĩ như Người",
+     "giai_thich": "Hiệp lễ là đón chính Đức Ki-tô và để tâm tư của Người đi vào đời mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/005.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "chúng ta hãy mang vào trong mình những tâm tư của Người",
+       "sha256": "14267bf16c8bf8057e529b81715004d44da7de3cf9622843c99aec268e92dcd5",
+       "bam_dong": "72010b736214cc41183d06d6d20581363f92a024"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong cộng đoàn của tôi, tính tự ái nào đang làm người ta xa nhau?",
+   "su_diep": "Hạ mình như Đức Ki-tô thì mới đồng tâm nhất trí được.",
+   "ap_dung": [
+    "Chủ động làm hòa với một người đang căng thẳng với mình.",
+    "Nhận một việc thấp trong cộng đoàn mà không cần ai biết.",
+    "Sau khi rước lễ, xin có tâm tình như Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lời hứa và việc làm trong nhà mình",
+   "chu_de": "gia đình",
+   "loi_chua_nen": {
+    "ref": "Mt 21, 28-32",
+    "doan": "gospel",
+    "trich": "Này con, hôm nay con hãy đi làm vườn nho cho cha!"
+   },
+   "luan_de": "Gia đình là vườn nho gần nhất: ở đó tiếng “vâng” được kiểm chứng bằng việc giữ lời, vâng nghe và phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa suông để lại vết thương",
+     "giai_thich": "Hứa rồi quên làm người thân thất vọng và mất lòng tin; thà thành thật còn hơn nhận lời cho qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 21, 28-32",
+       "doan": "gospel",
+       "trich": "Con không đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/088.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "nói là \"sẽ giúp\" rồi không giữ lời hứa, làm chúng ta thất vọng",
+       "sha256": "4f1f5ee4558919eb11a6720a2724980987bf90041437a7b54b6857b9d8286b6e",
+       "bam_dong": "35ef6e21188daadd667c7ca21c51ba0e3948a354"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/010.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Một lời nói không đi đôi với vlệc làm là một lời nói vô giá trị.",
+       "sha256": "9edce438a87879150c7f691c8cff11adc537e3253abc4ac0faf57e7215c60bef",
+       "bam_dong": "88cc9a3a62b00e9c4265823d2aa8ce860e14542d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vâng nghe trong hiếu thảo và đối thoại",
+     "giai_thich": "Con cái lắng nghe cha mẹ; vâng phục đúng nghĩa cũng cần trình bày, hỏi ý và cùng nhận trách nhiệm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/091.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chúng con vẫn tỏ thái độ không chấp nhận ý kiến, lời chỉ dạy của cha mẹ",
+       "sha256": "f42ec3237b4afbb399f3b55364fbbc6ea8c2c0ff9ca18f3d05ba52ab4786e8c0",
+       "bam_dong": "d8506a180387a1a3c4ff7b62be521479d3967569"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/008.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "Nhưng cần có trình-bầy, đối-thoại, tham-khảo ý-kiến, hiểu-biết để đồng trách-nhiệm và thi-hành đúng.",
+       "sha256": "0358cb7738dfb59462e4fde64fdb9e4b2ff566ce4e825b623b854d458c01cf78",
+       "bam_dong": "8ffa9655a80fde393279389eefe5e65fd55fdecb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận phần nặng để người nhà được nhẹ",
+     "giai_thich": "Đi làm vườn nho trong nhà là tự nguyện làm việc khó hơn thay cho cha mẹ, anh chị em.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 1-5 {hoặc 1-11}",
+       "doan": "secondReading",
+       "trich": "mỗi người đừng chỉ nghĩ đến những sự thuộc về mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/098.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "nếu chúng ta biết chọn phần kém, việc nặng nhọc hơn thì cha mẹ anh chị em được hạnh phúc vui sướng",
+       "sha256": "0551dd6d33c1f29522087e5ae8a795cf3bdd5829411a261f67e475df35073aa0",
+       "bam_dong": "2d6d49d8a99f1be93cdc782244fa34a993b9e93a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "nói và làm phải đi đôi với nhau",
+       "sha256": "bbdcfd113e7b09e89b440d2fce7c1bb3c92abf171c56e07a084baa850b259ebc",
+       "bam_dong": "1fd31c564f83141bf3e566cf74305b69bb0f006b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu yêu ngay với người gần nhất",
+     "giai_thich": "Đừng đợi người kia đổi trước; một cử chỉ nhỏ hôm nay có thể mở lại tương quan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/105.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Vậy tôi muốn bắt đầu ngay để yêu như vậy. Và người lân cận gần tôi hơn cả chính là chồng tôi.",
+       "sha256": "9edced017b5311d8a9c09f4b97ef5627d9fa2b29193676be61c352e186dd69b3",
+       "bam_dong": "dc0512849a1846c1fd40e98724292cc1fc8dcc01"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5260-A/105.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "tôi cần phải xóa mình đi trong tương quan với chồng tôi",
+       "sha256": "9edced017b5311d8a9c09f4b97ef5627d9fa2b29193676be61c352e186dd69b3",
+       "bam_dong": "cab713b9e7cf65467739e675314cd01f08c90dba"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong nhà, lời nào tôi đã hứa mà còn bỏ đó?",
+   "su_diep": "Làm điều mình đã nói, bắt đầu từ gia đình.",
+   "ap_dung": [
+    "Thực hiện một lời đã hứa với người thân.",
+    "Tự nhận một việc nhà mình thường né.",
+    "Ngồi lại nghe cha mẹ hay con cái trước khi trả lời."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5260-A/loi-chua.json",
+  "sha256": "1998a9a677c843b63f1545d210ef20510084467494858c8335ee107e5845dbb5",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 60,
+  "so_doc_lap": 56,
+  "van_tay": "b902d2e0b20d7dfb6345ba3dc5b71c687ca69a02df288eac6da99a5404b98200"
+ },
+ "van_tay_nguon": "e752772e6b43db332d909dbe283456e4eaf7f8ad36dfedeb1bce2b27c2f020b3",
+ "ghi_luc": "2026-12-29T04:01:46.162Z"
+}

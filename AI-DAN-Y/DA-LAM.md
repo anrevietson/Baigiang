@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T03:59:35.944Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T04:01:53.928Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 565 · ⬜ Chưa làm 18 · 🛠️ Đang làm 9.
+Tổng 592 thư mục mã lễ: ✅ Xong 566 · ⬜ Chưa làm 18 · 🛠️ Đang làm 8.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -413,7 +413,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5254-I-II | Thứ Năm tuần XXV Thường Niên | ✅ Xong | 5 | 17 | 18 | da-duyet: 5 | 2026-12-20 |
 | 5255-I-II | Thứ Sáu tuần XXV Thường Niên | ✅ Xong | 5 | 19 | 13 | da-duyet: 5 | 2026-12-20 |
 | 5256-I-II | Thứ Bảy tuần XXV Thường Niên | ✅ Xong | 5 | 19 | 14 | da-duyet: 5 | 2026-12-20 |
-| 5260-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5260-A | Chúa Nhật XXVI Thường Niên — Năm A | ✅ Xong | 5 | 20 | 60 | draft: 5 | 2026-12-29 |
 | 5260-B | Chúa Nhật XXVI Thường Niên – Năm B | ✅ Xong | 5 | 20 | 44 | da-duyet: 5 | 2026-12-20 |
 | 5260-C | Chúa Nhật XXVI Thường Niên — Năm C | ✅ Xong | 5 | 21 | 25 | da-duyet: 5 | 2026-12-29 |
 | 5261-I-II | Thứ Hai tuần XXVI Thường Niên | ✅ Xong | 4 | 16 | 13 | da-duyet: 4 | 2026-12-20 |
