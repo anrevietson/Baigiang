@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T04:15:06.986Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T04:21:27.464Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 574 · ⬜ Chưa làm 18.
+Tổng 592 thư mục mã lễ: ✅ Xong 575 · ⬜ Chưa làm 8 · 🛠️ Đang làm 9.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -455,27 +455,37 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5301-I-II | Thứ Hai tuần XXX Thường Niên | ✅ Xong | 5 | 23 | 25 | da-duyet: 5 | 2026-12-21 |
 | 5302-I-II | Thứ Ba tuần XXX Thường Niên | ✅ Xong | 5 | 25 | 30 | da-duyet: 5 | 2026-12-21 |
 | 5303-I-II | Thứ Tư tuần XXX Thường Niên | ✅ Xong | 5 | 24 | 18 | da-duyet: 5 | 2026-12-21 |
+| 5304-I-II | Thứ Năm Tuần XXX Thường Niên — Năm I & II | ✅ Xong | 5 | 17 | 19 | draft: 5 | 2026-12-29 |
 | 5305-I-II | Thứ Sáu tuần XXX Thường Niên | ✅ Xong | 5 | 23 | 21 | da-duyet: 5 | 2026-12-21 |
 | 5306-I-II | Thứ Bảy tuần XXX Thường Niên | ✅ Xong | 5 | 21 | 18 | da-duyet: 5 | 2026-12-21 |
+| 5310-A |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5310-B | Chúa Nhật XXXI Thường Niên — Năm B | ✅ Xong | 5 | 20 | 38 | da-duyet: 5 | 2026-12-22 |
+| 5310-C |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5311-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5312-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5313-I-II | Thứ Ba tuần XXXI Thường Niên | ✅ Xong | 5 | 24 | 18 | da-duyet: 5 | 2026-12-21 |
 | 5314-I-II | Thứ Tư tuần XXXI Thường Niên | ✅ Xong | 5 | 23 | 17 | da-duyet: 5 | 2026-12-21 |
 | 5315-I-II | Thứ Sáu Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 26 | da-duyet: 5 | 2026-12-22 |
 | 5316-I-II | Thứ Bảy Tuần XXXI Mùa Thường Niên | ✅ Xong | 5 | 24 | 29 | da-duyet: 5 | 2026-12-22 |
+| 5320-A |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5320-B | Chúa Nhật XXXII Thường Niên — Năm B | ✅ Xong | 5 | 25 | 47 | da-duyet: 5 | 2026-12-22 |
+| 5320-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5321-I-II | Thứ Hai Tuần XXXII Mùa Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-11-13 |
+| 5322-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5323-I-II | Thứ Tư tuần XXXII Thường Niên | ✅ Xong | 5 | 23 | 15 | da-duyet: 5 | 2026-12-21 |
 | 5324-I-II | Thứ Năm tuần XXXII Thường Niên | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-21 |
 | 5325-I-II | Thứ Sáu tuần XXXII Thường Niên | ✅ Xong | 5 | 24 | 19 | da-duyet: 5 | 2026-12-21 |
 | 5326-I-II | Thứ Bảy tuần XXXII Thường Niên | ✅ Xong | 1 | 3 | 12 | da-duyet: 1 | 2026-11-13 |
 | 5330-A | Chúa Nhật XXXIII Thường Niên năm A - Ngày Thế giới vì Người nghèo | ✅ Xong | 3 | 9 | 27 | da-duyet: 3 | 2026-12-11 |
 | 5330-B | Chúa nhật XXXIII Thường niên B (Ngày Quốc tế Người nghèo) | ✅ Xong | 5 | 17 | 39 | da-duyet: 5 | 2026-12-22 |
+| 5330-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5331-I-II | Thứ Hai Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 19 | 18 | da-duyet: 5 | 2026-11-13 |
 | 5332-I-II | Thứ Ba Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 16 | da-duyet: 5 | 2026-11-13 |
 | 5333-I-II | Thứ Tư Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 16 | 20 | da-duyet: 5 | 2026-11-13 |
 | 5334-I-II | Thứ Năm Tuần XXXIII Mùa Thường Niên | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-11-14 |
 | 5335-I-II | Thứ Sáu Tuần XXXIII Mùa Thường Niên | ✅ Xong | 3 | 9 | 16 | da-duyet: 3 | 2026-11-14 |
 | 5336-I-II | Thứ Bảy tuần XXXIII Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
+| 5340-A |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5340-B | Chúa nhật XXXIV Thường niên B – Chúa Giêsu Kitô, Vua vũ trụ | ✅ Xong | 5 | 20 | 58 | da-duyet: 5 | 2026-12-22 |
 | 5341-I-II | Thứ Hai tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5342-I-II | Thứ Ba tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-21 |
