@@ -1,0 +1,871 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5110-C",
+ "celebrationCode": "5110",
+ "ten_le": "Chúa Nhật XI Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5110-C/043.md",
+   "ly_do": "chủ yếu chú giải đoạn khác, không thuộc bài đọc"
+  },
+  {
+   "duong_dan": "5110-C/048.md",
+   "ly_do": "trùng 91% với 001"
+  },
+  {
+   "duong_dan": "5110-C/052.md",
+   "ly_do": "trùng 89% với 051"
+  },
+  {
+   "duong_dan": "5110-C/055.md",
+   "ly_do": "chỉ một câu tóm tắt"
+  },
+  {
+   "duong_dan": "5110-C/057.md",
+   "ly_do": "trùng 91% với 054"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đức tin con đã cứu con",
+   "chu_de": "Chỉ Thiên Chúa tha tội; ơn công chính hoá đón nhận trong đức tin",
+   "loi_chua_nen": {
+    "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+    "doan": "gospel",
+    "trich": "Ðức tin con đã cứu con, con hãy về bình an"
+   },
+   "luan_de": "Đức Giêsu tha tội bằng quyền của Thiên Chúa; người được công chính không nhờ việc tự làm mà nhờ lòng tin biết yêu mến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đấng tha được tội",
+     "giai_thich": "Lời của Người khiến khách đồng bàn phải tự hỏi Người là ai.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+       "doan": "gospel",
+       "trich": "Ông này là ai mà lại tha tội được?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/040.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Đức Giêsu cư xử như một người có quyền bính của Thiên Chúa, Đấng tha thứ mọi tội lỗi",
+       "sha256": "23621630747e8f9f50f20a94fcc7495a4bc721cc650bafba0213aba9a2a061f9",
+       "bam_dong": "4b47b9978546f940ace221948789033302f05f82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/013.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Người có quyền tha tội (chỉ một mình Thiên Chúa có quyền tha tội)",
+       "sha256": "cb8bd415f9a27e807fc15f5dfbc503823fae2dae9bb5cedb51fee0fa11e4c328",
+       "bam_dong": "040012aa59c20ab83f750044874939d08d8c38fd"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1441-1442",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công chính nhờ lòng tin",
+     "giai_thich": "Không ai tự làm mình công chính bằng việc giữ luật.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 2, 16. 19-21",
+       "doan": "secondReading",
+       "trich": "con người được công chính hoá không phải do các việc làm của lề luật dạy, nhưng chỉ là nhờ lòng tin vào Ðức Giêsu Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/049.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "không nên tìm ơn cứu rỗi trong sự “công chính” do mình tự tạo",
+       "sha256": "0383ef644c512d68c5310da18fdb8d3080683735ac4455932288d0fc8d995304",
+       "bam_dong": "68daafe549fede39225b669f79369071236c766e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/061.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God's gift of grace is just that, a gift.",
+       "sha256": "6c68e234f508cab176006b4dabc1170ae101bd0c89b0633373187b5d2be7ed20",
+       "bam_dong": "e4adea23fa55eea3cae01f7f88a3920439b32a66"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1987-1995",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tấm lòng được thanh tẩy",
+     "giai_thich": "Con mắt, mái tóc, đôi môi từng phạm tội nay dành cho Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+       "doan": "gospel",
+       "trich": "tội bà rất nhiều mà đã được tha rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/046.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Sụ thống hối đích thực thúc đẩy con người biếnđổi",
+       "sha256": "47c7060b02e0431c01a8ac0d079c381b13f22d042a220c6d90e1ce6095c5d8f7",
+       "bam_dong": "9e5fd20765766004a5697f51ff0a442efc573be2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/014.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Những giọt nước mắt và dầu thơm đắt giá đó không phải là nguyên nhân làm Chúa tha thứ cho nàng",
+       "sha256": "84e473139a0828749cb8d5e50262d4cf7a6cb8550c0f7a5649296721f0a0a1b1",
+       "bam_dong": "a3154a17be5be4c93b636163a978e1b2dcb2d664"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2517-1519",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đavít trước ngôn sứ",
+     "giai_thich": "Vua nhận tội ngay khi được vạch ra và được tha.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sm 12, 7-10. 13",
+       "doan": "firstReading",
+       "trich": "Trẫm đã phạm tội cùng Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/041.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "nhà vua đã khiêm tốn nhìn nhận",
+       "sha256": "1b337138d2e0e72a519d9a499b276950fc986bee58c15b19f8e67ca4fb322e10",
+       "bam_dong": "3ce1db5908cc6c5e7d60a41d814959c6c58b5a5f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/060.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "David needed to be reminded of the horror of sin by a prophet.",
+       "sha256": "65d9982b352dcd29f80d60ba10190b7a7a6464d02dc8299b16951793603bc5e9",
+       "bam_dong": "9145531499168b18bdaea9f3fbb9fb86f151f7c8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1481, 1736, 2538",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đang cậy vào việc mình làm hay vào lòng Chúa thương?",
+   "su_diep": "Ơn tha thứ là quà tặng, lòng tin mở tay đón lấy.",
+   "ap_dung": [
+    "Thưa với Chúa một lời tin trước khi xét mình.",
+    "Nhờ một người tin cậy góp ý điều mình không thấy.",
+    "Đi xưng tội trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Được tha nhiều, yêu nhiều",
+   "chu_de": "Tình yêu là hoa trái của ơn tha thứ",
+   "loi_chua_nen": {
+    "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+    "doan": "gospel",
+    "trich": "Kẻ được tha ít, thì yêu mến ít"
+   },
+   "luan_de": "Ai ý thức mình đã được tha nhiều thì yêu nhiều; tình yêu ấy lại mở lòng ra đón nhận thêm lòng thương xót.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu đáp lại",
+     "giai_thich": "Người phụ nữ trút cả bình thuốc thơm vì biết ơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+       "doan": "gospel",
+       "trich": "còn bà này đã lấy thuốc thơm xức chân Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/014.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tình yêu là hệ quả tất yếu của ơn tha thứ.",
+       "sha256": "84e473139a0828749cb8d5e50262d4cf7a6cb8550c0f7a5649296721f0a0a1b1",
+       "bam_dong": "add02b26b403a53921075baaec6217f0b3b939b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/066.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tình yêu của chị theo sau việc tha thứ của Chúa",
+       "sha256": "6931e628c5fd8db9dcfb9c43de08eca0aecbf818ea4276c57ca7ce3dac840e95",
+       "bam_dong": "9728eb8097e4c9eded74b7682c0ba8c0f6cbdfa2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu và được tha đan vào nhau",
+     "giai_thich": "Yêu là nguyên nhân mà cũng là kết quả của tha thứ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/001.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Yêu là nguyên nhân của tha thứ",
+       "sha256": "bf09d041c3bb87e531262ff83fe004f8ad644423940b682308dd11fd7aadbd6d",
+       "bam_dong": "649f3deb7352507571a40bd35ebf9f97f21ae01c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/042.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tình yêu vừa là nguyên nhân vừa là hậu quả của sự tha thứ.",
+       "sha256": "7c67126d1359f12ae42dcdcc4864fd161cec89d94722ab1bf9a9ab77a641c6d6",
+       "bam_dong": "15c0ff4a4390a6f76c6e9805f82dcb7d4af906ce"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa yêu trước",
+     "giai_thich": "Lòng mến của ta chỉ là đáp lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/050.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chính Chúa đã yêu chúng ta trước",
+       "sha256": "9ef6e834dab64f40d10fd5aae0288cd97c12e851c0f16cd71848909d66174854",
+       "bam_dong": "029b625d9f8f884434b50a0c58dfba7b5ffd3f5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/041.md",
+       "dong": [
+        99,
+        99
+       ],
+       "trich": "Chính tình yêu của Ngài kêu gọi chúng ta sám hối",
+       "sha256": "1b337138d2e0e72a519d9a499b276950fc986bee58c15b19f8e67ca4fb322e10",
+       "bam_dong": "b3300ba28e02196c374340c0d928ce8662279f6c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tha tội là nối lại tình thân",
+     "giai_thich": "Ơn tha đưa ta trở lại làm bạn với Chúa và với nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/062.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Tha tội chính là sự chấp nhận lại người bạn của mình",
+       "sha256": "d636ba089c89ea1f26e039cb50ccb9db4e686b39cd7df148013844aa5f3b28d9",
+       "bam_dong": "7009d920282598cab6bdeed7d78bbbb0893bd2a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/065.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tha thứ chính là sợi dây nối kết tình yêu.",
+       "sha256": "ad4808b02226a293ffe04f5c77a7e7dc12aa9cc1559cfc4d0a766990c0912ae7",
+       "bam_dong": "a323275c531a2b2fef289883a42f2b1cc3ed2926"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi còn nhớ mình đã được tha điều gì không?",
+   "su_diep": "Ai biết mình được thương thì biết thương.",
+   "ap_dung": [
+    "Tạ ơn Chúa về một tội đã được tha.",
+    "Làm một việc kín đáo vì lòng mến Chúa.",
+    "Chủ động làm hoà với một người."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ông thấy người phụ nữ này chứ?",
+   "chu_de": "Nhìn người tội lỗi bằng ánh mắt của Chúa",
+   "loi_chua_nen": {
+    "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+    "doan": "gospel",
+    "trich": "Ông thấy người đàn bà này chứ?"
+   },
+   "luan_de": "Simon chỉ thấy một nhãn hiệu; Đức Giêsu thấy một con người bị thương đang trở về.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhãn hiệu che mất con người",
+     "giai_thich": "Kẻ tự cho mình công chính không nhận ra mình cũng cần ơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+       "doan": "gospel",
+       "trich": "thì phải biết người đàn bà đang động đến mình là ai và thuộc hạng người nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/051.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "The self-righteous is so contented with and wrapped-up in his own observances",
+       "sha256": "b72bbb4af540a57f489d4626cc9db391c69a4819d78b8cdfb5ff816874ef1801",
+       "bam_dong": "d3027da1aefc15d5ccd57a2e2540525c308afbdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/066.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thái độ nghênh ngang của ông biệt phái chứng tỏ ông ta không cho mình là tội nhân",
+       "sha256": "6931e628c5fd8db9dcfb9c43de08eca0aecbf818ea4276c57ca7ce3dac840e95",
+       "bam_dong": "f9685145fb00eb8b4a539393faa415746505892a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thấy vết thương cần chữa",
+     "giai_thich": "Điều người tội lỗi cần là được cứu chữa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/041.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "Điều nàng cần đó là được cứu chữa chứ không phải bị lên án.",
+       "sha256": "1b337138d2e0e72a519d9a499b276950fc986bee58c15b19f8e67ca4fb322e10",
+       "bam_dong": "404bb8161dfcb518e941f90c2de2415ff7c119f1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/042.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "xin giúp con biết nhìn những người tội lỗi với cái nhìn nhân hậu và xót thương của Chúa",
+       "sha256": "7c67126d1359f12ae42dcdcc4864fd161cec89d94722ab1bf9a9ab77a641c6d6",
+       "bam_dong": "05ee0cb74328a157e978ef0f0745fc97344ef561"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng vội gán tên",
+     "giai_thich": "Một lỗi lầm cũng đủ để ta loại trừ người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/065.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "chúng con đã vội vàng kết án và gán cho họ những “danh xưng”",
+       "sha256": "ad4808b02226a293ffe04f5c77a7e7dc12aa9cc1559cfc4d0a766990c0912ae7",
+       "bam_dong": "f42ab8e59fd913f84f20719bc7df1ee82d22e84c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/041.md",
+       "dong": [
+        105,
+        105
+       ],
+       "trich": "Một nền văn minh không tin vào sự cứu rỗi là một nền văn minh không có hy vọng.",
+       "sha256": "1b337138d2e0e72a519d9a499b276950fc986bee58c15b19f8e67ca4fb322e10",
+       "bam_dong": "dc467229d6a962a0e5e9977382a63e4801796dcc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phục hồi phẩm giá",
+     "giai_thich": "Chúa trao cho người phụ nữ một chỗ đứng và một sứ mạng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/047.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Chúa đã phục hồi cho người phụ nữ nhân phẩm của một con người có trách nhiệm",
+       "sha256": "4b6caa4125d25b27286f12607bc7c9017338d6dc48fb7d36efef6921ed5adee6",
+       "bam_dong": "aadd94607f0834deac75f02938b34a6fdce22fc5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Xin Chúa ban cho các Kitô hữu quyền năng phục hồi những kẻ có tội dưới mắt họ",
+       "sha256": "23621630747e8f9f50f20a94fcc7495a4bc721cc650bafba0213aba9a2a061f9",
+       "bam_dong": "7f772040fbe9e41e9f3d9cf10e21efb9c232bb62"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có ai tôi đã đóng khung vì một chuyện cũ?",
+   "su_diep": "Chúa nhìn thấy người, không chỉ thấy tội.",
+   "ap_dung": [
+    "Ngưng một câu chuyện nói xấu.",
+    "Chào hỏi một người bị xóm giềng xa lánh.",
+    "Cầu cho một người mình từng kết án."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Phúc thay người được tha",
+   "chu_de": "Sám hối và bí tích Hoà giải",
+   "loi_chua_nen": {
+    "ref": "Tv 31, 1-2. 5. 7. 11",
+    "doan": "psalms",
+    "trich": "Tôi xưng ra cùng Chúa tội phạm của tôi, và lỗi lầm của tôi, tôi đã không che giấu."
+   },
+   "luan_de": "Đavít và người phụ nữ không giấu tội; bí tích Hoà giải cho ta nghe lại lời tha và bắt đầu lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng coi thường tội",
+     "giai_thich": "Tội quen dần làm lòng sám hối nguội đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/041.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Chúa chú trọng đến lòng thống hối ăn năn",
+       "sha256": "1b337138d2e0e72a519d9a499b276950fc986bee58c15b19f8e67ca4fb322e10",
+       "bam_dong": "a2d7fa44e19b12eda7ba93dcc3b8c5ae9deb090b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/044.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tội lỗi chỉ được dẹp bỏ, nếu con người biết ăn năn thống hối",
+       "sha256": "37554a92c3e9055b4413b4bb074a9b7ff88aa16830e13408e050297c78fd7622",
+       "bam_dong": "bb9b075f8d7dd26ca173072985e2becc67a0083d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nước mắt được chúc phúc",
+     "giai_thich": "Khóc vì tội khác với than thân trách phận.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7, 36-50 {hoặc Lc 7, 36 – 8, 3}",
+       "doan": "gospel",
+       "trich": "bà đứng phía chân Người khóc nức nở"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/044.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đó là một ơn phúc Thiên Chúa ban",
+       "sha256": "37554a92c3e9055b4413b4bb074a9b7ff88aa16830e13408e050297c78fd7622",
+       "bam_dong": "6860a4c2f4ec7f70746c4ab6ccd040a6ab939c48"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/004.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "ai xưng thú và chừa tội sẽ được xót thuơng",
+       "sha256": "ee01487fed540947bf01b20394d0f0723f1539c26baba8c6cba8a28fa2815bcd",
+       "bam_dong": "a625a2cc02f112ca58c7efc5291d36cc08499f10"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Toà giải tội là toà thương xót",
+     "giai_thich": "Lời linh mục nói là lời Chúa tha.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sm 12, 7-10. 13",
+       "doan": "firstReading",
+       "trich": "Chúa cũng đã tha tội cho vua rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/063.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "lời linh mục nhân danh Chúa Giê-su nói với mình thật là lời Chúa Giê-su tuyên bố tha tội cho mình",
+       "sha256": "70cf37640558206652488b0ecf09b20490011fbe2f41b325219c0e8c4e4eedb3",
+       "bam_dong": "3be5309f5ff187b2bc2de1f0faa10b188610d7da"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/050.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "đây là tòa công lý, dứt khoát. Nhưng trên hết là tòa thương xót",
+       "sha256": "9ef6e834dab64f40d10fd5aae0288cd97c12e851c0f16cd71848909d66174854",
+       "bam_dong": "f28695931f08c3dcefbdb74250af40e9775746dc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm lại cuộc đời",
+     "giai_thich": "Ơn tha không chỉ xoá quá khứ mà còn đổi mới tương lai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/063.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "còn cải hóa, đổi mới con người",
+       "sha256": "70cf37640558206652488b0ecf09b20490011fbe2f41b325219c0e8c4e4eedb3",
+       "bam_dong": "c12565b42b31f768f891cfed3500ff0cd609d520"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/040.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Xưng thú tội lỗi của chúng ta, chính là tuyên xưng tình yêu của Thiên Chúa đối với chúng ta.",
+       "sha256": "23621630747e8f9f50f20a94fcc7495a4bc721cc650bafba0213aba9a2a061f9",
+       "bam_dong": "c3c2f912ee202b0f6c4cbe84a22105b1119a2b19"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bao lâu rồi tôi chưa đi xưng tội?",
+   "su_diep": "Người không che giấu tội mình thì được Chúa che chở.",
+   "ap_dung": [
+    "Xét mình bằng Tv 31.",
+    "Đi xưng tội và chọn một điều cụ thể để sửa.",
+    "Đền bù cho người bị mình làm thiệt hại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đức Kitô sống trong tôi",
+   "chu_de": "Người được tha trở nên môn đệ phục vụ",
+   "loi_chua_nen": {
+    "ref": "Gl 2, 16. 19-21",
+    "doan": "secondReading",
+    "trich": "Tôi sống, nhưng không phải tôi sống, mà là chính Ðức Kitô sống trong tôi."
+   },
+   "luan_de": "Ơn tha không dừng ở sự nhẹ lòng: nó đưa ta vào đời sống của Đức Kitô và vào đoàn người theo Người phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống bằng sự sống của Đấng đã yêu tôi",
+     "giai_thich": "Đời Kitô hữu là để Người sống trong tư tưởng, lời nói, việc làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 2, 16. 19-21",
+       "doan": "secondReading",
+       "trich": "Ðấng đã yêu mến tôi và đã phó mình vì tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/013.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "còn là để Người sống trong tâm tư, lời nói và hành động của mình",
+       "sha256": "cb8bd415f9a27e807fc15f5dfbc503823fae2dae9bb5cedb51fee0fa11e4c328",
+       "bam_dong": "4862dcf8a9d48964799ca110d2914c9ea44f13a1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/054.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "the Christian somehow is Christ",
+       "sha256": "ae3c6379cd4279e2c37cb83bdf57170f5303622fbd9c8d65a01a241933562e51",
+       "bam_dong": "65adee02e858fbcc8b56813a3838e6a8ab91aa7a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Theo Người và góp phần mình",
+     "giai_thich": "Các bà được chữa lành đã đem của cải giúp sứ vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 8, 1-3",
+       "doan": "gospel",
+       "trich": "họ đã lấy của cải mình mà giúp Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Các bà giúp Ngài bằng công sức và bằng của cải nữa.",
+       "sha256": "bf09d041c3bb87e531262ff83fe004f8ad644423940b682308dd11fd7aadbd6d",
+       "bam_dong": "77e9e44954b20d494bdb7194e2194ec30946890c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/014.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Thái độ biết ơn của phụ nữ làm chứng Thiên Chúa tha thứ cho chúng ta trong Ðức Giêsu Kitô.",
+       "sha256": "84e473139a0828749cb8d5e50262d4cf7a6cb8550c0f7a5649296721f0a0a1b1",
+       "bam_dong": "3fdf9292c0568ff01a19c39e81a5c001afa5cb6b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ai cũng được gọi làm tông đồ",
+     "giai_thich": "Nam nữ đều được huấn luyện và sai đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/047.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "tất cả Ki-tô hữu nam cũng như nữ, cũng vẫn được mời gọi và được huấn luyện để làm tông đồ",
+       "sha256": "4b6caa4125d25b27286f12607bc7c9017338d6dc48fb7d36efef6921ed5adee6",
+       "bam_dong": "58d9aaec205df067e577accc717221c8e33c15d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/001.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Chúa muốn chia sẻ sứ mạng loan Tin Mừng cho hết mọi người",
+       "sha256": "bf09d041c3bb87e531262ff83fe004f8ad644423940b682308dd11fd7aadbd6d",
+       "bam_dong": "b5de3510ed18cb063cafbea113cda263af0ea4ff"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Biết ơn bằng phục vụ",
+     "giai_thich": "Chúa vẫn đến nơi những người cần giúp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/049.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "đó là bắt chước những người phụ nữ chuyên tâm đi theo CGS",
+       "sha256": "0383ef644c512d68c5310da18fdb8d3080683735ac4455932288d0fc8d995304",
+       "bam_dong": "386eb472ac6f4bf286787b85250b4dd41cbd2ff7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-C/066.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Những cái bóng đó lẻn vào ý thức mỗi người qua những nhu cầu của tha nhân",
+       "sha256": "6931e628c5fd8db9dcfb9c43de08eca0aecbf818ea4276c57ca7ce3dac840e95",
+       "bam_dong": "0440bf3f5904959cbb5846276a23660c0ac17032"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ơn đã nhận đang thành việc phục vụ nào?",
+   "su_diep": "Được tha để sống cho Đấng đã yêu mình.",
+   "ap_dung": [
+    "Nhận một việc phục vụ trong giáo xứ.",
+    "Dành một phần tiền tiêu cho việc loan báo Tin Mừng.",
+    "Mỗi sáng thưa: xin Chúa sống trong con hôm nay."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5110-C/loi-chua.json",
+  "sha256": "9922af69982ef31f8b12cac4f5dd7b75d42ffe8360781b0e256e6ee5a4dc3468",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 26,
+  "van_tay": "c6a371f7af7c9adb1def325fc9d14c2e2f7e489cd364e492aeb9ada1a05cef2d"
+ },
+ "van_tay_nguon": "eadbc7505533a7975bbe3f2a8340f9d84a5208f9f312c565d029ea6816b85812",
+ "ghi_luc": "2026-12-29T03:33:16.637Z"
+}
