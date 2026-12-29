@@ -1,0 +1,820 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5320-A",
+ "celebrationCode": "5320",
+ "ten_le": "Chúa Nhật XXXII Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5320-A/010.md",
+   "ly_do": "Trùng với 084."
+  },
+  {
+   "duong_dan": "5320-A/011.md",
+   "ly_do": "Trùng với 088."
+  },
+  {
+   "duong_dan": "5320-A/012.md",
+   "ly_do": "Trùng với 092."
+  },
+  {
+   "duong_dan": "5320-A/051.md",
+   "ly_do": "Trùng với 003."
+  },
+  {
+   "duong_dan": "5320-A/051-tach-02.md",
+   "ly_do": "Trùng với 003-tach-02."
+  },
+  {
+   "duong_dan": "5320-A/051-tach-03.md",
+   "ly_do": "Trùng với 003-tach-03."
+  },
+  {
+   "duong_dan": "5320-A/063.md",
+   "ly_do": "Trùng với 053."
+  },
+  {
+   "duong_dan": "5320-A/074.md",
+   "ly_do": "Trùng với 044."
+  },
+  {
+   "duong_dan": "5320-A/083.md",
+   "ly_do": "Trùng với 053."
+  },
+  {
+   "duong_dan": "5320-A/063-tach-02.md",
+   "ly_do": "Dụ ngôn nén bạc, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5320-A/081.md",
+   "ly_do": "Dụ ngôn nén bạc, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5320-A/081-tach-02.md",
+   "ly_do": "Dụ ngôn nén bạc, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5320-A/081-tach-03.md",
+   "ly_do": "Dụ ngôn nén bạc, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5320-A/081-tach-04.md",
+   "ly_do": "Dụ ngôn nén bạc, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5320-A/081-tach-05.md",
+   "ly_do": "Lễ Thăng Thiên, lệch bài."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chờ đợi Đức Kitô trở lại trong niềm hy vọng",
+   "chu_de": "Quang lâm, sống lại và tỉnh thức",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 1-13",
+    "doan": "gospel",
+    "trich": "“Vậy hãy tỉnh thức, vì các ngươi không biết ngày nào, giờ nào”"
+   },
+   "luan_de": "Những tuần cuối năm phụng vụ hướng chúng ta về ngày Chúa lại đến: điều đáng chờ đợi hơn là đáng sợ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúng ta đang chờ Chúa trở lại",
+     "giai_thich": "Việc Đức Kitô trở lại là chắc chắn; Hội Thánh sống giữa thời gian chờ đợi mọi sự được quy phục dưới quyền Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/052.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chúng ta đọc trong kinh Tin kính rằng chúng ta đang chờ Đức Giêsu trở lại",
+       "sha256": "d42876d20b6ab50c138fdf3049b7b7ccfef58311ac2923aff1e2e5be5e34bb68",
+       "bam_dong": "bc538599c20a2f41631bef4d61f7317adbbaf9fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/068.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "ngài khẳng định việc Chúa Ki-tô sẽ trở lại là chắc chắn",
+       "sha256": "6dc626a240d0e0cbeceb5745254eee5b97bf681d8f8a1d2bcaffe6d3ffa9dc1e",
+       "bam_dong": "45f03b64eb94721715f928b9449d5ebe5e4c78ab"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "671-672",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người công chính sẽ sống mãi với Đấng Phục Sinh",
+     "giai_thich": "Ai kết hợp với Đức Kitô thì được chia sẻ cuộc phục sinh của Người; người đã qua đời không bị thiệt thòi.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 4, 13 – 14",
+       "doan": "secondReading",
+       "trich": "chúng ta sẽ được ở cùng Chúa luôn mãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "tất cả những ai đã kết hợp với Đức Kitô, thì Người thế nào họ sẽ như thế",
+       "sha256": "7f19d491b927bd8933f27a1a29635a9f0dde0dd9487a5cc51d5bb5232d2be750",
+       "bam_dong": "691c72de6b15732ee2a96c91886ecf295cccf2e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/068.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "mọi kẻ chết đã tin vào Người khi họ còn sống sẽ được sống lại",
+       "sha256": "6dc626a240d0e0cbeceb5745254eee5b97bf681d8f8a1d2bcaffe6d3ffa9dc1e",
+       "bam_dong": "81f2c46251c7b10ef9ec326e69bcf221ca1f9db2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "988-991",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tỉnh thức là chu toàn việc được trao",
+     "giai_thich": "Không biết ngày giờ nên phải sẵn sàng luôn: tỉnh thức không phải lo âu nhưng là trung thành làm điều phải làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25, 1-13",
+       "doan": "gospel",
+       "trich": "Vì chàng rể đến chậm, nên các cô đều thiếp đi và ngủ cả."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Tỉnh thức là chu toàn trách nhiệm",
+       "sha256": "39d12974888c4cdb9351bb93130945e530090bdd6420c034d75f8e354506da2b",
+       "bam_dong": "8e3b3c53642ad340493ca2ce914a289b3c2ce9bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/050.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Sự tỉnh thức không còn giới hạn ở việc đợi chờ cách thụ động",
+       "sha256": "3e265ffe041142621971f9be8f39a3cacd43efc4fdec043b0e6171bedaec4864",
+       "bam_dong": "6d89ccfff8ac5262551b8f606bae0d829425c1e2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1036, 2612",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lấy niềm hy vọng mà an ủi nhau",
+     "giai_thich": "Đức tin không xoá nỗi đau mất mát nhưng mở cho nước mắt một hướng đi về sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 4, 13 – 14",
+       "doan": "secondReading",
+       "trich": "anh em hãy dùng những lời đó mà an ủi nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "chết không phải là hết, nhưng là biến đổi để được sống lại và sống mãi",
+       "sha256": "7f19d491b927bd8933f27a1a29635a9f0dde0dd9487a5cc51d5bb5232d2be750",
+       "bam_dong": "fb9d82f09c9604030c1646c519d6663da2aaa720"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/066.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Niềm tin không loại trừ cho chúng ta khỏi sự đau khổ",
+       "sha256": "c43243a6e763da969b56427c6b8b0415962e4177d19f9c8069145028357c5cfd",
+       "bam_dong": "fa2d9ef72b501c1a663ab941e6069d7a91d7110c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Niềm tin Chúa sẽ trở lại đang thay đổi cách tôi sống tuần này ra sao?",
+   "su_diep": "Ai chờ Chúa bằng lòng trông cậy thì sống trung thành và không sợ.",
+   "ap_dung": [
+    "Cầu nguyện cho một người thân đã qua đời.",
+    "Hỏi thăm một gia đình đang có tang.",
+    "Đọc chậm câu kinh Tin Kính về ngày Chúa trở lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Dầu cho ngọn đèn đức tin",
+   "chu_de": "Đức mến và việc lành",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 1-13",
+    "doan": "gospel",
+    "trich": "còn những cô khôn ngoan đã mang đèn lại đem dầu đầy bình"
+   },
+   "luan_de": "Mười cô đều có đèn; chỉ dầu mới làm nên khác biệt khi chàng rể đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không có đức mến, đèn chẳng sáng",
+     "giai_thich": "Đèn đức tin nhận ngày Rửa tội cần được thắp bằng tình yêu chân thực đối với Chúa và tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/008.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chỉ có dầu Tình yêu mới thắp sáng được cây đèn Đức tin",
+       "sha256": "207b752e84f75ec1a08c5b88add776f65dc35baaebb4f4761201a5dbc28e4116",
+       "bam_dong": "fd8ee5dd01d09fd05f5a1b83aa7226fc42b5ccfc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/013.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "điều tối quan trọng là phải có tình yêu chân thực",
+       "sha256": "bf34bf6e81080877cdb8f386b70000593755bb357e5ef9171125eb5c168c3e44",
+       "bam_dong": "86e6e9a10659776e850ad55bf2229ff7c24c2f13"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin phải hoá thành việc làm",
+     "giai_thich": "Danh nghĩa Kitô hữu chưa đủ; niềm tin chỉ đầy bình khi được trả giá bằng hành động yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/092.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "là đức tin được chứng tỏ bằng hành động, là đức tin có việc làm",
+       "sha256": "44b15ecda05005b3cbf5ac8165a031e2ab3b02e411755b0f68f991cfe356ddc2",
+       "bam_dong": "0fda6b5978c0ac9043a9c2f7ace2f7005152bf2e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/044.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chỉ hành động mới bảo đảm cho chúng ta",
+       "sha256": "bae36c6a28fece2cb55f92dbe8d7e9e743fa3b4693926efaee0fc9bb0e1264f8",
+       "bam_dong": "4d9eb2dc982dd3cdb7625a257277845ee5410575"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từng giọt dầu mỗi ngày",
+     "giai_thich": "Dầu không gom được trong một lúc; những việc nhỏ làm với lòng mến đầy dần bình dầu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/064.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chính là những công việc bé nhỏ trong đời sống bình thường hằng ngày",
+       "sha256": "3189da49ff5b70704200ddfeb766b7658c170a25c6d293bc27d2bdf40cd37a62",
+       "bam_dong": "8bced9b3f70aa53842f0bf21c83945d8034dfb0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/085.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "những việc lành nho nhỏ nhưng chứa đầy tình yêu Chúa",
+       "sha256": "5f17cf2609eef0c704f3a853aa492283959c0b9decef6a2ecbf92fb921acbf69",
+       "bam_dong": "2845f49c505a4fc85a1230e3d943ffb956e19dff"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không ai vay mượn thay được",
+     "giai_thich": "Phút chót không thể dựa vào công đức người khác; mỗi người trả lời cho đời mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/077.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sự cứu rỗi là của riêng mỗi người, không vay mượn được",
+       "sha256": "7b47686c679a92d55e6d9f88bfc58cf927689a850162e78f4964e35338b8bc1d",
+       "bam_dong": "c57c8e2dd60960ae4713ac791315e1c966e9c6f4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/050.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "vào phút chót, chẳng còn phương thế nào",
+       "sha256": "3e265ffe041142621971f9be8f39a3cacd43efc4fdec043b0e6171bedaec4864",
+       "bam_dong": "a2e959c2ada83f0596edb199e734b3a4f8e7786c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bình dầu của tôi đang vơi ở chỗ nào: cầu nguyện, bác ái hay trung thành?",
+   "su_diep": "Đức tin sáng lên nhờ tình yêu được sống thành việc cụ thể mỗi ngày.",
+   "ap_dung": [
+    "Làm một việc bác ái âm thầm mỗi ngày trong tuần.",
+    "Giữ giờ kinh tối trong gia đình.",
+    "Làm hoà với một người đang giận."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đi tìm Đức Khôn Ngoan",
+   "chu_de": "Khôn ngoan theo Tin Mừng",
+   "loi_chua_nen": {
+    "ref": "Kn 6, 13-17 (Hl 12-16)",
+    "doan": "firstReading",
+    "trich": "những ai tìm kiếm nó, sẽ gặp được nó"
+   },
+   "luan_de": "Thế gian có nhiều cái khôn; Lời Chúa mời ta tìm cái khôn dẫn đến tiệc cưới đời đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khôn ngoan là ơn ban cho người khao khát",
+     "giai_thich": "Thiên Chúa đi bước trước đón người tìm kiếm Người với tấm lòng chân thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 62, 2. 3-4. 5-6. 7-8",
+       "doan": "psalms",
+       "trich": "con thao thức chạy kiếm Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/053.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Chúa sẵn sàng ban cho những ai thao thức kiếm tìm",
+       "sha256": "91ef32140de7dd174aa3f881ad4c1379d14533285123657a8ecebb0534316cb5",
+       "bam_dong": "f9c5f6f302d51c7598c7f89f36e41146adb33a42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/075.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ðiều kiện duy nhất là có một trái tim trong sạch, thành thật kiếm tìm",
+       "sha256": "9728e6507aef88b836900ded93371df333fbafbf39a1718066f2c7484e2c63bf",
+       "bam_dong": "e66851fdb91bc4448ae1bff73edac007e7f3a06a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khôn theo Phúc Âm là đi ngược dòng",
+     "giai_thich": "Cái khôn của Nước Trời là cho đi và quý những gì không hư mất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/002.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Sống khôn theo Phúc Âm là cho đi, là dâng hiến",
+       "sha256": "89bbe69e1df0bfbcbc60e917b7483fc66294771f34a1fa1852e4befa57612db0",
+       "bam_dong": "78b2fc1cb2747f635119e94d84616a8cd909c98a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/088.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Sự khôn ngoan đích thực là sống theo luật Thiên Chúa",
+       "sha256": "2b07e7e7fd499d35e01c64666fb0eedff53dc58b9750b8c3c810b671b3c589e9",
+       "bam_dong": "67d712f94c34870eb3a79d111b05bbfbf8a67f5d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người khôn nghe và đem ra thực hành",
+     "giai_thich": "Cô khôn giống người xây nhà trên đá: Lời nghe được trở thành nếp sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/050.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "kẻ biết nghe và đem lời Đức Giêsu ra thực hành",
+       "sha256": "3e265ffe041142621971f9be8f39a3cacd43efc4fdec043b0e6171bedaec4864",
+       "bam_dong": "d3444b505dfa50b883b8d301f7d05ffbc0c315f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/052.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "kẻ khôn là người xây dựng cuộc đời mình trên Thiên Chúa",
+       "sha256": "d42876d20b6ab50c138fdf3049b7b7ccfef58311ac2923aff1e2e5be5e34bb68",
+       "bam_dong": "879c2a206745fc9bde4cc0c8f4ef4fbcd28ebcc7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong quyết định gần đây, tôi đã theo cái khôn nào?",
+   "su_diep": "Khôn ngoan đích thực là tìm Chúa và sống theo Lời Người.",
+   "ap_dung": [
+    "Cầu xin ơn khôn ngoan của Chúa Thánh Thần.",
+    "Đọc một đoạn Tin Mừng trước khi quyết định việc quan trọng.",
+    "Bớt một mối bận tâm vật chất để dành giờ cho Chúa."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Sống hôm nay để đón giờ gặp Chúa",
+   "chu_de": "Sẵn sàng trước cái chết",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 1-13",
+    "doan": "gospel",
+    "trich": "Những trinh nữ đã sẵn sàng thì theo chàng rể cùng vào tiệc cưới, và cửa đóng lại."
+   },
+   "luan_de": "Cánh cửa rồi sẽ đóng lại; thời gian đang có là cơ hội Chúa ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đến bất ngờ cả trong giờ chết",
+     "giai_thich": "Không ai biết mình còn bao lâu, nên chuẩn bị không thể để ngày mai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/072.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "giờ chết chính là giờ Chúa đến để kêu gọi chúng ta",
+       "sha256": "516f8eb529de8f62042c9c159cfae6f304c56b2b1f5cd84a13d0d3387d9220f4",
+       "bam_dong": "02ed301e2cacccea83f72daf5e1317daa1ab4430"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/013.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Cái chết có thể đến rất bất ngờ",
+       "sha256": "bf34bf6e81080877cdb8f386b70000593755bb357e5ef9171125eb5c168c3e44",
+       "bam_dong": "82d2106f6007156b8fa1a29cd526f3af7b99bb4c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thời gian là hồng ân để sửa mình",
+     "giai_thich": "Chàng rể chậm đến là lòng thương xót gia hạn cho ta kịp bù đắp thiếu sót.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/076.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "nên hiểu thời gian này như một hồng ân được ban tặng",
+       "sha256": "2ae7f42143f3bb23426935724650dfde7ab2845042aca663799cb78d3adb364b",
+       "bam_dong": "ab6616bf4e637340452180711af6eadcc1d5305a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/008.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Cuộc đời người tín hữu Kitô lúc nào cũng phải được xem là ngày hôm nay",
+       "sha256": "207b752e84f75ec1a08c5b88add776f65dc35baaebb4f4761201a5dbc28e4116",
+       "bam_dong": "e15394cb997fe019b6975b4fd5d3300695222ac8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trọn vẹn bổn phận hiện tại",
+     "giai_thich": "Chờ Chúa không là bỏ việc đời nhưng làm tròn trách nhiệm hôm nay trong tình yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/084.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "cũng là một cách chuẩn bị đón Chúa",
+       "sha256": "fd1763e35c46ae7dc6f7dd842dc6278921317e7192b216096b4ff276e5b5400e",
+       "bam_dong": "6b997bec5ab277a19ad1479b61eb3ac2f307d41c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/093.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "cách sống trọn vẹn giây phút hiện tại của ta trong tình yêu",
+       "sha256": "fddeed320dbce82420ee7bc5b6200a4cab00570b73559f573b89890b244b5359",
+       "bam_dong": "d32a6e0619a9bfedcdb9905a9eaf394e9958b55b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cuộc đời trung thành mở cửa tiệc cưới",
+     "giai_thich": "Ai đã quen sống với Chúa thì gặp Người như gặp người thân mình mong đợi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/087.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Một cuộc đời tin yêu trung thành với Chúa là chìa khóa",
+       "sha256": "342bcdc5d78207209f6e023ff560c1f7bef37561f5b2698797f8989a19e9848a",
+       "bam_dong": "45e307811f1ccce468541a43dc98ad73ef347c91"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/044.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính tình trạng sẵn sàng nói lên sự khôn ngoan",
+       "sha256": "bae36c6a28fece2cb55f92dbe8d7e9e743fa3b4693926efaee0fc9bb0e1264f8",
+       "bam_dong": "90cb88f6d8b9de55587cf4a22ebe40ee1aac5ef8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nếu hôm nay Chúa gọi, điều gì tôi còn để dang dở?",
+   "su_diep": "Mỗi ngày sống tốt là một lần đổ thêm dầu cho giờ gặp Chúa.",
+   "ap_dung": [
+    "Xét mình mỗi tối.",
+    "Lãnh bí tích Hoà giải.",
+    "Làm ngay việc hoà giải hay bổn phận đang trì hoãn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Giữ khát vọng gặp Chúa khi phải chờ lâu",
+   "chu_de": "Bền đỗ trong cầu nguyện",
+   "loi_chua_nen": {
+    "ref": "Tv 62, 2. 3-4. 5-6. 7-8",
+    "doan": "psalms",
+    "trich": "Linh hồn con khát khao"
+   },
+   "luan_de": "Chờ lâu dễ mỏi mòn; ngọn đèn cần được khơi lại để lòng mong Chúa không tắt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chờ lâu dễ ngủ quên trong chuyện đời",
+     "giai_thich": "Khi không thấy dấu gì, lòng người dễ nguội và coi như Chúa còn xa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25, 1-13",
+       "doan": "gospel",
+       "trich": "Vì chàng rể đến chậm, nên các cô đều thiếp đi và ngủ cả."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/090.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Chờ lâu quá không thấy Chúa đến, nhiều người đã coi thường",
+       "sha256": "e023d334aa1d9dedf9776f50f4aabb588101ee79a3ade58321f51bac10007468",
+       "bam_dong": "805d3021afeb0a2aa14a3067a377dae28c0ea571"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/003.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "chuẩn bị đón Chúa trở lại",
+       "sha256": "d9c30d4c969161eb5a76754a4e5d4e2504c9d02ddbf1e1fd2d5c2a77b75d8b9a",
+       "bam_dong": "0020453872bd4a5dc91724d48bae83683cbe4b54"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dầu là lòng khao khát được nuôi dưỡng",
+     "giai_thich": "Lòng nhiệt thành phải được giữ bằng đức tin và cầu nguyện để không phai tàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 62, 2. 3-4. 5-6. 7-8",
+       "doan": "psalms",
+       "trich": "Vì ân tình của Ngài đáng chuộng hơn mạng sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/076.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "dầu đèn chính là khát vọng tìm gặp Thiên Chúa",
+       "sha256": "2ae7f42143f3bb23426935724650dfde7ab2845042aca663799cb78d3adb364b",
+       "bam_dong": "30dfe850e6e855e8aba8259a13ce7d5599e897c5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/004.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Duy trì được lòng yêu mến Chúa là có thái độ sẵn sàng",
+       "sha256": "7f19d491b927bd8933f27a1a29635a9f0dde0dd9487a5cc51d5bb5232d2be750",
+       "bam_dong": "a0538e854da0674a0893a009685c677360b2cd22"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kín múc dầu nơi Thánh Thể và cầu nguyện",
+     "giai_thich": "Bí tích và lời cầu nguyện tiếp dầu cho ngọn đèn qua đêm dài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/008.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Hãy kín múc dầu tình yêu nơi Suối Nguồn Yêu Thương, chính là Bí tích Thánh Thể",
+       "sha256": "207b752e84f75ec1a08c5b88add776f65dc35baaebb4f4761201a5dbc28e4116",
+       "bam_dong": "d2cb5dc3c59bfd06407572245b65e8b2afec8d4d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-A/070.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "qua đời sống cầu nguyện, lãnh các Bí Tích và làm các việc lành",
+       "sha256": "704a5c011c35a81a96ac27852ee0041d8837cc23a884daca7110e18f8028dea4",
+       "bam_dong": "397a3099f9125df167da42cd1c63fe5265150352"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều gì đang ru ngủ lòng mong đợi Chúa nơi tôi?",
+   "su_diep": "Người bền lòng tìm Chúa sẽ được Người cho gặp.",
+   "ap_dung": [
+    "Dành mười phút thinh lặng mỗi sáng.",
+    "Tham dự thêm một thánh lễ trong tuần.",
+    "Cùng gia đình đọc Thánh vịnh 62."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5320-A/loi-chua.json",
+  "sha256": "188e9f40b9b6139bf37d52d288b99031b77855167b86a516631b9b27045b29b7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 60,
+  "so_doc_lap": 51,
+  "van_tay": "bc0389e100db63402b4ca546a7f787d5a146707f7259428a7cb1e171225c50fa"
+ },
+ "van_tay_nguon": "66a33e0ca0f5a27b944efdd78980ec84937df4c37787bbdc894df5f38bd42fff",
+ "ghi_luc": "2026-12-29T04:28:27.069Z"
+}
