@@ -1,10 +1,10 @@
 {
- "cap_nhat": "2026-12-29T02:00:30.107Z",
+ "cap_nhat": "2026-12-29T02:01:06.338Z",
  "tong_thu_muc": 592,
  "dem": {
   "chua": 58,
-  "xong": 525,
-  "dang-lam": 9
+  "xong": 526,
+  "dang-lam": 8
  },
  "da_lam": [
   {
@@ -6139,11 +6139,15 @@
   },
   {
    "thu_muc": "80608-C",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 1,
-    "trich_y": false,
-    "ban_nhap": false
+   "trang_thai": "xong",
+   "ten_le": "Lễ Chúa Hiển Dung — Năm C",
+   "so_goi_y": 3,
+   "so_luan_diem": 11,
+   "so_bai_da_doc": 2,
+   "ghi_luc": "2026-12-29T02:00:53.141Z",
+   "van_tay_nguon": "c153e5e8667b6842708ea2e5c10860381c50d52fd9b89aa770191a0e4d3bd55e",
+   "duyet": {
+    "draft": 3
    }
   },
   {
