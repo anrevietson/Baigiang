@@ -117,7 +117,7 @@ export function doiChieuThuMuc(tm) {
   if (chiDinh) {
     readingCodes = [chiDinh];
     cach = 'lich-ngay';
-    ghiChu = `Lễ nhớ không có bài đọc riêng: dùng bài đọc ${chiDinh} (HUONG-DAN/ma-bai-doc.json).`;
+    ghiChu = `Bài đọc chỉ định: ${chiDinh} (HUONG-DAN/ma-bai-doc.json).`;
   } else if (e && e.reading.size) {
     readingCodes = [...e.reading];
     cach = readingCodes.length === 1 && readingCodes[0] === p.ma ? 'trung-ma' : 'lich-ngay';
