@@ -1,0 +1,869 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5300-C",
+ "celebrationCode": "5300",
+ "ten_le": "Chúa Nhật XXX Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lạy Chúa, xin thương xót con",
+   "chu_de": "Khiêm nhường là nền tảng của cầu nguyện",
+   "loi_chua_nen": {
+    "ref": "Lc 18, 9-14",
+    "doan": "gospel",
+    "trich": "‘Lạy Chúa, xin thương xót con là kẻ có tội’"
+   },
+   "luan_de": "Hai người cùng lên đền thờ, cùng cầu nguyện, nhưng chỉ một người ra về được khỏi tội. Phụng vụ hôm nay chỉ cho chúng ta tư thế đúng của người cầu nguyện: cúi mình, tin tưởng, thờ lạy và xin ơn tha thứ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khiêm nhường, điều kiện để gặp Chúa",
+     "giai_thich": "Cầu nguyện là tương quan với Thiên Chúa, nên người cầu nguyện chỉ có thể đến với Người trong khiêm nhường. Không phải lời hay hay công trạng nhiều, mà là tấm lòng biết mình bé nhỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 18, 9-14",
+       "doan": "gospel",
+       "trich": "ai hạ mình xuống, sẽ được nâng lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/005.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Và người có thể liên hệ với Chúa phải là kẻ khiêm nhường.",
+       "sha256": "ddd1e250dbbedc0a510f32167f1c8a80e2be0bc96865df16c2bc70f7d5ae3ef4",
+       "bam_dong": "80d36965db92a6689ecb5822cf3788f9967515a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/034.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "đó là khiêm tốn, khiêm nhường",
+       "sha256": "4a29845996e37dcc5c2605ec6622c29d0a6b19d1f217709d6b3b3e86ed8952a4",
+       "bam_dong": "08e02969314fc7ae0dc5bbdd98859fcee60f9b2f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "588, 2559, 2613, 2631",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa Giêsu nghe lời cầu đầy lòng tin",
+     "giai_thich": "Người thu thuế không còn gì để cậy dựa, nhưng vẫn tin rằng Chúa cứu được mình. Chính niềm tin ấy mở đường cho ơn tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 33, 2-3. 17-18. 19 và 28",
+       "doan": "psalms",
+       "trich": "Người hiền đức kêu cầu và Chúa nghe lời họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/015.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Tuy nhiên anh biết là Thiên Chúa có thể cứu anh khỏi tình cảnh vô vọng này",
+       "sha256": "9da2da060c563b81880c7adbf7073cd7008b58a7a6b2dc27b2039ba93494061a",
+       "bam_dong": "44ac317d3128584afb47495df79974ff2e001da9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "kêu gọi chúng ta tin tưởng vào tình thương tha thứ của Chúa",
+       "sha256": "048e13ff20f74e456fb6351199dfa9a313a26a86c9dbbc14e03bd143c2598166",
+       "bam_dong": "2defe8f34637749d49a0aa06f96646a50429147b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2616",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thờ lạy: đứng đúng chỗ thụ tạo",
+     "giai_thich": "Trước nhan Đấng Tạo Hóa, điều đầu tiên không phải là trình bày thành tích mà là tin nhận và thờ lạy Người. Thờ lạy đặt Chúa ở trung tâm và đặt ta vào chỗ của người đón nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/029.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "sấp mình trước nhan Người thì hơn là bằng lòng với những thành quả đạo đức cá nhân",
+       "sha256": "665a064704c897c33621b32a4243ad008922ec033459ff7eb832c53cb022cb05",
+       "bam_dong": "0c847880e86169a824965c21d1f1542ff9c0769a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/028.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "nhưng như những người thờ lạy thống hối, khiêm cung",
+       "sha256": "38c462c67546d2d6d8101cecf2a590c60deb63d8d8c37d40fa5e232e81fe271c",
+       "bam_dong": "132b36218a7c8d924c0a5afadfbc4d2d9a8b453f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2628",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin ơn tha thứ trước hết",
+     "giai_thich": "Lời cầu xin đầu tiên của Hội Thánh là xin tha tội. Vì thế Thánh lễ mở đầu bằng việc thú nhận tội lỗi, để lời cầu nguyện đi từ sự thật về chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/026.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Trước hết, chúng ta hãy nhìn nhận tội lỗi mình và xin Chúa thứ tha.",
+       "sha256": "2ad5a8e5b4b3b27b0bd341803e48afec991203763736ba81df409d8a78e5c220",
+       "bam_dong": "607e8fcb58fa08af474a3f4babbfe2af6ae2890e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/036.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngay từ đầu lễ, chuẩn bị dâng thánh lễ chúng ta đã nhớ đến tội lỗi của mình.",
+       "sha256": "d78b0d40a2d6476d23ae9c6d70dcf5c175150ca3a443771a11d2010b14b8d4a7",
+       "bam_dong": "92c6381d36d5173f642404dd85b60ba7cff3272a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2631",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi cầu nguyện, tôi bắt đầu từ công việc mình đã làm hay từ lòng thương xót của Chúa?",
+   "su_diep": "Chúa đón nhận người cầu nguyện biết cúi mình, tin tưởng và xin ơn tha thứ.",
+   "ap_dung": [
+    "Mở đầu giờ kinh tối bằng một phút thờ lạy trong thinh lặng.",
+    "Đọc chậm lời người thu thuế vài lần trong ngày.",
+    "Dọn mình lãnh bí tích Hòa Giải trong tuần này."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Cầu nguyện hay độc thoại?",
+   "chu_de": "Cái tôi trong lời cầu nguyện",
+   "loi_chua_nen": {
+    "ref": "Lc 18, 9-14",
+    "doan": "gospel",
+    "trich": "người này ra về được khỏi tội, còn người kia thì không"
+   },
+   "luan_de": "Người Pharisêu nói “Lạy Thiên Chúa”, nhưng câu chuyện ông kể lại toàn về chính ông. Dụ ngôn mời ta nghe lại lời cầu của mình: đang thưa với Chúa hay đang nói về mình?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời tạ ơn biến thành lời kể công",
+     "giai_thich": "Ông mở đầu bằng lời tạ ơn, nhưng nội dung là danh sách việc tốt và lời so sánh với người khác. Chúa trở thành người nghe để công nhận thành tích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/031.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ông ta đâu có cầu nguyện, ông kể công trước mặt Ðức Chúa Trời.",
+       "sha256": "9731b4efc652befe7336a2afd9495e861f0defb8db988aca62d1a600afae09b9",
+       "bam_dong": "0a59a81638e71c4529d30ccc30f98985889f1c23"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/033.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Trên nguyên tắc, ông thưa với Chúa, nhưng trong thực tế, \"ông cầu nguyện nơi chính mình\".",
+       "sha256": "a8d6f346ffa901978db1dd08ef38497a819bd19660a98b30d87f56c809ff7100",
+       "bam_dong": "d36a12ec8ab5e3ee4c4fc4b1d6d1a67f7ff52d41"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái tôi làm ồn cả đền thờ",
+     "giai_thich": "Tiếng ồn lớn nhất khi cầu nguyện không đến từ bên ngoài mà từ cái tôi. Khi còn mải nhìn mình, ta không nghe được Chúa và không thấy anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/034-tach-02.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Không có lời cầu nguyện nào ồn ào như lời nguyện phát xuất từ miệng lưỡi người Pharisêu hôm nay.",
+       "sha256": "9938476fcc9b50864c10fffd2f34ca7005de53047c996d38969853eeefce519e",
+       "bam_dong": "223d116a550c84737ce79b8ae2482a09d52617fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Hư không đích thực và lớn nhất trên trần gian này chính là cái tôi.",
+       "sha256": "cd6e5e70c40053738deb5ea4c25ce41258738dd425cbd005410e540352725911",
+       "bam_dong": "aa7c85fad4bf3a798fd458e7a99beebb4a3c2d86"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đôi tay đầy thì không nhận được gì",
+     "giai_thich": "Ai đã đầy ắp về mình thì không còn chỗ cho ơn Chúa. Người trống tay lại là người có thể lãnh nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 18, 9-14",
+       "doan": "gospel",
+       "trich": "Vì tất cả những ai tự nâng mình lên, sẽ bị hạ xuống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/033.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Một khi đôi tay đã đầy, lòng trí đã thoả mãn, thì Thiên Chúa sẽ không thể chen vào được.",
+       "sha256": "a8d6f346ffa901978db1dd08ef38497a819bd19660a98b30d87f56c809ff7100",
+       "bam_dong": "3bfbbc19f1b8eaf5a0e57a6d983706cc1b3faaa2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/038.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "thì Thiên Chúa không còn cơ hội để can thiệp",
+       "sha256": "a9d921f8e05914e4bae77f4b5a00d46efdcd2a183d3e4d843ac1060e5a0fcee8",
+       "bam_dong": "edd0798c8e9171ce57bb906634963f22f5e0d2c7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hướng lòng về Chúa để được đổi mới",
+     "giai_thich": "Lời cầu đích thực quay mắt ta từ mình sang Chúa, và nhờ đó ta được thay đổi. Chính Thiên Chúa, chứ không phải ta, là nhân vật chính.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/028.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Người thứ nhất nhìn chính mình, người thứ hai nhìn TC - và đó là điều cứu vớt ông.",
+       "sha256": "38c462c67546d2d6d8101cecf2a590c60deb63d8d8c37d40fa5e232e81fe271c",
+       "bam_dong": "177d72e92f325189edb249d52201b3ef48aac4e9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/035.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Nhân vật trung tâm của dụ ngôn: chính Thiên Chúa.",
+       "sha256": "3eaf42e5ba5f6c08e8f3f000e710d9cf983ad85058ee794433ffb67cb796d7dc",
+       "bam_dong": "597082af950d6e25eeaec97e919fa70c7b06beb0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/031.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Khi cầu nguyện chúng ta phải thay đổi, không đổi thay kể như không cầu nguyện.",
+       "sha256": "9731b4efc652befe7336a2afd9495e861f0defb8db988aca62d1a600afae09b9",
+       "bam_dong": "4135bf8dfd40f084fc414c908331f1b3bf529c06"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong lời cầu nguyện của tôi, chữ “con” và chữ “Chúa”, chữ nào làm chủ?",
+   "su_diep": "Cầu nguyện là để Chúa làm chủ, không phải để tôn vinh cái tôi.",
+   "ap_dung": [
+    "Tạ ơn Chúa vì ơn đã nhận, không kèm so sánh với ai.",
+    "Dành vài phút thinh lặng để nghe Chúa trước khi xin.",
+    "Xét xem sau giờ cầu nguyện mình đã đổi điều gì."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lời cầu vọng tới các tầng mây",
+   "chu_de": "Thiên Chúa công minh đứng về phía người bé mọn",
+   "loi_chua_nen": {
+    "ref": "Hc 35, 15b-17. 20-22a",
+    "doan": "firstReading",
+    "trich": "Lời cầu nguyện của kẻ khiêm nhường vọng lên tới các tầng mây"
+   },
+   "luan_de": "Sách Huấn Ca nói Chúa là quan án không chuộng vẻ sang trọng bên ngoài. Người nghe tiếng kêu của kẻ bị áp bức, và cũng nghe tiếng thở than của người tội lỗi đang tan nát cõi lòng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vị quan án không thiên vị",
+     "giai_thich": "Chúa không xét theo địa vị hay dáng vẻ. Người thấu rõ lòng người và xét xử theo sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 35, 15b-17. 20-22a",
+       "doan": "firstReading",
+       "trich": "Chúa là quan án, Người không xem sao vinh quang loài người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/005.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa là vị thẩm phán không bao giờ thiên vị",
+       "sha256": "ddd1e250dbbedc0a510f32167f1c8a80e2be0bc96865df16c2bc70f7d5ae3ef4",
+       "bam_dong": "43d04c5166ed788e450749949c47f994182c1ba5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/040.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài không nhìn chúng ta qua vẻ hào nhoáng",
+       "sha256": "d39f6339ae749f64d26744f54dc44788575284c1df6c2a141c98a45acff3c222",
+       "bam_dong": "d0d32b3d04e618a861e26838416f2b396d3fd6dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người nghèo có tiếng nói trước mặt Chúa",
+     "giai_thich": "Kẻ không được ai nghe lại được Thiên Chúa lắng nghe cách riêng. Đó là niềm an ủi cho người yếu thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 33, 2-3. 17-18. 19 và 28",
+       "doan": "psalms",
+       "trich": "Thiên Chúa gần gũi những kẻ đoạn trường, và cứu chữa những tâm hồn đau thương giập nát"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/039.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thiên Chúa luôn ở bên và như đứng về phía người nghèo",
+       "sha256": "559ae3bd7bb4152baaa80738a54b3e459a11187e7b98385d1b76680609994600",
+       "bam_dong": "07cde4e2e7a6439c645966e4398fe1c51c4565a5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/032.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nhưng Thiên Chúa của Kinh Thánh luôn về phe với các kẻ yếu thế trong xã hội.",
+       "sha256": "d48948d00b077cdbc61d06a9c017763f646a3f3ae7a1cc5dd132e5660d0781e0",
+       "bam_dong": "c70ffd2fecea23ca1b4cbc3a20a2e05c682cfc73"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đứng về phía người Chúa bênh đỡ",
+     "giai_thich": "Nếu Chúa bênh người nghèo, người cầu nguyện không thể làm ngơ trước họ. Lời cầu chỉ thành thật khi đời sống công bằng với tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/032.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Lời cầu nguyện của chúng ta thành thật thế nào được khi cuộc sống bất công với người khác ?",
+       "sha256": "d48948d00b077cdbc61d06a9c017763f646a3f3ae7a1cc5dd132e5660d0781e0",
+       "bam_dong": "20632c9d781063c606e87c0feb5bbc5bd33c7d9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/034-tach-02.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Trong mọi hoàn cảnh, Chúa muốn bênh vực người nghèo",
+       "sha256": "9938476fcc9b50864c10fffd2f34ca7005de53047c996d38969853eeefce519e",
+       "bam_dong": "e062a7b9e252b7ac510d6f1e33e38c151695a838"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đường lối Chúa khác đường lối loài người",
+     "giai_thich": "Phán quyết của Chúa làm người nghe bất ngờ: người bị khinh được tha. Lòng thương xót của Chúa là chỗ tựa cho người không còn gì để cậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 35, 15b-17. 20-22a",
+       "doan": "firstReading",
+       "trich": "Người nhậm lời kẻ bị áp bức kêu cầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/042.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Một đường lối công minh và khác với suy nghĩ của con người",
+       "sha256": "2fb6a7e8e5bbe0e147985cba978503ce9169ac8c4f7fea51cf09bfcef3833af2",
+       "bam_dong": "cb041447bdb8b1e5afc97fa8755533810b3d8d04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/027.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiên Chúa không khinh thị một ai.",
+       "sha256": "2094b80792d7f08c41cf06c0f9915cdcff686658ef5c094105337454b8df7d92",
+       "bam_dong": "8bb86578fe6c7d1a7f65ae2790abc08a677e5a8c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tiếng kêu của ai quanh tôi đang cần được lắng nghe?",
+   "su_diep": "Chúa nghe tiếng người bé mọn, và muốn chúng ta cũng biết lắng nghe họ.",
+   "ap_dung": [
+    "Thăm hỏi một người đang cô thế hay bị lãng quên.",
+    "Sửa lại một cách cư xử thiếu công bằng với người dưới quyền.",
+    "Cầu nguyện cho những người bị áp bức."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đã giữ vững đức tin",
+   "chu_de": "Công chính là ơn Chúa ban",
+   "loi_chua_nen": {
+    "ref": "2 Tm 4, 6-8. 16-18",
+    "doan": "secondReading",
+    "trich": "Cha đã chiến đấu trong trận chiến chính nghĩa, đã chạy đến cùng đường và đã giữ vững đức tin"
+   },
+   "luan_de": "Cuối đời, thánh Phaolô nhìn lại chặng đường đã chạy. Ngài nói về chiến đấu và triều thiên, nhưng không kể công như người Pharisêu: mọi sức mạnh đều đến từ Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ biệt phái đến người được thương xót",
+     "giai_thich": "Phaolô từng tự hào về việc giữ luật, rồi được Chúa quật ngã và xót thương. Nơi ngài ta thấy cả hai nhân vật của dụ ngôn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/040.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nơi Phaolô đã có cả hai con người : Một biệt phái và một thu thuế.",
+       "sha256": "d39f6339ae749f64d26744f54dc44788575284c1df6c2a141c98a45acff3c222",
+       "bam_dong": "9105e9213cacd8544de15fdbe7093bc6f97e78e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/041.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Ơn hoán cải luôn đi liền với sự biến đổi.",
+       "sha256": "7953d89911b104ed82098b6648c869c7b6c80976a95eb41315b9349af37595fc",
+       "bam_dong": "876335a174b3299a273bb93059e64a2aa8b91c1a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quy mọi sự về Đấng ban sức mạnh",
+     "giai_thich": "Phaolô nhắc đến thành quả của mình, nhưng nhìn nhận chính Chúa làm nên. Người khiêm nhường không phủ nhận việc tốt, chỉ trả nó về đúng nguồn.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4, 6-8. 16-18",
+       "doan": "secondReading",
+       "trich": "Nhưng Chúa đã phù hộ cha và ban sức mạnh cho cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/030.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thế nhưng, khác với đồng môn xưa, Người qui hướng tất cả về Thiên Chúa",
+       "sha256": "cd6e5e70c40053738deb5ea4c25ce41258738dd425cbd005410e540352725911",
+       "bam_dong": "c83cbafa7942ff2335540cadbc89e954c8f3d9d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/042.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "nhưng còn tiếp thêm sức mạnh",
+       "sha256": "2fb6a7e8e5bbe0e147985cba978503ce9169ac8c4f7fea51cf09bfcef3833af2",
+       "bam_dong": "4235cfb20339e49d2bb900484d5165f93d239cc1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được công chính hóa, không tự công chính",
+     "giai_thich": "Không ai tự làm cho mình nên công chính bằng thành tích. Công chính là quà tặng Chúa trao cho người biết đón nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 18, 9-14",
+       "doan": "gospel",
+       "trich": "người này ra về được khỏi tội, còn người kia thì không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/027.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "con người không bao giờ là một \"người công chính\" mà là một \"người được công chính hóa\"",
+       "sha256": "2094b80792d7f08c41cf06c0f9915cdcff686658ef5c094105337454b8df7d92",
+       "bam_dong": "ec3bed0dec804933ce20f756affcd9f9a8bb5be9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/026.md",
+       "dong": [
+        99,
+        99
+       ],
+       "trich": "sự công chính là một ân huệ Chúa ban",
+       "sha256": "2ad5a8e5b4b3b27b0bd341803e48afec991203763736ba81df409d8a78e5c220",
+       "bam_dong": "5444bfc8968bd2ae7bb756637100f253e49d11a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/014.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "vì sự công chính không phải do những công việc mình làm, mà là do ơn Chúa ban",
+       "sha256": "73e85dd409897d5548ec6c660f9e1f752cb2fca6ac8115b8d8ee5401e6f95945",
+       "bam_dong": "210156b14db9babccc3d52207fa8f2464d3bf9b3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vẫn chiến đấu từng ngày",
+     "giai_thich": "Tin vào ơn Chúa không làm ta buông xuôi. Ơn tha thứ thúc đẩy ta đứng dậy, sống trung thành cho đến cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/040.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Bên cạnh thái độ phô trương của người biệt phái",
+       "sha256": "d39f6339ae749f64d26744f54dc44788575284c1df6c2a141c98a45acff3c222",
+       "bam_dong": "6f472a55dce43cd448aafe061030fd21dc9613a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/034.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Tình thương của Thiên Chúa là tình thương nhưng không, ai xin thì được",
+       "sha256": "4a29845996e37dcc5c2605ec6622c29d0a6b19d1f217709d6b3b3e86ed8952a4",
+       "bam_dong": "90964432aeb604954b2d0b43cd24556a4fbae334"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi làm được điều tốt, tôi nhận đó là công của mình hay là ơn Chúa?",
+   "su_diep": "Triều thiên công chính dành cho người trung thành và biết cậy vào ơn Chúa.",
+   "ap_dung": [
+    "Cuối ngày, kể lại một ơn Chúa giúp mình làm được việc tốt.",
+    "Kiên trì giữ một việc đạo đức đang dễ bỏ dở.",
+    "Đọc lại 2 Tm 4 và xin ơn bền đỗ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người Pharisêu trong chính tôi",
+   "chu_de": "Xét mình trước tính tự mãn",
+   "loi_chua_nen": {
+    "ref": "Lc 18, 9-14",
+    "doan": "gospel",
+    "trich": "Vì tất cả những ai tự nâng mình lên, sẽ bị hạ xuống, và ai hạ mình xuống, sẽ được nâng lên"
+   },
+   "luan_de": "Nghe dụ ngôn, ai cũng muốn đứng về phía người thu thuế. Nhưng chỉ cần nghĩ “may quá, mình không như ông Pharisêu” là ta đã đứng đúng chỗ của ông.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chủ nghĩa Pharisêu vẫn còn sống",
+     "giai_thich": "Nó ẩn trong những phán đoán hằng ngày: chê người này, hơn người kia, chắc mình đúng. Hãy đọc dụ ngôn cho chính mình trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/027.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Không, chủ nghĩa Pharisêu không chết !",
+       "sha256": "2094b80792d7f08c41cf06c0f9915cdcff686658ef5c094105337454b8df7d92",
+       "bam_dong": "bee7a5f1b4ee0d11958f0fb57cc02916ef95e59a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/036.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "anh vừa mắc cái tội phô trương",
+       "sha256": "d78b0d40a2d6476d23ae9c6d70dcf5c175150ca3a443771a11d2010b14b8d4a7",
+       "bam_dong": "683c3ca7946045047038912c2cee18952a454e8d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cẩn thận với thành tích đạo đức",
+     "giai_thich": "Việc tốt là đáng làm, nhưng dễ thành điểm tựa để khinh người. Khi đó cầu nguyện mất đi sự gặp gỡ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/015.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "cần coi chừng khuynh hướng pharisêu",
+       "sha256": "9da2da060c563b81880c7adbf7073cd7008b58a7a6b2dc27b2039ba93494061a",
+       "bam_dong": "b4da513d4a68eb45447a3a279944cfead7cafa33"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "cầu nguyện không còn là cuộc gặp gỡ với Thiên Chúa",
+       "sha256": "a9d921f8e05914e4bae77f4b5a00d46efdcd2a183d3e4d843ac1060e5a0fcee8",
+       "bam_dong": "0178fd8a2332f0f9eceed32f897e95c18d7ae025"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Học cả hai, bỏ phô trương",
+     "giai_thich": "Nên giữ sự trung thành với giới răn như người này, và lòng thống hối như người kia. Điều phải bỏ là khoe khoang và coi thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/036.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hãy cố gắng làm điều đẹp lòng Chúa, nhưng đừng phô trương.",
+       "sha256": "d78b0d40a2d6476d23ae9c6d70dcf5c175150ca3a443771a11d2010b14b8d4a7",
+       "bam_dong": "91d8fbf12a0776920c324d7aa6047b8b5207c569"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/029.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Ông hết khiêm tốn khi hãnh diện về những việc đã làm",
+       "sha256": "665a064704c897c33621b32a4243ad008922ec033459ff7eb832c53cb022cb05",
+       "bam_dong": "6f11251488e9c674c0c9a87c5169f698da068a3a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến nhà thờ vì cần được chữa lành",
+     "giai_thich": "Cộng đoàn không phải chỗ của người hoàn hảo mà của người cần Chúa. Nhận vậy, ta sẽ đón nhau với lòng cảm thông.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/026.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "Chúng ta đến nhà thờ không phải vì chúng ta xứng đáng mà vì chúng ta cần.",
+       "sha256": "2ad5a8e5b4b3b27b0bd341803e48afec991203763736ba81df409d8a78e5c220",
+       "bam_dong": "c7a5f5b3a477b453d7665ed82d7dfb0a1423a28d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/031.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Chẳng một ai trong chúng ta là hoàn hảo trước mặt Thiên Chúa.",
+       "sha256": "9731b4efc652befe7336a2afd9495e861f0defb8db988aca62d1a600afae09b9",
+       "bam_dong": "2d18aa7eaa15bba71bd95dd1e723c6af75f4cbde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-C/001.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Chúa chằng cần công trạng nhưng cần tấm lòng khiêm cung của tôi.",
+       "sha256": "048e13ff20f74e456fb6351199dfa9a313a26a86c9dbbc14e03bd143c2598166",
+       "bam_dong": "a05772d643f11e26ef46a05cbb9fa914198daa5b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi thường tự cho mình hơn người khác ở điểm nào?",
+   "su_diep": "Muốn được Chúa nâng lên, hãy thôi nâng mình trên anh em.",
+   "ap_dung": [
+    "Nhịn một lời chê bai trong tuần.",
+    "Nhìn ra một điều hay nơi người mình vốn coi thường.",
+    "Đón tiếp người ít đến nhà thờ mà không xét đoán."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5300-C/loi-chua.json",
+  "sha256": "3ccd74d79eeece88ec97f218c2e9e92145de690b4be1bd41c9e9f974dab1989c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 21,
+  "van_tay": "c67c2f2f0743799a1d8d63b2e7822250a79c967648bb27398557bb3077b9e718"
+ },
+ "van_tay_nguon": "da8256cd20f684179b0013ce5cd2be33ed40cfd20e534f236ead7fef9d2c7551",
+ "ghi_luc": "2026-12-29T04:14:40.058Z"
+}
