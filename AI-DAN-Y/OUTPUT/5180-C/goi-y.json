@@ -1,0 +1,916 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5180-C",
+ "celebrationCode": "5180",
+ "ten_le": "Chúa Nhật XVIII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5180-C/003.md",
+   "ly_do": "trùng 98% với 013-tach-07"
+  },
+  {
+   "duong_dan": "5180-C/013-tach-04.md",
+   "ly_do": "bàn về Chúa Biến Hình, không thuộc bài đọc"
+  },
+  {
+   "duong_dan": "5180-C/021.md",
+   "ly_do": "trùng 99% với 013-tach-06"
+  },
+  {
+   "duong_dan": "5180-C/031.md",
+   "ly_do": "trùng 100% với 013"
+  },
+  {
+   "duong_dan": "5180-C/032.md",
+   "ly_do": "trùng 99% với 013-tach-05"
+  },
+  {
+   "duong_dan": "5180-C/033.md",
+   "ly_do": "trùng 98% với 013-tach-08"
+  },
+  {
+   "duong_dan": "5180-C/034.md",
+   "ly_do": "trùng 100% với 013-tach-04"
+  },
+  {
+   "duong_dan": "5180-C/035.md",
+   "ly_do": "trùng 100% với 013-tach-03"
+  },
+  {
+   "duong_dan": "5180-C/044.md",
+   "ly_do": "bàn về Chúa Biến Hình, không thuộc bài đọc"
+  },
+  {
+   "duong_dan": "5180-C/053.md",
+   "ly_do": "trùng 99% với 013-tach-09"
+  },
+  {
+   "duong_dan": "5180-C/054.md",
+   "ly_do": "trùng 99% với 013-tach-02"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Giữ mình khỏi mọi tham lam",
+   "chu_de": "Của cải không bảo đảm sự sống; hy vọng của ta vượt quá đời này",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 13-21",
+    "doan": "gospel",
+    "trich": "Các ngươi hãy coi chừng, giữ mình tránh mọi thứ tham lam"
+   },
+   "luan_de": "Lòng tham hứa một sự an toàn nó không giữ được; người Kitô hữu đặt hy vọng nơi sự sống đang ẩn giấu với Đức Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tham lam khác với có của",
+     "giai_thich": "Của cải để dùng; lòng tham làm ta mất mức độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 13-21",
+       "doan": "gospel",
+       "trich": "vì chẳng phải sung túc mà đời sống được của cải bảo đảm cho đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/026.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Có của không phải là tội, nhưng tham của thì thành tội.",
+       "sha256": "306f36cf8eeae4befc3c0b020f515409e09065ca6e89d23af5664169d2e1cbeb",
+       "bam_dong": "310a25d862ef5b896ccf6372ae0262bcf1d5e765"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/049.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "lòng tham đã trở nên một thành phần của con người",
+       "sha256": "5ada2cb5a64de412519776a7576bf95a7a7a3088d2adc86cffe357c9e52f2195",
+       "bam_dong": "86c756c9293b21025b455a3ac696d538c218ebbc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2535-2540, 2547, 2728",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không mua thêm được một giờ",
+     "giai_thich": "Giàu đến đâu cũng không định được ngày mình ra đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 13-21",
+       "doan": "gospel",
+       "trich": "Hỡi kẻ ngu dại, đêm nay người ta sẽ đòi linh hồn ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cuộc sống con người không tùy thuộc vào của cải",
+       "sha256": "27a1b7fad231184653fd6a681a72dea618731f8636ea4c3a9ad9f7d7fe22be17",
+       "bam_dong": "9defc74f9b1941bdbea7990f4a1b5d0155d3d5d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/027.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "sự sống của một con người không phụ thuộc vào những của cải của người ấy",
+       "sha256": "941c273c1dc53593fee0ab15f5da91de3b7fa79311cf3b684e8ca18dd9fea756",
+       "bam_dong": "6144a561169067e503e11b9bdc379e6ce10e9fa7"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2535-2540, 2547, 2728",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời người không khép lại ở đây",
+     "giai_thich": "Vận mệnh của ta còn một chặng sau, và chặng ấy là chính yếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3, 1-5, 9-11",
+       "doan": "secondReading",
+       "trich": "Khi Ðức Kitô là sự sống anh em xuất hiện, bấy giờ anh em sẽ xuất hiện với Người trong vinh quang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/027.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "con người không hoàn tất ở trần gian này",
+       "sha256": "941c273c1dc53593fee0ab15f5da91de3b7fa79311cf3b684e8ca18dd9fea756",
+       "bam_dong": "312e2acce83411775a37ecc9247f0f36bda7b7e8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/029.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "vận mệnh của con người không hoàn thành ở trần gian này",
+       "sha256": "741c150c6193f942d93938659cfff5a717777a8ba71264a057219dcd22aae5e5",
+       "bam_dong": "0ec151cd4dead1a8ad69032c975ce1f40081b2d4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "661, 1042-1050, 1821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mong đợi điều bền vững",
+     "giai_thich": "Hy vọng trời cao giúp dùng của đời này cho đúng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3, 1-5, 9-11",
+       "doan": "secondReading",
+       "trich": "anh em hãy tìm những sự trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-03.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "cuộc sống viên mãn mai hậu là mục đích",
+       "sha256": "496d36ab7d1c87bf1aba23b8750eacf2eb824cbd3d06339aa0bf9d02cb817a1f",
+       "bam_dong": "2d97fc75c9a0e6fb8f446299160057dec1e299f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/048.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Thiên Chúa lại cần đến để đỗ tràn nơi chúng ta vinh quang vĩnh cửu",
+       "sha256": "dfbf87a3d9edb45d105365d0db2072327f811bbf1a663b823ae95f1c1f36973b",
+       "bam_dong": "7192bb1529d5b308489b90abad29390db6b0bec5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "661, 1042-1050, 1821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nỗi lo nào đang chiếm chỗ niềm hy vọng của tôi?",
+   "su_diep": "Sự sống không nằm trong kho lẫm.",
+   "ap_dung": [
+    "Ghi lại một khoản chi vì ham hơn vì cần.",
+    "Mỗi tối đọc lại Cl 3, 1-4.",
+    "Cho đi một món đang cất mà không dùng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hư không và điều còn lại",
+   "chu_de": "Nhận ra cái chóng qua để tìm nơi nương tựa",
+   "loi_chua_nen": {
+    "ref": "Gv 1, 2; 2, 21-23",
+    "doan": "firstReading",
+    "trich": "hư không trên các sự hư không, và mọi sự đều hư không"
+   },
+   "luan_de": "Sách Giảng Viên không bảo ta buông xuôi: lời ấy gỡ ảo tưởng để ta tìm được chỗ đứng vững.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Công lao trao tay người khác",
+     "giai_thich": "Vất vả cả đời rồi cũng để lại hết.",
+     "kinh_thanh": [
+      {
+       "ref": "Gv 1, 2; 2, 21-23",
+       "doan": "firstReading",
+       "trich": "rồi phải để sự nghiệp lại cho người ở nhưng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-05.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Quả là phù vân tiếp nối phù vân",
+       "sha256": "ccd73948c744a7179166931bdf45793fc49b3d0718ad8f29bce2534fc660ca08",
+       "bam_dong": "b24bd4c7b32d5be67246b0a3c22ace0363b09237"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "sự phong phú của sự sống trần thế hết sức bấp bênh",
+       "sha256": "a0d6979c1fbbdc9490a77d2a575c57ee421910c7e9efa57fb2c527d3f81ab606",
+       "bam_dong": "41b14808fe80fd8421763c9ba9403e2fc806abf8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ra đi với tay trắng",
+     "giai_thich": "Cái chết trả mọi thứ về đúng chỗ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/045.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Trần trụi sinh ra từ lòng mẹ, con người sẽ trần trụi trở về lòng đất.",
+       "sha256": "6a4d4016a8a1515b962c8779863d9b7f40efbec284f5936c92f64571f8afeaae",
+       "bam_dong": "2b4f7263daa2945ced7680cad8bed4404f1c195e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/005.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "chúng ta đành phải ra đi với hai bàn tay trắng",
+       "sha256": "2c535a5dcc31a7e8c8c9755cd2b23dbcf8db5dde5d4bc2b90acf4c33c03f4d55",
+       "bam_dong": "4b01f92f576cc9dc397b3287d9c6c7dfeac3c66d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Một chỗ dựa duy nhất",
+     "giai_thich": "An toàn thật ở nơi Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 94, 1-2. 6-7. 8-9",
+       "doan": "psalms",
+       "trich": "hãy hoan hô Ðá Tảng cứu độ của ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/038.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sự an toàn chỉ có thể được tìm thấy trong Chúa.",
+       "sha256": "c6392419df8084c796867d60e9909885c07f5ddb3de3c9890571a60a043c404e",
+       "bam_dong": "7d29a00bfbfbe0320d6b203c7ccf3cf63972debd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-07.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chúng ta chỉ có một điểm tựa duy nhất là chính Thiên Chúa",
+       "sha256": "2785557b835f6800fcd84cc5c3c0251276b7b0fd8a6ea083af0347a150060432",
+       "bam_dong": "91210ded15c7ce1ac0936eb6336294771a38f8a2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chăm sóc linh hồn",
+     "giai_thich": "Đời sống bên trong cần được nuôi như thân xác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "con người cần có một đời sống tâm linh phát triển",
+       "sha256": "a0d6979c1fbbdc9490a77d2a575c57ee421910c7e9efa57fb2c527d3f81ab606",
+       "bam_dong": "0587a6f97e5559920de74b5cccbb9aee8eb62275"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "hãy biết lo sợ mất đi người bạn thứ nhất, mất đi linh hồn chúng ta",
+       "sha256": "6469375b8996b6f8b0f3df52ccc9c4d3bfb62b6ac3414853fa7f630fe403cdff",
+       "bam_dong": "54b93cfedded03bdf6c5af6fda9d98799577a2e9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nếu mất điều đang cậy dựa, tôi còn gì?",
+   "su_diep": "Phù vân không đáng sợ khi ta đã có Đá Tảng.",
+   "ap_dung": [
+    "Dành mười phút thinh lặng mỗi ngày.",
+    "Sắp lại thời giờ cho kinh nguyện và gia đình.",
+    "Nhắc mình: hôm nay là quà, không phải của riêng."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người phú hộ chỉ nói với mình",
+   "chu_de": "Khép lòng với Thiên Chúa và tha nhân",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 13-21",
+    "doan": "gospel",
+    "trich": "Tôi sẽ làm gì đây, vì tôi còn chỗ đâu mà tích trữ hoa lợi?"
+   },
+   "luan_de": "Trong dự tính của ông phú hộ không có ai khác ngoài ông: đó là cái nghèo sâu nhất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cuộc độc thoại",
+     "giai_thich": "Toàn là tôi và của tôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 13-21",
+       "doan": "gospel",
+       "trich": "phá các kho lẫm của tôi mà xây những cái lớn hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/027.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đức Giêsu lên án ông ta, nhấn mạnh vào tính ích kỷ",
+       "sha256": "941c273c1dc53593fee0ab15f5da91de3b7fa79311cf3b684e8ca18dd9fea756",
+       "bam_dong": "bc960a6a2d7507a7309b91c049112ca03a649462"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/047.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Vì ông hoàn toàn độc thoại",
+       "sha256": "ab146b72d92ee059cfed2f84cec8546fe8164f8d032f9d622ebedc314e9f2989",
+       "bam_dong": "a128de2767d53c02d6ed961ab42c13e07bd311ab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quên giờ chết",
+     "giai_thich": "Tính được nhiều năm mà không tính được đêm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 13-21",
+       "doan": "gospel",
+       "trich": "ngươi có nhiều của cải dự trữ cho nhiều năm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/050.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Ông hoàn toàn không nghĩ tới cái chết, tới cuộc sống mai hậu.",
+       "sha256": "30a15044a14f19b797d245997ef84a9b0711a4ff61b44e2a7a8e8ff477e75404",
+       "bam_dong": "7bbba8cfbffc5cb82a62f3c5d8365757aeba77b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/040.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Người nào không hề nghĩ rằng có một thế giới bên kia",
+       "sha256": "b42abc207aff66ab74cdaa350628f9512b36b670f93243754f52bac453e41c62",
+       "bam_dong": "3320c6ad8efef3e839a9eace5f2b73eea7c5554b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lửa càng chất càng cháy",
+     "giai_thich": "Lòng muốn không có điểm dừng làm mất điều quý nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/038.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Sự tham lam như ngọn lửa, càng nhiều củi chất vào thì nó càng cháy mau hơn.",
+       "sha256": "c6392419df8084c796867d60e9909885c07f5ddb3de3c9890571a60a043c404e",
+       "bam_dong": "41d9645347de172ee6496049e800e40c1e8a4f23"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/039.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Anh đã bỏ mất những điều quan trọng nhất trong cuộc đời.",
+       "sha256": "79732293365d73783b9306cc4c0fbc4f34fec7d1c112573b95ef23def5c64087",
+       "bam_dong": "8d0eef77f0cd7cb3c8cfaf704ce5541cfe1493a9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Anh em chia lìa vì của",
+     "giai_thich": "Gia tài có thể xé nát tình nhà.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 13-21",
+       "doan": "gospel",
+       "trich": "xin Thầy bảo anh tôi chia gia tài cho tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-07.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "đến chỗ mất đi tình nghĩa",
+       "sha256": "2785557b835f6800fcd84cc5c3c0251276b7b0fd8a6ea083af0347a150060432",
+       "bam_dong": "53bbfe107446e38f997bd7c8c12d8b1746f051f6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-08.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "giầu bạc nhưng nghèo tình",
+       "sha256": "bceaa9e56cf443dac26cadad54d17cc1a1008c1aa49c93750776eb97f2162a3f",
+       "bam_dong": "51aaa8671e0a277ffe2565372aac8f38490e7452"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong dự tính sắp tới của tôi có chỗ cho ai?",
+   "su_diep": "Kho đầy mà lòng khép thì vẫn là nghèo.",
+   "ap_dung": [
+    "Hỏi ý kiến người nhà trước một dự tính lớn.",
+    "Làm hoà chuyện tiền bạc với một người thân.",
+    "Bớt một giờ làm thêm để ở với gia đình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Làm giàu trước mặt Thiên Chúa",
+   "chu_de": "Của cải trở thành phương tiện yêu thương",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 13-21",
+    "doan": "gospel",
+    "trich": "Vì kẻ tích trữ của cải cho mình mà không làm giàu trước mặt Chúa thì cũng vậy"
+   },
+   "luan_de": "Chúa không kết án việc làm ăn; Người hỏi của cải ấy đang phục vụ ai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chia cho người thiếu",
+     "giai_thich": "Điều cho đi là điều còn lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/045.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "đem chia sẻ cho anh em đồng loại đói khát",
+       "sha256": "6a4d4016a8a1515b962c8779863d9b7f40efbec284f5936c92f64571f8afeaae",
+       "bam_dong": "b3498352c8696a0acdbf63c5058609836d062503"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/026.md",
+       "dong": [
+        98,
+        98
+       ],
+       "trich": "sử dụng đúng những tiền bạc mà Chúa đã ban",
+       "sha256": "306f36cf8eeae4befc3c0b020f515409e09065ca6e89d23af5664169d2e1cbeb",
+       "bam_dong": "1b9669b4e45c4cd5c090f9bcc91c85b46bd7faa0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công lý chứ không chỉ lòng tốt",
+     "giai_thich": "Người nghèo có phần trong của cải thế giới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/052.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Việc chia sẻ với những người cùng khổ là một đòi hỏi của công lý",
+       "sha256": "b8e618a30ff20b5060852773d1938e98cfd204159276b897062cd81a31fee35d",
+       "bam_dong": "a23f8bcb96bc1a87ce8ede07602ba8d4295afe85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/046.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "cần phải kêu gọi tình liên đới nhân loại",
+       "sha256": "8d21cd5eb4e3e2a206371ad5b39da79a555ff2e7598d736591e02df10bfc9768",
+       "bam_dong": "6ff8c37eb01950907251faecf9e4d95771092d25"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đầy tớ, không phải ông chủ",
+     "giai_thich": "Tiền có giá khi nó làm điều cao hơn chính nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/036.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nó chỉ là phương tiện, một khí cụ, một đồ dùng",
+       "sha256": "27a1b7fad231184653fd6a681a72dea618731f8636ea4c3a9ad9f7d7fe22be17",
+       "bam_dong": "73d8f73a743214f1d31f4526ab1f469aabfd218b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/041.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nhưng chỉ để mua, để làm những gì cao quí hơn nó",
+       "sha256": "d1626a4caaee1512b32b0bfa430054afcedd8c411e0d6a6662de823fb5c15c5f",
+       "bam_dong": "cdea3b5f1066faed343f74a28e55cbedc1d79337"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón nhận như quà tặng",
+     "giai_thich": "Người biết mình được ban thì dễ cho đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/048.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "mọi sự đều là hổng ân",
+       "sha256": "dfbf87a3d9edb45d105365d0db2072327f811bbf1a663b823ae95f1c1f36973b",
+       "bam_dong": "0f0e27a17cdad1d958277284c61f353af14575d7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/038.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Cuộc sống là quà tặng để ta đón nhận với lòng biết ơn",
+       "sha256": "c6392419df8084c796867d60e9909885c07f5ddb3de3c9890571a60a043c404e",
+       "bam_dong": "968a7ad88265b3c571a4ad2f7bcc7f8b8fc027df"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tháng này đồng tiền của tôi đã làm ai bớt khổ?",
+   "su_diep": "Giàu trước mặt Chúa là giàu lòng.",
+   "ap_dung": [
+    "Để riêng một phần thu nhập để chia sẻ.",
+    "Thăm một gia đình khó khăn.",
+    "Trả công bằng và đúng hạn cho người làm cho mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Mặc lấy con người mới",
+   "chu_de": "Sống lại với Đức Kitô thì tìm sự trên trời",
+   "loi_chua_nen": {
+    "ref": "Cl 3, 1-5, 9-11",
+    "doan": "secondReading",
+    "trich": "anh em hãy lột bỏ người cũ cùng các việc làm của nó, và mặc lấy người mới"
+   },
+   "luan_de": "Phép Rửa đổi hướng cả đời sống: tham lam, gian dối phải lùi để Đức Kitô là tất cả.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự sống ẩn giấu",
+     "giai_thich": "Cái quý nhất của ta không ai thấy và không ai lấy được.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3, 1-5, 9-11",
+       "doan": "secondReading",
+       "trich": "sự sống anh em được ẩn giấu với Ðức Kitô trong Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/045.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "sẽ có được một sức sống mới giấu kín với Ðức Kitô trong Thiên Chúa",
+       "sha256": "6a4d4016a8a1515b962c8779863d9b7f40efbec284f5936c92f64571f8afeaae",
+       "bam_dong": "79e7d399546439b3c2b90cc4d6c51175113aab7c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/052.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "cuộc sống chúng ta tiềm tàng với Ðức Kitô nơi Thiên Chúa",
+       "sha256": "b8e618a30ff20b5060852773d1938e98cfd204159276b897062cd81a31fee35d",
+       "bam_dong": "4ed1106e4605806f0f3b47a91a33544a954a9f9b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dứt khoát với người cũ",
+     "giai_thich": "Hà tiện cũng là thờ ngẫu tượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3, 1-5, 9-11",
+       "doan": "secondReading",
+       "trich": "hà tiện, tức là sự thờ phượng thần tượng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-09.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "hãy hủy diệt nơi bản tính mình những gì gắn liền với mặt đất này",
+       "sha256": "0344882428fd25ee5d3ac130760137b5650d4430f83a385f505bcb7a46dc6084",
+       "bam_dong": "eb7300c50c049c12de85061527bf6f59bde52de1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/047.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chúng ta phạm tội tôn thờ ngẫu tượng",
+       "sha256": "ab146b72d92ee059cfed2f84cec8546fe8164f8d032f9d622ebedc314e9f2989",
+       "bam_dong": "13db0157a2350a20c89420876e2a619e8ee55d18"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không còn ngăn cách",
+     "giai_thich": "Người mới nhận ra anh em nơi mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 3, 1-5, 9-11",
+       "doan": "secondReading",
+       "trich": "mọi sự và trong mọi sự có Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/046.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Ðức Kitô đã trở thành mối giây liên kết tất cả loài người.",
+       "sha256": "8d21cd5eb4e3e2a206371ad5b39da79a555ff2e7598d736591e02df10bfc9768",
+       "bam_dong": "4af4a24f0bc4411dcc25a7e63877b6f687d3f604"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/006.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "một khi ta lo thực hành lời Thánh Phaolô dạy",
+       "sha256": "b486551e7bb9227fee2a7fc6791e030a5b677c292afae40b73f7f0db91eb34b9",
+       "bam_dong": "0c063b5e0d6447707bcc20a9c9bd43d3ca002a91"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nuôi bằng Lời và cầu nguyện",
+     "giai_thich": "Người mới cần lương thực mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 94, 1-2. 6-7. 8-9",
+       "doan": "psalms",
+       "trich": "Ước chi hôm nay các bạn nghe tiếng Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/047.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Lương thực chúng ta và ông phú hộ cần ăn để được sống đó là Lời Chúa.",
+       "sha256": "ab146b72d92ee059cfed2f84cec8546fe8164f8d032f9d622ebedc314e9f2989",
+       "bam_dong": "b3e0c5e3485c1ba99fe47848e21e64b515b7315e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-C/013-tach-05.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "Đó là cầu nguyện.",
+       "sha256": "ccd73948c744a7179166931bdf45793fc49b3d0718ad8f29bce2534fc660ca08",
+       "bam_dong": "d3b023de0da18153dbe04220b97ff6cab53d26b9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nết cũ nào tôi còn giữ trong kho?",
+   "su_diep": "Đã sống lại với Đức Kitô thì lòng phải hướng lên.",
+   "ap_dung": [
+    "Bỏ một thói gian dối nhỏ trong việc mua bán.",
+    "Đọc Lời Chúa mỗi ngày trước khi lo việc.",
+    "Xét mình về tính hà tiện."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5180-C/loi-chua.json",
+  "sha256": "048c9adc160d7b855e79c52532636fc7a96e9438ceb8dfaa75d1139fd3f0ebd8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 43,
+  "so_doc_lap": 34,
+  "van_tay": "d26c8b4e895ea0d3f25ca48ccfd8a4820d46029d7c1240f7c68e4131c933e885"
+ },
+ "van_tay_nguon": "991d58b97cbda0eac73f1641c3d50022d8eea3d5814c586dcc097b2176265411",
+ "ghi_luc": "2026-12-29T03:34:29.538Z"
+}
