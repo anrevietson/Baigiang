@@ -1,13 +1,14 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T02:59:08.598Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T03:07:02.165Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ⬜ Chưa làm 48 · ✅ Xong 544.
+Tổng 592 thư mục mã lễ: 🛠️ Đang làm 9 · ✅ Xong 545 · ⬜ Chưa làm 38.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
 | Mã lễ | Tên lễ | Trạng thái | Gợi ý | Luận điểm | Bài đã đọc | Duyệt | Ghi lúc |
 |---|---|---|---|---|---|---|---|
+| 02512 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 1010-A | Chúa Nhật I Mùa Vọng — Năm A | ✅ Xong | 5 | 21 | 110 | da-duyet: 5 | 2026-12-11 |
 | 1010-B | Chúa Nhật I Mùa Vọng — Năm B | ✅ Xong | 3 | 9 | 60 | da-duyet: 3 | 2026-12-11 |
 | 1010-C | Chúa Nhật I Mùa Vọng — Năm C | ✅ Xong | 4 | 16 | 47 | da-duyet: 4 | 2026-12-11 |
@@ -119,6 +120,8 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3064 | Thánh lễ Tiệc Ly | ✅ Xong | 5 | 20 | 84 | da-duyet: 5 | 2026-12-15 |
 | 3065 | Thứ Sáu Tuần Thánh | ✅ Xong | 5 | 21 | 73 | da-duyet: 5 | 2026-12-15 |
 | 3066-A | Vọng Phục Sinh | ✅ Xong | 5 | 20 | 9 | da-duyet: 5 | 2026-12-27 |
+| 3066-B | Canh Thức Vượt Qua — Năm B | ✅ Xong | 2 | 8 | 2 | draft: 2 | 2026-12-29 |
+| 3066-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4010-A | Chúa Nhật Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 59 | da-duyet: 5 | 2026-12-27 |
 | 4010-B | Chúa nhật Phục Sinh | ✅ Xong | 5 | 24 | 38 | da-duyet: 5 | 2026-12-15 |
 | 4010-C | Chúa Nhật Phục Sinh | ✅ Xong | 5 | 23 | 24 | da-duyet: 5 | 2026-12-28 |
@@ -173,6 +176,9 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 4064 | Thứ Năm tuần VI Phục Sinh | ✅ Xong | 4 | 19 | 15 | da-duyet: 4 | 2026-12-17 |
 | 4065 | Thứ Sáu tuần VI Phục Sinh | ✅ Xong | 5 | 22 | 28 | da-duyet: 5 | 2026-12-17 |
 | 4066 | Thứ Bảy tuần VI Phục Sinh | ✅ Xong | 5 | 21 | 23 | da-duyet: 5 | 2026-12-17 |
+| 4070-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4070-B |  | 🛠️ Đang làm |  |  |  |  |  |
+| 4070-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 4071 | Thứ Hai tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 29 | da-duyet: 5 | 2026-12-17 |
 | 4072 | Thứ Ba tuần VII Phục Sinh | ✅ Xong | 5 | 22 | 15 | da-duyet: 5 | 2026-12-17 |
 | 4073 | Thứ Tư tuần VII Phục Sinh | ✅ Xong | 5 | 23 | 19 | da-duyet: 5 | 2026-12-17 |
@@ -219,6 +225,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5045-I-II | Thứ Sáu Tuần IV Mùa Thường Niên | ✅ Xong | 5 | 16 | 13 | da-duyet: 5 | 2026-12-10 |
 | 5046-I-II | Thứ Bảy tuần 4 Thường Niên | ✅ Xong | 5 | 17 | 14 | da-duyet: 5 | 2026-12-26 |
 | 5050-A | Chúa Nhật V Thường Niên — Năm A | ✅ Xong | 5 | 20 | 47 | da-duyet: 5 | 2026-12-27 |
+| 5050-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5050-C | Chúa Nhật 5 Thường Niên năm C | ✅ Xong | 5 | 19 | 30 | da-duyet: 5 | 2026-12-26 |
 | 5051-I-II | Thứ Hai tuần 5 Thường Niên | ✅ Xong | 5 | 18 | 22 | da-duyet: 5 | 2026-12-26 |
 | 5052-I-II | Thứ Ba Tuần V Mùa Thường Niên | ✅ Xong | 4 | 13 | 27 | da-duyet: 4 | 2026-12-11 |
@@ -227,6 +234,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5055-I-II | Thứ Sáu tuần 5 Thường Niên | ✅ Xong | 5 | 20 | 16 | da-duyet: 5 | 2026-12-26 |
 | 5056-I-II | Thứ Bảy tuần 5 Thường Niên | ✅ Xong | 5 | 20 | 24 | da-duyet: 5 | 2026-12-26 |
 | 5060-A | Chúa Nhật VI Thường Niên — Năm A | ✅ Xong | 5 | 18 | 29 | da-duyet: 5 | 2026-12-27 |
+| 5060-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5060-C | Chúa Nhật 6 Thường Niên – Năm C | ✅ Xong | 5 | 20 | 38 | da-duyet: 5 | 2026-12-26 |
 | 5061-I-II | Thứ Hai tuần 6 Thường Niên | ✅ Xong | 5 | 20 | 22 | da-duyet: 5 | 2026-12-26 |
 | 5062-I-II | Thứ Ba tuần 6 Thường Niên | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-12-26 |
@@ -234,6 +242,8 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5064-I-II | Thứ Năm tuần 6 Thường Niên | ✅ Xong | 5 | 18 | 26 | da-duyet: 5 | 2026-12-26 |
 | 5065-I-II | Thứ Sáu tuần 6 Thường Niên | ✅ Xong | 5 | 18 | 13 | da-duyet: 5 | 2026-12-26 |
 | 5066-I-II | Thứ Bảy tuần 6 Thường Niên | ✅ Xong | 5 | 16 | 11 | da-duyet: 5 | 2026-12-26 |
+| 5070-A |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5070-B |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5070-C | Chúa Nhật 7 Thường Niên – Năm C | ✅ Xong | 5 | 20 | 31 | da-duyet: 5 | 2026-12-26 |
 | 5071-I-II | Thứ Hai tuần 7 Thường Niên | ✅ Xong | 5 | 16 | 11 | da-duyet: 5 | 2026-12-26 |
 | 5072-I-II | Thứ Ba tuần VII Thường Niên | ✅ Xong | 5 | 23 | 13 | da-duyet: 5 | 2026-12-17 |
