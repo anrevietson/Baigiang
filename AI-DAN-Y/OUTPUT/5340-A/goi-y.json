@@ -1,0 +1,844 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5340-A",
+ "celebrationCode": "5340",
+ "ten_le": "Chúa Nhật XXXIV Thường Niên — Chúa Kitô Vua Vũ Trụ — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5340-A/003.md",
+   "ly_do": "Trùng với 062"
+  },
+  {
+   "duong_dan": "5340-A/005.md",
+   "ly_do": "Trùng với 066-tach-05"
+  },
+  {
+   "duong_dan": "5340-A/006.md",
+   "ly_do": "Trùng với 062"
+  },
+  {
+   "duong_dan": "5340-A/011.md",
+   "ly_do": "Trùng với 075"
+  },
+  {
+   "duong_dan": "5340-A/013.md",
+   "ly_do": "Trùng với 066-tach-05"
+  },
+  {
+   "duong_dan": "5340-A/015.md",
+   "ly_do": "Trùng với 066-tach-05"
+  },
+  {
+   "duong_dan": "5340-A/016.md",
+   "ly_do": "Trùng với 066-tach-06"
+  },
+  {
+   "duong_dan": "5340-A/058.md",
+   "ly_do": "Trùng với 066-tach-05"
+  },
+  {
+   "duong_dan": "5340-A/060.md",
+   "ly_do": "Trùng với 030"
+  },
+  {
+   "duong_dan": "5340-A/061-tach-02.md",
+   "ly_do": "Theo Tin Mừng Luca của năm C"
+  },
+  {
+   "duong_dan": "5340-A/066.md",
+   "ly_do": "Trùng với 083"
+  },
+  {
+   "duong_dan": "5340-A/072.md",
+   "ly_do": "Trùng với 066-tach-05"
+  },
+  {
+   "duong_dan": "5340-A/085.md",
+   "ly_do": "Bài lễ Các Thánh Tử Đạo Việt Nam"
+  },
+  {
+   "duong_dan": "5340-A/088.md",
+   "ly_do": "Bài lễ Tết"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đức Kitô Vua: khởi nguyên và cùng đích của lịch sử",
+   "chu_de": "Vương quyền, phán xét và Nước Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "1 Cr 15, 20-26. 28",
+    "doan": "secondReading",
+    "trich": "để Thiên Chúa nên mọi sự trong mọi sự"
+   },
+   "luan_de": "Ngày cuối năm phụng vụ, Hội Thánh tuyên xưng Đức Kitô là Chúa của lịch sử, Đấng sẽ đến xét xử, và xin cho Nước Người trị đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Kitô là Chúa và là Vua",
+     "giai_thich": "Người là Đầu của Thân Thể, trổi vượt trên mọi loài; người đã chịu phép Rửa được chia sẻ vương quyền ấy để quy mọi sự về Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15, 20-26. 28",
+       "doan": "secondReading",
+       "trich": "mọi người cũng sẽ được tác sinh trong Ðức Ki-tô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/002.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Người là Vua vô hình của toàn thể Hội Thánh là Thân Thể của Người",
+       "sha256": "feab31b9046a3fa1109efd5fd8155816c3d25d39e72a6bfdf38938c050aa33e6",
+       "bam_dong": "9135eba2338c3fb4c3b6599652121f1d7148edfd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "nhờ bí tích Rửa tội người giáo dân được chia sẻ quyền làm vua của Chúa Giê su",
+       "sha256": "e21eaf9bf944f7a9c0c5d54a295919b5b8c4e2c476d1ea43d3e63019464573d0",
+       "bam_dong": "3330fa7dc974f8e696d13310ed7de76b0e8967a7"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "440, 446-451, 668-672, 783, 786, 908, 2105, 2628",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức Kitô là Thẩm phán",
+     "giai_thich": "Đấng đến trong vinh quang sẽ phân định mọi đời sống theo tình yêu. Lời phán xét ấy soi sáng cách sống hiện tại chứ không nhằm gieo sợ hãi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25, 31-46",
+       "doan": "gospel",
+       "trich": "Khi Con Người đến trong vinh quang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/080.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Một vị vua của sự công minh chính trực, phân minh rõ ràng điều tốt và điều xấu",
+       "sha256": "e9585ff9c76f78839001a9659cfa48b78e02acbc1f0736cd84d82b24e549b776",
+       "bam_dong": "8b13c29400b35de0b8db3a710c0b1917b867ec49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/079.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "có ngày phán xét để sống cuộc sống hiện tại cho tốt hơn",
+       "sha256": "5e9d2412a04e5d7834d6276406e9bcaff3e51f313b75acd530c9b8252706d7fa",
+       "bam_dong": "605607f5b0caf9b9398775aa97f70bb2a5f31419"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "678-679, 1001, 1038-1041",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin cho Nước Cha trị đến",
+     "giai_thich": "Lời cầu xin Nước Chúa đi đôi với dấn thân: Chúa hiển trị trước hết nơi tâm trí và hành động, rồi qua chúng ta mà lan vào đời.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15, 20-26. 28",
+       "doan": "secondReading",
+       "trich": "Kẻ thù cuối cùng sẽ bị tiêu diệt là sự chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/049.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Trước tiên, Chúa phải hiển trị nơi tâm trí, ý chí và những hành động của chúng ta",
+       "sha256": "08cce8659645602bf8eaae5262f8224a466dab9eb0ee43c55694399bb0f39edf",
+       "bam_dong": "cef13ac79f0b7bcd194cf24977f3eabf036e7f80"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/030.md",
+       "dong": [
+        98,
+        98
+       ],
+       "trich": "Hiện thực hoá Nước Thiên Chúa tùy thuộc mỗi người chúng ta",
+       "sha256": "6490e0f8ee89fd3bd1d51acd9e935167428a623df8adb4de25b26b9cb1f55053",
+       "bam_dong": "60aebbe6fc7043fcbb08cd3ee6b125e5158870ab"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2816-2821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong tâm trí, gia đình và công việc của tôi, còn chỗ nào Đức Kitô chưa được làm Vua?",
+   "su_diep": "Đức Kitô là Chúa của lịch sử; hãy để Người hiển trị ngay từ hôm nay.",
+   "ap_dung": [
+    "Đọc chậm kinh Lạy Cha, dừng lại ở lời xin Nước Cha trị đến.",
+    "Chọn một lãnh vực đời sống để đặt lại dưới ý Chúa trong năm phụng vụ mới.",
+    "Tạ ơn vì được chia sẻ vương quyền của Đức Kitô nhờ bí tích Rửa tội."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Vị Vua chăn chiên",
+   "chu_de": "Thiên Chúa đích thân chăm sóc đoàn chiên",
+   "loi_chua_nen": {
+    "ref": "Ed 34, 11-12. 15-17",
+    "doan": "firstReading",
+    "trich": "Này chính Ta săn sóc đoàn chiên của Ta và Ta sẽ kiểm soát chúng"
+   },
+   "luan_de": "Êdêkien loan báo một vị Vua không lợi dụng đoàn chiên nhưng tự mình đi tìm, băng bó và chăm sóc từng con.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chính Chúa nhận lấy đoàn chiên",
+     "giai_thich": "Trước sự bỏ bê của các mục tử, Thiên Chúa không đứng ngoài mà tự mình chăm sóc dân Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 34, 11-12. 15-17",
+       "doan": "firstReading",
+       "trich": "Này chính Ta săn sóc đoàn chiên của Ta và Ta sẽ kiểm soát chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/083.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Ngài sẽ đích thân làm mục tử chăm sóc cho đoàn chiên mình",
+       "sha256": "300db70cfa8ddd8a4877d1f6ac6e1303cfc252fd3858ff7b58be8cfd03833192",
+       "bam_dong": "28c70b3a9c0c7e57c00d3306bc14292bc19a6d18"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đấng Thiên Sai sẽ là vua nhưng là một vua mục tử, khiêm cung, tận tụy, từ tâm",
+       "sha256": "feab31b9046a3fa1109efd5fd8155816c3d25d39e72a6bfdf38938c050aa33e6",
+       "bam_dong": "8070eeed9fe55e8776e2a20c55b088b6459e0435"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi tìm con lạc, băng bó con đau",
+     "giai_thich": "Lòng nhân hậu của Vua mục tử nhắm trước hết đến những con yếu nhất; được Người chăm sóc là điều mỗi người cần nhận ra trước khi trao đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 34, 11-12. 15-17",
+       "doan": "firstReading",
+       "trich": "Ta sẽ tìm con chiên đã mất, sẽ đem con chiên lạc về, sẽ băng bó con chiên bị thương tích"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/046.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "A most intimate portrait of the kindness and tenderness of God",
+       "sha256": "7802444e316191026858c599dcb48f119a3cafeed57a09ac9dc12f57790ee76f",
+       "bam_dong": "17a73f30146af680ec6ddb5f448e83c92583f2e7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/026.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Việc thứ nhất là khám phá và cảm nghiệm sự chăm sóc mà Thiên Chúa dành cho mình",
+       "sha256": "d55b4999ae5a4713e0347752bef5a561f8a2e5176eb013bed34b2276c39ffd16",
+       "bam_dong": "dd92f373bcae5b3bd8c5bcaa5b2d2aca94f49e80"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vua để phục vụ",
+     "giai_thich": "Vương quyền của Đức Giêsu không bắt ai hầu hạ mình; Người cúi xuống phục vụ và dạy chúng ta làm như vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 22, 1-2a. 2b-3. 5. 6",
+       "doan": "psalms",
+       "trich": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/027.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "không bắt dân phục vụ Ngài, nhưng chính Ngài phục vụ từng người dân",
+       "sha256": "031ccd470be9030a10849e701dfcf807f91e6dad32b8d29050304a80990ebca0",
+       "bam_dong": "36be5abaef233b12a551518f06bc7b399b005188"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/004.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "làm vua chính là phục vụ",
+       "sha256": "e21eaf9bf944f7a9c0c5d54a295919b5b8c4e2c476d1ea43d3e63019464573d0",
+       "bam_dong": "ed9688b507e927f782ba1e30ce45433fa4a6eac0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trách nhiệm chăm sóc được trao cho mỗi người",
+     "giai_thich": "Ai có người được giao phó cho mình đều được mời gọi xem lại cách mình chăm sóc và dẫn dắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 34, 11-12. 15-17",
+       "doan": "firstReading",
+       "trich": "Này Ta sẽ phân xử giữa con này với con khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/043.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "All are called to face up to their responsibilities",
+       "sha256": "2703c1edcf89bd06e49beb0cc4fdd227c83d81bab6cc0b7f4b7324d6fdf30a37",
+       "bam_dong": "181e26ee870b4d9f74089e925a9c711ae845530e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/066-tach-05.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nếu có thì bạn đang thi hành vai trò lãnh đạo của mình như thế nào đối với những người bạn có trách nhiệm dẫn dắt",
+       "sha256": "a1e9129f50ce4f71336db9e144446b9b98c75d67195541b07881166f5650f069",
+       "bam_dong": "f0c03a1e2b9b70ba8c1e21a2ac1fe0e8212f0e6d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai là con chiên đang lạc hay đang bị thương mà Chúa đặt gần tôi?",
+   "su_diep": "Được Vua mục tử chăm sóc, hãy chăm sóc nhau bằng trái tim của Người.",
+   "ap_dung": [
+    "Nhớ lại một lần Chúa đã tìm lại và chữa lành mình.",
+    "Chủ động hỏi thăm một người đã lâu vắng bóng trong cộng đoàn.",
+    "Xem lại cách mình thi hành trách nhiệm trong gia đình hay đoàn thể."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Gặp Vua nơi người bé mọn",
+   "chu_de": "Đức Kitô tự đồng hóa với người túng thiếu",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 31-46",
+    "doan": "gospel",
+    "trich": "những gì các ngươi đã làm cho một trong các anh em bé mọn nhất của Ta đây là các ngươi đã làm cho chính Ta"
+   },
+   "luan_de": "Vua vũ trụ không chỉ ngự trên ngai vinh quang; Người đang chờ chúng ta nơi người đói, khát, đau yếu và bị bỏ rơi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vua hiện thân nơi người bên cạnh",
+     "giai_thich": "Không cần tìm Chúa ở đâu xa: Người đến với ta qua những tha nhân ta gặp hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25, 31-46",
+       "doan": "gospel",
+       "trich": "những gì các ngươi đã làm cho một trong các anh em bé mọn nhất của Ta đây là các ngươi đã làm cho chính Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/008.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Ngài luôn luôn hiện thân thành những tha nhân bên cạnh ta",
+       "sha256": "0b23860e298e6c479884ae48e43a21851862ff324a52a952fd2c1d9ea364fbac",
+       "bam_dong": "22fe62b99517a478d75e81a078040aee7725162c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/066-tach-06.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chúa Kitô tự đồng hóa với những người túng thiếu",
+       "sha256": "054fbda74d584b21ee120bf8960af0e1a8779d5c1374814fa56ac372d31597f1",
+       "bam_dong": "b888fc433e28147a87319f37049f04f900122894"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một tình liên đới không biên giới",
+     "giai_thich": "Người liên đới với mọi nỗi khổ, không phân biệt lương giáo, nên mọi người cần giúp đỡ đều là anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25, 31-46",
+       "doan": "gospel",
+       "trich": "Người sẽ phân chia họ ra, như mục tử tách chiên ra khỏi dê"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/047.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Con Người liên đới với mọi nỗi khổ của nhân loại trong tất cả chiều rộng và chiều sâu của nó",
+       "sha256": "1d3b97a112330da12ee732ff8df8f522edec93c382c26a38244cde5159aebf29",
+       "bam_dong": "b4e2dddd59c5d541f7bd166a374d23b1e001e074"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/066-tach-02.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "Người bé nhỏ ở đây tức là tất cả những ai cần được ta giúp đỡ về mặt thể xác cũng như tinh thần",
+       "sha256": "45b9c392806c1466f128222d3767a4a6423d07f2fa7861dd6a43b9a9933f4ff2",
+       "bam_dong": "b73bf1355e25c2470cd2994fdc012eb05dac244a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mến Chúa và yêu người là một",
+     "giai_thich": "Đức tin giúp nhìn vượt vẻ bề ngoài, để phục vụ người anh em như phục vụ chính Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/064.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Người cũng đã biến hai giới luật Mến Chúa và yêu người nên một",
+       "sha256": "dbf89b09ca569b77a119ea182b0d4cc1a4201718336dc60aacfa2fe841f47333",
+       "bam_dong": "83f41e77318862eeb11f9ab5b314bb855d2cec0f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/075.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chính đức tin sẽ cho phép chúng ta vượt trên hoàn cảnh để nhìn vào tận giá trị đích thực của tha nhân",
+       "sha256": "aaf40a49f42594238929a341444727d0cab509efc933a48080cba03f3b46c7fd",
+       "bam_dong": "be5f7dc8bae1cef99fd86a36703fbdda81d71ae9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phụng thờ trên bàn thờ và phục vụ ngoài đời",
+     "giai_thich": "Người được tôn thờ trong Thánh Thể cũng đang chờ được phục vụ nơi người nghèo khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/030.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Đức Kitô hiện diện thực sự trong Bí tích Thánh Thể và Ngài cũng hiện diện thực sự trong nỗi cùng khổ của con người",
+       "sha256": "6490e0f8ee89fd3bd1d51acd9e935167428a623df8adb4de25b26b9cb1f55053",
+       "bam_dong": "4f6a249449415aaf89c55aaa5bc7641f862b9f74"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/029.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài không chỉ ở trong nhà thờ, trong bí tích",
+       "sha256": "ec8cae88e15ec11db377d4845550fe4904d4d8042591de88964c9ea861719f53",
+       "bam_dong": "6bf656211b92735e6b96d648bd7ccff83446b73a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tuần này Chúa đã đi ngang đời tôi dưới khuôn mặt nào mà tôi không nhận ra?",
+   "su_diep": "Phục vụ người bé mọn là phục vụ chính Đức Vua.",
+   "ap_dung": [
+    "Làm một việc cụ thể cho một người đang đói, đau yếu hoặc cô đơn.",
+    "Sau khi rước lễ, xin ơn nhận ra Chúa nơi người khó ưa nhất đối với mình.",
+    "Cùng giáo xứ thăm viếng một gia đình khó khăn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Phán xét bắt đầu từ hôm nay",
+   "chu_de": "Tội thiếu sót và việc lành cụ thể",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 31-46",
+    "doan": "gospel",
+    "trich": "Hãy đến, hỡi những kẻ Cha Ta chúc phúc"
+   },
+   "luan_de": "Trong dụ ngôn, người ta không bị hỏi trước hết đã tránh được gì, mà đã làm gì cho anh em mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không làm điều xấu chưa đủ",
+     "giai_thich": "Bỏ qua điều tốt trong tầm tay cũng là một thất bại của tình yêu cần được xét mình và sám hối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/070.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong cảnh phán xét, người ta bị kết án, không phải vì tội đã phạm nhưng vì tội do thiếu sót",
+       "sha256": "e9a0f1f6c08cad21031bf1eaaad4d24be0e3e764c7b01aee193f92e3f82b076a",
+       "bam_dong": "4abce04d0b643d99da90925504e376d71083c4bc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/053.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Không làm điều xấu chưa đủ. Còn phải làm điều tốt",
+       "sha256": "3f0f29435a4fc6bd8f0f3ccd0047e19d58641b0c1736a00e36ca7cfa5726a846",
+       "bam_dong": "d0fb1e9b5f5cf47ef364b1203d9750f596fb1d49"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin được xét qua hành động",
+     "giai_thich": "Lời tuyên xưng chỉ thật khi trở thành cách cư xử với những người chung quanh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/062.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Thiên Chúa phán xét theo hành động chứ không theo lời nói của con người",
+       "sha256": "111f50ddf7885e2bc8a97cc9733453a1ef063a34279b82e934f32653d0e5a5ac",
+       "bam_dong": "0229e38c120d1ca17101eae99e69b265da0bf182"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/062.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "muốn biết ai tin vào Ngài, thì cứ xem cách người ấy cư xử với những người chung quanh",
+       "sha256": "111f50ddf7885e2bc8a97cc9733453a1ef063a34279b82e934f32653d0e5a5ac",
+       "bam_dong": "98de07c96ee58be9ce1e2cfe8b3f0f89603a2c7c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hỏi mình về lần giúp gần nhất",
+     "giai_thich": "Việc kiểm điểm cần cụ thể, bắt đầu ngay trong gia đình, chứ không dừng ở thiện ý chung chung.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/065.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Lần mới đây nhất mà chúng ta giúp kẻ khốn khó là vào lúc nào",
+       "sha256": "33505ab116a6afd0f20e9909cd7c5ddd68435ba895ef3fb7b159030cac806efc",
+       "bam_dong": "1681875b33b1797bf469a8fd655d362170ee81b8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/065.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "vấn đề giúp đỡ những kẻ khác trong gia đình chúng ta",
+       "sha256": "33505ab116a6afd0f20e9909cd7c5ddd68435ba895ef3fb7b159030cac806efc",
+       "bam_dong": "ba8739f91a351fde01885e49d13d9818ed50322f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc lành không dừng ở bản liệt kê",
+     "giai_thich": "Sáu việc trong Tin Mừng là thí dụ; tình yêu còn tìm ra những cách giúp mới, bền bỉ và hợp hoàn cảnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/047.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "bảng kê khai các việc lành phúc đức không chỉ từng ấy",
+       "sha256": "1d3b97a112330da12ee732ff8df8f522edec93c382c26a38244cde5159aebf29",
+       "bam_dong": "fb712f19df136a38ea1dbead91c74717d82aef72"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/077.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Anh ta sẽ tiếp tục làm việc giúp đỡ kẻ khác",
+       "sha256": "b904d6d60e61147becc4eb929e929ad6d1368e681331783e7be5ad465d804698",
+       "bam_dong": "9fab126acf6174a1ebb92c65c2ef5d58d5c91c72"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nếu hôm nay là ngày phán xét, điều tốt nào tôi đã bỏ lỡ khiến tôi tiếc nhất?",
+   "su_diep": "Đừng đợi ngày sau hết: hôm nay là lúc yêu thương.",
+   "ap_dung": [
+    "Mỗi tối xét mình về một điều tốt đã bỏ qua.",
+    "Làm ngay một việc đã trì hoãn cho người thân trong nhà.",
+    "Đăng ký góp sức đều đặn vào một công việc bác ái."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Công dân của Vương quốc tình yêu",
+   "chu_de": "Sống và làm chứng cho Nước Chúa",
+   "loi_chua_nen": {
+    "ref": "Mt 25, 31-46",
+    "doan": "gospel",
+    "trich": "Hãy đến, hỡi những kẻ Cha Ta chúc phúc"
+   },
+   "luan_de": "Suy tôn Đức Kitô là Vua cũng là nhận lấy tư cách công dân và nếp sống của Nước Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhận Người làm Vua lòng mình",
+     "giai_thich": "Nước Chúa khởi đi từ nội tâm; trước khi mong đổi thế giới, hãy để Người làm chủ đời mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/008.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "điều trước tiên ta phải làm là nhận Đức Giêsu là Vua của bản thân mình đã",
+       "sha256": "0b23860e298e6c479884ae48e43a21851862ff324a52a952fd2c1d9ea364fbac",
+       "bam_dong": "00e67daeddd16bedffdfd99732b761e205fc1059"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/083.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "Hãy xây dựng Nước Thiên Chúa ngay bên trong",
+       "sha256": "300db70cfa8ddd8a4877d1f6ac6e1303cfc252fd3858ff7b58be8cfd03833192",
+       "bam_dong": "029383f864b2cb9a4cec4f2f48fe0a47097cfba4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Luật của Nước là tình yêu",
+     "giai_thich": "Người cai trị bằng tình yêu hiến mình trên thập giá, nên dân của Người cũng nhận ra nhau qua yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 22, 1-2a. 2b-3. 5. 6",
+       "doan": "psalms",
+       "trich": "Chúa chăn nuôi tôi, tôi chẳng thiếu thốn chi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/079.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngài đã thi hành vương quyền của Ngài bằng cách yêu thương con người đến nỗi chết cho con người",
+       "sha256": "5e9d2412a04e5d7834d6276406e9bcaff3e51f313b75acd530c9b8252706d7fa",
+       "bam_dong": "505f000a3ee689e9578bd55720eff6904ca4311e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/055.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chỉ có ai sống yêu thương mới được ở trong vương quốc của Người",
+       "sha256": "869a84bb0eac204405b1169dca83a0429438fd661beb2b5d0195924bdfe6694b",
+       "bam_dong": "76c22486308215930dd9e7a3f5bf26cb13d8327e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trở nên dấu chỉ tình yêu cho người khác",
+     "giai_thich": "Đời sống phục vụ là chứng tá để những người chưa biết Chúa nhận ra vương quyền của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "mỗi Kitô hữu được mời gọi để trở nên một bí tích tình yêu cho Vương Quốc của Chúa Giêsu",
+       "sha256": "8991087ddc13f24eb5aa7e6c981b98f5fc9cbe9f4e40c9f5a7afd3f91c0968ad",
+       "bam_dong": "8aa23db7ea22ddc7816f5045264caa1df2400232"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-A/029.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Việc truyền giáo thiết thực nhất vẫn là sống đời phục vụ yêu thương người khác",
+       "sha256": "ec8cae88e15ec11db377d4845550fe4904d4d8042591de88964c9ea861719f53",
+       "bam_dong": "451027cf01b92656357cda5171c0ce1d42868a6e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người chung quanh có thể nhận ra tôi là công dân Nước Chúa qua điều gì?",
+   "su_diep": "Vương quốc của Đức Kitô lớn lên qua từng cử chỉ yêu thương.",
+   "ap_dung": [
+    "Dâng mình cho Chúa Kitô Vua vào đầu mỗi ngày.",
+    "Hòa giải một mối bất hòa trong gia đình hay cộng đoàn.",
+    "Phục vụ một người chưa biết Chúa mà không đòi đáp lại."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5340-A/loi-chua.json",
+  "sha256": "588d403b99388e27dc3d463047ae9aac87dfb79b07b35a71f6e7c0589038699a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 61,
+  "so_doc_lap": 50,
+  "van_tay": "8fa09b84d1be5738da366ae314ef575e81b732cf903896c45da8345bcb260cff"
+ },
+ "van_tay_nguon": "35d796ba9baddbca97dbc7435f71b3720abd54c00713aba1bfc801449bf720b8",
+ "ghi_luc": "2026-12-29T04:36:01.601Z"
+}
