@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T03:07:02.165Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T03:07:09.888Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: 🛠️ Đang làm 9 · ✅ Xong 545 · ⬜ Chưa làm 38.
+Tổng 592 thư mục mã lễ: 🛠️ Đang làm 8 · ✅ Xong 546 · ⬜ Chưa làm 38.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -121,7 +121,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 3065 | Thứ Sáu Tuần Thánh | ✅ Xong | 5 | 21 | 73 | da-duyet: 5 | 2026-12-15 |
 | 3066-A | Vọng Phục Sinh | ✅ Xong | 5 | 20 | 9 | da-duyet: 5 | 2026-12-27 |
 | 3066-B | Canh Thức Vượt Qua — Năm B | ✅ Xong | 2 | 8 | 2 | draft: 2 | 2026-12-29 |
-| 3066-C |  | 🛠️ Đang làm |  |  |  |  |  |
+| 3066-C | Canh Thức Vượt Qua — Năm C | ✅ Xong | 2 | 9 | 5 | draft: 2 | 2026-12-29 |
 | 4010-A | Chúa Nhật Phục Sinh — Năm A | ✅ Xong | 5 | 21 | 59 | da-duyet: 5 | 2026-12-27 |
 | 4010-B | Chúa nhật Phục Sinh | ✅ Xong | 5 | 24 | 38 | da-duyet: 5 | 2026-12-15 |
 | 4010-C | Chúa Nhật Phục Sinh | ✅ Xong | 5 | 23 | 24 | da-duyet: 5 | 2026-12-28 |

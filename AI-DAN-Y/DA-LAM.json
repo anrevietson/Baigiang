@@ -1,9 +1,9 @@
 {
- "cap_nhat": "2026-12-29T03:07:02.165Z",
+ "cap_nhat": "2026-12-29T03:07:09.888Z",
  "tong_thu_muc": 592,
  "dem": {
-  "dang-lam": 9,
-  "xong": 545,
+  "dang-lam": 8,
+  "xong": 546,
   "chua": 38
  },
  "da_lam": [
@@ -1474,11 +1474,15 @@
   },
   {
    "thu_muc": "3066-C",
-   "trang_thai": "dang-lam",
-   "co": {
-    "goi_doc": 2,
-    "trich_y": true,
-    "ban_nhap": true
+   "trang_thai": "xong",
+   "ten_le": "Canh Thức Vượt Qua — Năm C",
+   "so_goi_y": 2,
+   "so_luan_diem": 9,
+   "so_bai_da_doc": 5,
+   "ghi_luc": "2026-12-29T03:07:02.606Z",
+   "van_tay_nguon": "b787ab35822b58cd2739b289267671c5f18ff5cdfae37c4437f96f7daeff2617",
+   "duyet": {
+    "draft": 2
    }
   },
   {
