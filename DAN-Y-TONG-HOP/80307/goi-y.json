@@ -1,0 +1,535 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80307",
+ "celebrationCode": "80307",
+ "ten_le": "Thánh Tôma, Tông đồ",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Đã đọc đủ gói của 80307 (7 bài). Kho chỉ có hai bài tiếng Việt (002 và 020, hai bài trùng một phần), còn lại là chú giải tiếng Anh nên chỉ có 3 gợi ý. Mã không có Phụ lục I nên gợi ý 01 chỉ mượn nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "80307/012.md",
+   "ly_do": "Chú giải tiếng Anh ngắn về Ga 20"
+  },
+  {
+   "duong_dan": "80307/016.md",
+   "ly_do": "Chú giải tiếng Anh về Ep 2"
+  },
+  {
+   "duong_dan": "80307/017.md",
+   "ly_do": "Chú giải tiếng Anh về Ep 2"
+  },
+  {
+   "duong_dan": "80307/018.md",
+   "ly_do": "Bản trùng 99% với 020, dùng bản chính 020"
+  },
+  {
+   "duong_dan": "80307/019.md",
+   "ly_do": "Chú giải tiếng Anh về niềm tin trong Gioan"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,24-29 là trục của các gợi ý. Bài đọc I (Ep 2,19-22: Hội Thánh xây trên nền tảng các Tông đồ, Đức Kitô là đá góc tường): kho chưa có bài giảng tiếng Việt về bài đọc này, chỉ có chú giải tiếng Anh nên không dùng để suy diễn.",
+   "tieu_de": "Tôma: từ đòi bằng chứng đến tuyên xưng",
+   "chu_de": "Tôma không tin lời các bạn, nhưng khi gặp Chúa phục sinh ông thốt lên lời tuyên xưng rõ ràng nhất của Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,28",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Lạy Chúa con, lạy Thiên Chúa của con!"
+   },
+   "luan_de": "Chúa kiên nhẫn dẫn người nghi ngờ đến đức tin; nghi ngờ thành thật có thể trở thành lời tuyên xưng mạnh nhất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con người hay tìm tòi",
+     "giai_thich": "Tin Mừng Gioan trình bày Tôma là người hay tìm tòi, hay nghi ngờ; từng cắt ngang bài huấn từ để hỏi và được Chúa đáp: Thầy là đường, sự thật, sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,25",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Chúng tôi đã xem thấy Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Phúc Âm thánh Gioan trình bày ngài như một người hay tìm tòi, hay nghi ngờ",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "9c20151e883fda8f0cdcbdaf76d4318eedf8169b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đòi bằng chứng rõ ràng",
+     "giai_thich": "Cái gì khác thường là ta đòi bằng chứng. Tôma đặt điều kiện: phải thấy vết đinh và xỏ tay vào cạnh sườn Chúa mới tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,25",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Nếu tôi không nhìn thấy vết đinh ở tay Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Cái gì hơi khác thường là tôi đòi phải có bằng chứng rõ ràng",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "09259ba0be0031d6563ac0280e17a5272e69209d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tám ngày sau Chúa trở lại",
+     "giai_thich": "Chúa hiện ra hai lần cách nhau tám ngày, vì Người không bỏ rơi môn đệ chậm tin mà đến lần nữa với đúng điều ông đòi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,26",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Bình an cho các con"
+      },
+      {
+       "ref": "Ga 20,27",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chớ cứng lòng, nhưng hãy tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Hai lần hiện ra cách nhau 8 ngày này nhằm những mục tiêu sau",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "de19917465c7b89672b461e0a05376ef40ba3fc2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nâng đức tin lên một bậc",
+     "giai_thich": "Chúa dẫn đức tin từ mức thấp dựa trên bằng chứng giác quan lên mức cao hơn: tin vì tin người nói với mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,27",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chớ cứng lòng, nhưng hãy tin"
+      },
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "vì con đã thấy Thầy nên con đã tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa Giêsu nâng đức tin của các một đệ lên một bậc",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "2e021be0973d5cf4cb9a847789bd4a08f385a9e6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bình an và sai đi",
+     "giai_thich": "Chúa ban bình an, hoa trái của Thánh Thần đặt trên niềm tin vào Đấng phục sinh, rồi các môn đệ ban bình an cho người khác qua việc tha tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,26",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Bình an cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giêsu ban bình an cho các môn đệ để rồi các ông lại ban bình an cho người khác qua việc tha tội",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "4a5fef083594e7a9397016620d9227f599e83ad3"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Hãy mang câu hỏi và nghi ngờ đến với Chúa, rồi tuyên xưng như Tôma.",
+   "ap_dung": [
+    "Đọc Ga 20,24-29 và viết ra điều mình còn nghi ngờ nơi Chúa.",
+    "Tuyên xưng thầm: Lạy Chúa con, lạy Thiên Chúa của con khi rước lễ.",
+    "Kiên nhẫn đồng hành với một người đang xa đức tin."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,24-29 là trục của các gợi ý. Bài đọc I (Ep 2,19-22: Hội Thánh xây trên nền tảng các Tông đồ, Đức Kitô là đá góc tường): kho chưa có bài giảng tiếng Việt về bài đọc này, chỉ có chú giải tiếng Anh nên không dùng để suy diễn.",
+   "tieu_de": "Phúc cho ai không thấy mà tin",
+   "chu_de": "Chúng ta không có diễm phúc thấy vết đinh như các Tông đồ, nhưng Chúa nói lời chúc phúc cho người không thấy mà tin.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,29",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Phúc cho những ai đã không thấy mà tin"
+   },
+   "luan_de": "Đức tin ngày nay đi qua im lặng, nghi ngờ và đo đếm; Chúa chúc phúc cho người vẫn tin Người hiện diện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không còn được kiểm chứng như xưa",
+     "giai_thich": "Ta không được diễm phúc kiểm chứng như các Tông đồ. Nhưng chính vì vậy Chúa hứa riêng một mối phúc cho ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Phúc cho những ai đã không thấy mà tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta ngày hôm nay không thể được diễm phúc kiểm chứng niềm tin như các tông đồ thuở xưa",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "fc3a27caf1aefa6fe50067e839244d4f4676a1ba"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa im lặng, ta cô đơn?",
+     "giai_thich": "Trong phim Dấu Ấn Thứ Bảy, dũng sĩ hỏi sao Thiên Chúa ẩn mình; thần chết đáp có lẽ ta chỉ có một mình. Câu hỏi ấy cũng là câu hỏi của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,25",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Nếu tôi không nhìn thấy vết đinh ở tay Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "có lẽ chỉ có chúng ta sống lẻ loi cô đơn một mình trong thế giới này mà thôi",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "7827e1374f7fe140e89f35fb48ef042854404c1b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chỉ tin cái cân đo đếm được",
+     "giai_thich": "Con người chỉ muốn tin cái đo đếm được, nhưng không thước đo nào đủ cho chiều cao thập tự và tình yêu của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "vì con đã thấy Thầy nên con đã tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "con người chỉ muốn tin vào những cái có thể cân, đong, đo, đếm được mà thôi",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "0abb553c9fce59795644c34c23aafee3996677a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Nhưng thước đo nào đủ cho chiều cao thập tự",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "791742d1b756d3dafbd99eca39a7b2e1aee10d73"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn thánh giá mà vẫn tin",
+     "giai_thich": "Người thầy bị mổ xẻ vui vẻ vì nhớ Chúa bị đóng đinh, dù chưa từng thấy Chúa. Đó là đức tin không cần thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Phúc cho những ai đã không thấy mà tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Cứ mỗi lần như thế, Thầy lại nhớ đến hình ảnh Chúa Giêsu bị đóng đinh trên Thánh giá",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "fadf46a00f2a1e3e29cd7a7a182fe7c85a9a54f4"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời Chúa nói với Tôma cũng nói với tôi",
+     "giai_thich": "Có lúc hỏi Chúa ở đâu rồi thôi nghĩ đến Chúa. Lời Chúa nói với Tôma làm người ấy bừng tỉnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,27",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chớ cứng lòng, nhưng hãy tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Đã có lúc tôi tự hỏi : Chúa ở đâu ? Sao tôi chẳng thấy ?",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "3cbe6fa265bab757fac4a45755374d765a9b5031"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Lời Chúa nói với Tôma đã làm tôi bừng tỉnh, mắt như mở ra",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "b50adfd4fd4e8c44dfe3eb303dc96d44c31d71ac"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Đức tin không cần thấy, nhưng cần gặp một Đấng đang hiện diện.",
+   "ap_dung": [
+    "Dành năm phút nhìn thánh giá và cầu nguyện thầm.",
+    "Nhắc lại với Chúa một câu hỏi lớn nhất của mình.",
+    "Kể cho một người bạn điều đã giúp mình tin."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 20,24-29 là trục của các gợi ý. Bài đọc I (Ep 2,19-22: Hội Thánh xây trên nền tảng các Tông đồ, Đức Kitô là đá góc tường): kho chưa có bài giảng tiếng Việt về bài đọc này, chỉ có chú giải tiếng Anh nên không dùng để suy diễn.",
+   "tieu_de": "Đức tin bé nhỏ đặt vào Thiên Chúa lớn lao",
+   "chu_de": "Không cần đức tin lớn, chỉ cần đức tin nhỏ đặt vào Đấng lớn; tình yêu nâng đỡ niềm tin.",
+   "loi_chua_nen": {
+    "ref": "Ga 20,28",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Lạy Chúa con, lạy Thiên Chúa của con!"
+   },
+   "luan_de": "Niềm tin đứng vững nhờ tình yêu và nhờ Thiên Chúa, không nhờ sức riêng; ta xin Chúa thêm đức tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bí quyết của một bà đạo đức",
+     "giai_thich": "Bà thú nhận không có đức tin lớn lao, chỉ có đức tin bé nhỏ đặt vào một Thiên Chúa lớn lao.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,27",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chớ cứng lòng, nhưng hãy tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tôi không phải là người có đức tin lớn lao, mà chỉ là người có đức tin bé nhỏ đặt vào một Thiên Chúa lớn lao",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "633087df87eaa1853f08de1e750c42da37146fc1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vì em yêu anh",
+     "giai_thich": "Hai người yêu nhau chưa kiểm tra lý lịch mà vẫn tin vì yêu. Tình yêu hỗ trợ niềm tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,28",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Lạy Chúa con, lạy Thiên Chúa của con!"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tình yêu hỗ trợ cho niềm tin",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "f881d963abf692a49a214f8602de4dc08a62f4eb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin mong manh như hạt sương",
+     "giai_thich": "Đức tin để nguyên thì còn, đụng vào thì mất; ta xin Chúa thêm niềm tin để tin Người hiện diện dù không thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Phúc cho những ai đã không thấy mà tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/002.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "đức tin của con như hạt sương mai đậu trên nhành cây",
+       "sha256": "d12eaf7a08cedabee90eb967ec1ae088178db4f0409880ca33ad3bd51007e4e0",
+       "bam_dong": "7d106ad3231f6e9b228d2b350f4b9ef8da742e6e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin vững tin vào tình yêu cứu độ",
+     "giai_thich": "Lời cầu xin gói gọn thái độ sau cùng của Tôma: tin vào tình yêu cứu độ của Chúa chịu đóng đinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 20,28",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Lạy Chúa con, lạy Thiên Chúa của con!"
+      },
+      {
+       "ref": "Ga 20,29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "vì con đã thấy Thầy nên con đã tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80307/020.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "xin cho con biết vững tin vào tình yêu cứu độ",
+       "sha256": "ec057a804398424f855050dc46b5cd60aa54a3b5160bcad2c868caf4fe59d4f4",
+       "bam_dong": "cfefa6151be406fca617fc0fbe7b06461ef727d6"
+      }
+     ]
+    }
+   ],
+   "su_diep": "Hãy đặt đức tin nhỏ của bạn vào bàn tay lớn của Thiên Chúa.",
+   "ap_dung": [
+    "Mỗi sáng cầu xin Chúa thêm đức tin cho con.",
+    "Làm một việc yêu thương cụ thể để nuôi lòng tin.",
+    "Cầu nguyện cho những người đang nghi ngờ Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80307/loi-chua.json",
+  "sha256": "202ac04abbb2bda0a896b600049d5575126cd9d29ad154a7348c1f9a290d3347",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 7,
+  "so_doc_lap": 6,
+  "van_tay": "4110b95d38f8b58fff683d8bfaa07e4a447b41a78fca29c4875c4cbdddcfbd54"
+ },
+ "van_tay_nguon": "9b8fbc9ca2203b7c9938d201c0d6e02caa39453d4c13cac8bc4a051a4b43d14c",
+ "ghi_luc": "2026-12-18T09:58:31.126Z"
+}

@@ -1,0 +1,755 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5176-I-II",
+ "celebrationCode": "5176",
+ "ten_le": "Thứ Bảy tuần XVII Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Phụ lục I không có mục cho ngày thường này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5176-I-II/011.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "5176-I-II/038.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "5176-I-II/040.md",
+   "ly_do": "Trùng 041"
+  },
+  {
+   "duong_dan": "5176-I-II/046.md",
+   "ly_do": "Trùng 044"
+  },
+  {
+   "duong_dan": "5176-I-II/039.md",
+   "ly_do": "Trùng ý 005 (phần Tin Mừng); phần sau là bài của ngày khác"
+  },
+  {
+   "duong_dan": "5176-I-II/042.md",
+   "ly_do": "Chỉ chép bản văn bài đọc"
+  },
+  {
+   "duong_dan": "5176-I-II/043.md",
+   "ly_do": "Chỉ chép bản văn bài đọc"
+  },
+  {
+   "duong_dan": "5176-I-II/025.md",
+   "ly_do": "Trùng ý 012"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nói sự thật đến cùng",
+   "chu_de": "Gioan trung thành với sự thật và đi trước Đức Giêsu trên đường thập giá.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 1-12",
+    "doan": "gospel",
+    "trich": "Nhà vua không được lấy bà ấy làm vợ"
+   },
+   "luan_de": "Người làm chứng cho chân lý có thể thua trước quyền lực, nhưng cái chết ấy loan báo ơn cứu độ của Đức Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lên tiếng khi im lặng thì yên thân",
+     "giai_thich": "Gioan không nể quyền bính trước điều sai, dù biết mình đang đánh đổi mạng sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Nhà vua không được lấy bà ấy làm vợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi quở trách vua Hêrôđê, Gioan đã ký bản án tử hình cho chính mình.",
+       "sha256": "004d71f6476e50341e2b62a1738779bed9258cf093a987b062abff4c41b43223",
+       "bam_dong": "3450e614b6b995d91bd43ca65a4cb375ff32d8bd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thất bại mà không thất bại",
+     "giai_thich": "Cái chết trong ngục báo trước cái chết đem ơn cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Ông sai người đi chặt đầu Gioan trong ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/004.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Cái chết của Gio-an xem ra là một sự thất bại trước quyền lực của Hê-rô-đê, nhưng thực ra đó lại là một sự thành công",
+       "sha256": "e4b3a520f6c5537b879e03856d8aee6ca38a6b57cadb2999b87ac8519c72571f",
+       "bam_dong": "aa9afbe53c45a5ebbb51c0f28c3b72ab489e7efb"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vì anh em mà nói",
+     "giai_thich": "Lời can ngăn phát xuất từ trách nhiệm đối với phần rỗi của người khác, kể cả người làm sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "bởi Gioan đã nói với vua rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Thưa là vì Ngài ý thức được sự liên đới của Ngài với tha nhân, mà tha nhân ở đây là Hêrôđê và Hêrôđiađê.",
+       "sha256": "31136ccc8ca6426392c6e70be6aaa2bdf565eabd294fa7d2e235b136f43452c2",
+       "bam_dong": "b450c7e923d07e7e687542593d832c75a46c0a14"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tử đạo từng ngày",
+     "giai_thich": "Không thỏa hiệp với tội, chịu thiệt để trung thành: đó là cái chết dai dẳng của người tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Các môn đồ của Gioan đến lấy xác thầy và chôn cất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đó là cái chết khi phải chấp nhận thua thiệt để sống trung thành với những giá trị của Tin mừng.",
+       "sha256": "796203c4929197a3e9688f2179c6cd2874fe8f432cfbb586619873d3de0372a9",
+       "bam_dong": "126fea511aad6248fdf07895792d03d9ad4d02c4"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả hai năm đều nói đến công chính: năm I luật toàn xá bảo vệ người yếu, năm II Giêrêmia suýt chết vì nói Lời Chúa.",
+   "su_diep": "Sự thật có giá của nó, và Chúa ở với người dám trả.",
+   "ap_dung": [
+    "Từ chối một việc gian dối nhỏ dù bị thiệt.",
+    "Cầu cho những người đang chịu khổ vì công lý."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lương tâm không chịu im",
+   "chu_de": "Hêrôđê cho thấy đam mê, thể diện và sự yếu đuối dẫn đến tội ác thế nào.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 1-12",
+    "doan": "gospel",
+    "trich": "Vua lo buồn, nhưng vì đã trót thề rồi, và vì các người đang dự tiệc"
+   },
+   "luan_de": "Buồn phiền chưa phải là sám hối: cần can đảm quyết định dứt khoát theo lương tâm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đam mê che tiếng sự thật",
+     "giai_thich": "Lý trí bị tình cảm lôi đi; đam mê có thể giết chết lương tâm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "và đã làm cho Hêrôđê vui thích"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đam mê trong chúng ta cũng có thể giết chết lương tâm chúng ta.",
+       "sha256": "47981b414cd5dd90d47bb57ff6d2325bf139d9ac028fe07acc99feee838935b1",
+       "bam_dong": "3cd516244a78a28f1a56e14fd48f31e75dcf4a06"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giết người tố cáo không giết được lương tâm",
+     "giai_thich": "Nghe danh Đức Giêsu, vua vẫn bị ám ảnh bởi người mình đã giết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "ông từ cõi chết sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "không ai có thể loại bỏ tội lỗi bằng cách thủ tiêu người tố giác tội lỗi đó",
+       "sha256": "004d71f6476e50341e2b62a1738779bed9258cf093a987b062abff4c41b43223",
+       "bam_dong": "9fbc3462c3110c1efb884e589eb2a9ed824379f8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yếu đuối đội lốt giữ lời",
+     "giai_thich": "Sợ mất mặt trước khách, ông giữ một lời thề dại để phạm điều nặng hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "vì đã trót thề rồi, và vì các người đang dự tiệc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/002.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Hêrôđê là người vẫn có thể giữ vững lập trường trong những việc sai lầm, dù đã biết rõ điều nào là đúng",
+       "sha256": "004d71f6476e50341e2b62a1738779bed9258cf093a987b062abff4c41b43223",
+       "bam_dong": "da10be2e5e30334ef5244ff0e9ccd5292802132c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sám hối nửa vời",
+     "giai_thich": "Một chút áy náy rồi đâu lại vào đó nếu không đi đến quyết định.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Vua lo buồn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Sự sám hối của chúng ta hôm nay cũng có thể chỉ là nửa vời, chỉ là một thứ tình cảm thoáng qua",
+       "sha256": "47981b414cd5dd90d47bb57ff6d2325bf139d9ac028fe07acc99feee838935b1",
+       "bam_dong": "0d66f833217f223661f6a68e4552c4d3c63d374e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tự do nào trói buộc",
+     "giai_thich": "Tưởng muốn làm gì cũng được, chính lúc đó lại bị lời thề và danh dự trói chặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Bởi đấy vua thề hứa sẽ ban cho nó bất cứ điều gì nó xin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/041.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chính lúc ông thực hiện quyền tự do quyết định ấy lại là lúc ông bị ràng buộc bởi một sức mạnh khác",
+       "sha256": "93161c9f36678384fcff963d88f652464cf0731ef89d317e2976a9212ab942da",
+       "bam_dong": "2e45bcd5fb04bb8d8675364094caa32169012bc5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm II, dân và đầu mục biết nghe lại và tha cho Giêrêmia: họ làm điều Hêrôđê không dám.",
+   "su_diep": "Đừng để sĩ diện quyết định thay cho lương tâm.",
+   "ap_dung": [
+    "Rút lại một lời hứa hay quyết định sai thay vì cố giữ vì sĩ diện.",
+    "Xét mình và đi xưng tội với một quyết định cụ thể."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Dẫn người ta đến với Chúa",
+   "chu_de": "Gioan không chiếm chỗ của Đức Kitô; người môn đệ cũng vậy.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 1-12",
+    "doan": "gospel",
+    "trich": "rồi đi báo tin cho Chúa Giêsu"
+   },
+   "luan_de": "Làm chứng là sống và nói sao cho người khác đến được với Đức Kitô, không dừng lại nơi mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không chiếm chỗ của Chúa",
+     "giai_thich": "Chúa Kitô phải lớn lên trong lòng anh em, ta chỉ là phương tiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Các môn đồ của Gioan đến lấy xác thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người Kitô hữu không được chiếm chỗ của Chúa trong tâm hồn anh em",
+       "sha256": "6926d313cfa210cd2f4695dee39a183f441c9dcc09ee32e675b2f1be355e6a62",
+       "bam_dong": "74ede79c99505abeecca026edc83bff110bdf2bf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời sống đi trước lời giảng",
+     "giai_thich": "Người ta nghe ngôn sứ rồi còn nhìn xem ông sống thế nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "vì họ coi Gioan như một tiên tri"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thính giả nghe Ngài, nhưng còn phải nhìn kỹ Ngài sống thế nào !",
+       "sha256": "2cd2279b3d5c7e9791d67828db87d631970b933f47238a76fa891647e315c609",
+       "bam_dong": "d71e749ddc92b7a5edd3e7a2fdc021fe16147b9a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vững khi không ai thấy",
+     "giai_thich": "Gioan kết thúc đời mình trong ngục vắng; ít ai được làm chứng dưới ánh đèn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "Ông sai người đi chặt đầu Gioan trong ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "May our faith be as steadfast as that of John if our trials take place away from the loving gaze and affirmation of those we rely upon for support.",
+       "sha256": "394541c11789959236e7ea7f4ccead1f881750ad412e0bc503e8ed88b527e524",
+       "bam_dong": "2279f1a8992282235b17c32a832ae47365ba4f83"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hạt giống mục đi mới sinh hoa trái",
+     "giai_thich": "Chúa có vẻ chậm can thiệp, nhưng chương trình của Người đi qua thập giá đến phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "rồi đi báo tin cho Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chỉ khi nào hạt giống tự mục nát đi, mới sinh nhiều hoa trái",
+       "sha256": "9319795a853f90bf2c94cb3f066c675cb0ec73b08ebaec78a7b625770586a44e",
+       "bam_dong": "54160f1c7058ced159820c397a5f3e354ec6ede8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca và alleluia chúc phúc cho người bị bách hại vì sống công chính và mời đừng cứng lòng.",
+   "su_diep": "Hãy là ngón tay chỉ về Chúa, đừng là bức tường che Người.",
+   "ap_dung": [
+    "Mời một người cùng đi lễ hay cùng cầu nguyện.",
+    "Làm một việc tốt kín đáo, không nhắc đến mình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm toàn xá",
+   "chu_de": "Luật của Thiên Chúa trả lại tự do và gia sản, chống bất công giữa anh em.",
+   "loi_chua_nen": {
+    "ref": "Lv 25, 1. 8-17",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ngươi hãy làm cho năm thứ năm mươi nên năm thánh"
+   },
+   "luan_de": "Thiên Chúa muốn dân Người được giải thoát, được nghỉ ngơi và không chèn ép nhau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trả lại cho người sa cơ",
+     "giai_thich": "Cứ năm mươi năm, ruộng đất đã bán trở về, ngăn bất công bén rễ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 25, 1. 8-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "và ai nấy đều được trở về gia đình cũ của mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa muốn trừ tuyệt mầm mống tạo ra sự bất công và bất bình đẳng trong xã hội Do thái.",
+       "sha256": "b4c44b59ea5d3fb18d8ed7bdd1c60791083e778a24e871107595ccb346f32d2b",
+       "bam_dong": "ddc50b1bac6a6f6a53fec505828e5f1072a244e3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những nô lệ mới",
+     "giai_thich": "Công việc, áp lực và nhu cầu giả tạo cũng trói con người; Chúa muốn giải thoát ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 25, 1. 8-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hãy kể là năm tha tội cho mọi người cư ngụ trong nước ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tôi có thể tìm những tình trạng nô lệ nào mà Chúa muốn giải thoát cho tôi",
+       "sha256": "b120d1fcc2eda83f2de89468c0638206363950d0c8d24dbd3b52732c0aea406c",
+       "bam_dong": "0fed3d6df7cd478b6885c7db3d9a5765e5b0968c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người không phải tạo nên chỉ để làm việc",
+     "giai_thich": "Cần tìm lại ý nghĩa của nghỉ ngơi, cầu nguyện và sum họp.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 25, 1. 8-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Các ngươi đừng cày cấy, đừng gặt hái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Con người không phải được tạo thành vì công việc, nhưng để sống",
+       "sha256": "b120d1fcc2eda83f2de89468c0638206363950d0c8d24dbd3b52732c0aea406c",
+       "bam_dong": "00ee8f316f1f34e39568262b3815cf393518f483"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hội Thánh như cộng đoàn không ức hiếp nhau",
+     "giai_thich": "Israel mới được mời loại trừ mọi áp lực bất công khỏi chính mình; vua Hêrôđê là gương trái ngược.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 25, 1. 8-17",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "mỗi người hãy kính sợ Thiên Chúa mình"
+      },
+      {
+       "ref": "Mt 14, 1-12",
+       "doan": "gospel",
+       "trich": "vua Hêrôđê đã bắt trói Gioan tống ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Hội Thánh cũng được mời gọi trừ tuyệt khỏi mình mọi hình thức bất công, gian ác, áp lực đối với nhau",
+       "sha256": "b4c44b59ea5d3fb18d8ed7bdd1c60791083e778a24e871107595ccb346f32d2b",
+       "bam_dong": "c808f8692b449832a2d65290ce362ca7f12e8785"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca (Tv 66) tạ ơn vì đất sinh hoa trái và Chúa công bình cai trị chư dân.",
+   "su_diep": "Tha nợ và trả tự do là cách nói rằng tất cả thuộc về Chúa.",
+   "ap_dung": [
+    "Xoá một món nợ tình cảm: tha cho người đã làm mình tổn thương.",
+    "Dành Chúa Nhật thật sự để nghỉ, thờ phượng và ở với gia đình."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Giêrêmia trước toà",
+   "chu_de": "Ngôn sứ bị đòi xử tử chỉ xin người ta nghe và đổi đời.",
+   "loi_chua_nen": {
+    "ref": "Gr 26, 11-16. 24",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "các ngươi hãy cải thiện đời sống và những điều các ngươi ưa thích, hãy nghe tiếng Chúa"
+   },
+   "luan_de": "Người được Chúa sai đi nói lời khó nghe, phó mình và hướng về cuộc khổ nạn của Đức Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời chói tai, phản ứng đầu tiên là dập đi",
+     "giai_thich": "Người ta muốn giết người nói hơn là đổi lối sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 26, 11-16. 24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Người này đáng xử tử"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He is pleading with the people to listen to God's word and then to change their lifestyles. We all need to do an awful lot more listening.",
+       "sha256": "ed52ef4035322f3978a9d84149d87167fefffe4362f660faf5339959afbe8ddb",
+       "bam_dong": "b2befad98b9094b1e54d55cf6ffe6eee78292f5a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phó mình trong tay họ",
+     "giai_thich": "Giêrêmia không chạy trốn; ông là hình bóng của Đức Giêsu trước toà.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 26, 11-16. 24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Phần tôi đây, tôi ở trong tay các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/005.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "bất cứ người nào chịu đau khổ vì sự công chính đều được thông phần một cách nào đó vào chính mầu nhiệm này",
+       "sha256": "b120d1fcc2eda83f2de89468c0638206363950d0c8d24dbd3b52732c0aea406c",
+       "bam_dong": "3b7d4b5ed94edc31252f01143aa2d5baa243864a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được sai thì nói",
+     "giai_thich": "Ông chỉ là kẻ được sai, như Đức Giêsu nói lời của Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 26, 11-16. 24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Chúa đã sai tôi đến nói tiên tri về đền thờ này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/044.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Jeremiah's defence: the words are not his, but Yahweh's",
+       "sha256": "51a15fb617badeaebd2ea2ebc5e207572fc04b4d5246007bbf3e983abbd54769",
+       "bam_dong": "83251584e4ca88e051b271cf4c21d8e30fd5d097"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vẫn phải nói điều đã được trao",
+     "giai_thich": "Bất công còn đó, tiếng ngôn sứ không được chào đón, nhưng không vì thế mà thôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 26, 11-16. 24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "vì ông đã nhân danh Chúa là Thiên Chúa chúng ta mà nói với chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5176-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Nevertheless we are to say what we have been given to say.",
+       "sha256": "c1095896f7e683cb77e23c119d1c1b6eed01453ead7783125605f1b4528eec22",
+       "bam_dong": "46f8f64f1036dbc96fa3edc14e9884fc8ed1ec2a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca (Tv 68) là lời kêu cứu của người bị vây hãm và niềm tin Chúa nghe người cơ khổ.",
+   "su_diep": "Nghe lời khó nghe có thể cứu ta.",
+   "ap_dung": [
+    "Đón nhận một lời góp ý mà không chống chế ngay.",
+    "Bênh vực một người bị kết tội vội vàng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5176-I-II/loi-chua.json",
+  "sha256": "5de46add89c0770280b877c809f05fe8e1d61c9e0e09b2db424d30eb9af7ca96",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 21,
+  "van_tay": "117d102062bebb11e9e23955ed771ae7fa4f0290d047def7050449c9c2a897f7"
+ },
+ "van_tay_nguon": "64816b15c36211110041dbdeb444a5b1df91e9a4191ff7266f1430d1bb770d23",
+ "ghi_luc": "2026-12-19T09:17:35.810Z"
+}

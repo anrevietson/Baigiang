@@ -1,0 +1,620 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5273-I-II",
+ "celebrationCode": "5273",
+ "ten_le": "Thứ Tư tuần XXVII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 12/12 bài giảng của thư mục. Kho không có bài giảng về Gl 2,1-2.7-14 (năm II). Các giai thoại và nhắc tên người trong bài 036 không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5273-I-II/037.md",
+   "dong": [
+    44,
+    61
+   ],
+   "ly_do": "Nội dung của Thứ Năm (Gl 3,1-5), không thuộc ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lạy Thầy, xin dạy chúng con cầu nguyện",
+   "chu_de": "Các Tông Đồ đã biết đọc kinh nhưng nhận ra mình chưa biết cầu nguyện; ta cũng cần xin Chúa dạy mỗi ngày.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,1",
+    "doan": "gospel",
+    "trich": "xin dạy chúng con cầu nguyện như Gioan đã dạy môn đệ ông"
+   },
+   "luan_de": "Nhìn Chúa Giêsu cầu nguyện, một môn đệ xin được dạy. Lời xin ấy là lời thú nhận khiêm tốn: biết nhiều công thức chưa phải là biết cầu nguyện. Kinh Lạy Cha là câu trả lời, và là bài học trọn đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết kinh chưa phải là biết cầu nguyện",
+     "giai_thich": "Các Tông Đồ thuộc Thánh vịnh và kinh hội đường, nhưng sau thời gian theo Chúa nhận ra những kinh ấy dừng ở môi miệng. Họ xin Chúa dạy.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,1",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin dạy chúng con cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "việc đọc những kinh ấy, chỉ là những công thức, dừng lại ở ngoài môi miệng, chứ chưa đi vào tâm hồn",
+       "sha256": "b8f0bfa110a08ba0f1ff7aa6c0763f4e6695849f25b73f98212d04614f2dabda",
+       "bam_dong": "aaea321c25735155f7fdc6c87696bf8e613c6b9d"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nguy cơ đọc kinh máy móc",
+     "giai_thich": "Mỗi ngày ta đọc Kinh Lạy Cha nhiều lần, nhưng có thể thiếu hồn vì chưa ý thức tình yêu Thiên Chúa và chưa đi vào quan hệ mật thiết như con với cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người ta có lý để bảo rằng chúng ta đọc kinh một cách máy móc, thiếu hồn sống",
+       "sha256": "42efc9394f773811f09bb598e80b960cb320725e0e8eb21a5a149748eb325212",
+       "bam_dong": "ced99a65ee2a5daf03ef2e9e265acd3d064aa185"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn Chúa Giêsu cầu nguyện",
+     "giai_thich": "Lời xin nảy sinh từ việc nhìn Đức Giêsu cầu nguyện. Cầu nguyện chiếm chỗ lớn trong đời Ngài, từ sa mạc đến những đêm cầu nguyện, và các môn đệ kính trọng giờ ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/037.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tôi thấy họ kính trọng giờ phút cầu nguyện của Đức Giêsu biết bao",
+       "sha256": "b371b2d1ce1c0d36fa9e298ce5726e866b78222374cbf7e45d4921fad5bedb87",
+       "bam_dong": "f8ca76bf6c81462eeec80af613215d37ba886e97"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Cầu nguyện là một việc quan trọng trong cuộc đời Chúa Giêsu",
+       "sha256": "42efc9394f773811f09bb598e80b960cb320725e0e8eb21a5a149748eb325212",
+       "bam_dong": "b2a47391467757263aae76635496a2067892e537"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Watch Jesus at prayer",
+       "sha256": "37fe4ed99716dfc4764aff943de119e52adfba864ddd543fcb5b8c0d40046469",
+       "bam_dong": "18163b7ca33d69418a4cadac98cc3a76aed3a874"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện đi đôi với hành động",
+     "giai_thich": "Lời cầu nguyện chỉ có giá trị khi được sống ra. Một bài giảng nói người giáo dân Việt Nam chuyên cần đọc kinh nhưng nếp sống đạo chưa sâu; kinh nguyện là hành động của lòng tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "lời cầu nguyện phải được đi đôi với hành động",
+       "sha256": "88b655c1ccb2ff9bdb57d5d1aaa893053268c7e09bbb107230cf2afa532bed99",
+       "bam_dong": "9e1d49e742273070152ef1cc16b4d14752bc47e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/036.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Kinh nguyện là hành động của lòng tin",
+       "sha256": "237a84f05f2b52e6ada537734d03d2649b73a0a0732ad2e1333e2a5f4aa0d241",
+       "bam_dong": "cbc17b18205ddc899506eb1f0b40c51f0b87f682"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 11,1-4 là trục chung cho năm I và II. Năm II: kho chưa có bài giảng về Gl 2,1-2.7-14.",
+   "su_diep": "Hãy xin Chúa mỗi ngày: Lạy Thầy, xin dạy chúng con cầu nguyện.",
+   "ap_dung": [
+    "Đọc chậm một lần Kinh Lạy Cha, dừng ở mỗi lời xin.",
+    "Dành một khoảng lặng trước khi đọc kinh để gặp Chúa."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lạy Cha: Thiên Chúa gần gũi và mọi người là anh em",
+   "chu_de": "Chỉ một lời mở đầu, Đức Giêsu mạc khải hai chân lý: Thiên Chúa là Cha gần gũi, và mọi người là anh chị em.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,2",
+    "doan": "gospel",
+    "trich": "Lạy Cha, nguyện danh Cha cả sáng"
+   },
+   "luan_de": "Gọi Thiên Chúa là Cha là điều mới mẻ và táo bạo. Từ đó có hai hệ quả: Thiên Chúa không còn xa cách như quan tòa, và không ai gọi Người là Cha mà ghét bỏ anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một Thiên Chúa gần gũi như người cha",
+     "giai_thich": "Quan niệm về Thiên Chúa nghiêm nghị và xa cách bị thay đổi: ta có thể gọi Ngài là Cha với tất cả trìu mến của đứa con nhỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "từ nay Thiên Chúa rất gần gũi với loài người",
+       "sha256": "b8f0bfa110a08ba0f1ff7aa6c0763f4e6695849f25b73f98212d04614f2dabda",
+       "bam_dong": "6bad0d5e15d741a7c0a42e714d3c647c0e687dcc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Abba: tiếng trẻ gọi cha",
+     "giai_thich": "Cách xưng hô Abba mà Đức Giêsu dạy khác hẳn cách gọi Cha trong Cựu Ước, vì đó là tiếng thường ngày nơi miệng trẻ gọi cha mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đó là tiếng thông dụng thường ngày nơi miệng trẻ gọi cha mình",
+       "sha256": "42efc9394f773811f09bb598e80b960cb320725e0e8eb21a5a149748eb325212",
+       "bam_dong": "3ba9a5a8783230ee9e35a27c65fcf334c64c960f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gọi Cha thì nhận người khác là anh em",
+     "giai_thich": "Mối liên hệ cha - con làm loài người thành anh em. Không thể yêu mến Thiên Chúa mà ghét bỏ người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Không ai có thể gọi Thiên Chúa là Cha mà lại không nhìn nhận người khác là anh em",
+       "sha256": "b8f0bfa110a08ba0f1ff7aa6c0763f4e6695849f25b73f98212d04614f2dabda",
+       "bam_dong": "6e3d642c5d04a9cf9d139dc02c56421bf2682d04"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người Cha tốt lành, không phải quan tòa khắc nghiệt",
+     "giai_thich": "Thiên Chúa luôn yêu thương, tha thứ và gìn giữ người con yếu đuối, trái với điều ngôn sứ Giôna chờ đợi đối với dân Ninivê. Tâm tình của ta là tâm tình người con thảo, tin tưởng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "là tâm tình của người con thảo, luôn luôn tin tưởng",
+       "sha256": "88b655c1ccb2ff9bdb57d5d1aaa893053268c7e09bbb107230cf2afa532bed99",
+       "bam_dong": "7ad7403f2c70e0d0b041b19845d2b7e750de3e5e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,2.",
+   "su_diep": "Mỗi lần nói Lạy Cha là nhận mình làm con và nhận mọi người làm anh em.",
+   "ap_dung": [
+    "Đọc Kinh Lạy Cha trong gia đình và nghĩ tới một người mình khó chấp nhận.",
+    "Dạy trẻ nhỏ gọi Thiên Chúa là Cha bằng sự thân mật."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Kinh Lạy Cha: tóm Tin Mừng trong năm lời xin của Luca",
+   "chu_de": "Kinh Lạy Cha tóm kết Tin Mừng và đức tin; mỗi lời xin của Luca nói lên một điều quan trọng của đời Kitô hữu.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,3",
+    "doan": "gospel",
+    "trich": "Xin Cha cho chúng con hôm nay lương thực hằng ngày"
+   },
+   "luan_de": "Luca ghi năm lời xin: danh Cha, Nước Cha, lương thực, tha nợ, cám dỗ. Thứ tự cho thấy ta xin điều của Cha trước, rồi điều của mình; và các lời xin đòi ta cộng tác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bản tóm Tin Mừng và Kinh Tin Kính",
+     "giai_thich": "Kinh Lạy Cha là bản tóm kết Tin Mừng, đồng thời là Kinh Tin Kính tóm gọn: tuyên xưng Thiên Chúa là Cha và nhìn mọi người là anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "bản tóm kết trọn vẹn cả Tin mừng của Chúa Giêsu Kitô",
+       "sha256": "00caef720f603b1463d6884f3bfb29feb9ebeec92f233bd987e363ace09be2d9",
+       "bam_dong": "948af344b249ea233acabc32886221fa88114786"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Kinh Lạy Cha xét cho cùng là bản Kinh Tin Kính được tóm gọn",
+       "sha256": "b0f88847b839af565c0aafd95cba052c1572c6cb974c145c1f27c437ab4b13c8",
+       "bam_dong": "75155083dd61c34fac9777f881b06f1483fce304"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "to ask him for our own needs and finally to focus on others and forgive them",
+       "sha256": "88fa398e9b0f9778ebfdbf9905c5c11439f9fe10e787d446d301a4df1085c785",
+       "bam_dong": "1ea9e964685369a29a5773f21e6f91c8d3f16368"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin Chúa trước, rồi xin cho mình",
+     "giai_thich": "Lời cầu nguyện đích thực hướng về Thiên Chúa và Nước Trời trước, rồi mới đến nhu cầu của đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "lời cầu nguyện đích thực cần phải được quí hướng về Thiên Chúa và những nhu cầu của Nước Trời",
+       "sha256": "88b655c1ccb2ff9bdb57d5d1aaa893053268c7e09bbb107230cf2afa532bed99",
+       "bam_dong": "34b37475d72495baf6ec4d7ee4958cc3489a6138"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/036.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đối với chính bản thân mình",
+       "sha256": "237a84f05f2b52e6ada537734d03d2649b73a0a0732ad2e1333e2a5f4aa0d241",
+       "bam_dong": "a68f595177c038382709d7ef1015a878b7edb00e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lương thực hằng ngày: như man-na",
+     "giai_thich": "Lời xin ám chỉ man-na Chúa ban mỗi ngày trong sa mạc; Luca mời xin bánh sự sống mỗi ngày, vì sự sống tín hữu tùy thuộc Chúa Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,3",
+       "doan": "gospel",
+       "trich": "lương thực hằng ngày"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/038.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Lời cầu xin này ám chỉ man-na Thiên Chúa đã ban mỗi ngày cho dân Ít-ra-en suốt bốn mươi năm trong sa mạc",
+       "sha256": "fe55f6bcb7fe772af1f7aeb6cf1144c22e5c926da27270625ab640cba6c65605",
+       "bam_dong": "aec9ed7e6efecf21db9d92911ade9b9e4df990ea"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tha tội là hồng ân",
+     "giai_thich": "Tội làm ta không thể gặp Thiên Chúa là Đấng Thánh; ơn tha tội là hồng ân Chúa ban, không ai xứng đáng nếu không nhờ Đức Giêsu cứu độ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ơn tha tội là một hồng ân Chúa ban",
+       "sha256": "fe55f6bcb7fe772af1f7aeb6cf1144c22e5c926da27270625ab640cba6c65605",
+       "bam_dong": "375b9a662f5b3ee758bb016b3dd29d293e555dc6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xin chớ để sa chước cám dỗ",
+     "giai_thich": "Theo ngữ cảnh khải huyền Do Thái, lời xin này giúp tín hữu thoát khỏi thử thách cuối cùng của thời cánh chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,4",
+       "doan": "gospel",
+       "trich": "Xin chớ để chúng con sa chước cám dỗ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/038.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "lời cầu xin nhằm giúp các tín hữu thoát khỏi thử thách cuối cùng",
+       "sha256": "fe55f6bcb7fe772af1f7aeb6cf1144c22e5c926da27270625ab640cba6c65605",
+       "bam_dong": "da5fa61929bc38fa0a8001d9a2e738b000377645"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,2-4.",
+   "su_diep": "Kinh Lạy Cha là kim chỉ nam của mọi lời cầu nguyện.",
+   "ap_dung": [
+    "Mỗi ngày chọn một lời xin để suy nghĩ cả ngày.",
+    "Xem lại thứ tự ưu tiên trong lời cầu của mình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tha nợ cho nhau: ta đều mắc nợ",
+   "chu_de": "Lời xin tha nợ nhắc rằng ta sống mắc nợ nhau và mắc nợ Thiên Chúa, nhưng Người tôn trọng tự do của ta khi trả nợ.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,4",
+    "doan": "gospel",
+    "trich": "Và tha nợ chúng con, như chúng con cũng tha mọi kẻ có nợ chúng con"
+   },
+   "luan_de": "Một bài giảng đặt lời xin tha nợ trong đời sống xã hội: ai cũng cần người khác, ai cũng có thể cho. Thiên Chúa là chủ nợ không ép trả, và mời ta tha cho nhau một cách tự do và chủ động.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ai giàu đến mức không cần, không ai nghèo đến mức không cho được",
+     "giai_thich": "Ta sống có tính cộng đồng, ai cũng mắc nợ người khác dưới những hình thức khác nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/013.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "không ai có thể nói đủ giàu để không cần nơi người khác một thứ gì",
+       "sha256": "87a905d0f80af3ddef17ff4c46986649241738b5be7ebdb1da8bfef140b210c1",
+       "bam_dong": "1c492aa2026cfa4cca389e3a9532bf424ff82699"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa là chủ nợ tôn trọng tự do",
+     "giai_thich": "Ta nợ Ngài sự làm người, trí thông minh. Ngài không ép ta trả mà tôn trọng tự do của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/013.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ngài không đòi ép chúng ta phải trả nợ đó cho Ngài, mà luôn tôn trọng tự do",
+       "sha256": "87a905d0f80af3ddef17ff4c46986649241738b5be7ebdb1da8bfef140b210c1",
+       "bam_dong": "cc00bc5a309e5a0209e1753e9a736e4405ae7148"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gọi Cha thì phải tha thứ",
+     "giai_thich": "Không thể gọi Thiên Chúa là Cha mà không sẵn sàng tha thứ cho anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Con người không thể gọi Thiên Chúa là Cha mà không sẵn sàng tha thứ cho người anh em của mình",
+       "sha256": "b0f88847b839af565c0aafd95cba052c1572c6cb974c145c1f27c437ab4b13c8",
+       "bam_dong": "8cb0f9735a2a80ef5b57c25603ec27c0971f291c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tha nợ là chủ động",
+     "giai_thich": "Lời mời gọi tha nợ đặt ta trong thế tự do và chủ động; bài giảng hỏi: ta có thực thi được không và đã thực thi thế nào?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/013.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "lời mời gọi tha nợ luôn đặt chúng ta trong thế tự do và chủ động",
+       "sha256": "87a905d0f80af3ddef17ff4c46986649241738b5be7ebdb1da8bfef140b210c1",
+       "bam_dong": "a9bbb5c7aa6f561d414abe957ab03632a329b2d9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,4.",
+   "su_diep": "Ta đã được tha nhiều; hãy tha cho nhau.",
+   "ap_dung": [
+    "Nghĩ đến một người đang \"nợ\" mình điều gì và quyết định tha.",
+    "Nhớ những điều mình mắc nợ người khác và nói lời cảm ơn."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Giôna cầu nguyện bộc trực: Chúa kiên nhẫn dạy về lòng thương xót",
+   "chu_de": "Giôna giận vì Chúa tha dân Ninivê; trong đối thoại thân mật ấy, ông dần khám phá tình yêu và ý định cứu độ của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Gn 4,2",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "vì con biết Chúa là Thiên Chúa khoan nhân, từ bi, nhẫn nhục, đầy tình thương và tha thứ tội ác"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy một lời cầu nguyện rất thẳng thắn. Giôna bộc lộ cả cơn giận, và Chúa kiên nhẫn dùng cây dưa để dạy ông. Cầu nguyện là chỗ ta khám phá ý Chúa, kể cả khi ý ấy trái ý ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đối thoại thân mật, thẳng thắn với Chúa",
+     "giai_thich": "Giôna không chấp nhận lòng khoan dung của Chúa với dân Ninivê. Trước phản ứng bộc trực ấy, Chúa dùng hiện tượng thiên nhiên giải thích kiên nhẫn đường lối nhiệm mầu của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Gn 4,4",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ngươi có nghĩ là ngươi giận đúng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Giôna đã không thể hiểu và cũng không muốn chấp nhận tình thương và lòng khoan dung của Chúa đối với dân thành Ninivê",
+       "sha256": "88b655c1ccb2ff9bdb57d5d1aaa893053268c7e09bbb107230cf2afa532bed99",
+       "bam_dong": "cc8017bcb3e6edc6fbfa645246ef709e623fa87c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cha khác với vị quan tòa mà Giôna chờ đợi",
+     "giai_thich": "Thiên Chúa không phải là vị thần hay trừng phạt như ngôn sứ chờ đợi đối với dân Ninivê.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "như sự chờ đợi của ngôn sứ Yôna đối với dân thành Ninivê",
+       "sha256": "88b655c1ccb2ff9bdb57d5d1aaa893053268c7e09bbb107230cf2afa532bed99",
+       "bam_dong": "7ade02f4267a65bb94ca5f012083dd753a9c0a8c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ý ta hay ý Chúa?",
+     "giai_thich": "Một suy niệm hỏi ta có cố tình lầm lẫn ý ta thay cho ý Chúa không, và nhắc câu chuyện Giôna.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5273-I-II/036.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúng ta có cố tình lầm lẫn ý của chúng ta thay cho ý Chúa không",
+       "sha256": "237a84f05f2b52e6ada537734d03d2649b73a0a0732ad2e1333e2a5f4aa0d241",
+       "bam_dong": "18fa31065e201e53b7c21eec7c482b476e0c41b1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Gn 4,1-11). Liên hệ với Tin Mừng ở chủ đề cầu nguyện và ý Chúa là cách trình bày của bài giảng 009. Năm II: kho chưa có bài giảng về Gl 2,1-2.7-14.",
+   "su_diep": "Cầu nguyện thật là để ý Chúa dần thay ý mình.",
+   "ap_dung": [
+    "Thưa với Chúa thành thật những điều mình giận hay không hiểu.",
+    "Xin ơn mở lòng cho lòng thương xót của Chúa với người mình khó thương."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5273-I-II/loi-chua.json",
+  "sha256": "1d683bdfb5e00d9f59633261747712c78bd9330b0e74dca6074825c968bca732",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 12,
+  "so_doc_lap": 12,
+  "van_tay": "cdbb36ec29be0e32a130e9a930615bc1dcd694b7def7fd446d50cbd20a99896b"
+ },
+ "van_tay_nguon": "a7672e8aebc97dd5ada220d07c823aa2a6d850bb37829767dc286fed393e4316",
+ "ghi_luc": "2026-12-20T23:33:05.647Z"
+}

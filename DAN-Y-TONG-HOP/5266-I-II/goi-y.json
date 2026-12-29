@@ -1,0 +1,719 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5266-I-II",
+ "celebrationCode": "5266",
+ "ten_le": "Thứ Bảy tuần XXVI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 14/15 bài giảng độc lập (1 bài trùng). Kho không có bài giảng về G 42 (năm II) nên không có gợi ý riêng năm II. Giai thoại họa sĩ Césal, Nhiêu Thư và diễn văn Liên hiệp quốc không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5266-I-II/041.md",
+   "ly_do": "Trùng 98% với 5266-I-II/014.md"
+  },
+  {
+   "duong_dan": "5266-I-II/042.md",
+   "dong": [
+    34,
+    70
+   ],
+   "ly_do": "Nội dung của Thứ Hai tuần 27 (Gl 1; Gn 1), không thuộc ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vui vì tên anh em được ghi trên trời, không vì thành công",
+   "chu_de": "Đức Giêsu chỉnh lại niềm vui của các môn đệ: lý do chính đáng để vui không phải là quyền năng hay thành quả mà là ơn được tuyển chọn.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,20",
+    "doan": "gospel",
+    "trich": "nhưng hãy vui mừng vì tên các con đã được ghi trên trời"
+   },
+   "luan_de": "Bảy mươi hai người trở về hớn hở vì thành công. Đức Giêsu không dập tắt niềm vui ấy nhưng đưa nó về đúng chỗ: vui vì được Chúa chọn và ghi tên trên trời, một ơn nhưng không.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thành công có thể làm ta tự phụ",
+     "giai_thich": "Thành công là thuốc bổ nhưng cũng có thể là thuốc độc nếu đẩy ta đến kiêu căng. Với người tông đồ, thành quả có thể thành cám dỗ đặt mình vào chỗ của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,17",
+       "doan": "gospel",
+       "trich": "nhân danh Thầy thì cả ma quỷ cũng vâng phục chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Bởi vì vui mừng như thế, có thể làm cho các ông tự phụ",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "bbaa79a74fbdfcc92bfcd7122e6dcb2d7cd0f1c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thành công cũng có thể là liều thuốc độc, vì đẩy con người đến chỗ kiêu căng tự mãn",
+       "sha256": "5d8704d994b087ef53a53e8a3668463c64973532ec6ccf4b9c7ab67901809eb5",
+       "bam_dong": "775fd9930a8899b98e88146cd2a1e60819c02667"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tên ghi trên trời: được tuyển chọn, hoàn toàn là ơn",
+     "giai_thich": "Kiểu nói \"ghi tên trên trời\" là hình ảnh Kinh Thánh về người được tuyển chọn và cứu độ. Lý do không phải ta xứng đáng mà vì lòng thương của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,20",
+       "doan": "gospel",
+       "trich": "hãy vui mừng vì tên các con đã được ghi trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "hoàn toàn là một ơn nhưng không",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "895166f456ae80d172be4e19f00779f563f36ff3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "những con người được tuyển chọn, được cứu độ",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "8633d4089d8a22a8a37aed4c72cfb9826d633627"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui là được tham dự Nước Thiên Chúa",
+     "giai_thich": "Không phải cuộc giao chiến với sự dữ làm các ông vui nhất mà là được tham dự vào Nước Thiên Chúa. Người môn đệ thật không đặt trọng tâm nơi những điều kỳ diệu bên ngoài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "không phải cuộc giao chiến chống lại sự dữ làm cho các ông vui vẻ nhất, nhưng là được tham dự vào Nước Thiên Chúa",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "7bf454812621581ebfe22a0c5e2729f621a70059"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "a true disciple will not place emphasis on external wonders",
+       "sha256": "e6da2bde13c26e381f12eee25df34670f76a2cbe6789a495f94c799704cda216",
+       "bam_dong": "b08e537063310cd44ee4398b24b437b8b303cdab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Và đừng buồn vì thất bại",
+     "giai_thich": "Lời nhắc ấy cũng hàm ý đừng buồn vì thất bại, vì ta chỉ là công cụ. Đừng đánh giá sứ vụ bằng kết quả bên ngoài mà hãy lắng nghe điều Chúa nói riêng trong cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "các con đừng buồn vì những thất bại",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "a34125d8085834df5edb2ff3d33fb823ad46ee46"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/026.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "do not judge your ministry by external",
+       "sha256": "96a2dea52c06baa0e981d1b00560570557eeabaf906fdf8f14cb3bb5fd0a2096",
+       "bam_dong": "89edaf1c48eb04563cca8384df648c2d596f768d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,17-24 là trục chung cho năm I và II. Bài đọc I không dùng trong gợi ý này. Năm II: kho chưa có bài giảng về G 42,1-3.5-6.12-16.",
+   "su_diep": "Vui vì được Chúa chọn, và giữ lòng bình an dù thành công hay thất bại.",
+   "ap_dung": [
+    "Sau một thành công, thử dâng cho Chúa và hỏi: điều này là ơn hay là công của tôi?",
+    "Cảm tạ Chúa vì ơn đức tin và ơn được gọi tên."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cha mạc khải cho kẻ bé mọn: Thiên Chúa của những người nhỏ bé",
+   "chu_de": "Thiên Chúa không chọn người thông thái mà chọn người đơn sơ; cái khôn ngoan của con cái Nước Trời là trở nên bé mọn.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,21",
+    "doan": "gospel",
+    "trich": "Cha đã giấu không cho những người thông thái khôn ngoan biết những điều này, nhưng đã tỏ cho những kẻ đơn sơ"
+   },
+   "luan_de": "Các môn đệ ngày xưa và ngày nay là những người bé nhỏ, nghèo hèn, dễ bị bắt nạt. Chính họ lại là người Chúa Giêsu mạc khải mầu nhiệm Cha - Con. Khôn ngoan của Nước Trời không giống khôn ngoan thế gian.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Môn đệ là những người bé nhỏ",
+     "giai_thich": "Bé nhỏ đi đôi với nghèo hèn: không tiền của, không chức vị, không tương lai, thấp cổ bé miệng và dễ bị bắt nạt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Bé nhỏ đi đôi với nghèo hèn, họ chẳng có gì cả",
+       "sha256": "e63362a199e90182c0acdf683f58d326bd0bae47ed185a78d1d4f72ccc17b350",
+       "bam_dong": "57d528fc1c49c01d2364d17207afddbb322dbe85"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa của kẻ bé mọn, khó hiểu với thế gian",
+     "giai_thich": "Cuộc đời Chúa Giêsu như thất bại, đời môn đệ như khờ dại. Chỉ người bé mọn mới được Chúa Con mạc khải về Chúa Cha. Mạc khải không dành riêng cho người học thức mà cho ai sống thành thật và đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,22",
+       "doan": "gospel",
+       "trich": "Không ai biết Chúa Con là ai, ngoài Chúa Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa trở thành Thiên Chúa của những kẻ bé mọn nghèo hèn",
+       "sha256": "e63362a199e90182c0acdf683f58d326bd0bae47ed185a78d1d4f72ccc17b350",
+       "bam_dong": "dbf43ab86122ed0d77d455c546b795d6d7a4fdbf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God's revelation is not granted only to the learned but to all who live in sincerity and faith",
+       "sha256": "17c606564b28cd3d9e41f650bbd89df3fcf38ed7a337f07794d7d3f77c0827a1",
+       "bam_dong": "37d8e531a8542becce39aba16e480c375b70a358"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa chọn dân chài thất học",
+     "giai_thich": "Khi chọn các Tông đồ, Chúa không chọn người thông thái mà dân chài; điều ấy hợp lời thánh Phaolô về điều thế gian cho là điên dại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài đã không chọn những nhà thông thái, mà là những dân chài thất học",
+       "sha256": "88529ceb579476da8cb5490e003fcbf29be3418e58d9944c73fafb35025eb767",
+       "bam_dong": "045ddf0b6b4ef6b62122d8d4a2252146a3da9a7a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phúc cho mắt được thấy",
+     "giai_thich": "Môsê, Đavít, Êlia đều sống trong chờ đợi mà không được thấy. Ngày nay Chúa vẫn nói với ta mỗi ngày qua Tin Mừng và qua anh em, và ta tự hỏi mình có hạnh phúc hơn họ không.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,24",
+       "qua": {
+        "duong_dan": "5266-I-II/014.md",
+        "dong": [
+         21,
+         21
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/014.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Môsê, Đavít, Êlia tất cả đều sống trong sự chờ đợi",
+       "sha256": "ba81dc1b4ef348837235c4dd3db0a455fddef535613fbc99ac4690014b2adacf",
+       "bam_dong": "382b54a5323f578128c48a69e6f7e4df015b0b59"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/014.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ngày nay, Ngài cũng nói với tôi mỗi ngày qua Tin Mừng, qua anh em tôi",
+       "sha256": "ba81dc1b4ef348837235c4dd3db0a455fddef535613fbc99ac4690014b2adacf",
+       "bam_dong": "10d22fd69192a9fb5d67f9cd597c6f5ddbcae50f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xin đơn sơ và bỏ lối giở trò thông thái",
+     "giai_thich": "Đơn sơ với Chúa, với lương tâm và với mọi người là điều kiện để được Chúa dạy bảo. Một chú giải mời tự hỏi: tôi có giở trò thông thái trước Thiên Chúa không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/014.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "xin cho con càng ngày càng đơn sơ hơn nữa",
+       "sha256": "ba81dc1b4ef348837235c4dd3db0a455fddef535613fbc99ac4690014b2adacf",
+       "bam_dong": "2c446239554aee10d5f645eae0dc9ebc36aad073"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tôi có giở trò thông thái trước Thiên Chúa không",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "9ba84cd2cfe90551b5727793ecb684cd42b643d9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,21-24.",
+   "su_diep": "Muốn nhận mạc khải của Cha, hãy trở nên bé mọn trước mặt Chúa.",
+   "ap_dung": [
+    "Dành năm phút lắng nghe Tin Mừng như lời Chúa nói riêng với mình.",
+    "Nhận ra một điều mình tự coi là hiểu biết và đặt nó dưới Lời Chúa."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Khí cụ trong tay Chúa: để Ngài lớn lên, tôi nhỏ lại",
+   "chu_de": "Người tông đồ chân chính không làm sáng danh mình mà chỉ là công cụ của Chúa; chính khi bất lực, quyền năng Chúa tỏ hiện.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,17",
+    "doan": "gospel",
+    "trich": "nhân danh Thầy thì cả ma quỷ cũng vâng phục chúng con"
+   },
+   "luan_de": "Các môn đệ nói nhân danh Thầy. Chính Chúa Giêsu là nguồn quyền năng. Bài giảng đưa ra những hệ quả: không màng danh vọng, chú tâm đến nỗ lực hơn thành quả, nhỏ lại để Chúa lớn lên, và tin khi bất lực thì quyền năng Chúa đang hoạt động.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thánh thiện đích thực không màng danh vọng",
+     "giai_thich": "Bài giảng so sánh với nghệ sĩ đích thực: thánh thật là người không tìm lợi danh, chỉ muốn làm dụng cụ trong tay Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chỉ muốn là dụng cụ trong tay Chúa",
+       "sha256": "88529ceb579476da8cb5490e003fcbf29be3418e58d9944c73fafb35025eb767",
+       "bam_dong": "9519c1f9cc3caac10e86470c8ef0bb8fc37d118e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng làm sáng danh mình",
+     "giai_thich": "Người tông đồ quá chú tâm đến thành quả có thể giới thiệu chính mình thay vì Chúa, đưa người ta về với mình thay vì với Chúa. Vì thế chỉ cần chú tâm nỗ lực thực hiện việc tông đồ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "không qúa chú tâm đến thành quả của việc tông đô,ở mà chỉ chú tâm đến nỗ lực thực hiện những việc tông đồ mà thôi",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "5e788d7d2a1243bf9dd455dd41a377faf943db07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "thay vì làm sáng danh Chúa, thì lại làm sáng danh mình",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "25e1f07eb32f9e1ed66f595b3b2c32bd5d10c1a9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi bất lực, quyền năng Chúa tỏ hiện",
+     "giai_thich": "Khi Giáo Hội bị trấn lột như không còn phương thế, hãy tin đó là lúc quyền năng Chúa hoạt động mãnh liệt nhất. Giữa thất bại khổ đau, ta tin mình là khí cụ trong tay Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "khi chúng ta cảm thấy mình vô tài bất lực: thì đó là lúc quyền năng Thiên Chúa được tỏ hiện",
+       "sha256": "88529ceb579476da8cb5490e003fcbf29be3418e58d9944c73fafb35025eb767",
+       "bam_dong": "62a06e0fc607f5462e3d0ace807297d05dda59cd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người phải lớn lên, tôi phải nhỏ lại",
+     "giai_thich": "Bài giảng xin cho các tông đồ ngày nay sống theo khẩu hiệu của thánh Gioan Tiền Hô; tôi chỉ là đầy tớ vô duyên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "còn tôi thì phải nhỏ lại",
+       "sha256": "2549ae3e269a9bf5ee89f5274a415600044e73bff715e37f28eb236d5dfdb0dd",
+       "bam_dong": "2e163c1bd1f0f485ab488ff8c05ed4861d2f57a8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ra đi với hai bàn tay trắng",
+     "giai_thich": "Các môn đệ không có khí giới nào ngoài siêu thoát và niềm tin vào quyền năng của Chúa Giêsu. Đó là sức mạnh của những kẻ bé mọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "họ không có một khí giới nào khác ngoài sự siêu thoát và niềm tin vào quyền năng của Chúa Giêsu",
+       "sha256": "c5bf3b868d2e0a8904f463bc1f69acf065db279b34e15adaa0194191d0941e66",
+       "bam_dong": "403534f7dd1655c26395a661a25c7c9db64d1a87"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,17-20.",
+   "su_diep": "Làm việc hết lòng và để Chúa lấy phần vinh quang.",
+   "ap_dung": [
+    "Cuối ngày, hỏi mình tôi đã làm sáng danh ai trong việc hôm nay.",
+    "Cầu nguyện cho những người đang làm việc tông đồ trong thầm lặng."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa Giêsu hoan lạc trong Thánh Thần: niềm vui của Con trước Cha",
+   "chu_de": "Chúa Giêsu vui mừng và tạ ơn Cha; niềm vui ấy mở cho ta thấy quan hệ Cha - Con và việc truyền giáo là tham dự công trình của Cha.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,21",
+    "doan": "gospel",
+    "trich": "Chúa Giêsu đầy hoan lạc trong Chúa Thánh Thần"
+   },
+   "luan_de": "Sau lời cảnh báo cho môn đệ, Tin Mừng đưa vào phút cầu nguyện của Đức Giêsu. Người vui vì tình thương và cách hành động của Cha, vì thấy có những tâm hồn mở ra, và lời tạ ơn nở ra từ niềm vui ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hoan lạc trong Thánh Thần rồi nở thành lời cầu nguyện",
+     "giai_thich": "Một chú giải mời chiêm ngưỡng niềm hoan lạc này lâu hơn: niềm vui được diễn tả trên thân xác rồi nở tươi thành lời cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Tôi thử chiêm ngưỡng sự hoan lạc này lâu hơn",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "bbff6fceed3bf43a41b0e3dd2bbe94672e35448a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vui vì Cha không khinh rẻ ai",
+     "giai_thich": "Chúa Giêsu vui vì nhiều người đơn sơ bình dân đón nhận Tin Mừng. Cha ưu ái kẻ thấp hèn; diễm phúc ấy kéo dài diễm phúc Cha ban cho chính Con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Cha không khinh rẻ một ai, dù kẻ đó là kẻ thấp hèn",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "74626454ebb693a85d8b9b1fdfbba182613a4173"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Truyền giáo là tham dự công trình của Cha",
+     "giai_thich": "Niềm vui của Chúa Giêsu thành nghi lễ tạ ơn; công việc truyền giáo của các bạn hữu Người là tham dự vào công trình của Chúa Cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Công việc truyền giáo của các bạn hữu Người, cũng chính là sự tham dự vào công trình của Chúa Cha",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "a35c140612b890eda75478d895b02df87495c8b1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Quan hệ Cha - Con là mô hình của mọi tình yêu",
+     "giai_thich": "Phúc cho ai chấp nhận bước vào mầu nhiệm tương quan yêu thương giữa Cha và Con, mô hình cho mọi mối tình riêng tư của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,22",
+       "doan": "gospel",
+       "trich": "Không ai biết Chúa Con là ai, ngoài Chúa Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/042.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "những tương quan vô cùng hoàn hảo, biểu tượng và là mô hình cho tất cả các mối tình riêng tư của ta",
+       "sha256": "f1b3ae7be0e4dea170c230de6c1c8e169218ac40412f8aa56f1aa6a15c15bda5",
+       "bam_dong": "28cfb6c94d8d0c800abeb2c315984dfe5214ed2c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khép lòng là khuynh hướng tự nhiên",
+     "giai_thich": "Con người dễ khép lòng trước hồng ân siêu nhiên và thích tự lo liệu bằng sự khéo léo của mình. Thiên Chúa khao khát ta mở lòng để nhận hạnh phúc sâu xa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "khuynh hướng tự nhiên của con người là khép lòng lại trước mọi hồng ân siêu nhiên",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "3bc010a42995bd836f871d33c0c2c82806266589"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,21-22.",
+   "su_diep": "Mở lòng ra, ta được dự vào niềm vui của Con trước Cha.",
+   "ap_dung": [
+    "Dành một phút trong ngày để tạ ơn Chúa Cha, như Chúa Giêsu.",
+    "Xét xem tôi đang khép lòng ở điểm nào."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Baruc an ủi dân lưu đày: Thiên Chúa như người Cha cảnh tỉnh con cái",
+   "chu_de": "Lưu đày là biến cố Thiên Chúa dùng để lay tỉnh dân quên Ngài; sấm của Baruc mời trở lại làm kẻ bé mọn.",
+   "loi_chua_nen": {
+    "ref": "Br 4,5",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Hỡi dân Thiên Chúa, Israel đáng ghi nhớ, hãy vững lòng"
+   },
+   "luan_de": "Bài đọc I năm I là lời an ủi của Baruc cho những người sống tha hương. Bài giảng đọc đó như nỗi lòng của Thiên Chúa Cha: Người không khe khắt mà muốn cứu con cái và lay tỉnh họ bằng mọi cách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Baruc nâng đỡ người sống tha hương",
+     "giai_thich": "Baruc, bạn tín cẩn và thư ký của ngôn sứ Giêrêmia, đã tuyên sấm để nâng đỡ những người Do Thái phải sống tha hương.",
+     "kinh_thanh": [
+      {
+       "ref": "Br 4,6",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Các ngươi bị bán cho dân ngoại không phải để bị tiêu diệt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Baruc, người bạn tín cẩn và thư ký của Ngôn sứ Yêrêmia đã tuyên sấm để nâng đỡ những người Do thái phải sống thân phận tha hương",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "34666ac00edf0978d9246c1bf84b6ebe78cdaf7c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lưu đày để cảnh tỉnh, và Thiên Chúa không quên",
+     "giai_thich": "Dân phải lưu đày vì quên Thiên Chúa. Thiên Chúa dùng biến cố ấy để cảnh tỉnh, và mời ăn năn, kêu cầu Người vì Người không bao giờ quên họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa đã tìm cách cảnh tỉnh họ lại bằng biến cố lưu đày",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "2ca1847e37e273383be2cf277ae67cb90605a3d5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm kẻ bé mọn: trở về thân phận đích thực",
+     "giai_thich": "Theo ngôn ngữ Tin Mừng, họ hãy làm kẻ bé mọn: nhận mình bé nhỏ, yếu đuối, lệ thuộc. Nhờ vậy họ đạt sự thật về mình và đón nhận mầu nhiệm Thiên Chúa muốn mạc khải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Con người tự mình là bé nhỏ, yếu đuối, lệ thuộc",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "7599fb81f85b05663a4da4f6db1166a844d1689b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nỗi lòng của Người Cha",
+     "giai_thich": "Lời Baruc là nỗi lòng của Thiên Chúa: Người là Cha quá yêu thương, không nỡ để con đi vào con đường lầm lạc, chỉ muốn cứu và lay tỉnh con cái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5266-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa không phải là Đấng khe khắt độc đoán mà chỉ là Người Cha quá yêu thương",
+       "sha256": "71c0ee8df5e08ba54bf4f7da66152a1ef122c84710b3e2754357353603b1a833",
+       "bam_dong": "89eca0d5e134e1701909406419de0c449552b453"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Br 4,5-12.27-29). Liên hệ với Tin Mừng ở chủ đề kẻ bé mọn là cách trình bày của bài giảng 009. Năm II: kho chưa có bài giảng về G 42.",
+   "su_diep": "Thiên Chúa không quên con cái Người; hãy trở về với Cha.",
+   "ap_dung": [
+    "Xét lại những điều đang làm tôi quên Chúa và xin ơn trở về.",
+    "Cầu nguyện cho những người sống xa quê hương và xa đức tin."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5266-I-II/loi-chua.json",
+  "sha256": "017137dac0333fb1f5de1e7e14e2567a2d303735931a4d949f4c4e3e82c9c3a8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 14,
+  "van_tay": "824907a05bebc9b534ea4b8c2159b1d75de744dfed96ba6cce7ca095ae4a111e"
+ },
+ "van_tay_nguon": "e909eb3c6a2cc7306762f2b911ddeb1c1e022c2b027f4c57aa1e526750c41bff",
+ "ghi_luc": "2026-12-20T23:12:25.366Z"
+}

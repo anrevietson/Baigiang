@@ -1,0 +1,619 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3060-C",
+ "celebrationCode": "3060",
+ "ten_le": "Chúa Nhật Lễ Lá - Tưởng niệm cuộc Thương Khó",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Đã đọc 33 bài trong kho; phần các ngày khác trong bài 042, 060 không dùng. loi-chua.json không có nguyên văn Bài Thương Khó nên câu Lc chỉ dẫn qua bài nguồn. Gợi ý 1 theo Phụ lục I."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đức Vua vào thành để hiến mình",
+   "chu_de": "Vua khiêm hạ vào Giêrusalem, đi qua khổ nạn đến vinh quang; phụng vụ cho ta dự vào mầu nhiệm ấy.",
+   "loi_chua_nen": {
+    "ref": "Pl 2, 6-11",
+    "doan": "secondReading",
+    "trich": "Người đã tự hạ mình mà vâng lời cho đến chết, và chết trên thập giá."
+   },
+   "luan_de": "Vương quyền của Đức Kitô tỏ ra nơi cuộc Vượt Qua mà Hội Thánh cử hành hôm nay và suốt Tuần Thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vào thành trên lưng lừa",
+     "giai_thich": "Vua hoà bình, không đến để kết án.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "557-560",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/060.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "ngụ ý sứ mạng của Người là sức mạnh hòa bình",
+       "sha256": "6efdd0d345490433f555c2f3d7e3e575c7cb66e48542a5e6d5dfd1670fa3623a",
+       "bam_dong": "ccef10496cabad8334c73f86e6df04737d91e68a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cuộc Thương Khó được đón nhận vì yêu",
+     "giai_thich": "Ơn cứu độ đến từ tình yêu chấp nhận cái chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 50, 4-7",
+       "doan": "firstReading",
+       "trich": "Tôi đã đưa lưng cho kẻ đánh tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "602-618",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/007.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "vì tình yêu đòi hỏi đau khổ",
+       "sha256": "f99f812ad500b1a371915f1ef2e6ce656bcc825f93d7500426e5168ce5de83a2",
+       "bam_dong": "55eb6ae3660d4490cad6431d2f6ba711baa69ec6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vương quyền qua chết và sống lại",
+     "giai_thich": "Thập giá không phải dấu thất bại cuối cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 6-11",
+       "doan": "secondReading",
+       "trich": "Ðức Giêsu Kitô là Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2816",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/058.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Vinh quang thực sự của Chúa Giêsu chỉ biểu lộ trọn vẹn khi Ngài sống lại",
+       "sha256": "f9bb725ceb8d3313d594ebcc155ecaec052036f28ea114205a2fcc3368503f1c",
+       "bam_dong": "fd4999523c9354c7237a2e539f4b2281d1611bc6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mầu nhiệm được cử hành",
+     "giai_thich": "Mỗi Thánh lễ làm hiện diện điều Tuần Thánh mừng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "654, 1067-1068, 1085, 1362",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "mỗi thánh lễ là một tuần thánh rút gọn",
+       "sha256": "66ebf7100ebfc3f6e3d986520d6b86069246481b8bbc95cc751cf84cf7aadebd",
+       "bam_dong": "aafe4aa64a763df4c3712adf388f3b9fa2563fea"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia cho thấy Người Tôi Tớ, Thánh vịnh cho tiếng kêu, thư Philípphê cho con đường hạ xuống và tôn lên; bài Thương Khó kể điều ấy đã xảy ra.",
+   "su_diep": "Đón Vua bằng việc cùng đi với Người đến thập giá.",
+   "ap_dung": [
+    "Tham dự trọn Tam Nhật Vượt Qua.",
+    "Đặt cành lá nơi nhà để nhớ lời hứa trung thành."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người Tôi Tớ lắng nghe để nâng đỡ",
+   "chu_de": "Đức Giêsu nghe Cha mỗi ngày và dùng lời mình vực dậy người kiệt sức.",
+   "loi_chua_nen": {
+    "ref": "Is 50, 4-7",
+    "doan": "firstReading",
+    "trich": "để tôi biết dùng lời nói nâng đỡ kẻ nhọc nhằn"
+   },
+   "luan_de": "Ai theo Người Tôi Tớ thì tập nghe trước khi nói và ở lại với người đau khổ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đôi tai được mở",
+     "giai_thich": "Môn đệ trước, rồi mới giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 50, 4-7",
+       "doan": "firstReading",
+       "trich": "Thiên Chúa đã mở tai tôi, mà tôi không cưỡng lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "before preaching to others, to downcast humanity, he must first learn God's message himself",
+       "sha256": "79cc3bafd423e739f0508a06b44f36ed8cf9652988c3d0e01043cdb3d2795cf9",
+       "bam_dong": "b1ba23e8f0c20adedc867d51e81b04db8be7338c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm chứng bằng chính đời mình",
+     "giai_thich": "Không chỉ bằng môi miệng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the servant witnesses to the Lord's saving love for the exiles, not only orally but also in the reality of his life",
+       "sha256": "554fceb8e9538fab7d0315dc341cc2fc909fb93615438d633b4277a3a6849d60",
+       "bam_dong": "48868317fa85d8e8e5a337b2a62043d346632ea4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nâng đỡ giữa chính nỗi đau",
+     "giai_thich": "Đang khổ mà vẫn nghĩ tới người khổ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/058.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Người Tôi Tớ lại tìm cách nâng đỡ những người khác đang chịu đau khổ",
+       "sha256": "f9bb725ceb8d3313d594ebcc155ecaec052036f28ea114205a2fcc3368503f1c",
+       "bam_dong": "7e0b3b60a8ff714a4aa85956766bfd24f16ec8bc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa ở giữa đau khổ",
+     "giai_thich": "Người không đứng xa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/051.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chúa không ở xa những đau khổ của loài người",
+       "sha256": "f5f47da83080fc7379df8e4d08e5867fe9270512d598a562445ddd40f98c7ad7",
+       "bam_dong": "9cfca0045530ad80fc12589b5cfbe113d17fd0aa"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca là tiếng kêu của người bị bỏ rơi mà vẫn trông cậy.",
+   "su_diep": "Nghe Chúa để biết nói lời nâng đỡ.",
+   "ap_dung": [
+    "Mỗi sáng Tuần Thánh đọc một đoạn Lời Chúa trước khi nói.",
+    "Ngồi nghe một người đang kiệt sức."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ánh mắt và lời tha thứ",
+   "chu_de": "Bài Thương Khó theo thánh Luca chiếu sáng lòng thương xót giữa hận thù.",
+   "loi_chua_nen": {
+    "ref": "Is 50, 4-7",
+    "doan": "firstReading",
+    "trich": "tôi đã không che giấu mặt mũi, tránh những lời nhạo cười"
+   },
+   "luan_de": "Thập giá là nơi tội nhân được đón về; không ai đã ngã mà hết đường trở lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nét riêng của Luca",
+     "giai_thich": "Chữa tai, nhìn Phêrô, hứa thiên đàng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/058.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "nhân từ là nét nổi bật nhất về Chúa Giêsu trong bài tường thuật của Luca",
+       "sha256": "f9bb725ceb8d3313d594ebcc155ecaec052036f28ea114205a2fcc3368503f1c",
+       "bam_dong": "7d31b03bc99cbc37c051f5941b91636fa267bb0a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được cầu nguyện cho trước khi ngã",
+     "giai_thich": "Phêrô trở lại để vực anh em.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/042.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Phêrô được tha thứ trước khi chối Thầy",
+       "sha256": "a2a57713919cb2375604a5bb1840753fb3cb683c022dee21f6424daf6c597540",
+       "bam_dong": "a81f330a61047bee6a212a86ba0b8239c651be96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/053.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "hãy làm cho họ trở thành những người biết tin tưởng vào tình yêu vĩnh cửu của Chúa Cha",
+       "sha256": "2db29a0b2a26d1732df7aae3db94c655d866e841c9526dbf66e6ec239ec7bbb7",
+       "bam_dong": "4745782ea6d74fb8bd30c644b5c42fb1e170e1b2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hôm nay cho người trộm lành",
+     "giai_thich": "Ơn cứu độ trao ngay trong hiện tại.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/002.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Ngài mang lại cho anh ta chính trong hiện tại",
+       "sha256": "8662448bc89f3cba24b207587ca9e620644997dc7ae207d3905751c56e15f730",
+       "bam_dong": "9572a7c637f9c7c2665e7a1be3623b8ba5aa99d1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thập giá hoà giải",
+     "giai_thich": "Làm hoà với Chúa và với nhau.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/050.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không thể có hòa giải với Thiên Chúa nếu không có hòa giải với anh chị em mình",
+       "sha256": "bf02d8d096fd5acc170833137b739ac59f6eea405e9f5f4a3b5477f82dc45f9e",
+       "bam_dong": "dace34711e48b17dd952b0fa1d1a46ea14e41b44"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Tôi Tớ không chống trả; nơi Đức Giêsu sự hiền lành ấy thành lời xin tha.",
+   "su_diep": "Hãy để ánh mắt Chúa đưa ta trở về.",
+   "ap_dung": [
+    "Xưng tội trước lễ Phục Sinh.",
+    "Làm hoà với một người."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đừng đứng xa xa",
+   "chu_de": "Từ tung hô đến bỏ rơi chỉ một bước; môn đệ được mời vác thập giá giữa đời.",
+   "loi_chua_nen": {
+    "ref": "Is 50, 4-7",
+    "doan": "firstReading",
+    "trich": "Vì Chúa nâng đỡ tôi, nên tôi không phải hổ thẹn"
+   },
+   "luan_de": "Trung thành với Đức Kitô không dựa vào sức mình mà vào ơn Người, và được thử ngoài nhà thờ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Coi chừng hai lòng",
+     "giai_thich": "Đón rước rồi lại lên án.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/025.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "ở nhà thờ, chúng ta đón rước Chúa",
+       "sha256": "9745fc4342b8bd483355fb8bce1ab293bb15c3fbf4914bba9c15aba6da58a9f2",
+       "bam_dong": "419260fc3ecd3fe0d0d984acdd8487fa63f6b2fe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Theo Người từ xa",
+     "giai_thich": "Sợ liên luỵ nên giữ khoảng cách.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/015.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "“Đứng xa xa”: đây chính là mức độ, là tư thế mà chúng ta vẫn thường tham dự",
+       "sha256": "87278e0f80af17b37f9dd91d743dbf6cae1789ac65087c545b9fdf60544e3773",
+       "bam_dong": "ccf0ccccb1277373cf07a92b3e9db40302ebbe6b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết mình yếu",
+     "giai_thich": "Đừng tự hào, hãy cậy Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/044.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Chúa có gìn giữ tôi thì tôi mới đứng vững",
+       "sha256": "02d5eb5e6364864de9a43e8e4935dad62a3e2650e322b4ec6974be27b8f45e88",
+       "bam_dong": "9186a2c9eaf3845db784e0f95fb4d084f07c514a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Làm chứng ngoài nhà thờ",
+     "giai_thich": "Lên tiếng cho người bị đối xử bất công.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/058.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "không dễ chút nào khi phải làm chứng cho Ngài giữa một môi trường rất khác với mình",
+       "sha256": "f9bb725ceb8d3313d594ebcc155ecaec052036f28ea114205a2fcc3368503f1c",
+       "bam_dong": "a9a86319132471ff431c4ab5cb622c401d8e2094"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đối diện sự dữ",
+     "giai_thich": "Không thoả hiệp để được yên thân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/056.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "đủ mọi loại thoả hiệp với thế gian để được an toàn",
+       "sha256": "b1523bde563d650f5c06701a19fc12e92a742e03eee7008f4dc73f2ad7c136ab",
+       "bam_dong": "4251d29c4f330e21ea955e6feea099f99e3cbf28"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Tôi Tớ trơ mặt chai như đá vì tin Chúa phù trợ.",
+   "su_diep": "Cùng đi với Người, không chỉ đứng nhìn.",
+   "ap_dung": [
+    "Chọn một việc trung thành cụ thể trong tuần.",
+    "Đỡ một gánh cho người đang khổ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hạ xuống để phục vụ",
+   "chu_de": "Giữa lúc môn đệ tranh cao thấp, Đức Kitô trút bỏ mình và được Cha tôn vinh.",
+   "loi_chua_nen": {
+    "ref": "Pl 2, 6-11",
+    "doan": "secondReading",
+    "trich": "Người huỷ bỏ chính mình mà nhận lấy thân phận tôi đòi"
+   },
+   "luan_de": "Tâm tình của Đức Kitô đảo ngược cách dùng quyền trong gia đình và cộng đoàn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trật tự mới ở bàn Tiệc Ly",
+     "giai_thich": "Đừng thống trị nhưng phục vụ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/042.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Đó là cuộc cách mạng của tình yêu phục vụ",
+       "sha256": "a2a57713919cb2375604a5bb1840753fb3cb683c022dee21f6424daf6c597540",
+       "bam_dong": "02f0553decb12e087d764db2474a22015162446f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường xây hiệp nhất",
+     "giai_thich": "Thánh thi là mẫu cho cộng đoàn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Paul calls his community to a unity built on humility",
+       "sha256": "051b35aa20783f3f86b99dd787dd8c339603ab8476f743bfa3f9b38a9cd140c6",
+       "bam_dong": "06e787dfa0dce41122dc26c1aa52a2ef8bedc30d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vinh quang qua phục vụ",
+     "giai_thich": "Được tôn làm Chúa chính vì tự hiến.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 6-11",
+       "doan": "secondReading",
+       "trich": "Vì thế, Thiên Chúa đã tôn vinh Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "not despite his suffering but precisely because of it",
+       "sha256": "2db57c41adec607158966e75214c217d09b52daa5c3c9d0c485a63c36a6df842",
+       "bam_dong": "7afd47daa8756550af0fef7cc6f79b5470df5536"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rửa chân cho nhau",
+     "giai_thich": "Yêu thương khiêm tốn và kín đáo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3060-C/024.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "phải sống yêu thương phục vụ mọi người trong khiêm hạ",
+       "sha256": "40191f38e82cafed953c123f984d35a6ec556c13c06dc8adc97a65389c232041",
+       "bam_dong": "aa508e2357cea28f77ed048e3b2848d7cbfa53fb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ađam muốn lên cao; Đức Kitô đi xuống và kéo con người lên.",
+   "su_diep": "Lớn nhất là người phục vụ.",
+   "ap_dung": [
+    "Nhận một việc thấp trong nhà mà không kể công.",
+    "Nhường phần hơn trong một tranh chấp."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3060-C/loi-chua.json",
+  "sha256": "ba424022fa5e169e4332eea0d94a1fd4b61b4f563c7f6419942b04a6039b5e90",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 33,
+  "so_doc_lap": 33,
+  "van_tay": "bccdeee2f96eb01b49ec270c2ffd22da1cc539972b82801488e6e6c0ab103c29"
+ },
+ "van_tay_nguon": "b979079292d1ea89d03993b5ea710dff833a5bd69807c84077af9dd9b580a34e",
+ "ghi_luc": "2026-12-26T03:00:22.469Z"
+}

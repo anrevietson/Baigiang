@@ -1,0 +1,820 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5334-I-II",
+ "celebrationCode": "5334",
+ "ten_le": "Thứ Năm Tuần XXXIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-11-14",
+  "ghi_chu": "Biên soạn từ 17 bài giảng của thư mục (16 bài độc lập; 036 trùng 96% với 012) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng (Lc 19,41-44) chung cho năm I và II; Bài đọc I khác nhau (năm I: 1 Mcb 2,15-29; năm II: Kh 5,1-10)."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Người khóc thương thành ấy”: nước mắt của một tình yêu bị khước từ",
+   "chu_de": "Nước mắt của Đức Giêsu trên Giêrusalem là nước mắt của tình yêu Thiên Chúa không muốn ai phải hư mất; Người mời ta đáp lại bằng nước mắt sám hối và trở về, đón Người nơi bàn tiệc Thánh Thể.",
+   "loi_chua_nen": {
+    "ref": "Lc 19,41",
+    "doan": "gospel",
+    "trich": "trông thấy thành thì Người khóc thương thành ấy"
+   },
+   "luan_de": "Giữa đoàn người reo mừng tiến vào thành, Đức Giêsu lại khóc. Tin Mừng ngày thường hôm nay có thể dẫn cộng đoàn đi một con đường ngắn: nhìn nước mắt của Chúa, nhận ra mình trong thành Giêrusalem, rồi đáp lại bằng sám hối và đến với Thánh Thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước mắt của Chúa là nước mắt của tình yêu",
+     "giai_thich": "Tin Mừng ghi Đức Giêsu khóc trước mộ Ladarô và trước thành Giêrusalem. Cả hai lần đều là nước mắt của tình thương. Chúa khóc không phải vì tức giận hay tiếc nuối, nhưng vì Thiên Chúa không muốn con người phải chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19,41",
+       "doan": "gospel",
+       "trich": "Khi ấy, Chúa Giê-su đến gần Giê-ru-sa-lem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nước mắt của Chúa đổ ra trong những trường hợp này là nước mắt của tình yêu",
+       "sha256": "7c497dae332ca2229073ea1598adf0beb06368ee2889e370dd4384601aea858e",
+       "bam_dong": "3d86571937c0e071e8cff9935e7d8a45e71a0949"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đức Giê-su khóc vì Thiên Chúa không muốn người ta phải chết.",
+       "sha256": "c216cd42f8dce59792e4baff69c1400dc2f0250f9ea578dd812fd39155003f87",
+       "bam_dong": "7d614251ccf752883d7429ead32ec9a09d9fb5c1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "“Ôi! Tình yêu không được đền đáp!”",
+     "giai_thich": "Chúa tôn trọng tự do của con người nên không cưỡng ép thành thánh đón nhận Người. Điều làm Người khóc là một tình yêu bị khước từ vì cố chấp. Lời than của thánh Phanxicô (do bài giảng thuật lại) diễn tả đúng nỗi đau ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "ôi! Tình yêu không được đền đáp!",
+       "sha256": "0b5ed2a5a16312e8e9552081a2f5543e008da06d86881a9c409d24a809774656",
+       "bam_dong": "3467ec0579bc1a90032b70f51a4eeb026f10a690"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Người khóc vì yêu thương đoàn chiên này cố chấp lầm lạc",
+       "sha256": "c216cd42f8dce59792e4baff69c1400dc2f0250f9ea578dd812fd39155003f87",
+       "bam_dong": "47d0dfb77ced056ca593752d423a8858df804b9d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hôm nay Chúa cũng đang khóc thương tôi",
+     "giai_thich": "Thành Giêrusalem không chỉ là chuyện quá khứ. Khi tôi để mình quay cuồng theo những “cột mốc” không bền, Chúa cũng nhìn tôi như nhìn thành ấy. Câu hỏi đặt ra cho từng người và cho Hội Thánh: Chúa nhìn vào tôi sẽ khóc hay sẽ vui?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/012.md",
+       "dong": [
+        34,
+        36
+       ],
+       "trich": "Chúa Giêsu đã khóc thương dân thành Giêrusalem, và hôm nay Ngài cũng đang khóc thương tôi.",
+       "sha256": "4e2e654c9b0968de68882fa4b204e287f2ac08fecc47a698164089f7a5f0b2ba",
+       "bam_dong": "cb0bab276b08e701ee45b20d3c2ce1518337f9ab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa sẽ khóc hay là sẽ vui cười?",
+       "sha256": "0b5ed2a5a16312e8e9552081a2f5543e008da06d86881a9c409d24a809774656",
+       "bam_dong": "80a32048137cbccb71dd535e972badeb43f3ba88"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đáp lại bằng nước mắt sám hối như Phêrô",
+     "giai_thich": "Chúa khóc để ta đáp lại. Phêrô sau khi chối Thầy đã khóc: đó là nước mắt sám hối, được chúc phúc vì mở ra hy vọng. Đừng để nước mắt của mình thành thất vọng hay oán hận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Đó chính là tiếng khóc của sự sám hối",
+       "sha256": "7c497dae332ca2229073ea1598adf0beb06368ee2889e370dd4384601aea858e",
+       "bam_dong": "a3549327479bd94bbce95fc2842df3243cae5c98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/004.md",
+       "dong": [
+        38,
+        40
+       ],
+       "trich": "phải là tiếng khóc của Sám hối, của tin yêu, của hy vọng",
+       "sha256": "7c497dae332ca2229073ea1598adf0beb06368ee2889e370dd4384601aea858e",
+       "bam_dong": "14eea560c08b2f533589215594bad68e538c72fa"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ Lời Chúa đến bàn tiệc thánh trong những tuần cuối năm phụng vụ",
+     "giai_thich": "Theo Kim Chỉ Nam, bài giảng chuẩn bị cộng đoàn cử hành Thánh Thể và, ở ngày thường, cần ngắn gọn, đúng lúc. Trong những tuần cuối năm phụng vụ, lời mời sám hối dẫn thẳng tới việc đón Chúa đến thăm nơi bàn tiệc thánh.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/005.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Nhất là giờ đây chúng ta hãy chuẩn bị tâm hồn đón nhận Chúa sẽ đến thăm chúng ta nơi bàn tiệc thánh của Người.",
+       "sha256": "d77d1110c8b8d017916aa9d4ecdc42857f785255fcf341fef9495e899fe365c6",
+       "bam_dong": "5248e6805da6eaadc3a94cc1d34d0c9e5e446d59"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "chúng ta hãy thành tâm kiểm điểm đời sống để trở về với tình yêu của Chúa",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "deb37f81aaf953b3b3961da066948d888d3c83ac"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chính (Kim Chỉ Nam §150 về Thánh lễ ngày thường). Năm I có thể nối với 1 Mcb 2 (xem gợi ý 04), năm II với Kh 5 (xem gợi ý 05); không gượng ép trong gợi ý chung.",
+   "su_diep": "Chúa khóc vì yêu; ai để mình được nước mắt ấy chạm đến sẽ biết khóc vì sám hối và tìm lại bình an.",
+   "ap_dung": [
+    "Dành vài phút tối nay hỏi: hôm nay Chúa nhìn vào đời tôi sẽ khóc hay sẽ vui — và vì điều gì?",
+    "Chọn một dịp xưng tội trong những tuần cuối năm phụng vụ, trước Mùa Vọng."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày thường; gợi ý này theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhận biết “giờ ngươi được thăm viếng”",
+   "chu_de": "Thiên Chúa viếng thăm để tỏ lòng nhân từ — qua Đức Giêsu, qua các bí tích, qua anh chị em — nhưng ta chỉ nhận ra khi để Người mở mắt và mở lòng mình.",
+   "loi_chua_nen": {
+    "ref": "Lc 19,44",
+    "doan": "gospel",
+    "trich": "vì ngươi đã không nhận biết giờ ngươi được thăm viếng"
+   },
+   "luan_de": "Lỗi của Giêrusalem không phải là thiếu ơn, mà là không nhận biết ơn. Câu hỏi của Tin Mừng hôm nay rất cụ thể: những giờ Chúa đến với tôi trong ngày, tôi có nhận ra không, và điều gì đang che mắt tôi?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giờ viếng thăm là giờ của lòng nhân từ",
+     "giai_thich": "Lần vào thành cuối cùng là để thực hiện cuộc Vượt Qua cứu độ. Theo Kinh Thánh, Thiên Chúa viếng thăm là lúc Người thực hiện lòng nhân từ; bài giảng dẫn lời ca của ông Dacaria và của Đức Maria trong Tin Mừng Luca.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/013.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "giây phút Thiên Chúa viếng thăm là giây phút Ngài thực hiện lòng nhân từ",
+       "sha256": "579e1180ba4c13407ce73999ff1fda0625d928ec5935f9b4aa597ac900fb5b09",
+       "bam_dong": "a557a573a8c8749c729a87637d99d6d65e32b099"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đây là giờ Thiên Chúa viếng thăm, giờ mang đến ơn cứu rỗi",
+       "sha256": "579e1180ba4c13407ce73999ff1fda0625d928ec5935f9b4aa597ac900fb5b09",
+       "bam_dong": "04ec04a00c52d1ffa540b56b2bc24db0286dff08"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều che mắt: muốn Chúa theo ý mình",
+     "giai_thich": "Người đương thời bị ước vọng về một Đấng Cứu Thế oai hùng theo kiểu trần gian che khuất, nên không nhận ra Đấng chiến thắng bằng thập giá. Ta cũng xa Chúa khi đòi Chúa theo ý mình thay vì để Chúa đòi hỏi mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19,42",
+       "doan": "gospel",
+       "trich": "Nhưng giờ đây, sứ điệp ấy bị che khuất khỏi mắt ngươi."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "người Do Thái đang bị ước vọng về một Đấng Cứu Thế oai nghi oanh liệt và chiến thắng theo kiểu trần gian che khuất",
+       "sha256": "d77d1110c8b8d017916aa9d4ecdc42857f785255fcf341fef9495e899fe365c6",
+       "bam_dong": "b50e94e50db0ca95f8beea9aad728471fa80879e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/005.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "đòi hỏi Chúa hơn là để Chúa đòi hỏi mình",
+       "sha256": "d77d1110c8b8d017916aa9d4ecdc42857f785255fcf341fef9495e899fe365c6",
+       "bam_dong": "8bbae1e2d59f232308cf6c5bd3e6560ecb613393"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận biết ơn để cảm tạ và sống theo",
+     "giai_thich": "Thành thánh nhận nhiều ơn nhưng coi như không: không nhận biết để cảm tạ, để sử dụng, để hiểu ý Chúa. Ngược lại, câu chuyện thánh Phanxicô bật khóc dưới bóng cây (do bài giảng kể) cho thấy cái nhìn thánh thiện nhận ra cả những ơn nhỏ Chúa dọn sẵn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "không nhận biết để cám ơn, không nhận biết để sử dụng",
+       "sha256": "4e2e654c9b0968de68882fa4b204e287f2ac08fecc47a698164089f7a5f0b2ba",
+       "bam_dong": "e004dfd57308c4f27e6e60a6407018780a3bb264"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/012.md",
+       "dong": [
+        28,
+        30
+       ],
+       "trich": "Cái nhìn của bậc thánh nhân đã nhận ra những điều mà người phàm không bao giờ thấy được.",
+       "sha256": "4e2e654c9b0968de68882fa4b204e287f2ac08fecc47a698164089f7a5f0b2ba",
+       "bam_dong": "bfdb54e03a5534d2e756230a48f51d2a03c2e60d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa vẫn đến hôm nay: bí tích, tha nhân, người đau khổ",
+     "giai_thich": "Chúa vẫn gõ cửa qua tiếng nói âm thầm, các bí tích, sự hiện diện của mọi người và nhất là tiếng kêu của người đau khổ. Ta có thể bỏ lỡ những “sứ điệp bình an” ấy vì thành kiến, ác cảm, giận hờn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 16,14b",
+       "doan": "alleluia",
+       "trich": "Lạy Chúa, xin hãy mở lòng chúng con, để chúng con nghe lời Con Chúa."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "qua các bí tích, qua sự hiện diện của mọi người, và nhất là qua những tiếng kêu than của những anh em đau khổ",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "915ab34cf55c93030ce6b17678d2e6b66b7efdfb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/012.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Tôi đã cố nhắm mắt do thành kiến, ác cảm, giận hờn",
+       "sha256": "4e2e654c9b0968de68882fa4b204e287f2ac08fecc47a698164089f7a5f0b2ba",
+       "bam_dong": "3d0c89019d32d26c4d8b89001ff89d48e69e36db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/005.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Thiên Chúa đến viếng thăm chúng ta qua những ơn phần hồn, phần xác, nhất là những ơn qua các bí tích.",
+       "sha256": "d77d1110c8b8d017916aa9d4ecdc42857f785255fcf341fef9495e899fe365c6",
+       "bam_dong": "8e5ae49eebd50c317b29e36f4d95b6d6fd284865"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "“Hôm nay”: đừng cứng lòng",
+     "giai_thich": "Chữ “hôm nay” trong lời Chúa gợi nhớ Thánh vịnh mở đầu Kinh Sách mỗi sáng (bài giảng nêu). Mỗi ngày là một cơ hội nhận ra tiếng Chúa và mở lòng đón giây phút ân sủng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19,42",
+       "doan": "gospel",
+       "trich": "Chớ chi hôm nay ngươi hiểu biết sứ điệp mang hoà bình lại cho ngươi!"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Lời này mỗi ngày nhắc nhở chúng ta “nhận biết” tiếng Chúa nói với chúng ta suốt ngày",
+       "sha256": "4e2e654c9b0968de68882fa4b204e287f2ac08fecc47a698164089f7a5f0b2ba",
+       "bam_dong": "fe584b1cebea51297a3589d4184c22d0ef553b69"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "biết mở rộng tâm hồn đón nhận những giây phút ân sủng của Chúa",
+       "sha256": "579e1180ba4c13407ce73999ff1fda0625d928ec5935f9b4aa597ac900fb5b09",
+       "bam_dong": "bcbe97d3e957a84487ebbb4dcab5cfd946057563"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên câu 42 và 44 của Tin Mừng; câu Tung hô Tin Mừng (x. Cv 16,14b: “xin hãy mở lòng chúng con”) là lời cầu đúng cho người muốn nhận ra giờ Chúa viếng thăm.",
+   "su_diep": "Chúa không thiếu dịp đến với tôi; điều tôi thiếu là đôi mắt nhận ra và trái tim mở ra.",
+   "ap_dung": [
+    "Cuối ngày, nhìn lại một lúc Chúa đã “viếng thăm” qua một người hay một biến cố, và cảm tạ.",
+    "Gặp một người mình có thành kiến, thử lắng nghe như thể người ấy mang đến cho mình một sứ điệp bình an."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không còn hòn đá nào trên hòn đá nào — và Tin Mừng lan đến muôn dân",
+   "chu_de": "Thiên Chúa không đầu hàng trước sự khước từ của con người: từ đổ nát của thành thánh, Tin Mừng được mang đến mọi dân tộc; người tín hữu không cậy vào thành lũy trần gian mà phá đổ những bức tường ngăn cách.",
+   "loi_chua_nen": {
+    "ref": "Lc 19,44",
+    "doan": "gospel",
+    "trich": "Chúng sẽ không để lại hòn đá nào trên hòn đá nào"
+   },
+   "luan_de": "Lời tiên báo về sự sụp đổ của Giêrusalem (năm 70, theo các bài giảng) vừa là lời cảnh tỉnh vừa mở ra một chân trời: Thiên Chúa biến cả thất bại thành khởi điểm cho hồng ân lớn hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời tiên báo theo truyền thống các ngôn sứ",
+     "giai_thich": "Các ngôn sứ đã từng loan báo thành sẽ bị phá hủy nếu không trở về. Theo Luca, sự sụp đổ là hệ quả của việc khước từ Đấng mang bình an. (Lưu ý của AI: nên trình bày như lời cảnh tỉnh cho chính người nghe hôm nay, không như án phạt trên một dân tộc.)",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Từ nhiều thế kỷ, các ngôn sứ đã loan báo cho dân thành Giê-ru-sa-lem biết thành sẽ có ngày bị phá hủy, nếu họ không sám hối trở về.",
+       "sha256": "c216cd42f8dce59792e4baff69c1400dc2f0250f9ea578dd812fd39155003f87",
+       "bam_dong": "acc6677d59e6d97bcbdf1ea1f76b9ebede4b0a1c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Dưới cái nhìn của Luca, sự sụp đổ của Yêrusalem và bao tai họa xảy đến cho dân Do thái đều là hậu quả sự khước từ của họ đối với Chúa Giêsu.",
+       "sha256": "9d317980b4f8c65645997c99d1ae338fe9eb17417bdc90c80a136300011b705c",
+       "bam_dong": "fada1fef9ed10a99e1e7c958891759e011033899"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa biến khước từ thành khởi điểm cho hồng ân",
+     "giai_thich": "Cái chết của Đức Giêsu trên thập giá trở thành nguồn ơn cứu thoát; biến cố năm 70 làm các tín hữu tản mác và nhờ đó Tin Mừng được loan báo cho mọi dân tộc. Kitô giáo là đạo của mọi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa yêu thương con người đến độ ngay cả sự khước từ của con người cũng có thể biến thành khởi điểm cho một hồng ân cao cả hơn.",
+       "sha256": "9d317980b4f8c65645997c99d1ae338fe9eb17417bdc90c80a136300011b705c",
+       "bam_dong": "700a66ddd8f72911fd362c3e3b6b54ad4bf5386b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Kitô giáo không phải là một thứ Do Thái giáo nối dài, nhưng là Công giáo, nghĩa là đạo của mọi người",
+       "sha256": "33a93ca50e5148bd5c81b1250b4e4ac497b1f9b144f050e08cd3510c4b5efa54",
+       "bam_dong": "bf55b682ef4cf1cf3821666fed1a5f9f9d7144e2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đền thờ thật là chính Đức Kitô, không phải thành lũy trần gian",
+     "giai_thich": "Chúa khóc không vì tiếc một công trình kiến trúc, nhưng vì vẻ hào nhoáng của đền thờ che khuất Đền Thờ sống động là chính Người. Mọi quyền lực trần gian rồi sẽ qua đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "họ đã không nhận ra được một đền thờ sống động và đích thực đang hiện diện ở giữa họ",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "982e87e17eb367d19c82e3a3f339e9e2f3025bc7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/005.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "chúng ta đừng nhẹ dạ tin tưởng vào bất cứ quyền lực nào ở trần gian vì mọi sự sẽ qua đi",
+       "sha256": "d77d1110c8b8d017916aa9d4ecdc42857f785255fcf341fef9495e899fe365c6",
+       "bam_dong": "699ee5b0468e707a2137994507c2ff57b141b717"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phá đổ những bức tường hôm nay",
+     "giai_thich": "Các bài giảng so sánh với bức tường Bá Linh sụp đổ năm 1989 và dẫn sứ điệp của Đức Gioan Phaolô II về những rào cản mới (dữ kiện do bài giảng thuật lại). Như các tín hữu tiên khởi, ta làm chứng cho đạo của khoan nhượng, yêu thương, tha thứ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "nhiều rào cản mới được dựng lên về những lý do gắn liền với chủng tộc, màu da, phái tính, ngôn ngữ, tôn giáo, quan niệm chính trị hay những xác tín khác",
+       "sha256": "be445cc84f816ba230bbd001ac5b8e68ed76c4fde7db8adca79d430d22aeff8b",
+       "bam_dong": "a82338ae4e9ead7829abdc2f2492183bc9e53019"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "vẫn một mực làm chứng cho đạo Chúa là đạo của khoan nhượng, yêu thương, tha thứ",
+       "sha256": "33a93ca50e5148bd5c81b1250b4e4ac497b1f9b144f050e08cd3510c4b5efa54",
+       "bam_dong": "a559b5e0abedeb178e10267bdd6f5a4ea86a62e9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên câu 43-44 của Tin Mừng. Năm II có thể nối nhẹ với Kh 5,9 (Chiên Con cứu chuộc “mọi dân và mọi nước”) — xem gợi ý 05.",
+   "su_diep": "Không bức tường nào, kể cả sự khước từ của con người, chặn được lòng thương xót của Thiên Chúa muốn đến với mọi người.",
+   "ap_dung": [
+    "Nhận ra một “bức tường” mình đang dựng với ai đó (định kiến, khác biệt, tổn thương cũ) và làm một bước nhỏ để hạ nó xuống.",
+    "Cầu nguyện cho những Kitô hữu đang bị kỳ thị hay bách hại."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — “Chúng tôi vẫn tuân theo lề luật cha ông”",
+   "chu_de": "Giữa áp lực và mồi lợi khiến nhiều người chối bỏ niềm tin, ông Mát-tít-gia cương quyết trung thành với Giao ước; lòng trung thành ấy phải bám rễ sâu, kẻo ta trở thành Giêrusalem mà Chúa phải khóc thương.",
+   "loi_chua_nen": {
+    "ref": "1 Mcb 2,20",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "phần tôi và con cái cùng anh em tôi, chúng tôi vẫn tuân theo lề luật cha ông chúng tôi"
+   },
+   "luan_de": "Bài đọc I và Tin Mừng đặt hai hình ảnh cạnh nhau: một gia đình trung thành khi số đông buông xuôi, và một thành thánh không nhận ra giờ Chúa viếng thăm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khi số đông buông xuôi",
+     "giai_thich": "Cuộc bách hại của vua An-ti-ô-cô khiến nhiều người Do Thái chối bỏ niềm tin của tổ tiên — vì sợ hình phạt, vì tham sống, hay vì bị quyến rũ bởi quyền lợi. Lời mời của sứ giả nhà vua vừa là đe dọa vừa là mồi lợi.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Mcb 2,16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Có nhiều người trong dân Israel tuân lệnh đến với họ"
+      },
+      {
+       "ref": "1 Mcb 2,18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ông và các con ông sẽ là bạn hữu của nhà vua, sẽ được nhà vua ban cho vàng bạc và ân huệ khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "vừa vì lo sợ trước hình phạt dã man, vừa vì tham sống sợ chết hay bị quyến dũ bởi những quyền lợi vật chất trước mắt",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "99bc36f46548dbff3da64927237739b6a7fbc4aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời khẳng khái: “phần tôi…”",
+     "giai_thich": "Gương sáng đức tin và lời khẳng khái của Mát-tít-gia đã thuyết phục gia tộc và những người trung thành. Ông không chỉ từ chối mà còn cầu xin Thiên Chúa gìn giữ mình khỏi chối bỏ. (Lưu ý của AI: hành động bạo lực ở câu 24-25 thuộc bối cảnh lịch sử; bài giảng nên nhấn lòng trung thành, không lấy đó làm khuôn mẫu.)",
+     "kinh_thanh": [
+      {
+       "ref": "1 Mcb 2,22",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Xin Thiên Chúa thương đừng để chúng tôi chối bỏ lề luật và giới răn Chúa."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "gương sáng đức tin và những lời khẳng khái của Mathathia trước những lời dụ dỗ đường mật của đại diện nhà vua",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "e95aef440b9439adaeb3b02fd9f922a842156d0c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ Mô-đin đến Giêrusalem: lòng trung thành phải bám rễ",
+     "giai_thich": "Bài giảng nối hai bài đọc: niềm tin được khơi lại thời Macabê không bám rễ sâu, dân Chúa nhiều lần bất trung, đến nỗi Đức Giêsu phải khóc thương thành. Câu hỏi cho hôm nay: lòng trung thành của tôi chỉ là cảm hứng nhất thời hay đã bén rễ?",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19,41",
+       "doan": "gospel",
+       "nam": "I",
+       "trich": "trông thấy thành thì Người khóc thương thành ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/010.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "nói lên thái độ cứng lòng của dân Do thái trước tình thương bao la và lời mời gọi tha thiết của Chúa",
+       "sha256": "88000d62611f53d5206d8c8b5745deaf8a98ffe8a6f07cc398a31043100174f6",
+       "bam_dong": "46cf17e493e312dcd2c51acc7526effcaf765958"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý độc lập dựa trên Bài đọc I năm I. Kho chỉ có một bài giảng (010) bàn về 1 Mcb 2 và nối với Tin Mừng; luận điểm 3 theo cách bài 010 đã nối. Đáp ca (Tv 49: “Ai đi đường ngay thẳng, Ta chỉ cho thấy ơn Thiên Chúa cứu độ”) có thể dùng làm câu kết.",
+   "su_diep": "Trung thành không cần số đông; chỉ cần một trái tim nói “phần tôi” với Thiên Chúa và xin Người giữ mình khỏi chối bỏ.",
+   "ap_dung": [
+    "Nhận ra một chỗ trong công việc hay môi trường sống mà “mọi người đều làm thế” đang kéo mình xa Lời Chúa, và chọn một cách cụ thể để nói “phần tôi”.",
+    "Đọc lại lời cầu của Mát-tít-gia (1 Mcb 2,22) như lời nguyện cá nhân trong tuần này."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I. Nguồn bài giảng chỉ có một bài (010) — cần duyệt kỹ."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Chỉ Chiên Con bị sát tế mới mở được cuốn sách",
+   "chu_de": "Kế hoạch cứu độ của Thiên Chúa, không ai mở được, nay được tỏ lộ nơi Đức Kitô, Sư tử Giu-đa đã chiến thắng bằng cách làm Chiên Con bị sát tế, cứu chuộc muôn dân.",
+   "loi_chua_nen": {
+    "ref": "Kh 5,6",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "có một Chiên Con đang đứng như đã bị sát tế"
+   },
+   "luan_de": "Thị kiến của Gioan trả lời câu hỏi lớn của lịch sử: ai nắm giữ ý nghĩa của mọi biến cố? Câu trả lời là Chiên Con đã chịu chết và sống lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "“Ai xứng đáng mở sách?”",
+     "giai_thich": "Cuốn sách niêm phong chứa kế hoạch cứu độ; trên trời dưới đất không ai mở được, ngoại trừ Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 5,2",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ai xứng đáng mở sách và tháo ấn?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "no one could reveal God's plan of salvation which was written on the scroll except Jesus",
+       "sha256": "c29e20679805b2562d650baa04c1bb2aa87f89bbb3f425acdff27dd194f61a8b",
+       "bam_dong": "a5106b2449206804878af5670d6aeaa3470fbc3c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sư tử chiến thắng lại là Chiên Con bị sát tế",
+     "giai_thich": "Gioan nghe nói về Sư tử Giu-đa, nhưng quay lại thì thấy một Chiên Con bị sát tế. Sức mạnh của Thiên Chúa tỏ lộ qua hiến tế; nhờ cái chết của Chiên Con mà ấn được mở.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 5,5",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "này đây sư tử của chi tộc Giu-đa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The lion is juxtaposed with the sacrificial lamb.",
+       "sha256": "c94eb6434a20f0138e7793f256e7ac2d4e9089f5e056457dc7c70b4c6ac56eb8",
+       "bam_dong": "c03a25b4f331dfe3907089c2d513108305ec80c9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cứu chuộc mọi dân, làm thành vương quốc tư tế",
+     "giai_thich": "Nhờ cái chết và phục sinh của Đức Kitô, kế hoạch cứu độ được tỏ lộ: mọi người đều có thể được cứu. Những người được cứu chuộc trở thành vương quốc và tư tế — đúng như câu đáp Đáp ca.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 5,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "lấy máu Ngài mà cứu chuộc chúng con thuộc mọi chi tộc, mọi ngôn ngữ, mọi dân và mọi nước"
+      },
+      {
+       "ref": "Kh 5,10",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ngài đã làm chúng con trở thành vương quốc và tư tế cho Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/026.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "through Christ's death and resurrection all might be saved",
+       "sha256": "817f841d0fc2aa1819aa7c4f445b3fe724228a2f8619ecf29155a1e4a69e8144",
+       "bam_dong": "c49e35c9ce089ecd90c118cadef5f233575c1b95"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gioan khóc, Đức Giêsu khóc",
+     "giai_thich": "(Liên hệ do AI đề xuất; các bài giảng nguồn không nối trực tiếp.) Gioan khóc vì không ai mở được cuốn sách; Đức Giêsu khóc vì thành không nhận ra Đấng mang bình an. Chính Đấng khóc thương Giêrusalem là Chiên Con mở được cuốn sách lịch sử, nên nước mắt của ta không phải là tiếng nói cuối cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 5,4",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Tôi khóc lớn tiếng vì chẳng có ai xứng đáng mở và đọc sách ấy."
+      },
+      {
+       "ref": "Lc 19,41",
+       "doan": "gospel",
+       "nam": "II",
+       "trich": "trông thấy thành thì Người khóc thương thành ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5334-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Jesus weeps over the city which did not recognise its opportunity and the bearer of heaven's peace",
+       "sha256": "a0ca4155221cc0f58cfe2cef7a0b6b4d128cd3fb14354ebdd15e7c4a0212b038",
+       "bam_dong": "bc0c1a4c762473ab5d21c749b54f9932016e8d74"
+      },
+      {
+       "loai": "loi-chua",
+       "doan": "gospel",
+       "nam": "II"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý dựa trên Bài đọc I năm II. Nguồn bài giảng ít (3 chú giải ngắn bằng tiếng Anh: 023, 026, 027). Liên hệ với Tin Mừng ở luận điểm 4 là đề xuất của AI, cần người phụ trách cân nhắc.",
+   "su_diep": "Lịch sử thế giới và lịch sử đời tôi không bị niêm phong: Chiên Con đã chịu chết và sống lại đang cầm cuốn sách.",
+   "ap_dung": [
+    "Trước một biến cố mình không hiểu, thay vì chỉ khóc như Gioan, hãy nhìn lên Chiên Con và phó thác.",
+    "Hát hoặc đọc chậm Đáp ca (Tv 149) như lời tạ ơn vì được làm “vương quốc và tư tế” nhờ phép Rửa."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II. Nguồn mỏng — cần duyệt kỹ."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5334-I-II/loi-chua.json",
+  "sha256": "873f8e9d26f87938e9ca59152fade3b7446cc2ce76464ef0266431b402f5ce27",
+  "lich_commit": "5dfc080af047f04fa8785d0b244b15f059801dac"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 16,
+  "van_tay": "a99c2d2d06f4768033d911b359161e3167a3652d8c9ab6e79f079ac67dcdeffe"
+ },
+ "van_tay_nguon": "b577ae48cede80108c2b471031dc47d649e60619daf894bc1dff6cf09935d25b",
+ "ghi_luc": "2026-11-14T09:08:47.617Z"
+}

@@ -1,0 +1,451 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80410",
+ "celebrationCode": "80410",
+ "ten_le": "Thánh Phanxicô Assisi, linh mục (4/10)",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 2/2 bài giảng của thư mục. Lịch không gán bộ bài đọc riêng; Mt 11,25-30 chỉ được nêu theo bài 002, không tự chọn bài đọc. Không có mục Phụ lục I."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Sống Tin Mừng đến từng chữ: Phanxicô nghe, từ bỏ và yêu người nghèo",
+   "chu_de": "Một lời Tin Mừng nghe trong Thánh lễ đủ để đổi hướng cả cuộc đời Phanxicô: theo Chúa Kitô nghèo khó và nhìn thấy Người nơi người nghèo.",
+   "loi_chua_nen": {
+    "ref": "Mt 10,9",
+    "trich": "nghe đọc đoạn Tin Mừng Mt 10,9 và thấy mình được ơn gọi đi rao giảng sự thống hối",
+    "qua": {
+     "duong_dan": "80410/001.md",
+     "dong": [
+      15,
+      15
+     ]
+    }
+   },
+   "luan_de": "Phanxicô sinh trong giàu có, mơ làm hiệp sĩ. Nhưng khi nghe Tin Mừng sai đi tay không, ngài nhận ra tiếng gọi của Chúa. Từ đó ngài chỉ muốn theo Tin Mừng đến từng chữ, yêu người nghèo và bệnh nhân vì thấy Chúa Giêsu nơi họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một lời Tin Mừng nghe trong Thánh lễ",
+     "giai_thich": "Theo các bài tiểu sử, Phanxicô nghe đoạn Tin Mừng sai đi rao giảng và nhận ra đó là tiếng gọi dành cho mình. Từ đó ngài sống khó nghèo, vừa rao giảng vừa khất thực. Lời Tin Mừng thành điểm ngoặt của đời ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 10,10",
+       "qua": {
+        "duong_dan": "80410/002.md",
+        "dong": [
+         17,
+         17
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Phanxicô nhận ra tiếng gọi của Chúa, từ nay quyết tâm triệt để sống khó nghèo",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "647bc73e9b657123097d987637f81ffb1fc0f073"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ muốn theo Tin Mừng đến từng chữ",
+     "giai_thich": "Phanxicô không muốn lập một hội dòng; ngài chỉ muốn theo Chúa Kitô trong các sách Tin Mừng đến từng chữ viết. Hình thức tu dòng hình thành vì số anh em tăng nhanh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài chỉ muốn theo Chúa Kitô trong các sách Tin Mừng một cách hoàn toàn đến từng chữ viết",
+       "sha256": "6848c5d82d25626f8ea9e9a9bc9eee615fcc7292265e4fbb6c6eafc746353fd1",
+       "bam_dong": "8ff1809fde462b275c42c72fbbbf604728d101c7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu người nghèo vì thấy Chúa Giêsu nơi họ",
+     "giai_thich": "Tình yêu sự khó nghèo đòi Phanxicô yêu người nghèo và bệnh nhân, nơi họ ngài nhìn thấy Chúa Giêsu. Ngài muốn giống Chúa Giêsu trọn vẹn trong khó nghèo, tình yêu, giảng dạy và đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đòi buộc Phanxicô phải yêu những người nghèo, những bệnh nhân mà ngài nhìn thấy Chúa Giêsu ở nơi họ",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "f54be9d5ed868b1c36865721873c78a26d2c6c87"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúc thư: nghèo khó tuyệt đối và vâng lời",
+     "giai_thich": "Năm 1226 ngài viết chúc thư long trọng nhấn mạnh đòi sống nghèo khó tuyệt đối và vâng lời luật dòng đến từng chữ viết. Đây là điều ngài nhắn lại cho anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Năm 1226, Ngài viết chúc thư (testament) long trọng nhấn mạnh đòi buộc sống nghèo khó tuyệt đối",
+       "sha256": "6848c5d82d25626f8ea9e9a9bc9eee615fcc7292265e4fbb6c6eafc746353fd1",
+       "bam_dong": "ff516f3906cbf8e51479763fbff653c092371658"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lịch không gán bài đọc riêng; Mt 10,9 và Mt 11,25-30 chỉ được nêu theo các bài giảng trong kho, không tự chọn bài đọc.",
+   "su_diep": "Một lời Tin Mừng được đón nhận đến cùng có thể đổi cả cuộc đời.",
+   "ap_dung": [
+    "Chọn một câu Tin Mừng trong tuần để sống đến từng chữ.",
+    "Tìm gặp Chúa Giêsu nơi một người nghèo hay đau yếu gần mình."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hãy sửa lại ngôi đền thờ của Ta: tiếng gọi hiểu dần là Hội Thánh",
+   "chu_de": "Phanxicô hiểu lời Chúa nghĩa đen trước rồi nhận ra Chúa muốn ngài xây lại Hội Thánh, với tinh thần vâng phục và huynh đệ.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,23",
+    "trich": "Ngài cho họ một bản luật gồm ba câu thánh kinh",
+    "qua": {
+     "duong_dan": "80410/001.md",
+     "dong": [
+      15,
+      15
+     ]
+    }
+   },
+   "luan_de": "Phanxicô nghe tiếng Chúa phán từ cây thánh giá nhỏ ở Đamianô và đi xin từng viên đá sửa nhà nguyện. Dần dần ngài hiểu đền thờ ấy là Hội Thánh. Cuộc xây dựng ấy diễn ra qua việc từ bỏ, vâng phục Giáo hoàng và lập huynh đệ, chị em nghèo khó. Bản luật đầu tiên của anh em chỉ gồm ba câu Tin Mừng, trong đó có Lc 9,23, theo bài tiểu sử.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hiểu nông cạn trước, hiểu sâu sau",
+     "giai_thich": "Phanxicô đi xin từng viên đá sửa ba nhà nguyện, chưa hiểu rằng ngôi đền thờ Chúa muốn nói là Hội Thánh. Lời Chúa mở ra dần dần khi người nghe tiếp tục đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Phanxicô chưa hiểu rằng, ngôi đền thờ mà Chúa muốn nói chính là Hội Thánh",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "8ae3dd224f9bd05f68f982540e4717a1b5adb55f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ bỏ để chỉ thuộc về Chúa",
+     "giai_thich": "Khi bị cha giam rồi dẫn đến giám mục, Phanxicô đã từ khước mọi quyền lợi lẫn của cải, cả áo quần đang mặc. Đây là điều kiện để tự do xây dựng điều Chúa muốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/001.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đã từ khước mọi quyền lợi lẫn của cải, cả đến áo quần đang mặc nữa",
+       "sha256": "6848c5d82d25626f8ea9e9a9bc9eee615fcc7292265e4fbb6c6eafc746353fd1",
+       "bam_dong": "ce2c324387007de990f946d0551c85a7bf49c863"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vâng phục Hội Thánh",
+     "giai_thich": "Phanxicô đưa nhóm anh em đến Roma để Giáo hoàng phê chuẩn. Đức Innocentê III, sau phút ngập ngừng, nhận ra nơi người giáo dân này một tông đồ chân chính.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đã nhận ra nơi người giáo dân ngay thật và nhiệt tình này một tông đồ chân chính",
+       "sha256": "6848c5d82d25626f8ea9e9a9bc9eee615fcc7292265e4fbb6c6eafc746353fd1",
+       "bam_dong": "75809b8cf8ca7ea547959c1bbe487bbc9bd5712c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Huynh đệ và chị em nghèo khó",
+     "giai_thich": "Năm 1212 Phanxicô khích lệ Clara lập nhóm chị em sống nghèo khó và cầu nguyện ở Đamianô, nay là các nữ tu Clara. Đền thờ được xây bằng những cộng đoàn sống Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "thiết lập nhóm chị em sống đời nghèo khó và cầu nguyện",
+       "sha256": "6848c5d82d25626f8ea9e9a9bc9eee615fcc7292265e4fbb6c6eafc746353fd1",
+       "bam_dong": "422465410b7f1cd1390d568263fb21e8d6a5641c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lịch không gán bài đọc riêng. Gợi ý dựa trên dữ kiện tiểu sử trong bài nguồn, không tự chọn bài đọc.",
+   "su_diep": "Chúa mời ta xây lại Hội Thánh bắt đầu từ chính mình và từ cộng đoàn gần nhất.",
+   "ap_dung": [
+    "Hỏi: điều gì trong cộng đoàn của tôi cần được sửa lại, và tôi có thể làm gì?",
+    "Cầu nguyện cho Hội Thánh, và cho các cộng đoàn dòng tu Phanxicô."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người bé mọn và ách êm ái: Mt 11,25-30 qua cuộc đời Phanxicô",
+   "chu_de": "Thiên Chúa mạc khải cho người bé mọn; ách của Đức Giêsu êm ái vì là ách của tình yêu.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,25",
+    "trich": "Chúa Giêsu lên tiếng tạ ơn và chúc tụng Chúa Cha đã mặc khải Tin Mừng cho những người bé mọn",
+    "qua": {
+     "duong_dan": "80410/002.md",
+     "dong": [
+      23,
+      23
+     ]
+    }
+   },
+   "luan_de": "Bài 002 gắn đoạn Mt 11,25-30 với lễ này. Đức Giêsu tạ ơn Chúa Cha vì đã mạc khải cho những người bé mọn rồi mời những ai nặng nhọc đến học với Ngài. Luật của Ngài là luật yêu thương nên ách của Ngài êm ái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cha mạc khải cho kẻ bé mọn",
+     "giai_thich": "Bé mọn chính là người nghèo trong tinh thần, người tội lỗi, người ít học. Điều đó không do may rủi mà là chương trình khôn ngoan của Thiên Chúa, ưu ái những kẻ bé mọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ngài luôn ưu ái những kẻ bé mọn và hạ bệ những bậc khôn ngoan",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "e1b6da934af7b614f0494add39afe84a14d1ea0f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mang lấy ách là học với Chúa",
+     "giai_thich": "Trong ngôn ngữ Kinh Thánh, gánh chỉ luật lệ và mang ách nghĩa là học với. Học với Chúa Giêsu là học tính hiền lành và khiêm tốn; luật của Ngài là luật yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        25,
+        28
+       ],
+       "trich": "Học với Chúa Giêsu là học được tính hiền lành và khiêm tốn",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "9aa7ff2e97dd230e1c1526fe2a1e7dc3577340b6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ách êm ái vì có tình yêu",
+     "giai_thich": "Điều làm Luật của Chúa êm ái là tình yêu. Không yêu Chúa thì giữ luật nặng nề; không yêu anh chị em thì sống chung làm họ khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Điều làm cho Luật của Chúa trở thành êm ái đó là tình yêu",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "2cf804e58a9cf9d95332790a9d6c051fb792af68"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa kêu mời trước",
+     "giai_thich": "Một suy niệm nói lời mời hãy đến với Ta xuất phát từ một tấm lòng yêu thương bao la. Lẽ ra ta phải tìm Ngài trước nhưng Ngài đã kêu mời ta trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Lẽ ra tôi phải tìm đến Ngài trước, thế mà Ngài lại kêu mời tôi trước",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "fe22806e15f51bc2b9efdfd153dd05258eb708b1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lịch không gán bài đọc riêng; gợi ý theo bài 002 (Mt 11,25-30), không tự chọn bài đọc. Liên hệ với Phanxicô là gợi ý của bài nguồn.",
+   "su_diep": "Ai bé mọn và mang ách của Chúa sẽ gặp bình an.",
+   "ap_dung": [
+    "Mang một gánh nặng riêng đến với Chúa trong cầu nguyện.",
+    "Tập hiền lành và khiêm tốn với một người cụ thể."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Dấu thánh và niềm vui: đau khổ cũng thành lời tạ ơn",
+   "chu_de": "Cuối đời, Phanxicô mang dấu thánh, mù lòa, đau yếu, mà vẫn tạ ơn; niềm vui là sợi chỉ xuyên suốt Kinh Thánh.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,26",
+    "trich": "Vâng lạy Cha, vì đó là điều đẹp ý Cha",
+    "qua": {
+     "duong_dan": "80410/002.md",
+     "dong": [
+      39,
+      39
+     ]
+    }
+   },
+   "luan_de": "Phanxicô sống hai năm với các vết thương dấu thánh, đau bệnh và nỗi cô đơn vì anh em xa lý tưởng. Dù vậy ngài chỉ muốn hoàn tất ý Chúa. Bài giảng trong kho gợi niềm vui Tin Mừng như điều không tách rời khỏi đau khổ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "In dấu thánh trên núi Laverna",
+     "giai_thich": "Năm 1224, Phanxicô lui về núi Laverna, nơi ngài được Chúa in năm dấu thánh. Sau đó ngài sống hai năm trong đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nơi đây, ngài được Chúa in năm dấu thánh của Người trên chân tay và cạnh sườn",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "fe940f43acbf450fad6e80f6a0602aacc5d0858d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một cuộc tử đạo đặc biệt: khó khăn trong chính cộng đoàn",
+     "giai_thich": "Năm 1220 một số anh em cấp tiến muốn sửa đổi lý tưởng nghèo khó thuở đầu. Phanxicô phải bỏ cuộc truyền giáo cho người Hồi giáo để trở về nước Ý. Bài giảng gọi đó là khởi đầu của một cuộc tử đạo đặc biệt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Một cuộc tử đạo đặc biệt sắp bắt đầu",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "5d36478652d3827b1a222e826f4f9a475c313409"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui là sợi chỉ xuyên suốt Thánh Kinh",
+     "giai_thich": "Dù khổ nạn là trọng tâm Kitô giáo, Tin Mừng vẫn là tên của Đạo Chúa: một Tin Mừng để đón nhận, sống và loan báo, nên gắn với hân hoan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Niềm vui và sự phấn khởi là sợi chỉ xuyên suốt của toàn bộ Thánh Kinh",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "c3e68636ae3a9574182a587b7d8409083bff4afc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lạc quan vì thấy kế hoạch của Cha",
+     "giai_thich": "Đức Giêsu lạc quan dù vừa thất bại ở các thành ven Biển Hồ vì thấy kế hoạch của Cha. Bài giảng mời xin lòng lạc quan ấy, kể cả khi thất bại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80410/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Sở dĩ Ngài lạc quan vì Ngài thấy được kế hoạch của Chúa Cha",
+       "sha256": "ee6397b607664bdf91931e130dcdf376b5383e097f1c564a5939f7d6ed5aa767",
+       "bam_dong": "7be6f3073739893756bc2d6301463f9173c4eedc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lịch không gán bài đọc riêng; Mt 11,26 chỉ dẫn theo bài 002.",
+   "su_diep": "Tạ ơn trong đau khổ là dấu chỉ của một đời đã thuộc về Chúa.",
+   "ap_dung": [
+    "Dâng lời tạ ơn cho một điều khó khăn đang gặp.",
+    "Đọc Bài ca mặt trời như lời cầu nguyện cảm tạ."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80410/loi-chua.json",
+  "sha256": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 2,
+  "so_doc_lap": 2,
+  "van_tay": "d2ce38da08644c9e22e4554092ba8502bd3e53abe9db781ac2095f1267219e05"
+ },
+ "van_tay_nguon": "a84a000041bb2be71ef14048f8847864b235c9401b62a50680261bb240e47de0",
+ "ghi_luc": "2026-12-20T23:08:40.470Z"
+}

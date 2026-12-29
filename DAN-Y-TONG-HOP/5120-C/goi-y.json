@@ -1,0 +1,628 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5120-C",
+ "celebrationCode": "5120",
+ "ten_le": "Chúa Nhật XII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5120-C/004-tach-02.md",
+   "ly_do": "Bài dịp kỷ niệm phong thánh Tử đạo Việt Nam, xếp nhầm ngày"
+  },
+  {
+   "duong_dan": "5120-C/004-tach-03.md",
+   "ly_do": "Bài lễ Sinh nhật thánh Gioan Tẩy Giả, xếp nhầm ngày"
+  },
+  {
+   "duong_dan": "5120-C/060.md",
+   "ly_do": "Trùng 057"
+  },
+  {
+   "duong_dan": "5120-C/024.md",
+   "dong": [
+    23,
+    29
+   ],
+   "ly_do": "Lời nguyện tín hữu, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5120-C/026.md",
+   "dong": [
+    25,
+    30
+   ],
+   "ly_do": "Lời nguyện tín hữu, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5120-C/048.md",
+   "dong": [
+    106,
+    112
+   ],
+   "ly_do": "Lời nguyện cho mọi người, không phải bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Còn anh em, anh em bảo Thầy là ai?",
+   "chu_de": "Tuyên xưng Đức Kitô là nhận lấy Đấng cứu độ bằng con đường khổ nạn",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 18-24",
+    "doan": "gospel",
+    "trich": "Phần các con, các con bảo Thầy là ai?"
+   },
+   "luan_de": "Ta tuyên xưng Đấng Kitô theo ý mình mong, hay theo đường Người đã chọn?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái chết nằm trong kế hoạch cứu độ",
+     "giai_thich": "Chữ \"phải\" nói lên sự vâng phục tự nguyện thánh ý Chúa Cha, không phải định mệnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 18-24",
+       "doan": "gospel",
+       "trich": "Con Người phải chịu nhiều đau khổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/047.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "mà là một sự bằng lòng tự nguyện, tuân theo thánh ý của Chúa Cha đã được ghi chép trong Kinh Thánh",
+       "sha256": "c43604b89c8bfed70d66db122e90d191bed6e03edc9ee27dc16ae671cbd7b38b",
+       "bam_dong": "35d446d278ac228072ddcf3e42e72f2979c8755d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "599-605",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vác thập giá mỗi ngày",
+     "giai_thich": "Lời mời theo Chúa dành cho mọi người và được sống trong những việc thường ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 18-24",
+       "doan": "gospel",
+       "trich": "vác thập giá mình hằng ngày mà theo Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/049.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Dứt khoát nói “không\" với chính mình không có nghĩa là phải ghét mình",
+       "sha256": "51f6d36c1362ccec752d4d731553cee0c382a4184ca94a7ca278e38ce09aeed6",
+       "bam_dong": "487387f183566a62596145af003014a83f7fa22a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1435",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp thông với Đấng mình tuyên xưng",
+     "giai_thich": "Đức tin là mối tương giao riêng với Người trong Hội Thánh, không chỉ là một câu trả lời đúng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 18-24",
+       "doan": "gospel",
+       "trich": "Thầy là Ðấng Kitô của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/067.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Đức Giêsu mời gọi các môn đệ xác định mối tương giao cá nhân và sâu xa của các ông với Người.",
+       "sha256": "5f7e6bad0422d79b5e38545b4853ae1e8a3a7e17e71de31dd4a48500315ab2c7",
+       "bam_dong": "3e75b57eecbb34d58bf653187dfd1cbf42e4b3de"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "787-791",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mặc lấy Đức Kitô",
+     "giai_thich": "Phép rửa cho ta con người mới để đi con đường của Thầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 3, 26-29",
+       "doan": "secondReading",
+       "trich": "anh em đã mặc lấy Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/050.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Người môn đệ muốn theo CGS phải nên giống Ngài.",
+       "sha256": "c9e087bac35a461b4b8ffa71b3edf6a1b986295b137f6d82c381986c23755073",
+       "bam_dong": "60358b48fcec49e5dd50fcebfa5c56de3783d1bd"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1227, 1243, 1425, 2348",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dcr 12 cho thấy Đấng bị đâm thâu; Gl 3 cho biết người lãnh phép rửa thuộc về Người; Tin Mừng đặt tuyên xưng kề bên loan báo khổ nạn.",
+   "su_diep": "Biết Chúa là ai thì cũng biết mình phải đi đường nào.",
+   "ap_dung": [
+    "Tự viết câu trả lời \"đối với con, Chúa là ai\" rồi cầu nguyện với câu ấy.",
+    "Đọc chậm Kinh Tin Kính và chọn một điều để sống trong tuần."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Mất để được",
+   "chu_de": "Từ bỏ mình là tìm lại mình trong tình yêu",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 18-24",
+    "doan": "gospel",
+    "trich": "Còn kẻ nào mất mạng sống mình vì Ta, thì sẽ cứu được mạng sống mình"
+   },
+   "luan_de": "Điều ta đang giữ chặt có thật sự cứu được đời mình?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không đi tìm đau khổ",
+     "giai_thich": "Đức Giêsu không tôn thờ đau khổ; Người dạy một thái độ trước đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/066.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đức Giêsu không dạy chúng ta đi tìm đau khổ.",
+       "sha256": "c5dc3682b670f5225fb047627287c20fe2a8d74706d515cc5287bdf1afb1d9d6",
+       "bam_dong": "0ecbe5c864d16fa09d3d09a7ac0f94918c260ff0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không hy sinh thì không biết yêu",
+     "giai_thich": "Quên mình là điều kiện của yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/047.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Ai không biết hy sinh sẽ không biết yêu thương.",
+       "sha256": "c43604b89c8bfed70d66db122e90d191bed6e03edc9ee27dc16ae671cbd7b38b",
+       "bam_dong": "3b1db5e17baf44bd94d80473250b677108ec02e6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung tín từng ngày",
+     "giai_thich": "Phần lớn thập giá là việc từ bỏ liên lỉ, âm thầm.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 18-24",
+       "doan": "gospel",
+       "trich": "Ai muốn theo Ta, hãy từ bỏ mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/068.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Suốt cuộc đời của người Ki-tô hữu là một cuộc chết dần đi để cho Đức Ki-tô sống mạnh hơn.",
+       "sha256": "b0eb85487072a37d1837eb41e46c15fc85a68322f5ab700a082bdc36c48ee040",
+       "bam_dong": "a462196a7141802b5cb103b0f614115ec3e17bc0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mở cả căn phòng còn khoá",
+     "giai_thich": "Theo Chúa mà vẫn giữ quyền làm chủ thì chưa nếm được tự do.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/051.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Tôi muốn theo Đức Giê-su, nhưng tôi muốn làm chủ đời tôi.",
+       "sha256": "48663511bfd689e6c1c387fa25dc117e3f95ac5c52d2585654e260e0da94d1e6",
+       "bam_dong": "70b898f2040022f870f0452df7d910c72d1efc94"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình yêu làm thánh giá nhẹ",
+     "giai_thich": "Chính lòng mến cho sức đi đến cùng đường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/005.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "Chính tình yêu làm cho thánh giá trở nên nhẹ nhàng.",
+       "sha256": "b713382708a4f43c8f6a07734d7137b06134119ea6e23604958c28c1d067f86b",
+       "bam_dong": "d008589fdb552eb1db4922620cae52e01f43314e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca Tv 62 diễn tả linh hồn khát Chúa và bám lấy Người, sức mạnh để dám buông.",
+   "su_diep": "Điều trao cho Chúa không mất đi.",
+   "ap_dung": [
+    "Mỗi tối gọi tên một điều đã khó buông và dâng cho Chúa.",
+    "Làm một việc bổn phận khó mà không than."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Nhìn lên Đấng bị đâm thâu",
+   "chu_de": "Ơn thương khóc dẫn dân trở về",
+   "loi_chua_nen": {
+    "ref": "Dcr 12, 10-11",
+    "doan": "firstReading",
+    "trich": "Họ sẽ ngước mắt nhìn Ta, Ðấng họ đã đâm thâu qua"
+   },
+   "luan_de": "Trước thập giá ta chỉ ngắm, hay để lòng mình tan ra mà trở về?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn bắt đầu từ Thiên Chúa",
+     "giai_thich": "Chính Chúa đổ tinh thần ân phúc để dân có thể quay lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Dcr 12, 10-11",
+       "doan": "firstReading",
+       "trich": "Ta sẽ gieo rắc tinh thần ân phúc và cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/064.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God will take the initiative in creating a new attitude on behalf of the people whereby change becomes possible.",
+       "sha256": "8fc78a238beb84b8f8e382d7c3c8ca4582a3ce901702d6c8ac6b1f7fdef2abf3",
+       "bam_dong": "65f1a19f3a72d10d4c6539cf6077dc9007409438"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng bị đâm là Đức Giêsu",
+     "giai_thich": "Tân Ước đọc lời sấm khó hiểu này nơi Người Tôi Trung chịu khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/057.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The 'one whom they have pierced' is seen by John 19:37 as Jesus",
+       "sha256": "e24861cb7606d450df18c29cd825b6de81d6e3776fe3c0beef0f355972a08b5e",
+       "bam_dong": "7ae15605a6812751b0eaf8d2a085631112e5af0f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tai hoạ thành ân sủng",
+     "giai_thich": "Cái chết gây thương tiếc lại là biến cố ban ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/062.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "was in fact a grace-filled event",
+       "sha256": "4cc1b0252232896f5fbe7396a3d6be1adc20ed77fc8e5635163114525da62e88",
+       "bam_dong": "2b1de3fd74266e6d53f23e46070511ad19ab7cd0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sám hối và đứng lên",
+     "giai_thich": "Cảm nhận Chúa chịu khổ vì mình thúc ta dứt bỏ ràng buộc tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/056.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "biết mạnh dạn dứt mình ra khỏi mọi ràng buộc của tội lỗi",
+       "sha256": "677c270a494be95cc396195667d33652d53d24f3849dcfb08b76820b7941e2fb",
+       "bam_dong": "9ae358d77df004183a6f2abceffb057c4b20f489"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng loan báo trước điều lời sấm gợi lên: Con Người bị loại bỏ, bị giết rồi sống lại.",
+   "su_diep": "Nhìn lên Đấng bị đâm thâu là khởi đầu của hoán cải.",
+   "ap_dung": [
+    "Dành ít phút trước thánh giá trong tuần.",
+    "Đi xưng tội."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tất cả là một trong Đức Kitô",
+   "chu_de": "Phép rửa phá bỏ những bức tường phân biệt",
+   "loi_chua_nen": {
+    "ref": "Gl 3, 26-29",
+    "doan": "secondReading",
+    "trich": "tất cả anh em là một trong Ðức Giêsu Kitô"
+   },
+   "luan_de": "Đã mặc lấy Đức Kitô, ta còn nhìn nhau bằng nhãn mác cũ?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con cái nhờ đức tin",
+     "giai_thich": "Chịu phép rửa là mang lấy các giá trị của Đức Kitô trong địa vị làm con.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 3, 26-29",
+       "doan": "secondReading",
+       "trich": "tất cả anh em đều là con cái Thiên Chúa nhờ tin vào Ðức Giêsu Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/065.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "To be baptized into Christ is to adopt both Christ's world of values.",
+       "sha256": "0e00becf9596174ab3d72d75890f806adc071c5ec3b5bfb5c0c99fa8916e47dc",
+       "bam_dong": "fe241b5ead338fbc578736d2d192250657b3c0fa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không còn ngăn cách",
+     "giai_thich": "Khác biệt tôn giáo, địa vị, phái tính không còn chia người trong Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 3, 26-29",
+       "doan": "secondReading",
+       "trich": "không còn phân biệt người Do-thái và Hy-lạp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/065.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Out of such an enormous variety God in Christ has established a unity.",
+       "sha256": "0e00becf9596174ab3d72d75890f806adc071c5ec3b5bfb5c0c99fa8916e47dc",
+       "bam_dong": "327e7655994099aa7fc234c1c1632da066960ecd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận ra phẩm giá người khác",
+     "giai_thich": "Hiệp nhất phải thành cảm thông, cộng tác và chia sẻ cụ thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/056.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "mà nhận biết nhân phẩm, giá trị của người khác",
+       "sha256": "677c270a494be95cc396195667d33652d53d24f3849dcfb08b76820b7941e2fb",
+       "bam_dong": "3c853bccc5f5cf51b4520a02ff1505e2f6ab6f4e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gia tài hứa cho Abraham được mở cho mọi người thuộc về Đấng Kitô mà Phêrô tuyên xưng.",
+   "su_diep": "Ai mặc lấy Đức Kitô thì không loại trừ ai.",
+   "ap_dung": [
+    "Chủ động bắt chuyện với một người thường bị bỏ qua.",
+    "Bỏ một lối nói khinh miệt."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vác đỡ thập giá của nhau",
+   "chu_de": "Theo Chúa chịu khổ là cúi xuống gánh đỡ người khổ",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 18-24",
+    "doan": "gospel",
+    "trich": "vác thập giá mình hằng ngày mà theo Ta"
+   },
+   "luan_de": "Thập giá của tôi hôm nay có phải là gánh nặng của người bên cạnh?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người khoẻ cũng có thập giá",
+     "giai_thich": "Hy sinh giờ giấc, sức lực, tiền của cho người thiếu thốn là vác thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/052.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "họ phải  hy sinh thời gian, năng lực và tiền của để giúp những người đói khát",
+       "sha256": "4a377d3f17e62ac25e25d8645856c5a7800fce6fe4c4cda5687f7d6c2fbb1dd2",
+       "bam_dong": "985306f3a931963484c0f4f667a6527714c3f165"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm tôi tớ anh em",
+     "giai_thich": "Không thể là môn đệ Đấng chịu đóng đinh mà không phục vụ hằng ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/050.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "trở thành tôi tớ của anh em trong cuộc sống hàng ngày, như thày đã làm",
+       "sha256": "c9e087bac35a461b4b8ffa71b3edf6a1b986295b137f6d82c381986c23755073",
+       "bam_dong": "b23a96ff2b70b794f070cffe36030cceabf3f305"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ Thánh Thể ra đi",
+     "giai_thich": "Đón nhận sự tự hiến của Chúa thúc ta trở thành của ăn cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/026.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "In Eucharist we pledge ourselves to carry our cross by helping them carry theirs.",
+       "sha256": "4870ef6ddee616c1acafd8e7070cb967a338bdaa826b611c2c7685ccb03753f7",
+       "bam_dong": "4d9f626903058a95428994b75b06aa22e14cf90a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng co cụm khi đau",
+     "giai_thich": "Đau khổ dễ làm người ta sống riêng cho mình; liều cho đi mới gặp lại chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 18-24",
+       "doan": "gospel",
+       "trich": "kẻ nào muốn cứu mạng sống mình thì sẽ mất nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5120-C/066.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Khi gặp đau khổ, họ tự nhiên muốn co cụm lại",
+       "sha256": "c5dc3682b670f5225fb047627287c20fe2a8d74706d515cc5287bdf1afb1d9d6",
+       "bam_dong": "13bdbce99e7f3a00f0d93b25d0c7514270793365"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gl 3 nói tất cả là một trong Đức Kitô, nên gánh của người này cũng chạm đến người kia.",
+   "su_diep": "Theo Thầy là không để ai vác một mình.",
+   "ap_dung": [
+    "Đỡ một việc cho người trong nhà đang quá tải.",
+    "Thăm một người bệnh."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5120-C/loi-chua.json",
+  "sha256": "e7575bd66665c115d545879e43a9599dfac29fc1f7ae919c2d8d43f17e663262",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 28,
+  "van_tay": "9d7981503b5e9f707923969eead7d30b4fd42d69156071da92df8c646f6ae768"
+ },
+ "van_tay_nguon": "1a091781f4f10035bf02b59d6594f12fcc4dd296660a3c6909d8a20c82fe068c",
+ "ghi_luc": "2026-12-29T02:02:02.713Z"
+}

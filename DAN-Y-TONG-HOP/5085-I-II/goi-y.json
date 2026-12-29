@@ -1,0 +1,1041 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5085-I-II",
+ "celebrationCode": "5085",
+ "ten_le": "Thứ Sáu Tuần VIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 13 bài của thư mục (10 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mc 11,11-26 chung; Bài đọc I khác nhau (năm I: Hc 44,1.9-13; năm II: 1 Pr 4,7-13)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5085-I-II/030.md",
+   "ly_do": "Trùng 97% với 032.md"
+  },
+  {
+   "duong_dan": "5085-I-II/023.md",
+   "ly_do": "Chỉ hai dòng tiếng Anh, ý đã có ở các bài khác"
+  },
+  {
+   "duong_dan": "5085-I-II/024.md",
+   "ly_do": "Chỉ hai dòng tiếng Anh, ý đã có ở các bài khác"
+  },
+  {
+   "duong_dan": "5085-I-II/028.md",
+   "ly_do": "Chỉ vài dòng tiếng Anh, ý đã có ở các bài khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cây vả và Đền thờ: một dụ ngôn bằng hành động",
+   "chu_de": "Chúa vào Giêrusalem, nhìn Đền thờ, rồi quở cây vả; hai biến cố đan nhau để nói về một dân có lá mà không có trái.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,14",
+    "doan": "gospel",
+    "trich": "Cho đến muôn đời sẽ không còn ai ăn trái của mi nữa"
+   },
+   "luan_de": "Tin Mừng gồm ba phần, nhưng cây vả và Đền thờ phải đọc chung. Gợi ý này đi từ bối cảnh Giêrusalem, tới cử chỉ tiên tri, tới ý nghĩa cây vả và cấu trúc đan xen.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa vào Đền thờ, nhìn mọi sự rồi ra về",
+     "giai_thich": "Đức Giêsu không làm gì ngay; cái nhìn kỹ lưỡng ấy là sự chuẩn bị cho cuộc đối đầu hôm sau. Từ đây đến hết tuần IX, Tin Mừng Mác-cô kể cuộc đối đầu với các nhà lãnh đạo tôn giáo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,11",
+       "doan": "gospel",
+       "trich": "sau khi đã đưa mắt quan sát mọi sự"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        114,
+        114
+       ],
+       "trich": "Cái nhìn của Người chứa đầy ý nghĩa",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "4a006ed0786739a5e994da06687824f83ba7efff"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/032.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "tường thuật cuộc đối đầu quyết liệt giữa Chúa Giêsu với các nhà lãnh đạo tôn giáo do thái",
+       "sha256": "7919551a8638fd76098a13a522d109acf2cf3add7cae2a61f2aa9221434a3aba",
+       "bam_dong": "5fd7860aa95d01c7c98d30a23c1e259cb1a01e33"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một “kịch câm tiên tri”",
+     "giai_thich": "Việc quở cây vả vô lý nếu hiểu theo nghĩa đen (chưa phải mùa vả); phải hiểu như ẩn dụ bằng hành động, như các ngôn sứ thường làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,13",
+       "doan": "gospel",
+       "trich": "vì không phải là mùa có trái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "một kịch câm mang tính tiên tri",
+       "sha256": "c167f052eba249e2c81dde2db7014531c367adce35d9b5ce8b73d845a3c9085f",
+       "bam_dong": "71f78a8b21b7d5c75d2528146f047f8f471f66a1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta phải hiểu nó như một ẩn dụ bằng hành động",
+       "sha256": "cafe32007946a0283b8a8d548c73727fc0bd7b766e6961218346432c7e811720",
+       "bam_dong": "29e83e45c9420f4e290a1bf2016af948b47eb2f9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cây vả là Israel, mà mục tiêu thật là Đền thờ",
+     "giai_thich": "Cây vả tượng trưng dân Do Thái được chăm sóc mà không sinh trái; chìa khóa là cây khô nhắm tới Đền thờ chứ không phải cây.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,20",
+       "doan": "gospel",
+       "trich": "cây vả đã chết khô tận rễ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Cây vả là tượng trưng cho dân Do thái",
+       "sha256": "8fe878262366efa38223039e2e3c189a1cdfdce97ffa2a8de05868e6a897a006",
+       "bam_dong": "b2e5c02a478f926050e5e1bb8cc5b6fc35f190df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        136,
+        136
+       ],
+       "trich": "Đức Giêsu không nhắm tới cây vả, nhưng là Đền thờ",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "080ea5084b52e6b9234cc086054bda202563d5bd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cây vả bọc lấy thanh tẩy Đền thờ",
+     "giai_thich": "Thanh tẩy Đền thờ được đặt giữa hai phần chuyện cây vả như bánh mì kẹp; hai hành động cùng là dấu hiệu Chúa đến xét xử dân Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,19",
+       "doan": "gospel",
+       "trich": "Chiều đến, Người ra khỏi thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "như bánh mì cặp giò",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "7fb66fb50d0835365e113c62f0583a6f37528f1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "dấu chỉ loan báo trước việc Chúa đến xét xử dân Người đã chọn",
+       "sha256": "5046f4f7d412a0abcaa35b26f2d0ad68b559dee94fea8365bf69a0c2cadb3af9",
+       "bam_dong": "96d9cd53d7a802b582a645ce70033a317be30c27"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,22",
+       "doan": "gospel",
+       "trich": "Hãy tin vào Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 11,11-26 chung cho năm I và II; Bài đọc I khác nhau (năm I: Hc 44,1.9-13; năm II: 1 Pr 4,7-13), xem gợi ý 04 và 05.",
+   "su_diep": "Chúa nhìn thấy cả lá lẫn trái.",
+   "ap_dung": [
+    "Hỏi mình: đời sống đạo của tôi nhiều lá hay nhiều trái?",
+    "Đọc đoạn Mc 11,11-26 liền một mạch để thấy sự đan xen."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhà cầu nguyện của mọi dân tộc: thanh tẩy Đền thờ và tâm hồn",
+   "chu_de": "Chúa thanh tẩy Đền thờ vì nơi cầu nguyện bị biến thành chỗ kiếm lợi; ngày nay Đền thờ là tâm hồn người đã chịu phép Rửa.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,17",
+    "doan": "gospel",
+    "trich": "Thế mà các ngươi đã biến thành hang trộm cướp"
+   },
+   "luan_de": "Gợi ý này đi từ nguyên nhân thanh tẩy, các lời ngôn sứ Chúa trích, nghĩa tiên tri của cử chỉ, tới đền thờ tâm hồn và phản ứng của ta khi Chúa đến thanh tẩy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Óc hám lợi làm dơ bẩn nơi cầu nguyện",
+     "giai_thich": "Người buôn bán lợi dụng khách hành hương để kiếm lời; việc thờ phượng bị lệch khi chỉ lo mua bán lễ vật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,15",
+       "doan": "gospel",
+       "trich": "Chúa liền đuổi những người mua bán ở đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Óc hám lợi đã làm dơ bẩn đền thờ Chúa là nơi cầu nguyện",
+       "sha256": "75b204ab057fe88663d6343aa50e6b546fc8ceddd631d575029de75e09a3d36b",
+       "bam_dong": "77353a71a39b1392e58ef2c9b38ed0a7f2b6c2d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/032.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "một mặt người ta chỉ lo mua bán lễ vật mà không quan tâm tới thi hành ý Thiên Chúa",
+       "sha256": "7919551a8638fd76098a13a522d109acf2cf3add7cae2a61f2aa9221434a3aba",
+       "bam_dong": "bdbcf94529b72751de457b83270cac1804c781b4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Các lời ngôn sứ Chúa trích",
+     "giai_thich": "Chúa trích Gr 7,11 (trách việc tục hóa thờ tự), Is 56,7 (đền thờ mở cho muôn dân) và Dcr 14,21 (không còn lái buôn).",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,17",
+       "doan": "gospel",
+       "trich": "Nào chẳng có lời chép rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        122,
+        122
+       ],
+       "trich": "Đức Giêsu trích dẫn lời Ngôn sứ Giêrêmia 7,11",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "851a68ed4beecec66c5c00d0171e093bd8d50bdf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "Đền thờ Do thái sẽ được mở rộng đón tiếp mọi dân ngoại",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "91bc8f07181ff671f19c20637dc36e83cf10027e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cơn giận là hành động tiên tri",
+     "giai_thich": "Việc đổi tiền, bán chiên bồ câu thời đó cần thiết; cơn giận của Chúa nói rằng đền thờ giao ước cũ nhường chỗ cho Đền thờ mới là chính Người, và Thân Thể mầu nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,15",
+       "doan": "gospel",
+       "trich": "Người xô đổ bàn của những người đổi tiền và ghế của những người bán chim câu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thực ra việc dùng vũ lực và giận dữ của Chúa ở đây là một hành động tiên tri",
+       "sha256": "c167f052eba249e2c81dde2db7014531c367adce35d9b5ce8b73d845a3c9085f",
+       "bam_dong": "14776e51514c0dba6a23580195b0f45c942d8c22"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Như thế chúng ta phải tỏ lòng kính trọng biết bao",
+       "sha256": "c167f052eba249e2c81dde2db7014531c367adce35d9b5ce8b73d845a3c9085f",
+       "bam_dong": "a808f93d317e940a235c7d4a10f5efd4393fa9d9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đền thờ tâm hồn",
+     "giai_thich": "Nhờ Bí tích Rửa tội, tâm hồn người tín hữu là Đền thờ Thiên Chúa ngự; ta có dám mời Chúa vào thanh tẩy không, dù Người sẽ phải vất vả lắm?",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,16",
+       "doan": "gospel",
+       "trich": "Người không để cho ai mang đồ vật đi ngang qua đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhờ Bí tích rửa tội, tâm hồn người tín hữu đã trở thành: Đền thờ nơi Thiên Chúa ngự trị",
+       "sha256": "61180a92ad5d04cc3da904a2ea97f4b115f2ead5bc5207403f14e9e939a0b8be",
+       "bam_dong": "6794652cfb8d33077bebd882827fd99fd571aae0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chắc là Chúa phải vất vả lắm",
+       "sha256": "75b204ab057fe88663d6343aa50e6b546fc8ceddd631d575029de75e09a3d36b",
+       "bam_dong": "5d266095179d60ad423a9335a9fb45dcf58f04ae"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khi Chúa đến thanh tẩy, ta phản ứng thế nào?",
+     "giai_thich": "Các thượng tế muốn giết Chúa vì mất mối lợi; còn ta thường buồn, phàn nàn, đôi khi muốn bắt bẻ Chúa để được làm điều mình thích.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,18",
+       "doan": "gospel",
+       "trich": "họ liền tìm cách giết Người, vì họ sợ Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "họ tìm giết Chúa vì làm như thế là đánh mất một mối lợi của họ",
+       "sha256": "75b204ab057fe88663d6343aa50e6b546fc8ceddd631d575029de75e09a3d36b",
+       "bam_dong": "dc9e2a76c239c441b1ee3d619c986a67cd8bcba0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/032.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "cũng có lúc tôi muốn bắt bẻ Chúa",
+       "sha256": "7919551a8638fd76098a13a522d109acf2cf3add7cae2a61f2aa9221434a3aba",
+       "bam_dong": "d30e0757837c64ec2ff1a53e5c0b8f555323524d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 11,15-18 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Đền thờ của Chúa nay là tâm hồn ta; hãy để Người thanh tẩy.",
+   "ap_dung": [
+    "Xét mình: điều gì trong tôi biến nơi cầu nguyện thành chỗ mặc cả?",
+    "Trân trọng nhà thờ và chăm sóc đền thờ tâm hồn bằng bí tích Hòa giải."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Sinh hoa trái bằng đức tin, cầu nguyện và tha thứ",
+   "chu_de": "Cây vả khô là lời cảnh báo về đời sống không trái; đức tin, cầu nguyện và tha thứ là những trái Chúa mong.",
+   "loi_chua_nen": {
+    "ref": "Mc 11,22",
+    "doan": "gospel",
+    "trich": "Hãy tin vào Thiên Chúa"
+   },
+   "luan_de": "Gợi ý này nối hai nửa của đoạn Tin Mừng: lời cảnh báo về cây vả và lời dạy về đức tin, cầu nguyện, tha thứ. Đó là ba loại trái Chúa mong.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Có lá mà không có trái",
+     "giai_thich": "Cây vả như lời hứa không được thực hiện; Chúa đòi việc lành, không chỉ lời nói hay tư tưởng tốt, và ai nhận nhiều ơn mà không sinh trái thì càng bị án nặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,13",
+       "doan": "gospel",
+       "trich": "Người chỉ thấy có lá thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/002.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Nó lên án lời hứa không thực hiện",
+       "sha256": "cafe32007946a0283b8a8d548c73727fc0bd7b766e6961218346432c7e811720",
+       "bam_dong": "bb06dd0f66d9bf36a68220e53eeea0575724e604"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Cây chết khô là một lời cảnh báo nghiêm trọng là đời sống tín hữu phải luôn có hoa trái",
+       "sha256": "8fe878262366efa38223039e2e3c189a1cdfdce97ffa2a8de05868e6a897a006",
+       "bam_dong": "eb08dec6ce328f70d291d90ba44064fb70c02fb2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhận biết người qua hoa trái",
+     "giai_thich": "Một tôn giáo không làm người ta tốt hơn, không làm gia đình hạnh phúc hơn thì không chân chính; Kitô hữu bị Chúa quở khi không cộng tác với ơn Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,13",
+       "doan": "gospel",
+       "trich": "Người đến xem coi có trái nào không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nếu tôn giáo của một người không làm cho người ấy trở nên tốt hơn, hữu dụng hơn",
+       "sha256": "cafe32007946a0283b8a8d548c73727fc0bd7b766e6961218346432c7e811720",
+       "bam_dong": "59b84b41a2e55270d814f29bd4abd287d11d37dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "xin Chúa giúp con lắng nghe Lời Chúa và thực hành trong cuộc sống",
+       "sha256": "5046f4f7d412a0abcaa35b26f2d0ad68b559dee94fea8365bf69a0c2cadb3af9",
+       "bam_dong": "d00097abb987698b3efdd27713eff011d56e971f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tôi có giống cây vả không?",
+     "giai_thich": "Nếu chỉ nhìn tôi đọc kinh, dự lễ, người ta tưởng tôi sốt sắng; nhưng đáy lòng có thể đã khô; ai không sinh hoa trái cũng chịu số phận ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,21",
+       "doan": "gospel",
+       "trich": "cây vả Thầy nguyền rủa đã chết khô rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/032.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "nếu chỉ nhìn tôi đọc kinh, dự lễ, người ta tưởng tôi đạo đức sốt sắng lắm",
+       "sha256": "7919551a8638fd76098a13a522d109acf2cf3add7cae2a61f2aa9221434a3aba",
+       "bam_dong": "b7546967d6289ea0c61d51a9af39136352ba304e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cuộc sống của người nào không sinh hoa trái thì cũng chịu chung số phận như vậy",
+       "sha256": "75b204ab057fe88663d6343aa50e6b546fc8ceddd631d575029de75e09a3d36b",
+       "bam_dong": "3fb4c652c1c5e97b9711ff2d327bd44e96d06ec7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin và cầu nguyện hơn cả phép lạ",
+     "giai_thich": "Chúa ban quyền năng cao hơn phép lạ: sức mạnh của đức tin và lời cầu nguyện, dù không đổi chương trình của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,24",
+       "doan": "gospel",
+       "trich": "Tất cả những gì các con cầu xin, hãy tin rằng các con sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Điều này không có nghĩa là chúng ta cầu nguyện có thể thay đổi chương trình của Thiên Chúa",
+       "sha256": "8fe878262366efa38223039e2e3c189a1cdfdce97ffa2a8de05868e6a897a006",
+       "bam_dong": "cc22aa53d24ee10598b2945254acbfa0cdf4d9c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "về sức mạnh của Đức tin, lời cầu nguyện, sự tha thứ cho nhau",
+       "sha256": "5046f4f7d412a0abcaa35b26f2d0ad68b559dee94fea8365bf69a0c2cadb3af9",
+       "bam_dong": "617d3d7d9ef88ea17d207154645a714ac0acd360"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tha thứ để được tha thứ",
+     "giai_thich": "Cầu nguyện mà còn bất bình thì chưa trọn; thanh tẩy tâm hồn nhiều khi khó hơn thanh tẩy đền thờ, và tha thứ chữa lành gia đình và thế giới.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 11,25",
+       "doan": "gospel",
+       "trich": "nếu các con có điều gì bất thuận với ai, hãy tha thứ để Cha các con trên trời cũng tha cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nếu con người biết sống tha thứ thì làm gì có nhiều gia đình đổ vỡ như thế",
+       "sha256": "75b204ab057fe88663d6343aa50e6b546fc8ceddd631d575029de75e09a3d36b",
+       "bam_dong": "b0a7d9638b0537f3e043a646ca3e36d23c00af00"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/032.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa đang nói với tôi đó",
+       "sha256": "7919551a8638fd76098a13a522d109acf2cf3add7cae2a61f2aa9221434a3aba",
+       "bam_dong": "fa1d2e12f3bfafc15cc8e799b67a434dd6afc1c5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 11,12-14.20-26 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Trái Chúa mong là đức tin, lời cầu nguyện và lòng tha thứ.",
+   "ap_dung": [
+    "Nhớ một người còn khúc mắc với mình và tha thứ trước khi cầu nguyện.",
+    "Hỏi: tuần này mình đã “ra trái” việc lành nào?"
+   ],
+   "duyet": {
+    "ghi_chu": "Chuyện Samuel le Grice (bài 002) không dùng vì nguồn do bài kể, chưa kiểm chứng."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ca ngợi các tổ phụ và những người nhân hậu vô danh (Hc 44)",
+   "chu_de": "Ben Sira nhắc ta mang ơn những người đi trước và có trách nhiệm chuyển giao điều thiện, điều tin.",
+   "loi_chua_nen": {
+    "ref": "Hc 44,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chúng ta hãy ca tụng những vĩ nhân và các tổ phụ chúng ta qua các thời đại"
+   },
+   "luan_de": "Bài đọc I năm I ngợi khen tổ phụ. Gợi ý chỉ dựa vào bài 006 (Noël Quesson), đi từ lòng tri ân, người vô danh, trách nhiệm đối với đời sau, tới việc truyền đức tin. Liên hệ với Tin Mừng (sinh hoa trái) là đề xuất của AI.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ta mang ơn người đi trước",
+     "giai_thich": "Việc kính nhớ tổ tiên có trong mọi nền văn minh; ta là một mắt trong chuỗi dây xích do những người trước đã sống, chiến đấu, cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 44,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúng ta hãy ca tụng những vĩ nhân và các tổ phụ chúng ta qua các thời đại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúng ta được như Hôm Nay, chỉ vì những người khác, trước chúng ta đã sống, chiến đấu, suy tư cầu nguyện",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "62b53884d71082a84b3584972d3fd3b044fcf12e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong gia đình tôi, tôi nghĩ đến ông bà tôi",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "562eb3df3a6503ff923180726d80a27c3a3ec139"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những người nhân hậu vô danh",
+     "giai_thich": "Bên cạnh các vĩ nhân có những người khiêm tốn vô danh, nhưng việc thiện của người nhân hậu không bị lãng quên.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 44,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "việc thiện của họ không bao giờ bị lãng quên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Phải, bên cạnh các vĩ nhận đã ghi dấu bước tiến của lịch sử, có những người khiêm tốn vô danh",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "5ae65a41fbe8690fc9b87e12a15508583687dcdf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ben Sira đề cao lương nhân hậu",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "d2037496c7966ef1a354ebbd8e5ac3edd6fd8f41"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tôi sẽ chuyển thông gì cho đời sau?",
+     "giai_thich": "Các cuộc chiến đấu hiện nay ghi dấu vào dòng họ; đừng đợi ngày mai để làm việc lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 44,13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Miêu duệ họ sẽ tồn tại đến muôn đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi sẽ chuyển thông gì, một cách khiêm tốn, vào các thế hệ mai sau",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "13b1b1452dcb401025e0ffbf55f4d3783b2aa364"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Có những việc lành nào tôi bỏ qua",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "487f0c65290f204aca23269d38a80b3b6bee12a4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Truyền đức tin: cố gắng, còn lại là bí mật Chúa",
+     "giai_thich": "Truyền đức tin không tự động; nhiều cha mẹ đau khổ vì chưa truyền được, nhưng vẫn phải làm chứng; hy vọng Cựu Ước còn mong manh nay có Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 44,12",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "miêu duệ họ trung thành với lời giao ước và con cái họ nhờ họ cũng được trung thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Phần còn lại là bí mật của Thiên Chúa",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "93041db335c01b38964bf9445401c26e3a602bdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Đừng quên rằng, đó là hi vọng duy nhất ngay cả HÔM NAY",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "efe12b8e96c8c68e7ff87fc2a3aa5a2a6fc625e1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm I: Bài đọc I Hc 44,1.9-13. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (006).",
+   "su_diep": "Ta là người nhận và người chuyển giao điều thiện.",
+   "ap_dung": [
+    "Cầu nguyện cho ông bà tổ tiên đã qua đời.",
+    "Làm một việc tốt hôm nay mà ta biết sẽ không ai nhớ tới."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I; nguồn chỉ một bài (006)."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Phục vụ nhau như người phân phát ân sủng (1 Pr 4,7-13)",
+   "chu_de": "Thánh Phêrô mời tỉnh thức cầu nguyện, yêu thương, hiếu khách và dùng ân huệ để phục vụ, vì ai cũng cần đến nhau.",
+   "loi_chua_nen": {
+    "ref": "1 Pr 4,10",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "mỗi người hãy phục vụ lẫn nhau như những người phân phát ân sủng muôn hình vạn trạng của Thiên Chúa"
+   },
+   "luan_de": "Gợi ý dựa vào bài 004 (chuyện các dụng cụ của bác thợ mộc) và 006 (Noël Quesson). Liên hệ với Tin Mừng (đền thờ là cộng đoàn, hoa trái là yêu thương) là đề xuất của AI.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống tiết độ để cầu nguyện",
+     "giai_thich": "Cộng đoàn sống dưới bóng bách hại; thời cùng tận gần là yếu tố khích lệ; bực dọc và đam mê làm cầu nguyện khó.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 4,7",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh em hãy khôn ngoan và tỉnh thức cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Cộng đoàn này đang sống trong bầu không khí của một cuộc bách hại sắp đến",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "ed4c331ba49db0c56e571c8ce0f6f9b545428798"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "Hãy tập sống trong tình trạng bình an để dễ cầu nguyện hơn",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "de9df3c36dee92330d6cfc673ce2881b2bfb7289"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Yêu thương che lấp muôn vàn tội lỗi",
+     "giai_thich": "Được thanh tẩy là dấn thân yêu thương; đức ái che tội ta trước nhan Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 4,8",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "vì tình thương che lấp muôn vàn tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "được thanh tẩy là dấn thân yêu thương",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "007c1731495a0e98e163c33e9ca5eb26c5a9f7a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Đức ái sẽ che phủ tội lỗi ta",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "bcf6eae41033b22c546bce37b20c494846984428"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiếu khách và chia sẻ đặc sủng",
+     "giai_thich": "Hai cách cụ thể để yêu: đón tiếp khách lạ và đem ân huệ riêng phục vụ mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 4,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Anh em hãy đón tiếp khách trọ và đừng kêu ca"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "được thanh tẩy là trỏ nên hiếu khách",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "82fdf5c0c4c223593124888392ad737734f22530"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "đem ân huệ riêng của ta để phục vụ mọi người",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "68b5bbb2ebe3d947d2bf094ae8b1d653cc087f1b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi người đều cần nhau",
+     "giai_thich": "Như các dụng cụ của bác thợ mộc, không ai thừa; ta dễ phê phán người khác vì muốn đề cao chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 4,10",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Tuỳ theo ơn đã lãnh nhận"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "không có ai trong những anh em này là không quan trọng cả",
+       "sha256": "4d4a17a7a78c17724488965e45b69bad6c18224bbd488244cbc3b2bee3302516",
+       "bam_dong": "a59745844c51710cbf63acf0d96cd12ab97926c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "khi hạ thấp người khác, thì mặc nhiên là chúng ta muốn cho chúng ta nổi lên",
+       "sha256": "4d4a17a7a78c17724488965e45b69bad6c18224bbd488244cbc3b2bee3302516",
+       "bam_dong": "6d4606f6be6611d391af0daf05f63e78ed2bbfee"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ta là người quản lý, không phải chủ",
+     "giai_thich": "Mọi ân huệ do Chúa ban; ta chỉ là người quản lý, đừng giữ riêng, và quy hướng mọi lời khen về Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 4,11",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "ngõ hầu Thiên Chúa được tôn vinh nơi vạn vật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta không phải là chủ mà chỉ là những người quản lý những thứ đó mà thôi",
+       "sha256": "4d4a17a7a78c17724488965e45b69bad6c18224bbd488244cbc3b2bee3302516",
+       "bam_dong": "33760ce9ee6961b12cf206fb4d69dd5c22530bb8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5085-I-II/006.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "Ta không thể ích kỷ giữ riêng cho mình",
+       "sha256": "95e843f8f899240c7d2737f12621e527ee49348318450d2f3a23a217ce6e2ed3",
+       "bam_dong": "f10ce048011fe018b1773db80981e7cc31205306"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm II: Bài đọc I 1 Pr 4,7-13. Liên hệ với Tin Mừng là đề xuất của AI.",
+   "su_diep": "Ân huệ nhận được để trao đi.",
+   "ap_dung": [
+    "Mời một người lạ hoặc người cô đơn dùng bữa.",
+    "Nói lời cảm ơn và khen ngợi một người có tài mà mình hay phê phán."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5085-I-II/loi-chua.json",
+  "sha256": "6995be688ab84dc65069c814cf1bf8cc5bfeda9c0cb03ec37f5fc45a7892d9c2",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 12,
+  "van_tay": "12f6b9d175931b6e6765f9ffb270026419b69be9141c1b50148ebbeab9a7ffa7"
+ },
+ "van_tay_nguon": "3a4996f09fecd27410c92d6a99a218cc57015a72cbc7023bb0fa5fc2ca42dfac",
+ "ghi_luc": "2026-12-18T03:29:31.786Z"
+}

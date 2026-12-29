@@ -1,0 +1,446 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3015",
+ "celebrationCode": "3015",
+ "ten_le": "Thứ Sáu tuần I Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3015/001.md",
+   "ly_do": "Bản trùng của 032"
+  },
+  {
+   "duong_dan": "3015/034.md",
+   "ly_do": "Bản trùng của 030"
+  },
+  {
+   "duong_dan": "3015/028.md",
+   "dong": [
+    30,
+    74
+   ],
+   "ly_do": "Phần sau là bài đọc của ngày khác"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 18 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Công chính từ trong lòng",
+   "chu_de": "Người môn đệ không dừng ở việc không giết: Chúa chữa tận gốc cơn giận và sự khinh người.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,20",
+    "doan": "gospel",
+    "trich": "Nếu các con không công chính hơn các luật sĩ và biệt phái, thì các con chẳng được vào Nước Trời đâu."
+   },
+   "luan_de": "Công chính hơn không phải thêm vài khoản luật mà là một tấm lòng đổi khác, nơi cả lời nói và ý nghĩ cũng được thanh luyện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khác về bản chất, không chỉ hơn về mức độ",
+     "giai_thich": "Biệt phái giữ luật chín chắn; môn đệ giữ luật với tâm tình của người con và người anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/028.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngài khòng đề cập đến một thứ khác biệt nhau về cấp độ nhưng một khác biệt về bản chất.",
+       "sha256": "a21ce3d401f80f98a3b9762e70b0812d60c5a1ee3dfc142546fb9fed7033cd55",
+       "bam_dong": "4aab8fff3548303a660f37fc3eb02809ecefdd36"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/030.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Còn sự công chính của các môn đệ Chúa là giữ mọi khoản luật với tâm tình yêu thương",
+       "sha256": "5312e40a5d87c8665bf94ffdaa82e3745b9de65280f145b82d369e765325a755",
+       "bam_dong": "7cadc40392b048790ac124773912b42264952ba4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giết người bắt đầu từ trong lòng",
+     "giai_thich": "Giận dai, khinh khi, mắng chửi làm người kia chết dần trong lòng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,22",
+       "doan": "gospel",
+       "trich": "Bất cứ ai phẫn nộ với anh em mình, thì sẽ bị tòa án luận phạt."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Giết chết người anh em bởi vì tôi không coi người đó là anh em nữa",
+       "sha256": "5312e40a5d87c8665bf94ffdaa82e3745b9de65280f145b82d369e765325a755",
+       "bam_dong": "dd72b792d32ce02079d2aa90ccd5f0f5c03ddef5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Còn Chúa Giêsu lên án ngay từ đáy lòng kẻ mắc tội lỗi ấy.",
+       "sha256": "9c3fb6b006fc6a76e071639dbe2b98cfc9452a509e02596e6e058018b9728f48",
+       "bam_dong": "192e150d7b7c619d826fa9a6f6aa2f7f11ab401f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tháo mặt nạ trước gương Lời Chúa",
+     "giai_thich": "Bề ngoài lịch sự có thể che một lòng khác. Mùa Chay là lúc sống thật với Chúa và với nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/004.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "hãy lột bỏ những thứ mặt nạ mà chúng ta đang mang",
+       "sha256": "3059c5250529b1e641ae3b4b620bd3ec9ad21271443ff95d1cb6bc48d6d95ae8",
+       "bam_dong": "3405a5490c0d043e4f46a2aa4333f9f9dbc05129"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để Lời Chúa thành lương thực",
+     "giai_thich": "Bài giảng ngày thường ngắn gọn, giúp cộng đoàn đón nhận Lời và đi tới bàn tiệc Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Êdêkien nói đến việc bỏ đàng gian ác để được sống; Tin Mừng chỉ rõ đàng ấy bắt đầu từ cơn giận trong lòng.",
+   "su_diep": "Xin Chúa đổi trái tim, không chỉ đổi cử chỉ.",
+   "ap_dung": [
+    "Xét lại những lời nói nặng đã thốt ra trong tuần.",
+    "Khi nổi giận, dừng lại đọc một câu Thánh vịnh trước khi đáp."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Làm hoà trước, dâng lễ sau",
+   "chu_de": "Bàn thờ không tách khỏi người anh em: Chúa muốn ta đi bước trước.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,24",
+    "doan": "gospel",
+    "trich": "đi làm hòa với người anh em con trước đã, rồi hãy trở lại dâng của lễ"
+   },
+   "luan_de": "Của lễ đẹp lòng Chúa là một đời sống đang tìm làm hoà; không đợi người kia mở lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Liên đới với Chúa đi cùng liên đới với anh em",
+     "giai_thich": "Bất hoà để mặc đó thì việc thờ phượng mất ý nghĩa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ai bất hòa với anh em thì mối giây liên đới với Thiên Chúa cũng bị cắt đứt.",
+       "sha256": "b8fddd59aed8031dd4a3790c0b5d7a407e24b4aa66ea6c3edd3a0cc2b14c9807",
+       "bam_dong": "09aae4edd2698d26bc6901616fffbaa4b373b491"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/028.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "bác ái huynh đệ đích thực, trong đời sống hằng ngày, còn đi trước cả việc phụng tự Thiên Chúa",
+       "sha256": "a21ce3d401f80f98a3b9762e70b0812d60c5a1ee3dfc142546fb9fed7033cd55",
+       "bam_dong": "fd69c8acf85ad92d6777d6daf9c25319fd9e0a5a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi bước trước",
+     "giai_thich": "Chỉ cần biết có người đang phiền mình là đủ để lên đường, kể cả với người khác ý, khác tính.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,23",
+       "doan": "gospel",
+       "trich": "mà sực nhớ người anh em đang có điều bất bình với con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/036.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "chỉ cần tôi nhận ra một kẻ khác nào đó có điều gì kình chống lại tôi",
+       "sha256": "71e629e54a274377d1cb814fce4b39860868972cfa0ac7ba2f001e129c2a441a",
+       "bam_dong": "4534cf4531ed9c11f738fe01d21105cbf924782a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/029.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Vì họ có những sở thích về văn hóa, chính trị, phụng vụ",
+       "sha256": "68dec3c3bd504dfb1344b24e854a8c0fde6bd61337fe6a89456ad9d94946385c",
+       "bam_dong": "e127bc9ca39c203739e0198f30bf1ed6e4ef35f6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tha thứ trong những phiền lòng nhỏ",
+     "giai_thich": "Ít ai phải tha tội lớn như bà mẹ săn sóc người lính phe địch, nhưng chuyện nhỏ thì ngày nào cũng có.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "những phiền lòng nho nhỏ thì không thiếu",
+       "sha256": "671f771914ad5a06188ab9a9af44b04102ade03125b5445ee89d79ac881d38a6",
+       "bam_dong": "522f09e38ef79b637f068f8934e1cd88d20907a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nếu có ai đó mà anh không thể thương được thì anh đừng làm hại họ, nhưng hãy làm ơn cho họ.",
+       "sha256": "dfe81b6f73d58aa4ac5558e17fa10884a4a0b1b429d65eac05fa41c43b230e75",
+       "bam_dong": "fbea3892e1836a35802a0e9c3743e7f52f71630b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng để đến lúc quá muộn",
+     "giai_thich": "Hãy liệu làm hoà khi còn đang đi đường; làm hoà thật là bỏ luôn chuyện cũ, không giữ điều kiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,25",
+       "doan": "gospel",
+       "trich": "Hãy liệu làm hòa với kẻ thù ngay lúc còn đi dọc đường với nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/032.md",
+       "dong": [
+        20,
+        22
+       ],
+       "trich": "Tao chỉ huề nếu như tao chết thôi à nghe !",
+       "sha256": "236c7e5ccfd432789b37ddb23fb368d79c8e3f46bfb929438ada7ec0361e3f37",
+       "bam_dong": "aebca67df2703b013b0fabe3f95d7093829f8d15"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca xin Chúa đừng chấp tội; người được tha như thế cũng được mời bỏ qua cho anh em.",
+   "su_diep": "Việc làm hoà quý hơn mọi của lễ.",
+   "ap_dung": [
+    "Nghĩ đến một người đang giận mình và nhắn tin, gọi điện hôm nay.",
+    "Trước khi rước lễ, thật lòng tha cho một người."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Quay về thì được sống",
+   "chu_de": "Mỗi người chịu trách nhiệm về đời mình, và không ai bị đóng đinh vào quá khứ.",
+   "loi_chua_nen": {
+    "ref": "Ed 18,23",
+    "doan": "firstReading",
+    "trich": "Có phải Ta muốn kẻ gian ác phải chết, chớ không muốn nó bỏ đàng tội lỗi và được sống ư?"
+   },
+   "luan_de": "Thiên Chúa tôn trọng tự do của từng người và chờ họ quay lại: đó vừa là lời an ủi vừa là lời cảnh giác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không đổ cho cha ông hay đám đông",
+     "giai_thich": "Ngôn sứ bác bỏ ý nghĩ con phải gánh tội cha. Cũng không thể nói người ta làm sao thì tôi làm vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 18,27",
+       "doan": "firstReading",
+       "trich": "Nếu kẻ gian ác bỏ đàng gian ác nó đã đi, và thực thi công bình chính trực, nó sẽ được sống."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/021.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God does not punish one man for another man's sin.",
+       "sha256": "5306c380a02f413bfad3c38e916e2ef4cbd85d8e1d589cdbaaaa66544e10e397",
+       "bam_dong": "16592723778903490a26c7ac725aa8750b9399b2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/008.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúng ta không thể chất những gánh nặng lên vai người khác.",
+       "sha256": "b8fddd59aed8031dd4a3790c0b5d7a407e24b4aa66ea6c3edd3a0cc2b14c9807",
+       "bam_dong": "79913da219e707f2aac96d9f646c1fb06c3e41aa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công chính phải giữ mỗi ngày",
+     "giai_thich": "Thành tích hôm qua không bảo đảm hôm nay; tội hôm qua cũng không khoá cửa hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 18,24",
+       "doan": "firstReading",
+       "trich": "Còn nếu kẻ công chính bỏ đàng công chính, và phạm tội ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/032.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Công chính không phải là một chiếc cúp vàng hễ ta cố gắng đoạt được một lần thì có thể giữ mãi.",
+       "sha256": "236c7e5ccfd432789b37ddb23fb368d79c8e3f46bfb929438ada7ec0361e3f37",
+       "bam_dong": "71d0de8945d0439c58db423ff622533ec1ba4d4d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kẻ gian ác cần hối cải là chính tôi",
+     "giai_thich": "Đừng nghe lời cảnh báo như nói về người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/036.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Cả tôi nữa, tôi là “kẻ gian ác\" này cần sám hối về tội lỗi mình.",
+       "sha256": "71e629e54a274377d1cb814fce4b39860868972cfa0ac7ba2f001e129c2a441a",
+       "bam_dong": "edfdfc0cbea5a2123fecdc0554a7cc84e05681f0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trông vào lòng thương xót",
+     "giai_thich": "Người biết mình bất lực vẫn không mất hy vọng, vì Chúa chỉ muốn cứu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He does not lose hope because he knows the mercy of God.",
+       "sha256": "5306c380a02f413bfad3c38e916e2ef4cbd85d8e1d589cdbaaaa66544e10e397",
+       "bam_dong": "aeb39f17ed519414cc2f1add256d1eed7f1ecbe3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3015/036.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Thiên Chúa đã làm tất cả để cứu con người khỏi cái chết",
+       "sha256": "71e629e54a274377d1cb814fce4b39860868972cfa0ac7ba2f001e129c2a441a",
+       "bam_dong": "4b3168437de1024a6f128129a141d36a3cb924d4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng cho thấy một nẻo quay về rất cụ thể: đi làm hoà.",
+   "su_diep": "Hôm nay vẫn còn kịp để đổi đường.",
+   "ap_dung": [
+    "Gọi tên một thói xấu mà mình hay đổ cho hoàn cảnh.",
+    "Đọc chậm Tv 129 và dọn mình xưng tội."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3015/loi-chua.json",
+  "sha256": "8a6ecf4d6f89a9aba612e92cd816a636375dbfe94154105e5a987e7d94bf5026",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "325dec6068ff10efa7f8b6729ea61f43f7ef7f4ff7aa672dc3197350f102cf2f"
+ },
+ "van_tay_nguon": "3f50af2fb3ef583d8d5a5d54cecbc4fca2c81bede130af868ca443cfb3322579",
+ "ghi_luc": "2026-12-11T02:25:15.060Z"
+}

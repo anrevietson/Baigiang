@@ -1,0 +1,628 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5150-C",
+ "celebrationCode": "5150",
+ "ten_le": "Chúa Nhật XV Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5150-C/021.md",
+   "ly_do": "Trùng 027"
+  },
+  {
+   "duong_dan": "5150-C/028.md",
+   "ly_do": "Trùng 029"
+  },
+  {
+   "duong_dan": "5150-C/041.md",
+   "ly_do": "Trùng 044"
+  },
+  {
+   "duong_dan": "5150-C/048.md",
+   "ly_do": "Bàn thời sự chính trị, không hợp bài giảng chung"
+  },
+  {
+   "duong_dan": "5150-C/049.md",
+   "ly_do": "Chủ yếu về kinh nghiệm cận tử và thơ Hàn Mặc Tử, lạc đề"
+  },
+  {
+   "duong_dan": "5150-C/022.md",
+   "dong": [
+    38,
+    44
+   ],
+   "ly_do": "Lời nguyện giáo dân"
+  },
+  {
+   "duong_dan": "5150-C/027.md",
+   "dong": [
+    116,
+    126
+   ],
+   "ly_do": "Lời nguyện và phần phụng vụ"
+  },
+  {
+   "duong_dan": "5150-C/039.md",
+   "dong": [
+    32,
+    44
+   ],
+   "ly_do": "Lời nguyện chung"
+  },
+  {
+   "duong_dan": "5150-C/030.md",
+   "dong": [
+    34,
+    67
+   ],
+   "ly_do": "Bài đọc ngày thường, không thuộc Chúa Nhật này"
+  },
+  {
+   "duong_dan": "5150-C/029.md",
+   "dong": [
+    41,
+    74
+   ],
+   "ly_do": "Phần Chúa Nhật XVI"
+  },
+  {
+   "duong_dan": "5150-C/031.md",
+   "dong": [
+    49,
+    55
+   ],
+   "ly_do": "Phần Chúa Nhật XVI"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hình ảnh Thiên Chúa vô hình, người anh em của ta",
+   "chu_de": "Đức Kitô, trưởng tử mọi loài, đến băng bó con người mang hình ảnh Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "Cl 1, 15-20",
+    "doan": "secondReading",
+    "trich": "Ðức Giêsu Kitô là hình ảnh của Thiên Chúa vô hình"
+   },
+   "luan_de": "Nếu Đức Giêsu là hình ảnh của Đấng vô hình, ta thấy Thiên Chúa làm gì trên đường Giêricô?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Muôn loài được dựng nên trong Người",
+     "giai_thich": "Đấng kể dụ ngôn cũng là Đấng muôn vật được tạo thành nhờ Người và cho Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 15-20",
+       "doan": "secondReading",
+       "trich": "trưởng tử mọi tạo vật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/022.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Người là hình ảnh của Thiên Chúa vô hình, là trưởng tử của mọi loài thụ tạo",
+       "sha256": "e35c1912ecc09c441cfed57b682daf20350909443107f7a0bcb6dc36b986c60e",
+       "bam_dong": "f896805d4205ea6f283d94130a0618e0ac9332ab"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "203, 291, 331, 703",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con người mang hình ảnh Thiên Chúa",
+     "giai_thich": "Kẻ nằm bên đường, dù vô danh, vẫn mang dấu ấn của Đấng tạo dựng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/019.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ngài đã tạo dựng nên giống hình ảnh của Ngài",
+       "sha256": "c7fa6cafdb8a96e33576e54e8825e2778868bbfa19960edec8672b55e5aaa799",
+       "bam_dong": "a9755fa379f50bae5fd6e7a523b05fbf72a24d05"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "299, 381",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trước hết là một con người",
+     "giai_thich": "Không cần biết lý lịch mới nhận ra người kia như bản thân mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 25-37",
+       "doan": "gospel",
+       "trich": "Nhưng ai là anh em của tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/037.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ông ta là một con người. Đó là tất cả vấn đề.",
+       "sha256": "758819d964c65b6e1782d1cdef964a886ef35122668bf09f3f294693ba84c188",
+       "bam_dong": "73dd81e38a5bd7822d195017aec603156abe38ad"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1931-1933",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thương xót cả xác lẫn hồn",
+     "giai_thich": "Có những người bị đánh nhừ tử trong tâm hồn mà không ai thấy máu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 25-37",
+       "doan": "gospel",
+       "trich": "băng bó những vết thương, xức dầu và rượu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/044.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "mà cả những đau khổ nơi tâm hồn",
+       "sha256": "c9bae144694bd98ac7001480e95b3b40dacf9fe008316182c6628668631222f1",
+       "bam_dong": "5acec7af29c2d99f35af4c842120423f31cb7241"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2447",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chính Người là Samari nhân hậu",
+     "giai_thich": "Ta được Người băng bó trước, rồi mới được sai đi băng bó.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 15-20",
+       "doan": "secondReading",
+       "trich": "nhờ máu Người đổ ra trên thập giá, Thiên Chúa ban hoà bình trên trời dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/036.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Đức Kitô đã là người Samaritanô tốt lành đối với chúng ta.",
+       "sha256": "be559842d767c306894574744b7d4ba9982d738702107266e2b2e613b95ae4ac",
+       "bam_dong": "0a73d21457cdc0dc2f42c4536c01aba1afa25fda"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1465",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đệ Nhị Luật nói Lời ở gần; Côlôxê cho thấy Đấng vô hình đã có khuôn mặt; Luca cho thấy khuôn mặt ấy cúi xuống người bị thương.",
+   "su_diep": "Thiên Chúa đã đến gần ta trước, để ta đến gần nhau.",
+   "ap_dung": [
+    "Xin Chúa chữa một vết thương của mình trong bí tích Hoà Giải.",
+    "Nhìn một người khó ưa như người mang hình ảnh Thiên Chúa."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tôi là người thân cận của ai?",
+   "chu_de": "Đức Giêsu lật câu hỏi: đừng vạch ranh giới, hãy đến gần",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 25-37",
+    "doan": "gospel",
+    "trich": "Nhưng ai là anh em của tôi"
+   },
+   "luan_de": "Ta đang tìm xem ai đáng được giúp, hay đang tìm cách đến gần?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đổi chiều câu hỏi",
+     "giai_thich": "Từ chỗ lấy mình làm tâm sang chỗ bước ra phía người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tôi là người thân cận của ai ?",
+       "sha256": "8abaeed0d5fe60400dd6731b33c594a2a5dab58a937090726975d444291bd8bf",
+       "bam_dong": "285fde0759728dc61aa125e318d985a7ac986b67"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chạnh lòng thương từ gan ruột",
+     "giai_thich": "Tình thương bắt đầu khi thấy mà lòng rung động.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 25-37",
+       "doan": "gospel",
+       "trich": "trông thấy và động lòng thương"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/029.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "ông xúc động đến ruột gan",
+       "sha256": "3b7195e8ad0abe7d2f7fe09f809f0c2e68f750b0aaab65066f1b0d66ac5a4378",
+       "bam_dong": "8ac50b67f19e9b6a21f100a018b87630601c078d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không cần hỏi họ là ai",
+     "giai_thich": "Nhu cầu của người kia đủ để ta lên tiếng và ra tay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/042.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "không cần tìm biết \"họ là ai\", nhưng chỉ biết \"họ đang cần gì\"",
+       "sha256": "ada867dd33cc92dd3b93230d18c5378da9ff3c4d5f660ea2481411126b848d99",
+       "bam_dong": "1438d6829b0dffbf4e62003d12070dfea87e613b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hành động làm người xa hoá gần",
+     "giai_thich": "Sự gần gũi là thành quả của yêu thương, không phải điều kiện của nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/033.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "hành động yêu thương ấy làm cho người ấy và tôi trở nên gần gũi nhau",
+       "sha256": "cc1a8bc66230f5c9b2da9ac4ecba7fbd83da2007415d341a1f3025ba2145654c",
+       "bam_dong": "3c457e810e51265f4ec8c50e336471b5513ce52e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cho đi không định trước mức",
+     "giai_thich": "Người Samari còn hứa trả phần tốn thêm chưa biết là bao nhiêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/019.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Còn phí tổn bao nhiêu",
+       "sha256": "c7fa6cafdb8a96e33576e54e8825e2778868bbfa19960edec8672b55e5aaa799",
+       "bam_dong": "e7a8a9c2e7883fb38c5f0d4e04fed38759a2a7b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều răn yêu người không ở trên trời cũng không ở bên kia biển: người cần ta đang ở ngay trên đường.",
+   "su_diep": "Người thân cận là người ta chọn đến gần.",
+   "ap_dung": [
+    "Đến hỏi thăm một người mình vẫn coi là người dưng.",
+    "Giúp một việc mà không hỏi lý lịch."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lời ở sát bên để đem ra làm",
+   "chu_de": "Luật Chúa trong miệng và trong lòng thành việc làm cụ thể",
+   "loi_chua_nen": {
+    "ref": "Ðnl 30, 10-14",
+    "doan": "firstReading",
+    "trich": "lời ở sát bên các ngươi, nơi miệng các ngươi, trong lòng các ngươi, để các ngươi thực thi"
+   },
+   "luan_de": "Điều ta đã thuộc lòng đã xuống đến đôi tay chưa?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa ở gần để giúp ta làm",
+     "giai_thich": "Lời không phải gánh ngoài tầm tay, vì chính Đấng truyền lệnh ở bên.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 30, 10-14",
+       "doan": "firstReading",
+       "trich": "Thánh chỉ ta truyền cho các ngươi hôm nay không quá khó khăn cũng không quá sức các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/022.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "hỗ trợ việc thực hiện mệnh lệnh hay chỉ thị của Người",
+       "sha256": "e35c1912ecc09c441cfed57b682daf20350909443107f7a0bcb6dc36b986c60e",
+       "bam_dong": "6acd3276b431e46586b6eb34ee953b7d1e60e761"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết đúng chưa đủ",
+     "giai_thich": "Người thông luật đọc không sai chữ nào mà vẫn đứng ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10, 25-37",
+       "doan": "gospel",
+       "trich": "hãy làm như vậy và ông sẽ được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/047.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "vấn đề không phải là không biết, mà lá không hiểu ý nghĩa, nhất là không thực hành",
+       "sha256": "e809e3ca257e16112f93df08424db1beffbd42777304162fb195f01b82322b37",
+       "bam_dong": "4dc613777c04b7f5968436818a90abe9e7b4e456"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Luật khắc trong tim",
+     "giai_thich": "Giữ chữ mà bỏ người là chưa giữ luật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/027.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Người Samaria giữ luật trong tim (luật yêu thương)",
+       "sha256": "54f13b30bd0330147d15e74e7a2fb625c8bc1bc011edc2fd6d5d026ae576088c",
+       "bam_dong": "6ec14e65b43aba955804ab2eaf9eff2547c43d5b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phụng tự phải ra đường",
+     "giai_thich": "Lời cầu nguyện đúng nghĩa dẫn đến phục vụ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/029.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Người ta không phục vụ Thiên Chúa trong Đền thờ nếu trước tiên người ta không phục vụ Thiên Chúa trong đường phố !",
+       "sha256": "3b7195e8ad0abe7d2f7fe09f809f0c2e68f750b0aaab65066f1b0d66ac5a4378",
+       "bam_dong": "e8480e84d17192b100e6447e71eb3d871bd902f2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tập bằng việc nhỏ",
+     "giai_thich": "Lòng tốt tự nhiên được góp lại từ nhiều lần làm nhỏ bé.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/038.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "phải bằng những hành động tốt đẹp nhỏ bé góp lại",
+       "sha256": "e6379f91a40e8455e116055356941bbb576058c331b05d2ccefb0151165d9739",
+       "bam_dong": "0ec27af371e5825a604a807c3aff0483d8dbca0f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môsê nói Lời ở gần để thực thi; Đức Giêsu kết thúc bằng lệnh hãy đi và làm.",
+   "su_diep": "Sự sống đời đời được hỏi bằng chữ \"làm\" và được trả lời bằng chữ \"làm\".",
+   "ap_dung": [
+    "Chọn một câu Lời Chúa và làm một việc theo câu ấy trong tuần.",
+    "Sau Thánh lễ, làm ngay một việc phục vụ nhỏ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đừng tránh qua bên kia",
+   "chu_de": "Vượt tội thiếu sót và nỗi sợ để dừng lại bên người bị thương",
+   "loi_chua_nen": {
+    "ref": "Lc 10, 25-37",
+    "doan": "gospel",
+    "trich": "Ông cũng hãy đi và làm như vậy"
+   },
+   "luan_de": "Lần gần đây nhất ta đi vòng qua một người là vì sợ điều gì?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tội của việc không làm",
+     "giai_thich": "Không hại ai chưa phải là đã yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/037.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tội thiếu sót có thể là một tội tồi tệ nhất của chúng ta",
+       "sha256": "758819d964c65b6e1782d1cdef964a886ef35122668bf09f3f294693ba84c188",
+       "bam_dong": "0ef521731cc4ccf6c4f7825e381926ec9e9a4a7b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nỗi sợ giữ chân",
+     "giai_thich": "Sợ mất giờ, mất của, mất yên ổn làm ta đi luôn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/027.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Chúng ta muốn được yên thân !",
+       "sha256": "54f13b30bd0330147d15e74e7a2fb625c8bc1bc011edc2fd6d5d026ae576088c",
+       "bam_dong": "4ea28daaddd5c9dcedd242463d66325df2b5c053"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chấp nhận phiền hà",
+     "giai_thich": "Người bị thương chẳng hứa trả lại gì ngoài rắc rối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/005.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chẳng thể hứa hẹn gì cho người tới giúp mình ngoài sự phiền hà",
+       "sha256": "5f4901d6d7b9ea7284f525e02a64e66f246fab49ea733354b1c81d78a94eff40",
+       "bam_dong": "b4986b3eb95eb0439f9a41169d760a579714d57b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người nghèo cũng cho được",
+     "giai_thich": "Không chờ dư dả mới chia sẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/007.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "người nghèo quảng đại hơn kẻ giầu",
+       "sha256": "973be8f504318506ef8ff2f1cc3cde79931f8cae087fe849d9fe8beb84744961",
+       "bam_dong": "9c4699f9f4551477e4ffbc258a8a831cadc68604"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giọt dầu và rượu mỗi ngày",
+     "giai_thich": "Một lời chào, một lần hỏi thăm đã xoa dịu được vết đau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-C/044.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Một nụ cười chân thành, một lời chào vui vẻ, sự ân cần thăm hỏi",
+       "sha256": "c9bae144694bd98ac7001480e95b3b40dacf9fe008316182c6628668631222f1",
+       "bam_dong": "dc5f1d1686083d0bedc1f025864d17c0c2fe1644"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời ở trong lòng theo Đệ Nhị Luật được thử ngay khi gặp người nằm bên đường.",
+   "su_diep": "Dừng lại là bước đầu của sự sống đời đời.",
+   "ap_dung": [
+    "Kể ra một điều tốt mình đã bỏ qua và làm bù.",
+    "Mỗi ngày dừng lại năm phút cho một người cần nghe."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5150-C/loi-chua.json",
+  "sha256": "d91b98dd887c3fb36f35d95eec6643cc1f5877d6e2da38ac2949fef427a4f14d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 32,
+  "so_doc_lap": 29,
+  "van_tay": "9277815cb4a6e8a8d0f15856152c6595161c320662b3b54fbae90ff76b2a749f"
+ },
+ "van_tay_nguon": "e88a29e79f2bbd9dc77c0705809c0fd88df439fb38d6b6c9d2bfa5e20bf298bd",
+ "ghi_luc": "2026-12-29T02:06:37.548Z"
+}

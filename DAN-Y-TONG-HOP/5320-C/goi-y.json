@@ -1,0 +1,749 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5320-C",
+ "celebrationCode": "5320",
+ "ten_le": "Chúa Nhật XXXII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5320-C/067-tach-02.md",
+   "ly_do": "Bài giảng Chúa nhật XXVIII, không thuộc bài đọc lễ này."
+  },
+  {
+   "duong_dan": "5320-C/067-tach-03.md",
+   "ly_do": "Bài giảng các Chúa nhật khác, không thuộc bài đọc lễ này."
+  },
+  {
+   "duong_dan": "5320-C/081.md",
+   "ly_do": "Chú giải Lc 21 của Chúa nhật XXXIII."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Tôi trông đợi kẻ chết sống lại",
+   "chu_de": "sống lại, thiên đàng, luyện ngục",
+   "loi_chua_nen": {
+    "ref": "Lc 20, 27-38",
+    "doan": "gospel",
+    "trich": "Họ là con cái Thiên Chúa: vì họ là con cái của sự sống lại"
+   },
+   "luan_de": "Phái Xa-đốc cho rằng chuyện sống lại là phi lý. Đức Giêsu khẳng định điều ngược lại, và Hội Thánh vẫn tuyên xưng niềm tin ấy mỗi Chúa Nhật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một niềm tin được Thiên Chúa mạc khải dần",
+     "giai_thich": "Dân Chúa không tự suy ra sự sống lại; Thiên Chúa dẫn họ đến niềm tin ấy qua lịch sử, giữa cơn bách hại.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Mcb 7, 1-2. 9-14",
+       "doan": "firstReading",
+       "trich": "Vua vũ trụ sẽ làm cho chúng tôi, là những kẻ đã chết vì lề luật của Người, được sống lại trong cuộc sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/055.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Vấn đề kẻ chết sống lại là một tín điều không phải do trí óc con người lý luận ra, mà do Thiên Chúa mạc khải dần dần qua dòng thời gian.",
+       "sha256": "86d83054fd34a2139cbf447cb4c8d9763f10129e8ba6c12c5c579bd0105332e8",
+       "bam_dong": "a0cf4d95a1cfec0f5f9c6419e02e7a51de3f83aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "belief in the bodily resurrection of the just",
+       "sha256": "0ac99f9946146f0a9f0a71b9e8d4c22d7df4ce12e56074f124ab0cffc8cd9098",
+       "bam_dong": "98cd461b9066ece604eb1cc754734a12e85dd31e"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "992-996",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống lại nhờ Đức Kitô phục sinh",
+     "giai_thich": "Đức Giêsu chiến thắng sự chết, nên người thuộc về Người cũng được sống lại cả hồn lẫn xác.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 20, 27-38",
+       "doan": "gospel",
+       "trich": "Họ sẽ không thể chết nữa: vì họ giống như thiên thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/002-tach-04.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đức Giê-su đã chiến thắng sự chết bằng chính cái chết trên Thập Giá và Người đã sống lại để trao ban sự sống mới",
+       "sha256": "6a3d18e7c1c32998b0a6500ac8709686870157c5530fb95832c075aaa7378c9b",
+       "bam_dong": "af8ce06a1632d365601b85d87a5b25a0b7382f60"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/087.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "cũng như Đức Kitô đã thực sự phục sinh từ cõi chết và sống mãi",
+       "sha256": "8dceaa06c5fc8c9bfccf0d9b95f5c3575c9ee7fd9ad7af2cec4c255475504a48",
+       "bam_dong": "b6ed1ccbaa464f67e2dd08e9749fda6bafb33161"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "997-1004",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên đàng là được thấy nhan Chúa",
+     "giai_thich": "Hạnh phúc đời sau không phải đời này kéo dài, mà là được nhìn thấy và hiệp thông với chính Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 16, 1. 5-6. 8b và 15",
+       "doan": "psalms",
+       "trich": "Phần con, nhờ công chính, sẽ được thấy thiên nhan, khi thức giấc, con no thỏa nhìn chân dung Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/064.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúng ta thấy Chúa “nhãn tiền”, thấy Chúa trước mặt.",
+       "sha256": "330e101a4a1a23a141c45c74a8dc9019c79fe443230d918a361b72334acbc390",
+       "bam_dong": "9d6ceae57fb53424674c838af8cb67f16899477d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "cái phúc lớn nhất trên Thiên Đàng chính là xem thấy mặt Đức Chúa Trời",
+       "sha256": "37eeacd81e3e0b1e156051328f35891a49ded7a1f1bd960ea9e91148fc1c74e1",
+       "bam_dong": "99df6b032e1b19722a2cb1cfc97113304da938b4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1023-1029",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thanh luyện và lời cầu cho người đã qua đời",
+     "giai_thich": "Ai chết trong ơn nghĩa Chúa mà chưa hoàn toàn tinh sạch còn được thanh luyện; chúng ta nâng đỡ họ bằng Thánh Lễ và lời cầu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/002.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "còn một nơi trung gian, đó là luyện ngục",
+       "sha256": "37eeacd81e3e0b1e156051328f35891a49ded7a1f1bd960ea9e91148fc1c74e1",
+       "bam_dong": "b788308d8b994e0fcf46c3d6caaff87e26dbb8fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/067.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "cầu nguyện cho họ để họ sớm được hưởng phúc thiên đàng",
+       "sha256": "819163fe9c3ae083c3720ecc0c40fda76dbe6d6ae735ca7a0b7e1336c9722555",
+       "bam_dong": "8179c972d8457685c97fb12055fcd618de21e848"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1030-1032",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi đọc câu cuối của kinh Tin Kính, tôi có thực sự trông đợi điều mình tuyên xưng không?",
+   "su_diep": "Đời ta không dừng ở nấm mồ; Chúa gọi cả con người ta vào sự sống với Người.",
+   "ap_dung": [
+    "Đọc chậm câu cuối kinh Tin Kính trong Thánh Lễ.",
+    "Xin lễ hoặc lần chuỗi cho một người thân đã qua đời.",
+    "Viếng nghĩa trang và cầu nguyện cho các linh hồn trong tháng Mười Một."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thiên Chúa của kẻ sống",
+   "chu_de": "giao ước trung tín",
+   "loi_chua_nen": {
+    "ref": "Lc 20, 27-38",
+    "doan": "gospel",
+    "trich": "Nhưng Thiên Chúa không phải là Thiên Chúa của kẻ chết, mà là của kẻ sống"
+   },
+   "luan_de": "Đức Giêsu không tranh cãi về chuyện vợ ai. Người đưa câu hỏi về đúng chỗ: Thiên Chúa là Đấng thế nào đối với những người Người yêu?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giao ước không chấm dứt ở cái chết",
+     "giai_thich": "Đã gọi mình là Thiên Chúa của các tổ phụ, Người không bỏ họ trong bụi đất.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 20, 27-38",
+       "doan": "gospel",
+       "trich": "Vì mọi người đều sống cho Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/080.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Giao ước người đã ký kết với các tổ phụ không thể chết",
+       "sha256": "63a98d3ddc79a1f184b6702814f1ccabec488d44609af1400ef142174335a640",
+       "bam_dong": "c163fc6943b06f159de09159cde828cad821c299"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/068.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Lòng nhân lành của Người không chỉ tạm thời, nhưng vĩnh viễn",
+       "sha256": "03b1730d966daf2b47d49f4bddfe7a6c4465c5694abd6b0ce307a1f1e4638982",
+       "bam_dong": "c9488a9e35e456795af0beccc5394e2a76875bca"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chối sự sống lại là thu nhỏ Thiên Chúa",
+     "giai_thich": "Một Thiên Chúa chịu thua cái chết, chỉ yêu được trong chốc lát, không còn là Đấng ta có thể phó thác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/022.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thiên Chúa lại bất lực trước cái chết của con người",
+       "sha256": "edddd1b4b9dbe60b56749b51a86886eeec339763465c1124a9b152b923c46a1c",
+       "bam_dong": "7fdab9a68f2b2323d265ef7526fc50153f554454"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/059.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "CGS khuyên đừng quan niệm về một TC chỉ có thể yêu thương cách bất toàn, tạm thời.",
+       "sha256": "22d0426f03418d7dffb6b704a1f165b36f4551abaf038a0f97d053b1f0830058",
+       "bam_dong": "786b798979d93682051b1fce706b9dad22ea8290"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn sống lại đến từ lòng tín trung của Chúa",
+     "giai_thich": "Chúng ta hy vọng không vì công trạng của mình, nhưng vì Đấng đã hứa thì trung thành.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tx 2, 15 – 3, 5",
+       "doan": "secondReading",
+       "trich": "Nhưng Thiên Chúa là Ðấng trung thành, Người sẽ làm cho anh em được kiên vững và gìn giữ anh em khỏi sự dữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/083.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Nó không tuỳ thuộc vào công nghiệp nhân loại.",
+       "sha256": "11fcb04fe9c2c8a3445c3d7249069444d6f3f946eabba0465843691b4d61d6b4",
+       "bam_dong": "57845626725f697a6739c93c2a5622e6ef75f972"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/084.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Ngài tín trung, chứ không phải chúng ta trung tín, cho con cái Ngài sống lại.",
+       "sha256": "1766d8c3fd2a286921b0505327025e86b5798bdcbaf01f5d31a33696e57895d0",
+       "bam_dong": "9cb3671f75a09907c43e19a3057dc412e0174680"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đời sau mới lạ, vượt trí tưởng tượng",
+     "giai_thich": "Phái Xa-đốc sai vì đo đời sau bằng đời này; người tin khiêm tốn để Thiên Chúa làm điều ta chưa hình dung nổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 20, 27-38",
+       "doan": "gospel",
+       "trich": "Họ sẽ không thể chết nữa: vì họ giống như thiên thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/056.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Sự sống của đời sau không theo kiểu mẫu của sự sống chúng ta.",
+       "sha256": "db5048853bf80f47874d2d1f290b284267eae3f5284a07ecd634bbb39bc04934",
+       "bam_dong": "cfb6778e3fe3fd7cd38ca745bc92e613833f0014"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/063.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chúng ta không nên hiểu về trời theo cách hiểu dưới đất này",
+       "sha256": "9a7aa6e88eea3d122234673628044e68559f01823a1a9971cb5c7e1b0e8fef0c",
+       "bam_dong": "2137626db7f9c97ed6113e03008bd0ad2ce14116"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đang tin một Thiên Chúa đủ mạnh hơn cái chết, hay chỉ xin Người giúp việc đời này?",
+   "su_diep": "Đã được Thiên Chúa yêu thì được yêu mãi mãi.",
+   "ap_dung": [
+    "Gọi tên một người thân đã mất và phó dâng họ cho Thiên Chúa của kẻ sống.",
+    "Đọc lại Thánh vịnh 16 trước khi ngủ.",
+    "Nói một lời hy vọng với người đang chịu tang."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thà chết vì trung thành",
+   "chu_de": "chứng tá đức tin",
+   "loi_chua_nen": {
+    "ref": "2 Mcb 7, 1-2. 9-14",
+    "doan": "firstReading",
+    "trich": "Chúng tôi sẵn sàng chịu chết hơn là phạm đến lề luật Thiên Chúa đã truyền cho tổ phụ chúng tôi"
+   },
+   "luan_de": "Bảy anh em và người mẹ cho thấy niềm tin sống lại không phải lý thuyết: nó đủ sức nâng con người đứng vững trước cực hình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trung thành dù phải trả giá",
+     "giai_thich": "Họ không đổi lề luật Chúa lấy sự an toàn, vì biết sự sống nằm trong tay Đấng tạo thành.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Mcb 7, 1-2. 9-14",
+       "doan": "firstReading",
+       "trich": "Thà chịu chết do tay người đời mà trông cậy Thiên Chúa sẽ cho sống lại thì hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/070.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Dù bị tra tấn, hành hạ và giết hại nhưng không ai trong họ chối bỏ luật Chúa.",
+       "sha256": "d742fea16723c51138951fbfe463bb78070ea8a3eba632a4bec48b743c167428",
+       "bam_dong": "ced4d01745155f1e3ad881c68469a25ec261d093"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/076.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It was better, then, to die nobly, rather than live a life based on the renouncement of God.",
+       "sha256": "5f99522cad01e9bf659758ba2a86aa538ae577236b92c3bc9f7f6f0f52a9a589",
+       "bam_dong": "5fa27fa28b21ca828e6060f41977f03f45417823"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chứng nhân không chỉ ở thời xưa",
+     "giai_thich": "Những người tin thời nay cũng làm chứng rằng sự sống mạnh hơn sự chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/062.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Niềm tin vào sự sống đời đời giúp họ có thể hy sinh cuộc sống trần gian vì Chúa Kitô.",
+       "sha256": "b0994293e1e05952e55e5fefa5174a254715ee6dc8e4d477d68bea267388e99f",
+       "bam_dong": "3ad75cb999f2fb62e30a61c452f8a9d83bff4609"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/060.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Các thánh tử đạo, qua chứng tá về linh hồn, đã cho thấy sự sống mạnh hơn sức mạnh của sự chết.",
+       "sha256": "e5e1ed37bced6261b3c61071e0cd3887c4ddb31b1a18180bf1502030758e2803",
+       "bam_dong": "837c6a6e7a0ed0776547be14198b74b19503d949"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Can đảm trong những việc thường ngày",
+     "giai_thich": "Phần đông chúng ta làm chứng bằng những hy sinh âm thầm: bền bỉ, lương thiện, không bỏ cuộc.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 16, 1. 5-6. 8b và 15",
+       "doan": "psalms",
+       "trich": "Bước con đi bám chặt đường lối của Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/061.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "điều mà thế giới cần không phải là thứ anh hùng xuất chúng mà là lòng can đảm bình thường",
+       "sha256": "c5beab2a5d7d1e7c73003018e05a5a1188d8a8f95f45c98c3be2e99fb4e7f91a",
+       "bam_dong": "f90f6f05f0ee89399d639b3d0542fb05044d7ce3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/072.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Cái chết của chúng ta không đổ máu, không có những vết thương",
+       "sha256": "0a2429863d8d533e8b075818f6480d0e9c7d36419310c27484e46c4facc9f7da",
+       "bam_dong": "175552b40bdbb9ffba894b98d25aaacae765b5e1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều gì trong đức tin tôi đang dễ dàng đánh đổi để được yên thân?",
+   "su_diep": "Ai trông cậy vào sự sống lại thì dám trung thành ngay hôm nay.",
+   "ap_dung": [
+    "Chọn làm một việc đúng dù bị thiệt.",
+    "Làm dấu Thánh Giá công khai trước bữa ăn.",
+    "Đọc hạnh một thánh tử đạo Việt Nam trong gia đình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Sống hôm nay cho mai sau",
+   "chu_de": "đời này và đời sau",
+   "loi_chua_nen": {
+    "ref": "Lc 20, 27-38",
+    "doan": "gospel",
+    "trich": "Vì mọi người đều sống cho Chúa"
+   },
+   "luan_de": "Tin có đời sau không kéo ta rời bỏ trần thế; trái lại, nó cho từng ngày sống một hướng đi và một sức nặng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhìn biến cố bằng cặp mắt đức tin",
+     "giai_thich": "Bệnh tật, mất mát và cái chết không còn là tiếng nói cuối cùng đối với người tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/055.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "phải biết đánh giá những biến cố xảy ra ở đời này bằng cặp mắt đức tin",
+       "sha256": "86d83054fd34a2139cbf447cb4c8d9763f10129e8ba6c12c5c579bd0105332e8",
+       "bam_dong": "1e2dc5ba0fd281472f57ba3b20eb0ecbbcbfefee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/087.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "sự sống đời đời đã bắt đầu ngay từ cuộc sống hiện tại",
+       "sha256": "8dceaa06c5fc8c9bfccf0d9b95f5c3575c9ee7fd9ad7af2cec4c255475504a48",
+       "bam_dong": "d5962ec9c9ee8eb726706d6dae6519db0ac13825"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hy vọng thúc đẩy xây dựng trần thế",
+     "giai_thich": "Người chờ đợi trời mới dấn thân cho gia đình, nghề nghiệp và xã hội theo Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/002-tach-03.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "nhiều người sống dấn thân vào các công việc của trần thế",
+       "sha256": "e6231776b05067d2bc4a7281ac589e2bd98b1700321ad2c7a066a887341c81c2",
+       "bam_dong": "6ccddb4a0ec98e8647da4219ae8f26a5a1562414"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/083.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "niềm tin vào sự sống lại chỉ chính đáng khi đem lại cho con người sức mạnh xây dựng cuộc sống hiện tại tốt đẹp hơn",
+       "sha256": "11fcb04fe9c2c8a3445c3d7249069444d6f3f946eabba0465843691b4d61d6b4",
+       "bam_dong": "a4eabe2e4d66ba99bf7c25683faaf82562b9a881"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đầu tư đời mình cho đúng",
+     "giai_thich": "Thời giờ, tiền của và tài năng dùng hôm nay đang định hình số phận mai sau của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/083.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Nếu đầu tư sai, mọi sự đều hỏng cả",
+       "sha256": "11fcb04fe9c2c8a3445c3d7249069444d6f3f946eabba0465843691b4d61d6b4",
+       "bam_dong": "93eb11ab967a31ab913ea96255cc9214cb1bdce0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/085.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đời này quyết định số phận đời sau",
+       "sha256": "c4d7c718bb00f5f902afa575a49e5951bedb5a07755a8bdc7b8848a532ddae30",
+       "bam_dong": "169ded8de31b0a9b5a6b9e39353c1813dfa32939"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nhìn vào lịch tuần này, người ta có nhận ra tôi tin có đời sau không?",
+   "su_diep": "Sự sống đời đời bắt đầu từ cách ta sống hôm nay.",
+   "ap_dung": [
+    "Dành một giờ trong tuần cho cầu nguyện hoặc việc bác ái.",
+    "Làm hòa với một người trước khi quá muộn.",
+    "Xét mình mỗi tối: hôm nay tôi đã sống cho ai?"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "An ủi đời đời, cậy trông vững vàng",
+   "chu_de": "Thiên Chúa trung tín",
+   "loi_chua_nen": {
+    "ref": "2 Tx 2, 15 – 3, 5",
+    "doan": "secondReading",
+    "trich": "ban cho chúng ta sự an ủi đời đời và lòng cậy trông tốt lành"
+   },
+   "luan_de": "Thánh Phaolô viết cho một cộng đoàn đang bị thử thách. Ngài không hứa đường dễ, nhưng chỉ cho họ Đấng không bao giờ bỏ cuộc với họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa đến với ta trước",
+     "giai_thich": "Niềm an ủi không do ta tự tạo: Chúa yêu thương và đang đi tới để gặp ta.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tx 2, 15 – 3, 5",
+       "doan": "secondReading",
+       "trich": "Nguyện xin Chúa hướng lòng anh em đến tình yêu Thiên Chúa và lòng kiên nhẫn của Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/067.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "không phải chỉ đứng đợi mà là đang đi tới",
+       "sha256": "819163fe9c3ae083c3720ecc0c40fda76dbe6d6ae735ca7a0b7e1336c9722555",
+       "bam_dong": "cb4da02498716b585fec16e3d8aa47d15517a231"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/077.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "despite the infidelity of men God is always faithful",
+       "sha256": "048247e18b6119ac7bb4340c55069b7bc3554ffb5c07540ae6b8f9517a8b7c89",
+       "bam_dong": "8e12593baf45aea68414fb5c8077bc1f61a598b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiên vững không chỉ bằng sức riêng",
+     "giai_thich": "Trước sự dữ và khổ đau, chính Đấng trung thành giữ gìn người tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 16, 1. 5-6. 8b và 15",
+       "doan": "psalms",
+       "trich": "Xin che chở con trong bóng cánh của Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/012.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "không phải tất cả là do sức lực con người",
+       "sha256": "af15970208542ed776da31ce1a63afe6034bee896d87336df5a53ac8fc0840d0",
+       "bam_dong": "798782c9dbc1d007c42a03bffa8ee4a2fd36576d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/074.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "The Lord is faithful and trustworthy.",
+       "sha256": "042ffbeeda7f3ad8a66efb0b5887621a18a56d4ca36ca50d2f0ccc1c1fdfa6d7",
+       "bam_dong": "a767d3e408ee8c80d6cb4ede38f6debfc8c1e21f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nâng đỡ nhau trên đường đức tin",
+     "giai_thich": "Thánh Phaolô cũng xin được cầu nguyện; không ai đi đến đích một mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/075.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The welfare of the entire Church should be the concern of each of us",
+       "sha256": "29a245d4896a136dc7529243d4d56c37032aaab211f41cb26593217789e4272d",
+       "bam_dong": "15993d2db1f2c0b940c7222b40e86433cdaabc77"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5320-C/036.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "We pray for ourselves: that we may support one another on our journey of faith to the Lord.",
+       "sha256": "2c52cb4e64b6059745375424e3a6c6885c666336ad4dcaa5dbfa8ea4a26ab2aa",
+       "bam_dong": "87a8b716930cfaf50525bd481fb3c72ed8b266ff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi nản lòng, tôi tìm sự an ủi ở đâu và ai đang cần tôi an ủi?",
+   "su_diep": "Đấng trung thành giữ ta trong hy vọng cho đến cùng.",
+   "ap_dung": [
+    "Cầu nguyện đích danh cho một linh mục hay giáo lý viên.",
+    "Thăm một người đang buồn phiền, bệnh tật.",
+    "Lặp lại lời cầu: Lạy Chúa, xin giữ con trong bóng cánh của Ngài."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5320-C/loi-chua.json",
+  "sha256": "653579f4da923cbb34940117f345df3bc683349a91560ab5dce4456f57118197",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 46,
+  "so_doc_lap": 46,
+  "van_tay": "9e135af3e7f0336d95157e1be0ba73adb7a883bc10d1a15609d49034e5d7b8a8"
+ },
+ "van_tay_nguon": "41cd22c4e2dce536a94649d92d170599b5cfcfb7fa927b3f2ee3bbdc2b5b797e",
+ "ghi_luc": "2026-12-29T04:30:40.742Z"
+}

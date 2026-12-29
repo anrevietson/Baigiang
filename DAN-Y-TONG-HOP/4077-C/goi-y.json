@@ -1,0 +1,582 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4077-C",
+ "celebrationCode": "4077",
+ "ten_le": "Lễ Chúa Lên Trời",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4077-C/005.md",
+   "ly_do": "Trùng 055"
+  },
+  {
+   "duong_dan": "4077-C/037.md",
+   "ly_do": "Trùng 033"
+  },
+  {
+   "duong_dan": "4077-C/047.md",
+   "ly_do": "Trùng 031"
+  },
+  {
+   "duong_dan": "4077-C/065.md",
+   "ly_do": "Trùng 029"
+  },
+  {
+   "duong_dan": "4077-C/066.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "4077-C/038.md",
+   "ly_do": "Lời dẫn ngắn"
+  },
+  {
+   "duong_dan": "4077-C/039.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ"
+  },
+  {
+   "duong_dan": "4077-C/041.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ"
+  },
+  {
+   "duong_dan": "4077-C/068.md",
+   "ly_do": "Bài cho lễ Hiện Xuống"
+  },
+  {
+   "duong_dan": "4077-C/029.md",
+   "dong": [
+    30,
+    39
+   ],
+   "ly_do": "Phần bình luận thời sự chính trị, không phải gợi ý bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đầu đã về với Cha, Thân còn trên đường",
+   "chu_de": "Lên trời mà không xa",
+   "loi_chua_nen": {
+    "ref": "Ep 1, 17-23",
+    "doan": "secondReading",
+    "trich": "tôn Ngài làm đầu toàn thể Hội Thánh là thân thể Ngài"
+   },
+   "luan_de": "Lên trời không phải là đi mất. Đức Kitô được tôn vinh làm Đầu, và vẫn hiện diện cho Thân thể Người theo cách mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đổi cách hiện diện",
+     "giai_thich": "Người thôi hiện diện hữu hình để hiện diện cho mọi người, mọi thời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24, 46-53",
+       "doan": "gospel",
+       "trich": "Người rời khỏi các ông mà lên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/067.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "việc thăng thiên thực ra là việc biến đổi cách thức hiện diện của Chúa Kitô trên trần gian này",
+       "sha256": "b67738388dbbb4352760256d46623b888006c1b403a58dd13ea98fd69a4322a1",
+       "bam_dong": "f46f4c263c2f2f5c30a99c98c8f51b21b1daef87"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "659-672, 697, 792, 965, 2795",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đầu đi trước, Thân theo sau",
+     "giai_thich": "Điều xảy đến cho Đầu liên quan đến mọi chi thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Những gì xảy đến cho Đầu không thể không liên quan đến Thân mình.",
+       "sha256": "8470c8b46f49c8a9dbee57f470647fe166f317bf579ef8ffc797037308a311f0",
+       "bam_dong": "34d6a6eba45e57c286040bf58e55f67722e538e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đám mây che khuất, không phải bỏ rơi",
+     "giai_thich": "Đám mây là hình ảnh Thiên Chúa; Người đi vào vinh quang và vẫn ở cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 1-11",
+       "doan": "firstReading",
+       "trich": "một đám mây bao phủ Người khuất mắt các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/031.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "The cloud is always a symbol of the divine",
+       "sha256": "d7097b241ab993d986049d4fd20f634f83746647c8a08eb4c666d7b22cc82cfe",
+       "bam_dong": "ce7fa51ff87f32fc4d66df78daf36a8421321779"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gặp Người hôm nay",
+     "giai_thich": "Kinh Thánh và bàn tiệc bẻ bánh là nơi con mắt đức tin nhận ra Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/057.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Kinh Thánh và việc bẻ bánh",
+       "sha256": "5f061c8f9cd5fea5ce77fc8c7833d779952b30a4a0351f30ba9a8e9a798eff5c",
+       "bam_dong": "6075ede5a6292a591ced31743ac75e1cbaf097b4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Công vụ kể việc Chúa được cất lên; Êphêsô cho biết Người đang là Đầu; Tin Mừng cho thấy môn đệ không buồn mà vui.",
+   "su_diep": "Chúa lên trời để ở với chúng ta cách rộng hơn.",
+   "ap_dung": [
+    "Đọc một đoạn Tin Mừng mỗi ngày như gặp một Người đang sống.",
+    "Tham dự Thánh lễ Chúa Nhật với ý thức mình là chi thể của Người."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "“Sao còn đứng nhìn lên trời?”",
+   "chu_de": "Đến lượt các chứng nhân",
+   "loi_chua_nen": {
+    "ref": "Cv 1, 1-11",
+    "doan": "firstReading",
+    "trich": "các con sẽ nên chứng nhân cho Thầy"
+   },
+   "luan_de": "Lời hỏi của hai người áo trắng kéo mắt môn đệ từ trời xuống con đường trước mặt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đến phiên mình",
+     "giai_thich": "Không còn chờ Thầy làm thay; Người vẫn giúp, nhưng môn đệ phải làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 1-11",
+       "doan": "firstReading",
+       "trich": "sao các ông còn đứng nhìn lên trời?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/020.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Bây giờ đã tới phiên các ông hoạt động",
+       "sha256": "e065336608ae605965443691fd89aa6a979bf63dd79105ac5b3e7d624a3502bc",
+       "bam_dong": "b1e2579a17895ed4979fa9cf88337c90ed5cca28"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một dịp để trưởng thành",
+     "giai_thich": "Cuộc ra đi mở cửa cho môn đệ dám quyết định và lãnh trách nhiệm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/061.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "dám quyết định và dám lãnh trách nhiệm",
+       "sha256": "df813cad0739ca398a52ec171a28526a2df07bd96d368bbb21754fa1b1c5452c",
+       "bam_dong": "414a800a42ed237669b2029f4c426296d55f0b1a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bắt đầu từ trong nhà",
+     "giai_thich": "Từ Giêrusalem rồi mới lan xa: làm chứng khởi đi từ cộng đoàn, gia đình mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/020.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "hãy bắt đầu làm chứng cho Ngài ngay từ trong nội bộ của mình",
+       "sha256": "e065336608ae605965443691fd89aa6a979bf63dd79105ac5b3e7d624a3502bc",
+       "bam_dong": "9dccf9adf99d3ca296bb8dacd0faaa495e9b41ef"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chứng bằng đời sống",
+     "giai_thich": "Người ta muốn thấy Tin Mừng trong việc làm hơn là nghe nói về nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/058.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Họ muốn thấy Tin mừng trong những việc làm.",
+       "sha256": "6980b5ca9d86a30f7c764bdf056340a11ad222671de08ab3390088c254240e6f",
+       "bam_dong": "1176493dcb5708ca1aedaf4b82d3521cf37d9446"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I và Tin Mừng cùng trao một sứ mạng: rao giảng sám hối, ơn tha tội, bắt đầu từ Giêrusalem.",
+   "su_diep": "Mừng Chúa lên trời là nhận việc Người trao dưới đất.",
+   "ap_dung": [
+    "Chọn một người trong nhà để phục vụ cụ thể tuần này.",
+    "Sẵn sàng nói lý do đức tin khi có người hỏi."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Bàn tay chúc lành",
+   "chu_de": "Niềm vui của cuộc chia tay lạ lùng",
+   "loi_chua_nen": {
+    "ref": "Lc 24, 46-53",
+    "doan": "gospel",
+    "trich": "và giơ tay chúc phúc cho các ông"
+   },
+   "luan_de": "Hình ảnh cuối cùng môn đệ thấy là đôi tay Chúa giơ lên chúc phúc. Họ trở về trong niềm vui.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vị tư tế chúc lành",
+     "giai_thich": "Cử chỉ giơ tay gợi hình ảnh thượng tế chúc phúc cho dân sau hy lễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Việc giơ hai tay để chúc lành là một chỉ không gặp thấy chỗ nào khác trong phúc âm Lc cũng như trong TƯ.",
+       "sha256": "c754427a6c402e84b989321fb8dde7e203b386e0ec4eef8d4e4c56cd887d56c5",
+       "bam_dong": "16b31c0708abbcc740cb0d993e1a3640b7a288d4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bàn tay còn đó",
+     "giai_thich": "Cử chỉ ấy thâu tóm cả đời Người ở trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24, 46-53",
+       "doan": "gospel",
+       "trich": "đang khi Người chúc phúc cho các ông, Người rời khỏi các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/055.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "hình ảnh cuối cùng đó sẽ còn mãi : bàn tay đang chúc phúc.",
+       "sha256": "0041665be3cb69305f1ad0c28087ee827bd146b56d19619585990c6e2a1efe32",
+       "bam_dong": "13942aa2d3306f2940104eb74b81c6e94c1be890"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xa mắt mà vẫn vui",
+     "giai_thich": "Niềm vui đến từ chỗ biết Thầy không vào cõi chết nhưng về với Cha và còn ở với mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24, 46-53",
+       "doan": "gospel",
+       "trich": "trở về Giêrusalem lòng đầy vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/055.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Liệu các ông có lòng đầy hoan hỉ như thế, nếu các ông không tin chắc rằng Đức Giêsu luôn ở với các ông",
+       "sha256": "0041665be3cb69305f1ad0c28087ee827bd146b56d19619585990c6e2a1efe32",
+       "bam_dong": "440aef3be6f0964c5a6dad6018e17a57c05bb405"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Niềm vui thành lời chúc tụng",
+     "giai_thich": "Được chúc phúc rồi, cộng đoàn đáp lại bằng thờ lạy và ca ngợi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/053.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Cộng đoàn các môn đệ của Đức Giêsu đã trở thành nhóm người \"tôn thờ\" Đức Giêsu",
+       "sha256": "deebcda3969e2570610bd6bc68c842df148d7f6ae92639462523d5a5c222e473",
+       "bam_dong": "54942ad5d88fb9ed049fec55693cd8e5b2ce5239"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca mời mọi dân vỗ tay reo mừng; Tin Mừng cho thấy các môn đệ đã làm đúng như thế.",
+   "su_diep": "Người Kitô hữu ra đi dưới bàn tay chúc lành.",
+   "ap_dung": [
+    "Đón phép lành cuối lễ với lòng biết ơn, không vội ra về.",
+    "Chúc lành cho con cháu, cho người thân trước khi đi xa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ở lại cho đến khi được mặc lấy sức mạnh",
+   "chu_de": "Chờ Thánh Thần",
+   "loi_chua_nen": {
+    "ref": "Lc 24, 46-53",
+    "doan": "gospel",
+    "trich": "hãy ở lại trong thành cho đến khi mặc lấy quyền lực từ trên cao ban xuống"
+   },
+   "luan_de": "Trước khi sai đi, Chúa bảo chờ. Việc lớn quá sức người, nên bắt đầu bằng đón nhận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sức riêng không đủ",
+     "giai_thich": "Chỉ Thánh Thần làm môn đệ vững tin và hiểu điều Chúa đã làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/015.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chỉ với sức mạnh của Thánh Thần Thiên Chúa mà các môn đệ mới có thể kiên vững trong niềm tin vào Đức Giêsu",
+       "sha256": "87c6f74073fb3c6cb0f6bc43934b4d1f2e69266b6f4e86a4955ac98c601c82c5",
+       "bam_dong": "07ae0ab4c67b10f209eef3341859aee758fa83dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thời của Hội Thánh mở ra",
+     "giai_thich": "Như đời Chúa khởi đầu trong Thánh Thần, Hội Thánh cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Thời gian của Giáo hội bắt đầu với “quyền năng từ trên ban xuống”.",
+       "sha256": "c754427a6c402e84b989321fb8dde7e203b386e0ec4eef8d4e4c56cd887d56c5",
+       "bam_dong": "6715bc97081410b72938190182098e91fc37de08"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm chứng không phải tự mình",
+     "giai_thich": "Thánh Thần đưa chứng từ đến cùng trái đất.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 1, 1-11",
+       "doan": "firstReading",
+       "trich": "các con sẽ nhận được sức mạnh của Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/029.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "làm sao có thể làm chứng, nếu không có Thánh Linh ?",
+       "sha256": "640f59c7535b5e7af1c91d3070663b5dab6d23bdd0779b3fe3a914500f2346c6",
+       "bam_dong": "3e124938a5245b3868b07c569f722dd06d7e3113"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng và bài đọc I cùng nói lời hứa của Cha; lễ Hiện Xuống sắp tới là lời đáp.",
+   "su_diep": "Chờ đợi trong cầu nguyện là việc đầu tiên của sứ mạng.",
+   "ap_dung": [
+    "Làm tuần chín ngày kính Chúa Thánh Thần.",
+    "Trước mỗi việc tông đồ, dừng lại xin ơn."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lòng hướng lên, chân bước dưới đất",
+   "chu_de": "Niềm hy vọng quê trời",
+   "loi_chua_nen": {
+    "ref": "Ep 1, 17-23",
+    "doan": "secondReading",
+    "trich": "để anh em biết thế nào là trông cậy vào ơn Người kêu gọi"
+   },
+   "luan_de": "Lễ hôm nay chỉ cho ta đích đến, và đồng thời gửi ta lại với việc đang làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phận người được nâng cao",
+     "giai_thich": "Chúa đem bản tính nhân loại vào vinh quang, nên đời người có giá trị vĩnh cửu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/063.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "việc Chúa lên trời đã nâng cao giá trị con người",
+       "sha256": "f63bb02522638e86248e743a06cc92b65d7b9cffac73e23582967d969bbb5f28",
+       "bam_dong": "71d5fb85af85ead963289cf952e60bd1d704ad11"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không xuất thế",
+     "giai_thich": "Tìm những sự trên cao nghĩa là chu toàn phận sự mà không làm nô lệ của cải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/067.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "điều đó không có nghĩa là phải xuất thế, xa lánh trần gian",
+       "sha256": "b67738388dbbb4352760256d46623b888006c1b403a58dd13ea98fd69a4322a1",
+       "bam_dong": "9126a5ad3275046adf8f8be469c8f3d248f2a29a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hai chiều của hy vọng",
+     "giai_thich": "Khát khao trời đi cùng việc dấn thân cho con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/007.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chiều dọc bởi ước mong thiên đàng, chiều ngang bởi việc dấn thân trong thế giới này.",
+       "sha256": "8470c8b46f49c8a9dbee57f470647fe166f317bf579ef8ffc797037308a311f0",
+       "bam_dong": "61e769e3e9bc6b33cb1bac4fd94e4dfd6673a943"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đường hẹp dẫn lên",
+     "giai_thich": "Như Thầy qua thập giá mới vào vinh quang, môn đệ đi đường phục vụ, hy sinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4077-C/022.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đường về trời là con đường hẹp, con đường hi sinh phục vụ",
+       "sha256": "e6ce31fbcdc97a2e6182036be06fea2ed4559cef3390153ab01dadcfb17b73cc",
+       "bam_dong": "33e5b5d8a5fad3f3b1142c96130a783fc4cb570d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Êphêsô xin ơn hiểu niềm trông cậy; Công vụ nhắc rằng Đấng đã lên trời sẽ trở lại.",
+   "su_diep": "Ai trông trời thật thì chăm lo đất cho tử tế.",
+   "ap_dung": [
+    "Dâng công việc hằng ngày cho Chúa mỗi sáng.",
+    "Làm một việc bác ái cho người đang cần gần mình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4077-C/loi-chua.json",
+  "sha256": "ea59392fd0de6fc1bbe14127fb95b677ecc1df4035cff38bd583dfc17ca628f7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 41,
+  "so_doc_lap": 36,
+  "van_tay": "e90a9614608110aa813a21c736358ee76430ef7b796ec3a3c7190fc330231b14"
+ },
+ "van_tay_nguon": "7d21613d25cad07626ed063dceaf4197dd4d9cb4b86b9d0baf31bfa35587033c",
+ "ghi_luc": "2026-12-28T02:17:38.208Z"
+}

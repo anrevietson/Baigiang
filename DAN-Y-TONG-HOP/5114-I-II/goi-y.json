@@ -1,0 +1,990 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5114-I-II",
+ "celebrationCode": "5114",
+ "ten_le": "Thứ Năm Tuần XI Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 8 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 6,7-15 chung; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5114-I-II/013.md",
+   "ly_do": "Trùng phần lớn (61%) với bài 011 cùng thư mục, cùng ý và cùng chuyện kể."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Kinh Lạy Cha: lời cầu nguyện mẫu",
+   "chu_de": "Chúa Giêsu dạy ta cầu nguyện đơn sơ, theo mẫu Kinh Lạy Cha.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,9",
+    "doan": "gospel",
+    "trich": "Lạy Cha chúng con ở trên trời"
+   },
+   "luan_de": "Gợi ý theo mạch: đừng nhiều lời, Kinh Lạy Cha là kiểu mẫu, cấu trúc hai phần, tha thứ là điều kiện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng nhiều lời",
+     "giai_thich": "Chúa dạy đừng thuyết phục Thiên Chúa bằng lời khéo léo dài dòng như ngoại giáo; Cha biết ta cần gì trước khi ta xin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,7",
+       "doan": "gospel",
+       "trich": "đừng nhiều lời như dân ngoại"
+      },
+      {
+       "ref": "Mt 6,8",
+       "doan": "gospel",
+       "trich": "Cha các con biết rõ điều các con cần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/012.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Cha các con đã biết rõ các con cần gì, trước khi các con cầu xin",
+       "sha256": "befc84732bc31e0c19006a47f671065e910b109d3f30ed1953036baa2e474a49",
+       "bam_dong": "89614d9eb466ddd51d7e4491cc45740e193c2fbd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Khi cầu nguyện không cần nhiều lời",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "734230674fe1aa76724c522feed170763f4bc2a5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kinh Lạy Cha là kiểu mẫu",
+     "giai_thich": "Kinh do chính Chúa đặt ra, được Giáo hội đọc nhiều nhất, tóm gọn mọi điều phải làm khi cầu nguyện; không lời kinh nào tuyệt hảo và quân bình hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "là kinh tóm gọn tất cả những gì phải làm trong khi cầu nguyện",
+       "sha256": "befc84732bc31e0c19006a47f671065e910b109d3f30ed1953036baa2e474a49",
+       "bam_dong": "cf689b637f5c0558972c4a2d84d3e2eb66190ea8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Không có lời kinh nào tuyệt hảo và quân bình hơn kinh Lạy Cha",
+       "sha256": "d3eeadb7672105648eb6f01ea5dcf25becc1ba8a18828c1545764ca7e238c11b",
+       "bam_dong": "fac9871257b7cde7dc1c9bd00dc410fbcb7ff630"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cấu trúc ba cộng bốn lời nguyện",
+     "giai_thich": "Ba lời đầu nói về Thiên Chúa: danh, nước, ý; các lời sau xin lương thực, tha thứ, cám dỗ, sự dữ; thánh Luca có 5 lời, Matthêu có 7.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      },
+      {
+       "ref": "Mt 6,10",
+       "doan": "gospel",
+       "trich": "ý Cha thể hiện dưới đất cũng như trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Theo thánh Luca, Kinh lạy cha có 5 lời nguyện",
+       "sha256": "befc84732bc31e0c19006a47f671065e910b109d3f30ed1953036baa2e474a49",
+       "bam_dong": "f17860cdc81f1572837492a4a6bba09f0357029c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "phần đầu là tôn thờ Chúa, phần thứ hai là xin cho mỗi người",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "e35c3f2c8cb74cbc0b17c4d1ee46aaa9c5bf10f8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tha thứ là điều kiện",
+     "giai_thich": "Ta xin tha nợ như ta tha cho người có nợ; Chúa lấy sự tha thứ của ta làm thước đo; Cha không tha nếu ta không tha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,12",
+       "doan": "gospel",
+       "trich": "tha nợ chúng con"
+      },
+      {
+       "ref": "Mt 6,15",
+       "doan": "gospel",
+       "trich": "Nếu các con không tha thứ cho người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/004.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "sự  tha thứã của chúng ta cho người khác, là điều kiện để Chúa tha cho chúng ta",
+       "sha256": "0d97dc3bcfbcfd692e79cd6c701c2da162190d3a8c93394f830388f541cd6d32",
+       "bam_dong": "30489e86a9cd10200009e6592a1b805e62067b85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ngài không dạy rằng con cái Chúa nhận được sự tha thứ của Thiên Chúa",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "ee6fabe0469456d745f0e15e5a3e9938b653d8c7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,7-15 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Cầu nguyện như Chúa dạy: đơn sơ, tin tưởng và biết tha thứ.",
+   "ap_dung": [
+    "Đọc chậm Kinh Lạy Cha hôm nay.",
+    "Xin ơn tha thứ."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng lải nhải: cầu nguyện từ trái tim",
+   "chu_de": "Lặp lại không phải lúc nào cũng vô ích; vấn đề là lời cầu nguyện có phát xuất từ trái tim hay không.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,7",
+    "doan": "gospel",
+    "trich": "đừng nhiều lời như dân ngoại"
+   },
+   "luan_de": "Gợi ý bàn về lải nhải và lặp lại có chủ ý, cầu nguyện theo thói quen, bài mẫu không thay thế, cầu nguyện riêng và chung, cầu nguyện không ngừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lặp lại chưa hẳn là lải nhải",
+     "giai_thich": "Chúa Giêsu và Phaolô cũng lặp lại lời cầu nguyện; lải nhải là quen miệng đến vô nghĩa, không phát xuất từ trái tim.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,7",
+       "doan": "gospel",
+       "trich": "đừng nhiều lời như dân ngoại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Lời cầu nguyện được nhắc lại nhiều lần không hẳn là những lời",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "47dc3bba68b5987177c8509c07f197cfc24e63a5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu nguyện như cuộn băng",
+     "giai_thich": "Ta có lời cầu nguyện theo thói quen; có người đặt cuộn băng vào máy phát lại lời cũ; Chúa không nghe lời thiếu chân thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,7",
+       "doan": "gospel",
+       "trich": "đừng nhiều lời như dân ngoại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cầu nguyện giống như đặt cuộn băng vào máy",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "6a9048dd73637fc0549689072a38809a309a62b7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bài mẫu chứ không thay thế",
+     "giai_thich": "Chúa nói hãy cầu nguyện như vậy: dùng bài này làm bài mẫu; Ngài dạy để tránh khỏi lải nhải.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hãy dùng bài cầu nguyện này làm bài mẫu",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "0343f3186e26708aa8079c74524689aa54d86bde"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ở với Chúa, riêng và chung",
+     "giai_thich": "Cầu nguyện trước hết là ở với Chúa, không chỉ nói; cầu nguyện riêng nuôi dưỡng cầu nguyện chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,8",
+       "doan": "gospel",
+       "trich": "Cha các con biết rõ điều các con cần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cầu nguyện trước hết là ở với Chúa, kết hợp tâm tình với Chúa",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "1ce665c9cde1a64a6d86035a5342eec0296de46a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Việc cầu nguyện riêng nuôi dưỡng việc cầu nguyện chung",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "098c9573e1c24727d7145b31a0afef3f3364dd8a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cầu nguyện không ngừng",
+     "giai_thich": "Người hành hương đọc lời nguyện Giêsu theo hơi thở cho đến khi lời cầu nguyện thành hơi thở và nhịp tim.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,7",
+       "doan": "gospel",
+       "trich": "đừng nhiều lời như dân ngoại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Một người kia đọc Thánh kinh thấy lời khuyên hãy cầu nguyện không ngừng",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "97bf5e732f0e6d1e7ce0e7a9370c4a56a017b2a3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Cứ thế không bao lâu lời cầu nguyện đã trở thành hơi thở của ông",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "b4e48e44854f35250baf636d6eb00d95683a28a7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,7-15 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Cầu nguyện không phải nói nhiều mà là ở với Chúa bằng cả trái tim.",
+   "ap_dung": [
+    "Dành năm phút im lặng ở với Chúa.",
+    "Đọc một lời nguyện ngắn theo hơi thở."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lạy Cha: tâm tình của người con",
+   "chu_de": "Kinh Lạy Cha mời ta vào tâm tình của Chúa Giêsu: Cha, Danh Cha, Nước Cha.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,9",
+    "doan": "gospel",
+    "trich": "Lạy Cha chúng con ở trên trời"
+   },
+   "luan_de": "Gợi ý bàn về tên gọi Cha, trời, tâm tình cơ bản, cầu nguyện là tương giao và kinh Lạy Cha chứa chân lý về con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai điểm Chúa dạy",
+     "giai_thich": "Cầu nguyện là với chính Chúa chứ không ai khác, và là tương giao chứ không phải để thỏa mãn nhu cầu riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Cầu nguyện là cầu nguyện với chính Chúa chứ không ai khác",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "774eda8116ce3ac96d0d479275968b5ade026c5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cầu nguyện là tương giao với Chúa chứ không phải",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "b2716e017536bb17c153b7413626892048933f7b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chữ Cha",
+     "giai_thich": "Cha gợi sự gần gũi, tin tưởng, âu yếm; Cha biết nhu cầu con trước khi xin, đã ban Con và Thánh Thần; không phải hung thần hay phúc thần để nịnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,8",
+       "doan": "gospel",
+       "trich": "Cha các con biết rõ điều các con cần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chữ Cha gợi lên sự gần gũi, tin tưởng, âu yếm, bao che, thương mến",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "8c28418bee109564c92ba18c3d29a4490e566cea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Trong gia đình còn gì đoàn tụ thân tình, hạnh phúc, uy quyền hơn chữ Cha",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "a91c745775729f4d44c1810623dfb3ce091a487c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ở trên trời",
+     "giai_thich": "Trời diễn tả tính siêu việt, nơi Chúa ngự; Ngài điều khiển muôn loài và cả chính ta; nên tin tưởng và hãnh diện có Cha như thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Trời diễn tả tính siêu việt, huyền nhiệm khôn tả không dò",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "b6ab5fb10c9d1d9b20fa6dd36cff15aade288c06"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "cầu nguyện là thưa chuyện với một người cha đầy hiểu biết",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "717a4f824186455a8ec1aac4c3f52be8b188ac0b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cha, Danh Cha, Nước Cha",
+     "giai_thich": "Tâm tình của Chúa Giêsu gói trong ba chữ; Lạy Cha là nhận biết, thờ lạy, cảm tạ; Danh Cha cả sáng; Nước Cha trị đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      },
+      {
+       "ref": "Mt 6,10",
+       "doan": "gospel",
+       "trich": "ý Cha thể hiện dưới đất cũng như trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Tâm tình của Chúa Giêsu được gói trọn trong ba chữ",
+       "sha256": "bf23bdd0b571c58772b7d60ea7f715ddc3a7171035802a807ebbc801f7459a05",
+       "bam_dong": "a72d8487ce983a981002511c6e185cfc2e46823d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đây là một tâm tình nhận biết, thờ lạy, cảm tạ đối với Thiên Chúa",
+       "sha256": "bf23bdd0b571c58772b7d60ea7f715ddc3a7171035802a807ebbc801f7459a05",
+       "bam_dong": "f2e108bc8305aadd954c01d0c00ba108839dc7ae"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kinh Lạy Cha chứa chân lý về con người",
+     "giai_thich": "Con người từ đâu đến, sống để làm gì, đi về đâu; sống cho ra người là thuộc trọn về Chúa và yêu tha nhân, như Amstrong đến với người tàn tật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Kinh Lạy Cha như vậy, chứa đựng tất cả chân lý về con người",
+       "sha256": "bf23bdd0b571c58772b7d60ea7f715ddc3a7171035802a807ebbc801f7459a05",
+       "bam_dong": "4f2f162cda834b72302fc00f50050fe84cb3ada1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Điều khó khăn và quan trọng nhất trong cuộc sống chính là sống cho ra người",
+       "sha256": "bf23bdd0b571c58772b7d60ea7f715ddc3a7171035802a807ebbc801f7459a05",
+       "bam_dong": "fd6ed1109aee34aea53009f21e930ecbc6351eee"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,7-15 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Kinh Lạy Cha là tâm tình của người con trước Cha yêu thương.",
+   "ap_dung": [
+    "Thưa chuyện với Chúa như con với cha.",
+    "Cảm tạ Chúa vì có Cha trên trời."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Việc của Chúa trước, việc của ta sau",
+   "chu_de": "Thứ tự lời cầu xin trong Kinh Lạy Cha: ý Chúa trước, nhu cầu của ta sau; ta thường cầu xin ngược lại.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,10",
+    "doan": "gospel",
+    "trich": "ý Cha thể hiện dưới đất cũng như trên trời"
+   },
+   "luan_de": "Gợi ý bàn về mục đích cầu nguyện, đại từ số nhiều, vì sao vẫn phải cầu nguyện, cầu xin ngược và phần hồn trước phần xác sau.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mục đích cầu nguyện",
+     "giai_thich": "Tôn vinh danh Chúa và xin Ngài giúp hoàn thành ý Ngài; cầu nguyện làm cho ý Chúa thành tựu trên trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,10",
+       "doan": "gospel",
+       "trich": "ý Cha thể hiện dưới đất cũng như trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Mục đích cầu nguyện là tôn vinh danh Chúa",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "19ec0057c12fcf7fae9f418aabfde7fbebf417a1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tất cả đều số nhiều",
+     "giai_thich": "Không có chủ từ số ít; ta là thành phần của đại gia đình; không cầu xin điều gây hại cho anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "không có chủ từ số ít nào trong kinh nguyện này",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "ff304867eb31790f26d5ae99e944c364e5fa0450"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa biết rồi, sao còn cầu nguyện",
+     "giai_thich": "Cầu nguyện là cách Chúa quy định để đáp nhu cầu; chuẩn bị ta dùng thích hợp điều được ban; Gc 4,3 xin với tà ý.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,8",
+       "doan": "gospel",
+       "trich": "Cha các con biết rõ điều các con cần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nhưng nếu đúng như thế tại sao chúng ta cần cầu nguyện",
+       "sha256": "107b6df5f8f4339958a20ef8284e505cb4832c7bdd5a82d90185a6bbf9f87681",
+       "bam_dong": "a8f9c1ff665adfc9c0b12fd6f58b040eabf7d483"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ta thường cầu xin ngược lại",
+     "giai_thich": "Việc Chúa hàng đầu, việc ta thứ yếu; nghĩ đến ta trước Chúa là cầu xin điều trái ngược; ta hay cầu xin ơn lành trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,10",
+       "doan": "gospel",
+       "trich": "ý Cha thể hiện dưới đất cũng như trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Việc của Chúa phải được đặt lên hàng đầu",
+       "sha256": "d3eeadb7672105648eb6f01ea5dcf25becc1ba8a18828c1545764ca7e238c11b",
+       "bam_dong": "e934fa9ef50789f4afe6ae9569135ba0e20e8d72"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Điều đầu tiên nảy ra trong đầu óc ta thường là cầu xin Chúa ban cho ta được những ơn lành",
+       "sha256": "d3eeadb7672105648eb6f01ea5dcf25becc1ba8a18828c1545764ca7e238c11b",
+       "bam_dong": "0ddf56f42454a3d29761d0dbbaf36adea822027e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cầu nguyện đúng chỗ",
+     "giai_thich": "Quan tâm trước hết đến Chúa; nếu chưa làm được thì thà thành tâm đọc Kinh Lạy Cha nhiều lần; cầu cho phần hồn trước, phần xác sau.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,9",
+       "doan": "gospel",
+       "trich": "Lạy Cha chúng con ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/010.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Cầu nguyện đúng chỗ, là quan tâm trước hết đến Chúa",
+       "sha256": "d3eeadb7672105648eb6f01ea5dcf25becc1ba8a18828c1545764ca7e238c11b",
+       "bam_dong": "7e254d58b06788711084cf03eb921adb1accfc85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "cầu cho phần hồn trước, phần xác sau",
+       "sha256": "04db19875745f486ff42a105e5b78b05af7efea01d1a246189dcdbad2aa112fd",
+       "bam_dong": "f9bb19283c19d19729bd127ebb131aabdbfc3cad"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,7-15 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Đặt Chúa lên trước trong mọi lời cầu xin.",
+   "ap_dung": [
+    "Bắt đầu lời nguyện bằng ngợi khen.",
+    "Xem lại thứ tự các lời xin của tôi."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tha thứ: lý do Chúa nhấn mạnh và sức chữa lành",
+   "chu_de": "Chúa nhấn mạnh tha thứ vì đó là thời sự của mọi thời; tha thứ là chỉ khâu vết thương lòng.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,12",
+    "doan": "gospel",
+    "trich": "tha nợ chúng con"
+   },
+   "luan_de": "Gợi ý bàn về xã hội vị luật, tha thứ là thời sự, truyện tử tội, tha thứ như keo nối, lời nguyện của Vân và Ly.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vì sao Chúa nhấn mạnh tha thứ",
+     "giai_thich": "Tại sao tha thứ lại quan trọng hơn danh Cha cả sáng, nước Cha trị đến; vì đây là vấn đề thời sự thời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,12",
+       "doan": "gospel",
+       "trich": "tha nợ chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tại sao Chúa Giêsu lại nhấn mạnh đến sự tha thứ nhỉ",
+       "sha256": "b0b9f740e44153c026f00d6befae0ef8e66fe8b1989a18f328ae1c44253ec866",
+       "bam_dong": "46d8fdd0db8a7a415092110d6e2c18485f103601"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xã hội vị luật",
+     "giai_thich": "Các Rabbi thêm 275 khoản luật và 635 điều cấm; Biệt phái luôn sẵn sàng lên án; Chúa không lên án người phụ nữ ngoại tình mà tha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,15",
+       "doan": "gospel",
+       "trich": "Nếu các con không tha thứ cho người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "các Rabbi còn thêm 275 khoản luật và 635 điều cấm kî hay bắt buộc khác",
+       "sha256": "b0b9f740e44153c026f00d6befae0ef8e66fe8b1989a18f328ae1c44253ec866",
+       "bam_dong": "243bd6237df0f3229c8a937a34307910c8788f73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người Do thái lôi người phụ nữ bí bắt quả tang phạm tội ngoại tình",
+       "sha256": "b0b9f740e44153c026f00d6befae0ef8e66fe8b1989a18f328ae1c44253ec866",
+       "bam_dong": "a4ba3dbff93575dbc1f00ff31c521242b0440194"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chuyện tử tội được tha",
+     "giai_thich": "Hai anh em bắt kẻ giết cha; người bảo lãnh đứng ra; tử tội trở lại; hai con tha bổng để không ai nói sự tha thứ không còn trên mặt đất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,12",
+       "doan": "gospel",
+       "trich": "tha nợ chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/004.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tôi muốn giữ lời hứa của tôi",
+       "sha256": "0d97dc3bcfbcfd692e79cd6c701c2da162190d3a8c93394f830388f541cd6d32",
+       "bam_dong": "3bad83afef1708883fd8629761fe7b77aa56a2aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "chúng tôi xin tòa tha bổng cho người đã giết cha chúng tôi",
+       "sha256": "0d97dc3bcfbcfd692e79cd6c701c2da162190d3a8c93394f830388f541cd6d32",
+       "bam_dong": "1397f94b0d63467ef58f7e0280c89e2bcfbdd2b9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tha thứ là chỉ khâu vết thương",
+     "giai_thich": "Hình phạt chỉ làm nguôi cơn đau; chỉ có tha thứ làm lành vết thương lòng; tha thứ là keo nối lại các mối liên lạc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,15",
+       "doan": "gospel",
+       "trich": "Nếu các con không tha thứ cho người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Chắc chắn là không, mà nó chỉ làm cho người chịu thương tích nguôi cơn đau đi mà thôi",
+       "sha256": "0d97dc3bcfbcfd692e79cd6c701c2da162190d3a8c93394f830388f541cd6d32",
+       "bam_dong": "8b64846ec09908147e4655987ca83fcac2c2ef7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/004.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chúng ta có thể gọi tha thứ là một thứ chỉ khâu vết thương tuyệt vời",
+       "sha256": "0d97dc3bcfbcfd692e79cd6c701c2da162190d3a8c93394f830388f541cd6d32",
+       "bam_dong": "2815fd08c2552097d198c3e7831d5b227203c8ae"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tha thứ là việc phải làm",
+     "giai_thich": "Gia đình đổ vỡ, chiến tranh vì không tha; hai chữ tha thứ dễ nói khó làm; chuyện Vân và Ly; xin Chúa lòng quảng đại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,12",
+       "doan": "gospel",
+       "trich": "tha nợ chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hai chữ tha thứ thật ngắn nhưng đường đi của nó thật dài",
+       "sha256": "b0b9f740e44153c026f00d6befae0ef8e66fe8b1989a18f328ae1c44253ec866",
+       "bam_dong": "d21062f250ca7e9fdbd19d36454776f1624ebfc7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5114-I-II/011.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Lạy Chúa, khi bị treo trên Thập giá, Chúa đã biện hộ cho tội chúng con",
+       "sha256": "25be2d94cc1682406ae1aa9be7db7d097b807fd91bba1eb799cada42c889ef68",
+       "bam_dong": "4a2e899c3c37852b87d20200f95fdfc0493821bc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,7-15 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 11,1-11; năm II: Hc 48,1-15) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Học tha thứ như Chúa đã tha cho ta.",
+   "ap_dung": [
+    "Gọi điện hoặc nhắn tin cho một người tôi còn giận.",
+    "Cầu nguyện cho người đã làm tôi tổn thương."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5114-I-II/loi-chua.json",
+  "sha256": "c7fed6fdb455b4a861110783ed9039b00e601c12ecb0df857a23743baabef0f6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 9,
+  "so_doc_lap": 9,
+  "van_tay": "00f61af4aa99b94321a453a3fa0993b14c4d74bdd18233cbdcedc5e3b92dd11f"
+ },
+ "van_tay_nguon": "3589ae8670ec198cb685871aa113e35e1780c8a2406e8bea4f41980fd9f29166",
+ "ghi_luc": "2026-12-18T04:19:22.034Z"
+}

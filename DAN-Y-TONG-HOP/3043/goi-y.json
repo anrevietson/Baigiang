@@ -1,0 +1,500 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3043",
+ "celebrationCode": "3043",
+ "ten_le": "Thứ Tư tuần IV Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3043/008.md",
+   "ly_do": "Bản trùng của 009"
+  },
+  {
+   "duong_dan": "3043/029.md",
+   "ly_do": "Bản trùng của 033"
+  },
+  {
+   "duong_dan": "3043/038.md",
+   "ly_do": "Bản trùng của 030"
+  },
+  {
+   "duong_dan": "3043/050.md",
+   "ly_do": "Bản trùng của 055"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 29 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chúa không quên bạn",
+   "chu_de": "Với người tưởng mình bị bỏ rơi, Thiên Chúa trả lời bằng một tình yêu bền hơn tình mẹ.",
+   "loi_chua_nen": {
+    "ref": "Is 49,15",
+    "doan": "firstReading",
+    "trich": "Cho dù người mẹ đó có quên, nhưng Ta sẽ không quên ngươi đâu"
+   },
+   "luan_de": "Dân lưu đày nói Chúa đã quên mình. Người đáp bằng lời gọi tù nhân bước ra ánh sáng; trong Đức Giêsu lời ấy đang thành sự thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gọi ra khỏi chỗ tối",
+     "giai_thich": "Cuộc hồi hương là một xuất hành mới; tội lỗi cũng là một kiểu lưu đày mà ta chờ được giải thoát.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 49,9",
+       "doan": "firstReading",
+       "trich": "Các ngươi hãy ra ngoài sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/056.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tội lỗi là một loại nô lệ",
+       "sha256": "821d8eae9c427d05443895be929ffc5d9d2d7a1db7c40e481a1e892248c04077",
+       "bam_dong": "389a65724178d784a2597e431bbf5dc8336b922d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "It is like a new exodus",
+       "sha256": "3c182d69be3b083b40bd766b57e3e204ca4a882db0f6792ccbed6c4f154331fe",
+       "bam_dong": "9c72e2dd0e693540895a48d50bc8967600359877"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hơn cả tình mẹ",
+     "giai_thich": "Hình ảnh người mẹ nói điều cao nhất con người hiểu được về lòng trung tín, rồi Chúa còn đi xa hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/056.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Thiên Chúa không thể quên tôi. Chúa không quên con bao giờ.",
+       "sha256": "821d8eae9c427d05443895be929ffc5d9d2d7a1db7c40e481a1e892248c04077",
+       "bam_dong": "4af78d31b79ae92646a17dc6df8dacd1487c3f39"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God will not forget his people.",
+       "sha256": "dade27e209e177d779ef99016e2670c7161cf52038e44a17ca19efaaa5d5ad57",
+       "bam_dong": "c1c38bf948a72e1c88c59aabe0ed56e0e046b4c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời cho người cô đơn hôm nay",
+     "giai_thich": "Cô độc và bất an đang làm khổ nhiều người; bài đọc nói thẳng vào chỗ ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Loneliness and insecurity plague people today.",
+       "sha256": "0ca575bfbbebbfd795ac2f745a588fcc7cf59a9d35861fc79e9a46df7294d9d6",
+       "bam_dong": "08bbabd429ccaa43068b89991ab972b5478f4d97"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được an ủi để an ủi",
+     "giai_thich": "Ai tin mình được nhớ đến thì đem một niềm vui nhỏ cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 49,13",
+       "doan": "firstReading",
+       "trich": "Chúa đã an ủi dân Người và sẽ xót thương những người cùng khổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/056.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Tặng trao “một\" niềm vui cho ai đó",
+       "sha256": "821d8eae9c427d05443895be929ffc5d9d2d7a1db7c40e481a1e892248c04077",
+       "bam_dong": "ec2a02b2d76565bba3be9770fc50d6d8edbad48d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giao ước nơi bàn thờ",
+     "giai_thich": "Đấng không quên dân trao chính mình trong Thánh Thể; lời đã nghe dẫn vào hy lễ.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia hứa tù nhân được ra; Tin Mừng đi xa hơn: kẻ trong mồ sẽ nghe tiếng Con Thiên Chúa mà ra.",
+   "su_diep": "Dù bạn cảm thấy thế nào, Chúa vẫn nhớ đến bạn.",
+   "ap_dung": [
+    "Đọc lại Is 49,15 trong giờ cầu nguyện tối.",
+    "Gọi cho một người đang sống lẻ loi."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cha Ta làm việc liên lỉ",
+   "chu_de": "Công việc của Cha và Con là yêu thương không nghỉ; người môn đệ được mời làm cùng.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,17",
+    "doan": "gospel",
+    "trich": "Cha Ta làm việc liên lỉ, Ta cũng làm việc như vậy"
+   },
+   "luan_de": "Bị trách vì chữa bệnh ngày sa-bát, Đức Giêsu cho thấy Thiên Chúa không có ngày nghỉ yêu thương, và Người làm đúng điều thấy Cha làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chiêm ngắm điều Chúa đang làm",
+     "giai_thich": "Sau mỗi ngày, hỏi xem Thiên Chúa đang làm gì nơi mình và người chung quanh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/056.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "cần phải tập chiêm ngắm “những gì Thiên Chúa đang làm”",
+       "sha256": "821d8eae9c427d05443895be929ffc5d9d2d7a1db7c40e481a1e892248c04077",
+       "bam_dong": "6ec3a297ad09bfe03a163e80214802dde2ac9152"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thiên Chúa vẫn làm những công việc yêu thương, nhân từ, trắc ẩn",
+       "sha256": "4febf210c9136a0eab0678cb4dbfbfc04b3d12203aeb9d3a0007a1f4ffba5339",
+       "bam_dong": "7664661858c3c6a395240bebd4fe55b67860ac59"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con làm như Cha",
+     "giai_thich": "Sự hiệp nhất ấy là hiệp nhất của tình yêu; thấy Đức Giêsu làm là thấy Thiên Chúa làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,19",
+       "doan": "gospel",
+       "trich": "Ðiều gì Chúa Cha làm, thì Chúa Con cũng làm y như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/001.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Sự hiệp nhất giữa Chúa Giêsu với Thiên Chúa là sự hiệp nhất của tình yêu thương",
+       "sha256": "4febf210c9136a0eab0678cb4dbfbfc04b3d12203aeb9d3a0007a1f4ffba5339",
+       "bam_dong": "888a0f70e2eb325e5a5768d163ce332db02b8f13"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "There is a complete harmony of will",
+       "sha256": "1a4d8c0f6fe61bacebac44e44d9530f701bbcec3fa9d6a8c53398420649f6e75",
+       "bam_dong": "ab38ed63eafd161596b2f0ebc7cb240cf4ff9be8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tự do vì thuộc về",
+     "giai_thich": "Chúa tự do trước tập tục chính vì chỉ tìm ý Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,30",
+       "doan": "gospel",
+       "trich": "Ta không tìm ý riêng Ta, mà tìm ý Ðấng đã sai Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/055.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tự do nhờ lệ thuộc ý Thiên Chúa.",
+       "sha256": "1e80d83cbfda3e413bf8049df65979d606a0ad3545c0e680741176d5f1c4c2eb",
+       "bam_dong": "b0312e56d23d071e95df936f1796263c9030f1cc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngày nghỉ cho người khác",
+     "giai_thich": "Ngưng việc của mình để có giờ làm việc bác ái: đó là giữ ngày Chúa theo kiểu Đức Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/055.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ta nghỉ những việc làm cho mình, để làm những việc cho người khác",
+       "sha256": "1e80d83cbfda3e413bf8049df65979d606a0ad3545c0e680741176d5f1c4c2eb",
+       "bam_dong": "26d743c89d1e900d54468a7e16fe8f08095b1ba4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/009.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "tình thương cũng không bao giờ nghỉ ngơi",
+       "sha256": "671249180c6a06f5b3a1c510e300fe250b6c0c0fa46efb8b7f4cd78253a64501",
+       "bam_dong": "0809437a07f47a9bb8ca4387997c0241fe4d017c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cùng làm với Người",
+     "giai_thich": "Dùng ơn đã nhận để cộng tác, làm cho mình và người khác thêm phong phú.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúng ta cần cố gắng cộng tác vào việc làm của Thiên Chúa",
+       "sha256": "84f556f674f348c69408abc2b3067cfc4b63c65fb2ab2c3a2cfd7ea8a05e94c9",
+       "bam_dong": "c5de132b822fb3b18b3b446e83755e37a83e4c1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/052.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "đó là công việc chúng ta phải thực hiện liên lỉ và suốt đời",
+       "sha256": "c4800be0ef198ca4e6d8746590b90b3645a52e3a3cf8d1bdb52ab0d3f15531d4",
+       "bam_dong": "061959a4573a90c8d63964c5f5235eff182ccb23"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia tả việc của Chúa: dẫn dắt, nuôi dưỡng, mở đường. Đức Giêsu chữa người bại liệt là tiếp tục đúng những việc ấy.",
+   "su_diep": "Tình thương của Chúa không nghỉ; đừng để tình thương của mình nghỉ.",
+   "ap_dung": [
+    "Dành một giờ Chúa Nhật cho người cần mình.",
+    "Làm một việc tốt mà không đợi cảm ơn."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Từ cõi chết qua cõi sống",
+   "chu_de": "Ai nghe lời và tin thì được sống ngay từ bây giờ.",
+   "loi_chua_nen": {
+    "ref": "Ga 5,24",
+    "doan": "gospel",
+    "trich": "Ai nghe lời Ta và tin Ðấng đã sai Ta, thì được sống đời đời"
+   },
+   "luan_de": "Đức Giêsu nói về một giờ “ngay bây giờ”: tiếng Người đánh thức cả những người còn đi lại mà lòng đã chết.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự sống bắt đầu ở đây",
+     "giai_thich": "Đời đời trước hết là phẩm chất: sống biết mình sống cho ai và đi về đâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/006.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "sự sống vĩnh cửu nảy mầm ngay từ nơi trái đất này",
+       "sha256": "3bbb7ccc2b3d19423b2fd815622d8b0fcd3aeb222ad7df22862b7322c4d88006",
+       "bam_dong": "ded643a8a190d31ace5ecd94e761f7b553a26c82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một cuộc sống có ý nghĩa, sống mà biết mình sống để làm gì",
+       "sha256": "763420dd85035f1f3e7d4de83f141dd2e73a06e14fb4087f006c6b0d356c3f54",
+       "bam_dong": "dabb629a3ace61fc497e04ab918dabab062e5028"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những kiểu chết trong lòng",
+     "giai_thich": "Bỏ cố gắng, hết xúc động, ngại học, thôi ăn năn: người ta có thể chết dần mà không hay.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,25",
+       "doan": "gospel",
+       "trich": "kẻ chết nghe tiếng Con Thiên Chúa, và ai đã nghe thì sẽ được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/001.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Chết tâm linh là hết cố gắng",
+       "sha256": "4febf210c9136a0eab0678cb4dbfbfc04b3d12203aeb9d3a0007a1f4ffba5339",
+       "bam_dong": "39f8a594c82a501cb519d7de74c20e3dfa0f5990"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/001.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Chết tâm linh là thôi ăn năn.",
+       "sha256": "4febf210c9136a0eab0678cb4dbfbfc04b3d12203aeb9d3a0007a1f4ffba5339",
+       "bam_dong": "a211c461b082c8b9f400170281a458e8d22f9aeb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghe một lời hiểu mình",
+     "giai_thich": "Lời đánh thức ta đến từ Đấng đã mang lấy thân phận ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "lời Đức Giê-su không chỉ là lời Thiên Chúa, mà còn là lời nhập thể hoàn toàn",
+       "sha256": "8b31598609b4a394da13ee6f362d8c9970fdcf89b389a2da8b5328d0fceeca8a",
+       "bam_dong": "32b48ab9720c2b315ae3331a9d2794aa0a553fcc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón ơn tha thứ",
+     "giai_thich": "Quyền xét xử ở trong tay Đấng đến để ban sự sống; bí tích Hoà Giải là cửa bước qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 5,29",
+       "doan": "gospel",
+       "trich": "kẻ đã làm việc lành thì sống lại để được sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3043/052.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Mùa Chay này tạo cơ hội để chúng ta đón nhận ơn xá giải của Chúa.",
+       "sha256": "c4800be0ef198ca4e6d8746590b90b3645a52e3a3cf8d1bdb52ab0d3f15531d4",
+       "bam_dong": "b96fbecde26889e6ff9d156af0bfbc296c68760e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời “hãy ra” của Isaia cho người ở trong tối được Đức Giêsu nói với người ở trong mồ.",
+   "su_diep": "Hôm nay còn kịp nghe tiếng Người mà sống lại.",
+   "ap_dung": [
+    "Nhận ra một chỗ mình đã chai lì và xin ơn đánh thức.",
+    "Đi xưng tội."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3043/loi-chua.json",
+  "sha256": "4713a48fccc870564f51f319709561624fb26c4cf89a1f6d4d5c0d321ce2e105",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 25,
+  "van_tay": "2ad5eb81e690d090382f4c7fea159540ac9d5dd0ebb3102cb56e6c029b03cbc4"
+ },
+ "van_tay_nguon": "ee302e0955e61c4dd221c17ee9a0c434bb304d7bad7bac368bd6a4522742c159",
+ "ghi_luc": "2026-12-11T02:55:26.848Z"
+}

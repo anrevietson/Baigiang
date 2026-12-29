@@ -1,0 +1,904 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "82411",
+ "celebrationCode": "82411",
+ "ten_le": "Các Thánh Tử đạo Việt Nam (24/11)",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Biên soạn từ các bài giảng thư mục 82411 và bộ bài đọc riêng của lễ (Kn 3,1-9; Tv 125; 1Cr 1,17-25; Mt 5,10; Lc 9,23-26). Phụ lục I Kim Chỉ Nam không có mục cho lễ này; gợi ý 01 theo nguyên tắc chung (§12-14), không phải dàn ý chính thức. Chi tiết cực hình và số liệu lịch sử chỉ dẫn lại có nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "82411/020.md",
+   "dong": [
+    11,
+    41
+   ],
+   "ly_do": "Bài ngày Quốc tế Truyền giáo, xếp nhầm ngày"
+  },
+  {
+   "duong_dan": "82411/005.md",
+   "dong": [
+    14,
+    149
+   ],
+   "ly_do": "Danh sách các vị tử đạo và bài thánh Grêgôriô Cả (3/9) xếp nhầm"
+  },
+  {
+   "duong_dan": "82411/007.md",
+   "dong": [
+    61,
+    118
+   ],
+   "ly_do": "Từ L61 là bài lễ Các Thánh Nam Nữ, xếp nhầm ngày"
+  },
+  {
+   "duong_dan": "82411/033-tach-05.md",
+   "dong": [
+    11,
+    56
+   ],
+   "ly_do": "Bài giảng cho anh em yao phu và truyền giáo, bám Mt 10,28 và Cv 2, không thuộc bài đọc lễ"
+  },
+  {
+   "duong_dan": "82411/034.md",
+   "ly_do": "Bản tiếng Anh của Tin Mừng, không có nội dung giảng"
+  },
+  {
+   "duong_dan": "82411/035.md",
+   "ly_do": "Bản tiếng Anh của Tin Mừng, không có nội dung giảng"
+  },
+  {
+   "duong_dan": "82411/036.md",
+   "ly_do": "Bản tiếng Anh của Tin Mừng, không có nội dung giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Vác thập giá hằng ngày: liều mất mạng sống để giữ được sự sống",
+   "chu_de": "Đức Giêsu nói với mọi người điều kiện làm môn đệ: từ bỏ chính mình, vác thập giá hằng ngày. Các thánh tử đạo là những người đã đáp lời ấy đến cùng, và hôm nay lời ấy vẫn đòi ta những chọn lựa cụ thể.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,24",
+    "doan": "gospel",
+    "trich": "ai liều mất mạng sống mình vì tôi, thì sẽ cứu được mạng sống ấy"
+   },
+   "luan_de": "Con đường thập giá không phải con đường tự nhiên của con người, nhưng chính Đức Giêsu đã đi trước. Các thánh tử đạo chọn giá trị cao quý và bền vững hơn mạng sống đời này, và ta được mời chọn như vậy trong những việc rất thường ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời mời gọi môn đệ, và Thầy đã đi trước",
+     "giai_thich": "Đức Giêsu nói với mọi người, không với riêng ai. Con đường thập giá trái với khuynh hướng chiếm hữu của con người, nhưng Người không dạy suông: chính Người đã từ bỏ mình và hiến mạng sống vì ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,23",
+       "doan": "gospel",
+       "trich": "phải từ bỏ chính mình, vác thập giá mình hằng ngày mà theo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/038.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Con đường thập giá, từ bỏ không phải là con đường được chọn lựa theo lễ thường tình",
+       "sha256": "8eb50cd17315cca51b04df511d12195cd0d7df65428fbdaa9f479d0061b7696e",
+       "bam_dong": "4000f1b5bc6a3997b97a08e054d7f0762412a683"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        165,
+        165
+       ],
+       "trich": "Người đã từ bỏ mình, vác thánh giá. Người đã liều mạng sống, chịu chết vì chúng ta.",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "a929dedea1f4ef1cb297bee4737c632f6a207f55"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chọn giá trị cao quý và bền vững hơn",
+     "giai_thich": "Cơm áo, mạng sống, thân xác đều quý nhưng còn những giá trị cao hơn là đức tin, danh dự, linh hồn. Khi không thể giữ cả hai, các thánh chọn điều vĩnh cửu, và Đức Giêsu nói lợi ích của cả thế giới không bù được việc đánh mất chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,25",
+       "doan": "gospel",
+       "trich": "được cả thế giới mà phải đánh mất chính mình hay là thiệt thân, thì nào có lợi gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        159,
+        159
+       ],
+       "trich": "khi không thể chọn cả hai, ta phải biết chọn những giá trị cao quí hơn",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "8050b69dab57fa4e4051681d594ab25a3289c69a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-05.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "Các ngài tha thiết với sự sống vĩnh cửu",
+       "sha256": "07d5c07e1f7b3a160f25b34277ed10a06212298d7326e597e30da1a7f11fc6ce",
+       "bam_dong": "cea63b1cd2bd8fe2a52a652e4a7a51b9c943e7c1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Những cuộc tử đạo không thấy máu",
+     "giai_thich": "Ngày nay không ai bắt ta chối đạo bằng cực hình, nhưng ta vẫn đứng trước chọn lựa: từ chối lợi bất chính, nhịn nhục tha thứ, giữ luật Chúa dù mất chức danh. Đó là những cuộc tử đạo mà máu chỉ ri rỉ trong tâm hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,26",
+       "doan": "gospel",
+       "trich": "Ai xấu hổ vì tôi và những lời của tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        171,
+        171
+       ],
+       "trich": "Đó thực là những cuộc tử đạo. Cuộc tử đạo không thấy máu.",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "159afdbfa159c142f01437f409a6272605b2d95f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chúng ta hãy can đảm nói không với các tệ nạn xã hội, với các thói hư tật xấu",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "debf484d6be0e1d299092b6ca024375d0e465f24"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tập từ những điều nhỏ hằng ngày",
+     "giai_thich": "Như lực sĩ tập nâng tạ nhẹ trước khi nâng tạ nặng, người môn đệ tập nói không với các cám dỗ nhỏ mỗi ngày để đủ sức nói không với cám dỗ lớn. Vác thập giá \"hằng ngày\" nghĩa là sống Tin Mừng ngay trong đời thường.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,23",
+       "doan": "gospel",
+       "trich": "vác thập giá mình hằng ngày"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "chúng ta phải tập nói không với các cám dỗ nho nhỏ xảy ra hằng ngày trước",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "7ff4f659c14889f819dd6d9720350d1758378cd2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-05.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Chuẩn bị bằng cách chu toàn bổn phận hằng ngày, cho dù phải vất vả khổ nhọc",
+       "sha256": "07d5c07e1f7b3a160f25b34277ed10a06212298d7326e597e30da1a7f11fc6ce",
+       "bam_dong": "82732c6d3ca799314c6f7b558f43ece88ec2cff3"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Alleluia (Mt 5,10) nói đến người bị bách hại vì sống công chính; Bài đọc I (Kn 3,1-9) cho thấy phần thưởng của họ; Bài đọc II (1Cr 1,17-25) giải thích sức mạnh của thập giá. Gợi ý này lấy Tin Mừng làm trục.",
+   "su_diep": "Theo Chúa là chấp nhận mất để được, và việc ấy bắt đầu từ những chọn lựa nhỏ mỗi ngày.",
+   "ap_dung": [
+    "Chọn một cám dỗ nhỏ hằng ngày (lời nói, thời gian, tiền bạc) để tập nói không trong tuần này.",
+    "Cuối ngày kiểm điểm: hôm nay tôi đã \"thiệt\" điều gì vì Chúa và tha nhân?"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Lửa thử vàng: người công chính ở trong tay Chúa",
+   "chu_de": "Sách Khôn Ngoan nhìn cái chết của người công chính bằng con mắt đức tin: thế gian tưởng họ đã mất, nhưng họ ở trong tay Chúa và sống trong bình an. Các thánh tử đạo là hình ảnh sống động của đoạn Lời Chúa này.",
+   "loi_chua_nen": {
+    "ref": "Kn 3,6",
+    "doan": "firstReading",
+    "trich": "Chúa đã thử thách các ngài như thử vàng trong lửa, và chấp nhận các ngài như của lễ toàn thiêu"
+   },
+   "luan_de": "Đau khổ của người công chính không phải án phạt nhưng là lửa thử vàng. Cái chết mở ra sự sống bất tử, và ngày Chúa viếng thăm họ sẽ rực sáng. Niềm hy vọng ấy đặt nơi tình yêu và lòng thương xót của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đau khổ như lửa thử vàng",
+     "giai_thich": "Sách Khôn Ngoan cho thấy đau khổ là sự thử thách tôi luyện, và các thánh tử đạo là những người công chính được tôi luyện như vàng trong lò lửa, trở nên của lễ toàn thiêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 3,5-6",
+       "doan": "firstReading",
+       "trich": "Chúa đã thử thách các ngài như thử vàng trong lửa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Các thánh tử đạo là những người công chính đã được Thiên Chúa tôi luyện như vàng trong lò lửa",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "67b94dd4c8a05c4653988472b3a1e21ff4dde73b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Cái chết không còn là án phạt nữa nhưng là ngưỡng cửa bước vào cõi trường sinh bất tử",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "d94e12b407b7a8289614149a1bf6b868c7b9b6c5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con mắt đức tin nhìn khác con mắt người đời",
+     "giai_thich": "Với người không hiểu biết, các ngài như đã đi vào cõi tiêu diệt, nhưng thật ra các ngài sống trong bình an và ở trong tay Chúa. Hai bài giảng gắn các thánh tử đạo với lời hứa này của Đức Giêsu và của sách Khôn Ngoan.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 3,2-3",
+       "doan": "firstReading",
+       "trich": "Nhưng thật ra các ngài sống trong bình an"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "họ đang hưởng an bình",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "241d1c8825683c5d8848fb16a7525fb8cdd4c7cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "các thánh tử đạo sau khi đã liều mất mạng sống mình",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "42f0ecbf86ce753b197a4a523cbc802da06941d8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngày Chúa viếng thăm: rực sáng như tia lửa",
+     "giai_thich": "Khi đến giờ Chúa ghé mắt nhìn, người công chính sẽ sáng chói như ánh lửa chiếu qua bụi lau. \"Thiên Chúa viếng thăm\" là diễn ngữ Kinh Thánh chỉ sự can thiệp đầy ân tình của Người vào thời cánh chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 3,7",
+       "doan": "firstReading",
+       "trich": "các người công chính sẽ sáng chói và chiếu toả ra như ánh lửa chiếu qua bụi lau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "họ sẽ rực sáng như tia lửa bén nhanh khắp rừng sậy",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "61ec82c6222d7df6c9efa27c9061da374afc9e04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Những người công chính sẽ rực sáng vinh quang",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "140bb2a5e016cb7dd479a2d466517b86c798649a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hy vọng đặt nơi tình yêu của Thiên Chúa",
+     "giai_thich": "Ai tin tưởng nơi Chúa sẽ hiểu biết chân lý và được ở gần Người vì Người thương xót những ai Người chọn. Đó cũng là nét đẹp nhất trong chân dung các thánh: niềm tin phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 3,9",
+       "doan": "firstReading",
+       "trich": "Các ngài đã tin tưởng ở Chúa, thì sẽ hiểu biết chân lý, và trung thành với Chúa trong tình yêu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Niềm hy vọng lớn lao nầy được đặt để vào tình yêu, ân phúc và từ tâm của Thiên Chúa",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "70fa23258b136a74192ee914f73b81542bc39bca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        145,
+        145
+       ],
+       "trich": "nét đẹp nhất trong chân dung các Ngài là Niềm Tin Phục Sinh",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "c8ea1b63a8f758f6c93374d15508d9aa8f722219"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Kn 3,1-9) là trục; Tin Mừng (Lc 9,23-26) nói về việc liều mất mạng sống để cứu được; Alleluia (Mt 5,10) nói đến người bị bách hại vì sống công chính.",
+   "su_diep": "Thế gian thấy mất mát, còn đức tin thấy họ ở trong tay Chúa.",
+   "ap_dung": [
+    "Khi gặp thử thách, hỏi: lửa này đang tôi luyện điều gì nơi tôi?",
+    "An ủi người có thân nhân mới mất bằng niềm hy vọng của sách Khôn Ngoan."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thập giá: sự điên rồ của Thiên Chúa khôn ngoan hơn người đời",
+   "chu_de": "Thánh Phaolô rao giảng Đức Kitô chịu đóng đinh, điều người đời coi là điên rồ. Các thánh tử đạo là những \"người điên rồ\" như thế: chọn Đức Kitô thay vì vua quan, vinh hoa.",
+   "loi_chua_nen": {
+    "ref": "1Cr 1,25",
+    "doan": "secondReading",
+    "trich": "sự điên dại của Thiên Chúa thì vượt hẳn sự khôn ngoan của loài người"
+   },
+   "luan_de": "Thập giá không phải bài diễn từ lời hay ý đẹp mà là biến cố cho thấy khôn ngoan của Thiên Chúa. Vì vậy chọn Đức Kitô, đến mức chịu chết, là lựa chọn khôn ngoan nhất dù thế gian gọi là điên rồ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chứng nhân của Đức Kitô chịu đóng đinh",
+     "giai_thich": "Các thánh tử đạo, giám mục, linh mục và nhất là giáo dân, không phải bậc thông thái. Họ làm chứng cho Đức Kitô chịu đóng đinh nên được Thiên Chúa chọn, dù thế gian coi là điên rồ.",
+     "kinh_thanh": [
+      {
+       "ref": "1Cr 1,23",
+       "doan": "secondReading",
+       "trich": "chúng tôi rao giảng Chúa Kitô chịu đóng đinh trên thập giá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Các ngài không phải là những bậc khôn ngoan thông thái",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "fa074bb41a4b038c9c0b909369317485206395b2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá là một biến cố, không phải lời hay ý đẹp",
+     "giai_thich": "Người Do Thái đòi dấu lạ, người Hy Lạp tìm khôn ngoan, và không quan niệm nào hợp với thập giá. Nhưng nơi thập giá ẩn giấu khôn ngoan của Thiên Chúa, khác hẳn mong đợi của con người.",
+     "kinh_thanh": [
+      {
+       "ref": "1Cr 1,22-23",
+       "doan": "secondReading",
+       "trich": "các người Do-thái đòi hỏi những dấu lạ, những người Hy-lạp tìm kiếm sự khôn ngoan"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Thập Giá không là một bài diễn từ lời hay ý đẹp, nhưng là một sự kiện",
+       "sha256": "fcaef9cfeaae904d4b4a0c36c75f80da4fdee9a8710a01bb82499f11ddacca32",
+       "bam_dong": "8d0b892c227a16b6e38cd784aae5d7ff31a59995"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/044.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cần phải có mãnh lực, khôn ngoan từ Thiên Chúa mới có thể tuyên xưng Mầu Nhiệm Tình Yêu của Ngài",
+       "sha256": "132ca47f45027066f5fa4b1b989e6ca3bea60cc5f7f3c81f23c751b8c4c0bbaa",
+       "bam_dong": "f70583367eaac66a91b1a90e483466cd57eaabbd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chọn Đức Kitô hay vua quan",
+     "giai_thich": "Các thánh có chung một chọn lựa dứt khoát: theo Đức Kitô trong gông cùm hay theo vua quan để hưởng phú quý. Họ chết không vì chống triều đình mà vì không chịu thỏa hiệp với thế gian.",
+     "kinh_thanh": [
+      {
+       "ref": "1Cr 1,18",
+       "doan": "secondReading",
+       "trich": "lời rao giảng về Thập giá là sự điên rồ đối với những kẻ hư mất; nhưng đối với những người được cứu độ là chúng ta, thì điều đó là sức mạnh của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        141,
+        141
+       ],
+       "trich": "theo Đức Kitô hay theo vua quan",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "4d7ef0d744f9a1d5f4a12e20462f6f0124555bc1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        195,
+        195
+       ],
+       "trich": "Họ đã chết vì không chịu thoả hiệp với thế gian",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "93a8191ccb789adb74e9fb6b6dcd6206649e74ea"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin là ân sủng, không phải sức riêng",
+     "giai_thich": "Nếu không có ơn Chúa, không ai đứng vững trước cực hình. Chỉ ân sủng giải thích vì sao các ngài hy sinh đến thế, và nơi cái yếu đuối của Thiên Chúa lộ ra sức mạnh vượt sức loài người.",
+     "kinh_thanh": [
+      {
+       "ref": "1Cr 1,25",
+       "doan": "secondReading",
+       "trich": "sự yếu đuối của Thiên Chúa thì vượt hẳn sức mạnh của loài người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/007.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Nếu không có ơn Chúa, không ai có thể vỗ ngực tự mình đứng vững trước bao cực hình thảm khốc",
+       "sha256": "e9f561320b340f9ce0d4b444f35accf6363c5e7aa514e33a8f84dd8e38166d92",
+       "bam_dong": "ffea3b65194859ae9ef87738de29c555e3e46bca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/044.md",
+       "dong": [
+        107,
+        107
+       ],
+       "trich": "Chỉ có ân sủng mới có thể giải thích và cho ta thấu hiểu tại sao các ngài lại hy sinh đến thế",
+       "sha256": "132ca47f45027066f5fa4b1b989e6ca3bea60cc5f7f3c81f23c751b8c4c0bbaa",
+       "bam_dong": "16bb7a1f45e987ee767ec78cbf8bcc16463dfa9d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (1Cr 1,17-25) là trục; Tin Mừng (Lc 9,23-26) nói về vác thập giá; Bài đọc I (Kn 3,1-9) cho thấy người công chính được Chúa nhận.",
+   "su_diep": "Cái điên rồ của thập giá chính là khôn ngoan và sức mạnh của Thiên Chúa.",
+   "ap_dung": [
+    "Dám nói về niềm tin ở nơi làm việc dù bị coi là lạc hậu.",
+    "Cầu nguyện xin ơn khôn ngoan để chọn đúng giữa lợi lộc và Đức Kitô."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Không bước qua thập giá, và đừng chặt thập giá đi",
+   "chu_de": "Ngày xưa quan quân đặt thánh giá dưới đất bắt bước qua; các thánh nói không. Hôm nay không ai ép ta bước qua, nhưng có thể ta đã tự chặt và quăng thập giá đi.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,26",
+    "doan": "gospel",
+    "trich": "Ai xấu hổ vì tôi và những lời của tôi, thì Con Người cũng sẽ xấu hổ vì kẻ ấy"
+   },
+   "luan_de": "Lằn ranh giữa sống và chết là cây thập giá. Các thánh không giả vờ, không thỏa hiệp. Ngày nay lằn ranh vô hình hơn, nhưng vẫn có: ta bỏ Chúa vì tiền, vì tình, vì cái tôi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thập giá dưới đất và lời dụ dỗ ngọt ngào",
+     "giai_thich": "Ai bước qua thì thoát tù, được trả tài sản, đoàn tụ gia đình. Có quan còn bảo hãy bước qua để quan có cớ trình vua, đạo ở trong lòng chứ không ở bên ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,24",
+       "doan": "gospel",
+       "trich": "ai muốn cứu mạng sống mình, thì sẽ mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Quan quân thời đó thường đặt một cây thập giá dưới đất rồi bắt các kitô hữu bước qua",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "9a664725901018677cdfb9fbb70c5564f3b6b3b8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        199,
+        199
+       ],
+       "trich": "Chúng tôi biết đây không phải là thánh giá mà quí vị tôn thờ",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "ae0b33cc16483b642fc60997d5b34d22a5459677"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không giả vờ, không thỏa hiệp",
+     "giai_thich": "Có người giả vờ bước qua, có người bước qua vì gia đình, nhưng nhiều người không chịu dù chỉ là giả vờ. Ông trùm Anrê Kim Thông so sánh: không ai liều uống thạch tín dù có thuốc giải.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,26",
+       "doan": "gospel",
+       "trich": "Ai xấu hổ vì tôi và những lời của tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nhưng các thánh tử đạo vẫn không chấp nhận một thoả hiệp như thế",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "27263a1fd5fb12a090dfefbfccf3c8d96542fe56"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        203,
+        203
+       ],
+       "trich": "Nhưng vẫn còn đó nhiều người không chịu bước qua dù chỉ là giả vờ",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "dfe18c02071042279b9fe5d25080a3fba7cb6d39"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        270,
+        270
+       ],
+       "trich": "Việc xúc phạm Thánh Giá cũng vậy",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "60d7712e41fad4195cec720f3e9427f3ad2ed755"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ Chúa chứ không bỏ tiền, bỏ tình",
+     "giai_thich": "Hôm nay vẫn còn những người bỏ Chúa vì cơm áo, tiền bạc, danh vọng. Có người không bước qua thập giá nhưng đã chặt và quăng thập giá đi rồi, nên không còn gì để bước qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,25",
+       "doan": "gospel",
+       "trich": "được cả thế giới mà phải đánh mất chính mình hay là thiệt thân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        209,
+        209
+       ],
+       "trich": "bỏ Chúa chứ không bỏ tiền, bỏ Chúa chứ không bỏ tình",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "8f0f2e5e1174c70886033fd605a1d9389cf696eb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        249,
+        249
+       ],
+       "trich": "đã không bước qua thập giá, nhưng đã chặt và quăng cây thánh giá đi rồi",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "a85e70134dec5b0794ebc2d794353a153a983a47"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tên lý hình trong ta: cái tôi",
+     "giai_thich": "Chiến đấu với lý hình bên ngoài dễ hơn với lý hình trong lòng. Không ai bắt ta làm nô lệ, ta tự bằng lòng làm nô lệ cho cái tôi. Lòng mến Chúa Giêsu và thập giá giúp ta vượt qua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        247,
+        247
+       ],
+       "trich": "chiến đấu và chiến thắng với tên lý hình trong ta, có vẻ không dễ dàng tí nào",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "27123852d7f1e8df221998f4fd567bb47c785378"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        258,
+        258
+       ],
+       "trich": "Không ai làm ta mất tự do, chỉ vì ta bằng lòng làm nô lệ",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "1b1aca1b25e2711101a1d3fe54d0a68e4e01a98c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 9,26) cảnh báo không xấu hổ vì Đức Kitô; Bài đọc II (1Cr 1,23) nói đến thập giá là cớ vấp phạm; Bài đọc I (Kn 3,1-9) nói về phần thưởng của người trung tín.",
+   "su_diep": "Đừng đợi bị ép bước qua thập giá mới biết mình có chối Chúa hay không.",
+   "ap_dung": [
+    "Kiểm điểm: tôi đang \"bỏ Chúa\" vì điều gì (tiền, tình, tiện nghi, cái tôi)?",
+    "Đặt một cây thánh giá ở chỗ dễ thấy trong nhà và nhìn nó mỗi sáng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hạt giống đã gieo: biết ơn và nối tiếp lời chứng",
+   "chu_de": "Máu các thánh tử đạo là hạt giống của Giáo hội Việt Nam. Người con cháu biết ơn bằng cách giữ gìn, phát huy gia sản đức tin và sống đạo tốt, như hạt lúa phải chết đi mới sinh bông.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,10",
+    "doan": "alleluia",
+    "trich": "Phúc thay ai bị bách hại vì sống công chính, vì Nước Trời là của họ"
+   },
+   "luan_de": "Ngày nay ta thừa hưởng một gia sản đức tin do tiền nhân đổi bằng máu. Biết ơn thật là gìn giữ gia sản ấy, trở thành hạt lúa chết đi cho người khác và sống đạo tốt giữa đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Máu các thánh là hạt giống",
+     "giai_thich": "Hạt giống Lời gieo xuống đất Việt chưa đầy bốn thế kỷ mà đã có biết bao người ngã xuống để minh chứng. Chính máu các ngài là mầm mống sinh ra người theo Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,10",
+       "doan": "alleluia",
+       "trich": "Phúc thay ai bị bách hại vì sống công chính"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-02.md",
+       "dong": [
+        145,
+        145
+       ],
+       "trich": "Chính máu của các Ngài đổ ra là mầm mống nẩy sinh người theo Chúa",
+       "sha256": "3a11c9262412c5f082d94ee071adf0f487ae811f91709950382459988f141257",
+       "bam_dong": "53ad2db8a8090cc066103fd9e6d670038451f0a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chỉ mới mọc lên non kém 4 thế kỷ thôi",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "1f1394c2a0409c527b89fc14c8def4f1fa4d9729"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ăn quả nhớ kẻ trồng cây",
+     "giai_thich": "Lòng biết ơn là đức tính nhân bản tốt. Tâm tình hiếu thảo đẹp nhất với tiền nhân là gìn giữ, bảo vệ và phát huy gia sản đức tin họ để lại, nhất là trong tháng các linh hồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-05.md",
+       "dong": [
+        95,
+        95
+       ],
+       "trich": "tâm tình hiếu thảo và biết ơn đẹp nhất của chúng ta là cố gắng gìn giữ, bảo vệ và phát huy truyền thống tốt đẹp ấy",
+       "sha256": "07d5c07e1f7b3a160f25b34277ed10a06212298d7326e597e30da1a7f11fc6ce",
+       "bam_dong": "f4beda0be4556476edf9ef5d50134e51261f20dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/041.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúng ta là con cháu các vị tử đạo, được thừa hưởng một gia sản đức tin phong phú",
+       "sha256": "92d188720402ddd7461395f940cde2dd86bb3fb77dd5f079e65403c48a5adfe7",
+       "bam_dong": "45a4403c363b24e6a17eda2d7316eaa86701fac0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trở thành hạt lúa gieo vào lòng đất",
+     "giai_thich": "Hạt lúa phải chết đi mới sinh nhiều bông. Con cháu các thánh được hỏi có can đảm làm hạt lúa miến gieo vào lòng đất hay không, nghĩa là sống hiến thân cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 12,24",
+       "qua": {
+        "duong_dan": "82411/044.md",
+        "dong": [
+         46,
+         46
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/033-tach-03.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Chúng ta có can đảm trở thành hạt lúa miến gieo vào lòng đất hay không.",
+       "sha256": "24a024480987c084fcf6ce8697ab534910a47b7e182c1beffd173529bbe7a8f3",
+       "bam_dong": "c83d538422bcf272533e7307b57a7318aaf2820a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/044.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Các nén bạc mà Chúa trao cho các ngài chẳng khác gì nắm lúa giống",
+       "sha256": "132ca47f45027066f5fa4b1b989e6ca3bea60cc5f7f3c81f23c751b8c4c0bbaa",
+       "bam_dong": "dafc131c7a69ce544d81799d7f53270821909ecd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ \"chết vì đạo\" đến \"sống vì đạo\"",
+     "giai_thich": "Sau hơn bốn thế kỷ, hào khí đau thương nơi pháp trường đã được thay bằng niềm vui sống cho Chúa. Nếu ta thờ ơ, gương sáng tiền nhân bị lu mờ trước mắt đồng bào; sống đạo tốt, có nội tâm, bác ái và phục vụ, mới là đáp đền đích thực.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/039.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đã được thay thế bằng hào khí vui tươi",
+       "sha256": "e0cc147668563dbb0f4cfcd2237c721d8d002fcb4021b6b5880aafa39273714f",
+       "bam_dong": "ab77bde3986fba2f514a62ed3477b979bd9c4bf6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "82411/041.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tốt hơn cả là sống đạo tốt",
+       "sha256": "92d188720402ddd7461395f940cde2dd86bb3fb77dd5f079e65403c48a5adfe7",
+       "bam_dong": "24ada91d59e704ac061c754b6da28408218ce94f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Alleluia (Mt 5,10) là điểm xuất phát; Đáp ca (Tv 125) nói \"ai gieo trong lệ sầu sẽ gặt trong hân hoan\"; Bài đọc I (Kn 3,1-9) cho thấy hoa quả của hạt giống ấy.",
+   "su_diep": "Biết ơn các thánh là tiếp tục gieo và sống đạo cho tốt.",
+   "ap_dung": [
+    "Kể cho con cháu nghe một gương tử đạo (thánh Anrê Dũng Lạc, thánh Anê Thành…) trong bữa cơm tối.",
+    "Thăm mộ ông bà trong tháng 11 và xin ơn giữ đạo như các ngài."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/82411/loi-chua.json",
+  "sha256": "3e4bcf0b80bcbef4de8fae07546b7f1d1270f46d8f04de09dd937c9107f98cd1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 20,
+  "so_doc_lap": 20,
+  "van_tay": "b50a306c5ce0da1b1b84ff46cc276603304b6850f1b4876fb0de6f6cb900432a"
+ },
+ "van_tay_nguon": "faba0a2e4f4f470144517616559404f674cb2d4ff30fe79d02ecde1f530dab38",
+ "ghi_luc": "2026-12-22T07:59:44.901Z"
+}

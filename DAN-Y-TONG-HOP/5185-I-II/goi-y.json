@@ -1,0 +1,441 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5185-I-II",
+ "celebrationCode": "5185",
+ "ten_le": "Thứ Sáu Tuần XVIII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài của thư mục. Năm II: kho chưa có bài giảng về Nk, không lập gợi ý riêng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5185-I-II/021.md",
+   "ly_do": "Trùng 83% với 020"
+  },
+  {
+   "duong_dan": "5185-I-II/031.md",
+   "ly_do": "Trùng 99% với 035"
+  },
+  {
+   "duong_dan": "5185-I-II/033.md",
+   "ly_do": "Trùng 99% với 035"
+  },
+  {
+   "duong_dan": "5185-I-II/032.md",
+   "dong": [
+    40,
+    81
+   ],
+   "ly_do": "Phần cuối là bài của ngày khác (Đnl 6, Kb)"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nếu ai muốn theo Thầy",
+   "chu_de": "Chúa mời chứ không ép; theo Người là tự do chọn bỏ cái tôi làm trung tâm.",
+   "loi_chua_nen": {
+    "ref": "Mt 16,24",
+    "doan": "gospel",
+    "trich": "Nếu ai muốn theo Thầy, thì hãy từ bỏ mình đi"
+   },
+   "luan_de": "Chữ \"nếu\" trân trọng tự do và cũng đòi một quyết định thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một lời mời tự do",
+     "giai_thich": "Người không buộc ta, nhưng cho biết rõ lợi hại của mỗi lựa chọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/035.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa không ép tôi theo Ngài",
+       "sha256": "1bd8d254aed10001b39ad8c6a7c436e1f0dcdf3f7002d189e8ca95c09fd54676",
+       "bam_dong": "48d3527bfb5afaba56afb0d6c53875eabdfcd4c7"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chọn là phải bỏ",
+     "giai_thich": "Đã chọn một đường thì có điều phải rời; hãy xét xem mình đã bỏ được gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/032.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi chọn điều này. Do đó, tôi phải từ bỏ điều kia",
+       "sha256": "7cdef5d7733923a95a2b2d9bd82b06b1eca9c9e9e0e1dee7bc970089e32733d1",
+       "bam_dong": "8f46151445c96cf69d85d72c0c64e75f25a35f43"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ tự ái và nuông chiều",
+     "giai_thich": "Từ bỏ mình cụ thể là khước từ lòng tự ái, thói chiều mình và tật xấu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "phải khước từ lòng tự ái, sự nuông chiều bản thân",
+       "sha256": "818b296733b5018ecfe8b0af5a16eabce5918a80345ba30024ba795af768ed83",
+       "bam_dong": "ae3073b8661f18b81216c04a00782fba57485e3f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không phải ghét sự sống",
+     "giai_thich": "Chúa không dạy hủy hoại đời mình, chỉ đừng làm nô lệ của lợi lộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "đừng để mình làm nô lệ cho lợi lộc vật chất",
+       "sha256": "7ef741c9de92447992b27ef6123940e0d3ca54ff6a0fbcdfeb62da2dc7aa1af6",
+       "bam_dong": "043b2de4cb70365ae0eed9c65f491fe7ff462188"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đnl 4 kêu dân nhận biết chỉ có Chúa là Thiên Chúa: đặt Người trên hết thì cái tôi phải lùi lại.",
+   "su_diep": "Tự do lớn nhất là tự do khỏi chính mình.",
+   "ap_dung": [
+    "Bỏ một thói quen chiều mình trong tuần.",
+    "Trong một bất đồng, nhường phần thắng khi việc không trái lẽ phải."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thập giá của ngày thường",
+   "chu_de": "Thập giá được vác với tình yêu trở thành con đường gặp Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 16,24",
+    "doan": "gospel",
+    "trich": "vác thập giá mình mà theo Thầy"
+   },
+   "luan_de": "Không ai thoát khỏi đau khổ; khác nhau là cách đón nhận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không đi tìm, cũng không trốn",
+     "giai_thich": "Chúa bảo vác thập giá của chính mình, thứ mỗi ngày vẫn đến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/005.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu không bảo chúng ta đi tìm thập giá",
+       "sha256": "dfc1c88b9ca76600ae763ac96672b00969a8240dbbc7417890c04a59664a2290",
+       "bam_dong": "84c29436a1f13d52e46205c369af788ef49fa5d0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vâng ý Cha trong việc nhỏ",
+     "giai_thich": "Sống ngay thẳng khi buôn bán, thi cử, đối xử với người làm, dù bị chê dại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta không làm vì Chúa công bằng",
+       "sha256": "6ce339f4990ebf957f1a98f224ec9047063dcef6fd2af319fa666337aefca20f",
+       "bam_dong": "fcaa66344c72520921dc354516325a6a2b61aacd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đau khổ thành yêu thương",
+     "giai_thich": "Ta có thể trốn chạy, phàn nàn, hoặc biến nỗi đau thành một hành động yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "biến khổ đau thành một hành động yêu thương",
+       "sha256": "cc562d13ad8bce0de6b01cc55c224c0550b2cd8cc74c31aa17ddbf8e371d94d6",
+       "bam_dong": "ad949733eb6d6cb1fba11691770bdb4557a7b314"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đặt vào thập giá Chúa",
+     "giai_thich": "Hòa hy sinh của mình vào hy sinh của Đức Kitô thì gánh bớt nặng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/002.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "hãy đặt Thánh giá của mình vào trong Thánh giá của Chúa",
+       "sha256": "b6fe55325f61bc80ed9e51f40866cc31119adb6bae60d8714ac1dd63e69437eb",
+       "bam_dong": "8393a9252559bcffc0bd023c8af10fb71331a1af"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cảnh thành đổ nát trong Nk nhắc rằng đau thương là chuyện thật của đời; Tin Mừng chỉ cách đi qua nó cùng Chúa.",
+   "su_diep": "Vác với Chúa thì không còn vác một mình.",
+   "ap_dung": [
+    "Dâng cho Chúa một việc khó chịu thay vì than phiền.",
+    "Đỡ một phần gánh cho người thân đang mệt."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Mất mà lại được",
+   "chu_de": "Đời sống được trao đi cho Chúa và cho người khác mới là đời sống còn lại mãi.",
+   "loi_chua_nen": {
+    "ref": "Mt 16,25",
+    "doan": "gospel",
+    "trich": "còn ai đành mất mạng sống mình vì Ta, thì sẽ được sự sống"
+   },
+   "luan_de": "Cả thế gian cũng không đổi lại được chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không khư khư giữ",
+     "giai_thich": "Mạng sống được dựng nên để hiến trao; yêu là quên mình cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/032.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "không để khư khư cất giữ mà để trao tặng hiến ban",
+       "sha256": "7cdef5d7733923a95a2b2d9bd82b06b1eca9c9e9e0e1dee7bc970089e32733d1",
+       "bam_dong": "5d3883990d6f1932e3d5d66a540f9c58bb50ece9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quảng đại không tính toán",
+     "giai_thich": "Chuyện hai môn đệ mang đá: ai cho dè chừng thì nhận cũng ít.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/035.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Lòng quảng đại thật không phải là lòng quảng đại tính toán",
+       "sha256": "1bd8d254aed10001b39ad8c6a7c436e1f0dcdf3f7002d189e8ca95c09fd54676",
+       "bam_dong": "c0e3f8deddd81d334090d54816e2b1c5a0be7640"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống cho người được sống",
+     "giai_thich": "Hy sinh đời này có ý nghĩa khi hướng tới sự sống của tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "khi sự hy sinh đó hướng tới sự sống cho người khác",
+       "sha256": "fdf0dace24fb617c9723fd67018be3c12a998e4fd6d741149166a467187bb018",
+       "bam_dong": "996177f40efb34413358c8710669cea7790e181d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giá trị lộ ra ngày sau hết",
+     "giai_thich": "Chúa sẽ thưởng phạt theo việc làm; lúc ấy mới thấy đời mình đáng gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/003.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "giá trị cuộc sống của chúng ta thật sự chỉ tỏ hiện trong cuộc chung thẩm",
+       "sha256": "818b296733b5018ecfe8b0af5a16eabce5918a80345ba30024ba795af768ed83",
+       "bam_dong": "ad43755ec36ed95de4d0a2d650c9e5b387520ce8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đnl 4 hứa hạnh phúc cho kẻ giữ lời Chúa; Đức Giêsu cho thấy hạnh phúc ấy đi qua sự hiến mình.",
+   "su_diep": "Điều cho đi vì Chúa thì không mất.",
+   "ap_dung": [
+    "Dành một buổi cho người cần mà không mong đáp lại.",
+    "Cuối ngày tự hỏi: hôm nay tôi đã sống cho ai?"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Chỉ có một Chúa để theo",
+   "chu_de": "Vì Thiên Chúa đã yêu thương và chọn ta trước, ta dám theo Người cả khi con đường hẹp.",
+   "loi_chua_nen": {
+    "ref": "Đnl 4,39",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "chính Chúa là Thiên Chúa, chứ không có Chúa nào khác"
+   },
+   "luan_de": "Đòi hỏi của Tin Mừng đặt trên nền tình yêu đã được chứng tỏ trong lịch sử.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đấng đã làm điều kỳ diệu",
+     "giai_thich": "Sách Đệ Nhị Luật muốn khắc ghi niềm tin vào Thiên Chúa duy nhất, Đấng yêu thương và hành động cho dân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chỉ một mình Thiên Chúa là Đấng yêu thương",
+       "sha256": "38899b8457a107c7aa1c2a260b8ab6987a16bc0daa40c584b90839cbf7d8cad4",
+       "bam_dong": "31a40f6c08ea9022b80bd495a13c33a53b88daec"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngoài Người là thua lỗ",
+     "giai_thich": "Tìm sự sống ở nơi khác rốt cuộc mất hết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ai tìm kiếm ở ngoài Ngài chỉ gặp thua lỗ",
+       "sha256": "38899b8457a107c7aa1c2a260b8ab6987a16bc0daa40c584b90839cbf7d8cad4",
+       "bam_dong": "b550aff47bfb022bb7a7073ed7cb4d9fc576c7c2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đường khó mà đến hạnh phúc",
+     "giai_thich": "Theo Chúa đòi dứt khoát với ngẫu tượng và cái tôi, nhưng đích đến là hạnh phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "con đường theo Chúa đầy gian khó ấy chắc chắn đưa đến hạnh phúc",
+       "sha256": "38899b8457a107c7aa1c2a260b8ab6987a16bc0daa40c584b90839cbf7d8cad4",
+       "bam_dong": "4fbc74a5fcafad4cb6fe78b92b4305c9d4a60e9a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Theo cả khi không được gì",
+     "giai_thich": "Xét xem mình có chỉ theo lúc may lành rồi quay lưng lúc thử thách.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5185-I-II/007.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "chỉ theo Chúa khi được mọi điều may lành",
+       "sha256": "38899b8457a107c7aa1c2a260b8ab6987a16bc0daa40c584b90839cbf7d8cad4",
+       "bam_dong": "db8bef4cb6c19b60ec3c71e6a236443c726adab4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 76 gợi lại những kỳ công Chúa đã làm, để lấy sức cho bước theo hôm nay.",
+   "su_diep": "Nhớ mình đã được yêu thì dám bỏ mình.",
+   "ap_dung": [
+    "Kể ra ba ơn Chúa đã làm trong đời mình và tạ ơn.",
+    "Nhận ra một \"ngẫu tượng\" đang chiếm chỗ của Chúa và bớt dành giờ cho nó."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5185-I-II/loi-chua.json",
+  "sha256": "9bab3e4a5a0f5dc00b8cd76fe497cda172d4224751e113ed34786dd92225b0df",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 15,
+  "van_tay": "81556972701be9dabd334d0208e44be3214b5a316fbed84a7b877c96d97c0d4d"
+ },
+ "van_tay_nguon": "36cc2065b68b1b6ab9d79c9dd79188d14a2692c9f7165e36802925e0f6dcc289",
+ "ghi_luc": "2026-12-28T00:25:31.666Z"
+}

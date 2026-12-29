@@ -1,0 +1,516 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5312-I-II",
+ "celebrationCode": "5312",
+ "ten_le": "Thứ Ba Tuần XXXI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5312-I-II/031.md",
+   "ly_do": "Trùng với 027."
+  },
+  {
+   "duong_dan": "5312-I-II/041.md",
+   "ly_do": "Trùng với 024."
+  },
+  {
+   "duong_dan": "5312-I-II/042.md",
+   "ly_do": "Trùng với 015."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Xin cho tôi kiếu",
+   "chu_de": "Đáp lại lời Chúa mời",
+   "loi_chua_nen": {
+    "ref": "Lc 14, 15-24",
+    "doan": "gospel",
+    "trich": "Nhưng mọi người đồng thanh xin kiếu"
+   },
+   "luan_de": "Ba lý do trong dụ ngôn đều nghe rất hợp lẽ: ruộng, bò, gia đình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Điều tốt có thể chiếm mất chỗ của Chúa",
+     "giai_thich": "Tài sản, việc làm, hạnh phúc gia đình không xấu; chúng chỉ sai chỗ khi đứng trên Nước Trời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/015.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Những người đó không sai vì coi trọng những thứ vừa kể, nhưng sai vì coi chúng trọng hơn Nước Trời",
+       "sha256": "2629a9220cdd9a4c75bcb5675b583a348ff7aebbbbc763f1431aef8258ab8c2c",
+       "bam_dong": "8882606c9ce78c69eab6203a1ff83b418e0980d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Người thì xem mảnh vườn lớn hơn tình thân hữu",
+       "sha256": "0f8e3cdb6030c8e3ba27412fe784773fc8afb92c6b60f413732d4c0621db5748",
+       "bam_dong": "c23322ab0fa1130ea7e61775df6e7d47a70fce5d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bận rộn đến mức không còn giờ",
+     "giai_thich": "Lịch làm ăn kín, ngày lễ bị đẩy xuống cuối; miệng vẫn nói mến Chúa trên hết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God who wants to be in relationship with us, but do we have time for God",
+       "sha256": "87c616073059de7d998fa94a88c86ca12ef2ea196db5e163815ca1c5c5334cb8",
+       "bam_dong": "92338b54586e4db053ca87bbca1d1e3c9b1b9ad8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "mà đã bỏ những ngày lễ buộc",
+       "sha256": "4273f8e39d6b930be8f9a408e7f04d0dc2bc4410ae29248335f0ce62e775b56f",
+       "bam_dong": "6a2b51b6bf74171e5df625ee5afd5864e6a04e6a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đáp lại ngay trong hôm nay",
+     "giai_thich": "Cơ hội nằm trong tầm tay; chần chừ có thể thành đánh mất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "For those who make excuses, the moment of being called is a lost opportunity",
+       "sha256": "42c9b94f688390c411053195110e46c503cb02a30d53f5d05e70af3d874622e2",
+       "bam_dong": "23073246ba34e1d247d27a2d2883e468c3312b45"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Vậy diễm phúc và cơ hội tốt nhiều khi ở ngay tầm tay",
+       "sha256": "b893a29445d38227c2c86ff62c71254d21ca3cdc61f18d9329b5a022a5dfeb61",
+       "bam_dong": "e4e2a437a3fddebdee646e25333fa5544d9e8a1e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câu “để khi khác” tôi hay nói với Chúa gắn với việc gì?",
+   "su_diep": "Bàn đã dọn sẵn; đừng để chỗ của mình bỏ trống.",
+   "ap_dung": [
+    "Xếp giờ lễ và giờ kinh vào lịch trước các việc khác",
+    "Tắt điện thoại mười phút mỗi ngày để cầu nguyện",
+    "Tham dự thêm một thánh lễ ngày thường trong tuần"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hãy còn dư chỗ",
+   "chu_de": "Mời người bên lề",
+   "loi_chua_nen": {
+    "ref": "Lc 14, 15-24",
+    "doan": "gospel",
+    "trich": "thế mà hãy còn dư chỗ"
+   },
+   "luan_de": "Ông chủ không chịu để phòng tiệc trống; ông sai đầy tớ ra đường hai lần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa mời người không ai mời",
+     "giai_thich": "Người nghèo, người bị xã hội loại ra được đưa vào bàn, vì lòng Chúa rộng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The outcasts find their way into the kingdom because God cares for them",
+       "sha256": "8891858c9e5b9381a16c1ee01e48069d00f6eb5cf025b57a7d51cb8f88a21ef9",
+       "bam_dong": "c091974a314688d5bdef596292ad9674d0b78f1f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "đã bị cộng đồng dân thánh It-ra-en loại bỏ",
+       "sha256": "e8f92a2ddc5026532b6e69b1210a7dc1dcc5d5f7cb73b4dabde5002ebe62f59a",
+       "bam_dong": "a4acd9a906744e5b1c83feb0d33d91a468720b1b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tay không lại dễ đón nhận",
+     "giai_thich": "Người đầy đủ thấy mình không cần gì; lòng nghèo là chỗ cho ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/015.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nghèo là tâm thế rất thích hợp để đón nhận Nước Trời",
+       "sha256": "2629a9220cdd9a4c75bcb5675b583a348ff7aebbbbc763f1431aef8258ab8c2c",
+       "bam_dong": "23f8b11201bf90ca86b188e87d5840c40e490f10"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/043.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi người ta bằng lòng về những gì mình có, họ không cần gì nữa",
+       "sha256": "d20b4361200cff91556183130f50ee87e5273a4c511b1c65bce92dfb129a893e",
+       "bam_dong": "c82cc6e6b2f1d81ef63935dddd6334afcc10b429"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giáo xứ làm người đầy tớ đi mời",
+     "giai_thich": "Cộng đoàn không được thành nhóm khép kín; mỗi người chuyển lời mời đến người mình gặp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "cộng đoàn Kitô hữu không bao giờ được trở nên một nhóm nhỏ khép kín",
+       "sha256": "ff061e4abc04f6dce5fa70fcee2e729093c66717864a00aef1b4158007fda579",
+       "bam_dong": "a77644f0db1f0671cdc6b1d4320567b82378f3b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/043.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "mở rộng đón nhận mọi người",
+       "sha256": "d20b4361200cff91556183130f50ee87e5273a4c511b1c65bce92dfb129a893e",
+       "bam_dong": "a4b5e51f686929330933d43605996a2317567b21"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Quanh tôi còn ai chưa từng được mời đến nhà thờ?",
+   "su_diep": "Còn chỗ: hãy đi gọi thêm một người.",
+   "ap_dung": [
+    "Mời một người khô khan đi lễ cùng",
+    "Thăm một gia đình mới đến trong xóm đạo",
+    "Cầu nguyện đích danh cho một người xa Chúa"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Nhiều ơn, một thân thể",
+   "chu_de": "Dùng ơn riêng để phục vụ",
+   "loi_chua_nen": {
+    "ref": "Rm 12, 5-16",
+    "doan": "firstReading",
+    "trich": "chúng ta tuy nhiều người, nhưng cũng chỉ là một thân thể trong Ðức Kitô",
+    "nam": "I"
+   },
+   "luan_de": "Sau phần giáo lý, thư Rôma nói đến cách sống mỗi ngày của người đã thuộc về Đức Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mỗi người một phần việc",
+     "giai_thich": "Ơn khác nhau là để bổ túc nhau, không phải để hơn thua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Each person has a particular role to play",
+       "sha256": "b4afa89c46d7ddfac4e26110456ac26fa5920b757d880cbb8604927a23f798a9",
+       "bam_dong": "b71329a254c0ade5859e52927b47bb95288c539e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We need each other; we depend on each other",
+       "sha256": "129f5e0293ad8d15db33385e53b45496c3fc4cd73fb25287bddac1c9804a012a",
+       "bam_dong": "f1472a7f26b064293980e7d7107a0c2e2959522d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức ái không giả hình",
+     "giai_thich": "Thương thật bắt đầu từ người chạm mặt hằng ngày và lan đến cả kẻ làm khổ mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 12, 5-16",
+       "doan": "firstReading",
+       "trich": "Ðức ái không được giả hình",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "emphasis on sincere love of the other",
+       "sha256": "28783ea1b872361446b48794709654e25fdc0a244c037c6d282e70a493b3d089",
+       "bam_dong": "758523ed0011ec74ac15bb8c52910539c4b8e867"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Yêu thương để kính trọng nhau",
+       "sha256": "b893a29445d38227c2c86ff62c71254d21ca3cdc61f18d9329b5a022a5dfeb61",
+       "bam_dong": "d6890a5f5fbeb0ffc263164545ccc47ff658378e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thờ phượng bằng việc phục vụ",
+     "giai_thich": "Ơn thiêng nhận được cần dùng cách vô vị lợi cho lợi ích người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "unselfish use of our spiritual gifts for the benefit of others",
+       "sha256": "1a860e602a32092a67f430e37b356db02387bc9af0f830e1f7312ec563e1cf83",
+       "bam_dong": "f0c1e210f5cbda497b4fb18c27abbac84d5bed05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "biết sống theo đặc sủng, vị trí của mình",
+       "sha256": "b893a29445d38227c2c86ff62c71254d21ca3cdc61f18d9329b5a022a5dfeb61",
+       "bam_dong": "3f3120b8767f1ff8e1e8836799c9db33db115eae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ơn nào Chúa cho mà tôi đang để yên?",
+   "su_diep": "Ơn của tôi là phần của cả nhà.",
+   "ap_dung": [
+    "Nhận một việc hợp khả năng trong giáo xứ",
+    "Cảm ơn một người đang âm thầm phục vụ",
+    "Vui với người vui, hỏi thăm người buồn trong ngày"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Có trong anh em tâm tình của Đức Kitô",
+   "chu_de": "Tự hạ theo gương Chúa",
+   "loi_chua_nen": {
+    "ref": "Pl 2, 5-11",
+    "doan": "firstReading",
+    "trich": "Người huỷ bỏ chính mình mà nhận lấy thân phận tôi đòi",
+    "nam": "II"
+   },
+   "luan_de": "Để khuyên một cộng đoàn sống khiêm nhường, thánh Phaolô không đưa luật lệ mà đưa một con người: Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Kitô tự trút bỏ mình",
+     "giai_thich": "Người không giữ lấy địa vị, nhưng đi xuống đến tận thập giá vì ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 5-11",
+       "doan": "firstReading",
+       "trich": "Người đã tự hạ mình mà vâng lời cho đến chết",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the remarkable kenosis passage",
+       "sha256": "afdb50fa1ec0f37671fa310e3d71ba1d4baaabc49faf9ea98a7d91ffec007201",
+       "bam_dong": "81d06aa042150b2bd52277ecfff7b9028e5f8bde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He emptied himself by becoming man and dying for Us",
+       "sha256": "e4f06eb2b4435a1c722fdb2e89ad92590aeb3374b20f51a8d838d71cac09d58b",
+       "bam_dong": "809983124c612eb455a3416e2e8be7abdfff35d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống đạo gắn với Đấng tự hạ",
+     "giai_thich": "Bỏ mình không chỉ là phép lịch sự; đó là dự phần vào đời Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Our moral life is never separable from the life of faith",
+       "sha256": "f26283e7f333cd4643b1cfc1685092eadddf0f0ec35a5d1143fc921ce686779b",
+       "bam_dong": "47f2b2d4ddb71297a909e80ab7d724f9cd639156"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He is the model of humble obedience",
+       "sha256": "baec327cc9887fa3c1948675f75343e1a2c1f74c50faae159e2ed028eef7b367",
+       "bam_dong": "4156c2009f8dad42729dd1d48662364f0aaa8408"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Qua hạ mình đến vinh quang",
+     "giai_thich": "Con đường vâng phục trong những việc nhỏ mỗi ngày dẫn đến sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2, 5-11",
+       "doan": "firstReading",
+       "trich": "Vì thế, Thiên Chúa đã tôn vinh Người",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/043.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Đó là con đường phần rỗi duy nhất cho chúng ta nữa",
+       "sha256": "d20b4361200cff91556183130f50ee87e5273a4c511b1c65bce92dfb129a893e",
+       "bam_dong": "978f444d4db9faa3dd6a825fd763571b1eafc941"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5312-I-II/043.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Những cảnh ngộ vụn vặt là những người bạn tốt",
+       "sha256": "d20b4361200cff91556183130f50ee87e5273a4c511b1c65bce92dfb129a893e",
+       "bam_dong": "fb8e50ac135f3817334159174cbc0345c546a00b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Địa vị hay thể diện nào tôi khó buông nhất?",
+   "su_diep": "Muốn ngồi chung bàn với anh em, hãy học đi xuống như Chúa.",
+   "ap_dung": [
+    "Làm một việc thấp kém trong nhà mà không ai bảo",
+    "Nhịn một câu hơn thua trong ngày",
+    "Cúi đầu khi đọc danh thánh Giêsu và nhớ đến thập giá"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5312-I-II/loi-chua.json",
+  "sha256": "70a57da4a1d5e982e6bb11300b0735abca4ef1c78461dedb4c392a30e6783a08",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 20,
+  "van_tay": "3b9b30f7ad26b5b7012733e0f11eecc0eaabd137021942c3db3bd432633eacbb"
+ },
+ "van_tay_nguon": "39dea614a9be1e09cce48b5b075f4752b276d0e8711815675f3c1f94e9a2ff88",
+ "ghi_luc": "2026-12-29T04:26:23.396Z"
+}

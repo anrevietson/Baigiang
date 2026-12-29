@@ -1,0 +1,560 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5340-C",
+ "celebrationCode": "5340",
+ "ten_le": "Chúa Nhật XXXIV Thường Niên — Chúa Kitô Vua Vũ Trụ — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5340-C/044.md",
+   "ly_do": "Trùng với 004"
+  },
+  {
+   "duong_dan": "5340-C/054-tach-02.md",
+   "ly_do": "Gợi ý theo bài đọc năm A (Mt 25), không khớp bài đọc năm C"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Chúa của mọi sự và của ngày sau hết",
+   "chu_de": "Đức Kitô là Chúa, sẽ tỏ ra là Vua trước mọi người, và Nước Người đang đến",
+   "loi_chua_nen": {
+    "ref": "Cl 1, 12-20",
+    "doan": "secondReading",
+    "trich": "trong Người, muôn loài trên trời dưới đất đã được tác thành"
+   },
+   "luan_de": "Đấng bị chế nhạo trên đồi Sọ là Chúa của muôn loài: ta phụng sự Người hôm nay, trông đợi ngày Người tỏ mình và xin cho Nước Người trị đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người là Chúa, ta chia sẻ quyền làm vua bằng phục vụ",
+     "giai_thich": "Muôn vật được dựng nên trong Người. Được liên kết với Người qua Phép Rửa, người tín hữu không thống trị ai nhưng gánh lấy việc phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 12-20",
+       "doan": "secondReading",
+       "trich": "Người là đầu thân thể tức là Hội thánh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/003.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "được tham dự vào sứ mạng phục vụ của Người",
+       "sha256": "24f3d4e61a145a7b790974fc61239c6d303d49c3e381ffd934e3e8b62d646b88",
+       "bam_dong": "fb4a30775fad1177b453363aa6641e9c34602b8f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "440, 446-451, 668-672, 783, 786, 908, 2105, 2628",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đến ngày cuối, sự thật về vị Vua sẽ lộ ra",
+     "giai_thich": "Điều chiều hôm ấy chỉ một người nhận ra, đến cùng tận ai cũng phải thấy. Vì thế ta chọn đứng về phía Người ngay bây giờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 23, 35-43",
+       "doan": "gospel",
+       "trich": "người Thiên Chúa tuyển chọn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/064.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "mọi người đều mở mắt và nhận thực rằng Chúa Giêsu chính là Kitô và là Vua thật",
+       "sha256": "67eb1098cf41199743d6e73e68beffd88d12bd25e3c781c1eaf413e96b79ca0c",
+       "bam_dong": "8d7ff81f9c5c8db0347f02e1daca9994bcb8b6b4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "678-679, 1001, 1038-1041",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin cho Nước Cha trị đến",
+     "giai_thich": "Lời kinh Chúa dạy không phải lời xin cho mau tận thế trong sợ hãi, mà là xin hòa bình, công chính cho những người đang khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 12-20",
+       "doan": "secondReading",
+       "trich": "đem chúng ta về nước Con yêu dấu của Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/057.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đức Giêsu luôn dạy chúng ta phải cầu xin Chúa Cha ban hòa bình và no ấm cho nhân loại",
+       "sha256": "5fc5a6399e3202b1bd1650a61dae266348f45d74b202a6ea1393d1ca6036d703",
+       "bam_dong": "8595fa1b62a17dc4895d6ac25f3938d8e34f315d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2816-2821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc 2 gọi Đức Kitô là trưởng tử mọi tạo vật; Tin Mừng cho thấy chính Người treo trên thập giá mang bảng đề Vua.",
+   "su_diep": "Vị Vua bị đóng đinh là Chúa của lịch sử và là cùng đích của đời ta.",
+   "ap_dung": [
+    "Đọc kinh Lạy Cha chậm lại ở câu Nước Cha trị đến.",
+    "Chọn một việc phục vụ cụ thể trong gia đình hay giáo xứ.",
+    "Tối nay xét mình: hôm nay ai thực sự làm chủ quyết định của tôi?"
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đấng không chịu cứu lấy mình",
+   "chu_de": "Vương quyền tỏ ra khi Đức Giêsu ở lại trên thập giá vì người khác",
+   "loi_chua_nen": {
+    "ref": "Lc 23, 35-43",
+    "doan": "gospel",
+    "trich": "Nó đã cứu được kẻ khác thì hãy tự cứu mình đi"
+   },
+   "luan_de": "Ba lần người ta thách Đức Giêsu tự cứu mình. Người im lặng trước thách đố ấy và nhờ vậy cứu được kẻ khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cơn cám dỗ cuối cùng",
+     "giai_thich": "Lời nhạo của thủ lãnh, lính tráng và tên trộm vọng lại những cám dỗ trong hoang địa: hãy dùng quyền mình có cho chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 23, 35-43",
+       "doan": "gospel",
+       "trich": "Nếu ông là vua dân Do-thái, ông hãy tự cứu mình đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Những lời nhục mạ của họ mang hình thức một bộ ba cám dỗ",
+       "sha256": "ca8fb5903fc94dd835e2ae8d84196b2a4b1e2ebe6e411b0f6fd7bddf6c9680dd",
+       "bam_dong": "aed96595a90da51148a20ccb405fa8f67b732f1b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quyền năng không dành cho tư lợi",
+     "giai_thich": "Vị Vua này không phô trương, không chiều theo đòi hỏi phép lạ, vì Người không sống cho riêng mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Người thực là một vị Vua không tìm lợi ích cho cá nhân mình",
+       "sha256": "1b63d5b883982b4e6595b13ae9436fa42b25223a4242432a846eac84094ec36b",
+       "bam_dong": "4e0a685c4eddc04b6d6a2c1224cd748c62d0b7f6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cứu người bằng con đường khác",
+     "giai_thich": "Người không kéo tên gian phi khỏi cái chết thân xác, nhưng mở cho anh sự sống thật ngay trong cái chết ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 12-20",
+       "doan": "secondReading",
+       "trich": "nhờ máu Người đổ ra trên thập giá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Người đã cứu thoát một tên gian phi, một con người, không phải bằng cách cứu cho anh khỏi cái chết đời này",
+       "sha256": "ca8fb5903fc94dd835e2ae8d84196b2a4b1e2ebe6e411b0f6fd7bddf6c9680dd",
+       "bam_dong": "465556890c0cbed90c1f6525f6dcc7c83d35e351"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lôi kéo bằng tình yêu, không bằng bạo lực",
+     "giai_thich": "Người chinh phục con người bằng tha thứ. Môn đệ của Người cũng không thể lấy ép buộc mà mở Nước Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/063.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Chúa kéo mọi người lên không phải bằng bạo lực, nhưng bằng tình yêu tha thứ",
+       "sha256": "4b8904680d50298cc43139146f41e970be2327e1bde73dc5779357fb2ce5f6f5",
+       "bam_dong": "a02a8b15039d74f8fec05287227ec0b866532cb7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tấm bảng trên đầu Người nói đúng điều mà những kẻ chế nhạo không tin.",
+   "su_diep": "Vua của chúng ta trị vì bằng cách hiến mình.",
+   "ap_dung": [
+    "Bớt một lần đòi Chúa phải làm theo ý mình.",
+    "Làm một việc có lợi cho người khác mà mình chịu thiệt.",
+    "Ngắm thập giá vài phút trong thinh lặng."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hôm nay, ở với Tôi",
+   "chu_de": "Người trộm lành nhận ra Vua giữa thất bại và được đón vào Nước Trời",
+   "loi_chua_nen": {
+    "ref": "Lc 23, 35-43",
+    "doan": "gospel",
+    "trich": "Lạy Ngài, khi nào về nước Ngài, xin nhớ đến tôi"
+   },
+   "luan_de": "Một lời cầu khiêm tốn của người đang chết được đáp ngay. Cửa trời không đóng với ai biết nhận tội và tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dám nhận phần lỗi của mình",
+     "giai_thich": "Anh không đổ cho hoàn cảnh hay bạn bè. Sự thật về mình mở đường cho sự thật về Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 23, 35-43",
+       "doan": "gospel",
+       "trich": "Phần chúng ta, như thế này là đích đáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/047.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Anh nhận trách nhiệm hoàn toàn về mình",
+       "sha256": "874bcb5dbedebfc69866c7d90f1423faef8a6f310d0f42c97eae297464548eee",
+       "bam_dong": "13e1a598a51bf602064b7bb3c11c06e40833bd5e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thấy ngai vua nơi cây thập giá",
+     "giai_thich": "Khi nhiều người từng được ơn đã bỏ đi, anh tin vào một người sắp chết như tin vào Chúa của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Anh thấy cây thập giá nhưng tôn thờ như ngai vua cả",
+       "sha256": "513e4c9e6265fc5c608901705fd7f6793cdf1269d8df24624d090f76df35e568",
+       "bam_dong": "d0017ae99be50f87f469236967665dd2a9ba201b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên đàng là được ở với Người",
+     "giai_thich": "Lời hứa không chỉ là một nơi chốn hay một ngày xa: đó là tình thân với Đức Kitô, bắt đầu từ hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 23, 35-43",
+       "doan": "gospel",
+       "trich": "ngay hôm nay, ngươi sẽ ở trên thiên đàng với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/046.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Hạnh phúc hứa ban cho người trộm lành chính là cuộc sống thân mật với Chúa Kitô",
+       "sha256": "8fd7bdd461e74e42540f905cd24be5fe1394b09a791affac203e53bf7548719c",
+       "bam_dong": "cf29bc2211e819160fb82fc5b23a12d511ce0ecc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chưa bao giờ là quá muộn",
+     "giai_thich": "Ai còn thở còn có thể quay về. Điều ấy nâng đỡ người già, người bệnh và những gia đình đang khóc cho một người thân lầm lỡ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/064.md",
+       "dong": [
+        119,
+        119
+       ],
+       "trich": "không bao giờ là quá trễ để quay về với Chúa",
+       "sha256": "67eb1098cf41199743d6e73e68beffd88d12bd25e3c781c1eaf413e96b79ca0c",
+       "bam_dong": "48158353c41913bc01922ae7380c9aa446ba444c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đối lại với đám đông cười nhạo, chỉ một tiếng nói xin được nhớ đến và được nhận lời.",
+   "su_diep": "Hãy thưa với Chúa lời của người trộm lành.",
+   "ap_dung": [
+    "Đi xưng tội trong tuần cuối năm phụng vụ.",
+    "Lặp lại lời xin Chúa nhớ đến tôi trước khi ngủ.",
+    "Thăm một người bệnh nặng và cùng cầu nguyện với họ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vua mục tử từ dòng dõi Đavít",
+   "chu_de": "Được xức dầu để chăn dắt dân của Thiên Chúa, không để cai trị cho mình",
+   "loi_chua_nen": {
+    "ref": "2 Sm 5, 1-3",
+    "doan": "firstReading",
+    "trich": "Chính ngươi sẽ chăn dắt Israel dân Ta, và sẽ trở nên thủ lãnh Israel"
+   },
+   "luan_de": "Lễ xức dầu ở Hebron báo trước một Vị Vua chăn dắt, và cho thấy mọi quyền bính trong dân Chúa đều là phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dân thuộc về Thiên Chúa",
+     "giai_thich": "Đavít được trao một đoàn dân không phải của riêng mình. Ai đang có trách nhiệm cũng chỉ là người được ủy thác.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sm 5, 1-3",
+       "doan": "firstReading",
+       "trich": "Họ liền xức dầu phong Ðavít làm vua Israel"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/064.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Chính Thiên Chúa mới là Vua thật của",
+       "sha256": "67eb1098cf41199743d6e73e68beffd88d12bd25e3c781c1eaf413e96b79ca0c",
+       "bam_dong": "15bd58f13f6a1a0bdea1ff9ab2b3630208cfa4bb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức Giêsu đi tìm chiên lạc",
+     "giai_thich": "Vị Vua con cháu Đavít chăn dắt ngay từ thập giá, nơi Người đón một kẻ bị xã hội loại bỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 23, 35-43",
+       "doan": "gospel",
+       "trich": "ngươi sẽ ở trên thiên đàng với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/058.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "vị vua mục tử mà Phúc âm luôn mô tả như tìm kiếm và cứu chữa những con chiên thất lạc",
+       "sha256": "84d0c5f152f6d3a9783d1b2c632191067e93cf5cd9b487281c4b58c3be08adb9",
+       "bam_dong": "e14b26c9ea1553cb91aca9144d8820acd167beb3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vương giả bằng phục vụ",
+     "giai_thich": "Phép Rửa cho ta phần trong chức làm vua; phần ấy được sống khi ta lắng nghe, tôn trọng và phục vụ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/057.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sứ mệnh vương giả đó chỉ được thể hiện trong phục vụ",
+       "sha256": "5fc5a6399e3202b1bd1650a61dae266348f45d74b202a6ea1393d1ca6036d703",
+       "bam_dong": "732d5288c395d9740b2f78b74b9ad45b15f8e08d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời Chúa hứa với Đavít được nên trọn nơi Đấng mang tước hiệu Vua dân Do Thái.",
+   "su_diep": "Theo Vua Mục Tử là học chăm sóc người được trao cho mình.",
+   "ap_dung": [
+    "Cầu nguyện cho các vị mục tử và người lãnh đạo dân sự.",
+    "Lắng nghe trọn vẹn một người trong nhà trước khi góp ý.",
+    "Nhận một việc nhỏ ít người muốn làm trong cộng đoàn."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ra khỏi vùng tối tăm",
+   "chu_de": "Được cứu khỏi quyền lực u tối để sống sự thật, công lý và tha thứ",
+   "loi_chua_nen": {
+    "ref": "Cl 1, 12-20",
+    "doan": "secondReading",
+    "trich": "Chúa đã cứu chúng ta thoát khỏi quyền lực u tối"
+   },
+   "luan_de": "Mừng Chúa Kitô Vua là kiểm lại xem đời mình đang thuộc về nước nào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Còn góc nào chưa ra ánh sáng?",
+     "giai_thich": "Đam mê tiền bạc, cờ bạc, rượu chè có thể giữ ta trong bóng tối dù đã mang danh Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 12-20",
+       "doan": "secondReading",
+       "trich": "được ơn cứu rỗi nhờ máu Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/017.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chúng ta đã bước đi theo Chúa Kitô là sự sáng thật hay vẫn còn đắm chìm",
+       "sha256": "8240ebad3ffde7f1d127746499bac39d6f7ae50628ec5becc8a16257d662a32f",
+       "bam_dong": "5eb81691f77bab9466e90c9e0755f880717033c0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha thứ không chống lại công lý",
+     "giai_thich": "Nước của Vua hòa bình cần cả công bằng lẫn lòng tha thứ; bỏ oán thù không có nghĩa là bỏ lẽ phải.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1, 12-20",
+       "doan": "secondReading",
+       "trich": "Thiên Chúa ban hoà bình trên trời dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/063.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "tha thứ đối nghịch với sự oán hận và trả thù, chứ không với công lý",
+       "sha256": "4b8904680d50298cc43139146f41e970be2327e1bde73dc5779357fb2ce5f6f5",
+       "bam_dong": "510c22ea882b33157cc83e4cc2956505115488d3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận ra Vua nơi người bên cạnh",
+     "giai_thich": "Vị Vua không mang vương miện vàng có thể đang gõ cửa dưới dáng vẻ một người nghèo mà ta xem thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-C/001.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "chúng ta có nhận ra được sự hiện diện của Chúa trong những người ấy hay không",
+       "sha256": "27f804a2f178df4f8a7c8c184abba77c9ed2c1141afd67a041b551c23cf4599b",
+       "bam_dong": "f57a09585ef38aeefc825419b76acee9fc7dcec6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc 2 nói được đưa vào nước Con yêu dấu; Tin Mừng cho thấy một người vừa bước qua ngưỡng cửa ấy.",
+   "su_diep": "Đã được giải thoát thì hãy sống như người tự do của Nước Chúa.",
+   "ap_dung": [
+    "Cắt một thói quen đang trói buộc mình.",
+    "Đi bước trước làm hòa với một người.",
+    "Giúp một người nghèo gặp trong tuần này."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5340-C/loi-chua.json",
+  "sha256": "70b76f2de5e79527c3ebc0d85c19c0839a2fe1bb067dd3e34ee1c0642ee9d535",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 38,
+  "so_doc_lap": 37,
+  "van_tay": "01a6692a52f89e77c94b683be0b7656a916e05a50f5fcf92e80d2c7a33f90d75"
+ },
+ "van_tay_nguon": "8721c00ead80ad4d1ab037eeb0844ec3e6812651adb8803d83188824388a8806",
+ "ghi_luc": "2026-12-29T04:53:51.972Z"
+}

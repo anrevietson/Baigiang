@@ -1,0 +1,539 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5200-A",
+ "celebrationCode": "5200",
+ "ten_le": "Chúa Nhật XX Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5200-A/013.md",
+   "ly_do": "Trùng 94% với 074"
+  },
+  {
+   "duong_dan": "5200-A/034.md",
+   "ly_do": "Trùng 001"
+  },
+  {
+   "duong_dan": "5200-A/035.md",
+   "ly_do": "Trùng 002"
+  },
+  {
+   "duong_dan": "5200-A/036.md",
+   "ly_do": "Trùng 003"
+  },
+  {
+   "duong_dan": "5200-A/037.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "5200-A/039.md",
+   "ly_do": "Trùng 022"
+  },
+  {
+   "duong_dan": "5200-A/040.md",
+   "ly_do": "Trùng 007"
+  },
+  {
+   "duong_dan": "5200-A/041.md",
+   "ly_do": "Trùng 008"
+  },
+  {
+   "duong_dan": "5200-A/042.md",
+   "ly_do": "Trùng 009"
+  },
+  {
+   "duong_dan": "5200-A/043.md",
+   "ly_do": "Trùng 010"
+  },
+  {
+   "duong_dan": "5200-A/053.md",
+   "ly_do": "Trùng 002"
+  },
+  {
+   "duong_dan": "5200-A/081.md",
+   "ly_do": "Trùng 076"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Bàn tiệc mở cho mọi người tin",
+   "chu_de": "Lời hứa đến với Israel trước, nay ơn cứu độ rộng mở cho mọi ai đặt lòng tin vào Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Is 56,7",
+    "doan": "firstReading",
+    "trich": "nhà Ta là nhà cầu nguyện cho mọi dân tộc"
+   },
+   "luan_de": "Thiên Chúa trung thành với dân đã chọn và chính sự trung thành ấy mở đường cho muôn dân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Israel trước, rồi mọi dân",
+     "giai_thich": "Dân Chúa chọn được đón nhận trước; sau đó đến lượt dân ngoại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 15,24",
+       "doan": "gospel",
+       "trich": "Thầy chỉ được sai đến cùng chiên lạc nhà Israel"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Dân Chúa có được cơ hội đầu tiên để nhận lãnh ơn cứu độ, sau đó đến lượt dân ngoại",
+       "sha256": "806ffb8f0cac98b8f50cb415414937601d54d556372f7cd4cf8a19637d6a6f54",
+       "bam_dong": "002ec80a757518bd795fbf7f564df97596f11b26"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "543-544",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ơn gọi không bị rút lại",
+     "giai_thich": "Phaolô không cho phép người gốc dân ngoại tự cao; niềm hy vọng cho dân cũ vẫn còn.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 11,29",
+       "doan": "secondReading",
+       "trich": "Vì Thiên Chúa ban ơn và kêu gọi ai, thì Người không hề hối tiếc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/084.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "không phải là cơ hội để dân ngoại có thái độ vênh vang",
+       "sha256": "4279d724c7712055581fc81006842564f532cc47d3744721c0324c2d45452470",
+       "bam_dong": "746195805f095f814d3d1383f2cf3581db5b2c37"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "674",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chẳng ai hơn ai",
+     "giai_thich": "Người gốc dân ngoại hay Do Thái đều sống nhờ lòng thương xót, không nhờ công trạng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/084.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chẳng ai hơn ai, tất cả đều tùy thuộc vào lòng thương xót của Thiên Chúa",
+       "sha256": "4279d724c7712055581fc81006842564f532cc47d3744721c0324c2d45452470",
+       "bam_dong": "c96c56544e0cd9a6232b5cfdafeb3a63fd5ce708"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chỉ còn điều kiện là lòng tin",
+     "giai_thich": "Người bị coi là ở ngoài được ngồi vào bàn nhờ tin, không nhờ gốc gác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/074.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "là lòng tin vào Đức Giêsu",
+       "sha256": "1bfc50aed20c93f377904496d9e485b51c8c23a2f5510af2d400ff4b39f74b53",
+       "bam_dong": "7cc339feb8075fc9945d9b9fce1cecc24c06844f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được chọn để được sai đi",
+     "giai_thich": "Ơn tuyển chọn là trách nhiệm đem Tin Mừng đến cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/075.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Mọi sự tuyển chọn của Thiên Chúa cũng là một sứ mạng hoàn vũ",
+       "sha256": "eb6681ae94641ecd5bef842334c0dc494ab91f9ccc4056705739bf9a7f343f61",
+       "bam_dong": "0c9e09b310a527845566959941f4ddc7bb35ab85"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia báo trước người ngoại bang lên núi thánh; Phaolô đọc cùng một kế hoạch từ phía Israel; Tin Mừng cho thấy lời hứa bắt đầu chạm tới một người mẹ Canaan.",
+   "su_diep": "Ai tin đều có chỗ trong nhà Chúa.",
+   "ap_dung": [
+    "Cầu nguyện cho dân Do Thái và cho người chưa biết Đức Kitô.",
+    "Chủ động chào đón một người mới đến nhà thờ."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Khi Chúa im lặng",
+   "chu_de": "Lòng tin chân thành tiếp tục kêu xin cả khi chưa nghe thấy lời đáp.",
+   "loi_chua_nen": {
+    "ref": "Mt 15,23",
+    "doan": "gospel",
+    "trich": "Nhưng Người không đáp lại một lời nào"
+   },
+   "luan_de": "Sự thinh lặng không phải là lời từ chối cuối cùng; người mẹ cứ kêu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu hỏi có thật",
+     "giai_thich": "Ai cũng có lúc hỏi vì sao một lời cầu chính đáng mà Chúa làm thinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/001.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Tại sao Chúa Giêsu làm thinh trước một lời cầu xin chính đáng?",
+       "sha256": "8648975608ad48356c3583f31b32e227d791738d2e65fea91e5d19afca3a69c4",
+       "bam_dong": "55e55ec619e482cfef6b651fd75eee100654025c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thử thách là chuyện phải có",
+     "giai_thich": "Đức tin bị thử không có nghĩa là mình bị bỏ; đừng nản.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/012.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "khi đức tin ta bị thử thách, ta đừng nản lòng",
+       "sha256": "78d495e46d79ea74e875ddf98b0316052bdbafe22e7326e1e16530537fa919be",
+       "bam_dong": "201af94fa6f8746709e043c7089fac5c6cf48b91"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gọi tên Chúa mà kêu",
+     "giai_thich": "Lời cầu đầy tin tưởng gắn liền với việc nhận ra Đấng mình kêu cầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 15,22",
+       "doan": "gospel",
+       "trich": "Lạy Ngài là con Vua Ðavít, xin thương xót tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2610",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Niềm tin ấy được diễn tả ngày càng mạnh mẽ",
+       "sha256": "e7dcabfff134881b5f489c3f32b44107b16909035ff84194af3c43e0d4a4bd4f",
+       "bam_dong": "8c68835a4e306fd2a8eac395f5f8a1674bd023ad"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thử thách thanh luyện",
+     "giai_thich": "Chờ đợi làm lời cầu bớt vụ lợi và sâu hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/075.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "là một sự thanh luyện đức tin",
+       "sha256": "eb6681ae94641ecd5bef842334c0dc494ab91f9ccc4056705739bf9a7f343f61",
+       "bam_dong": "c7844c7521778cd36534a10743de2abbff398754"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bám lấy Chúa đến cùng",
+     "giai_thich": "Sự kiên trì của bà được Chúa khen là lòng tin lớn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/001.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Nhờ kiên tâm bám vào Chúa",
+       "sha256": "8648975608ad48356c3583f31b32e227d791738d2e65fea91e5d19afca3a69c4",
+       "bam_dong": "c61d127692f1d2cd7257e9e7cc2118c4f68334c7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời Isaia hứa niềm vui trong nhà cầu nguyện; người mẹ đã đến với lời cầu trước khi được vào nhà ấy.",
+   "su_diep": "Chưa thấy trả lời thì vẫn cứ thưa.",
+   "ap_dung": [
+    "Mỗi tối dâng lại một ý chỉ đã cầu lâu nay.",
+    "Ở bên một người đang nản vì cầu mãi chưa được."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Xin một mảnh vụn",
+   "chu_de": "Khiêm tốn là đến với Chúa mà không đòi quyền lợi, chỉ trông vào lòng tốt của Người.",
+   "loi_chua_nen": {
+    "ref": "Mt 15,27",
+    "doan": "gospel",
+    "trich": "chó con cũng được ăn những mảnh vụn từ bàn của chủ rơi xuống"
+   },
+   "luan_de": "Bà không cãi để giành phần; bà tin rằng chỉ một mảnh vụn của Chúa cũng đủ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ỷ vào quyền lợi",
+     "giai_thich": "Lời cầu đẹp lòng Chúa trông chờ vào lòng tốt của Người chứ không vào địa vị mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/073.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "không ỷ lại vào một quyền lợi nào",
+       "sha256": "a28d2ee157c12d8de7f5b1f81247f9c2e825c6de9faae77956f100e8473faf68",
+       "bam_dong": "d348259f1de42b06663f0d75f54a6da4c486fc45"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tất cả là ơn",
+     "giai_thich": "Cả người trong đạo lâu năm cũng chỉ là kẻ thụ ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/090.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "chúng ta chỉ là kẻ thụ ơn",
+       "sha256": "c5a2cda57b504b1cd1afcf99f7a4a94d25d1e7a5298b2ac27709cc352fee0795",
+       "bam_dong": "c869513f0a29e60f1666b08859c3cb31d1121379"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết mình nhỏ",
+     "giai_thich": "Nhận mình nhỏ bé mở bàn tay ra để đón nhiều hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/019.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "khiêm tốn nhận mình nhỏ bé",
+       "sha256": "ee414d7a6c831b558832eccfc04e63ee2af1ac0fc082a2cc2efb963fdf6bd95d",
+       "bam_dong": "797f596a20265af3f6205c32e4fec62c3145d31b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khiêm tốn đi cùng đức tin",
+     "giai_thich": "Xin người ta còn phải khiêm tốn, huống chi xin ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/012.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Khi xin thì phải có sự khiêm tốn kèm theo",
+       "sha256": "78d495e46d79ea74e875ddf98b0316052bdbafe22e7326e1e16530537fa919be",
+       "bam_dong": "b07e64db71a6914d40a996384b58d2580b3bd26f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô nhắc rằng mọi người đều cần được thương xót, nên không ai có chỗ để tự hào.",
+   "su_diep": "Cứ đến với đôi tay trống.",
+   "ap_dung": [
+    "Trước khi xin, cám ơn Chúa về một ơn mình không đáng.",
+    "Nhận một lời góp ý khó nghe mà không tự ái ngay."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nhà cầu nguyện không có rào",
+   "chu_de": "Hội Thánh công giáo khi cửa mở và khi người trong nhà bỏ được cái nhìn loại trừ.",
+   "loi_chua_nen": {
+    "ref": "Is 56,7",
+    "doan": "firstReading",
+    "trich": "Ta sẽ cho chúng niềm vui trong nhà cầu nguyện"
+   },
+   "luan_de": "Phổ quát không chỉ là danh xưng của Hội Thánh mà là cách từng người đón người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khiêm cung để hiệp nhất",
+     "giai_thich": "Óc cục bộ đi với kiêu ngạo; khiêm nhường giữ được tính phổ quát.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/025.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đầu óc cục bộ bao giờ cũng đi kèm với thái độ kiêu ngạo",
+       "sha256": "84283baa72187ea2d9962f873ada15e688ed6ee5d05635aa1ef523b413bc1103",
+       "bam_dong": "b6d5b93aa7808bbfd64a2a17b99ec5fc3a713cad"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "831, 849",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhóm khép kín",
+     "giai_thich": "Ngay trong đoàn thể, ta dễ chọn người hợp mình và gạt người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/089.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "đôi lúc chúng ta cũng khép kín trong nhóm",
+       "sha256": "385901811b829b0f5c554735b1e9b9b6a57c9716e628ecb59f8069c8854bd1a7",
+       "bam_dong": "fff09c2ee61ba689eecfb34333b5adb75a208ff8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tôn trọng người khác tín ngưỡng",
+     "giai_thich": "Chúa còn chờ gặp họ trong đời thường của họ, nên ta không được coi khinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/083.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Kính trọng những người không cùng tín ngưỡng tôn giáo với chúng ta",
+       "sha256": "25b32ea4bf2ceec7d14ceaba84f732a550ee233e14489d45858bf1e1781a15d1",
+       "bam_dong": "a2e170a83d22300072f78a92f151a7756260a3ac"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng đẩy người ta đi",
+     "giai_thich": "Thay vì xua đi như các môn đệ, hãy đưa người ta đến gần Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5200-A/077.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Các bạn đừng đẩy người ngoại đi như các tông đồ làm",
+       "sha256": "a2e1799daa5e097076580c209b77aee8cc0b3d30b6cf7bb3dec3740dd799326d",
+       "bam_dong": "ddd00195bcb9ba12b5b8b5a97a8643d673e32bdd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 66 mời mọi dân ca tụng Chúa; lời ấy chỉ trọn khi cộng đoàn để mọi người có chỗ cùng ca.",
+   "su_diep": "Nhà Chúa rộng hơn vòng quen biết của ta.",
+   "ap_dung": [
+    "Bắt chuyện với một người mình thường tránh.",
+    "Mời một người bạn ngoài Công giáo đến dự một sinh hoạt giáo xứ."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5200-A/loi-chua.json",
+  "sha256": "1176b93d75ea04542a54f9c44b84a119248ada5ea01c426b3a0af00b42783cbc",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 53,
+  "so_doc_lap": 41,
+  "van_tay": "fd050e43b1890afe309bdaf6e3c799f3fb33dac33f16b49051619749186f5866"
+ },
+ "van_tay_nguon": "9dfc04979aa3d0513dc57825c54f2815317c21b8733d3af08e2ae56fa7882e50",
+ "ghi_luc": "2026-12-28T00:28:27.400Z"
+}

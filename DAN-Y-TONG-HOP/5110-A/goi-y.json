@@ -1,0 +1,901 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5110-A",
+ "celebrationCode": "5110",
+ "ten_le": "Chúa Nhật XI Thường Niên A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": "Soạn từ 6 gói đọc của 5110-A."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5110-A/011.md",
+   "ly_do": "Bản trùng 98% với 068-tach-04"
+  },
+  {
+   "duong_dan": "5110-A/013.md",
+   "ly_do": "Bản trùng 98% với 068"
+  },
+  {
+   "duong_dan": "5110-A/040.md",
+   "ly_do": "Bản trùng 98% với 068-tach-07"
+  },
+  {
+   "duong_dan": "5110-A/050.md",
+   "ly_do": "Chỉ một câu tóm tắt Tin Mừng"
+  },
+  {
+   "duong_dan": "5110-A/054.md",
+   "ly_do": "Tóm tắt Tin Mừng, ý đã có ở 047"
+  },
+  {
+   "duong_dan": "5110-A/056.md",
+   "ly_do": "Tóm tắt bài đọc I, ý đã có ở 045"
+  },
+  {
+   "duong_dan": "5110-A/057.md",
+   "ly_do": "Tóm tắt bài đọc II, ý đã có ở 053"
+  },
+  {
+   "duong_dan": "5110-A/064.md",
+   "ly_do": "Bản trùng 97% với 001"
+  },
+  {
+   "duong_dan": "5110-A/068-tach-08.md",
+   "ly_do": "Bài lễ Hiện Xuống về cánh cửa mở, không bàn bài đọc hôm nay"
+  },
+  {
+   "duong_dan": "5110-A/080.md",
+   "ly_do": "Bản trùng 94% với 065"
+  },
+  {
+   "duong_dan": "5110-A/082.md",
+   "ly_do": "Bản trùng 97% với 041"
+  },
+  {
+   "duong_dan": "5110-A/083.md",
+   "ly_do": "Bản trùng 93% với 068"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Dân được chọn để được sai đi",
+   "chu_de": "Hội Thánh: dân tư tế và tông truyền",
+   "loi_chua_nen": {
+    "ref": "Xh 19, 2-6a",
+    "doan": "firstReading",
+    "nam": "A",
+    "trich": "Ðối với Ta, các ngươi sẽ là một vương quốc tư tế, một dân tộc hiến thánh"
+   },
+   "luan_de": "Từ Israel ở chân núi Sinai đến nhóm Mười Hai, Thiên Chúa lập cho mình một dân để qua dân ấy đến với mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một dân báo trước Hội Thánh",
+     "giai_thich": "Chúa mang dân trên cánh phượng hoàng và đem về với Người; mười hai tông đồ cho thấy Người đang dựng lại dân ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 19, 2-6a",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Ta đã mang các ngươi trên cánh phượng hoàng và đem các ngươi đến với Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "551, 761-766",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/075.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Giáo Hội là Ít-ra-en Mới cũng được thiết lập trên đá tảng Phê-rô",
+       "sha256": "c393d80b181c64b8f8a4096004715a9205f2a40fe44539da94d64144a085b3ef",
+       "bam_dong": "815585aec5788c871a69db63f774b53ba179d6dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dân tư tế đứng giữa muôn dân",
+     "giai_thich": "Được tách riêng không phải để khép kín mà để làm chứng cho các dân khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 19, 2-6a",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "các ngươi sẽ là sở hữu của Ta được tách biệt khỏi mọi dân, vì cả trái đất là của Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "783-786",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        257,
+        257
+       ],
+       "trich": "Là dân tư tế, họ có trách nhiệm làm chứng cho Chúa bên cạnh các dân tộc khác",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "cfa11cbc2187a6ffbec809f545cac988eeeb1136"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hội Thánh tự bản tính là truyền giáo",
+     "giai_thich": "Lệnh sai đi dành cho mọi người đã được rửa tội, không riêng hàng giáo sĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Chúa Giêsu sai mười hai ông này đi và truyền lệnh cho các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "849-865",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        279,
+        279
+       ],
+       "trich": "Bản tính Giáo hội là truyền giáo tức là đem Tin mừng cứu rỗi cho nhân loại",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "15586c1b7a08624b21802b45f3aa529ad0195c25"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiện hữu cho người khác",
+     "giai_thich": "Dân tư tế đúng nghĩa sống vì những người đang lầm than ngoài cộng đoàn mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vì họ tất tưởi bơ vơ như những con chiên không có người chăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Giáo Hội không hiện hữu cho chính mình",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "cd5e6ea60d2d1a34eb95c0e40935defa72f2b04e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nghĩ đến một người chưa biết Chúa sống gần nhà và cầu nguyện đích danh cho họ suốt tuần.",
+   "su_diep": "Bạn thuộc về một dân được sai đi.",
+   "ap_dung": [
+    "Chúa Nhật truyền giáo",
+    "Ban hành giáo"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chạnh lòng thương",
+   "chu_de": "Cái nhìn và trái tim của vị Mục Tử",
+   "loi_chua_nen": {
+    "ref": "Mt 9, 36 – 10, 8",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Chúa Giêsu thấy đoàn lũ dân chúng, liền động lòng xót thương họ: vì họ tất tưởi bơ vơ như những con chiên không có người chăn"
+   },
+   "luan_de": "Mọi việc tông đồ bắt đầu từ một cái nhìn đủ gần để xót thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thấy rõ từng người",
+     "giai_thich": "Chúa không lướt qua đám đông; muốn thương thì trước hết phải chịu nhìn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Chúa Giêsu thấy đoàn lũ dân chúng, liền động lòng xót thương họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-06.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chạnh lòng thương là tức là đã nhìn kĩ từng người",
+       "sha256": "aed4256488de90cfbfb7f0c7296ac9897af53a1c73a866137ef755e84acaa482",
+       "bam_dong": "13f8b051146839eea1df7bd75f46b807b47721c2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thương bằng cả lòng dạ",
+     "giai_thich": "Đó là xúc động tận ruột gan, nhanh và không tính toán xem ai đáng được thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "liền động lòng xót thương họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        409,
+        409
+       ],
+       "trich": "Chúa Giê-su cảm thương đám đông bằng lòng dạ của mình",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "0b4ca718855cee1fb0a75fa0e454be9bb25fb003"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/065.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Từ ngừ Hi Lạp còn nói mạnh hơn",
+       "sha256": "fdc5f2135047751216e11a8697406ecd1238e9a5c533265db071d47f66af31d9",
+       "bam_dong": "1355ce678058f89ed07060de0147b69d250cba27"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời hứa người chăn được giữ",
+     "giai_thich": "Nơi Đức Giêsu, Thiên Chúa đến chăm đàn chiên mà những người có trách nhiệm đã bỏ mặc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "như những con chiên không có người chăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/075.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa đã truất phế họ và đặt Chúa Giê-su làm Mục Tử nhân lành",
+       "sha256": "c393d80b181c64b8f8a4096004715a9205f2a40fe44539da94d64144a085b3ef",
+       "bam_dong": "408e0bea1531ae7a6096054604c71f0f5a2f5828"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xót thương thành hành động",
+     "giai_thich": "Lòng thương đưa tới việc an ủi, chữa lành và đáp đúng nhu cầu cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Hãy chữa lành người liệt, phục sinh kẻ chết, chữa lành người phung, và xua trừ ma quỷ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-06.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "một tình thương mãnh liệt dẫn đến những hành động cụ thể",
+       "sha256": "aed4256488de90cfbfb7f0c7296ac9897af53a1c73a866137ef755e84acaa482",
+       "bam_dong": "cea05466146b62a9e4637c2a9a5a7ffbbbff45f8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/081.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta cần nhận ra nhu cầu cụ thể",
+       "sha256": "789b3f9c6e1344a7293a537713cae0cc7e2be5ef430ae8b9b29b984bbaec5e40",
+       "bam_dong": "c28d9b5690d1749ca910e9f56d1e8eda33a86fb7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Coi chừng trái tim khép lại",
+     "giai_thich": "Lo riêng cho mình lâu ngày làm ta thấy mà như không thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "động lòng xót thương họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-06.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Khi trái tim xơ cứng, ta không thể đón nhận được những thông tin từ ánh mắt đem lại",
+       "sha256": "aed4256488de90cfbfb7f0c7296ac9897af53a1c73a866137ef755e84acaa482",
+       "bam_dong": "c602fc3fec53ed591d9a41d8eefaa5e72df82753"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trên đường đi làm, chọn một gương mặt quen mà lâu nay mình lướt qua để hỏi thăm.",
+   "su_diep": "Nhìn cho kỹ thì sẽ biết phải thương thế nào.",
+   "ap_dung": [
+    "Bác ái xã hội",
+    "Người di dân, công nhân"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lúa chín, hãy xin thợ",
+   "chu_de": "Cầu nguyện và lên đường",
+   "loi_chua_nen": {
+    "ref": "Mt 9, 36 – 10, 8",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Lúa chín đầy đồng, mà thợ gặt thì ít. Các con hãy xin chủ ruộng sai thợ đi gặt lúa"
+   },
+   "luan_de": "Người xin Chúa sai thợ phải sẵn sàng để chính mình được sai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cầu nguyện đi trước",
+     "giai_thich": "Chúa chưa bảo làm ngay mà bảo xin, vì mùa gặt là của Chúa Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Các con hãy xin chủ ruộng sai thợ đi gặt lúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/065.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Tự nguyện chưa đủ",
+       "sha256": "fdc5f2135047751216e11a8697406ecd1238e9a5c533265db071d47f66af31d9",
+       "bam_dong": "b5f9277c130487fcd174747b99362591c48b799a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/065.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Truyền giáo là lãnh nhận trước khi là hành động",
+       "sha256": "fdc5f2135047751216e11a8697406ecd1238e9a5c533265db071d47f66af31d9",
+       "bam_dong": "e1784b255b63ab24b769f9d30786739b306284f4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người cầu là thợ đầu tiên",
+     "giai_thich": "Ai bắt đầu cầu cho ơn gọi thì đã bắt tay vào mùa gặt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Lúa chín đầy đồng, mà thợ gặt thì ít"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-07.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "chính là người thợ gặt đầu tiên",
+       "sha256": "9976890470c916de1ef13898328151458aefa2aaf5296f0bce3f0862cb0ad19b",
+       "bam_dong": "c02fb2d1f01352ae90458ffbcf89338aacd4e79d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng chỉ xin cho người khác",
+     "giai_thich": "Xin thêm thợ mà luôn chừa mình ra thì lời xin còn dở dang.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "sai thợ đi gặt lúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        234,
+        234
+       ],
+       "trich": "chúng ta hãy cầu xin cho mình xông pha đi trước",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "50d228b2e54fdb4d4c2f893618381606c9c07648"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        434,
+        434
+       ],
+       "trich": "thợ gặt là ai đó chứ không phải chính chúng ta",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "46b255f138d4c66a32cbfe3f2ca621a3f14b658e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gia đình ươm ơn gọi",
+     "giai_thich": "Nếp cầu nguyện và lời nói tốt trong nhà là đất cho ơn gọi nảy mầm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Người liền bảo môn đệ rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-07.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Khi con cái thấy gia đình cầu nguyện",
+       "sha256": "9976890470c916de1ef13898328151458aefa2aaf5296f0bce3f0862cb0ad19b",
+       "bam_dong": "0de4b902625ec9654b4d3e29d58b39962ddd07d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-07.md",
+       "dong": [
+        120,
+        120
+       ],
+       "trich": "tôi nên cầu nguyện, xây dựng, và đỡ nâng",
+       "sha256": "9976890470c916de1ef13898328151458aefa2aaf5296f0bce3f0862cb0ad19b",
+       "bam_dong": "8f4f9de9d45361c5969ff4ce9db68fc765685dc8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thêm vào giờ kinh tối một lời xin ơn gọi, kèm câu: xin dùng cả con nữa.",
+   "su_diep": "Xin thợ, và đứng vào hàng thợ.",
+   "ap_dung": [
+    "Ngày ơn gọi",
+    "Giờ chầu"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người thường, việc lớn",
+   "chu_de": "Chúa gọi những con người bất toàn",
+   "loi_chua_nen": {
+    "ref": "Mt 9, 36 – 10, 8",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Và Người liền triệu tập mười hai môn đệ, ban cho họ quyền năng trên các thần ô uế"
+   },
+   "luan_de": "Chúa không chờ ta hoàn hảo mới gọi; Người gọi rồi làm cho ta nên người Người cần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Danh sách không có ai lẫy lừng",
+     "giai_thich": "Nhóm đầu tiên gồm những người bình thường, có cả yếu đuối và tham vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Ðây là tên của mười hai tông đồ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-07.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Mười hai tông đồ là 12 con người bất toàn",
+       "sha256": "9976890470c916de1ef13898328151458aefa2aaf5296f0bce3f0862cb0ad19b",
+       "bam_dong": "20735ced1d0b79f915241dabeb3d3efd1b35e104"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa thấy điều ta có thể trở nên",
+     "giai_thich": "Người chọn không chỉ vì hiện tại của họ mà vì điều ơn Người làm được nơi họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "ban cho họ quyền năng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/066.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "mà cũng để thấy Ngài có thể khiến họ trở nên như thế nào",
+       "sha256": "2aa96a144d9442ed1954e2d15df5f045c98fea09f8f4bc47e32d6f8508589ef0",
+       "bam_dong": "b39612605046e5dfe9ce5923551fbbe6298906f1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khác nhau mà chung một Thầy",
+     "giai_thich": "Người thu thuế và người nhiệt thành quá khích đứng chung một nhóm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Tôma và Matthêu người thu thế; Giacôbê con của Alphê và Tađêô; Simon người Cananêô và Giuđa Iscariốt, kẻ nộp Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/066.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "những người thù ghét lẫn nhau lại có thể thương yêu lẫn nhau",
+       "sha256": "2aa96a144d9442ed1954e2d15df5f045c98fea09f8f4bc47e32d6f8508589ef0",
+       "bam_dong": "219da8e7f4bd108b16f28addd804b9aa901d4dd1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/062.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Một sự phối hợp dễ bùng nổ",
+       "sha256": "55e4436ead5090f1cf0ff5d7099b80b13fb8708aed59071eb86a237b4059aa62",
+       "bam_dong": "0256c14a23fd7a13bcd70945cf81692773dfbb78"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Điều cần là quảng đại đáp lại",
+     "giai_thich": "Tài năng không quyết định bằng sự nhanh nhẹn và để Chúa uốn nắn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Chúa Giêsu sai mười hai ông này đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-04.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "thái độ nhanh nhẹn và quảng đại đáp lại lời mời gọi của Ngài",
+       "sha256": "8180cf16dea246f1d0493ff9874facef86c2a1f4ce7c644ed808a86e2c349f33",
+       "bam_dong": "146cee54f959202f427945b19998ff3e9c8f74e9"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ở với Chúa rồi mới đi",
+     "giai_thich": "Người được sai mang điều đã nhận từ Chúa, không chỉ sự bận rộn của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Và Người liền triệu tập mười hai môn đệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/066.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "họ phải sống trong sự hiện diện của Ngài trước khi đi vào thế gian",
+       "sha256": "2aa96a144d9442ed1954e2d15df5f045c98fea09f8f4bc47e32d6f8508589ef0",
+       "bam_dong": "6f2c16c8a8c9926b4474d85644356f6c6c62bd01"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai đang nghĩ mình không đủ tư cách giúp việc giáo xứ, hãy nhận một việc nhỏ trong tháng này.",
+   "su_diep": "Đừng đợi xứng đáng mới thưa vâng.",
+   "ap_dung": [
+    "Ban hành giáo mới",
+    "Giáo lý viên",
+    "Giới trẻ"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nhận không thì cho không",
+   "chu_de": "Ơn giao hoà nhưng không và đời sống trao ban",
+   "loi_chua_nen": {
+    "ref": "Mt 9, 36 – 10, 8",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "Các con đã lãnh nhận nhưng không, thì hãy cho nhưng không"
+   },
+   "luan_de": "Người biết mình được yêu lúc chưa đáng yêu sẽ trao ban mà không tính giá.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được yêu khi còn là tội nhân",
+     "giai_thich": "Đức Kitô không đợi ta tốt rồi mới chết cho ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 5, 6-11",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "trong lúc chúng ta còn là tội nhân, thì theo kỳ hẹn, Chúa Kitô đã chết vì chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068-tach-07.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Yêu nên bất chấp lầm lỗi thiếu xót",
+       "sha256": "9976890470c916de1ef13898328151458aefa2aaf5296f0bce3f0862cb0ad19b",
+       "bam_dong": "4f69940c4db7de8ad701dad2012cedc3347ef32e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ơn ấy cho ta vững lòng",
+     "giai_thich": "Đã được giao hoà khi còn thù nghịch thì càng có thể cậy trông được cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 5, 6-11",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "nếu khi chúng ta còn là thù nghịch, mà chúng ta đã được giao hoà cùng Thiên Chúa nhờ cái chết của Con Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/078.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "This truth should give us unbounded confidence in God",
+       "sha256": "24bb43280994178009d0e5851e012adb248ac4db53c77f231159f8ec76ce7e54",
+       "bam_dong": "2187ee83d159d6473f40e0c6024e9a4816da7047"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mọi sự đều là hồng ân",
+     "giai_thich": "Quên mình đã nhận thì dễ coi của cải, tài năng là riêng mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Các con đã lãnh nhận nhưng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        185,
+        185
+       ],
+       "trich": "mọi sự đều là hồng ân",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "dc480262b6fcb5fe7a69e72cfb99f6ea4c5b0bb7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/085.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Tất cả đều là do ơn ban nhưng không của Thiên Chúa",
+       "sha256": "e11e3ce6f862da5a75fbe5a78058068341cdcd68d1f82bd383099499e98d9aff",
+       "bam_dong": "fd67796b1d941852e831c2041329d24709545965"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho đi thì còn sống",
+     "giai_thich": "Giữ riêng làm đời ra tù đọng; chia sẻ làm ơn đã nhận tiếp tục sinh hoa trái.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "thì hãy cho nhưng không"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/068.md",
+       "dong": [
+        122,
+        122
+       ],
+       "trich": "nó giữ lấy riêng cho nó",
+       "sha256": "37e1744af486c4b0c9bc4059c24ea704837d98924bbd37fa4b8057cd069dac87",
+       "bam_dong": "d041da056c2027dedd3a4a412c3d646398814b51"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sống đạo trước khi truyền đạo",
+     "giai_thich": "Việc bác ái và đời sống phục vụ làm cho lời loan báo đáng tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9, 36 – 10, 8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "rao giảng rằng: “Nước Trời đã đến gần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/084.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cần phải sống đạo trước khi truyền đạo",
+       "sha256": "3dd992a7946326fdf36b9d05f69c88bcc64a7a66b5093c9782fb6975783cf783",
+       "bam_dong": "98cdcbad043e2a001a5e67ab388969b3f0c49263"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5110-A/084.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "việc truyền giáo phải đề cao và đặt trọng tâm vào những việc bác ái cụ thể",
+       "sha256": "3dd992a7946326fdf36b9d05f69c88bcc64a7a66b5093c9782fb6975783cf783",
+       "bam_dong": "6bfafa1e0348bf7047f4e2f94cde65215ab4508c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành một giờ hoặc một kỹ năng phục vụ ai đó mà không mong đáp lại.",
+   "su_diep": "Cho đi như người đã được cho.",
+   "ap_dung": [
+    "Ngày phục vụ",
+    "Đoàn thể bác ái"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5110-A/loi-chua.json",
+  "sha256": "de5fcba1f7654891b076fb585d68d7b1232be64bf272038836bc91b6c166c034",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 50,
+  "so_doc_lap": 43,
+  "van_tay": "1f3dc72529e900c91ddd13ecd7f4e09d42b0dd899b3797922c3cdc626487d11d"
+ },
+ "van_tay_nguon": "7c7d1dba13e1919c41d644e2754599832bb1c41f88cd25725d469159f40a7861",
+ "ghi_luc": "2026-12-27T04:13:31.688Z"
+}

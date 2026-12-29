@@ -1,0 +1,946 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5340-B",
+ "celebrationCode": "5340",
+ "ten_le": "Chúa nhật XXXIV Thường niên B – Chúa Giêsu Kitô, Vua vũ trụ",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Soạn từ các bài giảng thư mục 5340-B và bộ Lời Chúa năm B (Đn 7,13-14; Tv 92; Kh 1,5-8; Ga 18,33b-37). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (Chúa Kitô Vua, năm B)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5340-B/014.md",
+   "ly_do": "Bài xếp nhầm: nói về bài đọc năm C (Cl 1, Lc 23)"
+  },
+  {
+   "duong_dan": "5340-B/042.md",
+   "ly_do": "Bản trùng với 045; đã trích bản chính"
+  },
+  {
+   "duong_dan": "5340-B/047.md",
+   "ly_do": "Bản trùng với 040; đã trích bản chính"
+  },
+  {
+   "duong_dan": "5340-B/056.md",
+   "ly_do": "Bản trùng 77% với 002"
+  },
+  {
+   "duong_dan": "5340-B/058.md",
+   "ly_do": "Bản trùng 90% với 040"
+  },
+  {
+   "duong_dan": "5340-B/059.md",
+   "ly_do": "Bản trùng 97% với 081"
+  },
+  {
+   "duong_dan": "5340-B/079.md",
+   "ly_do": "Bản trùng 73% với 060"
+  },
+  {
+   "duong_dan": "5340-B/075.md",
+   "ly_do": "Chú giải tiếng Anh quá ngắn, không có ý dùng được"
+  },
+  {
+   "duong_dan": "5340-B/078.md",
+   "dong": [
+    22,
+    55
+   ],
+   "ly_do": "Phần sau là bài Lễ Mình Thánh Chúa B (Mc 14), xếp nhầm"
+  },
+  {
+   "duong_dan": "5340-B/080.md",
+   "ly_do": "Bài của Lễ Mình Máu Thánh (Xh 24, Dt 9), xếp nhầm"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vua không theo kiểu trần thế: vương quyền từ thập giá đến ngày vinh quang",
+   "chu_de": "Chúa nhật cuối năm phụng vụ, Giáo hội tuyên xưng Đức Kitô là khởi nguyên và đích điểm của lịch sử. Trước Philatô, Đức Giêsu không từ chối danh hiệu Vua nhưng làm rõ: Nước của Người không thuộc về thế gian, không dựa trên vũ lực, và chỉ hiện ra trọn vẹn khi Người được giương cao trên thập giá. Cũng chính Người là Đấng đến trong đám mây để phán xét và hoàn tất Nước Cha.",
+   "loi_chua_nen": {
+    "ref": "Ga 18,36",
+    "doan": "gospel",
+    "trich": "Nước tôi không thuộc về thế gian này"
+   },
+   "luan_de": "Đức Kitô là Vua, nhưng vương quyền của Người không đến từ sức mạnh trần thế: Người trị vì từ thập giá, sẽ đến trong vinh quang để phán xét, và Nước của Người là Nước Cha đang tới. Tuyên xưng Người là Vua là để Nước ấy được đến trong đời ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vua không ngai vàng, không binh đội",
+     "giai_thich": "Chúa Giêsu không phủ nhận mà cũng không xác nhận theo nghĩa của Philatô; Người nhắc rằng nếu Nước Người thuộc về thế gian thì thuộc hạ đã chiến đấu. Vương quyền ấy không đặt cơ sở trên sức mạnh hay bạo lực nhưng đến từ Thiên Chúa. Danh hiệu Vua mà Giáo hội dành cho Người dựa trên các chứng từ của Tin Mừng về Chúa là Chúa và là Vua.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,36",
+       "doan": "gospel",
+       "trich": "những người của tôi đã chiến đấu để tôi không bị nộp cho người Do-thái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/067.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Ngài là một vị vua không ngai vàng, không cung điện, không binh đội, không vương trượng",
+       "sha256": "5ea874278f5842de14c3ff30af490fd7f53a04b2c3531346b4586e8c1706d646",
+       "bam_dong": "5a813fe2edc0ce672e1747741daa2801171f4652"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/078.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "không đặt cơ sở trên sức mạnh hay bạo lực",
+       "sha256": "f7c4a3ee247232c40536597144048f027cb297b1cb0e66fef039320552802838",
+       "bam_dong": "bdbb52a051fe3317a170a157dfe9949c7b0a2f13"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "440, 446-451, 668-672, 783, 786, 908, 2105, 2628",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vua trị vì từ thập giá",
+     "giai_thich": "Nước Người không thuộc trật tự trần thế nên Người là Vua phổ quát, Đấng quy tụ mọi sự về một mối khi bị treo lên. Thập giá là ngai vàng, mão gai là triều thiên, cạnh sườn bị đâm thủng là nguồn suối tình yêu tuôn tràn cho nhân loại.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,5",
+       "doan": "secondReading",
+       "trich": "Người đã dùng máu Người mà rửa chúng ta sạch mọi tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/053.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người là Vua phổ quát vì Nước Người chẳng thuộc trật tự trần thế",
+       "sha256": "b822a7b381f0894eb3daec57dd7b2ac4aff767c3cf48b6218e501e4a1d439d8e",
+       "bam_dong": "e5be62d9e937e878a2799c62467486dbcbcc8ecc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/055.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "một vị vua dùng thập giá ngai vàng, mão gai làm triều thiên",
+       "sha256": "241061469f9f375e6024cba98c18deb88569f758630e87e90d2e0412821e6d16",
+       "bam_dong": "4772642f661c6f209183578a0d0c8a583a154b51"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/078.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Người kéo lên với Người cả nhân loại",
+       "sha256": "f7c4a3ee247232c40536597144048f027cb297b1cb0e66fef039320552802838",
+       "bam_dong": "a021932052b2090239787efb6553a02b59a4f0d4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vua đến trong đám mây để phán xét",
+     "giai_thich": "Bài đọc I và II cùng nói về Đấng đến trong đám mây và được trao quyền năng vĩnh cửu. Ngày Người đến không để chúng ta sợ hãi mà để chúng ta sẵn sàng, vì tình yêu và lòng thương xót của Chúa Cha ở trung tâm Vương quốc.",
+     "kinh_thanh": [
+      {
+       "ref": "Đn 7,14",
+       "doan": "firstReading",
+       "trich": "quyền năng của Ngài là quyền năng vĩnh cửu, không khi nào bị cất mất"
+      },
+      {
+       "ref": "Kh 1,7",
+       "doan": "secondReading",
+       "trich": "Kìa, Người đến trong đám mây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đức Giêsu không nói để chúng ta sợ hãi ngày cuối cùng đó, mà chỉ để chúng ta sẵn sàng cho ngày đó",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "d021596a370b7e22da93ba4bebdd9558264bca4a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "678-679, 1001, 1038-1041",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nước Cha trị đến",
+     "giai_thich": "Tôn kính Vua không phải là dâng hương hay tung hô, nhưng là nghe tiếng Chúa và điều chỉnh đời sống cá nhân, gia đình, nghề nghiệp, xã hội theo Lời Người. Người chỉ làm vua theo mức độ chúng ta sống theo chân lý của Người, và đó là cách cầu xin cho Nước Cha trị đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,6",
+       "doan": "secondReading",
+       "trich": "đã làm cho chúng ta trở nên vương quốc và tư tế của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/057.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Tôn kính Đức Kitô Vua, không phải là dâng hương",
+       "sha256": "e57aa9d61b3bfedaa5d0c4d76d4907d4f97580560383eb95409315a80df4feb1",
+       "bam_dong": "d24fc52a009aa0280f876821643830a72c1b870c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/065.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ngài chỉ làm vua theo mức độ chúng ta sống theo chân lý của Ngài mà thôi",
+       "sha256": "73e10ce5f9ff6f619c5e585ff67e28b7933defeb9fdb50bae03e8ea99a3ce864",
+       "bam_dong": "3a730458fd13e4d69bab2f4795f755cb6ec7512a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2816-2821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Đn 7,13-14) và II (Kh 1,5-8) cho thấy Con Người đến trong đám mây, được trao quyền năng vĩnh cửu, và Đấng Alpha và Ômêga; Tin Mừng (Ga 18,33b-37) cho thấy Vương quyền ấy đang được thể hiện nơi Đức Giêsu bị xét xử. Ba bài đọc cùng khẳng định: Vua ấy trị vì bằng thập giá và sẽ đến trong vinh quang.",
+   "su_diep": "Đức Kitô là Vua của chúng ta không bằng quyền lực trần thế mà bằng thập giá; ai tin thì để Nước của Người đến trong đời mình.",
+   "ap_dung": [
+    "Đặt trước mặt Chúa một lĩnh vực trong đời sống (gia đình, nghề nghiệp, tiền bạc) và hỏi: ở đó ai đang là vua?",
+    "Cuối tuần dành vài phút nghe lại Tin Mừng Chúa nhật và điều chỉnh một thói quen theo Lời Chúa.",
+    "Thêm vào kinh tối câu: Nước Cha trị đến, bắt đầu từ nhà con."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Làm vua là làm chứng cho sự thật",
+   "chu_de": "Đức Giêsu nói rõ mình sinh ra để làm chứng về Chân lý, và ai thuộc về Chân lý thì nghe tiếng Người. Sự thật ấy không phải tri thức thuần lý mà là chính thực tại của Thiên Chúa là tình yêu cứu độ, được tỏ ra trọn vẹn trên thập giá. Làm chứng cho sự thật là việc của mọi người tin, đòi hỏi sống trung thực dù phải lội ngược dòng.",
+   "loi_chua_nen": {
+    "ref": "Ga 18,37",
+    "doan": "gospel",
+    "trich": "chỉ để làm chứng về Chân lý"
+   },
+   "luan_de": "Vương quyền của Đức Giêsu là làm chứng cho sự thật bằng đời sống và cái chết. Ai đứng về phía sự thật thì nghe tiếng Người, và người môn đệ làm chứng bằng chính lối sống trung thực.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự thật là tình yêu cứu độ",
+     "giai_thich": "Philatô hỏi sự thật là gì, Chúa trả lời bằng chính việc Người đang làm: vô tội mà cam chịu chết vì yêu thương. Theo Tin Mừng Gioan, sự thật không phải tri thức thuần lý mà là thực tại của Thiên Chúa đến trong con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,37",
+       "doan": "gospel",
+       "trich": "Tôi sinh ra và đến trong thế gian này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/068.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Sự thật là như thế. Đó là tình yêu cứu độ.",
+       "sha256": "5bc51a55a597466f3ac043c5929e10602ed5dd46f552514dce4fb869de7753e8",
+       "bam_dong": "7b9a6f48aad958febf08ac3b2772369691755318"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/060.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nó là thực tại của Thiên Chúa đến trong con người",
+       "sha256": "7103a250dc4b72eace58af0ee00c495dbe339ff53e476f5c9ae18e069fcf7ed3",
+       "bam_dong": "cc1846d8a47023e7eb0ee8c052f37a159594e3ed"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ai thuộc về sự thật thì nghe tiếng Người",
+     "giai_thich": "Thần dân của Vua này là những ai nghe tiếng Chúa và đặt niềm tin nơi Lời Người. Điều ngăn ta nghe là nỗi sợ sự thật, như Philatô muốn giữ ghế hơn là cứu người vô tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,37",
+       "doan": "gospel",
+       "trich": "Ai thuộc về Chân lý thì nghe tiếng Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/057.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chúa cai trị những người nghe tiếng Chúa",
+       "sha256": "e57aa9d61b3bfedaa5d0c4d76d4907d4f97580560383eb95409315a80df4feb1",
+       "bam_dong": "a9be9d7a84e103d791abcdaf18525937f2190f7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/064.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúng ta không nghe được tiếng Chúa, chỉ vì ta sợ sự thật",
+       "sha256": "029d2bb81ecb0e754c090473abaec4a8070e4b5ac2e7161b5899682783ac5e20",
+       "bam_dong": "a6ed2f5c2689035b93725111b3212a57df0e891d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm chứng bằng cả đời và bằng cái chết",
+     "giai_thich": "Chúa Giêsu làm chứng bằng cuộc sống rồi bằng cái chết, vì những giá trị Người đề cao chính là nguyên nhân của cái chết ấy. Kitô hữu cũng phải đi vào lối sống hy sinh mới thành chứng nhân thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,5",
+       "doan": "secondReading",
+       "trich": "là chứng tá trung thành, là trưởng tử kẻ chết, là thủ lãnh các vua trần thế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/065.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Làm chứng cho sự thật bằng cuộc sống của mình, Ngài lại càng làm chứng hơn nữa bằng cái chết",
+       "sha256": "73e10ce5f9ff6f619c5e585ff67e28b7933defeb9fdb50bae03e8ea99a3ce864",
+       "bam_dong": "4aa8872fc6820a883c2225330ffd1bad01d02efc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/053.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Đức Kitô đã lấy cái chết để làm chứng",
+       "sha256": "b822a7b381f0894eb3daec57dd7b2ac4aff767c3cf48b6218e501e4a1d439d8e",
+       "bam_dong": "7b690ab7819d45cabc685ddfb74e2675d2f2015b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống trung thực là lội ngược dòng",
+     "giai_thich": "Giữa xã hội đầy lừa lọc, người sống trung thực và yêu thương sẽ bị coi là không giống ai, nhưng chính việc lội ngược dòng ấy là thánh giá hằng ngày. Theo Chúa đòi hỏi một lập trường dứt khoát, không có chỗ cho lối trung lập.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,37",
+       "doan": "gospel",
+       "trich": "Ai thuộc về Chân lý"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/068.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "một người sống trung thực, chân thành, bác ái, yêu thương giữa một xã hội đầy dẫy những lừa lọc",
+       "sha256": "5bc51a55a597466f3ac043c5929e10602ed5dd46f552514dce4fb869de7753e8",
+       "bam_dong": "a0558d9db3c48ad1145fa6434f8a4ffcf25d8cde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/068.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Không thể có trung lập giữa không và có",
+       "sha256": "5bc51a55a597466f3ac043c5929e10602ed5dd46f552514dce4fb869de7753e8",
+       "bam_dong": "4c51d789ab4f2c146bdbfc85349f2c7c5a4a64e0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Ga 18,33b-37) là nơi duy nhất Chúa nói rõ mình đến để làm chứng về Chân lý; Bài đọc II (Kh 1,5) gọi Người là chứng tá trung thành, cho thấy làm chứng là con đường dẫn tới vương quyền.",
+   "su_diep": "Thuộc về Vua Giêsu là đứng về phía sự thật và sống trung thực, dù phải lội ngược dòng.",
+   "ap_dung": [
+    "Chọn một việc trong tuần mà sự thật làm ta thiệt thòi và nói điều đúng một cách nhẹ nhàng.",
+    "Cuối ngày hỏi: hôm nay tôi có lời nào không thật, có né tránh sự thật nào vì sợ?"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vị Vua phục vụ: quyền bính đích thực là phục vụ",
+   "chu_de": "Vua trần thế có ngai vàng, cung điện, quân đội; Vua Giêsu sinh ra nơi máng cỏ, không nơi gối đầu và chết trên thập giá. Nét đặc sắc của vương quyền ấy là phục vụ: hầu bàn, rửa chân, hiến mạng. Ai tuyên xưng Người là Vua cũng phải sống tinh thần phục vụ, và gặp Vua nơi người nghèo.",
+   "loi_chua_nen": {
+    "ref": "Ga 18,36",
+    "doan": "gospel",
+    "trich": "Nước tôi không thuộc về thế gian này"
+   },
+   "luan_de": "Đức Kitô làm vua bằng cách cúi xuống phục vụ đến hiến mạng sống; vì thế tuyên xưng Người là Vua là nhận lấy tinh thần phục vụ, nhất là đối với người nghèo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vua không giống ai",
+     "giai_thich": "Vua trần thế nắm mọi quyền hành, dễ trở thành độc tài. Đức Kitô là Vua vũ trụ được Chúa Cha trao mọi quyền năng nhưng đã sống như người tôi tớ phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,36",
+       "doan": "gospel",
+       "trich": "Nước tôi không thuộc về thế gian này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/067.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "nhà vua dễ trở thành độc tài",
+       "sha256": "5ea874278f5842de14c3ff30af490fd7f53a04b2c3531346b4586e8c1706d646",
+       "bam_dong": "1e6167875ad7f09aab04f4b047bb964450e6568f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/055.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài đã sống như một người tôi tớ phục vụ",
+       "sha256": "241061469f9f375e6024cba98c18deb88569f758630e87e90d2e0412821e6d16",
+       "bam_dong": "cf2b4e5af20d0530649ffb8395bffc0021541ed5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quyền bính đích thực là phục vụ",
+     "giai_thich": "Nét đặc sắc của vương quyền nơi Người là tinh thần phục vụ: Người đến để phục vụ và hiến mạng, sống giữa anh em như kẻ hầu bàn, cúi xuống rửa chân. Ai muốn làm lớn thì hãy làm tôi tớ cho mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,5",
+       "doan": "secondReading",
+       "trich": "Đấng đã yêu thương chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/055.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Quyền bính đích thực đồng nghĩa với phục vụ và phục vụ cho đến hy sinh mạng sống.",
+       "sha256": "241061469f9f375e6024cba98c18deb88569f758630e87e90d2e0412821e6d16",
+       "bam_dong": "088ad40970af795c3ae2a0980ad486d70a5b7b40"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/067.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "ai trong các con muốn làm lớn, thì hãy trở nên rốt hết và làm tôi tớ cho mọi người",
+       "sha256": "5ea874278f5842de14c3ff30af490fd7f53a04b2c3531346b4586e8c1706d646",
+       "bam_dong": "68c76a26411aa9db0e703d990e546ad9a9052f1c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thập giá là ngai vàng",
+     "giai_thich": "Vương quyền không cần lực lượng để thiết lập, vũ lực để cai trị, quân sự để bảo tồn. Nước Người trải dài trong không gian và thời gian nhờ tình yêu hiến thân.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,5",
+       "doan": "secondReading",
+       "trich": "Người đã dùng máu Người mà rửa chúng ta sạch mọi tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/053.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Chẳng cần đến lực lượng để mà thiết lập, chẳng cần đến vũ lực để mà cai trị",
+       "sha256": "b822a7b381f0894eb3daec57dd7b2ac4aff767c3cf48b6218e501e4a1d439d8e",
+       "bam_dong": "6279250da1b89b547ce3c28ef285db1f84736b81"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/067.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nét đặc sắc của vương quyền nơi Ngài chính là tinh thần phục vụ",
+       "sha256": "5ea874278f5842de14c3ff30af490fd7f53a04b2c3531346b4586e8c1706d646",
+       "bam_dong": "3fdd5ed7e7a6735e8ea6f7252bbe192044304f08"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gặp Vua nơi người nghèo",
+     "giai_thich": "Vua vinh quang phán rằng điều làm cho người nhỏ nhất là làm cho chính Người. Muốn tìm thấy Vua, cần tìm nơi người nghèo ta gặp; không thể nhận mình ở trong Vương quốc mà vẫn khinh rẻ người nghèo hay gây oán thù.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 25,40",
+       "qua": {
+        "duong_dan": "5340-B/081.md",
+        "dong": [
+         33,
+         33
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/081.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Vua vinh quang phán",
+       "sha256": "092c94245f80f4278ed08572daf1855cabf5b92f4758317b7200d1af30245cac",
+       "bam_dong": "9d68eed5e1d70f2cefbba9731bd0d1ae955d4ae1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/053.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "càng không thể nhận mình sống trong Vương Quốc Đức Kitô khi mà cuộc sống chung riêng vẫn gây ra những oán thù",
+       "sha256": "b822a7b381f0894eb3daec57dd7b2ac4aff767c3cf48b6218e501e4a1d439d8e",
+       "bam_dong": "41655cdf4db23500f556dac7a4775679a2b95013"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (Kh 1,5-6) tuyên xưng Đấng đã yêu thương và rửa sạch tội chúng ta bằng máu mình, cho thấy vương quyền là hiến thân; Tin Mừng trình bày Vua ấy trong tư cách bị cáo, không binh đội.",
+   "su_diep": "Vua của chúng ta cai trị bằng cách phục vụ; ai thuộc về Người cũng được mời cúi xuống phục vụ.",
+   "ap_dung": [
+    "Chọn một việc phục vụ thầm lặng trong gia đình hay giáo xứ tuần này, không cần ai biết.",
+    "Dành một lần thăm hay giúp một người nghèo như đang gặp chính Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vua của tâm hồn: thống trị bằng tình yêu",
+   "chu_de": "Đức Giêsu là Vua vũ trụ nhưng cũng là Vua của từng tâm hồn. Người không áp đặt mà mời gọi, và chỉ làm được điều Người muốn nơi ta nếu ta tự do cộng tác. Tôn Người làm vua tâm hồn là nhường quyền làm chủ, phó thác và mời Người đến cư ngụ để nhìn thấy Người nơi những người quanh ta.",
+   "loi_chua_nen": {
+    "ref": "Kh 1,6",
+    "doan": "secondReading",
+    "trich": "đã làm cho chúng ta trở nên vương quốc và tư tế của Thiên Chúa"
+   },
+   "luan_de": "Vua Giêsu cai trị bằng tình thương, không bằng quyền lực. Người cần sự tự do cộng tác của ta để làm vua tâm hồn ta, và ta đáp lại bằng phó thác và để Người sống trong mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dùng tình thương chứ không dùng quyền lực",
+     "giai_thich": "Các vua khác cai trị bằng quyền lực, Đức Kitô dùng tình thương như mục tử tốt lành biết rõ từng con chiên và hy sinh vì chiên. Quyền lực của Người là quyền lực của tình thương và sức mạnh của tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,11-16",
+       "qua": {
+        "duong_dan": "5340-B/072.md",
+        "dong": [
+         37,
+         37
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/072.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "để cai trị, các vua khác dùng quyền lực, còn Ngài dùng tình thương",
+       "sha256": "3a6408ffad0c72794c0472c2a3faf957d47939ec8a9c0c98edd15738bc05e0df",
+       "bam_dong": "d24f3ff51e3d5f30f674fb42e82c2800e75f2131"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/081.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Quyền lực của Người là quyền lực của tình thương",
+       "sha256": "092c94245f80f4278ed08572daf1855cabf5b92f4758317b7200d1af30245cac",
+       "bam_dong": "d2a07616fa25e57bc687a01e9053791d2c090310"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người mời gọi, không áp đặt",
+     "giai_thich": "Thần tượng chỉ huy bằng sợ hãi, mang lại áp bức; Đức Kitô mời gọi bằng tình yêu, mang lại tự do và sự sống. Vì thế Người có làm được điều tốt cho ta hay không còn tùy sự tự do chấp nhận và cộng tác của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,37",
+       "doan": "gospel",
+       "trich": "Ai thuộc về Chân lý thì nghe tiếng Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/069.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Các thần tượng chỉ huy; Đức Kitô mời gọi.",
+       "sha256": "846b8fca1179d155af8a8798aff31a7b1f7c5bb287556288fd4536ad9439a185",
+       "bam_dong": "3721535c38e3ac35bf7bd0e5069061760b1a96cd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/072.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "còn tùy thuộc vào sự tự do chấp nhận và sự tự nguyện cộng tác của chúng ta",
+       "sha256": "3a6408ffad0c72794c0472c2a3faf957d47939ec8a9c0c98edd15738bc05e0df",
+       "bam_dong": "fd53925b41e74805884feb1ac3fb4a82ec5f3e0e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhường quyền làm chủ và phó thác",
+     "giai_thich": "Tôn Người làm vua tâm hồn là ý thức Người hiện diện, yêu thương và toàn năng, rồi nhường quyền làm chủ bản thân cho Người, phó thác vận mệnh và sống bình an vì mọi sự sẽ nên ích lợi cho người yêu mến Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,28",
+       "qua": {
+        "duong_dan": "5340-B/072.md",
+        "dong": [
+         53,
+         53
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/072.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "ta nhường quyền làm chủ bản thân ta cho Ngài",
+       "sha256": "3a6408ffad0c72794c0472c2a3faf957d47939ec8a9c0c98edd15738bc05e0df",
+       "bam_dong": "a1a8a9801bc66d3abb677fb064bf122e4056b7bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/072.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Thiên Chúa làm cho mọi sự phối hợp lại thành ích lợi cho những ai yêu mến Người",
+       "sha256": "3a6408ffad0c72794c0472c2a3faf957d47939ec8a9c0c98edd15738bc05e0df",
+       "bam_dong": "c0b7848a02f5159ef04ac67cdd8e767bbd4a2646"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mời Chúa đến cư ngụ và nhìn thấy Người nơi tha nhân",
+     "giai_thich": "Để quy tắc sống của Chúa trở thành quy tắc của ta, ta cần mời Người đến cư ngụ trong mình và để Người hướng dẫn ta nhìn thấy Người nơi những người quanh ta. Vua cả vũ trụ làm vua cõi lòng từng Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 1,6",
+       "doan": "secondReading",
+       "trich": "đã làm cho chúng ta trở nên vương quốc và tư tế của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/062.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúng ta cần mời gọi Chúa Kitô đến cư ngụ trong chúng ta",
+       "sha256": "e628814c172e1145d5ea365aa05d246c96357527cfb4ef79a4ab0c27cf5305fa",
+       "bam_dong": "a4b004d1c988cfed2ff7e5fc08f5c54c9eb53702"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/064.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "làm vua tiểu vũ trụ là cõi lòng từng Kitô hữu",
+       "sha256": "029d2bb81ecb0e754c090473abaec4a8070e4b5ac2e7161b5899682783ac5e20",
+       "bam_dong": "3def86e56e9df8f8e3512a4a4733673380a3fe40"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II nhắc rằng Đức Kitô đã yêu thương ta và làm cho ta nên vương quốc, tư tế; Tin Mừng cho thấy Vua ấy không dùng quân lính nhưng làm chứng cho chân lý, nên chỗ cai trị của Người là tâm hồn.",
+   "su_diep": "Hãy để Đức Kitô làm vua cõi lòng mình: Người chỉ cai trị bằng tình yêu, và chờ ta tự do đáp lời.",
+   "ap_dung": [
+    "Mỗi sáng dâng một việc cụ thể trong ngày cho Chúa và xin Người làm chủ việc ấy.",
+    "Cầu nguyện phó thác: nói với Chúa một điều ta đang lo và trao cho Người quyết định."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Philatô và chúng ta: ai đang bị xét xử?",
+   "chu_de": "Trong cảnh Tin Mừng người bị xét xử là Đức Giêsu, nhưng dần dần chính Philatô mới là người bị xét xử: ông biết Người vô tội mà vì sợ áp lực vẫn phó nộp. Mỗi người chúng ta cũng đang bị xét xử mỗi ngày qua những chọn lựa nhỏ, và không có chỗ cho thái độ trung lập.",
+   "loi_chua_nen": {
+    "ref": "Ga 18,33",
+    "doan": "gospel",
+    "trich": "Ông có phải là Vua dân Do-thái không?"
+   },
+   "luan_de": "Phiên tòa của Philatô là tấm gương: ai sợ mất địa vị thì phó nộp sự thật. Phán xét xảy ra mỗi ngày và Chúa không để ta sợ ngày cuối mà để ta sẵn sàng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người bị cáo trở thành người xét xử",
+     "giai_thich": "Chính Philatô thấy Đức Giêsu vô tội, nhưng bị áp lực của các lãnh đạo tôn giáo nên thỏa hiệp: cho đánh đòn, thả Baraba rồi trao Người đi. Sự hèn nhát của ông đối lập với sự can đảm thinh lặng của Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,35",
+       "doan": "gospel",
+       "trich": "Nhân dân ông cùng các thượng tế đã trao nộp ông cho ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Giờ đây Philatô là người bị xét xử.",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "376e87eab44e6a293bce2c76ad77b4234c4c2e35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Sự hèn nhát của Philatô tương phản với sự can đảm thinh lặng của Đức Giêsu.",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "0ace7a19cffbc9ecaa40d0eb0aced5d8644bb333"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sợ sự thật để giữ ghế",
+     "giai_thich": "Ta không nghe được tiếng Chúa vì sợ sự thật, sợ nói thật, sợ sống thật, như Philatô giữ ghế hơn cứu người vô tội. Ngày nay các nhà lãnh đạo, và cả chúng ta, cũng bị những áp lực tương tự.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,37",
+       "doan": "gospel",
+       "trich": "Ai thuộc về Chân lý thì nghe tiếng Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Philatô đã sớm thấy rằng Đức Giêsu vô tội",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "10fc50e78e5498368422d1047e2ae16eb5d33d5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Ngày nay các nhà lãnh đạo chính trị thường bị những áp lực tương tự",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "e123cf69466a3c31c4114e62442271bcc2048a26"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không có thái độ trung lập",
+     "giai_thich": "Bằng thái độ với sự thật và công lý, ta tuyên bố mình đứng về phía Đức Kitô hay đi theo con đường trốn tránh. Không thể nhận mình là dân của Vua Kitô mà lối sống cá nhân và gia đình lại nghiêng theo lối sống thế tục.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 18,36",
+       "doan": "gospel",
+       "trich": "nước tôi không thuộc chốn này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Không thể có thái độ trung lập.",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "3f7f8086dd59ba7b9ea66df8f3bf596b6e40bc57"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/053.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Không thể nhận mình là dân của Vua Kitô trong khi cuộc sống cá nhân và gia đình lại nghiêng theo lối sống thế tục",
+       "sha256": "b822a7b381f0894eb3daec57dd7b2ac4aff767c3cf48b6218e501e4a1d439d8e",
+       "bam_dong": "883cffa04170547640226f0d35abd5be9eef25eb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phán xét mỗi ngày và chọn phe",
+     "giai_thich": "Phán xét xảy ra ngay bây giờ, trong những điều nhỏ mỗi ngày. Chúa không muốn ta sợ ngày cuối cùng mà muốn ta sẵn sàng, và câu hỏi còn lại là ta ở về phía nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Đn 7,13",
+       "doan": "firstReading",
+       "trich": "Con Người đến trong đám mây trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/071.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Phán xét xảy ra ngay bây giờ.",
+       "sha256": "b71d007661f4e4313918523da093dd58958e9cf295ef324605a8373e6900e079",
+       "bam_dong": "410e6e944d51ee226e93ba5eba57ba61d04ec1d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5340-B/070.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta ở về phía nào?",
+       "sha256": "28f9c18459c1f2b9998ce14399c40f73ddd5be70b9d6a7cb4dbb3b9c72e6bb55",
+       "bam_dong": "927ed6c296f2de046fde2bb2c51668ff64f516a1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Đn 7,13-14) cho thấy Con Người nhận quyền phán xét và vương quốc vĩnh cửu; Tin Mừng đảo ngược cảnh ấy: Vua đứng làm bị cáo trước Philatô, và qua đó ai đứng trước Người cũng bị đặt vào chọn lựa.",
+   "su_diep": "Đức Kitô đứng trước tòa để ta phải chọn: theo sự thật như Người hay trốn tránh như Philatô.",
+   "ap_dung": [
+    "Nhớ lại một lần ta im lặng hoặc nhượng bộ vì sợ mất lòng, và xin Chúa sức mạnh lần sau.",
+    "Mỗi tối xét mình: hôm nay tôi chọn theo sự thật hay theo sự an toàn?"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5340-B/loi-chua.json",
+  "sha256": "c9e36cfb7e513d766cbd55770eb6a88641f7b0ddcc51f13c341bef433e0b7ae7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 58,
+  "so_doc_lap": 54,
+  "van_tay": "5fb9cc3964f98585a06358d935ca61b35bde284778ae53dac0be1d31ed01cc42"
+ },
+ "van_tay_nguon": "0a4dae42ffe5db1505459d81e90591c26181d03e8ee8dfa1e2b4392193a3eb47",
+ "ghi_luc": "2026-12-22T09:19:38.951Z"
+}

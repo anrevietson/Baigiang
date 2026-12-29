@@ -1,0 +1,678 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5313-I-II",
+ "celebrationCode": "5313",
+ "ten_le": "Thứ Ba tuần XXXI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc I của cả hai năm chỉ có chú giải tiếng Anh ngắn. Chuyện kể cụ thể không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5230-C/001.md",
+   "ly_do": "Ngoài thư mục 5313-I-II"
+  },
+  {
+   "duong_dan": "5313-I-II/001.md",
+   "dong": [
+    24,
+    24
+   ],
+   "ly_do": "Chuyện người cha thợ mộc"
+  },
+  {
+   "duong_dan": "5313-I-II/003.md",
+   "dong": [
+    16,
+    22
+   ],
+   "ly_do": "Chuyện tiên tri Êlisê"
+  },
+  {
+   "duong_dan": "5313-I-II/007.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện nữ tu Đại Hàn"
+  },
+  {
+   "duong_dan": "5313-I-II/008.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Trích dẫn về thuốc phiện"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chọn Chúa trên hết mọi sự",
+   "chu_de": "“Ghét cha mẹ” nghĩa là đặt Chúa lên trên mọi tình yêu khác.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,26",
+    "doan": "gospel",
+    "trich": "thì không thể làm môn đệ Ta"
+   },
+   "luan_de": "Lời đòi hỏi gắt gao của Chúa không chống lại gia đình mà đặt thứ tự tình yêu: Chúa trước hết, vì Chúa không ganh tị với con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "“Ghét” là yêu ít hơn",
+     "giai_thich": "Cách nói ngoa của người Do Thái: ai yêu Chúa ít hơn cha mẹ thì không xứng làm môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,26",
+       "doan": "gospel",
+       "trich": "thì không thể làm môn đệ Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "phải hiểu chữ ghét đây có nghĩa là ít hơn",
+       "sha256": "c14c9a76e74d3406cf47e94aaa41ce34f9a67cde1191258ff0c35f1819059738",
+       "bam_dong": "416736724517daafe63338edc059cb0a73c4dc72"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đặt mọi sự dưới tình yêu Chúa",
+     "giai_thich": "Dứt bỏ không phải cắt đứt, mà là đặt tất cả dưới tình yêu dành cho Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "động từ dứt bỏ Chúa dùng ở đây không có nghĩa là cắt đứt, nhưng có nghĩa là đặt để tất cả dưới tình yêu dành cho Chúa",
+       "sha256": "4f46474182f64fecb2766847109ab9fa17b0d5ae785fa480137a61a1f5853f14",
+       "bam_dong": "df14e3e898fe62ea0cdbc02086d96c951a7d434f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa không ganh tị",
+     "giai_thich": "Thiên Chúa là bạn của sự sống, không ganh tị khi con người được điều tốt lành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiên Chúa là bạn của sự sống, bạn của con người, chắc chắn Ngài không ganh tị với con người",
+       "sha256": "4f46474182f64fecb2766847109ab9fa17b0d5ae785fa480137a61a1f5853f14",
+       "bam_dong": "00176b7031b7a20c207a221a227c1ad8ff15ac94"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vì Ngài là Thiên Chúa",
+     "giai_thich": "Chúa đòi hỏi đến mức đó vì Ngài là chính Thiên Chúa; làm vì Ngài là làm vì Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Sở dĩ Chúa Giêsu đòi hỏi đến mức đó, vì Ngài là chính Thiên Chúa",
+       "sha256": "b44ad1c7c243ba60c755ffe194bc39b0c364de3bf3694fd8f6da55dfa8a79ea1",
+       "bam_dong": "2514533cffd663c777e67dfc6a0b02a8ca440286"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nước Trời là giá trị tuyệt đối",
+     "giai_thich": "Nước Trời vượt xa mọi giá trị chính đáng của trần gian.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/009.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Nước trời là giá trị tuyệt đối vượt xa mọi giá trị chính đáng của trần gian",
+       "sha256": "b44ad1c7c243ba60c755ffe194bc39b0c364de3bf3694fd8f6da55dfa8a79ea1",
+       "bam_dong": "e8703f52ffdbd59d9d8d4abde550e04232a4c060"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,25-27.33, chung cho năm I và II.",
+   "su_diep": "Chúa trước hết, các tình yêu khác sau và nhờ đó trọn vẹn.",
+   "ap_dung": [
+    "Xét xem điều gì đang đứng trước Chúa trong lòng mình."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vác thập giá mỗi ngày theo Chúa",
+   "chu_de": "Không vác thập giá thì không thể làm môn đệ; nhưng ta vác theo sau Chúa và nhờ ơn Ngài.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,27",
+    "doan": "gospel",
+    "trich": "Còn ai không vác thập giá mình mà theo Ta, thì không thể làm môn đệ Ta"
+   },
+   "luan_de": "Thập giá là cuộc đấu tranh để từ bỏ điều cản trở lòng mến Chúa; ta không vác một mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thập giá thì không là môn đệ",
+     "giai_thich": "Chúa cứu chuộc bằng thập giá nên cuộc sống không thập giá không phải của môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,27",
+       "doan": "gospel",
+       "trich": "Còn ai không vác thập giá mình mà theo Ta, thì không thể làm môn đệ Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/004.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "nếu cuộc sống nào không có thập giá, hay chối bỏ thập giá, thì cuộc sống ấy không phải là cuộc sống của người môn đệ",
+       "sha256": "2710c693818ffdbdd0e892868346b0b6911cf6880672f3c01c90bcf1c22a8952",
+       "bam_dong": "b31e5fc0c6b59cdd9c2c7ed68fae53e2e6c2fd1c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vác mỗi ngày",
+     "giai_thich": "Thập giá hằng ngày gợi cảnh tử tội vác gỗ tới Núi Sọ; môn đệ sẵn sàng bỏ mọi sự.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đi theo Ngài, làm môn đệ Ngài, là vác thập giá mỗi ngày mà đi theo",
+       "sha256": "7a5a425c5da1c32be21d97ce931649c7cc17011a1f00a3ddf4947989a863753c",
+       "bam_dong": "fd424ef576f7579afba0a8bbd12757656879cf8a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thập giá là đấu tranh",
+     "giai_thich": "Thập giá chính là cuộc đấu tranh bỏ điều cản trở lòng mến Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đấu tranh để từ bỏ những gì làm cản trở lòng chúng ta yêu mến Chúa trên hết",
+       "sha256": "b44ad1c7c243ba60c755ffe194bc39b0c364de3bf3694fd8f6da55dfa8a79ea1",
+       "bam_dong": "a626b5336b8cd34bf293bdfa685223fae54aef37"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vác theo sau Chúa",
+     "giai_thich": "Muốn vác nhẹ nhàng, hãy vác theo sau Chúa để học cách của Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "hãy vác theo sau Chúa để học biết cách vác của Ngài",
+       "sha256": "b44ad1c7c243ba60c755ffe194bc39b0c364de3bf3694fd8f6da55dfa8a79ea1",
+       "bam_dong": "ea7bbcf694fabf7aba8c3415b05349dd4d4cabf0"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhờ ơn Ngài",
+     "giai_thich": "Sống đạo là sống trong Chúa Kitô; chỉ với ơn Ngài ta mới đủ sức theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chỉ với ơn Ngài, chúng ta mới đủ sức bước theo Ngài",
+       "sha256": "7a5a425c5da1c32be21d97ce931649c7cc17011a1f00a3ddf4947989a863753c",
+       "bam_dong": "61b89884f32473909df9f7e00965cd69eec606ae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,27.",
+   "su_diep": "Thập giá của ta nằm sau thập giá của Chúa.",
+   "ap_dung": [
+    "Chấp nhận một khó khăn hôm nay như thập giá nhỏ."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Suy tính trước và bền chí đến cùng",
+   "chu_de": "Hai dụ ngôn xây tháp và đi đánh giặc: theo Chúa cần suy tính kỹ rồi kiên trì.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,28",
+    "doan": "gospel",
+    "trich": "trước tiên không ngồi tính toán phí tổn cần thiết"
+   },
+   "luan_de": "Theo Chúa là quyết định quan trọng, được tự do nhưng phải bền chí; nhìn bằng con mắt vui tươi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khôn ngoan suy tính",
+     "giai_thich": "Theo Chúa đòi hỏi nhiều nên cần suy tính và kiên trì kẻo bỏ cuộc.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,28",
+       "doan": "gospel",
+       "trich": "trước tiên không ngồi tính toán phí tổn cần thiết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/004.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "cần phải khôn ngoan suy tính và kiên trì đến cùng kẻo bỏ cuộc",
+       "sha256": "2710c693818ffdbdd0e892868346b0b6911cf6880672f3c01c90bcf1c22a8952",
+       "bam_dong": "4c6ec2c70649adc38d6d2984f4dac9bbe4d5a10e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xét khả năng của mình",
+     "giai_thich": "Cần xem xét sáng suốt khả năng của mình để biết có thể đi tới đích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Cần xem xét sáng suốt những khả năng của mình để biết có thể đi tới đích không",
+       "sha256": "8f4de8d48cd3655c2d1046ba54c9e0e8b3fc10915f491c1598f4c071f2c6fd1e",
+       "bam_dong": "7e0c717c90c1033230ce31c534e914a77e5088ab"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quyết tâm đến cùng",
+     "giai_thich": "Thái độ dứt khoát và quyết tâm mới làm ta xứng danh Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chỉ thái độ dứt khoát chọn lựa và quyết tâm theo đuổi đến cùng mới thực sự làm chúng ta xứng danh Kitô",
+       "sha256": "db5a9ed30271e2e9fe2c14f362c565193edc07a0cb12af22c6dadcea38387e19",
+       "bam_dong": "7aa342dcdc387eba2cb53117cdc8bff1d0a5e189"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ bỏ để làm ích cho người nhỏ bé",
+     "giai_thich": "Từ bỏ không phải chôn giấu mà làm ích cho người nghèo hèn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Từ bỏ ở đây không có nghĩa là chôn dấu đi hay sử dụng nó theo sở thích của mình, nhưng là làm ích cho người khác",
+       "sha256": "b8f102b0bca7bcff1f2f957d0aaa2e45253b6da2be513fea8f215e6f5d705b37",
+       "bam_dong": "30a1bef8ac0c115c337b2ae16680de4263537608"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhìn bằng mắt vui tươi",
+     "giai_thich": "Ai thấy màu sắc vui tươi ngay cả trong mất mát thì đôi mắt tâm linh còn tốt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Nếu chúng ta thấy những mầu sắc vui tươi phấn khởi, ngay cả trong những hoàn cảnh thương tâm",
+       "sha256": "9fdbf61cb4c34c8357cc5144bedd34aaa6b0674eed17a4fee25f96ecf3244265",
+       "bam_dong": "6a6da73462ad31b757bf04dec1d650421e1fd4e4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,28-33.",
+   "su_diep": "Tính kỹ rồi bước đi, không quay lại.",
+   "ap_dung": [
+    "Xem lại một quyết tâm theo Chúa mình đã bỏ dở."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Yêu thương là chu toàn lề luật (Rm 13,8-10)",
+   "chu_de": "Đừng mắc nợ ai ngoài món nợ yêu thương; tình yêu là chuẩn mực đời Kitô hữu.",
+   "loi_chua_nen": {
+    "ref": "Rm 13,10",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Vậy yêu thương là chu toàn cả lề luật"
+   },
+   "luan_de": "Tình yêu đồng loại là cách dẫn tình Chúa đến người khác, và nối với lời đòi hỏi của Tin Mừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu người gồm tóm mọi luật",
+     "giai_thich": "Yêu người là việc vì Chúa, nằm trong đòi hỏi của Nước Trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 13,8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "anh em chớ mắc nợ ai ngoài việc phải yêu mến nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/009.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "yêu người gồm tóm mọi lề luật và yêu người là chu toàn cả lề luật",
+       "sha256": "b44ad1c7c243ba60c755ffe194bc39b0c364de3bf3694fd8f6da55dfa8a79ea1",
+       "bam_dong": "bb80e7aac587188c92eddd279dc80325af3d99f3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình Chúa đặt lên trên hết",
+     "giai_thich": "Không có tình yêu Chúa thì không có tình yêu khác bền vững và đích thực.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "tình yêu đối với Thiên Chúa phải được đặt lên trên hết mọi tình yêu",
+       "sha256": "60d5b1d83033abc035fa064328c99b7dfb93be6a5060b22f918e8f555650d043",
+       "bam_dong": "90ce3911e89f1f722e54b102281312e472d625f4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dẫn tình Chúa đến người khác",
+     "giai_thich": "Chú giải: yêu đồng loại là dẫn tình Chúa đã đổ vào lòng ta lúc rửa tội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "man's love of his fellows is nothing less than the channelling to others of God's love poured into his heart at baptism",
+       "sha256": "1b953c4879d3f88ba5e0ca89b5cf813f29b910baa6b9f3dac74bfd618df1b8bb",
+       "bam_dong": "7f91088c4facac0a20575dc591a4ae205c7a62d2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được Chúa yêu nên tự yêu mình",
+     "giai_thich": "Chú giải: khó yêu mình đúng nghĩa; ta đáng yêu vì Chúa yêu ta trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Can we really accept that we are loveable, because God loves us?",
+       "sha256": "e4d2b165d64817931cec0803627a5c1a36b60720bf8eec56e780d9153c92b40e",
+       "bam_dong": "e5615a668113fd47ce86df9e9a4456892756c2df"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình yêu là chuẩn mực",
+     "giai_thich": "Chú giải: Phaolô xác tín tình yêu chứ không phải luật là chuẩn mực đời Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 13,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Vậy yêu thương là chu toàn cả lề luật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "love rather than law must be the norm for Christian living",
+       "sha256": "d3eed1c686490af6f4c0100a6c3f888b4a21649e3eb61854336fe019ba95245a",
+       "bam_dong": "33244f89558803a767ef329fe3932026577ec2d0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 13,8-10).",
+   "su_diep": "Món nợ duy nhất là yêu thương.",
+   "ap_dung": [
+    "Làm một việc yêu thương cụ thể cho người khó yêu."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Chúa hoạt động trong ta (Pl 2,12-18)",
+   "chu_de": "Phaolô khuyên giáo đoàn tự chịu trách nhiệm, vì Chúa đang hoạt động trong họ.",
+   "loi_chua_nen": {
+    "ref": "Pl 2,12",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "anh em cũng phải kinh hãi run sợ mà lo cho mình được ơn cứu độ"
+   },
+   "luan_de": "Ơn Chúa và sự cộng tác của ta đi đôi; sống không kêu ca như ngôi sao giữa đời. Kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa làm cho ta muốn và làm được",
+     "giai_thich": "Chú giải: Chúa đang hoạt động giúp ta muốn và thực hiện điều Ngài đẹp lòng; sự cộng tác của ta cũng cần.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2,12",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh em cũng phải kinh hãi run sợ mà lo cho mình được ơn cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God is at work among them; he will enable them both to will and to accomplish his good pleasure",
+       "sha256": "0d8fcb553a7b70f492b1270d3ca8d03caa7b4bcd931d4e794b54d0b59e177b24",
+       "bam_dong": "a226ccc6a75b2bce40fcaf2a65b73bcf9e487d8c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tự chịu trách nhiệm",
+     "giai_thich": "Chú giải: vì Phaolô vắng mặt, ông khuyến khích họ chịu trách nhiệm sống sâu đời mình trong Chúa Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he encourages them to assume responsibility for continuing to live deeply their life in Christ",
+       "sha256": "c9e151bf04ca4b28c8851a21f9a9feeffbaa4bbc61652b9da31b0295586884dd",
+       "bam_dong": "81f55c383349269aef893c7e48aec46b46f3bb4f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm không kêu ca",
+     "giai_thich": "Chú giải: làm điều phải làm mà không kêu ca là luật đơn giản, và họ sáng như vì sao.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 2,15",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh em hãy chiếu sáng ra như những vì sao trong vũ trụ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "To do what has to be done without complaint or argument seems a simple enough rule",
+       "sha256": "380660063b456b407597c8945b66c3a3d8a8e00cd06bfd542ea50879804f71a6",
+       "bam_dong": "a5e2d57f0964bbea844f9cf8df3935538a9a666e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa ở với ta",
+     "giai_thich": "Chú giải: Chúa ở với ta trong mọi nỗ lực đáp lại Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5313-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God is with them in all their efforts to respond to him",
+       "sha256": "1e023452e176f5618b8c21eaa94c95664ad7866af2a9b1bbb6d06a1c7388090d",
+       "bam_dong": "deea55b9263718925029f5a02933b7459cd19758"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Pl 2,12-18); chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Chúa lo phần Ngài, ta làm phần ta.",
+   "ap_dung": [
+    "Làm một việc đúng bổn phận mà không phàn nàn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5313-I-II/loi-chua.json",
+  "sha256": "a22db71629b09428fb55f58f4fdd73fb2e8d003c656129e77cbfe1c8cad00b58",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 18,
+  "van_tay": "a730efcef49d7848b36b60fa3b4a4efcb1363f55fe78ba7c1f7d4ed474e8a783"
+ },
+ "van_tay_nguon": "aaf35c6959de6b9044d3915118d7f1fe695d961a48cd8f72204a3e28ca7770c5",
+ "ghi_luc": "2026-12-21T02:35:16.607Z"
+}

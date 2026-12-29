@@ -1,0 +1,615 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5045-I-II",
+ "celebrationCode": "5045",
+ "ten_le": "Thứ Sáu Tuần IV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5045-I-II/025.md",
+   "ly_do": "Trùng 86% với 022"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-10",
+  "ghi_chu": "Biên soạn từ bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn. Tin Mừng (Mc 6,14-29) chung cho năm I và II; Bài đọc I khác nhau."
+ },
+ "goi_y": [
+  {
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hạt giống mục đi: từ cái chết của Gioan đến bàn thờ",
+   "chu_de": "Cái chết của vị Tiền Hô báo trước cuộc Vượt Qua của Đức Kitô mà Thánh lễ cử hành.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,29",
+    "doan": "gospel",
+    "trich": "các môn đệ Gio-an đến lấy xác ông và mai táng trong mồ"
+   },
+   "luan_de": "Câu chuyện không dừng ở một vụ án bi thảm: Gioan đi trước Chúa cả trong cái chết, và người tín hữu được mời chết đi mỗi ngày để sinh hoa trái.",
+   "luan_diem": [
+    {
+     "tieu_de": "Gioan tiền hô cả trong cái chết",
+     "giai_thich": "Số phận của Gioan cho thấy trước số phận của Đức Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He is presented as a type of Christ",
+       "sha256": "5f8c2be69d122a332827890488d6257161b01084381f5804360a27172a5eda10",
+       "bam_dong": "ce4f5e680971faf6e877c24106a6d01353979a7b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "người ta đã có thể thấy trước số phận của Đức Giêsu",
+       "sha256": "dfbee90c63ad6d7b911b3e054262bde60c74b03222cfdab6f6abb6cafdefb894",
+       "bam_dong": "b353a009481650af6f51529ea8e08b251f4486ec"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Nhỏ lại để Chúa lớn lên",
+     "giai_thich": "Hạt giống phải mục đi mới trổ sinh; tử đạo cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Gioan tiền hô đã nhỏ lịm đi bằng tử đạo",
+       "sha256": "017231e10d24bf274ca96304e65de867cb732a95fcd11b5a68cf998a2f048aa8",
+       "bam_dong": "20c913c9cb2042adb1113d2669b8cac4fff2ce3c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "làm cho mình nhỏ lại và cho Chúa được lớn lên",
+       "sha256": "364053144f16d9fbbe021d4a02b85f8e5c1f8352cd5b2f817a4673e51979dda7",
+       "bam_dong": "b7521227d9aa35c60ce433c843d3903521fc6da3"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Chết mỗi ngày trong từ bỏ",
+     "giai_thich": "Không phải ai cũng đổ máu, nhưng ai cũng có những từ bỏ vì yêu mến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "sống đạo là chết từng ngày trong biết bao từ bỏ",
+       "sha256": "dfbee90c63ad6d7b911b3e054262bde60c74b03222cfdab6f6abb6cafdefb894",
+       "bam_dong": "e1ed7b70291d6c3f7338d02e308922edb9c07bea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hình ảnh của Gioan tiền hô là mẫu gương của một con người lý tưởng sống cho nhân loại",
+       "sha256": "017231e10d24bf274ca96304e65de867cb732a95fcd11b5a68cf998a2f048aa8",
+       "bam_dong": "6fdf48339869a6297e087ff59bbcb2d10d2ba9ae"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Dọn lòng vào hy tế Thánh Thể",
+     "giai_thich": "Theo Kim Chỉ Nam, phần sau bài giảng dẫn cộng đoàn đến bàn thờ; ngày thường nên ngắn gọn.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục, dùng cho cả hai năm. Bài đọc I không cần nối ép.",
+   "su_diep": "Điều chết đi vì yêu thì không mất.",
+   "ap_dung": [
+    "Chọn một hy sinh nhỏ hôm nay cho người trong nhà.",
+    "Khi dâng lễ, đặt điều khó nhất của mình lên bàn thờ."
+   ],
+   "so": 1,
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày thường; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hêrôđê: biết điều đúng mà không dám làm",
+   "chu_de": "Lương tâm lên tiếng, nhưng sợ mất mặt và chiều theo đam mê có thể dẫn đến tội ác.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,20",
+    "doan": "gospel",
+    "trich": "Nghe ông nói, vua rất phân vân, nhưng lại vui lòng nghe"
+   },
+   "luan_de": "Giữa Gioan và Hêrôđia, Hêrôđê là tấm gương soi con người lưng chừng nơi mỗi chúng ta.",
+   "luan_diem": [
+    {
+     "tieu_de": "Thích nghe mà không đổi đời",
+     "giai_thich": "Vua thấy đâu là điều lành nhưng thực tế lại nghe theo tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "thấy được đâu là cuộc sống tốt lành, nhưng trong thực tế lại nghe theo tội lỗi",
+       "sha256": "fb578ada1d6866254453993f20ee5eecebe0d93196f7c8335c660d38484312ec",
+       "bam_dong": "e10e52de7cba58b5294d3fbd038d3c2edaef5fd1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "lại chọn sống theo bản năng hơn là lý trí",
+       "sha256": "22d011de129544d4598fcc5ce1512eea93b355428581a7cf9fe9faa519784738",
+       "bam_dong": "19ff2beb0cd89c0969ac49758d7ca7b5eb115739"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Do dự thì sẽ bị lôi đi",
+     "giai_thich": "Thấy đúng phải cương quyết làm, thấy sai phải cương quyết bỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,26",
+       "doan": "gospel",
+       "trich": "Vua buồn lắm, nhưng vì lời thề và vì có các quan khách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/039.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nếu thấy một điều gì đó là đúng thì phải cương quyết làm",
+       "sha256": "f3ff0d8d66490259d53a9c082b22cd62f23404b6ea55a3b0ab612585487a9084",
+       "bam_dong": "17dc2201720efc41299092a650b0c961ada4ce20"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/039.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Hêrôđê là một người không có lập trường",
+       "sha256": "f3ff0d8d66490259d53a9c082b22cd62f23404b6ea55a3b0ab612585487a9084",
+       "bam_dong": "723a29993a6c4919eb47bc52a25cde0146c1be03"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Lương tâm là cửa Chúa gõ",
+     "giai_thich": "Sự bối rối của vua cho thấy Chúa vẫn đánh thức; điều còn lại là có lắng nghe hay không.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "Chúa Giêsu là người đến đánh thức lương tâm mê muội của ông",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "74afcb729737f397946031e59be1e05c2fbe86e7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Hêrôđê tượng trưng cho con người yếu đuối của tôi",
+       "sha256": "fb578ada1d6866254453993f20ee5eecebe0d93196f7c8335c660d38484312ec",
+       "bam_dong": "047821d0191cd5939d86e04676f12ef25b1dc96e"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mc 6,16-26; dùng cho cả hai năm.",
+   "su_diep": "Đừng chỉ thích nghe: hãy làm điều lương tâm đã thấy.",
+   "ap_dung": [
+    "Làm ngay một việc đúng mà mình đang trì hoãn.",
+    "Dám nói “không” trước một lời mời làm điều sai, dù sợ mất lòng."
+   ],
+   "so": 2
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Gioan: ngôn sứ không gọt giũa sự thật",
+   "chu_de": "Người tín hữu mang sứ mạng ngôn sứ: nói và sống sự thật dù phải trả giá.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,18",
+    "doan": "gospel",
+    "trich": "Nhà vua không được phép chiếm lấy vợ anh mình"
+   },
+   "luan_de": "Gioan lên tiếng trước quyền lực; chúng ta được mời làm chứng trong hoàn cảnh của mình với lòng can đảm.",
+   "luan_diem": [
+    {
+     "tieu_de": "Can đảm trước quyền thế",
+     "giai_thich": "Người công chính thi hành ý Chúa bất chấp khó khăn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ông đã thi hành trách nhiệm vị ngôn sứ một cách can đảm",
+       "sha256": "fb578ada1d6866254453993f20ee5eecebe0d93196f7c8335c660d38484312ec",
+       "bam_dong": "985400c264136eb4d77c48f078ec6aeee4ed7cd9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sẵn sàng chết cho công lý",
+       "sha256": "22d011de129544d4598fcc5ce1512eea93b355428581a7cf9fe9faa519784738",
+       "bam_dong": "faeba2af5ee14ab9f2299fc106e04aa17b6ae9dd"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Sứ mạng ấy là của chúng ta",
+     "giai_thich": "Hội Thánh tự bản chất là ngôn sứ, nghĩa là mỗi người đã được rửa tội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "đã có sứ mạng tiên tri rồi",
+       "sha256": "364053144f16d9fbbe021d4a02b85f8e5c1f8352cd5b2f817a4673e51979dda7",
+       "bam_dong": "10b5f6f5b8eecd18cdb9a95a6902910775abebfe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/038.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "phải dùng ngôn ngữ đơn sơ làm chứng cho người đời nay",
+       "sha256": "dc6482c2871b0ea21f0f5b6d8d5845e2488b716d32bad0461f529109fb6b0379",
+       "bam_dong": "9928cea21e95a9a0de3d048ce54f49eff169b7a6"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Cởi mở mà không đánh mất mình",
+     "giai_thich": "Đến với đời không phải là làm nhẹ đòi hỏi của Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/038.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Cởi mở với đời không có nghĩa là dũa gọt",
+       "sha256": "dc6482c2871b0ea21f0f5b6d8d5845e2488b716d32bad0461f529109fb6b0379",
+       "bam_dong": "2070b1ae80870a7ece4e7a411318bb1853e6963b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "sự trung tín với Đức Kitô sẽ đưa lại niềm vui vô tận",
+       "sha256": "dc6482c2871b0ea21f0f5b6d8d5845e2488b716d32bad0461f529109fb6b0379",
+       "bam_dong": "a1dbf34669da9fcbf8c6b82b05a3fb26ed876aac"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mc 6,17-20; dùng cho cả hai năm.",
+   "su_diep": "Sự thật nói bằng cả đời sống.",
+   "ap_dung": [
+    "Không hùa theo một câu chuyện bất công ở nơi làm việc.",
+    "Làm dấu và cầu nguyện trước bữa ăn nơi công cộng."
+   ],
+   "so": 3
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Đức tin thành việc làm, vì Đức Kitô vẫn thế",
+   "chu_de": "Hiếu khách, nhớ người đau khổ, giữ hôn nhân, bằng lòng với điều mình có: đức tin ra khỏi trí óc.",
+   "loi_chua_nen": {
+    "ref": "Dt 13,8",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ðức Giê-su Ki-tô hôm qua, hôm nay, và cho đến muôn đời vẫn như thế"
+   },
+   "luan_de": "Những lời khuyên rất cụ thể của thư Do Thái đứng vững trên một nền không đổi là chính Đức Kitô.",
+   "luan_diem": [
+    {
+     "tieu_de": "Đặt mình vào chỗ người khổ",
+     "giai_thich": "Đón khách, nhớ tù nhân và người đau khổ vì ta cùng thân phận.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 13,3",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hãy nhớ đến những tù nhân như chính anh em bị tù đày chung với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Phải đặt mình vào địa vị người khốn khổ.",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "281f2d50dc7dc6ddf5106fc2604784b09726e1cc"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Giữ mình trong tình yêu và tiền bạc",
+     "giai_thich": "Việc xét mình chạm đến tha nhân, phái tính và tiền của.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 13,5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hãy bằng lòng với những gì đang có"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "mối liên hệ của tôi với tha nhân",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "71a6fbca3df40c161af2ae641fa0c724b31910ed"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Điểm tựa không đổi",
+     "giai_thich": "Trong thời đổi thay, ta nương vào Đức Kitô, không phải vào sự bảo thủ cứng nhắc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The central message of Christianity never changes.",
+       "sha256": "421c7e4e3526ae9a5ff6414f6b27e62e080a1bc1e1297bef97f231d1d7a49341",
+       "bam_dong": "8fb137af34668362c958054078980216a2bcfff4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta cần nương tựa vào tính vững bền này",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "c0209f7fbf0a769b43397e8ac000bfe1f2c52852"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I năm I; Đáp ca (Tv 26): Chúa là sự sáng, tôi sợ chi ai.",
+   "su_diep": "Tin vào Đấng không đổi để dám yêu cụ thể.",
+   "ap_dung": [
+    "Thăm hoặc gọi cho một người đang bị cô lập.",
+    "Cầu nguyện cho các vị đã dạy mình đức tin."
+   ],
+   "so": 4,
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Đavít: sức mạnh từ lời kêu cầu, đời thành lời ca",
+   "chu_de": "Chiến thắng là ơn Chúa ban; đáp lại bằng tạ ơn và ca tụng.",
+   "loi_chua_nen": {
+    "ref": "Hc 47,5",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "người đã kêu cầu Thiên Chúa toàn năng, và Chúa đã ban sức mạnh cho người"
+   },
+   "luan_de": "Sách Huấn Ca nhớ Đavít không vì tài sức mà vì ông cậy Chúa và ca ngợi Người.",
+   "luan_diem": [
+    {
+     "tieu_de": "Cậy Chúa chứ không cậy sức mình",
+     "giai_thich": "Cậu bé tầm thường thắng Gôliát nhờ nương vào một mình Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "chỉ biết nương cậy vào một mình Thiên Chúa để chiến thắng",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "efecb2beba7e20f0823a36ed0bec17171a5d0b9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Thiên Chúa khởi xướng. Thiên Chúa lựa chọn.",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "bb0fac159824767c19cc467cbfa08c24c12e03ff"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Ca tụng bằng cả tâm hồn",
+     "giai_thich": "Đavít yêu mến Đấng tạo thành mình và làm cho việc thờ phượng thêm đẹp.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 47,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Người thành lập ca đoàn trước bàn thờ Chúa, để hoà nhịp những bài thánh ca"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Trong mọi hành động, ông đấng lời cảm tạ Đấng Thánh",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "c4fa81d2a3e56e097f43a4f1210b473eba1dd40f"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Cả đời là lễ tạ ơn",
+     "giai_thich": "Toàn dân Chúa có vai trò tư tế: dâng chính đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "Trót cuộc đời tôi có là một lễ tạ ơn không?",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "23c6b5be88446757927f50d6f187a52f546c610c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5045-I-II/005.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Tôi có góp phần để các cuộc lễ thêm phần long trọng không?",
+       "sha256": "5010718fa261c7a5a4d4eb780bee415cac07ca6ce73a894aed0815b5889a4507",
+       "bam_dong": "f55d0646243bb7699559584c738896e1ea7a7a64"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I năm II; Đáp ca (Tv 17) là lời tạ ơn của Đavít.",
+   "su_diep": "Kêu cầu khi chiến đấu, ca tụng khi được ơn.",
+   "ap_dung": [
+    "Trước một việc khó, cầu nguyện một câu ngắn.",
+    "Tham gia hát hay đọc sách để cộng đoàn thờ phượng sốt sắng hơn."
+   ],
+   "so": 5,
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II. Kho chỉ có một bài chú giải cho Hc 47 — cần duyệt kỹ."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5045-I-II/loi-chua.json",
+  "sha256": "5f0707e038b5fdeb85d581aeb56bafbad001c47971350ad04e1d4f37f1c74183",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 12,
+  "van_tay": "afc13e89e1a8169a5e99199f167fe475146a425753eef715ba30b28ce64a8d52"
+ },
+ "van_tay_nguon": "bf8e300289e6db6140fb70570319cb4c995fdd45aa4a81bf80c8ffd48ccb1cf3",
+ "ghi_luc": "2026-12-10T04:14:38.379Z"
+}

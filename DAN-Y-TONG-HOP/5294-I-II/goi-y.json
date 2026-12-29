@@ -1,0 +1,601 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5294-I-II",
+ "celebrationCode": "5294",
+ "ten_le": "Thứ Năm tuần XXIX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục. Bài đọc I năm I và năm II chỉ có các chú giải tiếng Anh ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5294-I-II/033.md",
+   "ly_do": "Trùng 75% với bài 032"
+  },
+  {
+   "duong_dan": "5294-I-II/002.md",
+   "ly_do": "Trùng 78% với bài 006 và mở bằng một tác giả cụ thể"
+  },
+  {
+   "duong_dan": "5294-I-II/007.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện một vị thánh cụ thể, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5294-I-II/008.md",
+   "dong": [
+    16,
+    22
+   ],
+   "ly_do": "Chuyện một nhân vật cụ thể, không dùng làm nguồn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lửa Chúa ném xuống: Thánh Thần, tình yêu, thanh luyện",
+   "chu_de": "Chúa Giêsu đến đem lửa xuống thế gian và khắc khoải mong lửa ấy bùng lên.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,49",
+    "doan": "gospel",
+    "trich": "Thầy đã đến đem lửa xuống thế gian, và Thầy mong muốn biết bao cho lửa cháy lên"
+   },
+   "luan_de": "Lửa là sự hiện diện của Thiên Chúa, là tình yêu và là sức thanh luyện từ bên trong; Chúa đốt lửa ấy bằng thập giá và ban Thánh Thần.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lửa là sự hiện diện của Thiên Chúa",
+     "giai_thich": "Trong Kinh Thánh lửa trước hết là chính sự hiện diện của Thiên Chúa, như nơi bụi gai.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,49",
+       "doan": "gospel",
+       "trich": "Thầy đã đến đem lửa xuống thế gian, và Thầy mong muốn biết bao cho lửa cháy lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "có ý nghĩa chính là sự hiện diện của Thiên Chúa, là chính Thiên Chúa",
+       "sha256": "e7b43e554c19213407a014d1c630724f0f800bb6b40d0c8e93445fb7ef4b011c",
+       "bam_dong": "25f457215ca80033bdf03d6a7f6c50e3052dbcb2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lửa là tình yêu",
+     "giai_thich": "Chúa Giêsu đến mang lửa tình yêu Thiên Chúa vào trần gian.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu đến để mang lửa tình yêu Thiên Chúa vào trần gian",
+       "sha256": "e7b43e554c19213407a014d1c630724f0f800bb6b40d0c8e93445fb7ef4b011c",
+       "bam_dong": "5f3c6ca9399e79fa270ff54a0fcd7a4b925c5f1f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lửa thanh luyện",
+     "giai_thich": "Lửa còn là sức Chúa thanh luyện con người từ bên trong.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Lửa cũng còn có ý nghĩa là sự thanh luyện",
+       "sha256": "e7b43e554c19213407a014d1c630724f0f800bb6b40d0c8e93445fb7ef4b011c",
+       "bam_dong": "f8cb4320b2d204c8428a311a20482036ec0255b1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh Thần chỉ được ban khi Ngài chịu treo trên thập giá",
+     "giai_thich": "Chúa khao khát chịu chết để đốt lửa ấy, tức ban dồi dào ơn Thánh Thần; thập giá là trung tâm Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa Giêsu nôn nao được ban cho chúng ta Thánh Thần",
+       "sha256": "30087592f1a951152592bc0d25355e4ac3ef46fdc9e0f2a9174641503e564446",
+       "bam_dong": "1c95e748dc7be7238c4067a9c13c045986af2755"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lửa để thanh tẩy, không để tiêu hủy",
+     "giai_thich": "Chúa đến trong tình yêu không để tiêu hủy mà để chữa lành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người đem lửa đến mặt đất để thanh tẩy",
+       "sha256": "e613b2040a4e09bd1f7ca91db15f1ef335b1b293fdf33b2b0361505b00ec72a1",
+       "bam_dong": "60af2bd53d248dd58e9714969bc2cb0abcdd60c6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,49, chung cho năm I và II.",
+   "su_diep": "Để lửa của Chúa cháy trong mình.",
+   "ap_dung": [
+    "Xin Chúa Thánh Thần thanh luyện một thói quen xấu.",
+    "Làm một việc bác ái cụ thể hôm nay."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Phép rửa thập giá và bình an phải trả giá",
+   "chu_de": "Chúa phải chịu một phép rửa; bình an Chúa ban không phải thong dong dễ dãi.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,50",
+    "doan": "gospel",
+    "trich": "Thầy phải chịu một phép rửa, và lòng Thầy khắc khoải biết bao cho đến khi hoàn tất"
+   },
+   "luan_de": "Phép rửa là cuộc khổ nạn. Bình an của Chúa phải qua chiến đấu, và Vua Kitô chiến thắng bằng thập giá.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phép rửa là khổ nạn",
+     "giai_thich": "Phép rửa Chúa phải chịu là cuộc khổ nạn sắp tới.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,50",
+       "doan": "gospel",
+       "trich": "Thầy phải chịu một phép rửa, và lòng Thầy khắc khoải biết bao cho đến khi hoàn tất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/001.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Còn phép rửa là cuộc khổ nạn của Ngài sắp chịu",
+       "sha256": "feb96ac7f209a01da0ecd5b2d950da576f5e9afd3ecf5c79736bf6849a142a7e",
+       "bam_dong": "661b935d3e0a557186d235d056c4273ff6c4c121"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khí giới của Vua là thập giá",
+     "giai_thich": "Chúa Kitô cũng chuẩn bị chiến đấu, nhưng khí giới của Ngài là cái chết trên thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/012.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "khí giới Ngài trang bị cho mình là cái chết trên Thập giá",
+       "sha256": "8ce37e3b8e4ffe468275fa64a1556f93449e44218e70c81c19f91aa1cdcbdffe",
+       "bam_dong": "6548933b407b6d9a87c568af9ae58c1bb87e18b3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hòa bình và bình an khác nhau",
+     "giai_thich": "Hòa bình là không có chiến tranh; bình an là sự an toàn của tâm hồn, có thể kèm chiến đấu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,51",
+       "doan": "gospel",
+       "trich": "Các con tưởng Thầy đến để đem sự bình an xuống thế gian ư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hòa bình là cảnh không có chiến tranh, còn sự bình an là thái độ an toàn của tâm hồn",
+       "sha256": "feb96ac7f209a01da0ecd5b2d950da576f5e9afd3ecf5c79736bf6849a142a7e",
+       "bam_dong": "8906c59917362c52d86588d802c0282311e3465b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có Chúa là có bình an",
+     "giai_thich": "Bình an đó chính là Chúa Giêsu; có Chúa trong đời, ta có bình an dù phải chiến đấu nhiều.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Có Chúa trong cuộc sống, chúng ta sẽ có sự bình an, mặc dầu phải chiến đấu rất nhiều",
+       "sha256": "feb96ac7f209a01da0ecd5b2d950da576f5e9afd3ecf5c79736bf6849a142a7e",
+       "bam_dong": "d59f8191c965256eefb155f270a7c658b45535b8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chiến đấu chống tội trong chính mình",
+     "giai_thich": "Bình an trong tâm hồn đạt được bằng giá một cuộc chiến đấu liên lỉ chống tội và khuynh hướng xấu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chúng ta chỉ có thể đạt được bằng giá của một cuộc chiến đấu liên lỉ chống lại tội lỗi và khuynh hướng xấu trong chính bản thân",
+       "sha256": "768be8dbe26e3941f2920eb08a0294fc102025564df69a0b1512499da143044d",
+       "bam_dong": "00edde03b066c6bfdfe07e108e6c14d18222faab"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,50-51.",
+   "su_diep": "Bình an của Chúa là bình an qua thập giá.",
+   "ap_dung": [
+    "Chọn một khuynh hướng xấu để chiến đấu hôm nay.",
+    "Dâng một hy sinh nhỏ kết hợp với thập giá Chúa."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chia rẽ vì chọn Chúa",
+   "chu_de": "Chọn Chúa dứt khoát có thể gây chia rẽ ngay trong gia đình.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,51",
+    "doan": "gospel",
+    "trich": "không phải thế, nhưng Thầy đến để đem sự chia rẽ"
+   },
+   "luan_de": "Chúa không đến để phá gia đình, nhưng đòi một chọn lựa dứt khoát: chỉ có một chân lý để sống theo, đó là Chúa Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phá nền tảng gia đình",
+     "giai_thich": "Chúa không đến để phá nền tảng gia đình và xóa bỏ liên hệ huyết nhục.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,51",
+       "doan": "gospel",
+       "trich": "không phải thế, nhưng Thầy đến để đem sự chia rẽ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu không đến để phá đổ nền tảng gia đình và xóa bỏ mọi liên hệ huyết nhục của con người",
+       "sha256": "abb878f1060c18cb23be6e55c7e8194355229c9236eac7fa397b48fd6d41d503",
+       "bam_dong": "f0b4daeb850df57c489eea647aed86661ecc5e75"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ một chân lý",
+     "giai_thich": "Người Kitô hữu sống đi ngược dòng đời; chỉ có một chân lý để sống theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chỉ có một chân lý để sống theo, đó là Chúa Giêsu Kitô",
+       "sha256": "abb878f1060c18cb23be6e55c7e8194355229c9236eac7fa397b48fd6d41d503",
+       "bam_dong": "06f72ea077e893c45cb9749e55cd4a2c4a4ec211"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chọn lựa dứt khoát",
+     "giai_thich": "Qua hình ảnh chia rẽ trong gia đình, Chúa muốn nói đến chọn lựa dứt khoát của Kitô hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Qua hình ảnh của sự chia rẽ trong gia đình, Chúa Giêsu muốn nói đến sự chọn lựa dứt khoát mà người Kitô hữu phải làm",
+       "sha256": "768be8dbe26e3941f2920eb08a0294fc102025564df69a0b1512499da143044d",
+       "bam_dong": "b4372af5753e87f6211f438e60aab3568e6b9b6c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Can đảm đi ngược sức ép",
+     "giai_thich": "Có lúc phải can đảm đi ngược sức ép của người nhà khi họ kéo ta lệch đường Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "có những trường hợp ta phải can đảm đi ngược với sức ép của người nhà",
+       "sha256": "30087592f1a951152592bc0d25355e4ac3ef46fdc9e0f2a9174641503e564446",
+       "bam_dong": "061c577e5fa50cd5313170437f55512a066a78da"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bị khinh thị thù ghét, mà trung thành",
+     "giai_thich": "Sống theo lời Chúa có thể bị anh em thù ghét, nhưng đó là cách tỏ lòng trung thành với tình yêu Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/006.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "sống theo lời dạy của Ngài liền bị anh em khinh thị thù ghét",
+       "sha256": "e7b43e554c19213407a014d1c630724f0f800bb6b40d0c8e93445fb7ef4b011c",
+       "bam_dong": "13f619ea1c12d1a8554417eac11da62f812ec44a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,51-53.",
+   "su_diep": "Chọn Chúa trước, và yêu cả những người chưa chọn.",
+   "ap_dung": [
+    "Cầu nguyện cho người nhà đang xa đức tin.",
+    "Giữ một lựa chọn Tin Mừng dù bị chê."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Từ nô lệ tội lỗi sang phục vụ Chúa (Rm 6,19-23)",
+   "chu_de": "Lương bổng của tội lỗi là sự chết; hồng ân của Thiên Chúa là sự sống đời đời.",
+   "loi_chua_nen": {
+    "ref": "Rm 6,23",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "lương bổng của tội lỗi là sự chết. Nhưng hồng ân của Thiên Chúa là sự sống đời đời"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy diễm phúc đã nhận, và Tin Mừng nhắc ta phải phấn đấu để giữ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nô lệ của Thiên Chúa",
+     "giai_thich": "Chú giải: được Đức Kitô giải thoát khỏi tội, người Kitô hữu là nô lệ của Thiên Chúa, sống dưới ảnh hưởng duy nhất của Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 6,23",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "lương bổng của tội lỗi là sự chết. Nhưng hồng ân của Thiên Chúa là sự sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Freed from sin by Christ, the Christian is to consider himself as the slave of God",
+       "sha256": "8c89af74f737eb90bf3e781200468fbbea4252828a0ba699fefdae76d6218bf9",
+       "bam_dong": "13563c2324c2048b5becf312e7e19313a83975ac"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ chết sang sự sống đời đời",
+     "giai_thich": "Làm nô lệ tội thì nhận hậu quả là sự chết; phục vụ Thiên Chúa thì nhận sự sống đời đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "thì ta chỉ nhận được hậu quả là sự chết, còn nay, khi phục vụ Thiên Chúa, ta nhận được sự sống đời đời",
+       "sha256": "30087592f1a951152592bc0d25355e4ac3ef46fdc9e0f2a9174641503e564446",
+       "bam_dong": "a0b820d6d852f776d21fd98f4caa6988fff47bee"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phấn đấu để giữ diễm phúc",
+     "giai_thich": "Diễm phúc đã nhận đòi ta phấn đấu để duy trì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "ta phải phấn đấu để duy trì diễm phúc ấy",
+       "sha256": "30087592f1a951152592bc0d25355e4ac3ef46fdc9e0f2a9174641503e564446",
+       "bam_dong": "baa458a4c5c55f8d01b8f18ec7eef8a266a25625"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 6,19-23).",
+   "su_diep": "Phục vụ Chúa là sự sống.",
+   "ap_dung": [
+    "Cảm tạ Chúa vì đã giải thoát tôi khỏi một thói xấu."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Bén rễ trong tình yêu (Ep 3,14-21)",
+   "chu_de": "Phaolô cầu cho cộng đoàn được đâm rễ sâu trong đức mến và hiểu tình yêu Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Ep 3,17",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "đâm rễ sâu và lập nền kiên cố trong đức mến"
+   },
+   "luan_de": "Bài đọc I năm II nói về sức mạnh của tình yêu Chúa nơi ta; kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lớn lên trong đức tin và mến",
+     "giai_thich": "Chú giải: Phaolô cầu cho độc giả tiếp tục lớn lên trong đức tin và đức mến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 3,17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "đâm rễ sâu và lập nền kiên cố trong đức mến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Paul prays that his readers may continue to grow in faith and love",
+       "sha256": "a65514fc2089d1efe0a5e3b91eca6c772eecad7583cc46794d7da9c32e10ce4a",
+       "bam_dong": "ba2487f091c3a3ec75882512a73d30ac0e4c7961"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu lấp đầy mọi chiều kích",
+     "giai_thich": "Chú giải: tình yêu Đức Kitô lấp đầy mọi chiều kích của đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The love of Christ fulfils every dimension of existence",
+       "sha256": "366009ff05a28ff3bac3b5572d8f5929bf71527e18c0efb785b1ed45a4c17987",
+       "bam_dong": "883b31edb8cc3d206a7b8717d5f39a923c1d8a94"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu biến đổi con người",
+     "giai_thich": "Chú giải: sức mạnh tình yêu Chúa lan đến mọi sợi trong vũ trụ, biến đổi người tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5294-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The power of God's love is able to extend into every fibre of the universe",
+       "sha256": "502499bb73121a06ae1a93d1073996b40837c556d3a885ef786488468fcdc1a1",
+       "bam_dong": "d088c39191324d97697806eb564beaa9591df2d2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 3,14-21); kho chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Tình yêu Chúa lớn hơn điều ta hiểu.",
+   "ap_dung": [
+    "Dùng Ep 3,14-21 làm lời nguyện cho gia đình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5294-I-II/loi-chua.json",
+  "sha256": "15140f5146c82e6e966e0142e84872d9f10c196bba108cb93a6cc2d45d20d3b6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 14,
+  "so_doc_lap": 14,
+  "van_tay": "5940cc9ad3b7f3c034afbd1279f4d462855bba96efe910ed01816bf26d177e5b"
+ },
+ "van_tay_nguon": "5a88cf8b20b7e92334a325f4c48a4596d779074519b6f66afdabca59c6e465bb",
+ "ghi_luc": "2026-12-21T00:16:03.772Z"
+}

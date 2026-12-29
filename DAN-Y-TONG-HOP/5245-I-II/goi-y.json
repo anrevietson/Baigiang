@@ -1,0 +1,631 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5245-I-II",
+ "celebrationCode": "5245",
+ "ten_le": "Thứ Sáu tuần XXIV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Bài đọc I được nêu riêng theo năm."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5245-I-II/039.md",
+   "dong": [
+    32,
+    72
+   ],
+   "ly_do": "Phần chú giải cho Thứ Bảy (1 Cr 15,35-49; 1 Tm 6,13-16)."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Được trả lại phẩm giá",
+   "chu_de": "Đức Giê-su đón những người phụ nữ vào đoàn của Người, vượt qua rào cản thời ấy.",
+   "loi_chua_nen": {
+    "ref": "Lc 8,2",
+    "doan": "gospel",
+    "trich": "cả mấy người phụ nữ đã được chữa khỏi tà thần và bệnh tật"
+   },
+   "luan_de": "Vài dòng ngắn của thánh Lu-ca ghi lại một điều rất mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một cách cư xử khác thường",
+     "giai_thich": "Trong khi các thầy đương thời không nhận phụ nữ làm môn đệ, Chúa để họ đi cùng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "đã làm một cuộc cách mạng khi đảo lộn quan niệm",
+       "sha256": "55a2577cbfc58bc3facaab7d6d6f087d1a1e4aca8fe8102a52c18d00f018debf",
+       "bam_dong": "05acc09dd5546fd0c5703e9d5c4506cdc8c725b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "người khởi động đầu tiên thăng tiến giải phóng phụ nữ",
+       "sha256": "4e267e270d3f295dae373f8064bcd9d1f47f9c09d722992121330916fea2f0cc",
+       "bam_dong": "14075c927af57fce0cbaf4fe4b204cdf6ddcfe22"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nền tảng là con cái Chúa",
+     "giai_thich": "Phẩm giá không do địa vị ban cho mà do ơn làm con Thiên Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chính tước phẩm ấy là nền tảng sự bình đẳng",
+       "sha256": "b6dc7094c326ef50d40f4c47319e61412546e7922d6e8e17989493be52fbdbdd",
+       "bam_dong": "f175c4e21684b967c5b4b87abe5d0ad46b0de2d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/004.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "người phụ nữ cũng được hưởng hoàn toàn công cuộc cứu chuộc",
+       "sha256": "726745c88c4868ced98a32761a784fda2e46bff6e975eb517351d6c36ce6f79d",
+       "bam_dong": "e4fddf546e36da55ad522c3bf7b80040fd3abe39"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Việc còn dang dở",
+     "giai_thich": "Phụ nữ vẫn bị biến thành món hàng; người theo Chúa phải bảo vệ nhân phẩm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "người ta lợi dụng phụ nữ một cách tinh vi",
+       "sha256": "85aa4cdb33fba6827737b4d8693f108f6e8a041e086c31d9e78722a50e21587a",
+       "bam_dong": "575abae4f29faaa9500877979e34c1d2565878f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/004.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "góp sức vào việc nâng cao nhân phẩm",
+       "sha256": "726745c88c4868ced98a32761a784fda2e46bff6e975eb517351d6c36ce6f79d",
+       "bam_dong": "211beb83a7d2b32342ef1b21a63cc716767f8c31"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Quanh bàn thánh mọi người đều là con của một Cha.",
+   "su_diep": "Tôn trọng từng người như Chúa đã tôn trọng.",
+   "ap_dung": [
+    "Bỏ lối nói xem nhẹ phụ nữ trong nhà và ngoài phố.",
+    "Cảm ơn một người phụ nữ đang âm thầm phục vụ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ơn đã nhận thành đời phục vụ",
+   "chu_de": "Các bà được chữa lành rồi đem của cải và công sức giúp Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 8,3",
+    "doan": "gospel",
+    "trich": "những bà này đã lấy của cải mình mà giúp Người"
+   },
+   "luan_de": "Người biết mình được cứu thì không đứng ngoài nhìn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết ơn là bước đầu",
+     "giai_thich": "Đi theo Chúa khởi đi từ việc nhận ra mình đã được Người giải thoát.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Sự biết ơn ở đây là khởi điểm",
+       "sha256": "ab2e46a6581b363867630bbb0496890af4d714cd0d80f72a173060a00d48f03d",
+       "bam_dong": "8e64ed8b2c9bda3a40e02ffffa89fac9f9a30652"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The power of Jesus over evil is evident",
+       "sha256": "f8b0244a832c38fc13058a737832e4283d3af0f2c50ab53e904f69a55ced4a59",
+       "bam_dong": "1ca5a9a6bb255c09d4bed6adddedcc83610a4424"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giúp bằng điều mình có",
+     "giai_thich": "Tiền bạc, việc bếp núc, sắp xếp: việc nhỏ cũng phục vụ Tin Mừng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/039.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "cần có tiền mới có thể loan báo Tin Mừng",
+       "sha256": "c2f38dcbdad778cc3a84aead2ff0fffda1b496fced6059a31eeac14e1f429281",
+       "bam_dong": "1a59751811361225b57acc13c9bcff9324fb4e3e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "một thứ giúp đỡ vô vị lợi",
+       "sha256": "4e267e270d3f295dae373f8064bcd9d1f47f9c09d722992121330916fea2f0cc",
+       "bam_dong": "0b8cd745a3a88101646254eb47fd3dcc43ecfd42"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Theo đến cùng",
+     "giai_thich": "Các bà đứng dưới chân thập giá và là người đầu tiên gặp Đấng Phục Sinh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "các bà theo Chúa trên đường vác thánh giá",
+       "sha256": "4e267e270d3f295dae373f8064bcd9d1f47f9c09d722992121330916fea2f0cc",
+       "bam_dong": "52ce2ffd00902bb04e8409dd333dd4bbf51bef71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/042.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "trở thành các chứng nhân Người chết trên thập giá",
+       "sha256": "85380bca163d57ba7fd0ebba0b592447e51a086b55ffbe718a6685205dd1da46",
+       "bam_dong": "44bb5a9f97e34585a8707647ffc14642f3771493"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Của lễ tiến dâng nói lên đời ta muốn góp phần với Chúa.",
+   "su_diep": "Cho đi vì đã được cho trước.",
+   "ap_dung": [
+    "Nhận một việc hậu cần trong giáo xứ.",
+    "Dành một phần thu nhập cho việc truyền giáo hay người nghèo."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Một đoàn người cùng lên đường",
+   "chu_de": "Nhóm Mười Hai và các phụ nữ, mỗi người một phần việc, cùng làm nên cộng đoàn loan báo Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "Lc 8,1",
+    "doan": "gospel",
+    "trich": "giảng dạy và loan báo Tin Mừng nước Thiên Chúa"
+   },
+   "luan_de": "Chúa không đi một mình; Nước Trời thành hình quanh Người bằng những con người có tên tuổi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước Trời nhìn thấy được",
+     "giai_thich": "Đó là cộng đoàn cụ thể của những người sống theo tinh thần Đức Giê-su.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/009.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "là cộng đoàn rất cụ thể",
+       "sha256": "ab2e46a6581b363867630bbb0496890af4d714cd0d80f72a173060a00d48f03d",
+       "bam_dong": "18418d67a2e8a19105881753ec4c301b88e4c46d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We are challenged to believe that all are involved",
+       "sha256": "67521af9affb114e6dced845ee1d67057bac159bd0e640c226be2a38001af182",
+       "bam_dong": "dc9b684a79dcd8fb5458d1f16b9c6e4aace2e7cd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khác nhau để bổ túc",
+     "giai_thich": "Bình đẳng không xoá khác biệt; vai trò nào cũng cần cho Hội Thánh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "sự bình đẳng không xóa bỏ những khác biệt phái tính",
+       "sha256": "6f6f2d65714b8ebbbe3c1ae0fbfced95569cf6642f2715ed1713c5d66d462177",
+       "bam_dong": "b8a1a564fcd151c5439944494188d2e25b0a5ddd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "mỗi phần tử trong Giáo Hội đều có một chỗ đứng",
+       "sha256": "51c366f7dbceaa47d9f2cad20a90a541cc8f758fd7f63285f2a1926d9f2432f8",
+       "bam_dong": "916b06d754984b3c79ced674b2de14b85180e661"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ai cũng được sai đi",
+     "giai_thich": "Mọi tín hữu được mời nói về Tin Mừng như một điều tốt chính mình đã cảm nhận.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/004.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "đều phải cố gắng hoạt động tuỳ theo ơn gọi",
+       "sha256": "726745c88c4868ced98a32761a784fda2e46bff6e975eb517351d6c36ce6f79d",
+       "bam_dong": "f007cf88f9fe1da76edb64c483d7bfa43e46cc80"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/039.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "mà trước tiên không đề cao đức tin đó",
+       "sha256": "c2f38dcbdad778cc3a84aead2ff0fffda1b496fced6059a31eeac14e1f429281",
+       "bam_dong": "a3a00f51e1ed272f2bd593d915fbead21412e036"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời sai đi cuối lễ gửi đến từng người, không trừ ai.",
+   "su_diep": "Hội Thánh cần cả phần của tôi.",
+   "ap_dung": [
+    "Mời một người cùng tham gia một nhóm trong giáo xứ.",
+    "Chia sẻ với người thân một điều tốt đức tin đem lại."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Giàu vì biết đủ",
+   "chu_de": "Lòng đạo đi với sự bằng lòng; lòng tham tiền làm lạc đức tin.",
+   "loi_chua_nen": {
+    "ref": "1 Tm 6,10",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "gốc rễ mọi sự dữ là lòng tham tiền bạc"
+   },
+   "luan_de": "Đối lại những người lấy đạo làm nguồn lợi, thánh Phao-lô chỉ con đường của người thuộc về Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Có cơm ăn áo mặc là đủ",
+     "giai_thich": "Ta đến tay trắng và ra đi tay trắng.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 6,6",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "đạo đức là nguồn lợi lớn cho những ai biết bằng lòng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Hạnh phúc thật giản dị",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "8e0d99b193908c5ab15a065f1451d5bb07e0341f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/045.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "independence from material goods",
+       "sha256": "c7f91e6834bcd2ea3354f327844a9cd3abf3aeacd39cadbf703c60348687563e",
+       "bam_dong": "8028af01fbfe5258c369af468151a5c1b21ead0f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đồng tiền làm mờ mắt",
+     "giai_thich": "Ham lợi khiến người ta biện minh cho mọi điều.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "có thể dẫn tới chỗ biện minh cho tất cả",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "9bed3c77ea5b78d4334834975c5b846239261d62"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Két bạc không đi theo quan tài",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "2ba9778a763330305134475196e86c94c88ab73e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chiến đấu cho đức tin",
+     "giai_thich": "Theo đuổi công chính, đức ái, hiền lành và gắn bó với Lời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 6,12",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Con hãy chiến đấu trong cuộc chiến đấu chính nghĩa của đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "cần phải gắn bó hơn với Lời Chúa",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "43826b10c9cb48c1974366a015d2911f6d10538c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "theo đuổi công chính, đạo đức",
+       "sha256": "ab2e46a6581b363867630bbb0496890af4d714cd0d80f72a173060a00d48f03d",
+       "bam_dong": "e33d3eaae5ec56c33a5d4917bf0edeaf19f12675"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tấm bánh Thánh Thể dạy ta sống đủ và biết chia.",
+   "su_diep": "Của cải để phục vụ, không để làm chủ.",
+   "ap_dung": [
+    "Bỏ một món mua sắm không cần.",
+    "Trung thực trong một việc liên quan đến tiền."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Đức Ki-tô đã sống lại thật",
+   "chu_de": "Không có phục sinh thì đức tin trống rỗng; Người sống lại mở đường cho ta.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 15,20",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ðức Kitô đã sống lại, Người là đầu mùa những người đã an giấc"
+   },
+   "luan_de": "Giáo đoàn Cô-rin-tô có người ngờ việc kẻ chết sống lại; thánh Phao-lô đi thẳng vào cốt lõi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Viên đá góc của đức tin",
+     "giai_thich": "Bỏ đi điều này thì lời rao giảng và niềm tin không còn gì.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15,14",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "lời giảng của chúng tôi sẽ nên trống rỗng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "là điểm căn bản của tôn giáo mới",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "b75de40bf3695a58bdfb563ebd17adbb1e4aa62a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the basis of our Christian faith",
+       "sha256": "761568671a3321e08a59d629fbb2d815b87548eb0695c205083fa5f564480633",
+       "bam_dong": "59326e409318f850e721004cc2e70e461f59e693"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hoa quả đầu mùa",
+     "giai_thich": "Số phận của Đức Ki-tô gắn với số phận những ai thuộc về Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "just as the first fruits include the rest of the harvest",
+       "sha256": "615bcac56fe5d60d7df5870611ea2a5885299c260d9956361cf7587e57706ef6",
+       "bam_dong": "5e5d5a6f5851423b91af309ded9ba95ac331269e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the first-fruits of a great harvest",
+       "sha256": "83356c13ec7852eb5ad932ced6291eb02807bf0e3eb20dde6961ea6aab24d0d0",
+       "bam_dong": "1e0387d90d3ac2225e6b6f31b4e02da14c344b93"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sức sống ngay hôm nay",
+     "giai_thich": "Quyền năng ấy đang nâng con người khỏi tội lỗi và cho niềm vui trước đau khổ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "vẫn tiếp tục làm cho con người trỗi dậy khỏi tội lỗi",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "0abcf33a687508bb08897696df9a54a7fb7c3c03"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5245-I-II/043.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Niềm vui Phục sinh là nhãn hiệu",
+       "sha256": "6f0cbfa8cf13202d0e655861f3e1e98e42b93f881a4a57c3723c2fb4e8b51f96",
+       "bam_dong": "d169c3010afc421405637c01bc359f7fb07d9790"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mỗi thánh lễ ta tuyên xưng Chúa sống lại và chờ Người đến.",
+   "su_diep": "Hy vọng Ki-tô hữu không dừng ở đời này.",
+   "ap_dung": [
+    "Cầu nguyện cho người đã qua đời với niềm hy vọng.",
+    "Đem một lời an ủi đến gia đình đang có tang."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5245-I-II/loi-chua.json",
+  "sha256": "e4763a61d30480c2aa460d47ea5e07e7ec7cf59e542fe411b8a6bddb2d4eb3fb",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 23,
+  "van_tay": "9b7db01927a4e60a64dc6cf58a59971882c865531bce9ed8236950bb71e3cf47"
+ },
+ "van_tay_nguon": "3816357747d6478ab37c7507ab1f3f4ee947476fed84c29a81dfd254eb8119fe",
+ "ghi_luc": "2026-12-20T10:02:30.114Z"
+}

@@ -1,0 +1,642 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5310-C",
+ "celebrationCode": "5310",
+ "ten_le": "Chúa Nhật XXXI Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5310-C/005-tach-05.md",
+   "ly_do": "Bàn về ân xá tháng các linh hồn, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5310-C/005-tach-06.md",
+   "ly_do": "Suy tư ngày 31.10 về thần dữ, lệch bài đọc."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Chúa không ghét bỏ vật gì Người đã làm nên",
+   "chu_de": "Thiên Chúa yêu thương thụ tạo và đi tìm người hư mất",
+   "loi_chua_nen": {
+    "ref": "Kn 11, 23 – 12, 2",
+    "doan": "firstReading",
+    "trich": "Chúa yêu thương mọi tạo vật, và không ghét bỏ bất cứ vật gì Chúa đã tác thành"
+   },
+   "luan_de": "Sách Khôn Ngoan và chuyện ông Giakêu cùng nói một điều: Chúa dựng nên ai thì không bỏ người ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được dựng nên là đã được yêu",
+     "giai_thich": "Vũ trụ và con người phát xuất từ lòng tốt của Thiên Chúa; không ai là đồ bỏ đi trước mặt Đấng Tạo Hoá.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 11, 23 – 12, 2",
+       "doan": "firstReading",
+       "trich": "Chúa yêu thương mọi tạo vật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/039.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ðức Chúa Trời đã dựng nên mọi sự tốt lành",
+       "sha256": "1b24f9b87b5781dc1f2d494834cccf5c9a096b21e3e3521e7fa64e175305dad2",
+       "bam_dong": "235bf85260207dc9cb42dfaed037fe41ca14413a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/006.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Người làm lơ đi trước tội lỗi người phàm, chờ chúng hối cải",
+       "sha256": "ab216531f51e24c2976a7af679b53ec4e776fc35a77fa3fdcc888dcde1c841e5",
+       "bam_dong": "c6bd67f4db6f6ed155a9e57883e60cc24d002e02"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "293-294, 299, 341, 353",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đi bước trước để tìm ta",
+     "giai_thich": "Trước khi Giakêu kịp nói lời sám hối, Chúa đã ngỏ ý đến trọ; ơn cứu độ là quà tặng đi trước mọi cố gắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19, 1-10",
+       "doan": "gospel",
+       "trich": "Vì chưng Con Người đến tìm kiếm và cứu chữa điều gì đã hư mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/036.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chúa Giêsu đã đi bước trước",
+       "sha256": "196112e46e50d0eea20624849965c77b7ccb5b69ee96829d2d8ee7284245b09c",
+       "bam_dong": "2f02f4eb16842ffbdcf6f9a66fcfc0e9e64a7589"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/025.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Người muốn cứu vớt tất cả mọi người",
+       "sha256": "1ed3a1b200685347f66ec011c7c8013c35af84fb4f85e8d40fc65f52e75065af",
+       "bam_dong": "14eed8f71d935b42121974ebd8e3bd35b4c3ddd0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Được tha thì đền trả cho người bị thiệt",
+     "giai_thich": "Lòng sám hối thật trả lại công bằng: hoàn trả của cải, sửa lại thiệt hại đã gây cho tha nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 19, 1-10",
+       "doan": "gospel",
+       "trich": "nếu tôi có làm thiệt hại cho ai điều gì, tôi xin đền gấp bốn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/030.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Da-kêu nhất định làm nhiều hơn điều luật pháp đòi hỏi",
+       "sha256": "7a202e63ab7efecb10c19b38ac5dba95783873ba04c136e4f18390253dd31403",
+       "bam_dong": "82b4c3f00117e784a89bf57ad652e417ad290979"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/021.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "quyết định của ông vừa là khiêm nhường, vừa là công bình vừa là bác ái",
+       "sha256": "2b87de0757a785b3c17343b0d34bff31915153b7b79e9969aa77490bc041943d",
+       "bam_dong": "7a6ccb9fc17a280f1c840ba6c4a3fff209305e7f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1459, 2412, 2487",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi còn nợ ai một điều cần trả lại, dù là tiền bạc, danh dự hay lời xin lỗi?",
+   "su_diep": "Chúa yêu bạn từ khi dựng nên bạn; hãy để tình yêu ấy sửa lại đời mình.",
+   "ap_dung": [
+    "Nhìn một người mình khó ưa và nhớ rằng Chúa đã dựng nên người ấy",
+    "Trả lại hoặc bù đắp một thiệt hại mình từng gây ra",
+    "Tạ ơn Chúa vì đã tìm mình trước"
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Một cái nhìn đổi cả đời người",
+   "chu_de": "Cảm hoá bằng tôn trọng",
+   "loi_chua_nen": {
+    "ref": "Lc 19, 1-10",
+    "doan": "gospel",
+    "trich": "“Hỡi Giakêu, hãy xuống mau, vì hôm nay Ta phải lưu lại tại nhà ngươi”"
+   },
+   "luan_de": "Đám đông nhìn thấy một người thu thuế; Đức Giêsu nhìn thấy một người con cần được gọi về.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gọi tên thay vì kết tội",
+     "giai_thich": "Chúa không kể tội Giakêu giữa đường phố; Người gọi tên ông và xin ở lại nhà ông.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/027.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đức Giêsu đã chẳng nói một lời lên án nào",
+       "sha256": "fc8dc61f8a7f1730005199fec8552292ed3e9e81e4aff82ad65be6417ff303fa",
+       "bam_dong": "d08d5bbf77d75126143be9a07900068fb2d19d3a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/005.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Thái độ yêu thương, trân trọng và quý mến của Đức Giê-su đối với Da-kêu đã làm cho ông đổi đời thật sự",
+       "sha256": "b4539f1861d20f7b886a97a8255a22491a03d7e24483caff1129526d37f7c836",
+       "bam_dong": "d0b1da600bc38578ef2f4cf36fcb24996a2db3f5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tin vào phần tốt còn lại",
+     "giai_thich": "Ai cũng còn điều đáng trân trọng; khi được tín nhiệm, người ta mới dám bỏ chiếc mặt nạ tự vệ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/028.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đều có cái gì đáng trân trọng",
+       "sha256": "1592aa0f7c9f70f4950bb843463cbd32a9b35f9ae83eb2c2969a49dee04560fb",
+       "bam_dong": "0d32e48a893b6f687a8614969913a03b1c1a40bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/027.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "nhưng đó không phải là toàn bộ con người của Dakêu",
+       "sha256": "fc8dc61f8a7f1730005199fec8552292ed3e9e81e4aff82ad65be6417ff303fa",
+       "bam_dong": "116f4c5473fe86c083ef3a9bff1c4bb3cd872929"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ghét sự ác, không ghét người lầm lỗi",
+     "giai_thich": "Sửa lỗi phải đi từ tình thương và tinh thần trách nhiệm, không từ ác cảm hay muốn loại trừ.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 11, 23 – 12, 2",
+       "doan": "firstReading",
+       "trich": "Chúa từ từ sửa phạt những kẻ lầm lạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/005-tach-02.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "cần phân biệt sự ác và người ác",
+       "sha256": "e73789263cfee757ed49cf68dc6d104f82c36c18225c1a9e8e5c7ed2f7f3157f",
+       "bam_dong": "2dc80f90f9fd7283603c7e12448fc88dd742027c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/035.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Họ còn là những người đáng được thứ tha hơn là phê phán",
+       "sha256": "c031f9ce28d8d6984aa4eec73812e5d8ead0f61891a4abd104618ebd5a111fb5",
+       "bam_dong": "53a5a7f7a2e9e0bdcbcdc48c85faa617d94633d5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai trong nhà hay trong xóm đạo đã bị tôi đóng khung bằng một lỗi cũ?",
+   "su_diep": "Một lời gọi tên đầy tôn trọng có thể mở cánh cửa mà lời trách móc đã đóng.",
+   "ap_dung": [
+    "Chào hỏi trước một người đang bị xa lánh",
+    "Khi phải góp ý, nói riêng và nói điều tốt của người ấy trước",
+    "Bỏ một biệt danh hay câu chuyện cũ đang làm người khác xấu hổ"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Xuống khỏi cây để vào cuộc",
+   "chu_de": "Từ đứng xem đến gặp gỡ Chúa",
+   "loi_chua_nen": {
+    "ref": "Lc 19, 1-10",
+    "doan": "gospel",
+    "trich": "Ông tìm cách để nhìn xem Chúa Giêsu là người thế nào"
+   },
+   "luan_de": "Giakêu chỉ định đứng trên cao mà nhìn, nhưng Chúa mời ông xuống để cùng đi vào câu chuyện của Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khát vọng thắng được mặc cảm",
+     "giai_thich": "Thấp bé, bị ghét, ông vẫn chạy lên phía trước; lòng muốn thấy Chúa mạnh hơn nỗi sợ bị chê cười.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/040.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ông Da-kêu chẳng kể gì đến địa vị của mình",
+       "sha256": "1d51ede18403381f8cb2f646feecaf8a676a18702cbb0ad1d05a356fee1bccd9",
+       "bam_dong": "67e47afe6ab87faeb1ae1517bfdcc8accd9934d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/034.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "muốn gặp được Chúa",
+       "sha256": "2bdfa87b447c5fa05e448d0eb8920086eba4c68c3c6d045e08af4acaeac4e2ff",
+       "bam_dong": "f481cda7a73445d32f44ea6c983ee83c5b9c059e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa kéo ta khỏi ghế khán giả",
+     "giai_thich": "Ta có thể dự lễ, nghe chuyện người nghèo như người ngoài cuộc; Chúa gọi ta xuống để tham dự thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/029.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đức Giêsu nhìn ông và mời gọi ông trở thành người tham dự",
+       "sha256": "10718d8ab348b9fe458cf8059b77af85a074389df39a5f82ea0ddab144581eaf",
+       "bam_dong": "63506ababc17ce31c1a3ee9447c0de8f2b92a5ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/021.md",
+       "dong": [
+        96,
+        96
+       ],
+       "trich": "Ngài kéo ông ra khỏi tư thế khán giả bàng quan để nhập cuộc và tham gia",
+       "sha256": "2b87de0757a785b3c17343b0d34bff31915153b7b79e9969aa77490bc041943d",
+       "bam_dong": "49e689aa5199519f076ec81abac0ece22223a91c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn Chúa và lời đáp của ta",
+     "giai_thich": "Chúa lên tiếng trước, nhưng không thay ta leo xuống; cuộc gặp chỉ trọn khi ta mau mắn đáp lại.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tx 1, 11 – 2, 2",
+       "doan": "secondReading",
+       "trich": "làm cho anh em nên xứng đáng ơn Chúa kêu gọi anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/041.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ơn Chúa đi trước, kêu gọi và mời đón",
+       "sha256": "f6317cddfd869412b75656a9f656be2955a4131dc67e0f58b3e6a4acbacb061f",
+       "bam_dong": "75aece10d06810e299293f7226c6a49bb3b36c69"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ơn cứu độ là kết quả sự hợp tác của hai phía",
+       "sha256": "7c16a43741cb3138cb63eb61ae82330d1fe0f0841c6a5e79d169e5cc434a3757",
+       "bam_dong": "06e1fa7036d4d087366127d4434b90adae1ff992"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong giáo xứ, tôi đang là người đứng xem hay người góp tay?",
+   "su_diep": "Đừng chỉ nhìn Chúa đi qua; hãy xuống và đón Người.",
+   "ap_dung": [
+    "Nhận một việc phục vụ cụ thể trong tuần",
+    "Dành mười phút đọc lại Lc 19,1-10 và đặt mình vào chỗ Giakêu",
+    "Đến dự lễ sớm và tham dự bằng lời đáp, tiếng hát"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Niềm vui mở bàn tay",
+   "chu_de": "Hoán cải thành chia sẻ",
+   "loi_chua_nen": {
+    "ref": "Lc 19, 1-10",
+    "doan": "gospel",
+    "trich": "tôi xin bố thí nửa phần của cải tôi cho kẻ khó"
+   },
+   "luan_de": "Không ai bảo Giakêu phải bán gì, nhưng gặp Chúa rồi, chính ông tự mở tay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được yêu trước nên biết cho đi",
+     "giai_thich": "Người nhận ra mình được tha thứ thì không còn tiếc; của cải thôi là chỗ dựa duy nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/022.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Ông muốn đem lại cũng niềm vui ấy cho những Người khác",
+       "sha256": "63b68d8ebc45eff614bfccd1684639a4e8ed5493d2e57cc0e4e80660e9eb9c65",
+       "bam_dong": "96e7177ff70dde4c22fe501586376b7b579ad3cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/005-tach-03.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Lòng quảng đại của ông đã bị chôn vùi bao nhiêu năm",
+       "sha256": "a8dc69202985818f7ed9286e2a8079efcddb50189b0cd0608783d847a1500521",
+       "bam_dong": "a589f30491e03496eeffeb6a4be6118c7fe781bf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chia sẻ là dấu có Chúa ở cùng",
+     "giai_thich": "Phép lạ trong nhà Giakêu là một con người trở nên công bằng và rộng rãi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "tức khắc một phép lạ xảy ra khiến anh nên người công bằng và bác ái",
+       "sha256": "ab216531f51e24c2976a7af679b53ec4e776fc35a77fa3fdcc888dcde1c841e5",
+       "bam_dong": "988701b0c9ca17f2a4c8599dad1370d8bbcb6643"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Khi hoán cải, người ta trở nên quảng đại",
+       "sha256": "7c16a43741cb3138cb63eb61ae82330d1fe0f0841c6a5e79d169e5cc434a3757",
+       "bam_dong": "751f622be8a2ecc5fcfc767278e2d54ad831be09"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Công lý đi cùng tình yêu",
+     "giai_thich": "Đền bù và giúp người nghèo không phải để mua ơn, mà là hoa trái của tình yêu đã chạm đến lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/041-tach-02.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "công lý mới đem lại hạnh phúc đích thực cho mọi người",
+       "sha256": "7182e97aa892328d7b8828a75e6de12b56a77834dbaacdd59b9dce77c8086d12",
+       "bam_dong": "3bae4520bf0a53c9d9106b75c662b78d4ec3eb87"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/039.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nó là kết quả của việc ông lắng nghe sứ điệp của Chúa Giêsu",
+       "sha256": "1b24f9b87b5781dc1f2d494834cccf5c9a096b21e3e3521e7fa64e175305dad2",
+       "bam_dong": "aa6b8c1c49e7f81c52db328d1483959279dcddda"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều gì tôi đang giữ chặt mà Chúa mời tôi chia sẻ?",
+   "su_diep": "Ai được Chúa đến nhà thì cửa nhà ấy mở ra cho người nghèo.",
+   "ap_dung": [
+    "Trích một phần thu nhập tháng này cho người túng thiếu",
+    "Rà lại việc mua bán, lương công, nợ nần cho sòng phẳng",
+    "Cùng gia đình chọn một hộ khó khăn để thăm"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hôm nay Chúa đến nhà",
+   "chu_de": "Đón Chúa trong Thánh Thể và gia đình",
+   "loi_chua_nen": {
+    "ref": "Lc 19, 1-10",
+    "doan": "gospel",
+    "trich": "Hôm nay nhà này được ơn cứu độ, bởi người này cũng là con cái Abraham"
+   },
+   "luan_de": "Lời “hôm nay” nói với Giakêu cũng được nói trong mỗi thánh lễ và trong mỗi mái nhà biết mở cửa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Rước lễ là đón Chúa vào nhà",
+     "giai_thich": "Mỗi lần hiệp lễ, ta khao khát và tin tưởng đón Người, kèm theo quyết tâm đổi đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/025.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Mỗi lần rước lễ, chúng ta phải tỏ lòng khao khát và tin tưởng Chúa ngự vào nhà linh hồn mình",
+       "sha256": "1ed3a1b200685347f66ec011c7c8013c35af84fb4f85e8d40fc65f52e75065af",
+       "bam_dong": "b342360e0f7d73ca1bbd237e605e0f8c8dd7244a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/026.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "người rước lễ phải sẵn sàng từ bỏ",
+       "sha256": "c5935973e537baa1cdf3c7c05f3a6001f0298bf174445e76afd0c19e2cc69136",
+       "bam_dong": "29b69ad2991e54cae1b3f4591dbfca44c4483fe0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa là chủ bàn tiệc",
+     "giai_thich": "Ta tưởng mình đón Chúa, nhưng chính Người tìm kiếm và mời ta vào tiệc của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/038.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Còn chính Chúa Giêsu mới là chủ sự bữa tiệc",
+       "sha256": "4b13d1a7f4f29c45b8225de2ad0b421b59e94276b7694e13a0fe277656575038",
+       "bam_dong": "fb32d720d9e7e0fb6b7d02da04d3168da03b8285"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/022.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "trong khi mà chính Người",
+       "sha256": "63b68d8ebc45eff614bfccd1684639a4e8ed5493d2e57cc0e4e80660e9eb9c65",
+       "bam_dong": "f2566e0acb9b524f1206a31b5cd5836ea6dc00db"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ra đi tìm người còn ở ngoài",
+     "giai_thich": "Ơn đã nhận không dừng ở ta: từ bàn thờ ta đi tìm những người bị bỏ bên lề.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/039.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Ngài đã tìm ra chúng ta, chúng ta cũng phải ra đi tìm kiếm người khác",
+       "sha256": "1b24f9b87b5781dc1f2d494834cccf5c9a096b21e3e3521e7fa64e175305dad2",
+       "bam_dong": "754d434a3a2c3bed8de1677c97816c14cc1ce2dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-C/031.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chúng ta cũng có thể thấy Chúa Giêsu trong những người chung quanh chúng ta",
+       "sha256": "8e8a09895cabf2964c0524af7f8e3bfa28eed779f31d5468b593b813f61ab947",
+       "bam_dong": "e877412ef4aff6bf6dba6cefe5eb419ae98b2b41"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nếu hôm nay Chúa vào nhà tôi, điều gì cần dọn trước?",
+   "su_diep": "Hãy đón Chúa từ bàn thờ về bàn ăn gia đình.",
+   "ap_dung": [
+    "Dọn mình xét mình trước khi rước lễ",
+    "Đọc kinh tối chung trong gia đình ít là một lần trong tuần",
+    "Mời một người lâu ngày xa nhà thờ cùng đi lễ"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5310-C/loi-chua.json",
+  "sha256": "0b8dab831b1f11c54e8805c963593e0576ed8276ce5af7f1e96e93d073c02662",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 29,
+  "van_tay": "cc15dbabdb9196298980a4d891c1d7f1a24d1e22d642a274bc0fdb1d635c1007"
+ },
+ "van_tay_nguon": "ccf96b8713d98c2545ead4429cb041e1f6f9ccbb4c8562caa09d9666bb7e8346",
+ "ghi_luc": "2026-12-29T04:24:46.254Z"
+}

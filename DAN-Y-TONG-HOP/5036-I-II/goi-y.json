@@ -1,0 +1,578 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5036-I-II",
+ "celebrationCode": "5036",
+ "ten_le": "Thứ Bảy Tuần III Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-04",
+  "ghi_chu": "Đã đọc đủ gói. Mã không có trong Phụ lục I: gợi ý 01 theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5036-I-II/004.md",
+   "ly_do": "Bài đầu năm âm lịch, không khớp ngày."
+  },
+  {
+   "duong_dan": "5036-I-II/052.md",
+   "dong": [
+    42,
+    90
+   ],
+   "ly_do": "Phần của tuần IV."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Người là ai?",
+   "chu_de": "Đấng dẹp yên biển cả đang ở giữa cộng đoàn và đòi ta trả lời Người là ai.",
+   "loi_chua_nen": {
+    "ref": "Mc 4,41",
+    "doan": "gospel",
+    "nam": "I",
+    "trich": "Người là ai mà cả gió lẫn biển cũng đều vâng lệnh Người?"
+   },
+   "luan_de": "Chúa Phục Sinh mạnh hơn mọi thế lực sự dữ; nhận ra Người dẫn ta đến thờ phượng và dấn thân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quyền năng trên sự dữ",
+     "giai_thich": "Biển động tượng trưng cho thế lực chống đối; một lời của Chúa đủ dẹp yên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 4,39",
+       "doan": "gospel",
+       "nam": "I",
+       "trich": "Hãy im đi, hãy lặng đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/057.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Nhưng Chúa Giêsu mạnh hơn",
+       "sha256": "f295113b9fcb717e97a4a431de2faa7ee4d8038579d5fa6147d5a241c5711ec4",
+       "bam_dong": "eede452ba43623d73ee3c042ce6d34479b128ca0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "bá chủ các thế lực bất phục tùng và sức mạnh của tội lỗi",
+       "sha256": "ace1ffd535b1b61893c082f179cc9e033a6eb4da92246593bbda85182b2ac95c",
+       "bam_dong": "d71e7474a6472216a6b5bddd2b09a7e256d3c7b5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giấc ngủ và ngày thức dậy",
+     "giai_thich": "Nhìn theo Vượt Qua: Người dường như thất bại rồi đã sống lại; Thánh Thể tưởng niệm chính chiến thắng ấy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu đã thức dậy, nghĩa lả Ngài đã phục Sinh",
+       "sha256": "52d69c365a6721b29faebfbf0cf1088ae247229e322265bef1cd59e2e107fca6",
+       "bam_dong": "a17f818935012352f6e3484b3f3c7350ed7c6e3c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it leads the assembly to the Eucharistic celebration"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Câu hỏi đòi hành động",
+     "giai_thich": "Biết Người là ai thì phải hỏi tiếp mình sẽ làm gì giữa đời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/032.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "What are we to do about it?",
+       "sha256": "1ea049f8c9541c8b3ddb10d37c6a5aecf6283bbacea07cdcdd17d1e718ed75ab",
+       "bam_dong": "58e5dab4c00d386f0245589e89e9ee12ec5450b8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đức tin của các tổ phụ và lời thú tội của Đavít đều là câu đáp trước Thiên Chúa đang lên tiếng.",
+   "su_diep": "Đấng làm biển lặng đang ở cùng thuyền với ta.",
+   "ap_dung": [
+    "Chiêm ngắm câu hỏi Người là ai đối với mình.",
+    "Tuyên xưng đức tin chậm rãi trong Thánh lễ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa ngủ mà không vắng",
+   "chu_de": "Khi Chúa như im lặng, Người vẫn ở trong thuyền.",
+   "loi_chua_nen": {
+    "ref": "Mc 4,38",
+    "doan": "gospel",
+    "nam": "I",
+    "trich": "chúng con chết mất mà Thầy không quan tâm đến sao?"
+   },
+   "luan_de": "Giữa bão, điều quyết định là tin rằng Chúa đang ở với mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Có Chúa vẫn có bão",
+     "giai_thich": "Người không hứa tránh sóng gió, nhưng hứa con thuyền không chìm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Có Chúa trong cuộc đời, nhưng sóng gió vẫn không tha chúng ta",
+       "sha256": "2b4d7be6881e79e9be74af55d5ffe65d85c3064e92b5926dbbcfa37b1f7e66bf",
+       "bam_dong": "63e2a8865dbfcb9ef1d0cdd51828216b7ab00802"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/057.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Giáo Hội sẽ không bị chìm ngập",
+       "sha256": "f295113b9fcb717e97a4a431de2faa7ee4d8038579d5fa6147d5a241c5711ec4",
+       "bam_dong": "7870b99a101ea087a8931f1139017312baa90a85"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Im lặng không phải bỏ rơi",
+     "giai_thich": "Bệnh tật, biến động khiến ta tưởng Chúa ngủ; thật ra Người vẫn lèo lái.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa làm thinh không có nghĩa là Chúa không thương ta",
+       "sha256": "2b4d7be6881e79e9be74af55d5ffe65d85c3064e92b5926dbbcfa37b1f7e66bf",
+       "bam_dong": "7c9d0baa2572a8c1cf203f8979da12f1c87892ff"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/059.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Ngài vẫn là người lèo lái dẫn dắt thuyền đời của ta.",
+       "sha256": "b9949432697b30c31075e7f3e22cc30b903e195c37818a81e5270bef40b3dc1f",
+       "bam_dong": "c56d22f2d7f7d63a01b904d9f222a496f51d46ab"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an của người phó thác",
+     "giai_thich": "Giấc ngủ của Đức Giêsu cho thấy lòng tín thác vào Chúa Cha, mẫu cho ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/032.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "loving abandonment to the Father",
+       "sha256": "1ea049f8c9541c8b3ddb10d37c6a5aecf6283bbacea07cdcdd17d1e718ed75ab",
+       "bam_dong": "6bd7f14eeeebd419b58307f1cd999901885611be"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/011.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Gần Đức Giêsu, con người không có quyền sợ hãi, mất lòng tin tưởng.",
+       "sha256": "ace1ffd535b1b61893c082f179cc9e033a6eb4da92246593bbda85182b2ac95c",
+       "bam_dong": "38b4cfd120bcbc2d32cc2ca5960051c0608b4657"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham ra đi không biết mình đi đâu mà vẫn tin; đó cũng là thái độ cần có giữa bão.",
+   "su_diep": "Chúa im lặng, nhưng Chúa đang ở đó.",
+   "ap_dung": [
+    "Khi lo sợ, thầm thĩ: Lạy Thầy, Thầy đang ở đây.",
+    "Đến thăm một người đang gặp bão đời."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bão dạy ta tin và cầu",
+   "chu_de": "Thử thách là trường rèn đức tin trưởng thành.",
+   "loi_chua_nen": {
+    "ref": "Mc 4,40",
+    "doan": "gospel",
+    "nam": "I",
+    "trich": "Sao các con sợ hãi thế? Các con không có đức tin ư?"
+   },
+   "luan_de": "Chúa dùng sóng gió để đánh thức cậy trông và làm đức tin vững hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được đánh thức để kêu xin",
+     "giai_thich": "Dù ít lòng tin, các môn đệ biết gọi Thầy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/010.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "dù ít lòng tin một chút nhưng bù lại có lời cầu xin",
+       "sha256": "ae33b5f0206387d3669a0e62fff68a99a96b479feaee82da1f309d6afdf26ff6",
+       "bam_dong": "81f5dac9634841821ad0513d6ad72994de657a6b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "cầu nguyện là dấu chỉ của lòng cậy trông và yêu mến Chúa",
+       "sha256": "2b4d7be6881e79e9be74af55d5ffe65d85c3064e92b5926dbbcfa37b1f7e66bf",
+       "bam_dong": "cfb773954c6b4b2e13ed17fb9f2dded905ab3ed6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin trưởng thành",
+     "giai_thich": "Không dựa vào cảm xúc nhưng vào chính Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "một đức tin không dựa trên tình cảm nông nổi",
+       "sha256": "e62e0806d939c7d05597de08d20bc8e054064afba9ba94b1943de3e8b218ec39",
+       "bam_dong": "f05189ea4db73804f212b801e7130280e48a73bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đức tin họ chưa được hoàn hảo vững chắc",
+       "sha256": "ae33b5f0206387d3669a0e62fff68a99a96b479feaee82da1f309d6afdf26ff6",
+       "bam_dong": "5b5a193319b937487809003b3e7d660db2c98a06"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vẫn phải chèo chống",
+     "giai_thich": "Tin cậy không là ỷ lại; con cái trưởng thành gắng hết sức mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "một đứa con trưởng thành, có trách nhiệm với cuộc sống của mình",
+       "sha256": "2b4d7be6881e79e9be74af55d5ffe65d85c3064e92b5926dbbcfa37b1f7e66bf",
+       "bam_dong": "a39f324ca46e409e9ee884715250d1c67004162c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham bị thử lòng và Đavít bị chất vấn: Thiên Chúa huấn luyện người của Người.",
+   "su_diep": "Mỗi cơn bão là một bài học tin.",
+   "ap_dung": [
+    "Cầu nguyện trước khi tự xoay xở.",
+    "Làm hết phần mình trong một việc khó đang né tránh."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ra đi mà tin",
+   "chu_de": "Đức tin của Abraham và Sara dựa vào Đấng trung tín.",
+   "loi_chua_nen": {
+    "ref": "Dt 11,8",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "ông ra đi mà không biết mình đi đâu"
+   },
+   "luan_de": "Tin là bước theo lời hứa trước khi thấy kết quả.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tin là lên đường",
+     "giai_thich": "Tín thác vào lời một người đến mức dám đi trong đêm tối.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Áp-ra-ham đáp lại tiếng Chúa gọi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tin, là tín thác vào lời của một người",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "ce5d57cc7f55ce95960dbc26431c8b1f1d801282"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm mà chưa thấy quả",
+     "giai_thich": "Người tin vẫn làm việc vì Thiên Chúa là kiến trúc sư.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa là kiến trúc sư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Tin cũng là làm việc trong ý nghĩa này mà chưa thấy được kết quả",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "e139c0aa17f5a2e6a562941d69f0f218cd170f55"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hướng về quê hoàn hảo hơn",
+     "giai_thich": "Kẻ lữ khách đón chào lời hứa từ xa, kể cả khi đối diện cái chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "một quê hương hoàn hảo hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "không  phải rơi  vào hư vô, nhưng vào tay Cha",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "aac74713b3cd4baac1b27baaeb34c5f9355ee5b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môn đệ sang bờ bên kia theo lời Thầy; Abraham cũng lên đường theo lời gọi.",
+   "su_diep": "Chỉ cần biết đi với ai, dù chưa biết đi đâu.",
+   "ap_dung": [
+    "Làm một bước Chúa đang mời mà mình còn chần chừ.",
+    "Phó thác một dự định chưa rõ kết quả."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Chính tôi là người đó",
+   "chu_de": "Nathan giúp Đavít nhìn ra tội mình và đón ơn tha thứ.",
+   "loi_chua_nen": {
+    "ref": "2 Sm 12,7",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Tôi đã phạm tội đến Chúa"
+   },
+   "luan_de": "Sự thánh thiện bắt đầu lại khi ta thôi kết án người khác và nhận tội mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Để lương tâm thức dậy",
+     "giai_thich": "Ngôn sứ không lên án thẳng mà dẫn nhà vua tự xét.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Ông hướng dẫn nhà vua tự mình nhận thức",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "8dd12e22a619ba4570b79917f0ad1a94a59a4398"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/047.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The parable led David to see his guilt.",
+       "sha256": "ed61feb657c869c3d99d1517ebc221a45d70cf974b025519069e1775b978d1d9",
+       "bam_dong": "237b1f821641840ddfe54fcd491237550f71173d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hỏi về chính mình",
+     "giai_thich": "Kết án Đavít thì dễ; câu hỏi là tôi đang chèn ép ai.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Hình thức đàn áp kẻ khác của tôi là gì?",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "9d0b52324128afed2c8c08e1b3b6b90c590a5ab8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận tội để được tha",
+     "giai_thich": "Cuộc đối thoại ấy báo trước bí tích Hòa Giải; chỉ Thiên Chúa biến đổi được lòng người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Ở đây đã báo trước bí tích sám hối",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "663cc5969f39c5522750a2f7c79a755f4c7bf77d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5036-I-II/007.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "biết nhìn nhận tội lỗi mình",
+       "sha256": "d0962718bf97059eb6138b4d00c03bf15644211111a7d94fc8d2965323856c88",
+       "bam_dong": "f70571f83acc3b2407f04570524a65bf3e8868a9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cơn bão của Đavít nổi lên từ trong lòng; Chúa cũng có quyền làm lặng cơn bão ấy.",
+   "su_diep": "Dám nói tôi đã phạm tội là bắt đầu được cứu.",
+   "ap_dung": [
+    "Xét mình xem đã lợi dụng ai.",
+    "Đi xưng tội."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5036-I-II/loi-chua.json",
+  "sha256": "a38b726cc22af7c038e74fea294ca6f3a011a0d946c7e6f65523b1da5accbde7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "0bf989f49cbbf4cfb13f821b18e3663bf18f5f86c13b37d8bd5965f938e202c8"
+ },
+ "van_tay_nguon": "c52ad7cf06c6c4113f22c51c3d9818ef5f20e8dfe75d97a40e7e13a186beea67",
+ "ghi_luc": "2026-12-04T07:44:34.873Z"
+}

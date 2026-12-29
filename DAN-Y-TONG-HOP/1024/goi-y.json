@@ -1,0 +1,594 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "1024",
+ "celebrationCode": "1024",
+ "ten_le": "Thứ Năm tuần II Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Biên soạn từ 22 bài của thư mục (19 bài độc lập) và bộ bài đọc ngày thường Mùa Vọng (DailySeason 1024: Is 41,13-20; Mt 11,11-15), dùng chung cho mọi năm."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "1024/027.md",
+   "ly_do": "Trùng 89% với 1024/034.md (bản chính)"
+  },
+  {
+   "duong_dan": "1024/032.md",
+   "ly_do": "Trùng 80% với 1024/035.md (bản chính)"
+  },
+  {
+   "duong_dan": "1024/047.md",
+   "ly_do": "Trùng 88% với 1024/011.md (bản chính)"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Gioan, gạch nối hai giao ước — và chúng ta, những người “nhỏ nhất trong Nước Trời”",
+   "chu_de": "Gioan là người lớn nhất của thời chuẩn bị; nhưng với Đức Giêsu một thời mới đã bắt đầu, và người nhỏ nhất đã chịu Thánh Tẩy được đặt vào một địa vị còn cao trọng hơn.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,11",
+    "doan": "gospel",
+    "trich": "chưa từng xuất hiện một ai cao trọng hơn Gio-an Tẩy Giả, nhưng người nhỏ nhất trong nước trời lại cao trọng hơn ông"
+   },
+   "luan_de": "Lời khen của Đức Giêsu dành cho Gioan đồng thời là lời loan báo: Nước Trời đã đến nơi Người. Ta không lớn hơn Gioan vì công trạng, mà vì ân sủng của thời mới — ân sủng ta lãnh nhận trong Thánh Tẩy và cử hành trong Thánh Thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Rạng đông giữa đêm và ngày",
+     "giai_thich": "Bossuet ví Gioan như giao điểm của đêm và ngày, gạch nối Cựu Ước và Tân Ước. Ông khép lại thời các ngôn sứ và là Êlia phải đến; khi nói vậy, Đức Giêsu gián tiếp tự giới thiệu mình là Đấng Cứu Thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 11,14",
+       "doan": "gospel",
+       "trich": "chính Gio-an là Ê-li-a, kẻ phải đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/006.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "là gạch nối giữa Cựu ước và Tân ước",
+       "sha256": "e3c4bf3004c845a719f44518bf0bb7fc93e77fcd0f2862ece46e83691be8491b",
+       "bam_dong": "7be655956a90cbfbfc6e0c5a4a89856e086f51f1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/004.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Khi giới thiệu Gioan chính là Êlia, thì cách gián tiếp Đức Giêsu cũng tự giới thiệu mình là Đấng Cứu Thế.",
+       "sha256": "74ab6844767a0a2628e473b974873ae383ee7013f34210e4c9ae87b1f24c9c14",
+       "bam_dong": "fe52bc974e8d4f1d11909a659d593e067664f2dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người bé nhất đã chịu Thánh Tẩy",
+     "giai_thich": "Kitô hữu ở thời thực hiện ơn cứu độ, như sự thật so với hình bóng. Người ta không dám nói thế nếu chính Chúa không nói: một Kitô hữu bé nhất cao trọng hơn Gioan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Một Kitô hữu nhỏ nhất, một người đã chịu Thánh tẩy bé mọn nhất, lại “cao trọng\" hơn cả Gioan.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "c02084e8d3a2e1ba68ce36ff466f737eded8fd23"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/004.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Gioan là người thuộc thời kỳ chuẩn bị ơn cứu độ, còn kitô hữu ở vào thời kỳ thực hiện ơn cứu độ",
+       "sha256": "74ab6844767a0a2628e473b974873ae383ee7013f34210e4c9ae87b1f24c9c14",
+       "bam_dong": "15c8671b727d2a522f419b44f6f70d0c1f8b1165"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin Mừng cho người nghèo và tội nhân",
+     "giai_thich": "Gioan giảng về cơn thịnh nộ sắp đến; Đức Giêsu loan báo Thiên Chúa đứng về phía người nghèo và tội nhân với lòng thương xót. Kim Chỉ Nam xin đọc các bài đọc dưới ánh sáng cái chết và sự phục sinh của Chúa: đó là nơi lòng thương xót ấy được trao trọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God was intervening on the side of the poor and the sinners and they could expect his tender love and forgiveness",
+       "sha256": "898aa154b5d71cf9cf383968dbb5c5ca3bcaae3c91f532910e5dfa6121ae07ab",
+       "bam_dong": "642253ce7e08b98c278593aa6621a2172df78440"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dâng Thánh lễ là tiếp tục vai trò của Gioan",
+     "giai_thich": "Thánh lễ tuyên xưng Chúa hiện diện giữa cộng đoàn cho tới khi Người đến. Bài giảng ngày thường Mùa Vọng được khuyến khích để giúp tín hữu mang điều ấy vào đời thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "dâng tế lễ Thánh Thể là tiếp tục vai trò của Gio-an",
+       "sha256": "fedf3cffb0e0452865336337dd32311d5037ab48ebe88f6646cc1b06433d2d6b",
+       "bam_dong": "38355ad1da62679fa81df180889017290e87d3b7"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "151",
+       "trich": "A homily at daily Mass is encouraged particularly in the liturgical seasons of Advent/Christmas and Lent/Easter."
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 41 (Thiên Chúa là Đấng Cứu Chuộc của Israel) được hoàn tất nơi Đấng mà Gioan dọn đường trong Mt 11. Đáp ca Tv 144 ca ngợi “vinh quang nước Chúa”. Ngày thường không có mục Phụ lục I.",
+   "su_diep": "Ta không đứng ở ngưỡng cửa như Gioan mà đã được đưa vào nhà; hãy sống xứng với hồng ân ấy.",
+   "ap_dung": [
+    "Cảm tạ Chúa vì ơn Thánh Tẩy; nếu biết ngày mình chịu phép Rửa, hãy ghi nhớ.",
+    "Đến thánh lễ ngày thường trong tuần như cách “chỉ” Chúa cho người khác."
+   ],
+   "duyet": {
+    "ghi_chu": "Ngày thường không có mục Phụ lục I; gợi ý theo nguyên tắc chung của Kim Chỉ Nam (§12, §14, §151), KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nước Trời phải dùng sức mạnh: Mùa Vọng như cuộc leo núi",
+   "chu_de": "Nước Trời không thiết lập trong dễ dãi; người môn đệ phải can đảm chiến đấu với chính mình, nhưng là một cuộc chiến của tình yêu và bình an chứ không phải của bạo lực.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,12",
+    "doan": "gospel",
+    "trich": "nước trời phải dùng sức mạnh mà chiếm lấy, và những kẻ mạnh mẽ can đảm mới chiếm được"
+   },
+   "luan_de": "Câu nói “bí hiểm” này có ít nhất một nghĩa rõ: không ai trôi dạt vào thiên đàng. Mùa Vọng là cuộc leo núi đòi can đảm; nhưng “sức mạnh” ở đây là khổ chế trong đời thường — yêu hơn, cầu nguyện tốt hơn — và luôn đi đôi với bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cuộc leo núi",
+     "giai_thich": "Người ta tốn bao công sức để chinh phục đỉnh Everest. Mùa Vọng cũng là cuộc leo núi: đỉnh gần là Giáng Sinh, đỉnh cuối là ngày Chúa trở lại; leo núi đòi can đảm và bền bỉ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Người ta thường hình dung Mùa Vọng như một cuộc leo  núi.",
+       "sha256": "8bd944091ec7d7330f561d6a46f4e2e801d21e360c7c28dbeacf66574e9dbbcf",
+       "bam_dong": "56556d7196e28f45427bd5631b2348f1a29359b9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cuộc đời theo Chúa là một cuộc leo núi.",
+       "sha256": "8bd944091ec7d7330f561d6a46f4e2e801d21e360c7c28dbeacf66574e9dbbcf",
+       "bam_dong": "02315bac49d1fdf756fa0f6b00f869d7c07d676b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không ai trôi dạt vào thiên đàng",
+     "giai_thich": "Nước Trời dành cho người tha thiết muốn vào, sẵn sàng dốc sức như tấn công một thành; và vì Nước Trời luôn bị chống đối, cần cả ơn thánh lẫn thiện chí.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/048.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Không ai trôi giạt vào thiên đàng",
+       "sha256": "2cd2da7080b17ef61834ff27318a6cc6946136d32d514d65371b610d2212e187",
+       "bam_dong": "1b5d93f844100cae7d9e3ff9dd92f20d704bcdc4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        87,
+        87
+       ],
+       "trich": "Người ta không xây dựng Nước trời trong sự dễ dãi, nhu nhược hay buông thả.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "3d7d2f557600a68136cf253e3e7611813f10515b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khổ chế ngay trong đời thường",
+     "giai_thich": "Trước khi tìm những thực hành phi thường, hãy nhận ra cuộc chiến gần nhất: yêu thương hơn, cầu nguyện tốt hơn, phục vụ trọn hơn. Có lúc chỉ là dám làm dấu thánh trước bữa ăn nơi đông người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        95,
+        95
+       ],
+       "trich": "Chiến đấu để \"yêu thương hơn”. Chiến đấu để “cầu nguyện tốt hơn”.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "d64191efff331ab10f40d2860fdb0359d32ca943"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/011.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Có những lúc tôi đã không dám làm dấu thánh một cách nghiêm túc trước bữa ăn ở nơi có đông người.",
+       "sha256": "d03ebdd7f5e8d02df1fb81d5517ddc8be66a9959dac11b4b5a542b76ccaac4a9",
+       "bam_dong": "bcfd7fa9f1ae6d2c9f5dd92cceb72c8235cf9519"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hăng say mà bình an",
+     "giai_thich": "Người ươn lười không chiếm được Nước Trời; nhưng người lúc nào cũng hung hăng, duy ý chí sẽ mất bình an và dễ sống đạo theo kiểu mình. Phải “khó với mình, dễ với người”. Đức Giêsu không dùng bạo lực như nhóm Zêlôtê.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/011.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Cần phải “khó với mình, và dễ với người”.",
+       "sha256": "d03ebdd7f5e8d02df1fb81d5517ddc8be66a9959dac11b4b5a542b76ccaac4a9",
+       "bam_dong": "4fbc3f171855c373d63cf13025861e91e2661e2c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/011.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Dễ biến thành kiểu sống đạo của mình, hơn là kiểu sống đạo Chúa muốn.",
+       "sha256": "d03ebdd7f5e8d02df1fb81d5517ddc8be66a9959dac11b4b5a542b76ccaac4a9",
+       "bam_dong": "2f1578e6c2c0a14ad799167b927138fb2f99ee9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christians can take the 'violence' of the passage to mean the disciplined struggle to lead good and holy lives",
+       "sha256": "288d850b351e692f92b6529ed823ff9358064bce9a0833e95aa00ccd02d866c9",
+       "bam_dong": "71414f416809a81d576deb472d99f300c06d84a1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mt 11,12; Is 41,15 (“ngươi sẽ băm các đồi ra như rơm rác”) cho thấy sức mạnh ấy là của Thiên Chúa trao cho kẻ yếu.",
+   "su_diep": "Nước Trời không dành cho người thờ ơ, nhưng sức mạnh để chiếm nó là sức mạnh của tình yêu kiên trì, không phải của bạo lực.",
+   "ap_dung": [
+    "Chọn một “khổ chế” cụ thể trong đời thường cho tuần này (một lời tha thứ, một giờ cầu nguyện).",
+    "Dám làm một cử chỉ đức tin công khai, nhỏ nhưng thật."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Đừng sợ, Ta cầm tay ngươi”: Đấng Cứu Chuộc của con sâu Giacóp",
+   "chu_de": "Thiên Chúa gọi dân bé nhỏ bằng lời trìu mến, nắm tay họ như người thân ruột thịt có bổn phận cứu chuộc, và hứa làm nước tuôn trào cho kẻ nghèo đang khát.",
+   "loi_chua_nen": {
+    "ref": "Is 41,13",
+    "doan": "firstReading",
+    "trich": "Ta cầm tay ngươi và nói cùng ngươi"
+   },
+   "luan_de": "Dân lưu đày bé nhỏ, bị khinh, mất hút giữa Babylon. Chính với họ Thiên Chúa nói: đừng sợ. Người là Goel, người thân gần nhất có bổn phận cứu giúp. Và Người mời ta cũng biết “nhậm lời” những người nghèo đang khát hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời trìu mến cho kẻ bé nhỏ",
+     "giai_thich": "“Con sâu Giacóp” không phải lời khinh mà là lời trìu mến, như nói với một đứa trẻ. Giá trị thật không do vị thế trần gian mà do cái nhìn của Thiên Chúa — như Maria ở làng Nadarét vô danh.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 41,14",
+       "doan": "firstReading",
+       "trich": "Hỡi con sâu Gia-cóp, hỡi dân Ít-ra-en, đừng sợ chi, Ta sẽ đến giúp ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God addresses his people in terms of endearment, a s one might a small child",
+       "sha256": "3059e891e328cc52fc766e7d258e6119b0e15fa2d2cc1027201d9da4f4ae9a72",
+       "bam_dong": "96d054589e88696e9c10c8516367d44bb4f1e333"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Giá trị thực không hề do vị thế nhân loại, nhưng do cái nhìn của Thiên Chúa.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "9281eaab6f9ed7d9db62910c7bfaa6aaccf07367"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa là Goel",
+     "giai_thich": "Trong văn hóa Híp-ri, “người cứu chuộc” là người thân gần nhất, có quyền và bổn phận bảo vệ góa phụ, trả nợ, cầu bầu. Thiên Chúa nhận vai trò ấy vì trung tín với giao ước; Kitô hữu thấy nơi Đức Giêsu Đấng Cứu Chuộc nắm tay dẫn mình đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the 'redeemer' is usually the nearest male relative who protects a widow, or pays off debts or intercedes on behalf of the person in need",
+       "sha256": "6e552ccc1e86d26f758a89ed9fbe24ec7da96bfc70f13f5cebf9ce869bf5a971",
+       "bam_dong": "a8753bf1003d6f09bd273fb679e00095981f1b6c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christians will see Jesus as the 'Redeemer of the poem, leading them by the hand and sustaining them in their Journey through life.",
+       "sha256": "1caccfd728766b466c4448748b212c4704b8940b5dc455c1c0922d094bdd76e4",
+       "bam_dong": "8a6ad7615e248f263253880fcf5680b51b9b6368"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nếu Chúa nắm tay con",
+     "giai_thich": "Chỉ cần để mình được dẫn bởi hình ảnh ấy trong thinh lặng: điều dữ nào chạm được đến con, dù con bé bỏng, nếu Chúa nắm tay con?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Lạy Chúa, xin cầm lấy tay con ! Xin thực sự ở với con.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "03dcde41380650519cf2b2eecd435b59f43983b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Điều dữ nào xảy đến với con được, dù con bé bỏng, nếu Chúa nắm tay con ?",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "755290759ea00e774ff67b31c8363e2580f3f51b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhậm lời kẻ nghèo đang khát",
+     "giai_thich": "Người nghèo hôm nay khát được nhìn nhận, có phẩm giá, có đồng lương xứng đáng. Thiên Chúa hứa nhậm lời họ; ta xin cho mình cũng biết nhậm lời họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 41,17",
+       "doan": "firstReading",
+       "trich": "Ta là Chúa, Ta sẽ nhậm lời chúng."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "HoÏ muốn được thừa nhận và yêu mến... được có  phẩm cách",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "3ad09e34a0aa64e32ed30659742ec0a54c41a2c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/049.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Lạy Chúa, xin giúp chúng con cũng biết nhậm lời những người nghèo khổ.",
+       "sha256": "4aa2c601c338ed2308b8148c0058bf9d7470304e98270673639a0bbc8f2a097e",
+       "bam_dong": "6d37996ac30696274b0c706b6a7640042a63e3f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Is 41,13-20 (dùng chung mọi năm ở ngày thường Mùa Vọng); Đáp ca Tv 144 “Chúa nhân ái và từ bi”.",
+   "su_diep": "Thiên Chúa không chờ ta lớn mạnh mới nắm tay ta; Người nắm tay ta chính vì ta bé nhỏ.",
+   "ap_dung": [
+    "Khi sợ hãi, thầm thưa: “Lạy Chúa, xin cầm lấy tay con.”",
+    "Làm một việc cụ thể để một người nghèo cảm thấy được nhìn nhận."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Ai có tai thì hãy nghe”: biển chỉ đường và tự do đón nhận",
+   "chu_de": "Gioan là biển chỉ đường đến những đỉnh cao chính ông không tới; Thiên Chúa sai sứ giả, nhưng không ép ai đón nhận — Người chờ đôi tai biết nghe.",
+   "loi_chua_nen": {
+    "ref": "Mt 11,15",
+    "doan": "gospel",
+    "trich": "Ai có tai, thì hãy nghe!"
+   },
+   "luan_de": "Lời Đức Giêsu kết thúc bằng một lời kêu gọi, vì mặc khải chỉ sinh hoa trái khi có người đón nhận. Có người được gọi làm như Gioan: chỉ đường rồi lùi lại. Và ai cũng được gọi lắng nghe cho thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biển chỉ đường",
+     "giai_thich": "Có những người được định làm “biển chỉ đường đến với Thiên Chúa”, chỉ cho người khác đến nơi chính họ không tới; như Gioan, họ phải nhỏ lại để Người lớn lên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/031.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "They are 'signposts to God', and like John they must decrease while he increases.",
+       "sha256": "dbbc249847919605ed8d85395a6b9872e9dc54882bc0c9fd143a522a3d4d635f",
+       "bam_dong": "53e89665b0a44c9ba44347415bfd3c06dc9fcb97"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải cây sậy",
+     "giai_thich": "Gioan dám đương đầu với sự dữ, dám nói thẳng với Hêrôđê và sống nghèo. Người làm chứng không đổi chiều theo gió.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Gioan không phải là cây sậy. Gioan đã dám đương đầu với sự xấu.",
+       "sha256": "c7dadbc455d02b5b6988d269e94145aadfa967b0537391c66157dbee07f68f2b",
+       "bam_dong": "5db10514f9c6871f78bce724a9711e8b88db3fd1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dắt ngựa đến nước, không bắt nó uống được",
+     "giai_thich": "Thiên Chúa có thể sai sứ giả, ban chân lý; con người vẫn có thể không đón nhận. Mặc khải vô hiệu nếu không có hưởng ứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/048.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Anh có thể dắt một con ngựa đi uống nước, nhưng không thể bắt nó uống được.",
+       "sha256": "2cd2da7080b17ef61834ff27318a6cc6946136d32d514d65371b610d2212e187",
+       "bam_dong": "c8a324b43359cbc4ffa0ad93a958e919fd14a9d8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nghe để sống",
+     "giai_thich": "Thời mới đòi lắng nghe chăm chú sứ điệp của Đức Kitô; nghe và hiểu chưa đủ, phải sống Tin Mừng mỗi ngày với kiên trì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "an age when we must listen attentively to hear Christ's message",
+       "sha256": "81481d746e310e21fcd068fb01f0f28d9ef4b197af9012d0e3cb67bbfaf031e3",
+       "bam_dong": "a082b2da64f9160099a20eaea8ce2bee0657c727"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1024/004.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "nghe, hiểu, biết Tin  Mừng chưa đủ mà còn phải sống tin Mừng trong cuộc sống thường ngày của mình nữa mới đủ",
+       "sha256": "74ab6844767a0a2628e473b974873ae383ee7013f34210e4c9ae87b1f24c9c14",
+       "bam_dong": "f43a2c4d3da5d76ef3711ff24de50861d084ff59"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Mt 11,14-15; Is 41,20 (“để mọi người thấy, biết, lưu tâm và hiểu”) cũng là lời mời mở mắt mở tai trước việc Chúa làm.",
+   "su_diep": "Thiên Chúa vẫn nói; câu hỏi là ta có để tai mình mở ra hay không.",
+   "ap_dung": [
+    "Đọc lại bài Tin Mừng hôm nay và giữ một câu để sống trong ngày.",
+    "Lùi lại một bước trong một việc mình đang muốn được ghi nhận, để Chúa được biết đến."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/1024/loi-chua.json",
+  "sha256": "486c867064813c6f9dbd03660bcab8309cdc582e557490bcac92e77b5c6498da",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 22,
+  "so_doc_lap": 19,
+  "van_tay": "b986de769074da6a041f2f4fb224d91bba635614e434e351a25252ee94e495e5"
+ },
+ "van_tay_nguon": "2b3c3ac2a58ef0afc169c95a36fbf0c05bcc56bc736626865ee17eba28e45c23",
+ "ghi_luc": "2026-12-02T13:07:12.291Z"
+}

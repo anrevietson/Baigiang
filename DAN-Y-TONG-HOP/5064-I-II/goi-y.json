@@ -1,0 +1,771 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5064-I-II",
+ "celebrationCode": "5064",
+ "ten_le": "Thứ Năm tuần 6 Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Gợi ý 1–3 dùng chung cho cả hai năm (chỉ bám Tin Mừng); gợi ý 4 cho năm I, gợi ý 5 cho năm II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5064-I-II/033.md",
+   "ly_do": "Trùng 85% với 030"
+  },
+  {
+   "duong_dan": "5064-I-II/044.md",
+   "ly_do": "Trùng 98% với 049"
+  },
+  {
+   "duong_dan": "5064-I-II/046.md",
+   "ly_do": "Trùng 99% với 049"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đấng Kitô phải đi qua thập giá",
+   "chu_de": "Tuyên xưng Đấng Kitô là đón nhận cả cái chết và sự sống lại của Người.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,27-33",
+    "doan": "gospel",
+    "trich": "Con Người sẽ phải chịu đau khổ nhiều, sẽ bị các kỳ lão, các trưởng tế, các luật sĩ chối bỏ và giết đi, rồi sau ba ngày sẽ sống lại"
+   },
+   "luan_de": "Chỉ trong mầu nhiệm chết và sống lại mới hiểu đúng danh hiệu Đấng Kitô, và đau khổ vì tình yêu trở thành đường dẫn tới sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đúng tên nhưng chưa đúng đường",
+     "giai_thich": "Phêrô tuyên xưng đúng mà vẫn mơ một Đấng Mêsia chiến thắng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,27-33",
+       "doan": "gospel",
+       "trich": "Thầy là Ðấng Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tuyên xưng một Đức Kitô Cứu thế, nhưng không chấp nhận con đường Thập giá của Ngài",
+       "sha256": "c31d137266a432341295ccac1bc445d7ce550d2c3c7b08cced9eefc62c69854c",
+       "bam_dong": "3ca656cef178945fe88d44210e74975df95e67f9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "his notion of the Christ is not God",
+       "sha256": "cb65fad9f87b06080dce8b64cde96eb39b05c214c170378ae8e6c8b31551067b",
+       "bam_dong": "23361bc1110ce703429f91683a023ee1b7ed6eb7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời loan báo đầu tiên",
+     "giai_thich": "Người nói công khai về khổ nạn và phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,27-33",
+       "doan": "gospel",
+       "trich": "Người công khai tuyên bố các điều đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/045.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ở đây, Đức Giêsu đã báo trước cuộc \"Thụ khổ \" của Người",
+       "sha256": "862cb5f941ba994f5e473cdcbf78c476f02de5edfae0f3d7a8ddc148fb81d4ff",
+       "bam_dong": "c6ca5cf2e078ddeebcf409a1125dcad576ef5d8c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "in other words the doctrine of the cross",
+       "sha256": "e5f6392b046e71f289336c2b88fad600428903bdb71e2f9140c94482fd14bc1c",
+       "bam_dong": "f29b1b4fabca11d450d20064ccf3eb1e5d3a7bf3"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Có Thứ Sáu mới có Phục Sinh",
+     "giai_thich": "Thử thách vì yêu mang giá trị tích cực.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không có ngày thứ sáu tuần thánh thì làm gì có ngày Phục Sinh",
+       "sha256": "5817248c5549734d190f17866e555c78083b12bdafdd9a794090aa2dfca5cca3",
+       "bam_dong": "e11c433e156ef8aa45dd1463207ba5c985559b7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The final covenant is to be made through the death and resurrection of Jesus",
+       "sha256": "e452972ef8612f6b6cb328c6296a02c966107170c1f4b2d59e181d14a6ad3a36",
+       "bam_dong": "789a7fc506f58c40484f8a3c8a5d0ddf71ae9eaf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh lễ cho ta đi cùng đường",
+     "giai_thich": "Điều ta tuyên xưng nơi bàn thờ được sống ra trong ngày.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "khi chúng ta đóng kín niềm tin trong các buổi phụng vụ",
+       "sha256": "c31d137266a432341295ccac1bc445d7ce550d2c3c7b08cced9eefc62c69854c",
+       "bam_dong": "70ab30ee32555300115d2152b6c31636f6afad19"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Tin nhận Ngài là Đức Kitô, tức là chấp nhận gian lao thử thách",
+       "sha256": "fc4e9e45294f4e5f1f310e139b437e4648284f8f50c0376bf4a1d500f8223f73",
+       "bam_dong": "c7b06d22da1798ae2eebc911d960249cd34560a3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phụng vụ Thánh Thể loan truyền Chúa chịu chết và tuyên xưng Người sống lại.",
+   "su_diep": "Tin Chúa Kitô là đi theo Người cả trên đường thập giá.",
+   "ap_dung": [
+    "Dâng một khó khăn hôm nay làm của lễ.",
+    "Đọc chậm lời tung hô sau truyền phép như lời tuyên xưng của riêng mình."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Còn con, con bảo Thầy là ai?",
+   "chu_de": "Câu hỏi không thể trả lời hộ bằng dư luận hay sách vở.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,27-33",
+    "doan": "gospel",
+    "trich": "Còn các con, các con bảo Thầy là ai?"
+   },
+   "luan_de": "Chúa hỏi từng người; câu trả lời thật là một đời sống đặt Người làm trung tâm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đi qua dư luận",
+     "giai_thich": "Lặp lại ý người khác thì dễ, dấn thân thì khó.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,27-33",
+       "doan": "gospel",
+       "trich": "Người ta bảo Thầy là ai?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Như thế có lẽ là một lối tránh né",
+       "sha256": "f04f4a8e29b390b80ce955d5431a640325684d6a0e6911df087877440aea9086",
+       "bam_dong": "25c250b66df905a8127cf6842067210474903ec6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/049.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tôi không nên dựa theo dư luận, mà phải có một suy nghĩ riêng của mình",
+       "sha256": "0199a26f544ba3adb895fcd717585485163d760698469879e155bbfa85b1c5eb",
+       "bam_dong": "7afd498cfd5141e7b5f8693ddce0be4a8e62ccec"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trả lời bằng cuộc sống",
+     "giai_thich": "Công thức giáo lý chưa đủ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Câu trả lời của chúng ta phải là chính cuộc sống chúng ta",
+       "sha256": "fc4e9e45294f4e5f1f310e139b437e4648284f8f50c0376bf4a1d500f8223f73",
+       "bam_dong": "6a29ce843053c6f53312ee01cb6aa1f09845c05c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thầy có quan trọng đối với con không ?",
+       "sha256": "f04f4a8e29b390b80ce955d5431a640325684d6a0e6911df087877440aea9086",
+       "bam_dong": "9ef205c2fa5cd144960ebcbed4a6965db81284ad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con người thời nay cũng được hỏi",
+     "giai_thich": "Mỗi người thấy câu hỏi chạm vào nơi sâu nhất.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "phải trả lời bằng chính những gì thầm kín nhất trong cuộc đời mình",
+       "sha256": "fc4e9e45294f4e5f1f310e139b437e4648284f8f50c0376bf4a1d500f8223f73",
+       "bam_dong": "9f92b191a00fe771a68c4d90732576410e86d061"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Phương pháp duy nhất Ngài có thể để lại một thông điệp cho loài người",
+       "sha256": "0498dc95e18e9571a04dfc0a80bb22ea9984d50f7c75c5df56249e61b7ff850f",
+       "bam_dong": "7a1a4a6fdc56b306c4a5475e35638558a48b2a40"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trước khi rước lễ, lời thưa \"Lạy Chúa, con chẳng đáng\" cũng là một câu trả lời Người là ai.",
+   "su_diep": "Đức tin là câu trả lời của chính tôi.",
+   "ap_dung": [
+    "Viết một câu: Đức Giêsu là ai đối với tôi.",
+    "Chọn một việc hôm nay cho thấy Người quan trọng."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lui lại đàng sau Thầy",
+   "chu_de": "Môn đệ đi sau Thầy, không đi trước để chỉ đường.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,27-33",
+    "doan": "gospel",
+    "trich": "Satan, hãy lui đi, vì ngươi không biết việc Thiên Chúa, mà chỉ biết việc loài người"
+   },
+   "luan_de": "Cám dỗ né thập giá có thể đến từ cả lòng yêu mến; Chúa sửa dạy để gọi ta trở lại vị trí người đi theo và nhìn như Thiên Chúa nhìn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cám dỗ từ người thân yêu",
+     "giai_thich": "Ý tốt của con người có thể kéo ta khỏi đường của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,27-33",
+       "doan": "gospel",
+       "trich": "Phêrô kéo Người lui ra mà can trách Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Satan là bất cứ thế lực nào tìm cách đem ý muốn của con người thế chỗ cho ý muốn của Thiên Chúa",
+       "sha256": "0498dc95e18e9571a04dfc0a80bb22ea9984d50f7c75c5df56249e61b7ff850f",
+       "bam_dong": "75ffe2df26939ca689544b11ba9955f0a0d87736"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "vì không ai muốn kẻ mình yêu bị đau khổ",
+       "sha256": "c17e89b2ffd9a28fd7f20dd54d810bcbcd8804e8e9a897bd53a156fddf1d38fa",
+       "bam_dong": "b1bd3b55d134e18b45859413bce3b1bc9823a6f9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trở lại chỗ môn đệ",
+     "giai_thich": "Lời quở trách vẫn là lời gọi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,27-33",
+       "doan": "gospel",
+       "trich": "Người quay lại nhìn các môn đệ và quở trách Phêrô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Phêrô được gọi trở lại làm môn đệ",
+       "sha256": "0498dc95e18e9571a04dfc0a80bb22ea9984d50f7c75c5df56249e61b7ff850f",
+       "bam_dong": "d547c0637c9f70c131d69a83e43127e692b2167e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "phải ở vị trí đứng đàng sau Người",
+       "sha256": "f04f4a8e29b390b80ce955d5431a640325684d6a0e6911df087877440aea9086",
+       "bam_dong": "d5fd3db293a9d2bb457540b901d9015eb052591a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái nhìn từ trên cao",
+     "giai_thich": "Đức tin thấy điều mắt phàm không thấy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "yếu đuối sẽ trở thành sức mạnh",
+       "sha256": "9327882d810d74c160e819e43b291ea9decf07357ba5924bc6b6c2fa31f6a5cc",
+       "bam_dong": "b42175308f2ef61bbb9261c005983bac21349bc2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "may be tempted to state what we think God should do",
+       "sha256": "cfd0c46ba1929720877ec0f15defef77ed83bb39c56aab89bf704347b4fe3de9",
+       "bam_dong": "0fe01890fbc021450b32a6c89692ab792d6cbc65"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Coi chừng lời mình nói",
+     "giai_thich": "Ý nghĩ chưa chín có thể làm người khác vấp ngã.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/048.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa rất chú tâm đến ảnh hưởng chúng ta gây trên những người thuộc quyền trách nhiệm của ta",
+       "sha256": "9ef86e3f56dd6640905f99f6929922fe2afdda4d5f7dfd8e06a6c80747c0025c",
+       "bam_dong": "6aea1f1767c324bb38a58d30724d9db3e9bcbc81"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phêrô sau này vui mừng chịu khổ vì Danh Chúa: người bị sửa dạy vẫn có thể lớn lên.",
+   "su_diep": "Hãy để Chúa đi trước.",
+   "ap_dung": [
+    "Khi muốn Chúa làm theo ý mình, thưa \"xin vâng ý Cha\".",
+    "Đừng khuyên người khác bỏ điều tốt chỉ vì nó khó."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Cầu vồng: Chúa đứng về phía sự sống",
+   "chu_de": "Sau lụt, Thiên Chúa chúc phúc, giao ước và đòi tôn trọng máu con người.",
+   "loi_chua_nen": {
+    "ref": "St 9,1-13",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ðây Ta ký kết giao ước của Ta với các ngươi và con cháu các ngươi"
+   },
+   "luan_de": "Thiên Chúa khởi đầu lại với nhân loại bằng giao ước hoà bình; ta đáp lại bằng việc gìn giữ sự sống mang hình ảnh Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một khởi đầu mới",
+     "giai_thich": "Tội lỗi không dập tắt được phúc lành.",
+     "kinh_thanh": [
+      {
+       "ref": "St 9,1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Các ngươi hãy sinh sản ra nhiều cho đầy mặt đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thiên Chúa vẫn giữ tình yêu đối với các thụ tạo của Người",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "0c2c37ee61df8c182cb17bb30962f0b31cfdb922"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "With Noah there is a new beginning",
+       "sha256": "77540acf26ec821e4b5b8d0cefb1ecf57c26922913d240b943db36ce0269416e",
+       "bam_dong": "877c428978bb28477cff0f49f20ef191acc140ff"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Máu người là thánh",
+     "giai_thich": "Con người được tạo giống hình ảnh Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "St 9,1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "vì loài người được tác tạo giống hình ảnh Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "một luật duy nhất được ban hành: tôn trọng sự sống",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "fab11ea4dc6f2e82dc1acb2844e7c9e867630a35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "việc kính trọng mọi người xây nền trên sự kiện họ là hình ảnh của Thiên Chúa",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "1f920736631b8ccb98aa56a046ac28cac1780eca"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cung chiến đã treo lên",
+     "giai_thich": "Dấu chỉ cho thấy Chúa làm hoà với loài người.",
+     "kinh_thanh": [
+      {
+       "ref": "St 9,1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ta sẽ đặt trên trời một cái mống"
+      },
+      {
+       "ref": "Tv 101,16-18.19-21.29 và 22-23",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Từ trời cao Chúa đã nhìn xuống trần thế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God shows that he has put away the bow of war",
+       "sha256": "261975fc00bb62fa290d6b223f352ae26a7a913768ed2b24be1c6d4b4d744895",
+       "bam_dong": "f8208db49f0b401ec2ee317d314ec23ec009576a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God remakes his covenant with his creatures",
+       "sha256": "2c201710ebd787c5fb8352a2d22ece5d888fcdbba539b3e0fd5b1ef2efe6c7d1",
+       "bam_dong": "365bc89e65a04e4f7796bf4842c2eee50fd98108"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giao ước với Nôê mở đường tới giao ước cuối cùng trong máu Đức Kitô.",
+   "su_diep": "Ai tin vào giao ước thì bảo vệ sự sống.",
+   "ap_dung": [
+    "Không làm tổn thương ai bằng lời nói hay hành động.",
+    "Tạ ơn Chúa về sự sống đầu ngày."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Chiếc nhẫn vàng và áo dơ bẩn",
+   "chu_de": "Tin vào Chúa vinh hiển thì không được thiên vị.",
+   "loi_chua_nen": {
+    "ref": "Gc 2,1-9",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "anh em đừng thiên vị"
+   },
+   "luan_de": "Thiên Chúa chọn người nghèo làm giàu trong đức tin; cộng đoàn của Người phải đón nhận mọi người theo luật yêu mến tha nhân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cảnh ngay trong buổi hội họp",
+     "giai_thich": "Thiên vị len vào cả nơi thờ phượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,1-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Xin mời ông ngồi chỗ danh dự này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Những bất bình đẳng mà ta không muốn từ bỏ là vì chúng làm lợi cho ta",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "a136a8bd6dd2144ebf47028564d2844991c852f0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/050.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "resist the tendency to fawn upon the rich and ignore the poor",
+       "sha256": "acd09ed904987103f5278e6884e0d74c34f97f61f29ce1920b0863f52501b365",
+       "bam_dong": "68670dfb30def6616e24c91763cd44dcfcb9cfec"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa chọn người nghèo",
+     "giai_thich": "Giàu có thật là đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,1-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Không phải Thiên Chúa đã chọn người nghèo trước mắt thế gian"
+      },
+      {
+       "ref": "Tv 33,2-3.4-5.6-7",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "Kìa người đau khổ cầu cứu và Chúa đã nghe"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Thiên Chúa chọn đứng về  phía người nghèo",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "ae431a6ef03d6a820749cf6c297533c2da39537f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Sự giàu sang duy nhất, sự cao trọng đích thật, chính là đức tin",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "d2c62028c34d8216f61dcbe9087f27683d2593fc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vương đạo là yêu tha nhân",
+     "giai_thich": "Công bình và tình thương đi đôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 2,1-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ngươi hãy yêu mến tha nhân như chính mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/006.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "tình thương phải khởi sự từ đức công bình",
+       "sha256": "4b26c5570a33ab872b4f41bb09a1790bd507d75c6d705a8cc071b3e6e1e8f0c0",
+       "bam_dong": "3339788861aa8548e3fff32ffa8e261296bfc576"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "through our care for the poor and the neglected",
+       "sha256": "dcf5283c249b1fba4fc8812589c3d7a866d4aecda3fdeef9e452f748371aea08",
+       "bam_dong": "71af8e640229538d95e4a751cea25a69d91a99a8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đến trong dáng nghèo",
+     "giai_thich": "Ai khinh người nghèo dễ bỏ lỡ chính Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5064-I-II/011.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Thiên Chúa đến với ta âm thầm, lặng lẽ, nghèo hèn giản dị",
+       "sha256": "9641a0e53751b8ba0034c6941900f3a625d04c1aad2bbef8b67b1dc8d1ed3276",
+       "bam_dong": "8b304d0fbd34395b13426b535058cfb9b8ad2564"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mọi người cùng đến một bàn tiệc Thánh Thể, không ai ngồi dưới bệ chân ai.",
+   "su_diep": "Đón người nghèo như đón khách danh dự của Chúa.",
+   "ap_dung": [
+    "Chủ động chào và mời chỗ người bị bỏ quên.",
+    "Xét xem mình đối xử khác nhau theo tiền của ra sao."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5064-I-II/loi-chua.json",
+  "sha256": "5f1ffdd06d1e8d1a9064f5c5222edd44cf3e0907c52b23a4b621d75324c65665",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 26,
+  "so_doc_lap": 23,
+  "van_tay": "3913f69453c57101d6e6bc85a8d2124946b9e9487d422203a72ace49aff7dba3"
+ },
+ "van_tay_nguon": "ce2d6171d3b6c3f26402a2ba41f46daa5479a8d741b26bfc96eb88f7f86dee6b",
+ "ghi_luc": "2026-12-26T02:47:04.137Z"
+}

@@ -1,0 +1,919 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5076-I-II",
+ "celebrationCode": "5076",
+ "ten_le": "Thứ Bảy Tuần VII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 12 bài giảng của thư mục (11 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng (Mc 10,13-16) chung cho năm I và II; Bài đọc I khác nhau (năm I: Hc 17,1-13; năm II: Gc 5,13-20)."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhận Nước Thiên Chúa như người nhận một món quà",
+   "chu_de": "Đón nhận Nước Thiên Chúa như trẻ nhỏ là biết mình lệ thuộc, tin cậy và cảm ơn, chứ không đòi hỏi hay tính toán.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,15",
+    "doan": "gospel",
+    "trich": "Ai không đón nhận nước Thiên Chúa như trẻ nhỏ, sẽ không được vào nước đó"
+   },
+   "luan_de": "Đức Giêsu không bảo ta trở lại tuổi thơ mà mời ta nhận ơn cứu độ bằng đôi tay mở ra. Một bài giảng ngày thường có thể đi từ ý nghĩa của “tặng phẩm”, qua tâm thế của trẻ nhỏ, đến thái độ cụ thể của người lớn trước Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước Thiên Chúa là tặng phẩm, không phải thành tích",
+     "giai_thich": "Theo bài giảng, Nước Thiên Chúa được mô tả vừa như tặng phẩm phải đón nhận, vừa như nơi chốn để vào. Trẻ nhỏ nhận quà dễ dàng, không đặt điều kiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,14",
+       "doan": "gospel",
+       "trich": "vì nước Thiên Chúa là của những người giống như chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Qua câu nói này, chúng ta thấy Nước Thiên Chúa được mô tả như một tặng phẩm",
+       "sha256": "7427747feb9565c14999dbc73217c74089783a9aa9b30ac095c1f0ead255d2a0",
+       "bam_dong": "0a2c3ae898ae1f1e48010c9057fc91067fb81b92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "khi tiếp nhận một tặng phẩm, các em không đặt bất cứ một vấn đề gì",
+       "sha256": "7427747feb9565c14999dbc73217c74089783a9aa9b30ac095c1f0ead255d2a0",
+       "bam_dong": "7c8a1c7d8995476934fcd2fe0b8dd9d7eb38b4bd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết mình lệ thuộc: nhận và cảm ơn",
+     "giai_thich": "Tinh thần bé thơ không chỉ là trong trắng mà là ý thức mình sống nhờ người khác. Đời sống Kitô hữu vì thế là một bài ca tạ ơn; sự yếu đuối trước cha mẹ lại là chỗ để trẻ yên tâm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đón nhận Nước trời như một trẻ thơ là ý thức rằng ơn cứu rỗi chúng ta chỉ do Thiên Chúa ban cho mà thôi.",
+       "sha256": "8c9ea528b73c2eef42f37dc1b9848886a287c78f72f2af1941e43bca96b34bf2",
+       "bam_dong": "e75774f1f4118c520308c347f1d617b2784b05e1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Trẻ em tự bản năng đã ý thức được sự yếu đuối của mình.",
+       "sha256": "515722747cc3d814929d98623a4d8e3ed10e8865a857a59f6ecd4d9ce1f248d7",
+       "bam_dong": "e4df9d38eb49a768c87f15a7ebd98a59107d5f8d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Những nét trẻ thơ đáng học: khiêm nhường và không chất chứa cay đắng",
+     "giai_thich": "Trẻ nhỏ bối rối khi được đề cao vì chưa học kiêu ngạo, và chưa biết giữ trong lòng những điều cay đắng nên dễ tha thứ. Bài giảng dùng các nét ấy để nói rằng Nước Trời thuộc về những người như vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thông thường trẻ con rất bối rối khi được đề cao",
+       "sha256": "0dc4a300e47ee2d4400cb2aac66adf2c90cdaf362eee873f2c32431a5616d61a",
+       "bam_dong": "1666b5b0de29ffbbab7c27e054279517bf0b6be3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Nó chưa biết lằm bằm và chất chứa điều cay đắng trong lòng.",
+       "sha256": "0dc4a300e47ee2d4400cb2aac66adf2c90cdaf362eee873f2c32431a5616d61a",
+       "bam_dong": "86ce35a6b52afd13a1671465cacc32bcf43ea363"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đơn sơ không phải là ấu trĩ",
+     "giai_thich": "Bài giảng lưu ý rằng tinh thần thơ ấu mà Đức Giêsu đề nghị không có nghĩa là lười biếng hay nhõng nhẽo mà là tâm hồn rộng mở đón Lời Chúa. Một câu hỏi xét mình: ta có “khôn vặt” với Thiên Chúa không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ta không được là con người ấu trĩ và từ chối làm cho chính ta điều gì có thể làm được",
+       "sha256": "b50050c59b3b0f789b0938eee3597907fec43795bf3129afa0fe8f8f7a6a04d1",
+       "bam_dong": "eeb768f0dfe5405677860c25ce993f6f3bfdcd67"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/026.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Hay là tôi có thái độ mở rộng đôi tay đón nhận không ?",
+       "sha256": "043641f719073d5308324dd04d2dcae8f98a1717fbf32da1785149d240ba46b6",
+       "bam_dong": "9013d9c88db751b5b1cbd6317db34fc781b246af"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ Lời Chúa đến bàn thờ: lòng thống hối mở đôi tay",
+     "giai_thich": "Theo Kim Chỉ Nam, phần sau của bài giảng chuẩn bị cộng đoàn cử hành Thánh Thể, và ở ngày thường chỉ cần những suy tư ngắn, đúng lúc. Bài giảng gợi ý dùng lòng thống hối để trở nên như trẻ nhỏ mà tiếp nhận Nước Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "chúng ta hãy dùng lòng thống hối ăn năn của chúng ta để tự làm cho chúng ta trở nên những trẻ nhỏ",
+       "sha256": "7427747feb9565c14999dbc73217c74089783a9aa9b30ac095c1f0ead255d2a0",
+       "bam_dong": "9737c47703f44d267300fe470863b2814d059e0d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chính. Gợi ý này chỉ theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức (Phụ lục I không có ngày thường). Bài đọc I và Đáp ca của từng năm xem gợi ý 04 (năm I) và 05 (năm II).",
+   "su_diep": "Ơn cứu độ không phải phần thưởng cho người mạnh mà là quà tặng cho người biết mở tay ra nhận.",
+   "ap_dung": [
+    "Hôm nay, trước một việc mình đang cố tự lo liệu, thưa với Chúa: “Con nhận mọi sự từ Cha”, và nói lời cảm ơn cụ thể.",
+    "Trong Thánh lễ, dâng lên Chúa một chỗ “khôn vặt” của mình và xin được đơn sơ hơn."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đức Giêsu bất bình trước hàng rào quanh Người",
+   "chu_de": "Chính lúc đang trên đường lên thập giá, Đức Giêsu vẫn mở rộng vòng tay cho những người nhỏ bé và bất bình khi bị người ta chắn lối.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,14",
+    "doan": "gospel",
+    "trich": "Hãy để các trẻ nhỏ đến cùng Thầy, đừng ngăn cản chúng"
+   },
+   "luan_de": "Các môn đệ có lý do “tốt” để ngăn trẻ nhỏ, và Đức Giêsu đã không chấp nhận. Từ đó ta tự hỏi hôm nay mình có đang dựng một hàng rào giữa người nhỏ bé và Chúa không.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một Đức Giêsu có thể bất bình và rất gần gũi",
+     "giai_thich": "Chỉ Máccô ghi rằng Đức Giêsu bất bình. Bài giảng nhắc rằng lúc ấy Người đang đối diện với cuộc khổ nạn mà vẫn dành thời giờ ôm ấp trẻ nhỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,14",
+       "doan": "gospel",
+       "trich": "Thấy vậy, Chúa Giêsu bất bình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngay khi tâm trí Ngài bị căng thẳng như vậy, Ngài vẫn dành thời giờ để ẵm bồng chúng vào lòng",
+       "sha256": "0dc4a300e47ee2d4400cb2aac66adf2c90cdaf362eee873f2c32431a5616d61a",
+       "bam_dong": "0f9e7b2609c1e05d2bcb7052baf7447c3da3e18e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "Một Giêsu bất bình khi không đồng ý",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "57860a1c899fd68466e028684f55585f47f25286"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hàng rào dựng lên vì “lòng tốt” và vì thói quen",
+     "giai_thich": "Các môn đệ muốn che chắn Thầy, và xã hội thời ấy coi khinh trẻ em. Hàng rào có khi dựng lên không do ác ý mà do thói quen sàng lọc xem ai đáng đến gần Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Các môn đệ thì muốn dân chúng ở xa Người, tạo nên một bức màn che chắn Người.",
+       "sha256": "b50050c59b3b0f789b0938eee3597907fec43795bf3129afa0fe8f8f7a6a04d1",
+       "bam_dong": "69c51fb5a458f8772df2e964673b99451972f883"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Vào thời Đức Giê-su, trẻ em thường bị người lớn khinh thường.",
+       "sha256": "aacb550b84b0c0dc9282db07f64d18d99d5f7b3a95ce951ef5d9ac2e775deadb",
+       "bam_dong": "3aec1b5e1618b5cd10453730da564c185625a229"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai là vô nghĩa trước mặt Người",
+     "giai_thich": "Phản ứng của Đức Giêsu dạy các môn đệ đón tiếp tất cả, kể cả những ai bị coi là bé mọn về thể lý hay tinh thần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/029.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Phản ứng của Chúa Giêsu dạy cho các môn đệ bài học mở rộng vòng tay đón tiếp tất cả mọi người, không loại bỏ bất cứ ai.",
+       "sha256": "b9c7413c37175ab5e43fcf723d7846c1f3ef859d1ae278a4747255c0e197e19c",
+       "bam_dong": "c9b9ab46124d858b253a7dd8d4b0a156c2ebc28e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/024.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giê-su tôn trọng và yêu thương hết mọi người",
+       "sha256": "08e91b5de8d505859685f6bfd867cc8b5c9efd2ac8b332058ef40c9602fe0aca",
+       "bam_dong": "e5b59d12de916b5004789b8a414dc1d69101a271"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "Đối với Người, không có người nào là vô nghĩa cả",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "07d8431fce0b8eec8efdd559a653653fe2220241"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hôm nay tôi có làm Chúa bất bình không?",
+     "giai_thich": "Bài giảng đặt câu hỏi cho mỗi người: thái độ kỳ thị, phân biệt đối xử và không rộng tay đón tiếp cũng làm Chúa bất bình. Để người nhỏ bé thấy thoải mái bên mình là cách sống Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/029.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngày nay Chúa cũng tiếp tục khó chịu và bất bình nếu Ngài thấy tôi có thái độ kỳ thị, phân biệt đối xử và không rộng tay đón tiếp mọi người.",
+       "sha256": "b9c7413c37175ab5e43fcf723d7846c1f3ef859d1ae278a4747255c0e197e19c",
+       "bam_dong": "a7aa97c29aa5e092838bd90617d37c11d69536a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/029.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúa bảo tôi hãy sống làm sao để tất cả mọi người đều có thể gần gũi tôi",
+       "sha256": "b9c7413c37175ab5e43fcf723d7846c1f3ef859d1ae278a4747255c0e197e19c",
+       "bam_dong": "64ff2bb0cb76a465b5ffeff9616c5eaeca406393"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hội Thánh lưu tâm đến những người bị bỏ rơi",
+     "giai_thich": "Đón nhận trẻ nhỏ, Đức Giêsu liên kết với những kẻ bị khinh chê. Hội Thánh tiếp nối qua các công tác bác ái đối với người mồ côi, người già, người bị bạc đãi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/024.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Khi đón nhận những trẻ nhỏ, Chúa Giê-su muốn liên kết và lưu tâm đến những kẻ bị khinh chê và bị bỏ rơi.",
+       "sha256": "08e91b5de8d505859685f6bfd867cc8b5c9efd2ac8b332058ef40c9602fe0aca",
+       "bam_dong": "1b3583230060af8dbf34777f68f76efd84fb5158"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/024.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hội Thánh ở giữa trần gian lưu tâm đến những hạng người bé nhỏ này qua những công tác từ thiện, bác ái",
+       "sha256": "08e91b5de8d505859685f6bfd867cc8b5c9efd2ac8b332058ef40c9602fe0aca",
+       "bam_dong": "da8d9568a09c780982cd70b64d683cd5e30f5990"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Tin Mừng (Mc 10,13-14). Không dùng Bài đọc I vì mỗi năm khác nhau.",
+   "su_diep": "Ai đến gần Chúa cũng được Người ôm lấy; việc của người môn đệ là mở đường chứ không chắn lối.",
+   "ap_dung": [
+    "Nhớ một người nhỏ bé (người mới, người nghèo, trẻ em) quanh mình và làm một việc cụ thể để họ thấy gần gũi hơn.",
+    "Xét xem trong giáo xứ, nhóm, gia đình có “hàng rào” nào khiến người yếu thế ngại đến."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Trẻ em là một nhân vị, và cha mẹ là người đầu tiên đưa con đến với Chúa",
+   "chu_de": "Đức Giêsu khẳng định giá trị của trẻ em, nên cha mẹ có bổn phận đầu tiên đưa con cái đến với Chúa bằng giáo dục và gương sống.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,16",
+    "doan": "gospel",
+    "trich": "Rồi Người ôm chúng, đặt tay ban phép lành cho chúng"
+   },
+   "luan_de": "Trong xã hội coi trẻ em là lệ thuộc và không đáng kể, Đức Giêsu ôm và chúc lành các em. Cử chỉ ấy trao cho cha mẹ và cộng đoàn trách nhiệm cụ thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trẻ em không phải là vô giá trị",
+     "giai_thich": "Bối cảnh Do Thái và Rôma coi trẻ em lệ thuộc hoàn toàn vào người lớn. Lập trường của Đức Giêsu mang ý nghĩa thần học: trước mặt Chúa, trẻ em cũng là một nhân vị có giá trị vô cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,14",
+       "doan": "gospel",
+       "trich": "vì nước Thiên Chúa là của những người giống như chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "trong xã hội Rôm thời thánh Marcô, còn quy định rõ ràng hơn: trẻ em phải hoàn toàn lệ thuộc vào người lớn",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "0d6f0889d10eae534ae3372bf46ae63d624d86de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        112,
+        112
+       ],
+       "trich": "trẻ em không phải là vô giá trị",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "b48d8d0f994b7102185e25880689e896dd0c42a2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những người mẹ đem con đến xin chúc lành",
+     "giai_thich": "Việc xin chúc phúc cho con là tâm tình tự nhiên của cha mẹ, và Đức Giêsu đáp lại tâm tình ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Điều này cho thấy mẹ nào cũng lo cho con.",
+       "sha256": "515722747cc3d814929d98623a4d8e3ed10e8865a857a59f6ecd4d9ce1f248d7",
+       "bam_dong": "23eb2b72a6d51063d21fb6e19057de48b98a89e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/029.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Lý do khiến người ta đem trẻ nhỏ đến với Chúa Giêsu là để Ngài chúc lành cho chúng",
+       "sha256": "b9c7413c37175ab5e43fcf723d7846c1f3ef859d1ae278a4747255c0e197e19c",
+       "bam_dong": "da31261c6e52d7b14e517f6b577c3a9c1a28ee25"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giáo dục đức tin là nhiệm vụ trước tiên của cha mẹ",
+     "giai_thich": "Bài giảng phê bình những cha mẹ chỉ lo làm giàu hoặc khoán việc dạy đức tin cho người khác, nhắc rằng bí tích Hôn phối đặt nhiệm vụ này trước hết nơi cha mẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/016.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đó là nhiệm vụ trước tiên của cha mẹ do Bí tích Hôn phối và tình thương yêu đòi buộc",
+       "sha256": "991bd8f23df0c60b57baddd609ceb02230cce5829ea98d5b5fdf4d998fd51eab",
+       "bam_dong": "1bc8977d67451930c7c690c9a72219db0f07167a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/016.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "nếu Cha mẹ không để tâm giáo dục con cái, làm sao chúng có thể nên người",
+       "sha256": "991bd8f23df0c60b57baddd609ceb02230cce5829ea98d5b5fdf4d998fd51eab",
+       "bam_dong": "4ff6c1b1bb2eaa40ddb250520a0e7a92c50b5213"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cha mẹ sống đạo gương mẫu",
+     "giai_thich": "Để giáo dục hiệu quả, cha mẹ phải trau dồi hiểu biết về đạo và sống gương mẫu. Chúa Giêsu thương mến trẻ em, nên cha mẹ cộng tác với Người thì con cái thành nguồn hạnh phúc của gia đình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/016.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "cha mẹ phải lo trau dồi kiến thức, cách riêng về tôn giáo, và sống đạo gương mẫu",
+       "sha256": "991bd8f23df0c60b57baddd609ceb02230cce5829ea98d5b5fdf4d998fd51eab",
+       "bam_dong": "dc439de324ff7dd5ccbeda40be3089dfc384a8d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/016.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Giêsu rất thương mến trẻ em",
+       "sha256": "991bd8f23df0c60b57baddd609ceb02230cce5829ea98d5b5fdf4d998fd51eab",
+       "bam_dong": "353c1ece4f2ec8707f3a713a308bd8da964c6b30"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cử chỉ chúc lành và việc rửa tội cho trẻ em",
+     "giai_thich": "Đặt tay là cử chỉ xin ơn che chở cho những ai cần được bảo vệ. Hội Thánh dựa vào lời Chúa “cứ để trẻ em đến với Thầy” để cổ động rửa tội cho trẻ em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/024.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người ta đem trẻ nhỏ đến xin Chúa đặt tay trên chúng là để cầu xin ơn che chở cho trẻ nhỏ",
+       "sha256": "08e91b5de8d505859685f6bfd867cc8b5c9efd2ac8b332058ef40c9602fe0aca",
+       "bam_dong": "c37d1ab5484cca59124a02d14b91f862d0d9ec86"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/024.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Hội Thánh cổ động rửa tội cho trẻ em",
+       "sha256": "08e91b5de8d505859685f6bfd867cc8b5c9efd2ac8b332058ef40c9602fe0aca",
+       "bam_dong": "325e452c9a7188512592bfa77e8418a7c2492a5f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Tin Mừng (Mc 10,13-16). Không dùng Bài đọc I vì mỗi năm khác nhau.",
+   "su_diep": "Đưa con đến với Chúa là việc đầu tiên của tình yêu cha mẹ, và là điều Chúa Giêsu đón nhận bằng đôi tay mở rộng.",
+   "ap_dung": [
+    "Cha mẹ cùng con đọc một đoạn Tin Mừng hoặc cầu nguyện chung trong tuần này.",
+    "Cộng đoàn xét xem mình đã làm gì để trẻ em được cảm thấy là một phần của giáo xứ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Con người giữa công trình tạo dựng",
+   "chu_de": "Ben Sira suy gẫm về con người được dựng nên từ đất nhưng mang hình ảnh Thiên Chúa, được trao quyền trên vạn vật, có lương tri phân biệt lành dữ và có nhiệm vụ ngợi khen.",
+   "loi_chua_nen": {
+    "ref": "Hc 17,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Thiên Chúa dùng đất mà dựng nên con người và tạo tác con người theo hình ảnh của Chúa."
+   },
+   "luan_de": "Con người vừa yếu đuối vừa cao cả. Lời Chúa mời ta nhận biết cả hai, dùng khoa học trong khuôn khổ luân lý, và dâng lời tạ ơn của cả vũ trụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ đất mà ra, lệ thuộc vào Thiên Chúa",
+     "giai_thich": "Con người có ngày giờ hạn định và biết rõ yếu đuối của mình. Lời cầu xin là được vừa lạc quan vừa thực tiễn, biết cả sự cao cả của trách vụ lẫn sự yếu đuối của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 17,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa dùng đất mà dựng nên con người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tự đất Chúa dựng nên con người, và Người sai nó về đất lại.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "29c4f220b150127e3b5c55ee21ddde9e2cc60249"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "xin cho con vừa lạc quan vừa thực tiễn",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "b03276fd502506ab748bec2a1c0bda4270a92386"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được trao quyền trên trần gian: nhìn khoa học bằng đôi mắt tích cực",
+     "giai_thich": "Bài giảng cho rằng Ben Sira, nếu còn sống, sẽ ngây ngất trước tiến bộ khoa học, và nhắc rằng sự trở lại thiên nhiên cũng có ảo tưởng vì thiên nhiên vừa nuôi sống vừa gây chết chóc.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 17,3",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ban cho quyền hành trên trần gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nếu còn sống hôm nay, hẳn Ben Sira sẽ phải ngây ngất vì những tiến bộ khoa học.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "ee9ba1dcca96e0bc54da872b9c28ddb736f8c0a2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "thiên nhiên làm những việc gây chết chóc cũng như tạo sự sống",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "c83ba9929268e344246c0bc0133a96f1126d0f4a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quyền năng cần có luân lý và tình yêu",
+     "giai_thich": "Khoa học và kỹ thuật tự chúng không đủ khơi động điều thiện. Con người phải làm chủ chính mình và hướng về tình yêu tha nhân, nếu không trí thông minh có thể làm điều ác.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 17,6",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "chỉ cho họ biết phân biệt lành dữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "chứng tỏ rằng khoa học cũng góp phần hủy diệt",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "d1cb096198407268652022ac46622cbccf9831d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Không có luân lý, khoa học có thể trở thành chết chóc.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "845a6b9b901153431657ca96056d4cbeb0dcea4a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Con người là ca sĩ của cuộc tạo dựng",
+     "giai_thich": "Nhờ trí thông minh, con người là tạo vật duy nhất có thể dâng lời tạ ơn thay cho cả vũ trụ. Bài giảng mời xét xem mình có biết ca ngợi Chúa và góp phần làm cho phụng vụ hân hoan không.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 17,8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "để họ ca tụng thánh danh Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Con người là ca sĩ của cuộc tạo dựng.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "5b3db4b456515e60c9aab960fc5135cba32cbb3b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Tôi có biết ca ngợi Thiên Chúa với mọi điều tốt đẹp trong vũ trụ không?",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "31ac4f0e011d2eac85c23279b36f7283fde3acb3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý độc lập dựa trên Bài đọc I năm I (Hc 17,1-13), chỉ từ bài 007 của Noël Quesson (bài 028 là bản trùng). Liên hệ với Tin Mừng là sự lệ thuộc của con người vào Thiên Chúa ở luận điểm 1, giống tâm thế của trẻ nhỏ, và đó là liên hệ của AI để người phụ trách cân nhắc, các bài giảng nguồn không nối trực tiếp.",
+   "su_diep": "Con người nhỏ bé nhưng được trao nhiều, nên cách đáp lại đúng là sống có luân lý và dâng lời tạ ơn.",
+   "ap_dung": [
+    "Dùng một công cụ công nghệ quen thuộc và hỏi: nó đang giúp mình yêu thương người khác hơn hay không?",
+    "Hát hoặc đọc chậm một Thánh vịnh tạ ơn trong ngày."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I. Liên hệ với Tin Mừng là đề xuất của AI."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Cầu nguyện trong mọi hoàn cảnh",
+   "chu_de": "Thư Giacôbê khép lại bằng một nếp sống cầu nguyện trong cộng đoàn: cầu nguyện khi đau khổ, ca hát khi vui, xức dầu cho người đau yếu và thú tội với nhau.",
+   "loi_chua_nen": {
+    "ref": "Gc 5,16",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "lời cầu nguyện của người công chính rất linh nghiệm"
+   },
+   "luan_de": "Giacôbê đi qua các hoàn cảnh quen thuộc của đời người và với mỗi hoàn cảnh có một cách hướng về Thiên Chúa trong cộng đoàn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khi buồn sầu, hãy cầu nguyện",
+     "giai_thich": "Phản ứng cầu nguyện lúc rủi ro là thường tình. Điều bất thường là quên hướng về Chúa khi may mắn. Lời nguyện phó thác mọi lo lắng giúp diễn tả nỗi buồn cách cụ thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,13",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "ai trong anh em buồn sầu, người đó hãy cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Điều bất thường là chúng ta không biết hướng về Chúa khi mình được may mắn.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "dc509a4111916aba57a4246434239e7f8d4764af"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Cầu nguyện với những nỗi buồn phiền, cực nhọc của tôi.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "9ec2d543fe76cbc0139217bf85a75d71f20987b1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khi vui, hãy ca hát tạ ơn",
+     "giai_thich": "Canh tân phụng vụ quan tâm đến việc cộng đoàn ca hát và cầu nguyện sống động. Ngay cả khi cầu nguyện một mình, ta cũng cần một tâm hồn biết tạ ơn và ngợi khen.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,13",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Còn ai hân hoan, người đó hãy ca hát thánh vịnh."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "công cuộc canh tân phụng vụ quan tâm cho cộng đồng tín hữu tham dự vào việc ca hát",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "9a009efc5670127295b26a42ef6657020a5809dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "một tâm hồn biết tạ ơn và ngợi khen",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "c8786639bb033c1ce2e7a65b36b60e286603f0ee"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xức dầu bệnh nhân không chỉ dành cho người hấp hối",
+     "giai_thich": "Bài giảng giải thích rằng bí tích này đã được canh tân để ban rộng rãi hơn. Linh mục thăm bệnh nhân là chính Đức Kitô đến thăm, và cầu nguyện nhân danh Chúa chứ không nhân danh riêng mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,14",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Hãy mời các trưởng lão giáo hội đến, để các ngài cầu nguyện và nhân danh Chúa xức dầu cho người đó."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Không còn là bí tích của người hấp hối.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "39eab02ac89f153e9d25466968c5d6558c5473bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Linh mục cầu nguyện và xức dầu nhân danh Chúa chứ không phải nhân danh riêng mình.",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "c752df8b7c5176ca4e21581b9d7876c6157f5280"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thú tội với nhau để gắn bó với cộng đoàn",
+     "giai_thich": "Bài giảng nhắc đến truyền thống thú tội của Kitô hữu sơ khai và mời tìm lại chiều kích cộng đoàn của việc xin ơn tha tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 5,16",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Vậy anh em hãy thú tội với nhau và cầu nguyện cho nhau để anh em được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "Nếu đã phạm tội, thì sẽ được Chúa thứ tha. Anh em phải thú tội với nhau",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "3263be5983799cb5354710620dae7d64c1f87778"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5076-I-II/007.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "ơn tha tội giúp tôi gắn bó với cộng đoàn hay tách rời cộng đoàn",
+       "sha256": "44b5c6891670c68b9a4e5d1fe5c28584a7dbc4225d57ecec763b7a9d8f25f46e",
+       "bam_dong": "a785daabfcc464688930d9560d169940d57d8141"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý độc lập dựa trên Bài đọc I năm II (Gc 5,13-20), chỉ từ bài 007 của Noël Quesson (bài 028 là bản trùng). Các bài giảng nguồn không nối trực tiếp với Tin Mừng nên không tự viết liên hệ.",
+   "su_diep": "Trong mọi hoàn cảnh, người môn đệ biết hướng về Chúa và hướng về cộng đoàn.",
+   "ap_dung": [
+    "Dành một lúc cầu nguyện cụ thể cho điều đang làm mình buồn, và một lúc tạ ơn cho điều đang làm mình vui.",
+    "Thăm hoặc cầu nguyện cho một người đau yếu và gợi ý họ xin bí tích Xức dầu bệnh nhân khi cần."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II. Nguồn chỉ có một bài (007)."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5076-I-II/loi-chua.json",
+  "sha256": "73cb9e170525127bf6074f723a13983af5aa7b50c6c3b36730340946dc1285ea",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 12,
+  "so_doc_lap": 11,
+  "van_tay": "d5b5eb7e07214aa6af78df99726654ad6e5d015ea81c13569789403983a4418c"
+ },
+ "van_tay_nguon": "0d8b5882e824bf6ce0a77dc00b3a438340b0a70f1e683582e0225fbfea69ecd4",
+ "ghi_luc": "2026-12-18T03:01:28.005Z"
+}

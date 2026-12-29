@@ -1,0 +1,959 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4013",
+ "celebrationCode": "4013",
+ "ten_le": "Thứ Tư tuần bát nhật Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4013/016.md",
+   "ly_do": "Trùng 94% với 009.md."
+  },
+  {
+   "duong_dan": "4013/027.md",
+   "ly_do": "Trùng 99% với 031.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 18 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Chúa đồng hành với người đã mất hy vọng",
+   "chu_de": "Khi hai môn đệ bỏ cuộc trở về, chính Chúa Phục Sinh đến cùng đi, để họ thổ lộ nỗi lòng rồi mới tỏ mình.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,15",
+    "doan": "gospel",
+    "trich": "chính Chúa Giê-su tiến lại cùng đi với họ"
+   },
+   "luan_de": "Con đường Em-mau là con đường của mọi người đang thất vọng. Chúa không đưa giải đáp ngay; Người bước đi bên cạnh, hỏi, lắng nghe, rồi mới mở mắt họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái chết của một niềm hy vọng",
+     "giai_thich": "Điều khó chịu nhất là mất hy vọng được giải thoát; họ trở về quê như người hết chờ đợi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,21",
+       "doan": "gospel",
+       "trich": "chúng tôi vẫn hy vọng Người sẽ cứu Ít-ra-en"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "cái chết của một niềm hy vọng",
+       "sha256": "22a5586f83b75e5782d90ec2ac524bf39d090b0f53c2e151cf80bed97d8c7543",
+       "bam_dong": "336063aa09c1be5d1daa23f154c50a57bd28bdc1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/028.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Họ không còn chờ đợi gì nữa",
+       "sha256": "8fb45c27675b71f2ebf61c64c485e3d2ddce043fdfb1112e6c0a4c2930e4eba8",
+       "bam_dong": "01d5032a574c58cc5dedb44c153b41ec0015e3ab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đi tìm khi họ bỏ cuộc",
+     "giai_thich": "Chính lúc các ông chán nản, Chúa đã đi tìm họ; Người không bỏ họ dù họ không nhận ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,15",
+       "doan": "gospel",
+       "trich": "tiến lại cùng đi với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "thì Chúa đã đi tìm họ",
+       "sha256": "f9ef74d4230c94632d63bd30150ac0a20a4acba85b0d2d1b387a878e0688fb84",
+       "bam_dong": "e5225f84c7cacce21ca1c9b5331ca4d77e09c92e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nhưng Chúa Giêsu Phục sinh không bỏ họ",
+       "sha256": "b60e342d01c11aeeacc751b5684c818c8b640c2f5c4d4c4ef7a77b4b7c5e83a3",
+       "bam_dong": "83ead6f408b9ccf94862f6b222ade7079d66bae7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa để họ nói",
+     "giai_thich": "Người hỏi một câu thân thiện và để họ bày tỏ hết nỗi lòng; đó là đường lối sư phạm khôn ngoan của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,17",
+       "doan": "gospel",
+       "trich": "Các ông có truyện gì vừa đi vừa trao đổi với nhau mà buồn bã vậy?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/028.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Người để họ nói, thổ lộ hết nỗi lòng",
+       "sha256": "8fb45c27675b71f2ebf61c64c485e3d2ddce043fdfb1112e6c0a4c2930e4eba8",
+       "bam_dong": "fd08a8eb4c9992779818daaa47eab1f4102ff985"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Đây là đường lối sư phạm đầy khôn ngoan của Ngài",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "2d7b55ef2b06b103b5f647afa1dabedca6b63267"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bạn đồng hành hôm nay",
+     "giai_thich": "Đón Chúa như bạn đồng hành thì mắt đức tin mở ra; và ta cũng được mời làm bạn đồng hành cho anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,28",
+       "doan": "gospel",
+       "trich": "Người giả vờ muốn đi xa hơn nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nếu chúng ta đón nhận Ngài như một người bạn đồng hành để chia sẻ và chuyện vãn",
+       "sha256": "c87d1884918e4aeb4f90858ab7a0d25276811541e35c9ba50c3d02c767cc49cf",
+       "bam_dong": "a1129756c10bd73ddcef324c958e75a8e7ee4dc9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/002.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Ngài đã đồng hành với họ trong vui mừng và hy vọng, ưu sầu và lo lắng của họ",
+       "sha256": "b60e342d01c11aeeacc751b5684c818c8b640c2f5c4d4c4ef7a77b4b7c5e83a3",
+       "bam_dong": "43cdbb170230530a9a6fa9bdf4800d48e2a60991"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,1-10: người què xin bố thí cũng được Chúa đến gặp ngay chỗ anh đang ngồi, rồi được nâng dậy.",
+   "su_diep": "Chúa đi cùng bạn ngay cả khi bạn đang quay lưng.",
+   "ap_dung": [
+    "Dành thời gian lắng nghe một người đang buồn mà không vội đưa lời khuyên.",
+    "Kể cho Chúa nghe nỗi buồn của mình trong lúc cầu nguyện hôm nay."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Lòng bừng cháy khi nghe Lời, mắt mở khi bẻ bánh",
+   "chu_de": "Chúa Phục Sinh dẫn hai môn đệ qua hai chặng: Lời Chúa làm lòng cháy lên, bẻ bánh làm mắt mở ra.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,32",
+    "doan": "gospel",
+    "trich": "Phải chăng lòng chúng ta đã chẳng sốt sắng lên trong ta"
+   },
+   "luan_de": "Hai nơi chắc chắn để gặp Đấng Phục Sinh là Lời Chúa và Thánh Thể; Em-mau là hình ảnh một thánh lễ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kinh Thánh chỉ về Người",
+     "giai_thich": "Chúa giải thích từ Môsê đến các ngôn sứ để làm chứng về khổ nạn và phục sinh của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,27",
+       "doan": "gospel",
+       "trich": "giải thích cho hai ông tất cả các lời Kinh Thánh chỉ về Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/026.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Mục đích việc giải thích Kinh Thánh ở đây là để làm chứng về cuộc tử khổ nạn và phục sinh",
+       "sha256": "80eca8c283a8b64f192de6d011ed371bafaa716b69ac2ff4f5989df016a7e821",
+       "bam_dong": "54d020e8b1827fbd7c488fa6abdf34c401e22a07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/028.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tiếp xúc cách sâu xa và thân tình với Kinh thánh",
+       "sha256": "8fb45c27675b71f2ebf61c64c485e3d2ddce043fdfb1112e6c0a4c2930e4eba8",
+       "bam_dong": "2cc499e1a1a78f7e935ef8ec7c4d5b8179726254"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đau khổ không phải là vắng bóng Thiên Chúa",
+     "giai_thich": "Chúa giúp họ thấy thập giá là đường vào vinh quang; hiểu thế, lòng họ bừng cháy.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,26",
+       "doan": "gospel",
+       "trich": "chẳng phải chịu đau khổ như vậy rồi mới được vinh quang sao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "đau khổ không phải là dấu hiệu sự xa vắng lià bỏ của Thiên Chúa Cha",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "2ac711f3526f8bb7bb940773ef0f47d56a73adf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "làm cho lòng họ bừng cháy lên",
+       "sha256": "f9ef74d4230c94632d63bd30150ac0a20a4acba85b0d2d1b387a878e0688fb84",
+       "bam_dong": "64b3217ab3c1bf9f344dcdc35b5290b4969812f3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời Chúa sống và linh nghiệm",
+     "giai_thich": "Lời Chúa thay đổi lòng người thất vọng; đọc Thánh Kinh như đọc thư của người thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,32",
+       "doan": "gospel",
+       "trich": "giải thích Kinh Thánh cho chúng ta đó ư?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Lời Chúa đã thay đổi được tấm lòng của hai người thất vọng",
+       "sha256": "f9ef74d4230c94632d63bd30150ac0a20a4acba85b0d2d1b387a878e0688fb84",
+       "bam_dong": "829ae873757ec2c20f06faa18f6762727cd16e8f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/002.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Muốn đọc Thánh kinh với một tâm hồn cháy bừng lên, ta hãy đọc với Chúa Giêsu Kitô",
+       "sha256": "b60e342d01c11aeeacc751b5684c818c8b640c2f5c4d4c4ef7a77b4b7c5e83a3",
+       "bam_dong": "6661874f7465cc38a5bfe3d59d9dbdd396a7881f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/002.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "đó là lời của một người rất thương tôi",
+       "sha256": "b60e342d01c11aeeacc751b5684c818c8b640c2f5c4d4c4ef7a77b4b7c5e83a3",
+       "bam_dong": "a68a31f9ab7b10fa6f5592ef5d2f679f9e2ec986"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bẻ bánh, mắt họ sáng ra",
+     "giai_thich": "Cử chỉ bẻ bánh quen thuộc của Chúa là hình bóng và dấu chỉ Thánh Thể, nơi Đấng Phục Sinh hiện diện.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,31",
+       "doan": "gospel",
+       "trich": "Mắt họ sáng ra và nhận ra Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cử chỉ của Chúa ở Emmaus cũng là hình bóng, là dấu chỉ của bí tích Thánh Thể",
+       "sha256": "f9ef74d4230c94632d63bd30150ac0a20a4acba85b0d2d1b387a878e0688fb84",
+       "bam_dong": "f92cf4eb0bb3ec92202b2a7998017c584b7ce300"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "bẻ bánh là cử chỉ quen thuộc và tiêu biểu nhất trong con người Chúa Giêsu",
+       "sha256": "dfcb473d370438da6de6417d57e9e968313a68b6ac19b82a7ec10392b059f642",
+       "bam_dong": "2b55443799a8d218a06f013cacbdd6882c933d9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/028.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thánh Thể là Bí tích, là dấu chỉ hữu hiệu của sự hiện diện Đức Kitô Phục sinh",
+       "sha256": "8fb45c27675b71f2ebf61c64c485e3d2ddce043fdfb1112e6c0a4c2930e4eba8",
+       "bam_dong": "4575dab5615a101212aeec53ee02bf932d6d8389"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Em-mau là một thánh lễ",
+     "giai_thich": "Phụng vụ Lời Chúa rồi phụng vụ Thánh Thể: cộng đoàn đi vào Thánh Thể bằng chính nhịp ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,30",
+       "doan": "gospel",
+       "trich": "Người cầm bánh, đọc lời chúc tụng, bẻ ra và trao cho hai ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/026.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "Cuộc gặp gỡ giữa Chúa Giêsu và hai môn đệ ở đây là biểu hiện của một thánh lễ",
+       "sha256": "80eca8c283a8b64f192de6d011ed371bafaa716b69ac2ff4f5989df016a7e821",
+       "bam_dong": "efc7e49844c90557ba484e2b011dc27b4b015663"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Kinh Thánh và bí tích Thánh Thể là hai điều kiện tối cần để gặp gỡ đức Kitô",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "d49c65c1a1fa732c1cad069aeb669372763df231"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,1-10 cho thấy các tông đồ vẫn lên đền thờ vào giờ cầu nguyện; Phục Sinh không tách khỏi phụng vụ.",
+   "su_diep": "Lắng nghe Lời, bẻ bánh: đó là lối Chúa chọn để tỏ mình.",
+   "ap_dung": [
+    "Mỗi ngày đọc một đoạn Tin Mừng với tâm tình đọc thư người thương.",
+    "Chuẩn bị tâm hồn trước thánh lễ Chúa nhật bằng việc đọc trước bài Tin Mừng."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Mắt bị che phủ: nhận ra Chúa bằng đức tin",
+   "chu_de": "Hai môn đệ nhìn thấy Chúa mà không nhận ra; thân xác vinh hiển của Đấng Phục Sinh chỉ được nhận ra nhờ đức tin.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,16",
+    "doan": "gospel",
+    "trich": "nhưng mắt họ bị che phủ nên không nhận ra Người"
+   },
+   "luan_de": "Đấng Phục Sinh hiện ra như người xa lạ và người đồng hành. Quan niệm cũ che mắt; chỉ đức tin mới cho phép nhận ra Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thân xác vinh hiển không còn trói buộc bởi không-thời gian",
+     "giai_thich": "Chúa không sống lại để rồi chết lần nữa; thân xác mới này không nhận ra được nếu Người không giúp.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,16",
+       "doan": "gospel",
+       "trich": "nhưng mắt họ bị che phủ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chúa Giêsu không sống lại để rồi sau đó lại phải chết một lần nửa",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "5a9a4d25dd45c173bec131d59d9512f561a5dfec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/032.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "người ta có thể nhìn thấy Chúa như một con người có thực nhưng không thể nhận ra được Ngài",
+       "sha256": "2c463bc64d0af98e72b8d585cf5f4dd02a6ad9f80f5c0c6584ef63c68d7e8d03",
+       "bam_dong": "043823ce0852da132d619f136be40324aa7f184d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ xa lạ đến gần gũi",
+     "giai_thich": "Người giữ vườn, ma, người bộ hành: mọi lần Chúa hiện ra đều như người xa lạ; mộ trống tự nó không phải bằng chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,18",
+       "doan": "gospel",
+       "trich": "Có lẽ ông là khách hành hương duy nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/005.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Từ xa lạ đến gần gũi, từ nghi ngờ đến tin nhận",
+       "sha256": "3f9ab16ec24e7dad74d8c1897be77355b7e4671c078f7d2ea7e57e7c8bcb4721",
+       "bam_dong": "8ccd8417be95a68bcd4934c21e8d1816c717ac30"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/032.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chỉ thấy Chúa như một người đồng hành",
+       "sha256": "2c463bc64d0af98e72b8d585cf5f4dd02a6ad9f80f5c0c6584ef63c68d7e8d03",
+       "bam_dong": "de4224ec898c608c5eac13d5cd7cd9ba9981349c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/030.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "ngôi mộ trống tự nó đâu phải là một bằng chứng",
+       "sha256": "0a6e4a391d68195fb3a4ca6b2046dfb8eff8d97679d3fc299285d647626eb969",
+       "bam_dong": "1e862ed24f1f58cbd6866bf6e9bd5c703c3a4818"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quan niệm cũ che mắt",
+     "giai_thich": "Họ đợi một Đấng Cứu Thế chính trị; chừng nào còn khuôn cũ, mắt họ còn bị bưng kín.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,21",
+       "doan": "gospel",
+       "trich": "chúng tôi vẫn hy vọng Người sẽ cứu Ít-ra-en"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "dựa trên hy vọng trần gian",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "09e578d735362ba58ffff15139aca6f6572639e6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/026.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Vì hy vọng hão huyền như vậy nên chưa thấy Chúa thực hiện như kiểu họ muốn",
+       "sha256": "80eca8c283a8b64f192de6d011ed371bafaa716b69ac2ff4f5989df016a7e821",
+       "bam_dong": "d1ec658aafe8d4fde56f8c8a12d1f09f4d3fbe93"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "bấy lâu mắt họ sẽ còn bị bưng kín",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "5ec35522935228810c78b826fed36775a5a6b112"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin để thấy",
+     "giai_thich": "Nguyên tắc nền tảng: không thấy mà tin; niềm tin cho thấy Đấng Phục Sinh giữa mất mát và hận thù.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,31",
+       "doan": "gospel",
+       "trich": "Mắt họ sáng ra và nhận ra Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/005.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Không thấy mà tin, hãy tin để được thấy",
+       "sha256": "3f9ab16ec24e7dad74d8c1897be77355b7e4671c078f7d2ea7e57e7c8bcb4721",
+       "bam_dong": "e459f0accf748b947290854aa5f55305d28b738c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/026.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chỉ nhận ra bằng đức tin mà thôi",
+       "sha256": "80eca8c283a8b64f192de6d011ed371bafaa716b69ac2ff4f5989df016a7e821",
+       "bam_dong": "322927ae91fee10e7c5a985d2dddef49d5b0fe62"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/005.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "niềm tin luôn cho chúng ta thấy và cảm nghiệm được sự hiện diện của Đấng Phục sinh",
+       "sha256": "3f9ab16ec24e7dad74d8c1897be77355b7e4671c078f7d2ea7e57e7c8bcb4721",
+       "bam_dong": "ac86030eb7d730cefa33b06db30bd67ae9da7706"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,10: dân chúng \"nhận ra\" kẻ ăn xin nay đi được; hai cảnh cùng nói về mắt được mở.",
+   "su_diep": "Xin Chúa mở mắt đức tin để nhận ra Người đang đi bên cạnh.",
+   "ap_dung": [
+    "Trong ngày, tập hỏi: Chúa đang ở đâu trong biến cố này?",
+    "Xin ơn đức tin khi gặp thử thách hôm nay."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ngay lúc ấy họ chỗi dậy: từ gặp gỡ đến loan báo",
+   "chu_de": "Nhận ra Chúa rồi, hai môn đệ không ngồi yên mà trở về Giêrusalem loan tin; ta cũng được sai đi và trở thành tín hiệu của Người.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,33",
+    "doan": "gospel",
+    "trich": "Ngay lúc ấy họ chỗi dậy trở về Giê-ru-sa-lem"
+   },
+   "luan_de": "Chúa biến mất để họ sống bằng đức tin, và họ lập tức lên đường. Gặp Chúa thật thì phải đi đến với anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người biến mất, đức tin ở lại",
+     "giai_thich": "Khi đã tin, họ không cần giác quan nữa; Chúa hiện diện từ nay trong Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,31",
+       "doan": "gospel",
+       "trich": "Người biến mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/006.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "họ cũng không cần đến những đòi hỏi của giác quan",
+       "sha256": "f6e21d3c006cbcf6893f03fbc2208765f1fe8ce9aa69ea01614ef739eaa54e56",
+       "bam_dong": "d4365376cfb4ae509632eb8fd3bbaf7b4e4c6754"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/026.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "mà còn hiện diện với họ từ đây trong chính Bí Tích Thánh Thể nữa",
+       "sha256": "80eca8c283a8b64f192de6d011ed371bafaa716b69ac2ff4f5989df016a7e821",
+       "bam_dong": "67e55f354a12b35941b8648714f72aa01af19f94"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin ở lại với chúng con",
+     "giai_thich": "Chúa tỏ mình qua những ai hiếu khách; lời xin \"ở lại\" nói lên khao khát và cũng là lời cầu nguyện lúc chiều xuống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,29",
+       "doan": "gospel",
+       "trich": "Mời ông ở lại với chúng tôi, vì trời đã về chiều, và ngày sắp tàn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/030.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu đặc biệt thường tỏ mình qua những ai có lòng hiếu khách",
+       "sha256": "0a6e4a391d68195fb3a4ca6b2046dfb8eff8d97679d3fc299285d647626eb969",
+       "bam_dong": "23873a7a95f0b594c3c68d0e5f600b299c3d61da"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/008.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "để khơi dậy lòng hiếu khách, lòng gắn bó và tinh thần khao khát Chúa ở lại",
+       "sha256": "2bd548fd2e76647d5fd9e57025a630777aff4f9edea5464e82a10d971c4c8d74",
+       "bam_dong": "28050e02c964240639cbe359dba2e5a69ead71d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Xin Ngài ở lại với chúng con vì trời đã về chiều",
+       "sha256": "b60e342d01c11aeeacc751b5684c818c8b640c2f5c4d4c4ef7a77b4b7c5e83a3",
+       "bam_dong": "d0536d964795b6b759267319d14f725ffabb0438"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gặp Chúa thì lên đường",
+     "giai_thich": "Sau thánh lễ, ta được sai đi loan báo; lời loan báo hiệu nghiệm khi người tông đồ có kinh nghiệm về Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,35",
+       "doan": "gospel",
+       "trich": "hai ông đã nhận ra Người lúc bẻ bánh như thế nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/008.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Loan báo về Chúa cho người khác là bổn phận của người tông đồ",
+       "sha256": "2bd548fd2e76647d5fd9e57025a630777aff4f9edea5464e82a10d971c4c8d74",
+       "bam_dong": "8b446aee4f98c6ed1eda2f69f97e7949b11ac010"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "lên đường để loan báo Tin Mừng chúng ta đã gặp Chúa",
+       "sha256": "5de5409a954a9c2885f79a99862312ba6f5e46a37206fe81eac642e884760850",
+       "bam_dong": "3fc25cd207d7a5a558bbda22756f8ddbeac04d54"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/028.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "ta phải lên đường đi đến với anh em mình",
+       "sha256": "8fb45c27675b71f2ebf61c64c485e3d2ddce043fdfb1112e6c0a4c2930e4eba8",
+       "bam_dong": "d7be791572e83ae367e7dfa0bc453976ac94bfd0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trở thành tín hiệu của Chúa",
+     "giai_thich": "Dấu hiệu người ta nhận ra môn đệ là lòng bác ái; một cử chỉ yêu thương có thể khiến người khác hỏi: ông có phải là Chúa Giêsu không?",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,34",
+       "doan": "gospel",
+       "trich": "Thật Chúa đã sống lại, và đã hiện ra với Si-mon"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Dấu hiệu để người khác nhận ra các môn đệ của Chúa Giêsu chính là lòng bác ái",
+       "sha256": "dfcb473d370438da6de6417d57e9e968313a68b6ac19b82a7ec10392b059f642",
+       "bam_dong": "751d6db09533ccaed6e566dcfb1981b6c2905c8b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/009.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "ông có phải là Chúa Giêsu không",
+       "sha256": "dfcb473d370438da6de6417d57e9e968313a68b6ac19b82a7ec10392b059f642",
+       "bam_dong": "95510f636befa6ea41dbfd955f22a535093366dd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,8-9: người được chữa \"ngợi khen Chúa\" và dân chúng thấy; chứng tá hiện ra khi người ta sống điều Chúa làm.",
+   "su_diep": "Gặp Chúa rồi thì đừng ngồi yên.",
+   "ap_dung": [
+    "Báo tin vui đã gặp Chúa cho một người thân qua tin nhắn.",
+    "Làm một cử chỉ bác ái kín đáo hôm nay."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Nhân danh Đức Giêsu, hãy đứng dậy mà đi",
+   "chu_de": "Phêrô và Gioan không có vàng bạc nhưng có điều quý hơn: quyền năng của danh Chúa Giêsu để nâng người què dậy.",
+   "loi_chua_nen": {
+    "ref": "Cv 3,6",
+    "doan": "firstReading",
+    "trich": "anh hãy đứng dậy mà đi"
+   },
+   "luan_de": "Giáo Hội không giàu tiền của nhưng có một món quà: danh Chúa Giêsu. Nhờ đó Thiên Chúa tiếp tục hành động trong thế giới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vàng bạc thì không có",
+     "giai_thich": "Các tông đồ không đưa tiền nhưng trao điều quan trọng hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,6",
+       "doan": "firstReading",
+       "trich": "Vàng bạc thì tôi không có"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/034.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "vàng bạc thì không có, nhưng có cái này tôi cho anh",
+       "sha256": "72c0fece6b8c30fb9e3c968fad2fd31b9fe4262c49c93f6aa8e1238662daba2b",
+       "bam_dong": "e5452b82631eba3272aa99be6fa7c1c7ee97f542"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải ảo thuật mà là đức tin",
+     "giai_thich": "Sức mạnh đến từ sự tin tưởng vào Đức Giêsu; mọi việc làm vì danh Chúa trở thành lời cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,6",
+       "doan": "firstReading",
+       "trich": "nhân danh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Đây không phải ảo thuật hay phù thuỷ",
+       "sha256": "8017cd0dc54e5fc3e5e3f8d7fe9700c4977b02a5bf84fe4dc82a57cdeb2b6018",
+       "bam_dong": "ed772af33c35f6eb360a38f911273225458870b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Chúng ta hãy tập làm mọi việc vì danh Chúa để biến mọi việc thành lời cầu nguyện",
+       "sha256": "8017cd0dc54e5fc3e5e3f8d7fe9700c4977b02a5bf84fe4dc82a57cdeb2b6018",
+       "bam_dong": "83dc321354006c895c3422baddf245c8619ce70c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giờ cầu nguyện và phụng vụ",
+     "giai_thich": "Các tông đồ vẫn là tín đồ của phụng vụ đền thờ, chưa hiểu hết ý nghĩa bánh và rượu; Phục Sinh không phá bỏ cầu nguyện chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,1",
+       "doan": "firstReading",
+       "trich": "vào giờ thứ chín, là giờ cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Buổi đầu, các tông đồ tiếp tục trong một thời gian, là các tín đồ của phụng vụ tại đền thờ",
+       "sha256": "72c0fece6b8c30fb9e3c968fad2fd31b9fe4262c49c93f6aa8e1238662daba2b",
+       "bam_dong": "8d07d598e012dfb747305b05109af0475b840d42"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa tiếp tục hành động",
+     "giai_thich": "Hành động của Chúa Giêsu không chấm dứt với cái chết của Người; Người hiện diện nhiệm mầu trong Giáo hội.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,8",
+       "doan": "firstReading",
+       "trich": "anh vừa đi vừa nhảy nhót và ngợi khen Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4013/034.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thiên Chúa tiếp tục hành động qua sự hiện diện nhiệm mầu",
+       "sha256": "72c0fece6b8c30fb9e3c968fad2fd31b9fe4262c49c93f6aa8e1238662daba2b",
+       "bam_dong": "cca514fd0541e83734cb3762372314d5f6372ea5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý này dựa Bài đọc I (Cv 3,1-10); đối chiếu với Tin Mừng: cả hai cho thấy Chúa Phục Sinh đang hành động.",
+   "su_diep": "Có Chúa Giêsu thì ta có đủ để trao cho người khác.",
+   "ap_dung": [
+    "Nghĩ xem mình có gì hơn vàng bạc để trao cho người đang cần.",
+    "Dâng một việc nhỏ hôm nay \"vì danh Chúa\"."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4013/loi-chua.json",
+  "sha256": "c414d24ab804c668657a5086662b74ec75187bd622f10c5ceaf710bbe842efa3",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "0a57e9ffca70c7b876f848be63cb2268edf39f4c9caacba45c80c9530047a856"
+ },
+ "van_tay_nguon": "ff628086b9e5e9debf39832d2feda6f1e51a7987982ae716041cbb7d1cf1c254",
+ "ghi_luc": "2026-12-15T10:05:23.057Z"
+}

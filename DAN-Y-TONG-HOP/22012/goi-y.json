@@ -1,0 +1,651 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "22012",
+ "celebrationCode": "22012",
+ "ten_le": "Ngày 20 tháng 12, Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Nguồn gồm 4 bài độc lập. Chuyện kể không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "22012/010.md",
+   "ly_do": "Trùng bài 011"
+  },
+  {
+   "duong_dan": "22012/011.md",
+   "dong": [
+    12,
+    13
+   ],
+   "ly_do": "Chép lại Lc 1,5-25"
+  },
+  {
+   "duong_dan": "22012/011.md",
+   "dong": [
+    21,
+    24
+   ],
+   "ly_do": "Chuyện cái đồng hồ báo thức"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đầy ơn phúc vì Thiên Chúa ở cùng",
+   "chu_de": "Thiên thần chào Maria là người được Chúa ưu ái và Thiên Chúa ở cùng.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,28",
+    "doan": "gospel",
+    "trich": "Kính chào Bà đầy ơn phước, Thiên Chúa ở cùng Bà"
+   },
+   "luan_de": "Hạnh phúc tuyệt hảo là có Chúa ở cùng, và ta được đón Chúa vào lòng mỗi khi rước Mình Thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu chọn lựa",
+     "giai_thich": "Mọi ân phúc bắt nguồn từ tình yêu Thiên Chúa, Đấng chọn để chia sẻ sự sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/003.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tình yêu nơi Thiên Chúa đã thôi thúc Ngài, bầy tỏ ra bằng sự lựa chọn đối tượng để chia sẻ tình yêu, chia sẻ sự sống",
+       "sha256": "45ef506d4f3c59e8a5803651bec495aa5f47812faccae84c83963be1e3b9c6d0",
+       "bam_dong": "f40631126a672b5ee06b6ceabb5eb3849a316400"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người có phúc vì Chúa ở nơi Mẹ",
+     "giai_thich": "Thiên thần thấy Maria có phúc vì Thiên Chúa ở nơi Mẹ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,28",
+       "doan": "gospel",
+       "trich": "Kính chào Bà đầy ơn phước, Thiên Chúa ở cùng Bà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Maria là người có phúc, vì Thiên Chúa ở nơi Ngài",
+       "sha256": "45ef506d4f3c59e8a5803651bec495aa5f47812faccae84c83963be1e3b9c6d0",
+       "bam_dong": "c5f3c4c84218e9f53dae90e9cd9596ee28ba4230"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hạnh phúc tuyệt hảo",
+     "giai_thich": "Có Thiên Chúa ở cùng là hạnh phúc tuyệt hảo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Có Thiên Chúa ở cùng, đó là hạnh phúc tuyệt hảo",
+       "sha256": "45ef506d4f3c59e8a5803651bec495aa5f47812faccae84c83963be1e3b9c6d0",
+       "bam_dong": "4c286364edc8e776250e562e70004d652815026e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu từ đời này",
+     "giai_thich": "Ta đã có thể hưởng hạnh phúc ấy ngay đời này nếu để Chúa ở cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/003.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ngay từ đời này, chúng ta đã có thể bắt đầu hưởng hạnh phúc đó rồi, nếu chúng ta biết để cho Chúa ở cùng chúng ta",
+       "sha256": "45ef506d4f3c59e8a5803651bec495aa5f47812faccae84c83963be1e3b9c6d0",
+       "bam_dong": "a42c1d5d7db2f0213a81a756b3274e5c9180e0a0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Rước Chúa như bào thai Giêsu",
+     "giai_thich": "Mình Máu Thánh Chúa ta lãnh nhận cũng giống như bào thai Giêsu Mẹ mang trong lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Mình Máu Thánh Chúa chúng ta lãnh nhận, cũng giống như bào Thai Giêsu",
+       "sha256": "45ef506d4f3c59e8a5803651bec495aa5f47812faccae84c83963be1e3b9c6d0",
+       "bam_dong": "725467975d92f42e88d4fc4814b0206f734220c5"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 1,28 và 1,35.",
+   "su_diep": "Để Chúa ở cùng.",
+   "ap_dung": [
+    "Chuẩn bị tâm hồn rước Chúa bằng một lời xin lỗi và một lời xin Chúa đến."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Xin vâng: Thiên Chúa cần sự hợp tác",
+   "chu_de": "Với Thiên Chúa không có gì là không thể, nhưng Ngài thích có Maria cộng tác.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,38",
+    "doan": "gospel",
+    "trich": "Này tôi là tôi tớ Chúa, tôi xin vâng như lời Thiên thần truyền"
+   },
+   "luan_de": "Câu hỏi của Maria là xin soi sáng, rồi Mẹ thưa Xin Vâng; ơn Chúa chỉ có ích khi ta cộng tác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu hỏi xin soi sáng",
+     "giai_thich": "Khác với Dacaria, câu hỏi của Maria là để xin soi sáng thêm.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,37",
+       "doan": "gospel",
+       "trich": "vì không có việc gì mà Chúa không làm được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "câu hỏi của Đức Maria là để xin soi sáng thêm",
+       "sha256": "d88d752694d7efdc6a80d485db13ff5eb556d9f3fa2aaccb9a8ba633262ac741",
+       "bam_dong": "eb44462a6f91e3b489c59e2e2809e864174c4638"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Việc trọng đại nơi mỗi người",
+     "giai_thich": "Thiên Chúa có thể làm nơi mỗi người những việc trọng đại nếu ta sẵn sàng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thiên Chúa cũng có thể làm nơi mỗi người chúng ta những việc trọng đại, miễn là chúng ta sẵn sàng để Ngài hoạt động trong chúng ta",
+       "sha256": "d88d752694d7efdc6a80d485db13ff5eb556d9f3fa2aaccb9a8ba633262ac741",
+       "bam_dong": "7543a6b02a9f97ee9dc9c40c1540c714966154ed"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngài thích có người cộng tác",
+     "giai_thich": "Thiên Chúa thường không làm một mình: Ngài nhờ Maria hợp tác để Đấng Cứu Thế nhập thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,38",
+       "doan": "gospel",
+       "trich": "Này tôi là tôi tớ Chúa, tôi xin vâng như lời Thiên thần truyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "thường Thiên Chúa không làm một mình, Ngài thích có sự hợp tác của con người",
+       "sha256": "d88d752694d7efdc6a80d485db13ff5eb556d9f3fa2aaccb9a8ba633262ac741",
+       "bam_dong": "25e1cd0ae77f8f729dd5b6d2199d16da028cac39"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khởi đầu bằng đức tin",
+     "giai_thich": "Như Cựu Ước bắt đầu bằng đức tin Abraham, Tân Ước bắt đầu bằng đức tin Maria, và mỗi người cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Lịch sử cứu độ của mỗi người cũng phải bắt đầu bằng hành vị đức tin của người đó",
+       "sha256": "d88d752694d7efdc6a80d485db13ff5eb556d9f3fa2aaccb9a8ba633262ac741",
+       "bam_dong": "26c54d57ce95f462deedd83253603db719bd4a07"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phó thác vào tình yêu Chúa",
+     "giai_thich": "Ta lo sợ vì chưa tin tưởng phó thác vào tình yêu Chúa và chưa dám Xin Vâng như Mẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chưa tin tưởng phó thác vào Tình yêu của Thiên Chúa",
+       "sha256": "d88d752694d7efdc6a80d485db13ff5eb556d9f3fa2aaccb9a8ba633262ac741",
+       "bam_dong": "5c5ec008d74c5f59df291b861a1e9f61379574b2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 1,34-38.",
+   "su_diep": "Xin Vâng mỗi ngày.",
+   "ap_dung": [
+    "Nói một lời Xin Vâng cụ thể trước việc Chúa đang đòi hỏi hôm nay."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hỏi hay chiêm niệm mầu nhiệm",
+   "chu_de": "Ta tò mò hơn Maria với nhiều câu hỏi về việc sinh con đồng trinh.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,34",
+    "doan": "gospel",
+    "trich": "Việc đó xảy đến thế nào được, vì tôi không biết đến người nam"
+   },
+   "luan_de": "Thay vì hỏi mãi, hãy chiêm niệm như Maria, tin cậy Thiên Chúa; thắc mắc sẽ tan trong chiều sâu mầu nhiệm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ta tò mò hơn Maria",
+     "giai_thich": "Maria chỉ hỏi một câu, còn ta đặt nhiều câu hỏi về sự đồng trinh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta tò mò hơn Đức Ma-ri-a",
+       "sha256": "8efe6c5dd3ed36f714f3f6574c1f0f5fca00bce4a1f36eaea32850eb6d7a3832",
+       "bam_dong": "c174a4feece64dc5e694c4cfc96c7360cb92e327"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chiêm niệm sâu hơn",
+     "giai_thich": "Khi tìm trả lời, ta cố gắng chiêm niệm sâu xa hơn về mầu nhiệm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/009.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta cố gắng chiêm niệm sâu xa hơn về mầu nhiệm của Thiên Chúa",
+       "sha256": "8efe6c5dd3ed36f714f3f6574c1f0f5fca00bce4a1f36eaea32850eb6d7a3832",
+       "bam_dong": "f6f2f7d963e8e902f75edcb23eabd553c9f27dea"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không thử thách Thiên Chúa",
+     "giai_thich": "Maria không thử thách Thiên Chúa, không thọc mạch điều bí ẩn, và hoàn toàn tin cậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/009.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ngài không thử thách Thiên Chúa, không tìm cách thọc mạch những điều bí ẩn",
+       "sha256": "8efe6c5dd3ed36f714f3f6574c1f0f5fca00bce4a1f36eaea32850eb6d7a3832",
+       "bam_dong": "5bda005cc75f4d35f7383ef8884a68f3142cbfc5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thắc mắc sẽ tan",
+     "giai_thich": "Chiêm niệm sâu thì thắc mắc sẽ biến tan.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/009.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "những thắc mắc sẽ biến tan",
+       "sha256": "8efe6c5dd3ed36f714f3f6574c1f0f5fca00bce4a1f36eaea32850eb6d7a3832",
+       "bam_dong": "5e599069d5165af9278aa6b026b6300c4f3309b1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiến mình cho Thiên Chúa",
+     "giai_thich": "Câu hỏi của Maria cho thấy Mẹ đã hiến mình trong tình yêu huyền nhiệm, độc chiếm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Cô đã hiến mình cho Thiên Chúa trong một thứ tình yêu huyền nhiệm, tuyệt đối, độc chiếm",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "4060b47240cc05ee2b78ce2e53c6c3728c99d021"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 1,34-37.",
+   "su_diep": "Chiêm niệm hơn là chất vấn.",
+   "ap_dung": [
+    "Dành năm phút chiêm niệm lời Thiên thần truyền tin thay vì tranh luận."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Emmanuel: dấu chỉ cho nhà Đavít (Is 7,10-14)",
+   "chu_de": "Vua Akhát không muốn xin dấu; Chúa vẫn cho dấu Emmanuel.",
+   "loi_chua_nen": {
+    "ref": "Is 7,14",
+    "doan": "firstReading",
+    "trich": "một trinh nữ sẽ thụ thai, hạ sinh một con trai, và tên con trẻ sẽ gọi là Em-ma-nu-en, nghĩa là Thiên Chúa ở cùng chúng ta"
+   },
+   "luan_de": "Giữa nỗi sợ của nhà vua, Thiên Chúa ở đó; dấu chỉ của Ngài là con trẻ Emmanuel, ứng nghiệm nơi Đức Maria.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng sợ",
+     "giai_thich": "Isaia đến gặp vua đang bị bao vây và bảo ông đừng sợ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Isaia đến gặp ông và bảo ông đừng sợ",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "e42f992ac48d4220e8d538e90a6d8ff0a327fba5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Có Chúa ở đó",
+     "giai_thich": "Giữa các ưu tư và địch thù, có Chúa ở đó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Giữa các ưu tư của vua, con người bị các địch thù tấn công, có Chúa ở đó",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "d7e7cfe941d79284eb477760f91746c500825a38"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khước từ dấu chỉ",
+     "giai_thich": "Lời có vẻ kính sợ của vua che sự cứng lòng, vì ông thích tự quyết đường lối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Ông không muốn dấu chỉ, vì ông đã không quyết theo sự chỉ dạy của Chúa",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "8ca1f20be339f044807a0cdeefc9a1e820cf4ba6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cậy quân lực mà không tin Chúa",
+     "giai_thich": "Các vua chỉ cậy vào quân lực và liên minh nhân loại làm phiền lòng Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "những ông vua không tin Chúa mà chỉ cậy vào quân lực và liên minh nhân loại",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "db627eb7683f39d22b6b4468b63c50d66fdec1cb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Dấu hiệu sinh ra lạ lùng",
+     "giai_thich": "Từ trinh nữ là dấu hiệu rõ rệt về một cuộc sinh ra lạ lùng, áp dụng cách đặc biệt cho Đức Maria.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,31",
+       "doan": "gospel",
+       "trich": "Này Bà sẽ thụ thai, sinh một con trai và đặt tên là Giê-su"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đây là dấu hiệu rõ rệt về một cuộc sinh ra lạ lùng",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "ae0e71607fc03eebc689b91f80685aab31e44de0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I Is 7,10-14 nối với Tin Mừng Truyền Tin; bài giảng là phần Quesson (012).",
+   "su_diep": "Thiên Chúa ở cùng chúng ta.",
+   "ap_dung": [
+    "Đọc lại điều làm mình lo sợ và nhìn nó như nơi có Chúa ở cùng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nadarét nhỏ bé: Thiên Chúa chọn cách khiêm hạ",
+   "chu_de": "Thiên Chúa vào lịch sử qua một thôn nữ làng nhỏ, bên một người thợ mộc.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,26-27",
+    "doan": "gospel",
+    "trich": "Thiên thần Gáp-ri-en được Chúa sai đến một thành xứ Ga-li-lê-a, tên là Na-da-rét"
+   },
+   "luan_de": "Việc nhập thể khởi đầu bằng sự giản dị, khác với vẻ sang trọng nơi Đền thờ; ơn gọi lớn thường làm ta bối rối.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mái nhà giản dị",
+     "giai_thich": "Nhà Maria giản dị tương phản với báo tin cho Dacaria trong Đền thờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Sự giản dị của mái nhà Maria tương phản với vẻ sang trọng của cuộc báo tin cho Giacaria",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "794e01cf0e58b0e1d8b1434758b5471fcef732e7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một thôn nữ giản đơn",
+     "giai_thich": "Maria là thôn nữ giản đơn, không trội hơn bạn bè đồng trang lứa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Đó là một thôn nữ rắt giản đơn, không có gì trội vượt hơn các thiếu nữ đồng trang lứa",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "c99c9f1f962d4817df9ec65f0b5a2f8d078756ff"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giuse mất quyền lợi",
+     "giai_thich": "Chàng hôn phu thuộc dòng vương giả nhưng đã mất quyền lợi, là thợ mộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Do đó, chàng hôn phu của Maria thuộc dòng dõi vương giả, nhưng đã mất quyền lợi",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "e3b4c505feb909ced5d55f39dc1a8518041cb6de"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn gọi làm ta bối rối",
+     "giai_thich": "Ơn gọi đặc biệt không bao giờ được chấp nhận đơn thuần.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,29",
+       "doan": "gospel",
+       "trich": "Nghe lời đó, Bà bối rối và tự hỏi lời chào đó có ý nghĩa gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Những ơn gọi đặc biệt không khi nào được chấp nhận cách đơn thuần",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "058a85c3bf37a243730057089cf922624c9f1e0d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ngự trị trên tâm hồn",
+     "giai_thich": "Người sẽ ngự trị trên những tâm hồn hoàn toàn đồng ý yêu mến Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "22012/012.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "Người sẽ ngự trị trên những tâm hồn hoàn toàn đồng ý yêu mến Người",
+       "sha256": "58a121eb41c2f4b2dd70ecbea14c142a806336c2371678ced104549eeeecb158",
+       "bam_dong": "ff2997b1ffa13047f44350c793aa11ff368a33d7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 1,26-33.",
+   "su_diep": "Chúa chọn điều nhỏ bé.",
+   "ap_dung": [
+    "Trân trọng một công việc nhỏ bé hôm nay như nơi Chúa đến."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/22012/loi-chua.json",
+  "sha256": "6a93a6ff6edd2be7bd59b405e73d11ba056eaa730aa7a873e5056d77341403fe",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 5,
+  "so_doc_lap": 4,
+  "van_tay": "24de97dc0dcc2eab44cd46bdccf0c3ed46d44a1f79b2c262672a53e588a327cb"
+ },
+ "van_tay_nguon": "c1fec699068b2732f5f0ff278fe2c1e991c07ee0382b6f19be6470357ecbc4f8",
+ "ghi_luc": "2026-12-21T02:50:32.700Z"
+}

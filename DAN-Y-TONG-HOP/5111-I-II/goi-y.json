@@ -1,0 +1,1074 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5111-I-II",
+ "celebrationCode": "5111",
+ "ten_le": "Thứ Hai Tuần XI Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 16 bài của thư mục (khoảng 11 bài tiếng Việt độc lập; các bài tiếng Anh một dòng và bản trùng không dùng; phần Thứ Ba trong bài 034 không dùng) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 5,38-42 chung; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16) nhưng kho chỉ có chú thích tiếng Anh một dòng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5111-I-II/011.md",
+   "ly_do": "Trùng 81% với 038.md"
+  },
+  {
+   "duong_dan": "5111-I-II/026.md",
+   "ly_do": "Tiếng Anh một dòng"
+  },
+  {
+   "duong_dan": "5111-I-II/030.md",
+   "ly_do": "Tiếng Anh một dòng về Bài đọc I năm II"
+  },
+  {
+   "duong_dan": "5111-I-II/032.md",
+   "ly_do": "Tiếng Anh một dòng về Bài đọc I năm I"
+  },
+  {
+   "duong_dan": "5111-I-II/036.md",
+   "ly_do": "Trùng 99% với 038.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Từ luật báo phục đến luật yêu thương",
+   "chu_de": "Luật mắt đền mắt vốn là luật hạn chế trả thù; Chúa Giêsu kiện toàn bằng cách không báo thù và dùng tình yêu đối xử với người ác.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,38",
+    "doan": "gospel",
+    "trich": "Mắt đền mắt, răng đền răng"
+   },
+   "luan_de": "Gợi ý theo mạch: luật báo phục hạn chế trả thù, Chúa dạy không trả đũa, Cựu Ước cũng có lòng thương xót, Chúa kiện toàn thành luật yêu thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Luật báo phục: giới hạn của trả thù",
+     "giai_thich": "Khi buộc hình phạt tương xứng, luật muốn chặn bớt bản năng báo thù quá đáng; đặt trong lịch sử đây là luật nhân từ, chỉ quan án mới xử.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,38",
+       "doan": "gospel",
+       "trich": "Mắt đền mắt, răng đền răng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/034.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "luật báo phục muốn giới hạn sự trả thù quá đáng",
+       "sha256": "44ed622776508fce9537db1f09b320eaedc44f960a7cbfee16643935b8c6577d",
+       "bam_dong": "cf3cb6cdbe490742363517db05cc42680623ee73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mục đích nguyên thủy là hạn chế sự báo thù",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "527025f15b05634226255e0289d32840ab6632eb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa dạy hoàn toàn không trả đũa",
+     "giai_thich": "Khuynh hướng tự nhiên là trả đũa nặng hơn; Cựu Ước hạn chế theo mức thiệt hại; Chúa Giêsu dạy không trả đũa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/038.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Khuynh hướng tự nhiên là muốn trả đũa",
+       "sha256": "77bb335229faea4f8b24a98c90d0f8b6f16cdfd81dc3f26e541bae6e7c4a7094",
+       "bam_dong": "fed25e6a326df2374aa7461cc8981705b667ddac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/038.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Phần Chúa Giêsu, Ngài dạy hoàn toàn không trả đũa",
+       "sha256": "77bb335229faea4f8b24a98c90d0f8b6f16cdfd81dc3f26e541bae6e7c4a7094",
+       "bam_dong": "8752bb7c35ca002673e45610078581350ab1eb6b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cựu Ước cũng đầy lòng thương xót",
+     "giai_thich": "Luật báo trả không phải toàn thể đạo đức Cựu Ước: đừng trả thù, đừng oán hận, cho kẻ thù ăn uống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,38",
+       "doan": "gospel",
+       "trich": "Mắt đền mắt, răng đền răng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ngươi không được trả thù, không được oán hận những người thuộc về dân ngươi",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "ca0163022f7cf72b7edca8fd0e02750ecc0acab7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thật ra, ý niệm về công bằng này không hoàn toàn chi phối luật lệ Do thái",
+       "sha256": "dfb799ea656024bfb49bef6d17a842ac46ef1a7ff3ac1b685cb0678dd627f43a",
+       "bam_dong": "4e4b61839daa4ca13131012a9ad7197fffc1e75b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa kiện toàn thành luật yêu thương",
+     "giai_thich": "Thay cho công bình mắt đền mắt, Chúa đề ra luật yêu thương gom vào mến Chúa yêu người; báo thù dù hạn chế cũng không có chỗ trong đời Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu đến để kiện toàn lề luật: thay cho thứ công bình",
+       "sha256": "f577e4a135bddf1f12b2afe2a1e64c44350573dab147bfeb963bce4452f2393c",
+       "bam_dong": "505878f3b11dfff11c53ce7d9844a80fd6867494"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Giêsu đã xóa bỏ chính nguyên tắc của luật đó",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "25e0c42984de3623fc590edbeecbad5f955d706b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,42",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,38-42 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16): kho chỉ có hai chú thích tiếng Anh một dòng về hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa không xóa công lý; Ngài đưa công lý lên tới yêu thương.",
+   "ap_dung": [
+    "Xét mình: tôi có hay trả đũa bằng lời, bằng im lặng, bằng ánh mắt?",
+    "Xin ơn tha thứ."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Má, áo, dặm: ba ví dụ và đừng hiểu theo nghĩa đen",
+   "chu_de": "Chúa dùng ba hình ảnh Đông phương để nói người Kitô hữu không cừu hận, không bám lấy quyền lợi, luôn nghĩ đến bổn phận phục vụ.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,39",
+    "doan": "gospel",
+    "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+   },
+   "luan_de": "Gợi ý theo ba ví dụ và cách hiểu: tát trái là xỉ nhục, áo trong áo ngoài, đi hai dặm, cho và vay mượn, không hiểu nghĩa đen.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái vả má và nỗi xỉ nhục",
+     "giai_thich": "Tát trái là xỉ nhục gấp đôi theo rabi; Chúa dạy dù bị nhục mạ thậm tệ cũng không được cừu hận; chuyện ông hội đồng giáo xứ cho thấy khó đến mức nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Theo luật các rabi Do thái, tát trái xỉ nhục gấp hai lần tát bằng lòng bàn tay",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "ca22f4ab0f73ad792f8b06f2bf05aef170747800"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mấy ai trong chúng ta có can đảm sống như ông hội đồng giáo xứ kia",
+       "sha256": "8d1c86582ef5356554f633cb30b67955b607150d91ceb79d6c06490d159706da",
+       "bam_dong": "1a46c941f29a1520e61388c6ea5b81599c0fc0d4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Áo ngoài và quyền lợi",
+     "giai_thich": "Áo ngoài là thứ người nghèo chỉ có một, luật không cho giữ qua đêm; người Kitô hữu không bám vào quyền lợi mà nghĩ đến bổn phận, và việc đó không phải thụ động mà là tích cực yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,40",
+       "doan": "gospel",
+       "trich": "ai muốn kiện con để đoạt áo trong của con, thì hãy trao cho nó cả áo choàng nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Người Kitô hữu không nghĩ đến quyền lợi nhưng nghĩ đến bổn phận",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "88d5f5d94fa53da136847e468cbd09c736a44bce"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "không phải là thái độ thụ động, mà là thái độ tích cực sống yêu thương tha thứ",
+       "sha256": "f78757a77d8b8d5cf253111a77205b9507e9e8c77b976ce1e8d09ea3aab09f2c",
+       "bam_dong": "7c432d450356cb93e58c5bf67617779c34b33cef"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đi hai dặm với niềm vui",
+     "giai_thich": "Dân bị chiếm đóng bị bắt phục dịch; Chúa dạy đừng đi hậm hực mà hãy đi hai dặm vui vẻ nhã nhặn, làm hơn điều người ta mong đợi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,41",
+       "doan": "gospel",
+       "trich": "ai bắt con đi một dặm, thì con hãy đi với nó hai dặm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Palettin là một xứ bị trị",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "4bf6b61ebfee813e7f1969efad5f37eca65aea8f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "hãy đi hai dặm với vui vẻ nhã nhặn",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "9e113b06d8870c62a1ba258e006fc8b2ebc534c7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cho và không khước từ",
+     "giai_thich": "Ai xin thì cho, ai vay thì đừng ngoảnh mặt; cho vay mà không đòi bảo đảm không phải cử chỉ tự nhiên với ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,42",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/034.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ai muốn vay mượn, thì đừng ngoảnh mặt đi",
+       "sha256": "44ed622776508fce9537db1f09b320eaedc44f960a7cbfee16643935b8c6577d",
+       "bam_dong": "9147634a682526ab0652918023d9949f445a26d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "không chống cự lại khi người đánh ta",
+       "sha256": "175525791933fd842e640989bd888188a57f3fdd0295becb33660afa7eebb4a3",
+       "bam_dong": "328f26540b8dd60268c23b88da08593800a720ec"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng hiểu thô thiển theo nghĩa đen",
+     "giai_thich": "Hiểu nghĩa đen thiển cận thì sai lạc; không thể lấy câu này làm cớ để làm phiền khổ anh em hay chối bỏ việc nâng đỡ người gặp bất trắc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,40",
+       "doan": "gospel",
+       "trich": "ai muốn kiện con để đoạt áo trong của con, thì hãy trao cho nó cả áo choàng nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "có thể có người hiểu nghĩa đen lạm dụng câu nói này làm phiền khổ thêm cho người anh em mình",
+       "sha256": "40703ec6373b4510802defa36f3cfbb750d4cef717d95d721957cbddff563060",
+       "bam_dong": "af1e5350b701a5913453f2f1da146f30924ca362"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hiểu những ví dụ này theo nghĩa đen thiển cận, hẹp hòi thì hoàn toàn sai lạc",
+       "sha256": "ac71501bfcb77d54f6071f44110bde46a14fd32e28db1ad5cf2f732c7ef149a7",
+       "bam_dong": "b255349e088361b84b1fb58988026c9dfe03e224"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,38-42 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16): kho chỉ có hai chú thích tiếng Anh một dòng về hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa dạy tinh thần của má, áo, dặm; không phải các nghi thức.",
+   "ap_dung": [
+    "Chọn một việc hậm hực để làm với niềm vui hôm nay.",
+    "Cho đi một điều nhỏ mà không đòi lại."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không trả đũa không phải nhu nhược mà là sức mạnh nội tâm",
+   "chu_de": "Chúa không muốn ta mềm như bún; Ngài muốn phản xạ đầu tiên của ta là nhân ái, để lấy thiện thắng ác.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,39",
+    "doan": "gospel",
+    "trich": "đừng chống cự lại với kẻ hung ác"
+   },
+   "luan_de": "Gợi ý bàn về hiểu lầm của lời Chúa, phản xạ nhân ái, sức mạnh của người không trả đũa, tự vệ chính đáng, và lấy thiện thắng ác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không muốn ta mềm như bún",
+     "giai_thich": "Làm theo lời Chúa dễ bị coi là ngây ngô hèn nhát, nhưng Chúa không muốn ta bạc nhược; phải biết cương quyết khi cần.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "thi hành đúng như lời Chúa dạy, trong nhiều trường hợp, thiết tưởng mình sẽ tỏ ra ngây ngô và hèn nhát",
+       "sha256": "175525791933fd842e640989bd888188a57f3fdd0295becb33660afa7eebb4a3",
+       "bam_dong": "bbb02a1569a597af7f26e6fcc86bd63d5f491f78"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa không mong muốn ta trở thành những con người hiền lành như cục đất",
+       "sha256": "175525791933fd842e640989bd888188a57f3fdd0295becb33660afa7eebb4a3",
+       "bam_dong": "29ab3a24f1ce9f983e3f166a73d3f0b062a01cad"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phản xạ đầu tiên là nhân ái",
+     "giai_thich": "Khi đương đầu tình huống, phản xạ đầu tiên phải là nhân ái, hiểu biết, quảng đại; giết bạo lực từ trong trứng nước bằng phản ứng bất bạo lực.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "cử chỉ phản xạ đầu tiên của ta luôn luôn phải là cử chỉ của lòng nhân ái",
+       "sha256": "175525791933fd842e640989bd888188a57f3fdd0295becb33660afa7eebb4a3",
+       "bam_dong": "2656b46997459917960216f69520ea64a772e505"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hãy giết chết bạo lực từ trong trứng nước bằng một phản ứng bất bạo lực",
+       "sha256": "175525791933fd842e640989bd888188a57f3fdd0295becb33660afa7eebb4a3",
+       "bam_dong": "93f5e44a0f6291be02c271d7645f21b0e116b601"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người mạnh mới không trả đũa",
+     "giai_thich": "Chỉ người rất mạnh mới chế ngự được khuynh hướng trả đũa và tiếp tục yêu thương; không được làm dịu nhẹ lời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/038.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Không trả đũa, đó không phải là thái độ của kẻ yếu",
+       "sha256": "77bb335229faea4f8b24a98c90d0f8b6f16cdfd81dc3f26e541bae6e7c4a7094",
+       "bam_dong": "5efa4408e487a309a14cfd885f77b31e7f3e0d7e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/034.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ta không có quyền làm dịu nhẹ tư tưởng của Đức Giêsu",
+       "sha256": "44ed622776508fce9537db1f09b320eaedc44f960a7cbfee16643935b8c6577d",
+       "bam_dong": "f1f20ad7e106dc26bf3c9943fc5fb5142859611b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có chỗ cho tự vệ chính đáng",
+     "giai_thich": "Đức Giêsu không cấm chống lại chính đáng những tấn công vô lý; chính Ngài hỏi lại người vả mình; không dùng lời này để buộc kẻ yếu nhẫn nhục.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/034.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chính Đức Giêsu đã không giơ má kia cho tên đầy tớ vị thượng tế",
+       "sha256": "44ed622776508fce9537db1f09b320eaedc44f960a7cbfee16643935b8c6577d",
+       "bam_dong": "c8b91175ab89833b2189520324601dbdb1f111d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Đức Giê-su không cấm chống lại chính đáng những tấn công vô lý",
+       "sha256": "c0ef16f6e2bb55d21a0f74d56dd132a5252173a00504d65d41517458d23a9f5f",
+       "bam_dong": "d101095eb8cb62e6cc5471ebd1ae2be444c5dc81"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lấy thiện thắng ác",
+     "giai_thich": "Sự dữ không khuất phục bằng khắc nghiệt tương tự; Chúa mở đường khác: lấy tình yêu đối lại hận thù; thắng mình khi bị đạp trong trận bóng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/034.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Lấy thiện thắng ác. Sử dụng tình yêu đối lại hận thù",
+       "sha256": "44ed622776508fce9537db1f09b320eaedc44f960a7cbfee16643935b8c6577d",
+       "bam_dong": "5d4e86860ec87da20d53fc56d37cb435cc73e57f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/038.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Con cám ơn Chúa đã giúp con thắng được chính mình",
+       "sha256": "77bb335229faea4f8b24a98c90d0f8b6f16cdfd81dc3f26e541bae6e7c4a7094",
+       "bam_dong": "39e51ffcd057c27388af8da495d67f844286f860"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,38-42 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16): kho chỉ có hai chú thích tiếng Anh một dòng về hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Mạnh nhất là người không để cái ác điều khiển mình.",
+   "ap_dung": [
+    "Nhận ra phản xạ trả đũa của mình và thay bằng một phản xạ nhân ái.",
+    "Cầu nguyện cho người đã làm tôi tổn thương."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ghét tội, không ghét người: tha thứ và cầu nguyện cho kẻ ác",
+   "chu_de": "Chúng ta đều là tội nhân được Chúa yêu; vì vậy yêu cả người tội lỗi bằng bênh đỡ, gần gũi và cầu nguyện.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,39",
+    "doan": "gospel",
+    "trich": "đừng chống cự lại với kẻ hung ác"
+   },
+   "luan_de": "Gợi ý bàn về phân biệt tội và người, Chúa yêu tội nhân, cách yêu, cầu xin cho họ, và kẻ thù do ta tạo ra.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ghét tội, không ghét người",
+     "giai_thich": "Nếu ghét cả người có tội thì phải ghét mọi người, kể cả chính mình; Chúa dạy ghét tội nhưng không ghét người có tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không, tội là điều xấu, chúng ta phải ghét tội",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "d905e95d1fa1c4ba604dad964d7eb9616307afd9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chúng ta phải ghét tất cả mọi người, ghét cả chính chúng ta nữa",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "ba8c0760fb9d39afd858c5a8f25cac2365e000fc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người tội lỗi trước hết là tôi",
+     "giai_thich": "Chúa đến vì người tội lỗi; Ngài yêu chúng ta là những tội nhân thì vì sao ta không yêu người tội lỗi khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nhưng người tội lỗi là ai ? Trước hết là tôi",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "00f237f949b11c8de889b414a360bb832b280084"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ngài đến là vì những ngưòi tội lỗi",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "78c848d0e5ba5ad2bebb47ecfbe1e2ac27e972a6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu bằng bênh đỡ và gần gũi",
+     "giai_thich": "Chúa bênh đỡ người phụ nữ ngoại tình và người trộm lành; Ngài tiếp xúc Giakêu, Matthêu, người phụ nữ Samari.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,42",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Trước hết bằng sự bênh đỡ",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "c2dcd708ea302b520d123a74495345365ce5ea29"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tiếp xúc, là đi lại với họ",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "80d0fb5e5839f8c4c21f0ea48684360a236de4e4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu xin cho kẻ làm hại mình",
+     "giai_thich": "Điều ta phải làm cho họ là điều Chúa đã làm: xin tha cho họ; hãy là khí cụ bình an đem yêu thương vào nơi oán thù.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "đó là cầu xin cho họ",
+       "sha256": "2c1fe2ddf6883663245b9be56e981027ad3eb1cddcaf5ccd34cf84624e979e19",
+       "bam_dong": "741c896e19f5af7c9e9d70aef9ae3e9ec94b0ff2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Xin hãy dùng con như khí cụ bình an của Chúa",
+       "sha256": "f78757a77d8b8d5cf253111a77205b9507e9e8c77b976ce1e8d09ea3aab09f2c",
+       "bam_dong": "b0b97334c78f443075e98668dd6847a879783414"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kẻ thù do chính ta tạo ra",
+     "giai_thich": "Ông già nước Tề mơ bị làm nhục rồi đi tìm kẻ thù đến chết; con người là kẻ thù khủng khiếp nhất của chính mình; tha thứ là nền tảng hòa bình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/038.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đời nước Tề, có một người nằm mơ thấy có người đem gươm vào nhà ông mắng chửi",
+       "sha256": "77bb335229faea4f8b24a98c90d0f8b6f16cdfd81dc3f26e541bae6e7c4a7094",
+       "bam_dong": "ec8a2b5ac8d2b74e6278cb97e6fce29c7672de3c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tha thứ là nền tảng của công lý và hòa bình",
+       "sha256": "8d1c86582ef5356554f633cb30b67955b607150d91ceb79d6c06490d159706da",
+       "bam_dong": "4594555f840cd3651dee6bc51607ba385430bbc9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,38-42 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16): kho chỉ có hai chú thích tiếng Anh một dòng về hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Ghét điều ác nhưng đừng ghét con người.",
+   "ap_dung": [
+    "Cầu nguyện cho một người tôi khó yêu.",
+    "Tìm cách gần gũi một người bị xa lánh."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Sẵn sàng cho đi: luật yêu thương không giới hạn",
+   "chu_de": "Cho đi thay cho đòi lại, nối kết thay cho oán hận; luật yêu thương không giới hạn, không luật trừ và là ơn gọi đích thực của con người.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,42",
+    "doan": "gospel",
+    "trich": "Ai xin, thì con hãy cho"
+   },
+   "luan_de": "Gợi ý bằng các câu chuyện Disraeli, Lincoln và cách hiểu: cho đi nối kết con người, yêu thương là ơn gọi, oán chồng lên oán, Chúa biện hộ cho ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Disraeli và đứa bé khóc",
+     "giai_thich": "Thay vì ra lệnh, ông ẵm đứa bé, dùng tình thương bù vào thiếu sót bổn phận của người mẹ; minh họa cho lời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,42",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Disraeli, một chính khách nổi tiếng của Anh",
+       "sha256": "dfb799ea656024bfb49bef6d17a842ac46ef1a7ff3ac1b685cb0678dd627f43a",
+       "bam_dong": "f65b028dcaebd848809cfb82524ebc577b904787"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "thay vì dùng uy quyền ra lệnh cho người đàn bà, ông đã dùng tình thương",
+       "sha256": "dfb799ea656024bfb49bef6d17a842ac46ef1a7ff3ac1b685cb0678dd627f43a",
+       "bam_dong": "37ab464144bde980f5bf10245146aaaf76e1be94"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho đi để nối kết",
+     "giai_thich": "Cho đi diễn tả thái độ quả cảm; càng cho đi càng gần Chúa Giêsu; trao ban là mở lối cảm thông, nhiều sợi tơ nhện giữ được con mồi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,42",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Càng cho đi, người môn đệ càng gần với Chúa Giêsu",
+       "sha256": "dfb799ea656024bfb49bef6d17a842ac46ef1a7ff3ac1b685cb0678dd627f43a",
+       "bam_dong": "9b38b0795c5f631e24db7dca5ab217a629c75243"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Xin Chúa cho chúng ta biết sẵn sàng cho đi",
+       "sha256": "dfb799ea656024bfb49bef6d17a842ac46ef1a7ff3ac1b685cb0678dd627f43a",
+       "bam_dong": "b32c176c1c9877f72a9cd4e08c94e14e40cb06fc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lincoln: tiêu diệt kẻ thù bằng đối xử tốt",
+     "giai_thich": "Khi bị hỏi sao đối xử tử tế với kẻ thù, Lincoln đáp chúng ta tiêu diệt kẻ thù khi đối xử tốt với họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "đừng chống cự lại với kẻ hung ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một phụ nữ nọ ngạc nhiên khi nghe tin Abraham Lincoln nói lên sự tử tế của quân đồng minh",
+       "sha256": "f577e4a135bddf1f12b2afe2a1e64c44350573dab147bfeb963bce4452f2393c",
+       "bam_dong": "1f6ace1d34fdf3be37e0541be8571364b9d20228"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Thưa bà, chúng ta tiêu diệt kẻ thù khi đối xử tốt với họ",
+       "sha256": "f577e4a135bddf1f12b2afe2a1e64c44350573dab147bfeb963bce4452f2393c",
+       "bam_dong": "0eef1b5439a81e328dc25d6075aab01d0a703030"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu thương là ơn gọi đích thực",
+     "giai_thich": "Luật yêu thương không giới hạn, không luật trừ, chứng tỏ qua cái chết trên thập giá; chỉ có một cách hiện hữu là sống yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,39",
+       "doan": "gospel",
+       "trich": "nếu ai vả má bên phải của con, thì hãy đưa má bên kia cho nó nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Luật yêu thương ấy không có giới hạn, cũng chẳng có luật trừ",
+       "sha256": "f577e4a135bddf1f12b2afe2a1e64c44350573dab147bfeb963bce4452f2393c",
+       "bam_dong": "ae5dae5f8e50f764f31eb8920642b071bc0419b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chỉ có một cách thế hiện hữu đối với con người đó là sống yêu thương",
+       "sha256": "f577e4a135bddf1f12b2afe2a1e64c44350573dab147bfeb963bce4452f2393c",
+       "bam_dong": "2edbf12ee1c7e903efbee831658bb1ed3a1acab7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Để Chúa biện hộ cho ta",
+     "giai_thich": "Trả thù, cãi vã, kiện tụng chỉ làm oán chồng lên oán; Chúa là Đấng xử sau cùng và biện hộ cho ta; chỉ tha thứ vì tình yêu mới cải tạo được người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,41",
+       "doan": "gospel",
+       "trich": "ai bắt con đi một dặm, thì con hãy đi với nó hai dặm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chính Chúa sẽ biện hộ cho chúng ta thấy sự công bình của Ngài được thực hiện",
+       "sha256": "40703ec6373b4510802defa36f3cfbb750d4cef717d95d721957cbddff563060",
+       "bam_dong": "19698c4f68f55de231bf207278ea3363e5114f49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chỉ là oán chồng lên",
+       "sha256": "40703ec6373b4510802defa36f3cfbb750d4cef717d95d721957cbddff563060",
+       "bam_dong": "f5e50669cf08d7b971a8451233b930b3bde7705f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5111-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chỉ có sự tha thứ vì tình yêu mới cải tạo được con người",
+       "sha256": "8d1c86582ef5356554f633cb30b67955b607150d91ceb79d6c06490d159706da",
+       "bam_dong": "26cecbac9dd57c70e994be51ed5d36bd52ebfa80"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,38-42 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 6,1-10; năm II: 1 V 21,1-16): kho chỉ có hai chú thích tiếng Anh một dòng về hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Tình yêu mới là căn bản của sự sống.",
+   "ap_dung": [
+    "Trao cho ai đó điều họ cần mà không tính toán.",
+    "Xin Chúa dạy tôi sống yêu thương trong mọi quan hệ."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5111-I-II/loi-chua.json",
+  "sha256": "dfaf1f7114a5be8eb66ab67506c2ea03830f18e065a462fa419beba768c1eb8a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 14,
+  "van_tay": "86d5911dafbe7df06c1f91a5306eb9fdbe1c0167f431fc1f78273c3184103411"
+ },
+ "van_tay_nguon": "248b7dbfa23b48c2e3bfb38ac649e6e69550c6c7ba60a927ec714558c07c763e",
+ "ghi_luc": "2026-12-18T04:15:18.037Z"
+}

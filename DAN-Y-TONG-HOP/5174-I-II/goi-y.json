@@ -1,0 +1,552 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5174-I-II",
+ "celebrationCode": "5174",
+ "ten_le": "Thứ Năm tuần XVII Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Phụ lục I không có mục cho ngày thường này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5174-I-II/040.md",
+   "ly_do": "Trùng 044"
+  },
+  {
+   "duong_dan": "5174-I-II/042.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "5174-I-II/041.md",
+   "ly_do": "Trùng ý 005 (phần Tin Mừng); phần sau là bài của ngày khác"
+  },
+  {
+   "duong_dan": "5174-I-II/030.md",
+   "ly_do": "Chỉ một đoạn ngắn chung chung"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lưới gom đủ thứ cá",
+   "chu_de": "Hội Thánh còn lẫn lộn; phân loại là việc của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 47-53",
+    "doan": "gospel",
+    "trich": "lưới thả dưới biển, bắt được mọi thứ cá"
+   },
+   "luan_de": "Trong khi Chúa còn kiên nhẫn, người môn đệ đón nhận, không xét đoán và khiêm tốn sửa mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái lưới không chọn lựa",
+     "giai_thich": "Hội Thánh trần gian gồm đủ mọi hạng người; đó không phải là thất bại mà là điều dụ ngôn đã nói trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "bắt được mọi thứ cá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hội thánh trần gian là một tập thể pha trộn, nó gồm đủ mọi loại người, tốt và xấu, hữu dụng và vô dụng.",
+       "sha256": "843407db72682c9fe08f6fe2dd57695700f5c95f885909205089b3c92ade7654",
+       "bam_dong": "01bc8c65bf3248754a7e94fef6bb0d1911260110"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng giành quyền phân loại",
+     "giai_thich": "Sẽ có ngày tách biệt, nhưng đó là việc của Thiên Chúa; việc của ta là đón nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "các thiên thần sẽ đến mà tách biệt kẻ dữ ra khỏi người lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "sự phân chia đó chắc chắn không phải là công việc của loài người mà là công việc của Thiên Chúa.",
+       "sha256": "843407db72682c9fe08f6fe2dd57695700f5c95f885909205089b3c92ade7654",
+       "bam_dong": "3984280a21d4d63d2e74462d9581a1de4289a864"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thời gian để hoán cải",
+     "giai_thich": "Chúa khoan dung để kẻ xấu còn kịp đổi thay.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "Ðến ngày tận thế cũng như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/044.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chúa khoan dung để như thế vì Ngài muốn cho kẻ xấu có thời giờ hoán cải thành người tốt.",
+       "sha256": "2db2db9f5cc944b3c252e7cadb060d6a76b9da4e319116e106279ddc32fab880",
+       "bam_dong": "27068524d5de43acb7635e1d41e76a90485cef32"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chính tôi là người Chúa phải chịu đựng",
+     "giai_thich": "Biết chịu đựng cái chưa hoàn hảo nơi mình thì học được chịu đựng người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "Lưới đầy, người ta kéo lên bãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "Con là người đầu tiên Chúa phải chịu đựng.",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "157445ec8dd1e155fbc8d54c576ee2c23ec9cebb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bao dung mà không bỏ cộng đoàn",
+     "giai_thich": "Thấy lỗi lầm trong Hội Thánh không phải là lý do ra đi, nhưng là lời mời sám hối và cảm thông.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "cá tốt thì bỏ vào giỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ý thức cơ bản và quan trọng nhất của người Kitô hữu chính là luôn nhận biết mình là tội nhân",
+       "sha256": "7478036f27a3a80b554e8fc537ff9953d17a3b39aefb7cef67d7297465360f38",
+       "bam_dong": "b0e1e5122eb361e1207da0c443b038130ec2a2e1"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I, Thiên Chúa ở giữa một dân còn đang đi đường; năm II, Người nắn lại cái bình hỏng: cả hai nói về lòng kiên nhẫn ấy.",
+   "su_diep": "Chúa còn chờ, bạn hãy kiên nhẫn với nhau.",
+   "ap_dung": [
+    "Tránh một lời chê bai cộng đoàn và thay bằng một việc góp phần xây dựng.",
+    "Cầu nguyện cho người trong giáo xứ mà mình thấy khó ưa."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hiểu rồi thì hãy chọn",
+   "chu_de": "Ngày phán xét nhắc ta rằng đời này là lúc tự quyết mình thuộc loại nào.",
+   "loi_chua_nen": {
+    "ref": "Mt 13, 47-53",
+    "doan": "gospel",
+    "trich": "Các ngươi có hiểu những điều đó không?"
+   },
+   "luan_de": "Lòng Chúa nhân hậu không buông lỏng: ta phải hiểu, chọn điều lành và sống điều đã hiểu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời cảnh giác nghiêm chỉnh",
+     "giai_thich": "Những hình ảnh khắt khe nhằm thức tỉnh lương tâm, như nhát dao mổ để cứu người bệnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "ở đó sẽ phải khóc lóc nghiến răng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        136,
+        136
+       ],
+       "trich": "Đức Giêsu muốn thức tỉnh lương tâm ta.",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "f767b60818d626e52f4a1d075066b2ff28350181"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chính mỗi người tự quyết",
+     "giai_thich": "Chúa nhân từ; ta được chọn hay bị loại tuỳ tự do của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "tách biệt kẻ dữ ra khỏi người lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa thì luôn luôn nhân từ và nhân nhượng, chỉ có con người tự mình làm cho mình nên kẻ được chọn hay nên kẻ bị hất bỏ.",
+       "sha256": "a3dc5f7d935b8ab562e540c02032b284edead7313cb65e353ac9716effc7a412",
+       "bam_dong": "2fadf43e3fdea413b6c36e5e628cb1cddfeb05fe"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết mà không làm thì không chữa mình được",
+     "giai_thich": "Câu hỏi “có hiểu không” đòi từ hiểu biết sang hành động.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "Các ngươi có hiểu những điều đó không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nếu hiểu biết sao anh lại làm ngược lại điều anh biết ?",
+       "sha256": "770b9c4eb1fe7bee4a7788dfdf379526f69f055e34dcdc744cd0c14fc284c2bf",
+       "bam_dong": "5a0c7e8c152d99943b947c94fce39c7b2f64cd62"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dùng cả cái cũ lẫn cái mới",
+     "giai_thich": "Theo Chúa không phải vứt bỏ những gì mình đã có, mà dùng chúng dưới ánh sáng mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "hay lợi dụng những cái cũ, mới trong kho mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu không đến thế gian để làm trống rỗng cuộc sống nhưng để làm đầy cuộc sống",
+       "sha256": "843407db72682c9fe08f6fe2dd57695700f5c95f885909205089b3c92ade7654",
+       "bam_dong": "6d6a4a4feff670829fbfbfa40614c9f22d0bb156"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca cả hai năm đặt hạnh phúc nơi người cậy trông vào Chúa; alleluia xin Người dạy đường lối.",
+   "su_diep": "Hôm nay còn là lúc chọn: đừng để hiểu biết nằm yên.",
+   "ap_dung": [
+    "Chọn một điều Tin Mừng mình đã biết mà chưa làm, và làm trong tuần.",
+    "Đem nghề nghiệp hay tài năng của mình phục vụ một việc tốt."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Thiên Chúa dựng lều giữa dân đang đi",
+   "chu_de": "Nhà Tạm trong sa mạc chỉ về sự hiện diện của Chúa giữa đời sống ta.",
+   "loi_chua_nen": {
+    "ref": "Xh 40, 14-19. 32-36",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "thì có một đám mây bao phủ nhà xếp chứng từ, và vinh quang của Chúa tràn ngập nhà xếp"
+   },
+   "luan_de": "Thiên Chúa đồng hành với dân và được gặp nơi người làm theo ý Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa lên đường với dân",
+     "giai_thich": "Cái lều mong manh, tháo ra dựng lại, nói rằng Chúa đi cùng từng chặng đường.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 40, 14-19. 32-36",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "dựng nhà xếp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa Israel là Thiên Chúa \"lên đường”với dân Người",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "debe8e7ad5179575eab3be51ff91e34e55bc8c18"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức Kitô là nơi Chúa ở giữa ta",
+     "giai_thich": "Trong Chúa Giêsu, Thiên Chúa đã dựng lều giữa chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 40, 14-19. 32-36",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "vinh quang của Chúa tràn ngập nhà xếp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Trong Chúa Giêsu Kitô, Thiên Chúa đã dựng lều ở giữa chúng ta",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "59449d9d171669cd2f1ccba47dfaf912fd62c2b6"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gặp Chúa khi làm theo ý Người",
+     "giai_thich": "Sự hiện diện đích thực được tỏ ra nơi người sống mến Chúa yêu người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 13, 47-53",
+       "doan": "gospel",
+       "trich": "cá tốt thì bỏ vào giỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sự hiện diện đích thực của Thiên Chúa không phải là ở lều tạm này hay ở trong các nhà thờ, nhưng được thể hiện ở bất cứ nơi nào người ta biết chu toàn thánh ý của Thiên Chúa",
+       "sha256": "a3dc5f7d935b8ab562e540c02032b284edead7313cb65e353ac9716effc7a412",
+       "bam_dong": "93138e5f66fa53591b3b4f20c6b3b799b40766e5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca (Tv 83) khát khao nhà Chúa: một ngày ở đó quý hơn ngàn ngày nơi khác.",
+   "su_diep": "Chúa đang đi cùng bạn, hãy để đời mình thành nơi Người ở.",
+   "ap_dung": [
+    "Viếng Thánh Thể vài phút trong tuần.",
+    "Sau thánh lễ, phục vụ một người đang cần như phục vụ chính Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Đất sét trong tay người thợ gốm",
+   "chu_de": "Cái bình hỏng được nắn lại; ta ở trong tay Chúa.",
+   "loi_chua_nen": {
+    "ref": "Gr 18, 1-6",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "như hòn đất trong tay người thợ gốm thế nào, thì các ngươi ở trong tay Ta cũng như vậy"
+   },
+   "luan_de": "Thiên Chúa không nản với ta; phần ta là để Người nắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người không bỏ cái bình vỡ",
+     "giai_thich": "Người thợ nhồi đất và làm lại; Chúa cũng không chán ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 18, 1-6",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh lại nắn cái khác theo như ý anh muốn làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Người không bao giờ chán nản với chúng ta, Người cố gắng làm sự việc khác.",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "37a663e8abb77ace07044e316748e75a8a962408"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải ta làm thợ",
+     "giai_thich": "Ta muốn tự nắm lấy đời mình, kể cả Lời Chúa; đức tin nhận rằng Người mới là thợ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 18, 1-6",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "các ngươi ở trong tay Ta cũng như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "it is you who is the potter, that we are merely the clay.",
+       "sha256": "c12b90e914cd532ca1c25ae43d65c8a237249712c0f8cfbba86ca2bf9a49f2ed",
+       "bam_dong": "c7a710d774b457b331b68c8b0ef1db8f3abade05"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngoan ngoãn để Người hành động",
+     "giai_thich": "Nếu để Chúa làm, Người sẽ làm nên điều tốt đẹp nơi ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 18, 1-6",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "ngươi sẽ nghe lời Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5174-I-II/005.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Nếu tôi để Người hành động một chút, Người sẽ làm được cái gì tốt đẹp.",
+       "sha256": "c1b2ac72e57589c4a724bc922818911750714207b77bea56708310c9942a6817",
+       "bam_dong": "7f7644860e8eb96105064fc9da9246361daa468e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca dạy đừng cậy vào người phàm mà đặt hy vọng nơi Đấng tạo thành và giữ trung tín.",
+   "su_diep": "Đừng tuyệt vọng về mình: thợ gốm còn đang làm việc.",
+   "ap_dung": [
+    "Trao cho Chúa một thất bại đang làm mình nản.",
+    "Đọc chậm lời xin Chúa uốn nắn mình mỗi tối."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5174-I-II/loi-chua.json",
+  "sha256": "a0fd3047497e9c5eb046d395726354bc7dc1e8ca6898db721c156655d7e26574",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 17,
+  "van_tay": "8020fdc9eef4f23d8e381806c8aa0f726ed646de798247ffd1b13d6c5b76c86a"
+ },
+ "van_tay_nguon": "df8ba48bf589f449c6e023446c8ca053d9bf277662c2e0c125955301ef021478",
+ "ghi_luc": "2026-12-19T09:14:22.226Z"
+}

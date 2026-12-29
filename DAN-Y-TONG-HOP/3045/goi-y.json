@@ -1,0 +1,651 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3045",
+ "celebrationCode": "3045",
+ "ten_le": "Thứ Sáu tuần IV Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3045/009.md",
+   "ly_do": "Phần lớn trùng 049"
+  },
+  {
+   "duong_dan": "3045/026.md",
+   "ly_do": "Bản trùng của 022"
+  },
+  {
+   "duong_dan": "3045/028.md",
+   "ly_do": "Bản trùng của 023"
+  },
+  {
+   "duong_dan": "3045/046.md",
+   "ly_do": "Bản trùng của 049"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 25 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Khi người ngay làm ta khó chịu",
+   "chu_de": "Một đời sống ngay thẳng là lời chất vấn; ta có thể đón nhận hoặc tìm cách gạt đi.",
+   "loi_chua_nen": {
+    "ref": "Kn 2,12",
+    "doan": "firstReading",
+    "trich": "Chúng ta hãy vây bắt kẻ công chính"
+   },
+   "luan_de": "Sách Khôn Ngoan cho nghe lý lẽ của kẻ muốn trừ người công chính; Đức Giêsu đang đi vào đúng số phận ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sáng làm lộ góc tối",
+     "giai_thich": "Người ta ghét người ngay không vì họ làm hại, mà vì họ làm ta thấy mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 2,14",
+       "doan": "firstReading",
+       "trich": "Chính nó là sự tố cáo những tư tưởng của chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/049.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "sự hiện diện và việc làm của người công chính càng làm lộ rõ sự gian ác của chúng",
+       "sha256": "31756808783bb5234570aa7818f11dae6b546fc2e5435d91552c834d026cb2d6",
+       "bam_dong": "862eb9ecc2fcd800273c1539238c7ebeebace40e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "if a just person is present then the wickedness is shown up for what it is",
+       "sha256": "64fc72f49ead314520430d7b0fc3b3804f59cd8a0d89ce0695a300e2b368385b",
+       "bam_dong": "b7b870db12ea5409920860f65cc8462859386fec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "His very existence seriously embarrasses their view of life.",
+       "sha256": "6d3c62754bd4d5d51d90b26357a599538bacde309795b659bb16fe33761ab0c8",
+       "bam_dong": "51848bf5048c2253ca1ac4aa2a85d39cfe4bad50"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khi tội làm mù mắt",
+     "giai_thich": "Lâu ngày sống sai, người ta gọi lành là dữ và thấy mình có lý.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 2,21",
+       "doan": "firstReading",
+       "trich": "tội ác của chúng đã làm cho chúng mù quáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "they see good as evil and evil as good",
+       "sha256": "a62c5cf0b4a2de03b82adca18e22261dd1141f0ef0c4d5f9b9ee8f8ff45478a3",
+       "bam_dong": "7498a4443b640cdb6a611b5d8551273f36653408"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/020.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the reasoning of the wicked who have no practical belief in God",
+       "sha256": "b6587d7abe172c6bdb71b1673dee44655d634a13f4114e90c2262cda39979256",
+       "bam_dong": "18cd93789914bbd7b5b169bde518adf9e9d16c3f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/024.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "they attack the man who does",
+       "sha256": "2b6437d0e1ad371a3cc0d85044b1a5fd22718c0cca842f3d491cc56e3b98dcd3",
+       "bam_dong": "993d92742c166d47a114c0c5a7a844ee59a74aaa"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tôi đứng ở phía nào?",
+     "giai_thich": "Không chỉ làm nạn nhân, ta cũng có thể là kẻ muốn dẹp người làm mình bị lu mờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/049.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tôi có phải là kẻ gian ác đang bách hại những anh chị em tôi vì họ công chính hơn tôi không",
+       "sha256": "31756808783bb5234570aa7818f11dae6b546fc2e5435d91552c834d026cb2d6",
+       "bam_dong": "ecfe24fbf315b4cbfc6eb7ab4e102640af501b86"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/049.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "là một cái gai làm họ khó chịu",
+       "sha256": "31756808783bb5234570aa7818f11dae6b546fc2e5435d91552c834d026cb2d6",
+       "bam_dong": "6a0da122a1639c9d049a6e4613a2494a1c3625fc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/050.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "những tội riêng tôi phạm cũng góp phần vào đó",
+       "sha256": "5e39c05d5725b3f8c612a7420257bdf505f66b40ab1f186b7c6d736e41f842ed",
+       "bam_dong": "a6156d7c4c9fcbbd22f09866676192c720d3cc06"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bền lòng giữ đường ngay",
+     "giai_thich": "Ai vì trung thành mà bị chê cười thì có Chúa ở gần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/049.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "để kiên trì sống theo lý tường công chính không",
+       "sha256": "31756808783bb5234570aa7818f11dae6b546fc2e5435d91552c834d026cb2d6",
+       "bam_dong": "47e9fab928fbbd0d3fe37766c09406d367d2c1c4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/022.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Lord is close to the broken-hearted",
+       "sha256": "e82a14850a848caa70ad760731656e6dff3099f65500d6f4e629cea25019cce7",
+       "bam_dong": "d6e78d9b2dbb37e25bfe8b7325df65aed50254a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/052.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the nearness of God to those who believe in him",
+       "sha256": "9787a96bb7ec6f8e37627ec4403e3bf1c975a085daf4dd96225465acf2fa0c7c",
+       "bam_dong": "ad9fd92128e5eb957904067615140ec446c251fa"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng Công Chính trên bàn thờ",
+     "giai_thich": "Người bị vây bắt tự hiến vì cả những kẻ vây bắt; hy lễ ấy được cử hành giữa chúng ta.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời toan tính trong sách Khôn Ngoan thành hiện thực khi người ta tìm bắt Đức Giêsu tại Đền Thờ.",
+   "su_diep": "Đừng dập tắt người làm mình áy náy; hãy nghe xem Chúa muốn nói gì qua họ.",
+   "ap_dung": [
+    "Nghĩ đến một người mình khó chịu và tìm ra điều tốt nơi họ.",
+    "Dám giữ một việc đúng dù bị cười."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Biết rồi, nên không nhận ra",
+   "chu_de": "Điều ta tưởng đã biết về Chúa có thể che mất chính Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 7,28",
+    "doan": "gospel",
+    "trich": "Ta không tự Ta mà đến, nhưng thực ra, có Ðấng đã sai Ta mà các ngươi không biết Ngài"
+   },
+   "luan_de": "Người Giêrusalem biết quê quán Đức Giêsu và dừng ở đó; đức tin đòi nhìn sâu hơn lý lịch.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết lý lịch, chưa biết người",
+     "giai_thich": "Họ có đủ dữ kiện bên ngoài nhưng không muốn bước vào mầu nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,27",
+       "doan": "gospel",
+       "trich": "ông này thì chúng ta biết rõ đã xuất thân từ đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/048.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "nhưng lại không biết, không muốn biết bản tính thần linh của Người",
+       "sha256": "1b33c5b7384393dc0c3090649b2a3858f03f8ce7008335e293285933e8454afb",
+       "bam_dong": "63663cd0c7102fbd267c7d4ae190d14f9d888b96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/047.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Họ chỉ biết tung tích của Người về nguồn gốc tự nhiên",
+       "sha256": "8039efdfb90592e7bcca10d947b1c6c76f177bd371f46dfbc5053619d2b37d7c",
+       "bam_dong": "32cf95b7ef226aef1da8931c0c170701eedef94a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "because they knew who he was, knew where he came from",
+       "sha256": "64fc72f49ead314520430d7b0fc3b3804f59cd8a0d89ce0695a300e2b368385b",
+       "bam_dong": "97e06e275286be5dca1395a454997716335cda77"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the Jews do not recognise him",
+       "sha256": "d88f4dbc2154b11cb7a5ecd9c1991fa910a29e53474df492fc90abb91b976b18",
+       "bam_dong": "c19bf03a59663d262e17218bc3b51324cbe05b9d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa ở trong điều bình thường",
+     "giai_thich": "Không cần chờ chuyện lạ: xóm nghèo, nghề mộc, ngày thường đều có thể là nơi gặp Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chúng ta chỉ cần nhìn điều thông thường là có thể thấy Thiên Chúa",
+       "sha256": "bdae57622f6515225704cd35e24f985021281ea26bd0adcd2c21d0fb55d6fad8",
+       "bam_dong": "5f73db94eb830659664be0ed7821d89579387cf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/006.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nhận ra giá trị của cuộc sống âm thầm ấy như một thể hiện của tình yêu Thiên Chúa",
+       "sha256": "c396d0710a4c7ae8ff8ba403863c45a12c9a38e48b4266f1e4e727647d6b0470",
+       "bam_dong": "e513a6663a01cca398b807756d8344ea286f5c5e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết để mến và để sống",
+     "giai_thich": "Giáo lý thuộc lòng mà không đi vào đời thì chưa phải là biết Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/004.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đây là những người biết nhưng lại không mộ mến.",
+       "sha256": "594986312b826e0ca33f857b6fd44132938f6fcb8a22da8fe24890e7c44754bc",
+       "bam_dong": "b2e6e6c64f483d727074188ccc4182ded4d30e9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/004.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "đó là cái biết có thực hành",
+       "sha256": "594986312b826e0ca33f857b6fd44132938f6fcb8a22da8fe24890e7c44754bc",
+       "bam_dong": "f107b38e1f4c376cc28affb64ed1b65ffd8ee420"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chịu để Chúa dạy",
+     "giai_thich": "Khiêm nhường mở cửa cho điều bất ngờ nằm ngoài khung hiểu biết của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/048.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Nếu sự hiểu biết ấy không kèm theo một lòng khiêm nhường sâu xa",
+       "sha256": "1b33c5b7384393dc0c3090649b2a3858f03f8ce7008335e293285933e8454afb",
+       "bam_dong": "bc3698750241801bc0b5710586f23a313f236f28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/049.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Tôi có sẵn sàng và ngoan ngoãn để Chúa dạy tôi những điều bất ngờ không",
+       "sha256": "31756808783bb5234570aa7818f11dae6b546fc2e5435d91552c834d026cb2d6",
+       "bam_dong": "f661bfc25853a927403bf1edf59c188d2dbf923c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đổi cả cái nhìn về anh em",
+     "giai_thich": "Ai đóng khung Chúa cũng dễ đóng khung người; hoán cải bắt đầu từ đôi mắt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/006.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "không dừng lại theo những tiêu chuẩn thông thường của người đời",
+       "sha256": "c396d0710a4c7ae8ff8ba403863c45a12c9a38e48b4266f1e4e727647d6b0470",
+       "bam_dong": "e9605927bdb9d4233cd64ddce8847263a67c73d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/047.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "không nhận ra Chúa nơi tha nhân",
+       "sha256": "8039efdfb90592e7bcca10d947b1c6c76f177bd371f46dfbc5053619d2b37d7c",
+       "bam_dong": "0f0f3d648dc2e9048e7dad052e114f3ba4b1dfca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "đứng về phía Chúa Giêsu hay chống lại Ngài",
+       "sha256": "bdae57622f6515225704cd35e24f985021281ea26bd0adcd2c21d0fb55d6fad8",
+       "bam_dong": "fed8400257e9c4781743bb41847aa12b952f1515"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kẻ gian trong bài đọc I cũng tưởng mình hiểu người công chính, nhưng không biết ý định mầu nhiệm của Thiên Chúa.",
+   "su_diep": "Hãy để Chúa còn có thể làm bạn ngạc nhiên.",
+   "ap_dung": [
+    "Đọc một đoạn Tin Mừng quen thuộc như lần đầu.",
+    "Gạt một nhãn mình đã dán cho một người."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Giờ của Người chưa đến",
+   "chu_de": "Giữa vòng vây thù ghét, Đức Giêsu bình an vì biết mình từ Cha mà đến.",
+   "loi_chua_nen": {
+    "ref": "Ga 7,30",
+    "doan": "gospel",
+    "trich": "không ai đụng tới Người, vì chưa tới giờ Người"
+   },
+   "luan_de": "Âm mưu siết chặt, nhưng lịch sử cứu độ đi theo giờ của Cha, không theo giờ của kẻ ác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thận trọng mà không lùi",
+     "giai_thich": "Người lên đền kín đáo rồi vẫn công khai giảng dạy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/053.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus went up privately to Jerusalem",
+       "sha256": "562fe6c24f356db2454c2b87a00cd1803559c84dfab392ab618b006106817fd8",
+       "bam_dong": "a300897f903e322e3af1d481173ae682eb8363a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/023.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he suddenly appears in the temple confronting the crowds",
+       "sha256": "2688cb00e7892c42ea35e1fd3a969d71309c00ea210c06c6fc7a2d16352ac813",
+       "bam_dong": "9a3cd99c738f4c87106b78b85514c1103bef92b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/047.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "gặp thuận tiện hay khó khăn, Người vẫn thực thi",
+       "sha256": "8039efdfb90592e7bcca10d947b1c6c76f177bd371f46dfbc5053619d2b37d7c",
+       "bam_dong": "2239fa834ae3bb25beefcff20e4a151979526e5b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giờ do Cha định",
+     "giai_thich": "Con người không đẩy nhanh hay ngăn được chương trình của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/025.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The time decreed by the Father for his death and resurrection had not yet come.",
+       "sha256": "f38c5bc99724aac9722747c6f25139aaa051d7a8537e56c9444ae90aba5c31c5",
+       "bam_dong": "3f902788c6181f7f396d64ca950ed7e83777a0d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/054.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "they tried to arrest him but failed",
+       "sha256": "f4c1d64f6dd882f9f056ed9b2fbe9acdaf72d595c074b3f95d16a862a239c1db",
+       "bam_dong": "264f1a1c36aa33302e08d10aef0dc8b0e5744356"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "cũng là do Thiên Chúa quan phòng",
+       "sha256": "394ab6b0351c5af0a0d8d41ed47be5cd551e03cfc1d7bc57b54e3fa301a6405d",
+       "bam_dong": "4cd0fc7cbe2bae88aecd71e726cea5642b52fcdc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an vì được yêu",
+     "giai_thich": "Bị cô lập vẫn không mất tương quan với Cha: đó là chỗ tựa của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,29",
+       "doan": "gospel",
+       "trich": "Ta biết Ngài, vì Ta bởi Ngài, và chính Ngài đã sai Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/050.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Đức Giêsu biết mình đuợc yêu thương",
+       "sha256": "5e39c05d5725b3f8c612a7420257bdf505f66b40ab1f186b7c6d736e41f842ed",
+       "bam_dong": "3584b50ca888f9cec8cdbcd75d4b5bdbf8b733fe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/050.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Người hoàn toàn yên nghỉ trên bí nhiệm của Thiên Chúa.",
+       "sha256": "5e39c05d5725b3f8c612a7420257bdf505f66b40ab1f186b7c6d736e41f842ed",
+       "bam_dong": "bf88977ed43cc493d93d52c2841e01d694d2dbb2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kiên trì trong phần việc của mình",
+     "giai_thich": "Tin vào giờ của Chúa thì bớt bồn chồn và cứ làm điều lành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/003.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "kiên trì và tin tưởng nơi tình yêu của Thiên Chúa",
+       "sha256": "c961509c0eeceed714a0222cbe6539a77c2d940e19f98fd3219445dec53c8e85",
+       "bam_dong": "c704e0ebb0f79b27589948d9b1bf5d4001d62a42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "lúc nào Thiên Chúa cũng ở với chúng ta",
+       "sha256": "c961509c0eeceed714a0222cbe6539a77c2d940e19f98fd3219445dec53c8e85",
+       "bam_dong": "44e187a01bb6f1c04e1f3b76b505758db0a29570"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3045/050.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "Xin hãy ban cho Người đang sống trong cô đơn",
+       "sha256": "5e39c05d5725b3f8c612a7420257bdf505f66b40ab1f186b7c6d736e41f842ed",
+       "bam_dong": "03db22af276267475a0e86a131cbd79c368761f6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người công chính trong sách Khôn Ngoan được thử xem có hiền lành nhẫn nại không; Đức Giêsu trả lời bằng sự bình an.",
+   "su_diep": "Đời bạn ở trong tay Cha; cứ làm điều đúng và chờ giờ của Người.",
+   "ap_dung": [
+    "Trao cho Chúa một mối lo đang làm mất ngủ.",
+    "Ở bên một người đang bị cô lập."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3045/loi-chua.json",
+  "sha256": "607736503756830fc1dd317103a4fb8bf741920e160053ea4a8fcbc9dc2b8081",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 22,
+  "van_tay": "042c09fa858705364ab49e9d2e46d3478e369ca848903e5ef89693dc341e5ddc"
+ },
+ "van_tay_nguon": "1a2d3d50bb9402cad0f1093489fc870e028a1eda045906f850348a3ba118e09d",
+ "ghi_luc": "2026-12-11T02:58:01.473Z"
+}

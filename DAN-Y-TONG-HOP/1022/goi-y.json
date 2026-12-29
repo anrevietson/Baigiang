@@ -1,0 +1,683 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "1022",
+ "celebrationCode": "1022",
+ "ten_le": "Thứ Ba tuần II Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Chuyện kể không dùng làm nguồn; chú giải tiếng Anh ngắn chỉ dùng khi bổ sung."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "1022/007.md",
+   "dong": [
+    13,
+    33
+   ],
+   "ly_do": "Chuyện nắm cát"
+  },
+  {
+   "duong_dan": "1022/020.md",
+   "dong": [
+    27,
+    29
+   ],
+   "ly_do": "Chuyện cá nhân"
+  },
+  {
+   "duong_dan": "1022/046.md",
+   "dong": [
+    37,
+    57
+   ],
+   "ly_do": "Bài đọc ngày Thứ Tư"
+  },
+  {
+   "duong_dan": "1022/050.md",
+   "dong": [
+    49,
+    97
+   ],
+   "ly_do": "Phần Tin Mừng trùng bài 046"
+  },
+  {
+   "duong_dan": "1022/025.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "1022/026.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "1022/036.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "1022/039.md",
+   "ly_do": "Chú giải ngắn"
+  },
+  {
+   "duong_dan": "1022/051.md",
+   "ly_do": "Chú giải ngắn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tình yêu Thiên Chúa đi tìm kiếm từng người",
+   "chu_de": "Người chăn bỏ chín mươi chín con để tìm một con: tình yêu của Chúa là cá nhân, kiên nhẫn, tìm kiếm, vui mừng và xây dựng.",
+   "loi_chua_nen": {
+    "ref": "Mt 18,12",
+    "doan": "gospel",
+    "trich": "Nếu ai có một trăm con chiên mà lạc mất một con"
+   },
+   "luan_de": "Dụ ngôn con chiên lạc cho thấy năm nét của tình yêu Thiên Chúa, và Đức Kitô là Đấng đã đi tìm chúng ta đến cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu cá nhân",
+     "giai_thich": "Với Chúa không ai là con số: một con còn lạc thì người chăn chưa thể yên nghỉ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18,12",
+       "doan": "gospel",
+       "trich": "Nếu ai có một trăm con chiên mà lạc mất một con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/049.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chín mươi chín không đủ, một con còn ở trên triền núi, người chăn không thể yên nghỉ cho tới khi mang được nó về nhà",
+       "sha256": "5b924335644741d472fa57236f34b9dafa291b9682a59020c62561eeb9ac4424",
+       "bam_dong": "f904921ce750e97a863146b4e9d3615a85c399d5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu kiên nhẫn",
+     "giai_thich": "Chiên dại dột nhưng người chăn vẫn liều mạng cứu; Chúa yêu cả kẻ ngu muội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/049.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chiên có thể dại dột, nhưng người chăn bỏ mạng sống mình để cứu nó",
+       "sha256": "5b924335644741d472fa57236f34b9dafa291b9682a59020c62561eeb9ac4424",
+       "bam_dong": "cd6d3fe9e840545c8aac59ccc92d1b894d7412eb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu tìm kiếm",
+     "giai_thich": "Chúa không ngồi chờ tội nhân trở về mà ra đi tìm họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/049.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa không chịu chờ đợi con người trở về, Ngài ra đi tìm họ bất chấp mọi giá phải trả",
+       "sha256": "5b924335644741d472fa57236f34b9dafa291b9682a59020c62561eeb9ac4424",
+       "bam_dong": "585f829aa9c1983050cd4fdc5e49004029e9e565"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu vui mừng, không nhắc tội cũ",
+     "giai_thich": "Chỉ có hoan hỉ, không quở trách: Chúa bỏ tội ra sau lưng khi ta quay về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/049.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nhưng Thiên Chúa bỏ mọi tội lỗi chúng ta ra đàng sau",
+       "sha256": "5b924335644741d472fa57236f34b9dafa291b9682a59020c62561eeb9ac4424",
+       "bam_dong": "c59137bceef299e1c3e1726d37eb9cd6111f8239"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình yêu xây dựng, đi tìm đến cùng",
+     "giai_thich": "Tình yêu ấy làm người lầm lạc nên khôn ngoan, người yếu nên mạnh. Kitô hữu đọc dụ ngôn trong ánh sáng cái chết và phục sinh của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/049.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Tình yêu khiến cho kẻ lầm lạc thành khôn ngoan, người yếu đuối thành mạnh mẽ",
+       "sha256": "5b924335644741d472fa57236f34b9dafa291b9682a59020c62561eeb9ac4424",
+       "bam_dong": "0733dfc60eb3aa59c36230d2c0b7930bf8b01739"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 18,12-14; bài đọc I (Is 40,11) cũng vẽ Chúa là mục tử ẵm chiên con.",
+   "su_diep": "Chúa đi tìm từng người, kể cả tôi.",
+   "ap_dung": [
+    "Nhớ một lần Chúa tìm mình và tạ ơn Ngài."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ý muốn của Chúa: không để ai hư mất",
+   "chu_de": "Niềm vui của Thiên Chúa là gặp lại, tha thứ, cứu độ; Ngài không muốn mất một ai.",
+   "loi_chua_nen": {
+    "ref": "Mt 18,14",
+    "doan": "gospel",
+    "trich": "Cha các con ở trên trời không muốn để một trong những kẻ bé nhỏ này phải hư đi"
+   },
+   "luan_de": "Câu cuối của dụ ngôn là linh hồn Tin Mừng: Thiên Chúa muốn cứu mọi người, và đừng bằng lòng với chín mươi chín.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trọng tâm là niềm vui của Chúa",
+     "giai_thich": "Dụ ngôn nhấn vào nỗi vui của Thiên Chúa khi tìm lại người đã mất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18,13",
+       "doan": "gospel",
+       "trich": "người đó sẽ vui mừng vì con chiên đó hơn chín mươi chín con chiên không thất lạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/046.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đó là trọng tâm của dụ ngôn trên : nỗi vui mừng của Thiên Chúa",
+       "sha256": "b37bf2df71fe2d7232056a053574674d953db2798fd5c306c37aa70dc92254e5",
+       "bam_dong": "1c0e96f2f21c2443248f8c82bc90e7a0f1fc8f53"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một Thiên Chúa không kết án",
+     "giai_thich": "Thiên Chúa lên đường tìm kiếm, không quở trách điều sai lầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Một Thiên Chúa không kết án. Một Thiên Chúa không quở trách điều sai lầm",
+       "sha256": "b37bf2df71fe2d7232056a053574674d953db2798fd5c306c37aa70dc92254e5",
+       "bam_dong": "4f5619342a807ab5f4caa3d1fda756a4f589ce0e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Linh hồn của Tin Mừng",
+     "giai_thich": "Câu cuối giải thích nhập thể và thụ khổ: Thiên Chúa muốn cứu chuộc mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18,14",
+       "doan": "gospel",
+       "trich": "Cha các con ở trên trời không muốn để một trong những kẻ bé nhỏ này phải hư đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/046.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đó là một câu vô cùng chủ yếu. Nó như chóp đỉnh hay linh hồn của Tin Mừng",
+       "sha256": "b37bf2df71fe2d7232056a053574674d953db2798fd5c306c37aa70dc92254e5",
+       "bam_dong": "8778cf97d019d628983f3c937d53d2c58c26540e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dù chỉ một người",
+     "giai_thich": "Dù chỉ một người, Thiên Chúa cũng không muốn họ phải hư mất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/046.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chỉ một người thôi, Thiên Chúa cũng không muốn để kẻ đó phải hư mất",
+       "sha256": "b37bf2df71fe2d7232056a053574674d953db2798fd5c306c37aa70dc92254e5",
+       "bam_dong": "0be7fb1c0a8f7895a1cf182838eb3ebd88b8b40f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng tự mãn với chín mươi chín",
+     "giai_thich": "Câu hỏi cho ta: có bằng lòng với sự an toàn của số đông không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/046.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chúng ta không tự bằng lòng với sự hiện diện an toàn của chín mươi chín người sao",
+       "sha256": "b37bf2df71fe2d7232056a053574674d953db2798fd5c306c37aa70dc92254e5",
+       "bam_dong": "3178b1c72f0c31fea6aa95ffb613437548aa83f9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 18,12-14, bài 046 của Quesson.",
+   "su_diep": "Chúa không muốn mất một ai.",
+   "ap_dung": [
+    "Nhớ tới một người đã xa Chúa và cầu nguyện cho họ hôm nay."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Is 40: Chúa đến an ủi như mục tử",
+   "chu_de": "Bài đọc I mở Mùa Vọng bằng lời an ủi và hình ảnh Chúa ôm chiên con.",
+   "loi_chua_nen": {
+    "ref": "Is 40,1",
+    "doan": "firstReading",
+    "trich": "Chúa ngươi phán: Hỡi dân Ta, hãy an tâm, hãy an tâm"
+   },
+   "luan_de": "Thiên Chúa đến để nói với trái tim; Ngài đang đến hôm nay như người mục tử dịu dàng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lòng thương xót của Chúa",
+     "giai_thich": "Chúa muốn nói với dân về lòng thương xót: thời lưu đày đã xong.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,1",
+       "doan": "firstReading",
+       "trich": "Chúa ngươi phán: Hỡi dân Ta, hãy an tâm, hãy an tâm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/050.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Phải, Chúa muốn nói với chúng ta về lòng thương xót Người",
+       "sha256": "51e63a07dd8aa8d6097161d1aecb95b15f8bbebeac6ec539c51fed06970e39d4",
+       "bam_dong": "b933c19178691927df9d274f15dcaaf777f9932c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đang đến, thì hiện tại",
+     "giai_thich": "Chúa đang đến, không chỉ sẽ đến; ta tập nhìn Ngài qua các dấu chỉ khó nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/050.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Động từ ở thì hiện tại: Người đến chứ không ở thì vị lai: Chúa sẽ đến",
+       "sha256": "51e63a07dd8aa8d6097161d1aecb95b15f8bbebeac6ec539c51fed06970e39d4",
+       "bam_dong": "14bff4e6de91515d6355448401304ebde160e6da"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mục tử ôm chiên con",
+     "giai_thich": "Người ẵm chiên con và nhẹ tay dẫn chiên mẹ: lời ấy nói về từng người chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 40,11",
+       "doan": "firstReading",
+       "trich": "Người chăn dắt đoàn chiên Người như một mục tử"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/050.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Người ẵm những chiên con trên cánh tay ôm ấp chúng vào lòng",
+       "sha256": "51e63a07dd8aa8d6097161d1aecb95b15f8bbebeac6ec539c51fed06970e39d4",
+       "bam_dong": "e19f54eb232ee942f7f46e875f078fe05a3c948f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa quyền năng cũng là mục tử",
+     "giai_thich": "Chú giải: Thiên Chúa quyền năng cũng nhân từ, là Mục Tử Nhân Lành lo mọi nhu cầu đàn chiên.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he is the Good Shepherd (cf. Psalm 23) who has compassion for his flock and looks after their every need",
+       "sha256": "f6da2c867c824f038e925dc98052db63885baed14fe85952f8fcc085fca7dc71",
+       "bam_dong": "c8f75f26ec7f1d657b392f63ca2665f288ff4df3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giữ Lời trong lòng",
+     "giai_thich": "Chú giải: ta được mời giữ Lời trong lòng như Chúa ôm chiên con vào lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We are invited to treasure the Word in our hearts",
+       "sha256": "d151b871c321edcd025629b4a48f2ba4635106046f2808c699099ea092984934",
+       "bam_dong": "294bd0d28506b9de8d0abfd42c9d1b768f7f7884"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I Is 40,1-11; bài 050 nối bài đọc I với Tin Mừng.",
+   "su_diep": "Chúa đến để an ủi.",
+   "ap_dung": [
+    "Dành vài phút thinh lặng để nghe Chúa nói với trái tim."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cộng đoàn đi tìm anh chị em lầm lạc",
+   "chu_de": "Cộng đoàn thật sự yêu thương không bỏ mặc người lầm lạc và không khinh kẻ bé mọn.",
+   "loi_chua_nen": {
+    "ref": "Mt 18,14",
+    "doan": "gospel",
+    "trich": "Cha các con ở trên trời không muốn để một trong những kẻ bé nhỏ này phải hư đi"
+   },
+   "luan_de": "Ý muốn của Chúa Cha trở thành trách nhiệm của cộng đoàn: tìm cứu, quý trọng và không làm gương mù.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tập thể yêu thương thì tìm cứu",
+     "giai_thich": "Tập thể không tiếc xót thành viên lạc lối thì không còn là tập thể yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/020.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tập thể nào không tiếc xót một thành viên trong tập thể bị lầm lạc và không tận tình tìm cứu thành viên đó thì không phải là một tập thể yêu thương",
+       "sha256": "eda946395ed0e8a22793d20dec6e27a591b251e0afc096bb8295c6c3edb496a7",
+       "bam_dong": "6907fdafeb3540e85ebaa98a8159f9e0d3858dce"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tìm vì quý",
+     "giai_thich": "Ta chỉ cố tìm lại điều ta thấy có giá trị; không tìm là coi người ấy như đồ bỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/020.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người ta chỉ cố sức tìm lại cái bị mất khi người ta thấy cái đó có giá trị",
+       "sha256": "eda946395ed0e8a22793d20dec6e27a591b251e0afc096bb8295c6c3edb496a7",
+       "bam_dong": "19b4d6d6f595e4b641b1c4988398a9f1b84c5eaa"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng khinh kẻ bé mọn",
+     "giai_thich": "Khinh người nhỏ bé là khinh Chúa; đón họ là đón Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/047.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đừng khinh rẻ một ai trong những kẻ bé mọn này",
+       "sha256": "59c8d41c7dc795a006500e65dd5759022133e12683acdb820b944b60a8b6f08e",
+       "bam_dong": "33b4cab08cd363d9060d437356f701024986ebdd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sứ mạng không để mất ai",
+     "giai_thich": "Chú giải: Đức Giêsu không để mất một ai Chúa Cha trao; tại sao Hội Thánh lại để anh em ra đi mà không tìm?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/048.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Sứ mạng của Đức Giê-su là không để mất một người nào Chúa Cha đã trao phó cho Người",
+       "sha256": "7c640b42b014b7b565de15da71566d09eca442ec0d438f9d228c56e744a6625e",
+       "bam_dong": "d2166b3d647b267e232ecd84f433a547e7b00432"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tránh gương mù",
+     "giai_thich": "Tự hỏi: có tránh gương xấu cho người bé mọn và giúp họ lớn lên trong tình Chúa Cha?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/009.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Trong đời sống thực tế cụ thể hằng ngày, chúng ta có biết tránh mọi gương mù, gương xấu cho những kẻ bé mọn không",
+       "sha256": "a0acbfc45899879e520376f31b3c1d71e3b4bd0bcb58e9684d04bab6fbad5759",
+       "bam_dong": "dbbe338520feaf6ebc12cfdd74e6e3409094ab25"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 18,10-14 trong bối cảnh nếp sống cộng đoàn.",
+   "su_diep": "Cộng đoàn là nơi không ai bị bỏ rơi.",
+   "ap_dung": [
+    "Chủ động liên lạc với một người đã lâu không đến nhà thờ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Mùa Vọng: quay về và tha thứ",
+   "chu_de": "Mùa Vọng là cơ hội quay về với Chúa, và quay về đi đôi với tha thứ cho nhau.",
+   "loi_chua_nen": {
+    "ref": "Mt 18,12",
+    "doan": "gospel",
+    "trich": "Nếu ai có một trăm con chiên mà lạc mất một con"
+   },
+   "luan_de": "Ta chỉ dám quay về khi biết Chúa tha thứ, và chỉ cảm được lòng tha thứ ấy khi tha cho anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quay về khi biết Chúa tha",
+     "giai_thich": "Ta chỉ tin tưởng quay về nếu ý thức được tình yêu và tha thứ của Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/007.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Chúng ta chỉ có thể tin tưởng quay về với Chúa, nếu chúng ta ý thức được tình yêu và lòng tha thứ của Ngài",
+       "sha256": "05ef74c840f5a01026e47f644c3ba0ecd9fd0ef0bb7f9de7ea518511c0c75366",
+       "bam_dong": "030e02ce34f4806558a161374b5c4ef0dbd1caf2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cảm được tha thứ khi biết tha",
+     "giai_thich": "Người biệt phái cần hoán cải cái nhìn về tội nhân; ta cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/007.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Con người chỉ cảm nhận được tình yêu Thiên Chúa khi họ biết cảm thông và tha thứ cho tha nhân",
+       "sha256": "05ef74c840f5a01026e47f644c3ba0ecd9fd0ef0bb7f9de7ea518511c0c75366",
+       "bam_dong": "e1885c91a388057d9b402fd88af7f665d0369c21"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi lạc, chỉ còn trông Chúa",
+     "giai_thich": "Lạc rồi ta bất lực, chỉ còn chờ Chúa đưa về, đừng hoãn đến khi già.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "khi chúng ta bị lạc lối Nước Trời là chỉ còn trông chờ vào chính Chúa đưa chúng ta về",
+       "sha256": "8ce3ff425404b47cc6242367fd2877833d16a1b9f12dcc4662be266e64ef9a3f",
+       "bam_dong": "3281dd93b703a45c62a05a9db9fd0484fd636bb9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mùa Vọng là cơ hội",
+     "giai_thich": "Bầu khí Mùa Vọng là phương tiện Hội Thánh mời gọi hối nhân trở về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/004.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Bầu khí và tâm tình của Mùa Vọng là phương tiện Hội Thánh dùng để mời gọi",
+       "sha256": "47cfdce29713df61658cda2b99f78dd3e3efcf9b7d919af0d148b6b0dea2dda0",
+       "bam_dong": "d2e3715b354fafc4dbeb658c0d5513bbf824b38c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cộng tác tìm chiên lạc",
+     "giai_thich": "Mùa Vọng mời ta cùng Chúa tìm chiên lạc bằng yêu thương và thứ tha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1022/004.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Đem yêu thương vào nơi oán thù, đem thứ tha vào nơi lăng nhục",
+       "sha256": "47cfdce29713df61658cda2b99f78dd3e3efcf9b7d919af0d148b6b0dea2dda0",
+       "bam_dong": "b402f2b9efd3dc9a74f988ecd0f03b35a0ecdc8a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 18,12-14 trong Mùa Vọng.",
+   "su_diep": "Quay về và tha thứ.",
+   "ap_dung": [
+    "Xưng tội trong Mùa Vọng và làm hòa với một người."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/1022/loi-chua.json",
+  "sha256": "b462bf8abda7f8e4d9b3a97ff3e0a01e713c092d08b99c60268cd718c1bd8f45",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 17,
+  "van_tay": "8aec31dfc92c860a7c531f6dc898e5ab1fd36fc7b12eceaf2761012a595b7eea"
+ },
+ "van_tay_nguon": "4558fb6f30369d3fd98b036bb1fc1cf904c8554a44f829e08b35bc33b78034a1",
+ "ghi_luc": "2026-12-21T02:55:20.686Z"
+}

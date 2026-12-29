@@ -1,0 +1,857 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5280-C",
+ "celebrationCode": "5280",
+ "ten_le": "Chúa Nhật XXVIII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5280-C/025.md",
+   "ly_do": "Trùng 94% với 002."
+  },
+  {
+   "duong_dan": "5280-C/026.md",
+   "ly_do": "Bài nói về dụ ngôn quan tòa và bà góa, không thuộc lễ này."
+  },
+  {
+   "duong_dan": "5280-C/033.md",
+   "ly_do": "Bài giảng của Chúa Nhật XXVII, không thuộc lễ này."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Chữa lành để cứu độ",
+   "chu_de": "Đức Kitô chữa lành là dấu chỉ Nước Thiên Chúa và ơn cứu độ",
+   "loi_chua_nen": {
+    "ref": "Lc 17, 11-19",
+    "doan": "gospel",
+    "trich": "Ngươi hãy đứng dậy mà về: vì lòng tin của ngươi đã cứu chữa ngươi"
+   },
+   "luan_de": "Mười người cùng được sạch, nhưng chỉ một người nghe được lời nói về ơn cứu. Phép lạ mở ra điều lớn hơn việc khỏi bệnh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Giêsu chạnh thương người kêu xin",
+     "giai_thich": "Người không ghê tởm ai, nhưng đến với người nghèo hèn nhất để cứu chữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "Lạy Thầy Giêsu, xin thương xót chúng tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/024.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Người đã đến vì những người nghèo hèn nhất.",
+       "sha256": "bbf5a3cb76a4bcaf7aab07b0ca9c8c444a23571bec8df6b57830902422f3eb37",
+       "bam_dong": "b2a1c9abbedc34e63b6e8494b118f98a0e93baed"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/002.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Đức Giêsu đến không phải để chữa bệnh, mà để cứu độ.",
+       "sha256": "0fe62c4457d0ecb229fe89e47d7878bff66ad13c47d401ca9d69486883892651",
+       "bam_dong": "621b571bdfca9a463ae29bb32feaf0015e0940ae"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1503-1505, 2616",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phép lạ là dấu chỉ Nước Trời",
+     "giai_thich": "Việc chữa lành cho thấy vương quốc xót thương đã đến nơi Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "Trong lúc họ đi đường, họ được lành sạch"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/028.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Vương quốc TC đã tỏ hiện trong Ngài, một vương quốc luôn xót thương mọi người.",
+       "sha256": "947829023bae50608ee3d0bcf9860a400a3c8f5d0ff04f67c4895880fb3562f4",
+       "bam_dong": "ee4393666b75085c357747472441a9b68c669280"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/024.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Xuyên qua sự chữa lành đặc biệt này, chúng ta được mời gọi nhận ra một dấu chỉ.",
+       "sha256": "bbf5a3cb76a4bcaf7aab07b0ca9c8c444a23571bec8df6b57830902422f3eb37",
+       "bam_dong": "68c30df701ddfa09149840fb0fc7087330be9fde"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "543-550, 1151",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đáp lại bằng lời tạ ơn",
+     "giai_thich": "Tạ ơn là tin nhận Thiên Chúa là nguồn mọi ơn và dâng ơn ấy về cho Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "liền quay trở lại, lớn tiếng ngợi khen Thiên Chúa, rồi đến sấp mình dưới chân Chúa Giêsu và tạ ơn Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/013.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Cám ơn Thiên Chúa là dâng trả ân huệ về cho Ngài",
+       "sha256": "28fe54ca3a64cd34bd46d51abac2a8fad4047e974636e307c78e75e8a138ad14",
+       "bam_dong": "51efaa271d540b23f6faefff3d0bff5a07328f54"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/039.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "tạ ơn Chúa là dấu tỏ lộ lòng tin vào Thiên Chúa",
+       "sha256": "7791f59d69fe5287ae7fc7639bc2b327067a2395cb84c3b09ed497c05f2f968e",
+       "bam_dong": "f3ddb3cf8f218e4b66b06119ef2c9c77f18aa0de"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "224, 2637-2638",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cùng chết để cùng sống",
+     "giai_thich": "Ơn cứu độ không dừng ở sức khỏe: đó là sống chính sự sống của Đức Kitô, cả khi đau yếu và khi qua đời.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 2, 8-13",
+       "doan": "secondReading",
+       "trich": "Nếu chúng ta cùng chết với Người, thì chúng ta cùng sống với Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/002.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Vậy, ơn cứu độ chính là khả năng sống cuộc sống của Đức Kitô",
+       "sha256": "0fe62c4457d0ecb229fe89e47d7878bff66ad13c47d401ca9d69486883892651",
+       "bam_dong": "f86655d98be28562931cc2b4a18e7c0f1a435f44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/023.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "quyết cùng chết với Chúa Giêsu để được cùng sống với Ngài",
+       "sha256": "d56feef4c0ae5441f09e8cf7cc45491157406a65a776ae5bb8419eb75b72e057",
+       "bam_dong": "6104d22368a733113ea26493c56af3505f478469"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1010",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi xin Chúa chữa lành, tôi có mong gặp chính Người hơn là chỉ mong hết khổ không?",
+   "su_diep": "Chúa chữa lành để dẫn ta đến ơn cứu độ.",
+   "ap_dung": [
+    "Dâng cho Chúa một nỗi đau đang mang và xin Người thương xót.",
+    "Thăm một người bệnh trong khu xóm.",
+    "Cầu nguyện cho một người đã qua đời, với niềm tin được sống cùng Đức Kitô."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Quay trở lại để tạ ơn",
+   "chu_de": "Nhận ơn và nhận ra Đấng ban ơn",
+   "loi_chua_nen": {
+    "ref": "Lc 17, 11-19",
+    "doan": "gospel",
+    "trich": "Còn chín người kia đâu?"
+   },
+   "luan_de": "Ta thường xin rất tha thiết và quên rất nhanh. Người Samaria dạy ta đi thêm đoạn đường trở về.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhìn lên Đấng ban ơn",
+     "giai_thich": "Ơn lành chỉ trọn vẹn khi dẫn ta đến gặp Đấng đã trao.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "liền quay trở lại, lớn tiếng ngợi khen Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/013.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Điều gì đáng giá hơn đối với chúng ta, ân huệ hay là người ban ơn?",
+       "sha256": "28fe54ca3a64cd34bd46d51abac2a8fad4047e974636e307c78e75e8a138ad14",
+       "bam_dong": "05a1f013af468419063f524a5e0bb0f3afd9aa0a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/028.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "CGS đợi tất cả mọi người đến tôn vinh TC, qua trung gian của Ngài.",
+       "sha256": "947829023bae50608ee3d0bcf9860a400a3c8f5d0ff04f67c4895880fb3562f4",
+       "bam_dong": "fc9f401f1cffd31c952f340eaa9b6477eeaeb3c7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tạ ơn sinh ích cho chính ta",
+     "giai_thich": "Chúa không thiếu gì; lòng biết ơn làm ta gắn bó với Người hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4",
+       "doan": "psalms",
+       "trich": "Hãy ca tụng Chúa một bài ca mới, vì Người đã làm nên những điều huyền diệu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/023.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Ngài muốn chúng ta tỏ lòng biết ơn Ngài không phải vì Ngài mà vì ích lợi của chính chúng ta.",
+       "sha256": "d56feef4c0ae5441f09e8cf7cc45491157406a65a776ae5bb8419eb75b72e057",
+       "bam_dong": "ac265ecf8b73ff9473150a55e29b8267a2e2de75"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/005.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "vì lời tạ ơn của ta không thêm gì cho Chúa",
+       "sha256": "327b7e532f0d913767c1f6e93875cfb5bba9b1c9dc941cda4c1bd0dbe8edea15",
+       "bam_dong": "e15eb63a746d317524c82010ed3f618f2571d5ad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tập cám ơn trong mọi sự",
+     "giai_thich": "Cả những điều trái ý cũng có thể nằm trong bàn tay yêu thương của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/023.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Cám ơn Chúa vì những điều vừa ý mình thì rất dễ, nhưng cám ơn Chúa vì những điều trái ý mình mới khó.",
+       "sha256": "d56feef4c0ae5441f09e8cf7cc45491157406a65a776ae5bb8419eb75b72e057",
+       "bam_dong": "c573f11f0cd36b6391b14bb9700078ca330e4f65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/029.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Trong giờ phút túng cực, chúng ta cầu nguyện thật hăng say thống thiết, túng cực qua rồi chúng ta quên ơn Chúa.",
+       "sha256": "413feb8216ac4eff69c2f30bc2ed73e97865246196bfa78a0203175c9b556a51",
+       "bam_dong": "a8391b68fcb588692c0c3de301a76e60c017d8dc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thánh lễ là lời tạ ơn",
+     "giai_thich": "Mỗi Thánh lễ cho ta hợp với Đức Kitô mà cảm tạ Chúa Cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/030.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thánh lễ còn được gọi là lễ tạ ơn.",
+       "sha256": "c925ccb473bed954e4fcea216928d3cad12e0a16df44472d0433f317c6218c43",
+       "bam_dong": "ed17bf7a8c4aa2a69e7ff44deab6f6cf6c3152bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/024.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Thánh lễ trước hết chính là Giáo Hội bước vào một hành động cao cả",
+       "sha256": "bbf5a3cb76a4bcaf7aab07b0ca9c8c444a23571bec8df6b57830902422f3eb37",
+       "bam_dong": "db478a37ff7122742738b0c53ae6eda378b6bca9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lần gần đây nhất tôi trở lại chỉ để cám ơn Chúa là khi nào?",
+   "su_diep": "Đừng dừng ở ơn đã nhận; hãy trở về với Đấng ban ơn.",
+   "ap_dung": [
+    "Mỗi tối kể ra ba ơn Chúa ban trong ngày.",
+    "Nói lời cám ơn với một người trong nhà.",
+    "Đến Thánh lễ với một ý tạ ơn cụ thể."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Cứ đi rồi sẽ được sạch",
+   "chu_de": "Đức tin vâng lời khi chưa thấy dấu lạ",
+   "loi_chua_nen": {
+    "ref": "Lc 17, 11-19",
+    "doan": "gospel",
+    "trich": "Các ngươi hãy đi trình diện với các tư tế"
+   },
+   "luan_de": "Họ lên đường khi vết phong còn nguyên. Ơn chữa lành đến giữa lúc đang đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một mệnh lệnh khó làm theo",
+     "giai_thich": "Chúa không chữa ngay; Người mời họ tin vào lời Người trước khi thấy kết quả.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "Các ngươi hãy đi trình diện với các tư tế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/016.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "những bước chân ra đi của họ chỉ được thực hiện bằng sức mạnh của lòng tin tưởng",
+       "sha256": "e90d4ec5578348138378a51e9e59cad71ebd9dde6093a20ada1b3e4ae97ff230",
+       "bam_dong": "e90c7139283528906a7bdaa36131e1e56222ddec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/024.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "đức tin thường là một thử thách đi qua đêm tối và không thấy",
+       "sha256": "bbf5a3cb76a4bcaf7aab07b0ca9c8c444a23571bec8df6b57830902422f3eb37",
+       "bam_dong": "f3773b96c69400330c6ef665b57bad2515e68486"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Naaman học vâng nghe",
+     "giai_thich": "Việc xem ra quá tầm thường lại là nơi lòng khiêm tốn được thử luyện và được thưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 5, 14-17",
+       "doan": "firstReading",
+       "trich": "xuống tắm bảy lần ở sông Giođan như lời tiên tri, người của Thiên Chúa dạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thay vì chữa họ lành ngay tức khắc, Đức Giêsu muốn thử thách lòng tin của họ.",
+       "sha256": "0fe62c4457d0ecb229fe89e47d7878bff66ad13c47d401ca9d69486883892651",
+       "bam_dong": "861e19b291f36df7230d858669158eee6a6587cb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/014.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Đức Tin cần phải được tôi luyện bằng thử thách.",
+       "sha256": "43b6801414fe4a8f019fe49212cbc45b068ae0a6a5ab876a20320e053d97b17f",
+       "bam_dong": "3c117ca2ddffc9fef2fb20ee196b6a91d781155b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin lớn lên trên đường",
+     "giai_thich": "Thử thách là cơ hội để lòng tin trưởng thành và tỏ lộ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/014.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chính trong thử thách Đức Tin mới được phát triển tới tầm vóc trưởng thành.",
+       "sha256": "43b6801414fe4a8f019fe49212cbc45b068ae0a6a5ab876a20320e053d97b17f",
+       "bam_dong": "26ff09e0a6a998d2fa22f389c0ff6b7e10b46666"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/027.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đức tin phải được thử luyện qua những thử thách để được lớn mạnh",
+       "sha256": "0badac613dbc3f7ffb07ef09866c3612683f1d7d0a48a1da1054a50463600784",
+       "bam_dong": "7f96c65187df6d689fdf5eaaed95d88a50d17931"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa vẫn trung tín",
+     "giai_thich": "Khi ta yếu lòng hay chưa thấy gì, lời Chúa vẫn không bị trói buộc.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 2, 8-13",
+       "doan": "secondReading",
+       "trich": "Nếu chúng ta không tin Người, Người vẫn trung thành, vì Người không thể chối bỏ chính mình Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/027.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đây là hiệu quả của đức tin.",
+       "sha256": "0badac613dbc3f7ffb07ef09866c3612683f1d7d0a48a1da1054a50463600784",
+       "bam_dong": "e3a586bb5a2df6a9fe30532cc8341abd3b5f0dee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/016.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Vì tri ân là nhận biết Đấng ban phát cho chúng ta hồng ân",
+       "sha256": "e90d4ec5578348138378a51e9e59cad71ebd9dde6093a20ada1b3e4ae97ff230",
+       "bam_dong": "5053c11c2e3a92891b54506c09ad1a53c27ee707"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có điều gì Chúa bảo tôi làm mà tôi còn chờ thấy rõ rồi mới chịu bước đi?",
+   "su_diep": "Tin là lên đường theo lời Chúa, dù chưa thấy gì đổi thay.",
+   "ap_dung": [
+    "Làm ngay một việc lành đang trì hoãn.",
+    "Đọc lại một câu Lời Chúa mỗi khi nản lòng.",
+    "Kiên trì một giờ kinh dù chưa thấy kết quả."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Từ bên lề trở về nhà",
+   "chu_de": "Chúa đưa người bị loại trừ trở lại hiệp thông",
+   "loi_chua_nen": {
+    "ref": "Lc 17, 11-19",
+    "doan": "gospel",
+    "trich": "Lạy Thầy Giêsu, xin thương xót chúng tôi"
+   },
+   "luan_de": "Người phong phải đứng đàng xa. Đức Giêsu không để khoảng cách ấy là tiếng nói cuối cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cùng khổ nên biết dựa vào nhau",
+     "giai_thich": "Bất hạnh xóa đi hàng rào giữa Do Thái và Samaria.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/012.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Đau khổ làm cho con người liên đới với nhau.",
+       "sha256": "8804ca18405e4aeb69ab2a1782c6aa2e705e474ae117e1259f7888a64a6e3f17",
+       "bam_dong": "ee0525a58d2e0815c0cd1a4f2423414d9e3ac3bc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Bệnh tật và đau khổ đã nối kết họ nên một.",
+       "sha256": "d04018d60105890de013ead845706c053c30b6a3c7765b836ad9fb40cc2f5d46",
+       "bam_dong": "249cad31f3caa1f6b8657bd29e0d2bd1ee0b1229"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa trả lại chỗ đứng",
+     "giai_thich": "Được sạch là được về với gia đình, cộng đoàn và việc thờ phượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "Các ngươi hãy đi trình diện với các tư tế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/035.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài đã không phân biệt một ai dù Do Thái hay dân ngoại.",
+       "sha256": "266fc22fa91293787901f54789eb5074dd1689e5df0a6636f44daa16815c8ffa",
+       "bam_dong": "edd89617e89058042a59d920c5ac29f0c25458c0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/036.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Người muốn tái tạo lại tất cả chúng ta",
+       "sha256": "13ce7e26c3c18b6b1946514c1594647bd844d364a42f670186a33d483e458fef",
+       "bam_dong": "acaeca2b73afeea39fb381d003c9992c4689005a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận ra bệnh cùi trong lòng mình",
+     "giai_thich": "Tội lỗi cũng tách ta khỏi Chúa và anh em; bí tích Giải tội đưa ta về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/034.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính tội lỗi đã tách lìa chúng ta ra khỏi cuộc sống với Chúa và với anh em chung quanh.",
+       "sha256": "54fa43f3c87fec9fb4336f0e31d167e4b0a6091545a22831deca3e9df09400f4",
+       "bam_dong": "5a638084a2046dee41ea07eb89afdcb21e493f73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/040.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "phải kêu lên cùng Chúa Giêsu",
+       "sha256": "d04018d60105890de013ead845706c053c30b6a3c7765b836ad9fb40cc2f5d46",
+       "bam_dong": "2eb86ad63b3e3445a29f65bdb78c2abf121d2c5a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến lượt ta đón người bên lề",
+     "giai_thich": "Người đã được thương xót không thể làm ngơ trước ai đang bị gạt ra.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/013.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Ai là những người đang sống một cuộc sống bên lề cộng đồng chúng ta?",
+       "sha256": "28fe54ca3a64cd34bd46d51abac2a8fad4047e974636e307c78e75e8a138ad14",
+       "bam_dong": "6191bc9ec4cd374c6a07de0d07ad70b71dbe4688"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/035.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "ra sức tìm cách dể đưa dẫn người khác tìm về với Chúa",
+       "sha256": "266fc22fa91293787901f54789eb5074dd1689e5df0a6636f44daa16815c8ffa",
+       "bam_dong": "d1b08aee382365ee929b54b8cb7f93469f4db80e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai đang phải đứng đàng xa cộng đoàn mà tôi coi là chuyện đương nhiên?",
+   "su_diep": "Ơn Chúa chữa lành đưa ta trở lại với Người và với nhau.",
+   "ap_dung": [
+    "Chủ động hỏi thăm một người ít ai lui tới.",
+    "Dọn mình xưng tội.",
+    "Góp một phần giúp bệnh nhân hay người khuyết tật."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người ngoại bang biết ơn",
+   "chu_de": "Coi chừng quen ơn mà mất lòng tạ ơn",
+   "loi_chua_nen": {
+    "ref": "2 V 5, 14-17",
+    "doan": "firstReading",
+    "trich": "Thật tôi biết không có Thiên Chúa nào khác trên hoàn vũ, ngoài một Thiên Chúa ở Israel"
+   },
+   "luan_de": "Naaman và người Samaria đều là người ở ngoài. Chính họ lại nhận ra điều người trong nhà bỏ lỡ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người trong nhà dễ coi là đương nhiên",
+     "giai_thich": "Ai nghĩ mình có quyền được hưởng thì khó thấy ơn nhưng không.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17, 11-19",
+       "doan": "gospel",
+       "trich": "Còn chín người kia đâu?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/023.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "nghĩ rằng mọi điều tốt mà người nhà làm cho mình là đương nhiên",
+       "sha256": "d56feef4c0ae5441f09e8cf7cc45491157406a65a776ae5bb8419eb75b72e057",
+       "bam_dong": "585d77f78b736628e80dc4c5edaf83d4a2033567"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/038.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "họ đã không bước vào thế giới ân sủng",
+       "sha256": "ded9f5410d2e46a80755d6419bcfcc3106b28dde2c2567a1cc5cf5db75e8be26",
+       "bam_dong": "40faffbb0656aff6e297a003ac29a4b29036ea66"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đạo đừng chỉ còn cái vỏ",
+     "giai_thich": "Giữ luật mà quên gặp Chúa thì vẫn thiếu điều cốt yếu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/012.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chúng ta sẽ chỉ là những người chỉ có cái vỏ mà không có ruột",
+       "sha256": "8804ca18405e4aeb69ab2a1782c6aa2e705e474ae117e1259f7888a64a6e3f17",
+       "bam_dong": "3d8f404d6f7833e48bb48b1ff48c01ff0db9a61a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/042.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Đức tin của chín người kia dừng lại ở biên giới trần gian.",
+       "sha256": "88d45f17a88a4d522676ee5074ef71e226d9eafe8da0bab4ab8e86cf1c056571",
+       "bam_dong": "5c20729e6de9b8a19045e0370f7b063ea9e23e76"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trân trọng ơn Chúa nơi người khác",
+     "giai_thich": "Chúa vẫn hoạt động ngoài những ranh giới ta tự vạch ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97, 1. 2-3ab. 3cd-4",
+       "doan": "psalms",
+       "trich": "Chúa đã công bố ơn cứu độ của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/037.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Không công nhận những ơn lành Chúa ban cho kẻ khác.",
+       "sha256": "3e81906909bad641103b1ec42c2055466632e184ec6541ec125e6223953e0ffb",
+       "bam_dong": "f35b1d86fd21e6055c9e0341861922257db5df5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/027.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "chứng tỏ Chúa không biệt đối xử",
+       "sha256": "0badac613dbc3f7ffb07ef09866c3612683f1d7d0a48a1da1054a50463600784",
+       "bam_dong": "e0a3f63938abc3675bec6d3dea58156729eef28a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tạ ơn bằng cả đời sống",
+     "giai_thich": "Như Naaman bỏ các thần khác, lời cảm tạ thật làm đổi cách sống.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 5, 14-17",
+       "doan": "firstReading",
+       "trich": "Thật tôi biết không có Thiên Chúa nào khác trên hoàn vũ, ngoài một Thiên Chúa ở Israel"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/041.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "cách thức tạ ơn tốt nhất không phải là dâng lễ vật dù nhiều và quí, nhưng chính là hoán cải tâm hồn",
+       "sha256": "65d779db7b9ce316faaa1afbed25fe6ac5875b0de0f7b9777d56ac84dbdfca9b",
+       "bam_dong": "7a3bfeacbb9783a0d5cd4c58b277f6e9b03075ba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5280-C/005.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sau khi được khỏi cùi, ông tuyên xưng Đức tin trước mặt mọi người",
+       "sha256": "327b7e532f0d913767c1f6e93875cfb5bba9b1c9dc941cda4c1bd0dbe8edea15",
+       "bam_dong": "9078736cc66858e24a659b63a775b9043b9599e1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Vì quen với đạo, tôi đã coi những ơn nào là đương nhiên?",
+   "su_diep": "Lòng biết ơn giữ cho đức tin luôn tươi mới.",
+   "ap_dung": [
+    "Đọc kinh trước bữa ăn với ý thức tạ ơn.",
+    "Ghi nhận một điểm tốt nơi người khác tôn giáo.",
+    "Bỏ một thói xấu như của lễ tạ ơn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5280-C/loi-chua.json",
+  "sha256": "a070b4dbdda4a78ed2a02625306945865296e2d60bfdfd361b4553039cdf48d1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 24,
+  "so_doc_lap": 23,
+  "van_tay": "c97d47d46ef0cbf2280a10e6f42c0a31b3ab5ccf706fc9c742c363c802cdc4b9"
+ },
+ "van_tay_nguon": "9e2fe736036d54ad08e8f368d8fa72e3b39b7b4432ec25bd40f134d13686598f",
+ "ghi_luc": "2026-12-29T04:07:17.248Z"
+}

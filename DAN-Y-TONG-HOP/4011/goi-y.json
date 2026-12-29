@@ -1,0 +1,891 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4011",
+ "celebrationCode": "4011",
+ "ten_le": "Thứ Hai tuần bát nhật Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4011/007.md",
+   "ly_do": "Trùng 100% với 050.md."
+  },
+  {
+   "duong_dan": "4011/033.md",
+   "ly_do": "Trùng 81% với 032.md."
+  },
+  {
+   "duong_dan": "4011/045.md",
+   "ly_do": "Trùng 100% với 049.md."
+  },
+  {
+   "duong_dan": "4011/052.md",
+   "ly_do": "Trùng 78% với 051.md."
+  },
+  {
+   "duong_dan": "4011/021.md",
+   "ly_do": "Tệp hỏng (lẫn mã nhị phân), nội dung trùng 003.md."
+  },
+  {
+   "duong_dan": "4011/030.md",
+   "ly_do": "Chỉ một câu, không đủ chất liệu."
+  },
+  {
+   "duong_dan": "4011/032.md",
+   "ly_do": "Chỉ một câu, trùng ý với 030.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 23 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đừng sợ, hãy đi báo tin cho anh em",
+   "chu_de": "Giữa nỗi sợ và niềm vui, Chúa Phục Sinh đón gặp các bà, xoá khoảng cách, gọi các môn đệ là anh em và sai các bà đi loan tin.",
+   "loi_chua_nen": {
+    "ref": "Mt 28,10",
+    "doan": "gospel",
+    "trich": "Các bà đừng sợ"
+   },
+   "luan_de": "Tin Mừng sáng Phục Sinh không dừng ở mộ trống: Chúa đến gặp những người đang chạy, trấn an họ rồi trao cho họ sứ mạng. Ta cũng được sai đi như thế.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vừa sợ vừa vui",
+     "giai_thich": "Nỗi sợ của các bà không phải hoảng hốt mà là sợ tôn giáo trước sự hiện diện của Thiên Chúa; vì thế niềm vui đi liền với nỗi sợ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,8",
+       "doan": "gospel",
+       "trich": "vừa sợ lại vừa hớn hở vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "là nỗi sợ tôn giáo, tâm trạng của người ý thức Thiên Chúa đang có mặt hoạt động",
+       "sha256": "5378e2f16c5a296f9488fc85b1cc7d3830049e72d9a1aa14e5dde0f0a7e84cb5",
+       "bam_dong": "d5ba117617e63b4858af57ff1f8a100285b0bf1d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng sợ",
+     "giai_thich": "Lời đầu tiên của Chúa Phục Sinh là xoá khoảng cách giữa Người và loài người; ai tin vào quyền năng Chúa thì không còn sợ gì nữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,10",
+       "doan": "gospel",
+       "trich": "Các bà đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/001.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "có nghĩa là Thiên Chúa tự xóa khoảng cách giữa Ngài với loài người",
+       "sha256": "5378e2f16c5a296f9488fc85b1cc7d3830049e72d9a1aa14e5dde0f0a7e84cb5",
+       "bam_dong": "e8f6bea6c73adc2af6eb3d9fddec77eb47549ffc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/049.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi ta thực sự tin vào quyền năng Chúa, ta sẽ không còn",
+       "sha256": "4c50e4c0347bacc854795fe7ac25273ebfde789c9b550bd1cd821ff24afa6cc8",
+       "bam_dong": "f1cd3acb53a7a870fd7ba930c0beb69b5aad3ad6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Anh em của Thầy",
+     "giai_thich": "Chúa gọi các tông đồ là anh em, dấu tha thứ và nối tiếp công trình cứu chuộc; các bà được sai đi báo tin, đừng giữ Chúa cho riêng mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,10",
+       "doan": "gospel",
+       "trich": "Hãy đi báo tin cho các anh em Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/004.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Ở đây Chúa gọi các Tông Đồ là anh em của Thầy",
+       "sha256": "faa5e1ce76fb29ed87b2b23eba5b37aff0a5e4596f78ba077de8cdec04a4de94",
+       "bam_dong": "efb7176aebead928ecdb96860505aa7ede95844a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "là dấu sẵn lòng tha thứ mọi yếu đuối lầm lỡ",
+       "sha256": "7ec705f6281760b27c4aecd669bfd7d132600fa88a38b24d81ba5d65819c68ef",
+       "bam_dong": "bd3557f754a547cee1ec06420e482adb8f4ae1de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Matthew includes teaching for his community in the command of Jesus to the women to proclaim the good news",
+       "sha256": "9efc5ad27a729d560165e74c8ccf6f79ea3928a7398da96ecf090b24c6d57540",
+       "bam_dong": "bb155583a10bc342fc6123e08b81579c9f03c4cc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ôm chân và thờ lạy",
+     "giai_thich": "Cử chỉ của các bà là cử chỉ của môn đệ đối với Thầy và của lòng mến không muốn mất Chúa lần nữa; bài giảng giúp cộng đoàn đi vào Thánh Thể với cùng thái độ ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,9",
+       "doan": "gospel",
+       "trich": "ôm chân Người và phục lạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Họ ôm lấy chân Chúa vì không còn muốn mất Chúa một lần nữa!",
+       "sha256": "1810b4e8d25e870b5bce3a93bc99963715c097e1b86afde7c1fa3dc267e700de",
+       "bam_dong": "cb403f2633ebdbc8df3131035a84d2220f557ddb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Đây là những cử chỉ của người môn đệ đối với Thầy mình",
+       "sha256": "faa5e1ce76fb29ed87b2b23eba5b37aff0a5e4596f78ba077de8cdec04a4de94",
+       "bam_dong": "474fd5b96d95efccc1064f0864dc5e7029ae5017"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 2 cho ta chính lời loan báo ấy nơi miệng Phêrô; Mt 28 kể những người đầu tiên được sai đi.",
+   "su_diep": "Đừng sợ: Chúa sống lại và sai bạn đi báo tin.",
+   "ap_dung": [
+    "Nói với một người thân một lời chứng ngắn về niềm vui đức tin.",
+    "Trước Thánh Thể hôm nay, xin Chúa cất nỗi sợ ngăn bạn làm chứng."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Galilê là cuộc sống hằng ngày",
+   "chu_de": "Chúa hẹn gặp ở Galilê: đó là nhà mình, tâm hồn mình, người nghèo và cuộc sống thường nhật; không có nơi nào Người không thể đến.",
+   "loi_chua_nen": {
+    "ref": "Mt 28,10",
+    "doan": "gospel",
+    "trich": "rồi ở đó họ sẽ gặp Ta"
+   },
+   "luan_de": "Bà đạo đức đứng chờ ở cửa trước trong khi Chúa đến cửa sau. Galilê là cửa sau của đời ta: những nơi ta không ngờ mà Chúa đã đợi sẵn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cửa trước và cửa sau",
+     "giai_thich": "Muốn gặp Chúa ở một nơi nhất định thì không bao giờ gặp; nếu bỏ ý ấy đi thì gặp Người khắp nơi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Cha lại không muốn vào nhà con qua cửa trước, mà là cửa sau",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "a75675bf6e70f0bb8cc24d9a6fc8db2e15df201e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Bao lâu con còn muốn gặp Cha ở một nơi nhất định thì con sẽ chẳng bao giờ gặp được Cha",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "362c62af822b346a36840ad834d471fb0b7d1187"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Galilê là gì?",
+     "giai_thich": "Galilê là cuộc sống hằng ngày với mò mẫm, thất bại, đắng cay; chính ở đó ta gặp Chúa nếu biết hồi tâm và suy niệm Lời Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,10",
+       "doan": "gospel",
+       "trich": "Ta phải trở về Ga-li-lê-a"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Thưa là cuộc sống hằng ngày với bao nhiêu mò mẫm, bao cố gắng, bao thất bại, bao đắng cay",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "9f521a4986ece082ff6efd482e22e33e6fd40fc7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trở về với tâm hồn",
+     "giai_thich": "Về Galilê là về với tâm hồn; tâm hồn không có Chúa thì chỉ là ngôi mộ bỏ trống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nếu không gặp được Chúa trong tâm hồn thì tâm hồn ta chỉ là một ngôi mộ bỏ trống",
+       "sha256": "1810b4e8d25e870b5bce3a93bc99963715c097e1b86afde7c1fa3dc267e700de",
+       "bam_dong": "0be121e27a1eec060059b930877cfbe2ff6d92fc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nơi người nghèo và bị khinh chê",
+     "giai_thich": "Galilê bị người Do thái khinh chê; gặp Chúa ở đó là gặp Người nơi người nghèo và đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "họ sẽ gặp được Thầy ở đó, ở nơi người nghèo và bị khinh chê",
+       "sha256": "1810b4e8d25e870b5bce3a93bc99963715c097e1b86afde7c1fa3dc267e700de",
+       "bam_dong": "0c018c0403898cfd812b94a9bf33fbcd67a17666"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mọi giây phút là điểm hẹn",
+     "giai_thich": "Sau Phục Sinh mọi sinh hoạt thành điểm hẹn của Chúa; sống mầu nhiệm Phục Sinh là không ngừng khám phá sự hiện diện ấy, kể cả trong tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "tất cả mọi sinh hoạt của con người đều trở thành điểm hẹn của Chúa để gặp gỡ con người",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "6bc8d56a79b99591f14e5c32d9255ac7b007f398"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "sống mầu nhiệm Phục Sinh có nghĩa là không ngừng khám phá ra sự hiện diện của Chúa",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "1a612361ca2f8413d3a1a194a0ed74c5fce6257e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/003.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "chúng ta cũng có thể khám phá ra sự hiện diện của Chúa",
+       "sha256": "0611218a87849ba92a9ea2dafdc1b0a22196ee63f216977328606e5fbfde466f",
+       "bam_dong": "abb78888287e3a20eadf0c8e332e99675c3669ae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng chỉ nói Galilê một lần, nhưng Cv 2 cho thấy các tông đồ ra khỏi phòng kín ngay giữa Giêrusalem: Chúa gặp họ chính ở nơi họ sống.",
+   "su_diep": "Chúa đang chờ bạn ở cửa sau của đời bạn.",
+   "ap_dung": [
+    "Tìm một biến cố hôm nay mà bạn chưa nghĩ là chỗ gặp Chúa, và thưa chuyện với Người.",
+    "Đến với một người nghèo như đến một Galilê."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hai hạng chứng nhân: các bà và lính canh",
+   "chu_de": "Cùng một mộ trống, các bà đi báo tin, lính canh nhận tiền bóp méo sự thật; ta cũng có lúc im lặng hay quanh co vì sợ và vì lợi.",
+   "loi_chua_nen": {
+    "ref": "Mt 28,12",
+    "doan": "gospel",
+    "trich": "họ cho lính một số tiền lớn"
+   },
+   "luan_de": "Chỉ Mátthêu kể phần thứ hai: lời đồn lấy trộm xác. Phục Sinh bị tranh cãi ngay từ đầu, và chứng nhân nào cũng phải chọn phe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một biến cố, hai phản ứng",
+     "giai_thich": "Các bà mở lòng và thành sứ giả; lính canh và các thượng tế đóng lòng và tìm cách làm mất uy tín câu chuyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,11",
+       "doan": "gospel",
+       "trich": "thì mấy người lính canh vào thành báo tin cho các thượng tế biết tất cả những gì đã xảy ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/049.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Còn đối với nhóm lính canh, ngôi mộ trống đã không là khởi điểm của tìm kiếm và tin tưởng",
+       "sha256": "4c50e4c0347bacc854795fe7ac25273ebfde789c9b550bd1cd821ff24afa6cc8",
+       "bam_dong": "69d202908465d095ea06d17b97de8957dc7e5803"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the joyful worship of Christ as Lord by the believing women",
+       "sha256": "fe2446391dde6135c8cbfb52b8f5fae794e0f27a551964b9538366b7d6165285",
+       "bam_dong": "a4ecf750375da922d333ca1464bfcdcd18e25f61"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tiền mua sự thật",
+     "giai_thich": "Đồng tiền làm lính canh mất lương tâm; quyền lực mua chuộc nhân chứng và dựng bằng chứng ma.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,13",
+       "doan": "gospel",
+       "trich": "môn đệ ông đến lấy trộm xác ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/004.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "đồng tiền vật chất đã làm họ mất lương tâm",
+       "sha256": "faa5e1ce76fb29ed87b2b23eba5b37aff0a5e4596f78ba077de8cdec04a4de94",
+       "bam_dong": "d9c5e1f49d99cb4d1753785902f01d350c01ac2b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thế lực chính trị thuê mướn thế lực tư pháp, quan tòa, luật sư để bảo vệ đảng của mình",
+       "sha256": "97eba76b8a7df9c12143e275f1bc86d07ce61b0ab7221e5d3b2074772221ce61",
+       "bam_dong": "c35d74ba213aacd1a96a0da0fad83bd4092f53bf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chai đá vì tự kiêu",
+     "giai_thich": "Các thượng tế không tin vì tự kiêu, tự mãn và ganh tị; sự gian dối của họ đạt tới đỉnh khi từ chối việc Chúa sống lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/004.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "Đây là những người chai đá vì đã không tin vào Chúa Giêsu, chỉ vì họ tự kiêu, tự mãn và ganh tị với Người",
+       "sha256": "faa5e1ce76fb29ed87b2b23eba5b37aff0a5e4596f78ba077de8cdec04a4de94",
+       "bam_dong": "ca89dce9d4bc55e221f1f9d794533ef4dbdb97f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "sự gian dối và chai lì của họ đã đạt tới đỉnh cao: từ chối việc Chúa sống lại",
+       "sha256": "1810b4e8d25e870b5bce3a93bc99963715c097e1b86afde7c1fa3dc267e700de",
+       "bam_dong": "1928887493fbb3cf1f81dea12d21b0234143a3fd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúng ta cũng bóp méo chứng từ",
+     "giai_thich": "Vì sợ lố bịch, ta bẻ cong chứng từ hay để người khác mua chuộc sự im lặng, rồi ngạc nhiên rằng Chúa bị tuyên bố vắng mặt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúng ta bóp méo những chứng từ của mình, vì sợ phải lố bịch",
+       "sha256": "01e3c7d4488d858cd36f5c38a99c645af904b9c3128da06f41146d7905e9f8e3",
+       "bam_dong": "026abfc4b6d086f830704b440749dbe4bb83be18"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nhiều lần, chúng ta cũng vì sợ bị chế nhạo mà làm chứng quanh co",
+       "sha256": "97eba76b8a7df9c12143e275f1bc86d07ce61b0ab7221e5d3b2074772221ce61",
+       "bam_dong": "59f15c497e30525d64542f871d667a728be8ef8c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "người ta mua chuộc sự im lặng",
+       "sha256": "01e3c7d4488d858cd36f5c38a99c645af904b9c3128da06f41146d7905e9f8e3",
+       "bam_dong": "ef94581854c7fa6a5f5f2be007fe426f21e357ef"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời đồn còn đến nay",
+     "giai_thich": "Lời phao truyền vẫn lan, những hiểu biết lệch lạc về Chúa và Hội Thánh vẫn còn; chứng nhân mới phải tuyên bố công khai.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,15",
+       "doan": "gospel",
+       "trich": "lời đó được phao truyền nơi người Do-thái cho đến ngày nay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/001.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "vẫn còn những hiểu biết lệch lạc về Chúa Kitô và về Giáo hội",
+       "sha256": "5378e2f16c5a296f9488fc85b1cc7d3830049e72d9a1aa14e5dde0f0a7e84cb5",
+       "bam_dong": "57743e8522008e391ae6467e3baad5cf4c3766b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/008.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "nếu họ không tuyên bố công khai điều mà họ đã hiểu được vào đêm Phục Sinh",
+       "sha256": "01e3c7d4488d858cd36f5c38a99c645af904b9c3128da06f41146d7905e9f8e3",
+       "bam_dong": "2fe4e0d9d4b6f60c81c9b45b7be74c9a5f658941"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 2 đặt lại câu chuyện ấy trước dân Giêrusalem: Phêrô can đảm làm chứng, đối lại với lời đồn của các thượng tế.",
+   "su_diep": "Làm chứng công khai, đừng để tiền hay nỗi sợ mua sự im lặng của bạn.",
+   "ap_dung": [
+    "Xét xem điều gì khiến mình im lặng về đức tin: sợ bị chê, lợi ích hay thói quen.",
+    "Cầu nguyện cho những ai đang bị ép bẻ cong sự thật."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phép lạ là thực thi thánh ý Chúa",
+   "chu_de": "Phép lạ thiết yếu là một gặp gỡ trong đức tin: các bà tuân phục nên thành sứ giả, lính canh thấy điều lạ mà không nhận ra phép lạ.",
+   "loi_chua_nen": {
+    "ref": "Mt 28,8",
+    "doan": "gospel",
+    "trich": "chạy báo tin cho các môn đệ Chúa"
+   },
+   "luan_de": "Không phải hễ thấy điều lạ là có phép lạ. Phép lạ xảy ra khi con người đón nhận và sống thánh ý Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hai quan niệm phép lạ",
+     "giai_thich": "Người đệ tử coi là phép lạ khi con người thực thi thánh ý Chúa, chứ không phải khi Chúa làm theo ý con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/005.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chúng tôi coi là phép lạ mỗi khi con người thực thi thánh ý Chúa",
+       "sha256": "d36e148539eeef88ae8965bd37a0c8f0a2a5e57942b8f696d115a77a35e587d2",
+       "bam_dong": "4810a95c314ab1e011fdea54f9e7fca8bc2c7542"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một sự kiện, hai phản ứng",
+     "giai_thich": "Chỉ Mátthêu so sánh các bà với lính canh: một bên tuân phục đức tin, một bên bóp méo và chối bỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,9",
+       "doan": "gospel",
+       "trich": "ôm chân Người và phục lạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/050.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một sự kiện nhưng hai phản ứng",
+       "sha256": "a20826c8e347d7cf8db0a4fd693bdde4e135c53dcc0523449f475c6eed607667",
+       "bam_dong": "9a33b5ae645f0671d97a76348ecee82c49911d3f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thấy điều lạ chưa phải phép lạ",
+     "giai_thich": "Lính canh cũng chứng kiến điều lạ lùng nhưng với họ đó chưa phải là phép lạ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/005.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Những lính canh mồ cũng chứng kiến những điều lạ lùng, nhưng với họ, những điều đó chưa phải là phép lạ",
+       "sha256": "d36e148539eeef88ae8965bd37a0c8f0a2a5e57942b8f696d115a77a35e587d2",
+       "bam_dong": "28193eff716dd48ab7168cfdf52d0c1a1b41dd60"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phép lạ là một gặp gỡ trong đức tin",
+     "giai_thich": "Phép lạ thiết yếu không chỉ là việc phi thường; chỉ trong đức tin mới nhận ra Chúa tác động, và có phép lạ khi ta sống ý Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/005.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Phép lạ thiết yếu không phải là một việc phi thường, nhưng trước tiên là một gặp gỡ trong đức tin",
+       "sha256": "d36e148539eeef88ae8965bd37a0c8f0a2a5e57942b8f696d115a77a35e587d2",
+       "bam_dong": "9aa1e8990da8b7fe7d53d405272381929b0c9abd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/050.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Có phép lạ khi con người thực thi ý Chúa",
+       "sha256": "a20826c8e347d7cf8db0a4fd693bdde4e135c53dcc0523449f475c6eed607667",
+       "bam_dong": "b8eec44a8d0f22f8fb70fa2c99be093d06bd9fe1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng Phục Sinh đồng hành",
+     "giai_thich": "Chúa Phục Sinh vẫn đến gặp ta trong đời thường; đón Người như bạn đồng hành thì mắt đức tin mở ra.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/050.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nếu chúng ta đón nhận Ngài như một người bạn đồng hành để chia sẻ và chuyện vãn",
+       "sha256": "a20826c8e347d7cf8db0a4fd693bdde4e135c53dcc0523449f475c6eed607667",
+       "bam_dong": "a1129756c10bd73ddcef324c958e75a8e7ee4dc9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/048.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức Kitô, Đấng hằng sống và chân thật, đang tiến đến gặp gỡ họ",
+       "sha256": "8e68e88ca302dc3a110eb95d3e87350995321801bb5fa92ca45426784ac4b615",
+       "bam_dong": "ae7cda2c2dbcf37a2abf096a70549aa03be6b9ff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 2,22 nhắc những phép lạ Chúa làm qua Đức Giêsu; Tin Mừng cho thấy chỉ ai tin mới nhận ra.",
+   "su_diep": "Phép lạ đang tiếp diễn khi bạn sống thánh ý Chúa.",
+   "ap_dung": [
+    "Chọn một việc hôm nay làm theo thánh ý Chúa dù không thuận ý mình.",
+    "Đón một người gặp trong ngày như đón Đấng Phục Sinh."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phêrô làm chứng: Chúa đã sống lại",
+   "chu_de": "Bài giảng đầu tiên của Phêrô: cái chết của Đức Giêsu nằm trong ý định Thiên Chúa, Đavít đã báo trước, và các tông đồ xin làm chứng.",
+   "loi_chua_nen": {
+    "ref": "Cv 2,32",
+    "doan": "firstReading",
+    "trich": "chúng tôi hết thảy xin làm chứng về điều ấy"
+   },
+   "luan_de": "Phêrô nói lớn giữa Giêrusalem, nơi mọi người còn nhớ vụ hành quyết. Sức mạnh của ông là niềm xác tín Chúa đang sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Theo ý định Thiên Chúa",
+     "giai_thich": "Cái chết của Đức Giêsu theo kế hoạch của Thiên Chúa, nhưng Ngài không tìm cái chết ấy; Ngài mạo hiểm sai Con đến nói lời yêu thương tối hậu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 2,23",
+       "doan": "firstReading",
+       "trich": "Theo như Thiên Chúa đã định và biết trước, Người đã bị nộp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "God did not seek the death of Jesus",
+       "sha256": "16def28e3e5f26e705cb471a5916288e07bc116ff87237db9df87bf43cf60c11",
+       "bam_dong": "0ef44a47069e04149258d9e541a74b9d408eb559"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nói lớn giữa Giêrusalem",
+     "giai_thich": "Phêrô lên tiếng giữa thành nhỏ nơi các biến cố còn mới trong trí nhớ mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 2,22",
+       "doan": "firstReading",
+       "trich": "như chính anh em đã biết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/055.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "ông nói lớn,hẳn là ông la lớn",
+       "sha256": "9d6eb6b5389bcaef028a9aa1228c7d8c52e5ed130dfde2c3ab2cad77a72dae01",
+       "bam_dong": "e892679e85626ef65a55ae290cdc1111281916ff"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/055.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Trong một thành nhỏ hẹp như Giêrusalem, chúng nằm trong trí nhớ mọi người",
+       "sha256": "9d6eb6b5389bcaef028a9aa1228c7d8c52e5ed130dfde2c3ab2cad77a72dae01",
+       "bam_dong": "fba599ff911b41c601e76d74c2d41fb7c51c0718"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đavít đã báo trước",
+     "giai_thich": "Cái chết không là điều hổ thẹn mà là đường qua Phục Sinh; Phêrô trích Thánh Vịnh để chứng minh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 2,27",
+       "doan": "firstReading",
+       "trich": "vì Chúa không để linh hồn tôi trong cõi chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/051.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "His resurrection was foretold by David in the psalms",
+       "sha256": "1e969ef49ad93ecdc505519cc7daba545c8d17a8118f47572dd9ab89f4c75df1",
+       "bam_dong": "84cb1f00b852089813d39d415557dc381e60ce2d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/055.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Xác tôi nghỉ yên trong niềm cậy trông vì Chúa không để linh hồn tôi trong cõi chết",
+       "sha256": "9d6eb6b5389bcaef028a9aa1228c7d8c52e5ed130dfde2c3ab2cad77a72dae01",
+       "bam_dong": "d7b7508e3ceb618d10116ad603378dda9f8b9310"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúng tôi xin làm chứng",
+     "giai_thich": "Chúa Phục Sinh là mầu nhiệm thời sự; Kitô hữu có sứ mạng làm chứng rằng Người sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/055.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúng tôi đã lại thấy Người ! Người sống động hơn cả trước kia.",
+       "sha256": "9d6eb6b5389bcaef028a9aa1228c7d8c52e5ed130dfde2c3ab2cad77a72dae01",
+       "bam_dong": "d4f25fd0ddcd472c6f79d10d58bc3060522f6fdc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/055.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "việc Chúa sống lại không chỉ là một sự kiện lịch sử kỳ diệu thuộc quá khứ",
+       "sha256": "9d6eb6b5389bcaef028a9aa1228c7d8c52e5ed130dfde2c3ab2cad77a72dae01",
+       "bam_dong": "a3beb8c473502a95dac13cdcf7d8a6df9a84e5b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4011/048.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Trước hết cuộc đời Kitô hữu có sứ mạng làm chứng trong thế giới rằng Đức Giêsu Kitô đã sống lại",
+       "sha256": "8e68e88ca302dc3a110eb95d3e87350995321801bb5fa92ca45426784ac4b615",
+       "bam_dong": "a30efed3a1aad14e9333f30a36c1bd1db5e94cbb"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 15 là lời Đavít Phêrô trích; Mt 28 kể những chứng nhân đầu tiên, Cv 2 kể bài giảng đầu tiên.",
+   "su_diep": "Chúng tôi xin làm chứng: Đức Giêsu đã sống lại.",
+   "ap_dung": [
+    "Đọc lại Cv 2,22-32 và nói với Chúa bạn làm chứng điều gì.",
+    "Mang niềm vui Phục Sinh vào một cuộc gặp trong ngày."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4011/loi-chua.json",
+  "sha256": "0fc9555a21d670c00e0b0218317cd8033b345691298ba4bc46d07d2bcacd44e0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 20,
+  "van_tay": "9021870f6ffd1d2d71c262f431945cc245db2dd84724e5225e211da55895d3c6"
+ },
+ "van_tay_nguon": "c06bb6da2733c9d8d09f3350a00768d9b914e674cf5352c6c4f2cd5d08936862",
+ "ghi_luc": "2026-12-15T04:13:43.502Z"
+}

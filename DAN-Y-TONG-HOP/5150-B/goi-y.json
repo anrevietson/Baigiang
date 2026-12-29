@@ -1,0 +1,729 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5150-B",
+ "celebrationCode": "5150",
+ "ten_le": "Chúa Nhật XV Mùa Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục, Lời Chúa năm B và Phụ lục I Kim Chỉ Nam."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5150-B/042.md",
+   "ly_do": "Chỉ có đề mục dẫn sang bài khác, không có nội dung"
+  },
+  {
+   "duong_dan": "5150-B/052.md",
+   "ly_do": "Trùng 035"
+  },
+  {
+   "duong_dan": "5150-B/053.md",
+   "ly_do": "Trùng 033"
+  },
+  {
+   "duong_dan": "5150-B/063.md",
+   "ly_do": "Trùng 006"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Được chọn, được đóng ấn và được sai đi",
+   "chu_de": "Hội Thánh chia sẻ sứ mạng chữa lành và làm chứng của Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,7",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Người ban cho các ông có quyền trên các thần ô uế"
+   },
+   "luan_de": "Ai được Chúa Cha chọn trong Đức Kitô cũng được Thánh Thần đóng ấn và cho dự phần vào việc Người làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được chọn trước khi làm được gì",
+     "giai_thich": "Sứ mạng khởi đi từ ân sủng, không từ tài đức. Đức Maria là mẫu đặc biệt của người được chọn từ trước muôn đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 1,4",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "Như Ngài đã chọn chúng ta trong Người trước khi tạo dựng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tiêu chuẩn để được Chúa chọn không phải là tài năng, công phúc, lòng đạo đức",
+       "sha256": "41ad533856d66d566453c4c56531aa91fbad82277afbc09feee5ab896f4ace76",
+       "bam_dong": "7b536660f58427a7091cbf4a733a589e7a2d649c"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "492",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được Thánh Thần đóng ấn",
+     "giai_thich": "Dấu ấn Thánh Thần là bảo chứng Chúa đứng sau người được sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 1, 3-14",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "đã tin và được ghi dấu Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/046.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngài dạy chúng ta tin cậy và quyền năng của Thánh Linh hơn là vào khả năng và phương tiện tự nhiên của mình",
+       "sha256": "7d99811ae01673bd990e7456a4e2e0c82c60bb861e8ea41ee45ba0ab336c2c07",
+       "bam_dong": "0c584d2c50b2130325c91cacb01e36f768f670c4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "693, 698, 706, 1107, 1296",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cùng Thầy chữa lành",
+     "giai_thich": "Rao giảng đi kèm việc nâng đỡ cả xác lẫn hồn; xức dầu bệnh nhân là mầm của bí tích Xức Dầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,13",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "xức dầu chữa lành nhiều bệnh nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/050.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Giáo Hội về sau đã nhận ra trong tập tục này mầm giống một phép bí tích đó là bí tích Xức dầu bệnh nhân",
+       "sha256": "0656ed0b3cb24125727de0a5dc4673c0e7373215715815f5716a89695df884d1",
+       "bam_dong": "45c8a9199f1adea2fec994492c07a9a301514be5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1506-1509",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sứ mạng không có ranh giới",
+     "giai_thich": "Chuyến đi ở Galilê báo trước sứ vụ đến với muôn dân; không ai được trút trách vụ này cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/035.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "họ thuộc một Hội Thánh được sai đến với mọi người",
+       "sha256": "8988acaba1895c2b085626cef3e1dd03b96072be3c55bbef97a58216576ed38e",
+       "bam_dong": "53675ee5ece567b6ff65ffad609bacb77c8fe734"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/033.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "không ai trong Giáo Hội có thể trút lên vai kẻ khác trách vụ loan truyền Tin mừng",
+       "sha256": "25fadfa6e0522fe007baa67e8094d4e2e362ecd87405532e017a2c445b2e64cf",
+       "bam_dong": "229bc5a277dfee95c9a1997b6f3786ca32b271f6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "737-741",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "849-856",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Từ bàn thờ ra đường",
+     "giai_thich": "Thánh lễ tập họp cộng đoàn rồi sai đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/051.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "\"Ite, Missa est\"",
+       "sha256": "119754a01eb0f067c76705d348761c5393e5505ef49fc9e9d579a3905fc8af9d",
+       "bam_dong": "f213f75b49bdb56edaa732236c0a0836c7d4bd5d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1122, 1533",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Amos được Chúa dẫn đi khỏi đàn vật. Bài đọc II: chúng ta được chọn và đóng ấn. Tin Mừng: Nhóm Mười Hai được sai.",
+   "su_diep": "Chúa chọn ta để sai ta đi, và đi cùng ta bằng Thánh Thần.",
+   "ap_dung": [
+    "Đọc lại Ep 1,3-14 như lời tạ ơn cho Phép Rửa và Thêm Sức của mình.",
+    "Đến với một người đau yếu trong tuần này."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I Kim Chỉ Nam; các số GLHTCG chỉ ghi số, chưa trích nguyên văn."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hành trang nhẹ",
+   "chu_de": "Bớt đồ mang theo để cậy dựa vào Chúa và sẵn sàng lên đường.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,8",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "không mang bị mang bánh, không mang tiền trong túi"
+   },
+   "luan_de": "Đức Giêsu dạy người được sai cách sống trước cả điều phải giảng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghèo để phó thác",
+     "giai_thich": "Của cải dễ tạo an tâm giả; thiếu thốn khiến ta nhớ công việc là của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/044.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tiền của, tiện nghi vật chất dễ tạo ra một thứ an tâm giả tạo",
+       "sha256": "766bcfb162b7aa9d6cb6830522df5f4b10802a3aa7c57df393861d9ac5a83acb",
+       "bam_dong": "9a7a568e21224fd66f6497a16c938e573e3eba5d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phó thác không phải là buông xuôi",
+     "giai_thich": "Làm hết sức mình, cầu nguyện, rồi không quá lo về kết quả.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/006.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "nếu ta ngả lòng nản chí thì là thiếu Phó thác",
+       "sha256": "7e1d1919ed9d067a669ec5cde6fcb51205229ca954b98948644a2daa3ff68c68",
+       "bam_dong": "4a77312b263eee65bc0d557a0026343910d60f3e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhẹ để tự do",
+     "giai_thich": "Chuyện hiệp sĩ chở quá nhiều đến gãy cầu: đồ thừa đè nặng và trói chân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/006.md",
+       "dong": [
+        234,
+        234
+       ],
+       "trich": "Muốn hành trình đi xa thì hành trang phải nhẹ nhàng.",
+       "sha256": "7e1d1919ed9d067a669ec5cde6fcb51205229ca954b98948644a2daa3ff68c68",
+       "bam_dong": "a19234c69f7d8a18cc9790246c29be38a3a59363"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/047.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng ta được tự do khỏi những sự dư thừa không cần thiết",
+       "sha256": "69c122922b1147754fdc61935ba5eaeec0726f272aa1c15be128346524cf62f5",
+       "bam_dong": "52bf5a24953ee95148ec9748991fafddb472aac9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận sự giúp đỡ như quà tặng",
+     "giai_thich": "Người được sai cần người đón mình; chia sẻ đi cả hai chiều.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,10",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "vào nhà nào, thì ở lại đó cho đến khi ra đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/060.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Sẽ có một sự chia sẻ.",
+       "sha256": "43135ed69b8b7a211ce4abe5251ffc2fcea9ae565b02cf51236b809ca5b371c0",
+       "bam_dong": "7fb1f59f3b4051ef6facd7069b04507f14ed8ff8"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bài giảng đầu tiên",
+     "giai_thich": "Thắng được cơn ham chiếm hữu là lời chứng mà một thế giới tham lam hiểu ngay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/051.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chiến thắng sự cám dỗ của tiền bạc là chiến thắng đầu tiên của Tin Mừng",
+       "sha256": "119754a01eb0f067c76705d348761c5393e5505ef49fc9e9d579a3905fc8af9d",
+       "bam_dong": "bb45e0d346ed8d4aa7618cb87fe4f4f5e30d9065"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng. Amos cũng ra đi từ đời chăn nuôi, không sống bằng nghề ngôn sứ.",
+   "su_diep": "Ai mang theo ít thì dễ để Chúa dẫn đi.",
+   "ap_dung": [
+    "Chọn một thứ dư thừa để cho đi trong tuần."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Từng hai người một",
+   "chu_de": "Chúa sai cộng đoàn chứ không sai những người đơn độc, và Người muốn mượn tay ta.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,7",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "sai từng hai người đi"
+   },
+   "luan_de": "Cách ta sống và làm việc với nhau đã là một phần của Tin Mừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nâng đỡ nhau",
+     "giai_thich": "Sức mỗi người có hạn; người tông đồ cần anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/044.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "cần có tập thể nâng đỡ mới hoàn thành sứ mạng",
+       "sha256": "766bcfb162b7aa9d6cb6830522df5f4b10802a3aa7c57df393861d9ac5a83acb",
+       "bam_dong": "a12b7d14dee48cbfbcd53107952c48cf0445685a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình huynh đệ là lời giảng",
+     "giai_thich": "Trước khi nói về tình yêu, hai người đi chung đã cho thấy nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/051.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nếp sống huynh đệ là một bài giảng về tình yêu, trước khi bàn tới.",
+       "sha256": "119754a01eb0f067c76705d348761c5393e5505ef49fc9e9d579a3905fc8af9d",
+       "bam_dong": "b1ea6d1770bc4d1674719147b7b6658cb7592ad2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho Chúa mượn đôi tay",
+     "giai_thich": "Câu chuyện pho tượng mất tay: Đức Kitô làm việc qua tay chân ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/062.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "hãy cho tôi mượn đôi bàn tay của bạn",
+       "sha256": "b58fafda63faac85a0d4e74aad54e24690d14f939b64808b89da1b3fa1f582f7",
+       "bam_dong": "cf92eb5adf58f613ff8b356884e87484fe739bd2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để người khác cùng làm",
+     "giai_thich": "Giao việc cho người bình thường làm họ có trách nhiệm và xây cộng đoàn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/062.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Để cho người khác tham gia là điều tốt. Nó làm cho người ta có trách nhiệm.",
+       "sha256": "b58fafda63faac85a0d4e74aad54e24690d14f939b64808b89da1b3fa1f582f7",
+       "bam_dong": "cd87e8f2becec7ae779be46498f5ebfa2d210323"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chống lại chia rẽ",
+     "giai_thich": "Quyền trên thần ô uế cũng là quyền chữa sự chia rẽ; công việc không đem lại hiệp nhất thì phải xét lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/033.md",
+       "dong": [
+        101,
+        101
+       ],
+       "trich": "Quỷ là tên chia rẽ",
+       "sha256": "25fadfa6e0522fe007baa67e8094d4e2e362ecd87405532e017a2c445b2e64cf",
+       "bam_dong": "de5e3a978912a61d8a16cc02290b54f1abd9477b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng. Bài đọc II nói Thiên Chúa thâu hồi vạn vật trong Đức Kitô, đích của mọi hiệp nhất.",
+   "su_diep": "Đừng phục vụ một mình.",
+   "ap_dung": [
+    "Rủ thêm một người cùng làm việc mình đang làm một mình trong giáo xứ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Nói lời không phải của mình",
+   "chu_de": "Như Amos, người được sai truyền lại lời đã nhận: can đảm mà không áp đặt.",
+   "loi_chua_nen": {
+    "ref": "Am 7,15",
+    "doan": "firstReading",
+    "nam": "B",
+    "trich": "Ngươi hãy đi nói tiên tri cho dân Israel của Ta"
+   },
+   "luan_de": "Người loan báo không chế ra sứ điệp, không sửa nó cho dễ nghe, và không ép ai phải nhận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được Chúa bắt lấy",
+     "giai_thich": "Amos không phải người làm nghề ngôn sứ; lý do duy nhất để lên tiếng là Chúa đã sai.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 7,14",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Tôi không phải là tiên tri, cũng không phải là con của tiên tri"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the choice was not his but God's",
+       "sha256": "ac0512e33cb4961032485ea47e29b3a01782fdba8e5daa98211e3c46d6320411",
+       "bam_dong": "335ee6503e95c2234b10fdf07394ba393342610e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sứ giả chỉ mang sứ điệp",
+     "giai_thich": "Muốn nói được thì trước hết phải nhận từ Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/049.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "các vị không hề tạo ra sứ điệp, các vị mang một sứ điệp",
+       "sha256": "047dc5508724f19a2e499abcc85765b1d09ea807d4f87e71217b9dcded33bb21",
+       "bam_dong": "7d28c4e6978b97fb9961d7d6fed036e4f4a9678e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không làm nhẹ Tin Mừng",
+     "giai_thich": "Hoán cải là điều không ai ưa; vẫn phải nói, không vuốt ve dư luận.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,12",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Các ông ra đi rao giảng sự thống hối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/057.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không làm nhẹ đi những đòi buộc của Tin Mừng",
+       "sha256": "aec85db292d8b8983ec9de744e4bfdc5c0e5804ba6706af26bac0cf5c3b8ec93",
+       "bam_dong": "f424a90643f3bf0cad137a14a89a786a6a5c4ea4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nói thật trong yêu thương",
+     "giai_thich": "Amos nói thẳng chứ không nói xấu; thẳng mà ngọt ngào thì người nghe mới sửa được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/006.md",
+       "dong": [
+        172,
+        172
+       ],
+       "trich": "Thái độ dung hoà là nói thật nhưng ngọt ngào.",
+       "sha256": "7e1d1919ed9d067a669ec5cde6fcb51205229ca954b98948644a2daa3ff68c68",
+       "bam_dong": "f2cd3ea7084fb683b637e5bbedd5bacf2777ce34"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tôn trọng lời từ chối",
+     "giai_thich": "Tin Mừng là lời mời; bị khước từ thì đi tiếp, không nản.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 6,11",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "hãy ra khỏi đó, phủi bụi chân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tin Mừng không mang tính áp đặt, mà chỉ có thể được đón nhận trong tự do",
+       "sha256": "0656ed0b3cb24125727de0a5dc4673c0e7373215715815f5716a89695df884d1",
+       "bam_dong": "b2955a5b74e858f9aa4b902807098d8f9027b89a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I, đọc cùng lệnh sai đi trong Tin Mừng.",
+   "su_diep": "Hãy nói điều Chúa trao, với lòng can đảm và tình thương.",
+   "ap_dung": [
+    "Nghe một lời góp ý khó nghe trước khi tìm cách cãi lại."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Không ai được miễn",
+   "chu_de": "Giáo dân giữa đời cũng được sai, bằng đời sống và lời cầu nguyện.",
+   "loi_chua_nen": {
+    "ref": "Mc 6,7",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Chúa Giêsu gọi mười hai tông đồ"
+   },
+   "luan_de": "Ơn gọi tông đồ của người tín hữu thực hiện ngay tại nhà, chỗ làm, khu xóm, với điều mình đang có.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trả lời cớ “tôi không đủ sức”",
+     "giai_thich": "Các tông đồ là dân chài ít học; thiện chí trong tay Chúa sinh kết quả.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/058.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "một dụng cụ tầm thường nhất cũng có thể tạo được những thành công rực rỡ",
+       "sha256": "3cfa1eee71307fffd7d19f50a9280079292a6a48ae1f959aed8d6fba762eceec",
+       "bam_dong": "ccf417634bb925c8a2453aba62964baaf68cad24"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bắt đầu ở môi trường mình",
+     "giai_thich": "Thế giới được sai đến chính là gia đình, bạn bè, trường học, nơi làm việc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thế giới là gia đình, bạn bè, là trường học, cơ quan, xí nghiệp.",
+       "sha256": "7d99811ae01673bd990e7456a4e2e0c82c60bb861e8ea41ee45ba0ab336c2c07",
+       "bam_dong": "0857724408fa4a93289e3e7fdbfff3d1c160fd59"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện là cách rao giảng ai cũng làm được",
+     "giai_thich": "Thánh Têrêsa Hài Đồng Giêsu ở trong tu viện mà là bổn mạng các xứ truyền giáo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/054.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đây là cách rao giảng tốt nhất mà mọi người đều có thể áp dụng.",
+       "sha256": "970b7ab48cef6db55d008084a4184b979a32d518f4879072deabb89e36839f9f",
+       "bam_dong": "b56f11ba4315510be38a4b1eeb9e0cb6c7789163"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đời sống là bức thư",
+     "giai_thich": "Người ta đọc Tin Mừng nơi cách ta đối xử; xóm đạo hay cãi nhau thì bức thư ấy khó đọc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/059.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa là tác giả viết thư, còn chúng ta là những dòng chữ sống",
+       "sha256": "d6647fda5891a08273fb70242b09b70f2308b3719df590d52d85df49c43658f3",
+       "bam_dong": "19a3fd61703aa7509952b307b84e97579ac6145d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cả người nằm liệt giường",
+     "giai_thich": "Không hoàn cảnh nào tước mất ơn làm chứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-B/056.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "cho dù là một bệnh nhân bất toại nằm trên giường cũng thế",
+       "sha256": "cdc6d9564c4457e981911f9f9e00b6475648e97853acc01f8dd90ced811699c5",
+       "bam_dong": "779196bd6d04ca2006ef87a5f3baba8442aafcca"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng. Amos từ nghề chăn nuôi được sai cho thấy người thường vẫn được gọi.",
+   "su_diep": "Ở đâu bạn đang sống, ở đó bạn được sai.",
+   "ap_dung": [
+    "Mỗi sáng cầu cho một người trong nhà hay chỗ làm chưa biết Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5150-B/loi-chua.json",
+  "sha256": "9116b35c0029bd5979253128502a22cbf3e66dbf313fef96555b1f53e8153800",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 41,
+  "so_doc_lap": 37,
+  "van_tay": "79beb8852ead83a1921f1d13cefd3996429b90a46dcc401261a2f4f32258993f"
+ },
+ "van_tay_nguon": "b917eba6110810b3abaaf7039b3dff9c94664c94d328930c563f8eee2fdbc417",
+ "ghi_luc": "2026-12-19T07:58:20.636Z"
+}

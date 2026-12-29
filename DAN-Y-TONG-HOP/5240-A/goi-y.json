@@ -1,0 +1,619 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5240-A",
+ "celebrationCode": "5240",
+ "ten_le": "Chúa Nhật XXIV Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5240-A/011.md",
+   "ly_do": "Trùng 023"
+  },
+  {
+   "duong_dan": "5240-A/013.md",
+   "ly_do": "Trùng 003-tach-02"
+  },
+  {
+   "duong_dan": "5240-A/034.md",
+   "ly_do": "Trùng 001"
+  },
+  {
+   "duong_dan": "5240-A/037.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "5240-A/039.md",
+   "ly_do": "Trùng 006"
+  },
+  {
+   "duong_dan": "5240-A/040.md",
+   "ly_do": "Trùng 007"
+  },
+  {
+   "duong_dan": "5240-A/041.md",
+   "ly_do": "Trùng 008"
+  },
+  {
+   "duong_dan": "5240-A/043.md",
+   "ly_do": "Trùng 010"
+  },
+  {
+   "duong_dan": "5240-A/045.md",
+   "ly_do": "Trùng 012"
+  },
+  {
+   "duong_dan": "5240-A/046.md",
+   "ly_do": "Trùng 003-tach-02"
+  },
+  {
+   "duong_dan": "5240-A/081.md",
+   "ly_do": "Trùng 076"
+  },
+  {
+   "duong_dan": "5240-A/082.md",
+   "ly_do": "Trùng 077"
+  },
+  {
+   "duong_dan": "5240-A/088.md",
+   "ly_do": "Chỉ có một câu tiếng Anh, không thêm ý"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Thiên Chúa chạnh lòng thương trước và tha món nợ không ai trả nổi",
+   "chu_de": "Lòng thương xót của Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "Mt 18, 21-35",
+    "doan": "gospel",
+    "trich": "Người chủ động lòng thương, trả tự do và tha nợ cho y."
+   },
+   "luan_de": "Trước khi đòi chúng ta tha, Tin Mừng cho thấy một ông vua xoá cả món nợ khổng lồ. Bài giảng có thể bắt đầu từ lòng thương ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Món nợ quá sức người mắc nợ",
+     "giai_thich": "Tên đầy tớ xin hoãn, nhưng không thể trả; chỉ lòng thương của chủ cứu được y.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18, 21-35",
+       "doan": "gospel",
+       "trich": "Xin vui lòng cho tôi khất một kỳ hạn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/084.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Cho dù ta có làm mọi sự với tất cả những gì ta có cũng không đủ để đền bù xúc phạm ấy",
+       "sha256": "43916cd61dc94f96ced9146b1423ca755c55243c0354d538533f283715827a42",
+       "bam_dong": "e17beb40da54ee200913fa1468fdb23836368cb9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "218-221",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chạnh lòng thương là nguồn mạch của tha thứ",
+     "giai_thich": "Sự tha thứ không bắt đầu từ công trạng của người xin, mà từ tấm lòng của Đấng cho.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/074.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "nó giúp ta khám phá ra nguồn mạch phát xuất ra sự tha thứ của nhà vua",
+       "sha256": "d5f91d8cca786ca6ce9a8ef0b683e21e1ce5c706645fb2be421fb341ff06c050",
+       "bam_dong": "7f1116855a84def32023273021f6756d15aac795"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "218-221",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa đi bước trước",
+     "giai_thich": "Ơn tha được ban trước; chúng ta đón nhận rồi noi theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/016.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Thiên Chúa đã tha thứ cho chúng ta trước.",
+       "sha256": "27a25e359860b343410e5edf1a887c91ef3c0c49218c1747eda708b661f3c958",
+       "bam_dong": "d017085b6ee5eb98279b5e7b9be8f72684dd5a17"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/019.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Thiên Chúa tha thứ trước và tha thứ rất nhiều",
+       "sha256": "93c440d85fbbda1b5567a3c5ea401a253b5ba24db02f03a7cb79acf60c400d7b",
+       "bam_dong": "50519e4cd214f0ab6a209d240ee314b147997362"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ân sủng phải sinh ra đời sống mới",
+     "giai_thich": "Người đầy tớ được xoá nợ mà vẫn như cũ; ơn tha đòi ta đổi cách đối xử.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18, 21-35",
+       "doan": "gospel",
+       "trich": "còn ngươi, sao ngươi không chịu thương bạn ngươi như ta đã thương ngươi?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/073.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ân sủng phát sinh một đời sống mới hoặc chẳng phải là ân sủng.",
+       "sha256": "2e50fbe78db32f80fc2ac015958e0372a8aef285b0ae9c912c11f9644946ee0e",
+       "bam_dong": "ed519a55a5ac4a07e745e5ada6891546ed1ac0d4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca dạy tha để được tha; Thánh vịnh ca tụng Chúa chậm bất bình và hết sức khoan nhân; Tin Mừng cho thấy chính Người tha trước.",
+   "su_diep": "Ta được tha món nợ không thể trả, nên có thể tha cho anh em.",
+   "ap_dung": [
+    "Nhớ lại một món nợ với Chúa mà tôi đã được tha, và dâng lời tạ ơn cụ thể.",
+    "Đến với bí tích Hoà Giải như người được đón nhận, không phải người bị tính sổ."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Được tha thì phải tha: sống thật lời kinh Lạy Cha",
+   "chu_de": "Tha thứ và cầu nguyện",
+   "loi_chua_nen": {
+    "ref": "Hc 27, 33 – 28, 9",
+    "doan": "firstReading",
+    "trich": "Ngươi hãy tha thứ cho kẻ làm hại ngươi, thì khi ngươi cầu nguyện, ngươi sẽ được tha."
+   },
+   "luan_de": "Bài đọc I, Tin Mừng và kinh Lạy Cha cùng nói một điều: lời xin tha của ta gắn với việc ta tha cho anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thể vừa giữ thù vừa xin tha",
+     "giai_thich": "Huấn Ca hỏi thẳng người nuôi giận mà vẫn xin Chúa chữa lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 27, 33 – 28, 9",
+       "doan": "firstReading",
+       "trich": "Người này tích lòng giận ghét người kia, mà dám xin Chúa cứu chữa sao?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/087.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta muốn Chúa nhân hậu với chúng ta nhưng lại thích là một quan toà với anh em.",
+       "sha256": "1b212ca1cf6a8706bd6d192b2ecaa154fb44bce78951e337d9af0f8f2cd1e40d",
+       "bam_dong": "0162e691585c68e43da7eeb494fe850427350f52"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2838-2845",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha thứ là mở lòng để đón ơn tha",
+     "giai_thich": "Ta không mua được ơn Chúa, nhưng lòng khép kín thì không đón nhận được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/016.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "đây chỉ là một điều kiện, một thái độ chuẩn bị",
+       "sha256": "27a25e359860b343410e5edf1a887c91ef3c0c49218c1747eda708b661f3c958",
+       "bam_dong": "2528204f6e062b6c5fef9b830ea36c7a9b4e8092"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2838-2845",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đọc kinh Lạy Cha cách ý thức",
+     "giai_thich": "Mỗi lần đọc “như chúng con cũng tha”, ta xin Chúa khả năng làm điều mình vừa nói.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/077.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hãy ý thức hơn nữa mỗi lần đọc kinh Lạy Cha, để lời cầu nguyện ấy trở nên sự thật trong cuộc đời mình.",
+       "sha256": "3eb9555d98d570559d010ddeca257064684f7e32b21e56b19b2d28c80033308e",
+       "bam_dong": "ccb544a62ed1a96bc08b1fc58585b9ea11c6a86a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/075.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "hết sức thật lòng khi đọc câu",
+       "sha256": "5e1359fbaf98d1a2861145d88be2cd34b447c73b51772f4aac31708232d79363",
+       "bam_dong": "0d10333893023cf87b8701df289ba32163cdf163"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không tha là vô ơn",
+     "giai_thich": "Người đã được tha mà đòi nợ anh em thì quên mất mình vừa nhận gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/023.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "không tha thứ cho người khác, chính là một hành động vô ơn đối với Thiên Chúa",
+       "sha256": "b013413a69321144c09def7edbbac6bdbb28457d8eb2ea9b4053d852f8760f51",
+       "bam_dong": "54cc010cc02663993999632ba037958d138abef4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca 28 và lời kết dụ ngôn cùng gắn việc được tha với việc biết tha, đúng như kinh Lạy Cha.",
+   "su_diep": "Xin được tha thì cũng mở lòng mà tha.",
+   "ap_dung": [
+    "Trước khi đọc kinh Lạy Cha trong lễ, mỗi người nghĩ đến một người mình còn chưa tha.",
+    "Tha thứ không buộc người bị tổn thương phải tiếp tục chịu bạo hành; khi cần, hãy tìm sự bảo vệ và nâng đỡ."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Bảy mươi lần bảy: bỏ đếm và cắt vòng trả đũa",
+   "chu_de": "Tha thứ trong đời thường",
+   "loi_chua_nen": {
+    "ref": "Mt 18, 21-35",
+    "doan": "gospel",
+    "trich": "Thầy không bảo con phải tha đến bảy lần, nhưng đến bảy mươi lần bảy."
+   },
+   "luan_de": "Câu trả lời cho ông Phêrô được đưa vào những va chạm hằng ngày của gia đình và cộng đoàn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng đặt mức tối đa",
+     "giai_thich": "Bảy mươi lần bảy không phải phép tính, mà là lời mời tha luôn mãi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/093.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "không thể đặt ra mức độ tối đa cho lòng quảng đại tha thứ",
+       "sha256": "b3227902a8cd8b68dd9891b0577a798dac5790ce6954a035be03ac773eed291f",
+       "bam_dong": "7afae2516245bddb21f79e7089ede10364c02ac5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/003-tach-03.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không tính toán là bao nhiêu lần",
+       "sha256": "74b1182f21bb56520ee37678efff417d7b9a8737324983578b201c847fd956a1",
+       "bam_dong": "77c84dd4c1f1b4c7165c6d179ade9fe42779b20a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bẻ gãy vòng hận thù",
+     "giai_thich": "Trả đũa sinh trả đũa; một người chịu dừng lại thì vòng ấy đứt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/091.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta bẻ gãy cái vòng tròn luẩn quẩn",
+       "sha256": "a775bbf3fb459cd3f9e5eb193027606c0832f672a886321b2c6a8eb3036cc397",
+       "bam_dong": "0792b0f7bb6aacc7a20e013fcd07db26cf63f313"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/075.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Hãy tha ( thì sẽ được tha lại",
+       "sha256": "5e1359fbaf98d1a2861145d88be2cd34b447c73b51772f4aac31708232d79363",
+       "bam_dong": "fae7ed891b5436b9cb8385f99b17abd4d2d80007"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhớ đến điều sau hết",
+     "giai_thich": "Nghĩ tới cái chết giúp ta thấy nhiều cuộc ăn thua thật nhỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 27, 33 – 28, 9",
+       "doan": "firstReading",
+       "trich": "hãy nhớ đến sự hư nát và sự chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/075.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "những con người đã một thời ăn thua đủ với nhau nay đều nằm cạnh nhau",
+       "sha256": "5e1359fbaf98d1a2861145d88be2cd34b447c73b51772f4aac31708232d79363",
+       "bam_dong": "2f4e3017b43a078d382dc0ec3c445aedf7aa52dc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tập từ chuyện nhỏ và cầu nguyện",
+     "giai_thich": "Một lời thiếu tế nhị, một cử chỉ vô ý là bài tập hằng ngày; vết thương lớn cần ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/084.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Ta tập tha thứ trong những điều nhỏ trước",
+       "sha256": "43916cd61dc94f96ced9146b1423ca755c55243c0354d538533f283715827a42",
+       "bam_dong": "343b2edd1b64b2ee50bee099a72ee8c519c63538"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/014.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "không thể có sự tha thứ nếu không đi kèm theo sự cầu nguyện",
+       "sha256": "a4dd45fea3cfaadb8c5b8188ed44daf551948518d52193fa6da87bc8b278e7c4",
+       "bam_dong": "6c03f298379095f76ac2da48afbd96e674bc1a1e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Huấn Ca bảo nhớ đến điều sau hết để chấm dứt hận thù; Tin Mừng bảo tha đến bảy mươi lần bảy.",
+   "su_diep": "Đừng đếm, đừng trả đũa; tập tha mỗi ngày với ơn Chúa.",
+   "ap_dung": [
+    "Trong tuần, chọn một chuyện nhỏ còn để bụng và chủ động bỏ qua, không nhắc lại.",
+    "Mỗi tối cầu nguyện cho người vừa làm mình phiền lòng."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chúng ta thuộc về Chúa, nên được xây thành cộng đoàn biết tha",
+   "chu_de": "Cộng đoàn thuộc về Chúa",
+   "loi_chua_nen": {
+    "ref": "Rm 14, 7-9",
+    "doan": "secondReading",
+    "trich": "dù sống hay chết, chúng ta đều thuộc về Chúa"
+   },
+   "luan_de": "Bài đọc II cho sự tha thứ một nền móng: không ai sống cho riêng mình. Thiên Chúa tỏ vinh quang khi thông ban lòng nhân hậu và cho ta chia sẻ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ai là một hòn đảo",
+     "giai_thich": "Cùng thuộc về Đức Kitô, ta liên đới với anh em và nhìn yếu đuối của họ như của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 14, 7-9",
+       "doan": "secondReading",
+       "trich": "không ai trong anh em được sống cho mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/083.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Không ai là một hòn đảo.",
+       "sha256": "522d6e3f70fa47fd2c523cf8ab3b67f14a379f6c259043e617c3e74131a37892",
+       "bam_dong": "533de224a5622855182e8fb512cf3bcc06d561ef"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/078.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "khi đó chúng ta mới có khả năng để \"bỏ qua điều sai trái cho kẻ khác\"",
+       "sha256": "0380db70c6dffe6303919d76fe221a8ae2f5690660b5a95520a622a019e2e7c8",
+       "bam_dong": "763587bece527bc756b8a5da3302df9c1d87129d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "294",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha thứ là xi măng của cộng đoàn",
+     "giai_thich": "Hiệp nhất không tự nhiên mà có; nó lớn lên từ hoà giải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/074.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nó là chất xi măng xây dựng cộng đoàn",
+       "sha256": "d5f91d8cca786ca6ce9a8ef0b683e21e1ce5c706645fb2be421fb341ff06c050",
+       "bam_dong": "5cb4043e2404de99a61deae034f54ff8f89cc888"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "294",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn tha nhận được phải chảy tiếp",
+     "giai_thich": "Giữ lòng nhân hậu cho riêng mình thì nó thành ao tù; chia sẻ mới sinh hoa trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/094.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Họ không có quyền đắp đập be bờ để ngăn dòng nước",
+       "sha256": "9c64fb0c820ad230de3126ff1df064c3eed80692ca7657151703fea30460e9e9",
+       "bam_dong": "7010f5ec42b7aa8854573037bbe165fa31e9f995"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/091.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "ơn tha thứ giữ cho mình là ơn tha thứ rỗng tuếch",
+       "sha256": "a775bbf3fb459cd3f9e5eb193027606c0832f672a886321b2c6a8eb3036cc397",
+       "bam_dong": "50685fc8b4d1113af15c6e99e24d1aa940b5a434"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sức mạnh từ bàn tiệc Thánh Thể",
+     "giai_thich": "Từ bàn thờ, Chúa Thánh Thần ban sức để ta ra đi làm hoà.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/078.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "để sai họ ra đi kiến tạo một thế giới an bình",
+       "sha256": "0380db70c6dffe6303919d76fe221a8ae2f5690660b5a95520a622a019e2e7c8",
+       "bam_dong": "9c7434fc0a14ed1229727e5510968e929b4527f8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5240-A/074.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Làm sao tham dự mầu nhiệm Thánh Thể nếu ta không biết tha thứ.",
+       "sha256": "d5f91d8cca786ca6ce9a8ef0b683e21e1ce5c706645fb2be421fb341ff06c050",
+       "bam_dong": "e06f0d880b774240b51ad12e03f27e2b2219a974"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thư Rôma nói ta sống và chết đều thuộc về Chúa; Tin Mừng cho thấy những người cùng một chủ phải thương nhau như mình đã được thương.",
+   "su_diep": "Cùng thuộc về Chúa, ta xây cộng đoàn bằng tha thứ.",
+   "ap_dung": [
+    "Trao bình an trong lễ như một cam kết làm hoà thật với người mình đang xa cách.",
+    "Trong cộng đoàn, chủ động đến với một người đang bị để ngoài lề vì lỗi cũ."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5240-A/loi-chua.json",
+  "sha256": "eb68319b5c83873affba53ef7b84195f9d4ac5f3ad27ba78af45a8c8be84e143",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 63,
+  "so_doc_lap": 51,
+  "van_tay": "95a3032cda6c9ff2827a3fa297baf9e7c770892e556fa40b2622d86e36ce5882"
+ },
+ "van_tay_nguon": "7219b3e1bfc53ec1b987c27a10b8cb41e764b199c4728e1bc92b64f2ff7a14c8",
+ "ghi_luc": "2026-12-28T00:31:31.839Z"
+}

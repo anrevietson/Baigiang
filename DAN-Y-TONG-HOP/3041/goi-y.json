@@ -1,0 +1,450 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3041",
+ "celebrationCode": "3041",
+ "ten_le": "Thứ Hai tuần IV Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3041/027.md",
+   "ly_do": "Chỉ một câu tóm Tin Mừng"
+  },
+  {
+   "duong_dan": "3041/032.md",
+   "ly_do": "Bản trùng của 025"
+  },
+  {
+   "duong_dan": "3041/042.md",
+   "ly_do": "Bản trùng của 045"
+  },
+  {
+   "duong_dan": "3041/046.md",
+   "ly_do": "Phần lớn trùng 045"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 24 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ông cứ về đi",
+   "chu_de": "Đức tin trưởng thành dựa trên lời Chúa và lên đường trước khi thấy kết quả.",
+   "loi_chua_nen": {
+    "ref": "Ga 4,50",
+    "doan": "gospel",
+    "trich": "Ông tin lời Chúa Giê-su nói và trở về"
+   },
+   "luan_de": "Viên quan xin Chúa xuống tận nhà, nhưng chỉ nhận được một lời. Ông cầm lấy lời ấy mà về, và đức tin lớn lên trên đường.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bỏ tự ái mà đến",
+     "giai_thich": "Chức quyền không ngăn người cha đi tìm một bác thợ làng quê; nghe lời trách cũng không bỏ về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "ông quan này dẹp bỏ sự kiêu hãnh của mình",
+       "sha256": "2826bf27d4d234ada18f76842cd84af7530b4dc9a9d0736220a19a920e87190e",
+       "bam_dong": "9ffda9a1770addb38af10f8b7b4c176d56836369"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời trước, dấu sau",
+     "giai_thich": "Chúa muốn một lòng tin không đặt điều kiện, không đòi giấy bảo đảm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 4,48",
+       "doan": "gospel",
+       "trich": "Nếu các ông không thấy những phép lạ và những việc phi thường, hẳn các ông sẽ không tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/044.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức tin đích thực thì “lên đường”",
+       "sha256": "7a3a4bfdb323ca0b56e99e0d2c9003410609495f6a7cdc15d6f41563c018bc24",
+       "bam_dong": "5ec872695f2261091bef9235c598ee0f6124bfd9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Without prior signs, the royal official put his trust in the word of Jesus.",
+       "sha256": "c34623c13eae62e5fc4c43c1da314b275bd71c42d4b90d8b6565b0e41c800790",
+       "bam_dong": "852d501c47968e5ad6611ca3401aaa22db6e2078"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đêm tối thanh luyện",
+     "giai_thich": "Cầu nguyện không còn ngọt ngào, dấu lạ không đến: đó có thể là lúc lòng tin được gạn lọc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/043.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thường là đêm tối. Đó là thời gian thanh luyện của đức tin.",
+       "sha256": "6a092bf2736a66552259494c872d4520f29ed8d310148f049010700dbf207a86",
+       "bam_dong": "2f971006b3a4dbb4b35eb473afe4d93f6a5c8877"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Một người tin, cả nhà tin",
+     "giai_thich": "Điều xin được là sức khoẻ cho con; điều được thêm là đức tin cho cả gia đình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 4,53",
+       "doan": "gospel",
+       "trich": "nên ông và toàn thể gia quyến ông đều tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/005.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "đức tin đã lan ra cả gia đình và gia tộc của ông",
+       "sha256": "388e6af7c7c2a249612d172d4b1dd282ede9e71b26e51f5b05e5d8c49b609da0",
+       "bam_dong": "9891c94981a02103a40472602e1bb82c3e1ba978"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tin ở bàn tiệc",
+     "giai_thich": "Lời vừa nghe được trao thành lương thực: ta đón Đấng đã nói “mạnh rồi” trong Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaia hứa một dân không còn than khóc; lời Đức Giêsu ở Ca-na là dấu đầu tiên của lời hứa ấy trong một mái nhà.",
+   "su_diep": "Hãy cầm lấy lời Chúa mà đi, dù chưa thấy gì.",
+   "ap_dung": [
+    "Chọn một câu Lời Chúa và bám vào đó suốt ngày.",
+    "Làm trọn một việc bổn phận mà không đòi dấu hiệu trước."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Trời mới đất mới",
+   "chu_de": "Giữa Mùa Chay, Isaia loan báo niềm vui: Thiên Chúa đang tạo dựng điều mới, và dấu lạ ở Ca-na cho thấy việc ấy đã khởi sự.",
+   "loi_chua_nen": {
+    "ref": "Is 65,17",
+    "doan": "firstReading",
+    "trich": "Này Ta tác tạo trời mới, đất mới"
+   },
+   "luan_de": "Chúa không chỉ vá lại cái cũ. Người đang làm nên một dân vui mừng, và mời ta cộng tác thay vì ngồi tiếc quá khứ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đang làm",
+     "giai_thich": "Tạo dựng không phải chuyện đã xong; người tin quay mặt về phía trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 65,17b",
+       "doan": "firstReading",
+       "trich": "người ta sẽ không còn nhớ lại dĩ vãng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/047.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tính sáng tạo của Chúa không hề tắt.",
+       "sha256": "79981685ec470293284f49a9157752da8540d0ed2cd89c8e6faf4e97a6eb0233",
+       "bam_dong": "90dc17f2c6aa9dd551332a2fc3b44ccf4352275e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/047.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tương lai không bị bít lại.",
+       "sha256": "79981685ec470293284f49a9157752da8540d0ed2cd89c8e6faf4e97a6eb0233",
+       "bam_dong": "7d692fc6fc1c8ba3e7eff94271043a0f51f17511"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui được hứa",
+     "giai_thich": "Lời hứa dành cho người đã qua gian nan; hy vọng ấy ta cần hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 65,19",
+       "doan": "firstReading",
+       "trich": "từ đây người ta sẽ không còn nghe tiếng khóc lóc và than van nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/024.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We surely need this call to cheerfulness in hope today more than when God first delivered this message.",
+       "sha256": "f776523aa0b8426c7edbd4219de679c0ed4745df55eb53759fdc0c8db04b8207",
+       "bam_dong": "b38bce6176834391a530c53da7fa37bd3ac38783"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đã khởi sự nơi một đứa trẻ",
+     "giai_thich": "Cơn sốt lui là dấu Nước Thiên Chúa đang đến, nơi sự chết không có tiếng cuối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/043.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "chúng tỏ rằng Nước Thiên Chúa đã khởi sự",
+       "sha256": "6a092bf2736a66552259494c872d4520f29ed8d310148f049010700dbf207a86",
+       "bam_dong": "ac583b4570da253153b11ed4e3f1295e9832f41a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/045.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu bắt đầu thực hiện điều mà Isaia tiên báo.",
+       "sha256": "5a1db24c5f27c1b2a871ba8fc83a0c8a19ae724e6396df9c3bb0b2afb2e16ae1",
+       "bam_dong": "d5ebbc75373fcce6180fb07df1f04c2915e4e29f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sự sống mới đẩy lùi cái cũ",
+     "giai_thich": "Như lá khô rụng khi nhựa mới lên, tật cũ nhường chỗ khi ta ở gần Đức Ki-tô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/045.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "khi sự sống mới của đức Kitô nảy nở trong đời sống, ta sẽ mau thăng tiến trên đường đạo đức",
+       "sha256": "5a1db24c5f27c1b2a871ba8fc83a0c8a19ae724e6396df9c3bb0b2afb2e16ae1",
+       "bam_dong": "9ce12898f90a60b5a272e3891277b33084ef1798"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng quên người còn khổ",
+     "giai_thich": "Vui vì lời hứa thì phải cầu và góp tay cho người chưa thấy gì của lời hứa ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/043.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "những người đang đau khổ, thiếu nước uống, không có trái cây",
+       "sha256": "6a092bf2736a66552259494c872d4520f29ed8d310148f049010700dbf207a86",
+       "bam_dong": "b4601c84a5bdd51b38482077b633d80a26e07490"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/047.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "xin hãy ban cho những người bị thương tích được sự phấn khởi này",
+       "sha256": "79981685ec470293284f49a9157752da8540d0ed2cd89c8e6faf4e97a6eb0233",
+       "bam_dong": "b6e02aa9ccf0e77f66f85fbf57d21d6f90763868"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca tạ ơn vì được giải thoát: “chiều hôm lệ rơi, sáng mai hoan hỉ”, cùng một chuyển động với Isaia và nhà viên quan.",
+   "su_diep": "Chúa còn đang tạo dựng: đừng đóng sổ đời mình hay đời ai.",
+   "ap_dung": [
+    "Tạ ơn vì một điều mới Chúa đã làm trong đời mình.",
+    "Nâng đỡ cụ thể một người đang chán nản."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người cha và đứa con đau",
+   "chu_de": "Nỗi lo cho người thân có thể thành con đường đưa ta đến gần Chúa hơn.",
+   "loi_chua_nen": {
+    "ref": "Ga 4,49",
+    "doan": "gospel",
+    "trich": "xin Ngài xuống trước khi con tôi chết"
+   },
+   "luan_de": "Chúa không chê lời cầu bật ra từ lo sợ. Người đón lấy và dẫn đi xa hơn điều ta xin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đau khổ là ngã rẽ",
+     "giai_thich": "Cùng một thử thách có thể đẩy người ta đến oán trách hoặc phó thác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/004.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đau khổ cũng có thể là khởi điểm của tin yêu phó thác",
+       "sha256": "b2c347882210c22d13e750de59200e3a11f37f448c2d6bc0346e8d0f1b4a2a33",
+       "bam_dong": "a5ef6f3113aab22d1a6eae8b934efbe413a3f0d3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được hơn điều xin",
+     "giai_thich": "Không phải lúc nào cũng theo ý ta, nhưng Chúa luôn trao cái quan trọng hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/044.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "luôn luôn bằng cách ban cho ta cái gì hệ trọng hơn",
+       "sha256": "7a3a4bfdb323ca0b56e99e0d2c9003410609495f6a7cdc15d6f41563c018bc24",
+       "bam_dong": "66a56fea3dcca3bdec3917c64e12436916926501"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không còn khoảng cách",
+     "giai_thich": "Từ Ca-na đến Ca-phác-na-um đường xa, lời Chúa vẫn tới. Cái ngăn ta với Người là tội, và đức tin mở lối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Đức tin đã có khả năng san bằng khoảng cách không gian",
+       "sha256": "a85d5ccceab5e52a4dcc27b129eb8787abfa7bdb3250701a5ad9f56bf46c8bba",
+       "bam_dong": "12459d41208ac4265bd0ffbccf99dcf3ec406a5e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "xóa bỏ được tội lỗi, là san bằng được ngăn cách giữa ta với Chúa",
+       "sha256": "a85d5ccceab5e52a4dcc27b129eb8787abfa7bdb3250701a5ad9f56bf46c8bba",
+       "bam_dong": "b4934eeffa3f1f5a9a3c4e8ce405dfe008024e24"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nên người nâng đỡ",
+     "giai_thich": "Đã được an ủi thì đến lượt mình thăm hỏi, an ủi người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3041/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "cơ hội cho chúng ta được dịp an ủi, nâng đỡ, khuyến khích",
+       "sha256": "58d10ca0c0ec7cad1a2ef4dd2d9464445af2c40604ec69477c24ab1cd05b3d5f",
+       "bam_dong": "e0bda4c0ee2096abbc74be73d1eecbb217219104"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca: Chúa đưa linh hồn thoát Âm phủ — lời của người cha khi thấy con sống.",
+   "su_diep": "Đem người thân đang đau đến với Chúa, và để Người lớn lên trong lòng tin của mình.",
+   "ap_dung": [
+    "Cầu nguyện đích danh cho một người bệnh.",
+    "Gọi hoặc đến thăm gia đình đang có người đau."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3041/loi-chua.json",
+  "sha256": "e8d262797abceb73e095610e49e4fed333db7529f2da7d9226942be15c17743b",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 24,
+  "so_doc_lap": 22,
+  "van_tay": "0fa55b9038a9c796c3ea80e0d9588c49512ef0ae916b75b3684b42a8b087820f"
+ },
+ "van_tay_nguon": "e5f85f631372ee1fd4da32ba8f8d64a085d610f9dda6a776b9989aabb8b1b76a",
+ "ghi_luc": "2026-12-11T02:51:36.242Z"
+}

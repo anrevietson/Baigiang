@@ -1,0 +1,801 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5310-A",
+ "celebrationCode": "5310",
+ "ten_le": "Chúa Nhật XXXI Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5310-A/002.md",
+   "ly_do": "Trùng 95% với 078."
+  },
+  {
+   "duong_dan": "5310-A/012.md",
+   "ly_do": "Trùng 93% với 075."
+  },
+  {
+   "duong_dan": "5310-A/014.md",
+   "ly_do": "Trùng 99% với 084."
+  },
+  {
+   "duong_dan": "5310-A/036.md",
+   "ly_do": "Bài lễ cầu cho các đẳng, lệch bài đọc."
+  },
+  {
+   "duong_dan": "5310-A/055.md",
+   "ly_do": "Trùng 93% với 078."
+  },
+  {
+   "duong_dan": "5310-A/056.md",
+   "ly_do": "Trùng 95% với 005."
+  },
+  {
+   "duong_dan": "5310-A/073.md",
+   "ly_do": "Chỉ chú giải bối cảnh, ít triển khai."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Thừa tác vụ là phục vụ: đời sống làm chứng cho lời rao giảng",
+   "chu_de": "Phục vụ và chứng tá",
+   "loi_chua_nen": {
+    "ref": "Mt 23, 1-12",
+    "doan": "gospel",
+    "trich": "vì họ nói mà không làm"
+   },
+   "luan_de": "Đức Giêsu không bác bỏ việc giảng dạy, nhưng đòi người dạy phải sống điều mình dạy và phục vụ trong khiêm tốn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đời sống là lời chứng đầu tiên",
+     "giai_thich": "Lời rao giảng chỉ đáng tin khi được sống; ai cũng được mời làm chứng bằng nếp sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 23, 1-12",
+       "doan": "gospel",
+       "trich": "vì họ nói mà không làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/090.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "phải phục vụ bằng nếp sống của mình hơn là dạy dỗ và thuyết giảng",
+       "sha256": "acd7442bf9a526674bb78b0554cc8fb16f260754f8b97ff194727cb7e91af0d7",
+       "bam_dong": "5e534e3cbfc8951c2b64d4f1b4cca39fecccb3e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/004.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Chính việc làm minh chứng đạo thật",
+       "sha256": "8391f8ba3928755cc075ff4a2ac0827843e50b6f48c41fa2a55beb5bd56d23e8",
+       "bam_dong": "75f0a5543196cd665b9e5f493b4d5389f31d4883"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2044",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chức vụ được trao để phục vụ",
+     "giai_thich": "Cha, thầy, người lãnh đạo là những bổn phận phục vụ, không phải chức tước để người khác hầu mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 23, 1-12",
+       "doan": "gospel",
+       "trich": "Trong các ngươi ai quyền thế hơn sẽ là người phục vụ các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/067.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Lãnh đạo theo ý nghĩa của Chúa Ki-tô là phục vụ",
+       "sha256": "383a58a5c6314dd1dcd351a6de75e11b3a6f279dd74e48ea7a6a6c3614ad6dc3",
+       "bam_dong": "ecedf6fff107c5f470508f4f5fd620eb3e904019"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/078.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Mọi chức vụ trong Hội Thánh",
+       "sha256": "1c1bb839f0e3ff018bbd9558daa6867ffbdefa67197f438d46f5cba7e8ae7851",
+       "bam_dong": "ba62b471a2b3dc634431fa4669f1ff5d4740bee6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "876, 1550-1551",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người lãnh đạo cũng mỏng giòn",
+     "giai_thich": "Người được trao chức vụ vẫn là con người, có thể sa vào chính điều Chúa trách; cần tỉnh thức và được nâng đỡ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/067.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "do đó cũng có thể đi vào vết chân của những kinh sư và Pha-ri-sêu",
+       "sha256": "383a58a5c6314dd1dcd351a6de75e11b3a6f279dd74e48ea7a6a6c3614ad6dc3",
+       "bam_dong": "57c2eb0ac28f391b13e833891a566e38e3ef96e7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/057.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Canh tân người khác luôn luôn dễ hơn hoán cải chính mình",
+       "sha256": "d2cec8b252e75fb41b0493053aa39ceeb5f71bc62b2fb5fe4668a06e599f2189",
+       "bam_dong": "abc0edee12be8b121a5f26cae2d26488b3bf2001"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "876, 1550-1551",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện cho các mục tử",
+     "giai_thich": "Cộng đoàn không chỉ phê bình mà còn cầu nguyện và giúp đỡ người phục vụ mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/067.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Hãy cầu nguyện, giúp đỡ những người được Giáo Hội tuyển chọn đặc biệt",
+       "sha256": "383a58a5c6314dd1dcd351a6de75e11b3a6f279dd74e48ea7a6a6c3614ad6dc3",
+       "bam_dong": "765c57aa4709a48d04fcc54b066753fe9f8ae28f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/089.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Ðây là cơ hội tốt để chúng ta tuyên dương những ai đã dạy dỗ đức tin",
+       "sha256": "289d16833d44a182f6176272170b6efbfea6dbf71dc7c8f2a164eb082c0c9391",
+       "bam_dong": "081e01104e7fb2c88f439be43861d87020650685"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "876, 1550-1551",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đời sống của tôi đang giúp hay đang cản người khác tin điều tôi nói?",
+   "su_diep": "Được trao trách nhiệm là được sai đi phục vụ bằng chính đời sống.",
+   "ap_dung": [
+    "Chọn một điều mình hay khuyên người khác và tự làm trước trong tuần này.",
+    "Cầu nguyện đích danh cho một mục tử hoặc giáo lý viên.",
+    "Làm một việc phục vụ không ai biết."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nói và làm: tấm gương để soi mình, không để xét người",
+   "chu_de": "Sống thật",
+   "loi_chua_nen": {
+    "ref": "Mt 23, 1-12",
+    "doan": "gospel",
+    "trich": "Mọi công việc họ làm đều có ý cho người ta thấy"
+   },
+   "luan_de": "Nghe lời Chúa trách người Pharisêu, điều đầu tiên là xét mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Xét mình trước khi xét người",
+     "giai_thich": "Dễ thấy người Pharisêu ở người khác; môn đệ đích thực nhận ra gốc rễ ấy nơi mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/088.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "bổn phận của chúng ta là xét mình chứ không phải xét người",
+       "sha256": "cc42f891a3ebba29f5f7350deee5f4eaf61d97461561f4f079603f477e3f338b",
+       "bam_dong": "a3c766af1105a2b0a055d055477845d0e65d1bc1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/061.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Bức tranh Chúa Giêsu vẽ cho họ là một tấm gương",
+       "sha256": "e4328b36c2b8bcb2738f4e48d870090b99e3d4d2d79a76b91af7731dc5bfeb5a",
+       "bam_dong": "3c4e1a1bcf8382da2934f1d09bd1b9481f518e43"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bề ngoài không thay được nội tâm",
+     "giai_thich": "Vỏ đạo đức đẹp mà bên trong trống rỗng; niềm vui đến khi sống thật với mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 23, 1-12",
+       "doan": "gospel",
+       "trich": "Mọi công việc họ làm đều có ý cho người ta thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/060.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Bổn phận lớn nhất của chúng ta là cố làm cho đời sống chúng ta thích nghi với niềm tin của mình",
+       "sha256": "e462eba5f52e450908682543c337900b59f6aca933aff43788a0ca58bdebfa83",
+       "bam_dong": "5f1c5d91c0923a7481d89db5aa09e778240a0b53"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/079.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "thì những gì họ đang làm đều trở nên vô nghĩa đối với Chúa",
+       "sha256": "326fe7195fa30efc0afb687e32de9a1f27ac687ebba0730b2ceb91f324b62a29",
+       "bam_dong": "50b4442bac2201f08c2e4e54711edfbfff11c500"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống dưới cái nhìn của Chúa",
+     "giai_thich": "Che được mắt người đời nhưng không che được Chúa; làm việc gì cũng vì muốn đẹp lòng Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/092.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "nhưng ta có thể qua mắt được Thiên Chúa không",
+       "sha256": "1009767c354ff96d9a2f3d34476857d90ae401110877c0eaf28a8552d1285734",
+       "bam_dong": "9ee026213d5bd59e11bbeffe7315ad1058e991db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/005.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "hãy cố gắng luôn sống dưới cái nhìn của Chúa",
+       "sha256": "7e68b23a80f18ee2793a953012f32188d6fb531fa8c2f8daf0735ffe26fc6fb5",
+       "bam_dong": "da221f0563a4af0c97305dea18210b4c0055e5bd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu bằng một việc cụ thể",
+     "giai_thich": "Giữa lời nói và việc làm luôn có khoảng cách; thu hẹp nó bằng việc làm nhỏ mà thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/083.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "tận tậm phục vụ một việc thật tốt cho Gia đình và Giáo xứ",
+       "sha256": "39be5d365519741de8f00a75284ed1dcd92f480fb433bb9f5b121d9f297d5449",
+       "bam_dong": "402b0f6e843587e3758fa22c083c912e0143af3f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/059.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nếu chúng ta làm những gì chúng ta nói",
+       "sha256": "1fe0f8d77c4b2b7df5b8f5cc928b8da930a62185323ca56296c663e687bbfb06",
+       "bam_dong": "d24b4bd2bf0ff26359d41d70eb5cba0422f1130f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Việc đạo đức nào của tôi đang cần người khác nhìn thấy?",
+   "su_diep": "Chúa nhìn vào lòng; hãy sống trước mặt Người.",
+   "ap_dung": [
+    "Xét mình mỗi tối: hôm nay lời và việc của tôi khớp nhau ở đâu?",
+    "Làm một việc lành kín đáo.",
+    "Xin lỗi một người khi mình nói mà không giữ."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chỉ có một Cha, một Thầy: tất cả là anh em",
+   "chu_de": "Tình huynh đệ",
+   "loi_chua_nen": {
+    "ref": "Mt 23, 1-12",
+    "doan": "gospel",
+    "trich": "các ngươi chỉ có một Thầy, còn tất cả các ngươi đều là anh em với nhau"
+   },
+   "luan_de": "Lời Chúa về danh xưng mời ta đặt lại mọi tương quan dưới Thiên Chúa là Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỉ một Cha trên trời",
+     "giai_thich": "Mọi tình phụ tử dưới đất chỉ là tham dự vào tình Cha trên trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ml 1, 14b – 2, 2b. 8-10",
+       "doan": "firstReading",
+       "trich": "Chớ thì mỗi người chúng ta không có một người cha sao?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/075.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Cha dưới đất chỉ là cha tạm thời tham dự vào quyền phép Cha trên trời",
+       "sha256": "8ff323923489077265728953e61babe0c638a259bb831fc3769ab3d3f523e66b",
+       "bam_dong": "5f9fbb05a76176ccd939a0097b227c318f7460b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/082.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Chỉ có một chức vị Cha chân thật là Thiên Chúa",
+       "sha256": "a3421c4f3f895c75c4a4041c90faeb043f2c488afad72fa439b354359521836a",
+       "bam_dong": "f3ebb3679d235b968b34e87b09b123066123d3b3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vấn đề không ở danh xưng",
+     "giai_thich": "Chúa không xoá mọi danh xưng nhưng đòi người mang danh sống đúng và đừng che khuất Đấng duy nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/081.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "làm sao để sống đúng với danh xưng của mình",
+       "sha256": "719d3e32836d0bc26ac27b3ea6b480a8df91b33e27453e60825562400e413424",
+       "bam_dong": "10e6fb0062ba8d1fda137ae248c37dab69408977"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/078.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "không bao giờ được phép che khuất tính cách là con một Cha duy nhất",
+       "sha256": "1c1bb839f0e3ff018bbd9558daa6867ffbdefa67197f438d46f5cba7e8ae7851",
+       "bam_dong": "3367de7a0ba92aad0d2d40ecac01e58c8ee7c664"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình đẳng trong cùng một nhà",
+     "giai_thich": "Con một Cha nên là anh em; hiểu biết, địa vị chỉ có nghĩa khi phục vụ anh em.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 23, 1-12",
+       "doan": "gospel",
+       "trich": "còn tất cả các ngươi đều là anh em với nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/091.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Những điều này chỉ có ý nghĩa một khi chúng ta đem sử dụng để phục vụ người khác",
+       "sha256": "81279b42e56eea4625d567359743b4763e589f56bfd81a250025886d05b725eb",
+       "bam_dong": "87f77ef6044d0e720ddc9a5d23c3c1eb9503b710"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/076.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "đều ngang nhau trước mặt Chúa",
+       "sha256": "43454810a1ce08c192a14dcfd11c46e3fb74a409b3ee4639daa88699487eec78",
+       "bam_dong": "0e2e8b16b0119dde6713fad8801df3938f56b596"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dẫn người ta đến với Thầy",
+     "giai_thich": "Người dạy thành công khi giúp người khác gặp gỡ Chúa chứ không lệ thuộc vào mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/057.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "một người dạy giáo lý chỉ đạt được mục đích khi dẫn đưa người học giáo lý đến kinh nguyện cá nhân",
+       "sha256": "d2cec8b252e75fb41b0493053aa39ceeb5f71bc62b2fb5fe4668a06e599f2189",
+       "bam_dong": "a132aa47a56ec3d20db550a083f56d5df459f1f8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/016.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Làm sao để mọi người nhận ra không phải ta lãnh đạo",
+       "sha256": "66596eaf2c635c426342a907636f4bdcf19be8b266dd6385c77813e56231637a",
+       "bam_dong": "3bc9bcdbaa267c4a9ab1e6b1b937c7311223e6a3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đối xử với người dưới quyền như anh em hay như thuộc hạ?",
+   "su_diep": "Một Cha, một Thầy: không ai đứng trên anh em mình.",
+   "ap_dung": [
+    "Đọc kinh Lạy Cha chậm, nhớ đến người mình khó ưa.",
+    "Hỏi ý kiến một người mình thường bỏ qua.",
+    "Giúp một người tự cầu nguyện thay vì chỉ nghe mình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Như người mẹ: phục vụ bằng cả tấm lòng",
+   "chu_de": "Gương thánh Phaolô",
+   "loi_chua_nen": {
+    "ref": "1 Tx 2, 7b-9, 13",
+    "doan": "secondReading",
+    "trich": "Như người vú nuôi nâng niu con cái mình thế nào"
+   },
+   "luan_de": "Trái với cách lãnh đạo áp đặt, thánh Phaolô trao cả Tin Mừng lẫn mạng sống mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dịu dàng, không tìm quyền lợi",
+     "giai_thich": "Phaolô có quyền đòi trọng đãi nhưng tự nguyện cư xử dịu dàng như mẹ.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 2, 7b-9, 13",
+       "doan": "secondReading",
+       "trich": "Như người vú nuôi nâng niu con cái mình thế nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/066.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ở đây rõ ràng thánh Phao-lô đã noi gương Thầy mình",
+       "sha256": "1f4e266dd64704f57745403829cb802fd4b2f49ebf9065198cdcdda0038b6283",
+       "bam_dong": "2df88ed0e0fd4be76a5120588d7c506ca732d23c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/066.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhưng ngài không sử dụng quyền lợi ấy",
+       "sha256": "1f4e266dd64704f57745403829cb802fd4b2f49ebf9065198cdcdda0038b6283",
+       "bam_dong": "a2f85838fef7089795cb1bbe7b937dceca257d8e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trao cả mạng sống, không thành gánh nặng",
+     "giai_thich": "Người tông đồ làm việc ngày đêm để khỏi phiền ai và hiến chính đời mình.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 2, 7b-9, 13",
+       "doan": "secondReading",
+       "trich": "không những Tin Mừng của Thiên Chúa, mà còn cả mạng sống chúng tôi nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/062.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "mà còn thấy rõ sự cống hiến chính sự sống của Ngài cho họ",
+       "sha256": "eadb1bd0caec5d01bfb101f84665ae7c186cb0e04b23ccc65e95092a239fcc38",
+       "bam_dong": "b2a853a52b00b5f8f267a66d603bf95e897df2a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/077.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người Tông đồ trao phó Tin Mừng và cả mạng sống",
+       "sha256": "c1f65a39becaec30b82f787bfe5daaf4d4e47294f39f4032df7c31fc23908be5",
+       "bam_dong": "1c6916f95bbd111da907a1bbf9e5012edad50076"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm để đẹp lòng Chúa, không đợi ơn đáp",
+     "giai_thich": "Phaolô không đòi cám ơn mà tạ ơn Thiên Chúa vì Lời đã tác động.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tx 2, 7b-9, 13",
+       "doan": "secondReading",
+       "trich": "anh em đã nhận lãnh lời ấy không phải như lời của người phàm, mà như lời Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/066.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ngài đã hướng về Ðấng là nguồn gốc quyền bính",
+       "sha256": "1f4e266dd64704f57745403829cb802fd4b2f49ebf9065198cdcdda0038b6283",
+       "bam_dong": "0e69d8973f852aca8094ea46eadd555a67c6ef49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/066.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "mục đích tối hậu của tất cả những gì chúng ta làm",
+       "sha256": "1f4e266dd64704f57745403829cb802fd4b2f49ebf9065198cdcdda0038b6283",
+       "bam_dong": "4748f946491049d670cc47ce002b8a1bd86db1eb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khi phục vụ mà không được biết ơn, tôi còn tiếp tục không?",
+   "su_diep": "Phục vụ như mẹ chăm con: cho đi mà không tính toán.",
+   "ap_dung": [
+    "Chăm sóc một người trong nhà mà không chờ cám ơn.",
+    "Tạ ơn Chúa vì một điều tốt nơi người mình phục vụ.",
+    "Đổi một lời ra lệnh thành một lời đề nghị dịu dàng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Hạ mình xuống: con đường của người môn đệ",
+   "chu_de": "Khiêm nhường",
+   "loi_chua_nen": {
+    "ref": "Mt 23, 1-12",
+    "doan": "gospel",
+    "trich": "“Hễ ai tự nhắc mình lên, sẽ bị hạ xuống, và ai tự hạ mình xuống, sẽ được nâng lên”"
+   },
+   "luan_de": "Khiêm nhường là nhìn đúng chỗ đứng của mình trước Chúa và anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cái tôi càng lớn, lòng càng trống",
+     "giai_thich": "Quan trọng hoá bản thân làm mất chỗ cho sự sống của Chúa và làm hỏng cả việc tốt.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 130, 1. 2. 3",
+       "doan": "psalms",
+       "trich": "Lạy Chúa, lòng con không tự đắc, và mắt con chẳng liếc nhìn cao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/016.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "ta càng quan trọng hóa «cái tôi» của mình thì tâm linh ta càng trống rỗng Thiên Chúa",
+       "sha256": "66596eaf2c635c426342a907636f4bdcf19be8b266dd6385c77813e56231637a",
+       "bam_dong": "5673948ba56594fa01d227e82f6972f1e7424588"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/084.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "tinh thần «phình to bản ngã» ấy làm hỏng tất cả",
+       "sha256": "6ab8cadc019f99ad7e6062b25082a3d01fdd06c24c6cb4daa06f1e2fccc25c9c",
+       "bam_dong": "3be8b5b0bd1946914d5487b33104924268ef147e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường là chân nhận sự thật",
+     "giai_thich": "Không tự tôn cũng không tự ti: nhận mình đúng như mình là và tôn trọng người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 130, 1. 2. 3",
+       "doan": "psalms",
+       "trich": "Như trẻ thơ sống trong lòng thân mẫu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "giữ đúng tương quan, liên hệ giữa mình và mọi người",
+       "sha256": "f8965db44dc00c066bb76bf9faded2c0a29b5c891d7672d99c6c73615f3c2178",
+       "bam_dong": "42b8d3c520d6961d088a63eda09f4fee0be5c732"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/084.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "không gì ta có mà không phải do Ngài ban",
+       "sha256": "6ab8cadc019f99ad7e6062b25082a3d01fdd06c24c6cb4daa06f1e2fccc25c9c",
+       "bam_dong": "d4a144c9bb2057ce176aff894f547edc81af706a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chính Thiên Chúa nâng lên",
+     "giai_thich": "Đức Kitô đã chọn chỗ rốt hết và được tôn vinh; ai theo Người cũng được Cha nâng lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 23, 1-12",
+       "doan": "gospel",
+       "trich": "“Hễ ai tự nhắc mình lên, sẽ bị hạ xuống, và ai tự hạ mình xuống, sẽ được nâng lên”"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/076.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "kẻ hạ xuống và nâng lên là chính Thiên Chúa",
+       "sha256": "43454810a1ce08c192a14dcfd11c46e3fb74a409b3ee4639daa88699487eec78",
+       "bam_dong": "977aeb5a297ad9418142316b57c4e6a6fa6c8f88"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5310-A/005.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "nhờ Thập giá mà Chúa Giêsu đã mở ra con đường phục sinh vinh quang",
+       "sha256": "7e68b23a80f18ee2793a953012f32188d6fb531fa8c2f8daf0735ffe26fc6fb5",
+       "bam_dong": "671ce7874003cce99672674da27b013e8e2a363c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi phản ứng thế nào khi bị chê hay bị xếp xuống hàng sau?",
+   "su_diep": "Ai tự hạ mình xuống sẽ được Chúa nâng lên.",
+   "ap_dung": [
+    "Đón nhận một lời góp ý mà không cãi.",
+    "Đọc Thánh vịnh 130 trước khi ngủ.",
+    "Nhường một chỗ, một lời khen cho người khác."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5310-A/loi-chua.json",
+  "sha256": "958b7ae59803736c06f145c7bf93397173c02dc2387ddada878554697373177f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 53,
+  "so_doc_lap": 48,
+  "van_tay": "afe8493f09c2816af85b4fcdb03e8eae9df10719b926e97277b00c1712280ffd"
+ },
+ "van_tay_nguon": "2857592a992e7a70e76bd4d66406f967721bbe01912f36a4b87184af995c4bbb",
+ "ghi_luc": "2026-12-29T04:23:03.424Z"
+}

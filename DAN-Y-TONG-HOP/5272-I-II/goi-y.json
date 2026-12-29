@@ -1,0 +1,740 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5272-I-II",
+ "celebrationCode": "5272",
+ "ten_le": "Thứ Ba Tuần XXVII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn. Tin Mừng (Lc 10,38-42) chung cho năm I và II; Bài đọc I khác nhau (năm I: Gn 3,1-10; năm II: Gl 1,13-24). Kho chưa có bài giảng về Gl 1,13-24."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5160-C/001.md",
+   "ly_do": "Bản trùng 95% với 5272-I-II/011.md; trích bản chính"
+  },
+  {
+   "duong_dan": "5272-I-II/022.md",
+   "ly_do": "Bản trùng 95% với 5272-I-II/011.md; trích bản chính"
+  },
+  {
+   "duong_dan": "5272-I-II/023.md",
+   "ly_do": "Trùng một phần 58% với 011.md; trích bản chính"
+  },
+  {
+   "duong_dan": "5272-I-II/027.md",
+   "ly_do": "Chỉ có bản văn Tin Mừng và một đầu đề, không có nội dung suy niệm"
+  },
+  {
+   "duong_dan": "5272-I-II/018.md",
+   "dong": [
+    12,
+    22
+   ],
+   "ly_do": "Nói về nghỉ hè và ngày Chúa nhật, không liên quan bài đọc hôm nay"
+  },
+  {
+   "duong_dan": "5272-I-II/020.md",
+   "dong": [
+    18,
+    18
+   ],
+   "ly_do": "Nói về Bài đọc I Chúa nhật XVI C (Ap-ra-ham), không thuộc ngày này"
+  },
+  {
+   "duong_dan": "5272-I-II/021.md",
+   "dong": [
+    41,
+    42
+   ],
+   "ly_do": "Bài đọc Chúa nhật XVI C, không thuộc ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Maria đã chọn phần tốt nhất”: lắng nghe Lời Chúa trước hết",
+   "chu_de": "Giữa bao lo toan phục vụ, người môn đệ trước hết ngồi nghe Lời Chúa, vì Lời ấy nuôi sống và dẫn đến bàn tiệc Thánh Thể.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,42",
+    "doan": "gospel",
+    "trich": "Maria đã chọn phần tốt nhất và sẽ không bị ai lấy mất"
+   },
+   "luan_de": "Chúa Giêsu không chê việc phục vụ của Matta, nhưng đặt lên hàng đầu điều chỉ một mình Maria đang làm: ngồi nghe Người nói. Bài giảng ngày thường có thể đi từ đó đến bàn tiệc Lời Chúa và Thánh Thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa đề cao lắng nghe, không coi thường phục vụ",
+     "giai_thich": "Cả hai chị em đều yêu mến Chúa theo cách của mình. Chúa không hạ thấp việc đón tiếp của Matta, nhưng chỉ ra việc quan trọng hơn trong đời sống môn đệ là lắng nghe Lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,42",
+       "doan": "gospel",
+       "trich": "Maria đã chọn phần tốt nhất và sẽ không bị ai lấy mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu không có ý coi thường hay không màng đến việc thết đãi phục vụ của Matta, nhưng chỉ muốn đề cao việc quan trọng hơn trong đời sống người môn đệ, đó là lắng nghe lời Chúa",
+       "sha256": "cbb4d78fb62739cd80fddc1fc9440efe5cf0a58667ec44402e5a783214a0de8f",
+       "bam_dong": "dfb704e684184132a812579546f4a3cb4f56dc1c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu chỉ chú trọng đến việc lắng nghe, lời Chúa được đặt trên mọi lo lắng trần thế",
+       "sha256": "c6310190652805dd299935bac276f34855daca3c7701fdfa7c3e490fef2b0cac",
+       "bam_dong": "fcc8ce5bf9b20403136cdbe94518358f92cab741"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Chúa nuôi sống con người",
+     "giai_thich": "Người ta không sống chỉ nhờ bánh mà nhờ mọi lời từ miệng Thiên Chúa. Vì thế lắng nghe không phải là một đặc ân riêng mà là điều thiết yếu của đời sống tín hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 4,4",
+       "qua": {
+        "duong_dan": "5272-I-II/004.md",
+        "dong": [
+         34,
+         34
+        ]
+       }
+      },
+      {
+       "ref": "Ga 6,68",
+       "qua": {
+        "duong_dan": "5272-I-II/004.md",
+        "dong": [
+         34,
+         34
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Lời Chúa đem lại sự sống và hạnh phúc đích thực cho con người",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "d69fe163e921181d335d100935b8bbc4a1cd0931"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "điều quan trọng nhất trong đời sống mình là phải gặp gỡ và sống thân mật với Chúa",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "95b3bcde28edc9ccb8eabb17678540920eada6b9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Điều cần nhất là để Chúa làm gì cho ta",
+     "giai_thich": "Chúa đến nhà Matta và Maria không phải để được phục vụ mà để ban Lời của Người. Người môn đệ trước hết là người nhận lãnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,39",
+       "doan": "gospel",
+       "trich": "Maria ngồi bên chân Chúa mà nghe lời Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Điều cần thiết nhất của người ki-tô hữu không phải là ta cần phải làm gì cho Chúa, nhưng là ta để Chúa làm được gì cho ta",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "52aaf84234206eaee93c594bf20b275c98177619"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chúa Giê-su đến thăm nhà chị em Mác-ta, không phải để được phục vụ, nhưng chính Người đã phục vụ",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "93ca80520b601285db8cc4f2f7b43a9348bebfa8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ bàn tiệc Lời đến bàn tiệc Thánh Thể",
+     "giai_thich": "Theo Kim Chỉ Nam, phần sau của bài giảng chuẩn bị cộng đoàn cử hành Thánh Thể, và bài giảng ngày thường cần ngắn gọn, đúng lúc. Chính Đức Kitô dọn sẵn cho ta bàn tiệc ấy mỗi ngày.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chính đức Kitô vẫn dọn sẵn cho chúng ta một bàn tiệc cao quí, đó là bàn tiệc Thánh Thể",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "f4ea1c7e531521a446c987a8cf36c519f2946fe6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục chính (Kim Chỉ Nam §150). Câu Tung hô (bản chọn: “Phúc thay kẻ lắng nghe và tuân giữ lời Thiên Chúa”) nối thẳng với chủ đề lắng nghe. Năm I: Gn 3,1-10 xem gợi ý 04. Năm II: kho chưa có bài giảng về Gl 1,13-24. Gợi ý này không phải dàn ý chính thức của Kim Chỉ Nam.",
+   "su_diep": "Điều cần nhất không phải là làm thêm cho Chúa, mà là ngồi xuống để Chúa nói với mình.",
+   "ap_dung": [
+    "Dành mười phút mỗi ngày, tắt điện thoại, đọc chậm Tin Mừng của ngày.",
+    "Trước khi rước lễ, xin Chúa cho mình “đôi tai môn đệ”."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày thường; gợi ý này theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hoạt động và chiêm niệm: một nguồn, không đối nghịch",
+   "chu_de": "Chúa không trách việc Matta làm mà trách tâm trạng lo lắng bối rối; hoạt động và cầu nguyện cùng phát xuất từ Lời Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,41",
+    "doan": "gospel",
+    "trich": "con lo lắng bối rối về nhiều chuyện"
+   },
+   "luan_de": "Câu hỏi “làm hay nghe?” là câu hỏi sai. Điều Chúa chữa nơi Matta là sự lo lắng làm mất bình an, và điều Người bảo vệ nơi Maria là mối tương quan sinh ra mọi việc tốt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa trách tâm trạng lo lắng, không trách việc phục vụ",
+     "giai_thich": "Nếu Matta vừa làm vừa giữ được bình an, Chúa sẽ không lên tiếng. Lo lắng bối rối đã biến việc phục vụ thành sự ganh tỵ với em.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,40",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, em con để con hầu hạ một mình mà Thầy không quan tâm sao?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/018.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu không trách chị về các việc chị làm, cho bằng trách chị về tâm trạng",
+       "sha256": "36e741a8ec8ac1dd83b754edac30d8f32c480be4e2dca19ab6d66f556bd79a01",
+       "bam_dong": "aa72f371c0a090679b8224c06b0733ea95a329c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu không có ý định giảm giá trị của việc đón rước Chúa mà Matta đang làm",
+       "sha256": "8ec01ad042c35bb8ac480d58acf50427d38703f8abb51c94f41dd0ef8c7a2885",
+       "bam_dong": "915b80fb67185f3c618cce99f0b83e328db6b41c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hoạt động và chiêm niệm cùng một nguồn",
+     "giai_thich": "Lắng nghe Lời hướng đến hành động, hành động cần được nuôi bằng Lời. Cành nho lìa thân nho thì không sinh hoa trái.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,38",
+       "doan": "gospel",
+       "trich": "có một phụ nữ tên là Martha rước Người vào nhà mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Không có sự đối nghịch giữa hoạt động và chiêm niệm trong đời sống của người Kitô",
+       "sha256": "8ec01ad042c35bb8ac480d58acf50427d38703f8abb51c94f41dd0ef8c7a2885",
+       "bam_dong": "2968abd71f2f1a2c21cd6230dda7ac1db560ecb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/018.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "hai đời sống này phải đi song song với nhau và nâng đơ nhau",
+       "sha256": "36e741a8ec8ac1dd83b754edac30d8f32c480be4e2dca19ab6d66f556bd79a01",
+       "bam_dong": "a64aa246ae230a39a4cc8f9f595ddba459290875"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiện diện còn quý hơn mâm cao cỗ đầy",
+     "giai_thich": "Người khách cần tình yêu và sự chú tâm hơn là bữa tiệc thịnh soạn. Câu chuyện người cha làm việc 16-17 giờ mỗi ngày, rồi gia đình bỏ đi (do bài giảng thuật lại, chưa kiểm chứng), nhắc rằng yêu là hiện diện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "điều quan trọng là hiện diện với người mình thương",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "f42f41ea4941e6469e31a9fb5871ad3969a4b7a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Điều quan trọng chính là họp mặt, gặp gỡ nhau, trao đổi tâm sự hơn là mâm cao cỗ đầy",
+       "sha256": "02074e0511536d8a6a79fa328fa733202f6ffbac97dac14bf5519cb83a4ce7ac",
+       "bam_dong": "c96da013e697d284ee1f91de7c1cab7868e422bc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chọn Chúa trước việc của Chúa",
+     "giai_thich": "Làm việc cho Chúa mà quên chính Chúa dẫn đến kiệt sức. Cần xét xem động lực làm việc có thật sự vì Chúa không.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "biết chọn Chúa trước hết, quan trọng hơn, tốt hơn",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "b7bf43b7f39c6a552c44de45272149e9cb3f5366"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/021.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "động lực khiến chúng ta hăng say làm nhiều công việc cho Chúa",
+       "sha256": "b1b905079ce88c0dcb103f10afa86140f168e751e6cc33d8171f740e682b2ca5",
+       "bam_dong": "cf8b91976802709116f97fb5e2324976a4fa9390"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Tin Mừng (Lc 10,40-42), chung cho năm I và II. Không gượng ép liên hệ với Bài đọc I.",
+   "su_diep": "Việc tốt nhất là việc sinh ra từ Lời; phục vụ mà mất bình an là dấu hiệu đã quên Đấng mình phục vụ.",
+   "ap_dung": [
+    "Khi thấy mình “bận quá, ai cũng không giúp”, dừng một phút xin Chúa đưa mình về với điều cần thiết.",
+    "Dành một bữa cơm trong tuần cho gia đình trọn vẹn, không điện thoại, không vội."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ngồi bên chân Chúa: tư thế của người môn đệ",
+   "chu_de": "“Ở bên chân Chúa” là tư thế khiêm tốn, gần gũi, trầm lắng, nơi người ta ngồi nghe, quỳ xin, sấp mình tạ ơn.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,39",
+    "doan": "gospel",
+    "trich": "Maria ngồi bên chân Chúa mà nghe lời Người"
+   },
+   "luan_de": "Thánh Luca nhiều lần đặt con người dưới chân Chúa. Mỗi lần là một tâm tình khác; hôm nay là tâm tình lắng nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Luca thích hình ảnh người ở bên chân Chúa",
+     "giai_thich": "Người phụ nữ tội lỗi quỳ sám hối, người phong cùi sấp mình tạ ơn, ông Giairô sấp mình xin ơn, người được chữa ngồi xin theo Chúa. Hôm nay Maria ngồi lắng nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 7,36-45",
+       "qua": {
+        "duong_dan": "5272-I-II/011.md",
+        "dong": [
+         30,
+         30
+        ]
+       }
+      },
+      {
+       "ref": "Lc 17,11-19",
+       "qua": {
+        "duong_dan": "5272-I-II/011.md",
+        "dong": [
+         32,
+         32
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tư thế bên chân Chúa trong trường hợp này là quì,và tâm tình là sám hối.",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "67f635c915552324ac727954ba4aa3f55f006f8c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "ở bên chân Chúa có thể là ngồi, quì hay sấp mình sâu thẳm",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "e24af2ffd7c4edf4379eae75eab8290624b52589"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm tốn, gần gũi, trầm lắng",
+     "giai_thich": "Tư thế nào cũng được, tâm tình nào cũng được, miễn là ở bên chân Chúa. Hằng ngày ta làm nhiều việc ở nhiều nơi; đoạn Tin Mừng mời ta tìm dịp đến chỗ ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "tư thế khiêm tốn",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "8dd532864737f4f28dbfeb6409fc3f77abd57d83"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Chúng ta hãy tìm dịp đến bên chân Chúa",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "216f80c5b1baf31f6ba61a49f5cd26c8d0c8e882"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đôi tai và đôi đầu gối",
+     "giai_thich": "Đôi tay phục vụ quan trọng, nhưng đôi tai nghe Lời và đôi đầu gối quỳ bên chân Chúa quan trọng hơn. Phụng vụ cũng mời ta ngồi yên lặng sau Lời Chúa, trong chầu Thánh Thể, khi cử hành bí tích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/011.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "đôi tai lắng nghe Lời Chúa và đôi đầu gối quì bên chân Chúa quan trọng hơn",
+       "sha256": "1b7bab9cfe1793c4a92f47e2558fa4f063c8e1d2bd40035f6acfec2106a4016f",
+       "bam_dong": "c792f708044df6ae61c92a5a64d666095239f506"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "tư thế ngồi thuận tiện cho việc lắng nghe",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "dd3c8f422999282a5a2cbbd4033c0a10c39c357e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thời đại thích nói hơn nghe",
+     "giai_thich": "Văn hóa hiệu năng và tiêu thụ khiến con người khó dừng lại. Cầu nguyện không phải độc quyền của tu sĩ chiêm niệm mà là hơi thở của mọi tín hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Khuynh hướng của con người thời đại là thích nói hơn thích nghe",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "94761f15276b67e42c604974a97681c626b774d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cầu nguyện không phải là độc quyền của một số người, mà phải là hơi thở cho tất cả những ai có niềm tin",
+       "sha256": "b23f7ea6924b4a66c02bdb3401eeb69fa34b16d66004015f823b687a1f5f5cd0",
+       "bam_dong": "2c1bc75690e1681fcd532a0fca89ce333f6b6b21"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Tin Mừng (Lc 10,39), chung cho năm I và II. Không gượng ép liên hệ với Bài đọc I.",
+   "su_diep": "Chỗ tốt nhất của người môn đệ là bên chân Chúa, dù ngồi, quỳ hay sấp mình.",
+   "ap_dung": [
+    "Chọn một tư thế và một chỗ cố định trong nhà để ngồi nghe Lời Chúa mỗi ngày.",
+    "Ghé nhà thờ vài phút trong tuần chỉ để ngồi lặng bên Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Dân Ninivê nghe Lời và trở về",
+   "chu_de": "Lời Chúa có sức đổi mới đời sống: dân Ninivê nghe, hoán cải, và Thiên Chúa đổi ý không phạt họ.",
+   "loi_chua_nen": {
+    "ref": "Gn 3,5",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Dân thành tin tưởng nơi Chúa"
+   },
+   "luan_de": "Bài đọc I và Tin Mừng gặp nhau ở việc lắng nghe. Dân ngoại Ninivê nghe một lời cảnh cáo và đổi đời; môn đệ hôm nay được mời ngồi nghe Lời trọn vẹn hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỉ Lời Chúa mới đổi mới được tâm hồn",
+     "giai_thich": "Ninivê chìm trong tội, nhưng trước lời cảnh cáo của ngôn sứ Giôna cả thành đã sám hối. Sức mạnh đổi mới nằm nơi Lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Gn 3,5",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Dân thành tin tưởng nơi Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chính lời Chúa và chỉ có Lời Chúa mới có sức mạnh đổi mới tâm hồn và đời sống của con người",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "1f713c32e2120ffbb60d236dfba135564db38eab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Lời Chúa có giá trị đổi mới tâm hồn và đời sống của con người",
+       "sha256": "57f0304b19f732e3fa808929dff0f37334ce736dbc489ed113dcac5617b50356",
+       "bam_dong": "118ffc8c05a14876d71d4c8eec92af233a9869a3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghe để hồi tâm, biết lọc lựa âm thanh",
+     "giai_thich": "Trước kia họ chỉ nghe những chuyện vô bổ; nay thức tỉnh nghe Lời nói về tội và về lòng thương xót. Hằng ngày ta cũng phải biết lọc lựa điều mình nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "Gn 3,8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "phải bỏ đàng tội lỗi và những điều bất chính đã phạm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Nhờ biết lắng nghe, họ đã hồi tâm trở lại cùng Chúa, nhận ơn tha thứ tội để không bị tiêu diệt.",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "81ce158eb9763a6c44e34483c8e7178918bcfe41"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chúng ta phải biết lọc lựa để đón nhận",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "1e0145a9fe3cdab2ffa2b55b832db047fea3fc58"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa vui khi con người nghe và làm theo",
+     "giai_thich": "Chúa đổi ý không phạt vì họ bỏ đời sống xấu. Đáp ca cho thấy Người rộng lượng thứ tha; niềm vui của Người giống người cha đón đứa con hoang đàng trở về.",
+     "kinh_thanh": [
+      {
+       "ref": "Gn 3,10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúa đổi ý định phạt họ"
+      },
+      {
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Nhưng Chúa thường rộng lượng thứ tha, để cho thiên hạ tôn thờ kính yêu."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Người vui như người cha của đứa con hoang đàng hôm nó trở về nhà.",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "a1a3971c1ea31286b0ca1e0a14a49424db46a902"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Ninivê đến “đôi tai môn đệ”",
+     "giai_thich": "Tung hô Tin Mừng gọi là phúc cho người nghe và giữ Lời. Đừng bận làm hết việc này đến việc nọ đến nỗi bỏ quên điều cần thiết.",
+     "kinh_thanh": [
+      {
+       "doan": "alleluia",
+       "nam": "I",
+       "trich": "Phúc thay kẻ lắng nghe và tuân giữ lời Thiên Chúa"
+      },
+      {
+       "ref": "Lc 10,42",
+       "doan": "gospel",
+       "nam": "I",
+       "trich": "Maria đã chọn phần tốt nhất và sẽ không bị ai lấy mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "đừng bận tâm làm hết việc này đến việc nọ đến nỗi bỏ quên điều cần thiết",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "6ed698737e08eb88b59c3e578fae5d09ca2180a9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5272-I-II/009.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Xin Ngài ban cho chúng ta những lỗ tai môn đệ",
+       "sha256": "dbe4e83112b4b13790a27bff82d3b66698851dc6065fc652e9bf0eff224f9917",
+       "bam_dong": "072aa491ed47fa0be4777a734270348003a57652"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý độc lập dựa trên Bài đọc I và Đáp ca năm I (Gn 3,1-10; Tv 129). Liên hệ với Tin Mừng ở luận điểm 4, theo cách bài 009 đã làm.",
+   "su_diep": "Lời Chúa không chỉ để nghe cho biết mà để nghe và đổi đời, như dân Ninivê.",
+   "ap_dung": [
+    "Xét lại điều mình hay nghe nhất trong ngày và dành chỗ cho Lời Chúa.",
+    "Cầu nguyện Tv 129 như lời xin tha thứ buổi tối."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5272-I-II/loi-chua.json",
+  "sha256": "4470e14b65cb081892f91051bdc7de262b354b648f9734cf106f85510b074a78",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 17,
+  "van_tay": "36bead0e1bd5e6ab83e183c18c9a44afd0f76489a73806cd9eaa2ea2204a7903"
+ },
+ "van_tay_nguon": "a542a05664462305ce62dc42f732f153f0dff26fbfc0fd36eae1c2f07d3f656e",
+ "ghi_luc": "2026-12-21T23:48:45.992Z"
+}

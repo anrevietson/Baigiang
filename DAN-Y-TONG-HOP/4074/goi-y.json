@@ -1,0 +1,1006 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4074",
+ "celebrationCode": "4074",
+ "ten_le": "Thứ Năm tuần VII Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4074/039.md",
+   "ly_do": "Trùng 100% với 005.md."
+  },
+  {
+   "duong_dan": "4074/040.md",
+   "ly_do": "Trùng một phần 69% với 012.md."
+  },
+  {
+   "duong_dan": "4074/043.md",
+   "ly_do": "Cùng bản văn bài đọc với 042.md."
+  },
+  {
+   "duong_dan": "4074/045.md",
+   "ly_do": "Trùng ý với 044.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4074 và bộ Lời Chúa (Cv 22,30; 23,6-11; Tv 15; Ga 17,20-26)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Chúa Giêsu cầu cho những kẻ sẽ tin",
+   "chu_de": "Lời nguyện hiến tế hướng về chính Chúa, các môn đệ và những người nhờ lời họ mà tin, trong đó có chúng ta.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,20-26",
+    "doan": "gospel",
+    "trich": "Con không cầu xin cho chúng mà thôi, nhưng còn cho tất cả những kẻ, nhờ lời chúng mà tin vào Con"
+   },
+   "luan_de": "Chúa nghĩ đến từng người hôm nay và xin cho ta nên một và được chiêm ngưỡng vinh quang của Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ba đối tượng của lời nguyện",
+     "giai_thich": "Lời nguyện hiến tế hướng về ba đối tượng, và đoạn hôm nay dành cho những người sau này tin Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Con không cầu xin cho chúng mà thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa Giêsu hướng về 3 đối tượng",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "5b724a3e1493bf846ba92f732ad518480c1cc68a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sau cùng là những người mà sau này sẽ tin Ngài, trong đó có chúng ta",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "29830dc2b8c7833842c8c740b7942191554003af"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa nghĩ đến mỗi người chúng ta",
+     "giai_thich": "Khi cầu nguyện, Chúa đã nghĩ đến từng người đang nghe lời Người hôm nay; điều Chúa xin vượt xa điều ta dám nghĩ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "nhờ lời chúng mà tin vào Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "lúc Chúa Giêsu đang cầu nguyện, thì Người cũng đã nghĩ đến mỗi người trong chúng ta hôm nay",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "423e66882c1f2b2e5d34fafb8fdc478368eebd71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Ngài yêu chúng ta bằng một tình yêu chúng ta không thể tưởng tượng nổi",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "4b7a9dbd439ef5864a04e6fff892c56d88cf9215"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chóp đỉnh của lời cầu nguyện",
+     "giai_thich": "Đoạn Tin Mừng là chóp đỉnh: tất cả nên một trong Thiên Chúa. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng được hoàn toàn nên một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Bài Tin Mừng hôm nay là chóp đỉnh của lời cầu nguyện của Chúa Giêsu",
+       "sha256": "ba191deeedff2278b6fc58b7ac23a42b94fe047711077f06d65a175bdf85d514",
+       "bam_dong": "79f7c4d2f5cc0f51a952e87be3dbbeb1daed9c30"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nên một mà không hòa lẫn",
+     "giai_thich": "Nên một với Chúa không phải hòa lẫn bản chất, mà là thành toàn; và được ở cùng Ngài để chiêm ngưỡng vinh quang.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng chiêm ngưỡng vinh quang mà Cha đã ban cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "nên một với Chúa ở đây là duy nhất trong mức độ thành toàn",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "9bf7ba4ad2b9c07e7a0a8bdc6b3b6b0d310ad3b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "được ở cùng Ngài để chiêm ngưỡng vinh quang của Ngài",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "d299293f9884ffaf5af7180ec3dec196bef0719f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 23,6-11: Phaolô làm chứng giữa chia rẽ; Tv 15.",
+   "su_diep": "Chúa cầu nguyện cho tôi, một người được tin nhờ lời các tông đồ.",
+   "ap_dung": [
+    "Tạ ơn Chúa vì đã nghĩ đến mình.",
+    "Xin ơn nên một với Chúa."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Hiệp nhất: chứng tá thuyết phục nhất",
+   "chu_de": "Chúa xin sự hiệp nhất để thế gian tin rằng Cha đã sai Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,20-26",
+    "doan": "gospel",
+    "trich": "để mọi người nên một, cũng như Cha ở trong Con và Con ở trong Cha"
+   },
+   "luan_de": "Hiệp nhất vừa là bằng chứng ta là môn đệ, vừa là cách truyền giáo hữu hiệu, nhưng phải là hiệp nhất thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chứng tá mạnh nhất",
+     "giai_thich": "Thiên Chúa vô hình, nên người ta nhìn đời sống hiệp nhất của tín hữu mà tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để thế gian tin rằng Cha đã sai Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chứng tá mạnh nhất và có tính thuyết phục nhất là sự hiệp nhất trong Hội Thánh",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "78460a58d0939c34103c3949c8a261dd3a63622c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/007.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "sự hiệp nhất có một giá trị và một hiệu năng truyền giáo đặc biệt",
+       "sha256": "c57d194856f05da8da6f2ec6dd789e97ea657a7774396c685a77a62bd3999a34",
+       "bam_dong": "605fce5432647358a572028928b7d85fee11c8f6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Đức Phaolô VI",
+     "giai_thich": "Hiệp nhất là bằng chứng ta là môn đệ và là trắc nghiệm về sự đáng tin của Kitô hữu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để thế gian biết rằng Cha đã sai Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "sự hiệp nhất giữa các môn đệ không những là bằng chứng chúng ta là môn đệ Ngài",
+       "sha256": "c57d194856f05da8da6f2ec6dd789e97ea657a7774396c685a77a62bd3999a34",
+       "bam_dong": "e830e05e2b5c981b738f0d02e50eb6b77b7f7f68"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "sự hiệp nhất chứng tỏ chúng ta là môn đệ Chúa",
+       "sha256": "c57d194856f05da8da6f2ec6dd789e97ea657a7774396c685a77a62bd3999a34",
+       "bam_dong": "43dc2d8b13af842137e170359dde43f32f258761"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hợp quần gây sức mạnh",
+     "giai_thich": "Một cây làm chẳng nên non; Kinh Thánh hình dung hiệp nhất qua bầy chiên, thân thể nhiều chi thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng nên một như Chúng Ta là một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Hợp quần gây sức mạnh",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "ba4653ac84936d3b2110fbfe6f8bf8b7de341cbc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thánh Phaolô còn nói tất cả chúng ta là một như cùng một thân xác có nhiều chi thể tuy khác nhau",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "75575f9c4ce3fdcb524ac44451852a0cd1079279"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiệp nhất của thế giới và hiệp nhất trong Chúa",
+     "giai_thich": "Thế giới tiến dần tới hiệp nhất, nhưng có nhóm vẫn quy về mình; hiệp nhất hoàn hảo chỉ trong Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để cả chúng cũng nên một trong Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Vũ trụ đang tiến dần về sự hiệp nhất",
+       "sha256": "2b2d1c24c71e715800d13a6b0a35862bd68d340b61ec646a5b725c49769fc6a7",
+       "bam_dong": "2f6eea980d38c3b619895c12edde530e39aa46ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "qui hướng về mình chớ không phải về Chúa",
+       "sha256": "2b2d1c24c71e715800d13a6b0a35862bd68d340b61ec646a5b725c49769fc6a7",
+       "bam_dong": "5870f9763b816d9537cf79f7d26b0db63ffa3166"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/010.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "sự hiêp nhất hoàn hảo chỉ có thể được thực hiện trong Chúa",
+       "sha256": "2b2d1c24c71e715800d13a6b0a35862bd68d340b61ec646a5b725c49769fc6a7",
+       "bam_dong": "55633b8bc0b61ead27adc0c72177b56f67ee62db"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/028.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "tất cả đều hướng tới lợi ích cao",
+       "sha256": "c950a9418f7dd64924f0c309ae8c4bbedac2ac28db1c3e488d8784a97e2216ae",
+       "bam_dong": "3f8964a0f724fbe4c7a8e63527eb22bcb349ec82"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiệp nhất không rẻ tiền",
+     "giai_thich": "Hiệp nhất dám chấp nhận dị biệt và góp ý thẳng thắn; chuyện tiếng sáo trong dàn nhạc. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng được hoàn toàn nên một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Không phải thứ hiệp nhất rẻ tiền",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "e847c0976dcea8632dccb08aee4c0d39bdfce347"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "sự hiệp nhất dám chấp nhận những dị biệt và những lời góp ý thẳng thắn",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "f0f564b4f6763eb48305d0bd45c7f679c24be1a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nhạc trường Michael Costa đang diễn tập",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "41aeda234e0d74f0a16c492ce16b5be2a2c5ef40"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 23,6-11: Phaolô khéo dùng bất đồng của biệt phái và Sađốc; Tv 15.",
+   "su_diep": "Hiệp nhất thật để người khác tin.",
+   "ap_dung": [
+    "Nói thẳng thắn trong yêu thương.",
+    "Cầu cho sự hiệp nhất các Kitô hữu."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Hiệp nhất theo mẫu Ba Ngôi: tình yêu",
+   "chu_de": "Cha ở trong Con và Con ở trong chúng; mẫu hiệp nhất là tình yêu Ba Ngôi.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,20-26",
+    "doan": "gospel",
+    "trich": "Con ở trong chúng, và Cha ở trong Con, để chúng được hoàn toàn nên một"
+   },
+   "luan_de": "Điều kiện của hiệp nhất là tình yêu của Chúa và sự cộng tác; vinh quang ban cho ta là được làm con Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không giả tạo",
+     "giai_thich": "Hiệp nhất không như hai cây gậy buộc lại; cái cần bắt chước là tình yêu giữa Ba Ngôi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Con ở trong chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "sự hiệp nhất không thể là giả tạo như sự hiệp nhất của hai cây gậy",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "1fcb9262a84171c7e3d567432450324a38053a13"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu là nhựa sống",
+     "giai_thich": "Tình yêu làm nên hiệp nhất, và mến Chúa yêu người là thực tại thiết yếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Con đã yêu mến chúng như Cha đã yêu mến Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "cái làm nên sự hiệp nhất trong Giáo hội là tình yêu",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "1d44530438b1f7eac30093fe6aa2a5bd612a7e0d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/041.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mến Chúa, yêu người, không phải là một lề luật dựa trên lý luận",
+       "sha256": "46d58292f73518241e6205627616a12d9ea2c151f030f0006083b9c7f738fd82",
+       "bam_dong": "ce1017e12f55488221518b22cd1af60e96f61ae0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống là sống với, sống cho nhau",
+     "giai_thich": "Điều kiện thứ hai là cộng tác, vì không ai là hòn đảo.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng nên một như Chúng Ta là một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Điều kiện thứ hai của sự hiệp nhất là sự cộng tác với nhau",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "86ed0cb9873549086bf34d150ec258fcce2b9750"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "sống là sống với, sống cùng, sống cho nhau",
+       "sha256": "527eb3dc22f376fcfffe1c0e71931957ee9dd5883532fd521e27d3cb7634c4e8",
+       "bam_dong": "e2e13ad175deab5c4934b979dcdf53f6ff2cc309"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vinh quang được làm con Thiên Chúa",
+     "giai_thich": "Vinh quang Chúa ban là được làm con Thiên Chúa; tín hữu thông phần và trở thành nơi vinh quang Đức Kitô tỏ hiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Con đã ban cho chúng vinh hiển mà Cha đã ban cho Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "vinh quang ấy là vinh quang được làm con Thiên Chúa",
+       "sha256": "ba191deeedff2278b6fc58b7ac23a42b94fe047711077f06d65a175bdf85d514",
+       "bam_dong": "96e7221532c1cb84fe95908cad2b9c209a1c60ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Khi nhận biết vinh quang đó, các tín hữu cũng được thông phần vào sự hiệp thông ấy",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "9e474dc4922a0d34f8070378094b3cde4eec21b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Sự hiệp nhất giữa các môn đệ trực tiếp phát xuất từ việc đồng tham dự vinh quang Đức Kitô",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "afba689e73d5f39a164d302f34784281b4084858"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiệp nhất trong nghĩa tử và vinh quang",
+     "giai_thich": "Qua Rửa Tội ta được làm con và hiệp nhất với nhau; hướng tới sự sống trên trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "vì Cha đã yêu mến Con trước khi tạo thành thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Hiệp nhất trong thức nghĩa tử",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "1d57e40249ba82eb1bfba4154c421363bf4c501b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Hiệp nhất trong vinh quang",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "6cd9f05e67a717f7b65ece6879767e3450c17aba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/028.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "hiệp nhất với nhau trong chức nghĩa tử",
+       "sha256": "c950a9418f7dd64924f0c309ae8c4bbedac2ac28db1c3e488d8784a97e2216ae",
+       "bam_dong": "ea0b7a3348000535d957023bd6cfafd67644bb3e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 23,6-11: Phaolô trước Công nghị chia rẽ; Tv 15.",
+   "su_diep": "Tình yêu của Chúa là nhựa sống của hiệp nhất.",
+   "ap_dung": [
+    "Làm một việc cộng tác cụ thể trong cộng đoàn.",
+    "Yêu người gần như dấu chỉ yêu Chúa."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Con ở đâu, chúng cũng ở đấy với Con",
+   "chu_de": "Chúa muốn môn đệ ở với Người trong hạ mình và trong vinh quang, và được Cha yêu như Con.",
+   "loi_chua_nen": {
+    "ref": "Ga 17,20-26",
+    "doan": "gospel",
+    "trich": "thì Con muốn rằng Con ở đâu, chúng cũng ở đấy với Con"
+   },
+   "luan_de": "Ở với Chúa là theo Người qua thập giá để vào vinh quang, và biết mình được Cha yêu như Con.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa Giêsu ở đâu?",
+     "giai_thich": "Ở trong tình yêu Chúa Cha, trong sự thật, trong thánh ý Cha, trên thập giá và trên thiên đàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Con muốn rằng Con ở đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúa Giêsu ở đâu? Ở trong tình yêu Chúa Cha",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "90422b6abf53fa483777f20eafb3a07dbc85f82d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nên một với Chúa Kitô và ở trong Ngài là bước theo Chúa Kitô trong cuộc tử nạn",
+       "sha256": "ba191deeedff2278b6fc58b7ac23a42b94fe047711077f06d65a175bdf85d514",
+       "bam_dong": "35e426217f13b1e51f0402d7ba3dfc9ce9b9aed3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cùng chết thì cùng sống lại",
+     "giai_thich": "Thử thách có giá trị làm ta giống Chúa; ta tự hỏi mình ở trong Chúa Giêsu bao nhiêu phần trăm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để chúng chiêm ngưỡng vinh quang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "cùng chết với Chúa Giêsu thì cùng sống lại với Người",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "c4058c12d42e9d5476c0275ccbaab8ae86e333c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Cuộc sống chúng ta thực tế có bao nhiêu phần trăm ở trong Chúa Giêsu",
+       "sha256": "ba191deeedff2278b6fc58b7ac23a42b94fe047711077f06d65a175bdf85d514",
+       "bam_dong": "6ccd85c534d6d5d7066bfbdf23518d26d45035a0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cha yêu tôi như yêu Con",
+     "giai_thich": "Tôi dễ nghĩ chỉ Chúa Giêsu được Cha yêu; nhưng Người khẳng định Cha cũng yêu tôi như thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để tình Cha yêu Con ở trong chúng, và Con cũng ở trong chúng nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Chúa Cha đã yêu thương tôi  như đã yêu thương Chúa Giêsu",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "6af7a774f733dd3def1a884503bbb6a911d0f064"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/012.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "không mấy xác tín rằng Chúa Cha đã yêu thương tôi",
+       "sha256": "16d6565570d91a0400f0f8266961df2ece1c1710f0b94ff6caec090755c86e47",
+       "bam_dong": "1040fb65efb1c575e3d69f5a2f284cb729d449de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Còn Chúa Cha sẽ yêu mến các môn đệ bằng chính tình yêu Người dành cho Chúa Con",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "70ff4524d9637746f0fec724967ee0e8fb9abb8d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cảm tạ và đền đáp",
+     "giai_thich": "Cảm tạ tình yêu tuyệt vời; cách đền đáp là nối lại tương quan bị tội lỗi làm gián đoạn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "để tình Cha yêu Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "cảm tạ Chúa về tình yêu tuyệt vời",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "0cda1981fcfe50356c3cc464142794e83761b764"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/004.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "nối lại mối tương qua giữa Ngài với ta",
+       "sha256": "446396e71f2e2995116db5f466b80bdea7a7ec303ed0eaac76c273a43568d85c",
+       "bam_dong": "6203c33402e1e6bffcee952bb9ba16034c1ef2f0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thế gian không biết Cha",
+     "giai_thich": "Thế gian không tin nhận Chúa Giêsu nên không biết Cha; môn đệ được tiếp tục hưởng tình yêu và mạc khải.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 17,20-26",
+       "doan": "gospel",
+       "trich": "Lạy Cha công chính, thế gian đã không biết Cha, nhưng Con biết Cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Thế gian không biết Chúa Cha vì họ không tin nhận Chúa Giêsu là Đấng Cứu Thế",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "3fded6583ec85e3112eee3297e4fa47363ff5f36"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/005.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "họ sẽ tiếp tục hưởng sự hiện diện, tình yêu và hoạt động mạc khải của Người",
+       "sha256": "e999d5c219c4d82fb454e34183b078df449b8a7bbbe8e1e2651db28a0a61f822",
+       "bam_dong": "55096cfe0746a21d04869fb7d0f248cb7d01de1f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 23,6-11: Chúa hiện đến cùng Phaolô trong đêm, khích lệ; Tv 15.",
+   "su_diep": "Tôi được Cha yêu như Con Một.",
+   "ap_dung": [
+    "Đọc lại lời Chúa: Cha yêu con như yêu Con.",
+    "Xưng tội để nối lại tương quan với Chúa."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Phaolô can đảm làm chứng trước Công nghị",
+   "chu_de": "Giữa Công nghị chia rẽ, Phaolô tuyên xưng hy vọng sống lại, rồi Chúa hiện ra khích lệ ông làm chứng tại Rôma.",
+   "loi_chua_nen": {
+    "ref": "Cv 23,6-11",
+    "doan": "firstReading",
+    "trich": "Con đã làm chứng về Ta tại Giêrusalem thế nào, thì cũng phải làm chứng về Ta tại Rôma như vậy"
+   },
+   "luan_de": "Người môn đệ không được gọi để đấu tranh nhưng để làm chứng can đảm, khôn ngoan và tin Chúa ở bên.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hy vọng sống lại",
+     "giai_thich": "Phaolô nói mình bị xét xử vì hy vọng sống lại, hy vọng mà biệt phái cũng sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 23,6-11",
+       "doan": "firstReading",
+       "trich": "tôi bị xét xử vì niềm hy vọng và vì sự sống lại của những người đã chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "all he preaches is the fulfilment of the hope by which the Pharisees too live",
+       "sha256": "c57bcc7474b22e877e0f88014b829e7db47869bc919a24525d26b6febe8f3f20",
+       "bam_dong": "2fb874f0460a22d8bf1c2ba1004d36e00275b4e9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khôn ngoan và đơn sơ",
+     "giai_thich": "Phaolô khéo dùng bất đồng giữa biệt phái và Sađốc; Kitô hữu cũng khôn ngoan mà đơn sơ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 23,6-11",
+       "doan": "firstReading",
+       "trich": "hội đồng đâm ra chia rẽ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "As Christians we are to be clever as well as innocent",
+       "sha256": "15dfa52fe4fb885636eeeb0cc907041a23874dd05a4bdb468325b045b32923ae",
+       "bam_dong": "d86d8b8862ed54c0d6aa29785f0180dbc084d5b5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không được gọi để đấu tranh",
+     "giai_thich": "Ta không như biệt phái hay Sađốc; Chúa Giêsu là mối dây, ta rao giảng sự thật dù người ta không thích.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 23,6-11",
+       "doan": "firstReading",
+       "trich": "Chúng tôi không thấy người này có tội gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We are not called to fight like the Pharisees or the Sadducees",
+       "sha256": "4b09b427321d331957db4dcc8c41e406ee1e815f768e6a267a22a25d1e301051",
+       "bam_dong": "1c15fe5983df44f34a53004e50bff3c9868aa291"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Can đảm vì tin Thiên Chúa ở bên",
+     "giai_thich": "Lòng can đảm của Phaolô đến từ đức tin vào sứ điệp; Chúa bảo ông cứ can đảm.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 23,6-11",
+       "doan": "firstReading",
+       "trich": "Con đã làm chứng về Ta tại Giêrusalem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/049.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "His courage obviously comes from his faith in the message he has been chosen to proclaim",
+       "sha256": "45511fdd8c1aa1aed69cc3e047df81e0483c06f68147593fc5f5c73ce5f35931",
+       "bam_dong": "fe65c1f2ac8dc8df88cc8979ccd2c3204df84e28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4074/042.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Take courage",
+       "sha256": "850a9aec4219e270dbda1c0951857e3e0c128102bcf1e000fe7065f56f957291",
+       "bam_dong": "423868d1679c821d154c7a83ea5ff91be6a8f695"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 17,20-26: Chúa cầu cho những kẻ sẽ tin và nên một; Tv 15.",
+   "su_diep": "Làm chứng can đảm, vì Chúa ở bên.",
+   "ap_dung": [
+    "Nói sự thật khi bị hiểu lầm.",
+    "Giữ tâm bình an giữa tranh luận."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4074/loi-chua.json",
+  "sha256": "eddf95bb17127db98d601a1ee9c0c3e0d9262e796e82a3e75789603994ac5c63",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 17,
+  "van_tay": "61de914a8e2e306251fe12d57370adc96613f62782456174ba67b3c8a3b3f296"
+ },
+ "van_tay_nguon": "0b2c14c7d4019ffd54a0fbeb39fa65ccb24c9ce5d3f162863bc37f4daa8ed838",
+ "ghi_luc": "2026-12-17T02:13:14.104Z"
+}

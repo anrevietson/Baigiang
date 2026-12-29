@@ -1,0 +1,808 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5180-B",
+ "celebrationCode": "5180",
+ "ten_le": "Chúa Nhật XVIII Thường Niên năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Gợi ý 01 theo Phụ lục I (GLHTCG 1333-1336, 1691-1696)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5180-B/005.md",
+   "ly_do": "Trùng 059"
+  },
+  {
+   "duong_dan": "5180-B/010-tach-02.md",
+   "ly_do": "Trùng 084"
+  },
+  {
+   "duong_dan": "5180-B/047.md",
+   "ly_do": "Trùng 059"
+  },
+  {
+   "duong_dan": "5180-B/048.md",
+   "ly_do": "Trùng 060"
+  },
+  {
+   "duong_dan": "5180-B/049.md",
+   "ly_do": "Trùng 002"
+  },
+  {
+   "duong_dan": "5180-B/061.md",
+   "ly_do": "Trùng 046"
+  },
+  {
+   "duong_dan": "5180-B/069.md",
+   "ly_do": "Trùng 084"
+  },
+  {
+   "duong_dan": "5180-B/019.md",
+   "ly_do": "Bài của lễ Hiển Dung (Mc 9), không phải Ga 6"
+  },
+  {
+   "duong_dan": "5180-B/074.md",
+   "ly_do": "Bản văn hỏng, cụt câu"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Từ manna đến Bánh đích thực",
+   "chu_de": "Dấu chỉ bánh trong Thánh Thể và đời sống mới trong Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Ga 6, 24-35",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "mà chính Cha Ta mới ban cho các ngươi bánh bởi trời đích thực"
+   },
+   "luan_de": "Manna và bánh hóa nhiều là dấu chỉ; Cha ban chính Con của Người làm bánh trong Thánh Thể, và ai lãnh nhận được mời sống đời mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quà tặng chỉ về Đấng ban",
+     "giai_thich": "Manna là bánh mỗi ngày, mời dân đặt niềm tin vào Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 16, 2-4. 12-15",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "Ðó là bánh do Chúa ban cho anh em ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The gift points to the giver; the manna invites Israel to put their faith in God.",
+       "sha256": "05415c5f7510c5af41d8baeaa7dd77922366c10ac4c3d93efeb98c8e8d9dfc56",
+       "bam_dong": "da03a417409e04363ad0c84cc64ef80368363d38"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1333-1336",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hơn cả ẩn dụ",
+     "giai_thich": "“Ta là bánh” đi vào thực tại bí tích; chỉ hiểu trọn trong Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Chính Ta là bánh ban sự sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "can be found only in the context of the Eucharist",
+       "sha256": "177c7ee49d2c9b7b61fa8682709a11c8fcd97c7dbed889941e35e81c4ff9b0c8",
+       "bam_dong": "623a9b653d71ec6722dee02d616f413da8d4349b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1333-1336",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không chỉ ban một cái gì",
+     "giai_thich": "Chúa không trao một vật, Người trao chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Thưa Ngài, xin cho chúng tôi bánh đó luôn mãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/046.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "không ban một cái gì, nhưng ban chính bản thân cho họ.",
+       "sha256": "e6bba2ff366fb3d965af23767c57cbe4fb2391194b464c980eacdfa33eb35dec",
+       "bam_dong": "bc31c55f038251391e7482937343c8cf32a1a427"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ăn bánh thì sống đời mới",
+     "giai_thich": "Đón nhận Thánh Thể kéo theo việc cởi bỏ con người cũ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4, 17. 20-24",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "hãy mặc lấy người mới đã được tác thành theo thánh ý Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/078.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nhưng nếu chỉ “ăn Thánh Thể” mà thôi, thì quả là một điều thiếu sót rất lớn.",
+       "sha256": "c11471cd3603ba4eef4dbef0c8989dfbf2aee330277d940ea78b022021bcd750",
+       "bam_dong": "ff0c84144dce0521cd9439c72101820409f0132f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1691-1696",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bàn tiệc nối dài vào đời",
+     "giai_thich": "Cùng chia một tấm bánh thì phải biết bẻ bánh cho nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Vì bánh của Thiên Chúa phải là vật tự trời xuống, và ban sự sống cho thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/064.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "thánh lễ dạy chúng ta biết bẻ bánh cho nhau, có nghĩa là biết yêu thương nhau trong đời thường",
+       "sha256": "c1a8404db3e09fea80c59d6d90de692e51a90d76256aee6b7d29de70cc44231a",
+       "bam_dong": "e18b8e044c2bdbfe5ec1b51b5a46b573c4990be8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1691-1696",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca gọi manna là bánh bởi trời; bài đọc hai nói về đời sống của người đã được dạy dỗ trong Đức Kitô.",
+   "su_diep": "Cha đang nuôi chúng ta bằng chính Con của Người.",
+   "ap_dung": [
+    "Dọn lòng và thinh lặng cám ơn sau khi rước lễ.",
+    "Trong tuần, chia một bữa ăn hay thời giờ cho người đang cần."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Tìm Chúa hay tìm bánh?",
+   "chu_de": "Thanh luyện động cơ đến với Chúa.",
+   "loi_chua_nen": {
+    "ref": "Ga 6, 24-35",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "các ngươi tìm Ta, không phải vì các ngươi đã thấy những dấu lạ, nhưng vì các ngươi đã được ăn bánh no nê"
+   },
+   "luan_de": "Chúa không xua đuổi người đến vì nhu cầu, nhưng dẫn họ đi tiếp: từ ơn đã xin đến chính Đấng ban ơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đi theo để được gì",
+     "giai_thich": "Cần tự hỏi mục đích việc giữ đạo của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "các ngươi đã được ăn bánh no nê"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/017.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Chúng ta đang theo Chúa. Nhưng mục đích của việc chúng ta theo Chúa là gì ?",
+       "sha256": "19048ef7d0df279a0fe8f4a15dc6bd210de2914a59d13f3fa0eec289c99cb169",
+       "bam_dong": "5425cb0a97d10c6d16b60bac129323351ae127cc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khởi điểm, không phải điểm dừng",
+     "giai_thich": "Ơn vật chất là con đường Chúa dùng; mọi ơn phải dẫn đến Đấng ban.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Các ngươi hãy ra công làm việc không phải vì của ăn hay hư nát"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/080.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Các ơn vật chất chỉ là con đường Thiên Chúa dùng để dẫn người ta đến với Người mà thôi.",
+       "sha256": "ac19a7a41afeae573611f8c03ae2153fbd0df7dd37fec6bdd78684eafc6da78b",
+       "bam_dong": "cd227daba1ebc8ed38261260df78b52d97540de1"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng mặc cả với Chúa",
+     "giai_thich": "Lời cầu kiểu trả giá cho thấy ta còn sống như người chưa tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Chúng tôi phải làm gì để gọi là làm việc của Thiên Chúa?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/010.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nếu chúng ta cư xử với Chúa như thế, có thực là chúng ta đã tin Chúa không ?",
+       "sha256": "ed29d02068ea45745bbf61fd8d6f5b7c5a5d242352dc62dffe422e186b73f0e4",
+       "bam_dong": "81ba967c3c547a61f8332bac3519272deec9e441"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thấy tình thương qua tấm bánh",
+     "giai_thich": "Dấu lạ mời gọi niềm tin, như người con nhận ra tình cha mẹ trong chén cơm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "không phải vì các ngươi đã thấy những dấu lạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/054.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Dấu lạ bánh mời gọi niềm tin, chứ không phải để tin thì cần phải có dấu lạ.",
+       "sha256": "6573d57fc8f665fb30ee12b6a12e60973723d6dbb21f524a264e9d79a08183d5",
+       "bam_dong": "1fed5961492ac110715311993099090148a58826"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân trong sa mạc cũng kêu trách vì nhớ nồi thịt: cái bụng có thể che mất Đấng giải thoát.",
+   "su_diep": "Hãy tìm chính Chúa, không chỉ những gì Người cho.",
+   "ap_dung": [
+    "Bắt đầu giờ cầu nguyện bằng lời tạ ơn trước khi xin.",
+    "Xét xem điều gì thật sự đưa mình đến nhà thờ Chúa Nhật."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Việc của Thiên Chúa là tin",
+   "chu_de": "Đức tin vào Đấng được sai đến là ơn ban và là sự dấn thân.",
+   "loi_chua_nen": {
+    "ref": "Ga 6, 24-35",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ðây là công việc của Thiên Chúa là các ngươi hãy tin vào Ðấng Ngài sai đến"
+   },
+   "luan_de": "Trước khi làm nhiều việc cho Chúa, hãy để Chúa làm việc trong ta bằng cách tin và phó mình cho Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ nhiều việc đến một việc",
+     "giai_thich": "Người nghe muốn lập công; Đức Giêsu đảo ngược viễn tượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Chúng tôi phải làm gì để gọi là làm việc của Thiên Chúa?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/046.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "không còn vấn đề các công việc của chúng ta, việc mặc cả thô bỉ của chúng ta với Thiên Chúa nữa, nhưng là công việc mà Thiên Chúa hoàn thành trong chúng ta",
+       "sha256": "e6bba2ff366fb3d965af23767c57cbe4fb2391194b464c980eacdfa33eb35dec",
+       "bam_dong": "075af1aeb56ccf36920335965155ea65442dc55b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một hồng ân phải xin",
+     "giai_thich": "Tự sức mình không tin vững được; hãy xin Chúa mở lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người là Ðấng mà Thiên Chúa Cha đã ghi dấu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/010.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đức tin là một hồng ân do Thiên Chúa ban cho",
+       "sha256": "ed29d02068ea45745bbf61fd8d6f5b7c5a5d242352dc62dffe422e186b73f0e4",
+       "bam_dong": "e14420ff13fc17cd6ac52fad31a555c0eb329336"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin là dấn cả đời",
+     "giai_thich": "Không chỉ là một lời nói hay quyết định nhất thời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Ai đến với Ta, sẽ không hề đói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/010.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "việc Tin ở đây không chỉ là một lời nói, một quyết định nhất thời, nhưng là việc dấn cả sinh mạng",
+       "sha256": "ed29d02068ea45745bbf61fd8d6f5b7c5a5d242352dc62dffe422e186b73f0e4",
+       "bam_dong": "73a7a03c9e0f252ac0e250c878c0f3220bedec1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin làm chỗ cho Chúa",
+     "giai_thich": "Tin là để Đức Giêsu ở trong ta và biến đổi ta, đức tin sống bằng tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "ai tin vào Ta, sẽ không hề khát bao giờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/041.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "He invites them to faith that will be lived out in love, loving as he loves.",
+       "sha256": "538c07af7b5c89e1bd6e28ee368fe4e79f045b1f10073217fe2d83086cd01064",
+       "bam_dong": "a682e622758637c9a8a0db9d0358a139f5e9dea8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Manna thử xem dân có tin và giữ lời Chúa không; Tin Mừng đòi cùng niềm tin ấy nơi Con của Người.",
+   "su_diep": "Công việc đầu tiên mỗi ngày là tin cậy Đức Giêsu.",
+   "ap_dung": [
+    "Mỗi sáng đọc một lời: “Lạy Chúa, con tin, xin giúp lòng tin của con.”",
+    "Làm một việc bổn phận với ý hướng làm vì Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Những cơn đói trong lòng người",
+   "chu_de": "Chỉ Thiên Chúa làm no thỏa khát vọng sâu nhất.",
+   "loi_chua_nen": {
+    "ref": "Ga 6, 24-35",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ai đến với Ta, sẽ không hề đói; ai tin vào Ta, sẽ không hề khát bao giờ"
+   },
+   "luan_de": "No cơm áo chưa phải là no lòng; cơn đói sâu nhất là đói Thiên Chúa, và Đức Giêsu là Bánh đáp lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đủ rồi mà vẫn thiếu",
+     "giai_thich": "Khi bao tử yên, tâm hồn lại đói bình an, tình yêu, ý nghĩa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "không phải vì của ăn hay hư nát"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/052.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bao tử hết bị hành hạ, thì lập tức tâm hồn cảm thấy những cơn đói khác dày vò",
+       "sha256": "5a43d3084fac30cf58b30b8c4cd0441b635607757ae1865114e7abca12d5cad6",
+       "bam_dong": "75b3e063af90e493d90237f0665c2c348b5d4dfe"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đói sự sống đời đời",
+     "giai_thich": "Dưới mọi khao khát là khao khát Thiên Chúa; cảm thấy nó là một phúc lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "vì của ăn tồn tại cho đến cuộc sống muôn đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/066.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Cảm nghiệm được khao khát này không phải là một bất hạnh mà là sự chúc lành.",
+       "sha256": "b9681b411959fcbeff4d9373fba1b4cf2c34ab81c9d6547a17fa0a37ce7bbb93",
+       "bam_dong": "e4257c72ef5289d5792e77ff147385e1b64ae879"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi không còn biết đói",
+     "giai_thich": "Người Công giáo có thể dự lễ nhiều năm mà chẳng còn thèm sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6, 24-35",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Thưa Ngài, xin cho chúng tôi bánh đó luôn mãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/083.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Chúng ta là những người biết rằng Thánh Thể là đem lại sự sống đích thực, nhưng ta có đói chăng",
+       "sha256": "07a0a2e07ef130ebd5644c0b9604b2dfe26f41682c690df252538a56fd829434",
+       "bam_dong": "2859238c96323e966f71a7e4646ad2a26558428c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dọn chỗ để biết đói",
+     "giai_thich": "Bỏ tội lỗi và đam mê thì lòng mới có chỗ cho đói khát thiêng liêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4, 17. 20-24",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "hãy lột bỏ con người cũ, đã bị hư theo những đam mê lầm lạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/085.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Để có thể cảm thấy đói khát, người ta phải loại bỏ những chướng ngại vật trong tâm hồn là tội lỗi và các thứ tinh mê nết xấu",
+       "sha256": "2e668c4e02ad1382abad24f02feafced054df3b7127e45be9eabe21841408437",
+       "bam_dong": "0ce40ec7ebd4537482512ab5df0b1fdcb85d4557"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân Israel đói trong sa mạc và được nuôi; đáp ca nói Chúa ban lương thực ăn tới no nê.",
+   "su_diep": "Chúa không dập tắt khát vọng của ta, Người lấp đầy nó.",
+   "ap_dung": [
+    "Gọi đúng tên cơn đói đang chi phối mình và đem nó vào giờ cầu nguyện.",
+    "Bớt một thứ giải trí để dành giờ đọc Tin Mừng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ra khỏi Ai Cập, đừng quay lại",
+   "chu_de": "Tự do và phó thác từng ngày của con người mới.",
+   "loi_chua_nen": {
+    "ref": "Ep 4, 17. 20-24",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "là anh em hãy khử trừ lối sống xưa kia, hãy lột bỏ con người cũ"
+   },
+   "luan_de": "Được giải thoát mới là khởi đầu: người mới bỏ nếp nô lệ cũ và sống nhờ lương thực Chúa ban hằng ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một ngày ra đi, bốn mươi năm đổi lòng",
+     "giai_thich": "Dân được tự do nhưng còn tiếc nồi thịt.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 16, 2-4. 12-15",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "khi chúng tôi ngồi kề bên nồi thịt và ăn no nê"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/007.md",
+       "dong": [
+        116,
+        116
+       ],
+       "trich": "Dân do thái chỉ cần một ngày để ra khỏi Ai cập, nhưng phải cần đến 40 năm để hình ảnh Ai cập thoát khỏi đầu óc của họ",
+       "sha256": "d9af4529949e1c7555fe3cb03f4a766dc73cdccf624d59422474b9442c7d8d92",
+       "bam_dong": "be5c88978f419e0631507296b81c90922e65948b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lối sống cũ còn níu kéo",
+     "giai_thich": "Phép Rửa gọi ta ra khỏi nô lệ cho tội, cho tiện nghi và an toàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4, 17. 20-24",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "anh em chớ ăn ở như Dân Ngoại ăn ở"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/068.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bởi phép Rửa tội, chúng ta được mời gọi ra khỏi sự nô lệ",
+       "sha256": "2eeb5358c1315dbcffefac25387da22b2be9d4b2bcd6b2b479834bd7de180986",
+       "bam_dong": "0766110679baedc8a689a7a0efb4a4239d28f1ee"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lượm đủ cho hôm nay",
+     "giai_thich": "Không tích trữ manna là bài học tín thác vào Đấng Quan Phòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 16, 2-4. 12-15",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "dân chúng phải đi lượm bánh ăn mỗi ngày"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/067.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Họ chỉ được lượm đủ nhu cầu của ngày hôm nay. Ngày mai, Thiên Chúa sẽ lại cung cấp cho họ.",
+       "sha256": "b0576dad0e083a3f305e38f032cdc690d3ed57f99d34a3c04f1308a6df342759",
+       "bam_dong": "5707d6d43d44f2a7f89cc29e7df1f2e5d47cbe1d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đổi mới không ngừng",
+     "giai_thich": "Mặc lấy người mới là cuộc chiến đấu liên lỉ, để Thánh Thần hoạt động.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4, 17. 20-24",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "Anh em hãy trở nên mới trong lòng trí anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5180-B/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christian living requires an ongoing struggle because it is a call to live justly in all relationships.",
+       "sha256": "42f9f3d0a083a1715271a72fec65836c7a49f88a6f486699d8114595992f6739",
+       "bam_dong": "1c82cae74c199e756573ff10c8c9b5ba840f280e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc một và thư Êphêsô cùng nói: ơn giải thoát đòi một cách sống khác.",
+   "su_diep": "Chúa đưa ta ra khỏi nô lệ và nuôi ta trên đường.",
+   "ap_dung": [
+    "Chọn một thói quen cũ để dứt trong tuần này.",
+    "Phó thác cho Chúa một mối lo về ngày mai."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5180-B/loi-chua.json",
+  "sha256": "c6342c655ec6d0763c965198f78c21ce6d64eacf8fee70c71239f424ee8ebf52",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 62,
+  "so_doc_lap": 55,
+  "van_tay": "e557df0ab986985bb71edd3ae33e50aee3b0e4608b1c24cd27383aaf31f6f657"
+ },
+ "van_tay_nguon": "1683dde679e1c969386e2eb3a3f7e73cf8b99c1d0696f7998c1f1211217e9381",
+ "ghi_luc": "2026-12-19T09:19:30.297Z"
+}

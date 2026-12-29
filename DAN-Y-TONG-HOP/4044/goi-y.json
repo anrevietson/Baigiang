@@ -1,0 +1,1064 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4044",
+ "celebrationCode": "4044",
+ "ten_le": "Thứ Năm tuần IV Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4044/005.md",
+   "ly_do": "Trùng 87% với 004.md."
+  },
+  {
+   "duong_dan": "4044/006.md",
+   "ly_do": "Trùng 85% với 052.md."
+  },
+  {
+   "duong_dan": "4044/009.md",
+   "ly_do": "Trùng 98% với 008.md."
+  },
+  {
+   "duong_dan": "4044/050.md",
+   "ly_do": "Trùng 99% với 053.md."
+  },
+  {
+   "duong_dan": "4044/053.md",
+   "dong": [
+    11,
+    12
+   ],
+   "ly_do": "Chép Ga 12,44-50, đoạn Tin Mừng của ngày khác."
+  },
+  {
+   "duong_dan": "4044/058.md",
+   "ly_do": "Trùng một phần 51% với 057.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4044/060.md",
+   "ly_do": "Trùng 96% với 055.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4044 và bộ Lời Chúa của catholic-cal-vn (Cv 13,13-25; Tv 88; Ga 13,16-20)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tôi tớ không trọng hơn chủ: rửa chân và phục vụ khiêm tốn",
+   "chu_de": "Sau khi rửa chân, Chúa Giêsu mời các môn đệ sống khiêm nhường phục vụ như Người; hạnh phúc là thực hành chứ không chỉ biết.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,16-17",
+    "doan": "gospel",
+    "trich": "Nếu các con biết điều đó mà thực hành thì có phúc"
+   },
+   "luan_de": "Chúa Phục sinh vẫn là Đấng rửa chân; môn đệ chỉ có phúc khi sống phục vụ khiêm tốn không chỉ trong nghi lễ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Rửa chân báo trước hiến tế thập giá",
+     "giai_thich": "Chúa quỳ gối trước thụ tạo như nô lệ; việc ấy báo trước hiến tế thập giá và là điều kiện để môn đệ tham dự vào hiến tế đó: khiêm tốn phục vụ. Chúa đến không để được phục vụ mà để phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,16",
+       "doan": "gospel",
+       "trich": "Tôi tớ không trọng hơn chủ, kẻ được sai không trọng hơn đấng đã sai mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/031.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Hành vi tự huỷ này báo trước và thể hiện nơi hiến tế thập giá",
+       "sha256": "555cc8abacd0212c1bf6ea87c5b8faddcc1f89bcc6805584c49116990ff54be6",
+       "bam_dong": "cee646bcb48e8cad25d6a3e6fab6663afe85ebd3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/031.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngài dến không phải để được phục vụ, nhưng để phục vụ và hiến mạng sống mình",
+       "sha256": "555cc8abacd0212c1bf6ea87c5b8faddcc1f89bcc6805584c49116990ff54be6",
+       "bam_dong": "72882c54b2c83fddae8378ae38d83393cf288fe2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/054.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Thầy đã nêu gương cho anh em, để anh em cũng làm như Thầy đã làm cho anh em",
+       "sha256": "011c3753669246e26248145299d4242bacbb97bb8b52cf23945a199add01a71a",
+       "bam_dong": "958737cf17e9404d38b585faaf1cbb905ebddc60"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường khó sống trong nền văn hóa thi đua",
+     "giai_thich": "Nền văn hóa của minh tinh, thần tượng và cạnh tranh khiến đức khiêm nhường lạc điệu; vậy mà Chúa dạy bằng việc làm, và khiêm nhường thật sẽ mang tên là bác ái.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,16",
+       "doan": "gospel",
+       "trich": "Sau khi đã rửa chân các môn đệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/011.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "hiện nay thật là khó sống một cuộc sống khiêm nhường",
+       "sha256": "d50866d909d67f2a6c3f17d44e3a66a6d3efb2654347b0edb637c6e5868fe843",
+       "bam_dong": "e8b9da5f31d7150b5cdf2eb84ff93591899172c3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Làm sao sống khiêm tốn trong một xã hội luôn tôn sùng sự hưởng thụ",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "f57b1ccf8f97df01bc079fcf88b7e8f4da80e698"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/011.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Và bấy giờ đức khiêm nhường sẽ mang tên là đức bác ái",
+       "sha256": "d50866d909d67f2a6c3f17d44e3a66a6d3efb2654347b0edb637c6e5868fe843",
+       "bam_dong": "12f06edb885099d5c8b64859232086db4a03dd51"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng chỉ mừng lễ rửa chân một lần trong năm",
+     "giai_thich": "Ta xúc động trong nghi lễ Thứ Năm tuần thánh nhưng chẳng sống điều gì trước hay sau đó; việc rửa chân phải thành lối sống trong cả năm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,17",
+       "doan": "gospel",
+       "trich": "Nếu các con biết điều đó mà thực hành thì có phúc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chúng ta chẳng sống điều gì trước hay sau đó",
+       "sha256": "d50866d909d67f2a6c3f17d44e3a66a6d3efb2654347b0edb637c6e5868fe843",
+       "bam_dong": "8c5dc50f29a4f92d5719e4bc4de6300ebb24ab14"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chỉ tái hiện lại một năm có một lần việc rửa chân cho những người khác",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "c1123b0f132d5fd54f3865e5c3c7c5b02486ab9d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Chúng ta chỉ sống Thánh lễ Tiệc Ly, cử hành nghi thức rửa chân trong Thánh lễ",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "90ecd68069574a285b2eccd6ad22d32dbc71a7db"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thực hành hơn thảo luận, phục vụ trong bổn phận mình",
+     "giai_thich": "Sống phục vụ có giá trị hơn ngàn cuộc thảo luận về phục vụ; không ai tự miễn việc phục vụ vì chức vị, và cha mẹ, vợ chồng đang rửa chân cho nhau mỗi ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,17",
+       "doan": "gospel",
+       "trich": "thì có phúc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "sống trong tình trạng phục vụ thì có giá trị hơn cả ngàn những cuộc thảo luận tốt đẹp về công cuộc phục vụ",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "aec05bf44fabab6fe0095a8c4d3bd30543df1aa7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Như người cha, mẹ được kêu gọi để phục vụ mỗi ngày và có thể là suốt cuộc đời cho con cái họ",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "055c4b3b6d76317476d6a26111df6742bf3c4238"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Không ai lấy cớ có chức vị hoặc phẩm giá, tự miễn cho mình những việc phục vụ, dù nhỏ mọn nhất",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "1c75a81f2ef155a67a36657eac1374c8dc6f4091"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được Chúa phục vụ để biết phục vụ",
+     "giai_thich": "Ta vẫn được Chúa nuôi dưỡng qua Thánh Thể nên được mời phục vụ nhau; môn đệ thật cũng nên tự hỏi mình là môn đệ của ai và có đang chỉ trích bất mãn không. Bài giảng trong Mùa Phục sinh đọc bài đọc dưới ánh sáng Mầu nhiệm Vượt Qua, đây không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,16",
+       "doan": "gospel",
+       "trich": "kẻ được sai không trọng hơn đấng đã sai mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chúng ta vẫn đang được Thiên Chúa phục vụ, nuôi dưỡng qua Thánh Thể để chúng ta được sống",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "4a5789c38bf23084a289a043d2586a78cd39e6c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Cảm thấy mình được diễm phúc khi bắt chước Đức Giêsu. Người hầu hạ",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "e42189ca14674675e097bbd97bd2dd07cb067875"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "a disciple is not greater than his master",
+       "sha256": "3b9902acb66defce45df37f6d0ee6deb02bc345ab21da94fe2707775004ecf18",
+       "bam_dong": "6192667ef26f03e52b1d9476467d54b7c24a3301"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 13,13-25: Phaolô cũng phục vụ như người được sai; Tv 88: con sẽ ca ngợi tình thương của Chúa tới muôn đời.",
+   "su_diep": "Chúa đã rửa chân cho tôi: tôi hãy rửa chân cho anh em.",
+   "ap_dung": [
+    "Làm một việc phục vụ thầm lặng cho người nhà hoặc đồng nghiệp trong tuần này.",
+    "Nhường một việc được khen để người khác làm."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ai đón nhận kẻ Thầy sai là đón nhận Thầy",
+   "chu_de": "Người được sai không hơn Đấng sai mình; người tiếp đón thấy Chúa nơi người được sai, và Chúa tiếp tục hiện diện qua các thừa tác viên của Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,20",
+    "doan": "gospel",
+    "trich": "Ai đón nhận kẻ Thầy sai, là đón nhận Thầy"
+   },
+   "luan_de": "Chúa Cha sai Con, Con sai môn đệ; ai đón nhận người được sai là đón nhận chính Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chuyện hoàng đế cải trang",
+     "giai_thich": "Chuyện Napoléon cải trang vào nhà hàng được anh bồi bàn giúp rồi sau đó tặng anh cả nhà hàng giúp ta hiểu: giúp người được sai là giúp chính Chủ. Đây là chuyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,20",
+       "doan": "gospel",
+       "trich": "là đón nhận Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Vâng lệnh của chủ tôi là Hoàng Đế Napoléon, tôi xin bà sang lại nhà hàng này cho anh bồi bàn",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "f13dda6f49942ffa3151210c5860fdaccdad33a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Mẩu truyện trên đây giúp chúng ta hiểu lời tuyên bố của Chúa Giêsu",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "ee78bc5ec88afa668eb84113c225bdfc9d25a4bb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ai là người được sai?",
+     "giai_thich": "Chúa Cha sai Con Một, rồi Con sai các Tông Đồ, những người Người chọn để tiếp tục sứ mạng; nối tiếp là mọi người tự nguyện đi theo Chúa và đã lãnh Rửa tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,20",
+       "doan": "gospel",
+       "trich": "Ai đón nhận kẻ Thầy sai, là đón nhận Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "người Chúa sai ở đây, trước tiên là các Tông Đồ, những người Chúa chọn để tiếp tục sứ mạng",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "9fe2c3120616467a219ad697cf0069fd2540d684"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/008.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Thiên Chúa Cha đã sai Con Một của Ngài đển thế gian",
+       "sha256": "c36df1009cf4370248f2be9410f5bf63780e8a75e9f4b364272fb4cf44da6409",
+       "bam_dong": "3986a6e68fb473d5681b80959edc21fbffa1ded9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người được sai không hơn Đấng sai mình",
+     "giai_thich": "Người được sai phải phục vụ như Đấng đã sai, và nhớ rằng cả bị từ chối lẫn được đón nhận đều thuộc đời Kitô hữu: Chúa đã đi qua con đường Thập giá thì môn đệ cũng vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,16",
+       "doan": "gospel",
+       "trich": "kẻ được sai không trọng hơn đấng đã sai mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "chúng ta không thể hơn Đấng đã sai chúng ta được",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "93c84fcdc8d2b433c89a31ba04065389745a1093"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "rejection as well as acceptance will be part of our Christian lives",
+       "sha256": "c1a0aaa4f19b1342d31a2c5ddcdced0d15f270f881c37d7fb201ff99805f38c6",
+       "bam_dong": "963bf3d9b48aad33a5c7120c0118caa151e5d413"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/057.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "we must expect to suffer, because our master Christ suffered",
+       "sha256": "c427f060697dc260b29c505840c158fc2a40ca70a3d6bd0947cadde103e8c558",
+       "bam_dong": "7708ca13cdbb53e9bbf98127814b52a93d8b1661"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa đã đi qua con đường Thập giá thì đồ đệ của Ngài chắc chắn cũng sẽ đi qua con đường ấy",
+       "sha256": "bcc74b294be88dbb08f14d7948c14c7d87ff10fafaab21cb0de221bc0723b855",
+       "bam_dong": "e66a78ab33a6396ed729431386efec77dab2eb7e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn ra Chúa nơi người Ngài sai đến",
+     "giai_thich": "Người tiếp đón được mời khám phá Chúa nơi người được sai, vượt lên những điều tầm thường nơi họ; mỗi người ta gặp là một sứ giả Chúa gửi đến để dạy ta bài học yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,20",
+       "doan": "gospel",
+       "trich": "là đón nhận Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        67,
+        67
+       ],
+       "trich": "chúng ta phải khám phá ra Chúa nơi những người được chúng ta tiếp đón",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "6676d851bfcfdbdf368c4c85f96c9c961443f41d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/004.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "để có thể nhìn ra Chúa nơi những người Ngài sai đến",
+       "sha256": "ceca63412ffeef0c39252d3db22db9ff22336d9f036b31294c53f45aae8ab52f",
+       "bam_dong": "0b05cc2511cff6b62f69441a26842c862ea52238"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/013.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "mỗi người con gặp là một sứ giả của Chúa",
+       "sha256": "e238e26dc2e8564c6d8dae80aeeb10dac2aa43fb08282be1bd2ee6075e369e6e",
+       "bam_dong": "b2549076242bb88beb4ae2e6740d51d84ccbe6c2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Các thừa tác viên và các bí tích",
+     "giai_thich": "Chúa chọn không liên hệ trực tiếp nữa mà qua những người anh em, các thừa tác viên; vì thế ta tôn trọng, tin tưởng những vị đại diện Chúa vì nhờ họ ta được gặp ơn Chúa qua các bí tích, và vui vẻ đón nhận sự hướng dẫn của người có trách nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,20",
+       "doan": "gospel",
+       "trich": "và ai đón nhận Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "biết tôn trọng, kính mến và vâng phục những vị đại diện của Chúa",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "f66338737655d0d9af5c69c3857a9200b095126c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Thiên Chúa quan hệ với chúng ta qua trung gian những người anh em, các thừa tác viên của Người",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "0dd49b446366caae733a507a2445c70a5515972c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "Khi Phêrô làm phép rửa, là chính Đức Giêsu làm phép rửa",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "b6744c5c864d75d907d2a0e07fb71c1c66dbff85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/013.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tôi có luôn vui vẻ đón nhận sự hướng dẫn của những người có trách nhiệm hướng dẫn tôi không",
+       "sha256": "e238e26dc2e8564c6d8dae80aeeb10dac2aa43fb08282be1bd2ee6075e369e6e",
+       "bam_dong": "eeef47f2099a03d048b6b7fe26fe3ec65cf8ae0f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 13,13-25: cộng đoàn hội đường Antiôkia đón tiếp Phaolô và Barnaba; Tv 88: con sẽ ca ngợi tình thương của Chúa.",
+   "su_diep": "Ai đến với tôi hôm nay có thể là người Chúa sai: hãy đón như đón Chúa.",
+   "ap_dung": [
+    "Chào hỏi và lắng nghe một người mình hay bỏ qua, như thể Chúa gửi họ đến.",
+    "Cảm ơn một linh mục hay người có trách nhiệm đã phục vụ mình."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Kẻ ăn bánh của Ta sẽ giơ gót lên đạp Ta: Giuđa và sự tự do",
+   "chu_de": "Chúa biết trước sự phản bội của Giuđa nhưng vẫn chọn, vẫn trao miếng bánh và tôn trọng tự do; kế hoạch cứu độ không vì thế mà hỏng.",
+   "loi_chua_nen": {
+    "ref": "Ga 13,18",
+    "doan": "gospel",
+    "trich": "Chính kẻ ăn bánh của Ta sẽ giơ gót lên đạp Ta"
+   },
+   "luan_de": "Sự phản bội không phá được chương trình của Thiên Chúa; Chúa tôn trọng tự do và nói trước để môn đệ khỏi vấp ngã mà tin Người là Đấng Hằng Hữu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vì sao đọc đoạn này trong Mùa Phục sinh?",
+     "giai_thich": "Phụng vụ đặt đoạn này giữa Mùa Phục sinh để cho thấy dù Giuđa phản bội, chương trình cứu độ của Thiên Chúa vẫn thành tựu: Chúa đã chịu đựng, phục sinh và về trời; đây cũng củng cố các tông đồ và ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,19",
+       "doan": "gospel",
+       "trich": "để một khi xảy đến, các con tin rằng: Thầy là ai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Dù ông Giuda có phản bội đi nữa thì chương trình cứu độ của Thiên Chúa vẫn cứ thành tựu",
+       "sha256": "b41d9b3d16ac1a11ec48bf25bb098ba1b47e482a7b8c5b48ca7924af29ad05de",
+       "bam_dong": "3dd05555de1550ba1e8a5bf2edd36d4bf9f6dc76"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/003.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Nhưng tại sao Giáo Hội lại cho chúng ta suy niệm lại đoạn Tin Mừng này trong những ngày của mùa Phục Sinh",
+       "sha256": "bcc74b294be88dbb08f14d7948c14c7d87ff10fafaab21cb0de221bc0723b855",
+       "bam_dong": "07a98a06c52ba33254da1d93d1827dce6c519ce0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa chọn và tôn trọng tự do",
+     "giai_thich": "Chúa biết những kẻ Người chọn nhưng không ép; ơn được chọn có thể mất do chính tự do con người, và Chúa quảng đại, bình tĩnh trước kẻ hãm hại mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,18",
+       "doan": "gospel",
+       "trich": "Thầy biết những kẻ Thầy đã chọn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thiên Chúa tôn trọng tự do tối đa của mỗi người nơi cuộc sống của họ",
+       "sha256": "b41d9b3d16ac1a11ec48bf25bb098ba1b47e482a7b8c5b48ca7924af29ad05de",
+       "bam_dong": "3fd0d9b21035d1d8d19695905188036b805017de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "tin hay không, chấp nhận hay từ chối Chúa, thì thuộc quyền tự do lựa chọn của mỗi người",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "3ac1f0b9dfdae2c27b38b56a2be1cfcc0c0c7fd2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đức Giêsu bình tĩnh, vì có lòng quảng đại đối với kẻ hãm hại mình",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "9e604dbabbb2e6ccd870fd318cb2372e01fd5c90"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/003.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Hồng ân này có thể bị mất đi do chính quyền tự do của con người",
+       "sha256": "bcc74b294be88dbb08f14d7948c14c7d87ff10fafaab21cb0de221bc0723b855",
+       "bam_dong": "ed65fa95a7e87a40b4cddb49043a89629eb7da72"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa không lầm, và sự phản bội không cần thiết cho cứu độ",
+     "giai_thich": "Chúa không chọn lầm; lạm dụng tự do Chúa ban là một án phạt, còn tội của Giuđa cũng là tội của ta kéo dài; sự phản bội không cần thiết cho cứu độ và cho các tông đồ biết đời truyền giáo có thử thách và thất bại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,18",
+       "doan": "gospel",
+       "trich": "nhưng lời Thánh Kinh sau đây phải được ứng nghiệm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "lạm dụng sự tự do Chúa ban là một án phạt",
+       "sha256": "b41d9b3d16ac1a11ec48bf25bb098ba1b47e482a7b8c5b48ca7924af29ad05de",
+       "bam_dong": "85437a8e8fab35ee54621b3d0d5bfbdd5f15fcde"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "sự phản bội của Giuda không cần thiết chút nào cho công cuộc cứu thế",
+       "sha256": "b41d9b3d16ac1a11ec48bf25bb098ba1b47e482a7b8c5b48ca7924af29ad05de",
+       "bam_dong": "5dd27c5ed995f85b16c2d10ba116712b25373644"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đời truyền giáo của họ gặp nhiều thử thách và thất bại",
+       "sha256": "b41d9b3d16ac1a11ec48bf25bb098ba1b47e482a7b8c5b48ca7924af29ad05de",
+       "bam_dong": "8ff2d35c3a767d0615bcb827a76962338fb4ec2e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Miếng bánh trao cho người sắp phản",
+     "giai_thich": "Chúa chấp nhận trao miếng bánh cho người sắp đạp mình, đó là đỉnh cao của khiêm nhường; chung bàn là dấu bạn bè trung thành nên ta phải trung thành với nhau và với Chúa trước khi đến bàn tiệc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,18",
+       "doan": "gospel",
+       "trich": "Chính kẻ ăn bánh của Ta sẽ giơ gót lên đạp Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/011.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa Gìêsu chấp nhận trao miếng bánh cho người sắp đạp vào lưng mình",
+       "sha256": "d50866d909d67f2a6c3f17d44e3a66a6d3efb2654347b0edb637c6e5868fe843",
+       "bam_dong": "a662b5e6ae016b7bdb46ee26f41322984aae9b4f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/030.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ngài đã khiêm nhường khi chấm bánh và phục vụ cho Giuđa",
+       "sha256": "b6a5a19cadf82103e8629c0eb868e879409c0146abc4a1507e79b00d8588691a",
+       "bam_dong": "c4b8fedfbd04f05149516e1d89be6bc71425c5f9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We must strive to be true to one another and to Christ before we join him at table worthily",
+       "sha256": "fe35d1edb912d684574c0e21aa54399db4146cff3682a93512ee8f3168626ebc",
+       "bam_dong": "64d8f786c6969a1e0b393253108f07710b08fc6d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ta là Đấng Hằng Hữu, đừng vấp ngã",
+     "giai_thich": "Chúa nói trước để khi việc xảy ra các môn đệ tin Người là Đấng Hằng Hữu; sự việc ấy là cái chết và phục sinh sẽ biểu lộ thần tính của Người, và ta cần đứng vững dù có người bỏ cuộc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13,19",
+       "doan": "gospel",
+       "trich": "Thầy nói điều đó với các con ngay từ bây giờ, trước khi sự việc xảy đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "các con tin Ta là Thiên Chúa, là Đấng Tự Hữu",
+       "sha256": "bcc74b294be88dbb08f14d7948c14c7d87ff10fafaab21cb0de221bc0723b855",
+       "bam_dong": "fb0cddc2ba462cfc9108188f1f67bbe1a08c97ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/052.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chính cái chết và phục sinh này, sẽ biểu lộ thần tính của Người",
+       "sha256": "fc23f010f590244c54ba3f1d8139bdd0f15123c46504b3837e3ab33a9a8bc3c3",
+       "bam_dong": "63fbdc124a0ecd4c2614ef47c45888dbbfaed277"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Đức Giêsu muốn đề phòng các bạn hữu của mình khỏi vấp phạm vì một người trong nhóm bỏ cuộc",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "f8dcfeac008754330bdc88a96c7daf5bce020f7f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus' frequent use of the name of God, 'I am', is a strong indicator",
+       "sha256": "44d3ddf0e1e7288fe626ec869d741b0b842b54de290cd3be454434ddd35f2c0b",
+       "bam_dong": "4f0bcafcd1714c9ab795a06b22811472124b8ce9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 13,13-25: Chúa chọn Đavít dù Saolê bị loại, cùng một Thiên Chúa trung tín; Tv 88: Đavít là tôi tớ Chúa đã chọn.",
+   "su_diep": "Sự yếu hèn hay phản bội của con người không làm hỏng kế hoạch của Chúa: hãy đứng vững và tin.",
+   "ap_dung": [
+    "Xét xem mình có đang phản Chúa bằng một thói quen và xin ơn sửa đổi.",
+    "Tha thứ hay tìm làm hòa với người từng phản bội mình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phaolô giảng ở hội đường Antiôkia: lời hứa ứng nghiệm nơi Chúa Giêsu",
+   "chu_de": "Phaolô tóm lược lịch sử Israel để loan báo rằng Thiên Chúa đã ban cho Israel Đức Giêsu làm Đấng Cứu Độ theo lời hứa.",
+   "loi_chua_nen": {
+    "ref": "Cv 13,23",
+    "doan": "firstReading",
+    "trich": "theo lời hứa, Thiên Chúa ban cho Israel"
+   },
+   "luan_de": "Lịch sử cứu độ không bị hủy bỏ mà được kiện toàn nơi Chúa Giêsu; Hội Thánh phải loan báo tính thời sự của hành động cứu rỗi ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phaolô được mời nói trong hội đường",
+     "giai_thich": "Sau khi đọc sách luật và các tiên tri, Phaolô được mời nói; điều này giống phụng vụ Lời Chúa mỗi đầu thánh lễ, nơi một người được mời giải thích Lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,15",
+       "doan": "firstReading",
+       "trich": "Hỡi anh em, nếu ai trong anh em có lời khuyên bảo dân chúng, xin hãy nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngày Sabbat, Phaolô và Barnaba vào ngồi trong hội đường",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "1d7a175820e7856f264eb80e1b3ef912f7601f23"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đó là điều cộng đồng đã phục hồi trong phụng vụ lời Chúa mỗi đầu thánh lễ",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "fd0736872c1c102c52a19d5e2904a4c3884854e0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We are given an example of how Paul preached Christ to the Jews",
+       "sha256": "96ebc946864233c80749c5088b35a752f649adc0fff27e2bcb7dd5265810cd11",
+       "bam_dong": "876db554b3b35e41db122812b6d2b7fff1ebe3dc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa hiện diện trong lịch sử Israel",
+     "giai_thich": "Phaolô thuật lại việc chọn tổ phụ, giải phóng khỏi Ai Cập, vua Đavít; Thiên Chúa can thiệp trong lịch sử rất nhân loại, và muốn con người triển nở; ta tự hỏi mình góp phần gì vào công trình của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,17",
+       "doan": "firstReading",
+       "trich": "Người ra tay mạnh mẽ đưa cha ông chúng ta ra khỏi nước ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Phaolô lấy lại trọn lịch sử Israel",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "b26dc2dac9855df5d1a56539e2a571b9035ea371"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chính trong lịch sử quốc gia, rất nhân loại mà Thiên Chúa đã can thiệp",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "a16a71b2d85122d131894bb93c2166e3d25dfb42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Hôm Nay tôi sẽ góp phần nào vào công trình đồ sộ của Chúa",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "5a9a8378ef0afcd222935c04fe5cccf61a9a1ea3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cựu Ước được kiện toàn nơi Chúa Kitô",
+     "giai_thich": "Chương trình của Thiên Chúa không bị tiêu hủy mà được kiện toàn nơi Chúa Giêsu; Chúa Giêsu ứng nghiệm lời hứa với Israel và mọi hy vọng của ta trong Mùa Phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,22",
+       "doan": "firstReading",
+       "trich": "người vừa ý Ta, người sẽ thi hành mọi ý muốn của Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nhưng được kiện toàn ở Tân ước, trong Chúa Giêsu Kitô",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "e50224e8e5c34b848e27f1834f16a6956fd7670e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul illustrates how the Old Testament has been fulfilled in Jesus Christ",
+       "sha256": "db37ab690dd46ace42548eb14e511729c7fcd5ca4dd26aa9e912461bb1bd6866",
+       "bam_dong": "a9f5c5925906b53688d5c251fa23b79d51092d08"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "showing how Jesus is the fulfilment of God's promises to Israel",
+       "sha256": "aee8436acf4468c324192fbd3a6c334144cbda18f9639ededc1911704b8d813c",
+       "bam_dong": "a62f577032d983f1ac014cb690f189aae808954d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "In this Easter season we celebrate that Jesus also fulfils all our hopes",
+       "sha256": "d6609ec0d32de2658988aac38b14c3e86e5788b99419194f815b9be3d23f4bb3",
+       "bam_dong": "e3d31c64f907a6aaa99563f145c003b6873a27b1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tính thời sự của hành động cứu rỗi",
+     "giai_thich": "Dựa vào quá khứ hay lặp lại các sách Thánh chưa đủ: Hội Thánh phải loan báo mầu nhiệm hiện thời của Chúa Kitô, Đấng đang cứu chuộc hôm nay và thấy hành động ấy trong các biến cố.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 13,25",
+       "doan": "firstReading",
+       "trich": "Tôi không phải là người mà anh em lầm tưởng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Giáo hội không phải làm lại một giáo thuyết cũ theo hướng đương thời",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "5aa7757345f44c1e9c3086f7bff34966088be397"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4044/055.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa ban cho Israel Đức Giêsu làm Đấng cứu độ",
+       "sha256": "9b7fdeb4c6dfb15fb5d4e50cf0de61ca1eb5a980acfcd360a17e9d30449548fc",
+       "bam_dong": "e3c49328896835768a906bb8bd1c9a2c26afa7d7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 13,16-20: Phaolô là người được sai, và người Chúa sai không hơn Đấng sai mình; Tv 88: Chúa tìm được Đavít tôi tớ Chúa.",
+   "su_diep": "Thiên Chúa trung tín với lời hứa: hãy đọc lịch sử và đời mình dưới ánh sáng Chúa Giêsu.",
+   "ap_dung": [
+    "Dành một lúc đọc lại Cv 13,16-25 để thấy Chúa dẫn dắt qua lịch sử.",
+    "Hỏi mình hôm nay mình góp phần gì vào việc Chúa đang làm trong gia đình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4044/loi-chua.json",
+  "sha256": "988cb684e25d92234fc18eddb4cae67a0d2202a4a0e3deb360dd84033cab4a7f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 28,
+  "so_doc_lap": 23,
+  "van_tay": "ad7198c020a13f0f9ae55d6084351df9118b6db60f038f1bd3701869bddfa663"
+ },
+ "van_tay_nguon": "78130b62c62f9bd0298d2aea861e3754ba6a43f46f198bf6a90fd18bfc8fb26e",
+ "ghi_luc": "2026-12-17T01:34:39.216Z"
+}

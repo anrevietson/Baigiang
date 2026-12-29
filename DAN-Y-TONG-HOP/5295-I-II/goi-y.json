@@ -1,0 +1,627 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5295-I-II",
+ "celebrationCode": "5295",
+ "ten_le": "Thứ Sáu tuần XXIX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 25 bài giảng của thư mục. Bài đọc I năm I và năm II chủ yếu chỉ có chú giải tiếng Anh ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5295-I-II/032.md",
+   "ly_do": "Trùng 88% với bài 027"
+  },
+  {
+   "duong_dan": "5295-I-II/006.md",
+   "ly_do": "Trùng một phần với bài 002"
+  },
+  {
+   "duong_dan": "5295-I-II/007.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện một nhân vật cụ thể, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5295-I-II/012.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Hai cuốn phim cụ thể, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5295-I-II/043.md",
+   "dong": [
+    37,
+    84
+   ],
+   "ly_do": "Nội dung của Thứ Bảy, không thuộc ngày này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Biết đọc dấu chỉ thời đại",
+   "chu_de": "Người ta đoán được mưa nắng mà không nhận ra thời đại ân sủng đang đến.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,56",
+    "doan": "gospel",
+    "trich": "các ngươi biết tìm hiểu diện mạo của trời đất, còn về thời đại này, sao các ngươi không tìm hiểu"
+   },
+   "luan_de": "Thời đại là thời ân sủng của lịch sử cứu độ. Mỗi biến cố và mỗi gặp gỡ đều là dấu chỉ để ta nhận ra Chúa đang đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thời gian ân sủng",
+     "giai_thich": "“Thời đại” trong nguyên ngữ không chỉ là thời gian theo năm tháng mà là thời ân sủng của lịch sử cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,56",
+       "doan": "gospel",
+       "trich": "các ngươi biết tìm hiểu diện mạo của trời đất, còn về thời đại này, sao các ngươi không tìm hiểu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "nhưng là thời gian ân sủng của lịch sử cứu độ",
+       "sha256": "5738c91412b695c72779840020e8a7946c161f519f78c4171e63ac0b245b3143",
+       "bam_dong": "33ef9252f8755adaf52803c836bf159d2abceab8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ là gì",
+     "giai_thich": "Dấu chỉ là điều thấy được, qua đó ta khám phá điều không thấy nhưng có thật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/004.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Đó là những sự kiện ta có thể nhìn thấy được bằng giác quan, nhưng đồng thời qua nó, ta khám phá ra cái mà ta không thấy",
+       "sha256": "99059b5cdb648a5fdd8ead6b39e2d2e99f069aba48bedf5982094d3586f4546a",
+       "bam_dong": "af7624fd2c86b5f05fb332873fd4a1b48058761b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi biến cố là dấu chỉ",
+     "giai_thich": "Nhìn vào may mắn và cả thất bại, ta nhận ra lời mời tin tưởng; mỗi biến cố là dấu chỉ thời gian của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "mỗi biến cố đều là dấu chỉ thời gian",
+       "sha256": "d8cd3fb143c0d7e12160e94c64c73c250cd0b12831e2be01b2ee55a6601da095",
+       "bam_dong": "5d3d2fa3e5a6e9de1106698ad304efff487a4aa9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tỉnh thức đọc dấu chỉ",
+     "giai_thich": "Ơn gọi Kitô hữu là luôn tỉnh thức đọc dấu chỉ hiện diện và tác động của Chúa trong từng biến cố.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "luôn tỉnh thức để đọc được dấu chỉ của hiện diện và tác động của Chúa trong từng biến cố",
+       "sha256": "c6d6c6e3037d8226da0cc9e68e60c2f9809eded03f0e0f9d12e5c94630ccdda7",
+       "bam_dong": "9e487d419417f032ac49df9531700b3a5685e172"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đọc lòng mình",
+     "giai_thich": "Tại sao ta đoán thời tiết chính xác hơn những chuyển động của lòng mình?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Why is it that we seem to be able to interpret the weather signs more accurately than the movements of our own hearts",
+       "sha256": "35828e0a5f78e3c452e464c859889cf724077cd418509628058a668a5e03d73b",
+       "bam_dong": "0351db6660db0e5ab8ce2befeb02564e465877fb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,54-56, chung cho năm I và II.",
+   "su_diep": "Dấu chỉ của Chúa ở ngay trong ngày hôm nay.",
+   "ap_dung": [
+    "Cuối ngày nhìn lại một biến cố và hỏi: Chúa muốn nói gì?",
+    "Dành năm phút lắng nghe lương tâm."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nắm lấy cơ hội: chọn Chúa ngay",
+   "chu_de": "Chúa hỏi: sao không tự mình phê phán điều gì phải lẽ? Không ai chọn thay ta được.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,57",
+    "doan": "gospel",
+    "trich": "Tại sao các ngươi không tự mình phê phán điều gì phải lẽ"
+   },
+   "luan_de": "Với sự có mặt của Chúa Giêsu, đây là lúc quyết định; lựa chọn cơ bản là của mỗi người và không nên trì hoãn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lúc quyết định",
+     "giai_thich": "Đây là lúc Chúa thực hiện chương trình cứu rỗi; con người phải nắm cơ hội và chọn dứt khoát.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,57",
+       "doan": "gospel",
+       "trich": "Tại sao các ngươi không tự mình phê phán điều gì phải lẽ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "con người phải nắm lấy cơ hội, phải chọn lựa dứt khoát giữa hồng ân Thiên Chúa và sự hư mất đời đời",
+       "sha256": "4f01e6accab3912ec36aff654909451d3915e4aa8e3288b36eb9105e5247a66d",
+       "bam_dong": "8d74ae9d63aa281d0ae7669a81575effd6d545af"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hạnh phúc thật nơi Đức Kitô",
+     "giai_thich": "Người khôn ngoan nhận ra hạnh phúc thật chỉ có nơi Đức Kitô và vội hướng về Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chỉ có hạnh phúc thật nơi đức Kitô mà thôi và vội vã hướng về Ngài",
+       "sha256": "4f01e6accab3912ec36aff654909451d3915e4aa8e3288b36eb9105e5247a66d",
+       "bam_dong": "1657f1ced4dbf9e01a5c47571690968e95421be3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai chọn thay",
+     "giai_thich": "Không ai khác có thể thay tôi trước lựa chọn cơ bản.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/043.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "không ai, không một ai khác ngoài tôi có thể thay tôi trước lựa chọn cơ bản",
+       "sha256": "67fdfe462faaa74558aba2d92faab1f2858014401f87f49045c7a21407e054c6",
+       "bam_dong": "7131e14f90129f7cc7231c780801f66859a73c78"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc quan trọng thì giải quyết sớm",
+     "giai_thich": "Người khôn ngoan lo việc quan trọng sớm; số phận đời đời là việc quan trọng nhất mà ta không biết còn bao lâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "người khôn ngoan cẩn thận cũng lo giải quyết sớm",
+       "sha256": "253756621d21a684d7d7b745fdc8124fa058e771ace63181ed75f7e6ae727636",
+       "bam_dong": "cbac3020d6ec10ac6a146feda7245d17bb29e4fa"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khôn ngoan sâu xa",
+     "giai_thich": "Chú giải: ta khéo xử việc thường ngày nhưng dễ tự mãn; cần có cái nhìn rộng và khôn ngoan sâu xa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We should learn to develop a wide view of life and act out of a deep wisdom",
+       "sha256": "a03583a1afad049d6430c7f74a6617bc2fbfc44cc6f5488aed0f36e79ac787ef",
+       "bam_dong": "0b8cdbe3194f23cb8bc3e9a3254a276e3528c132"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,57.",
+   "su_diep": "Hôm nay là lúc để chọn.",
+   "ap_dung": [
+    "Bắt đầu việc mình hay trì hoãn về đời sống đức tin.",
+    "Tự mình xét xem điều gì phải lẽ trong một quyết định sắp tới."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lo liệu ổn thỏa trước khi ra tòa",
+   "chu_de": "Dọc đường hãy hòa giải với đối phương, kẻo bị đưa ra tòa; đời này là dịp hòa giải.",
+   "loi_chua_nen": {
+    "ref": "Lc 12,58",
+    "doan": "gospel",
+    "trich": "ngươi hãy cố lo liệu cho ổn thoả với nó đi"
+   },
+   "luan_de": "Dụ ngôn tòa án cảnh báo cấp bách: còn dọc đường thì còn thời gian tha thứ và hòa giải, đời sau chỉ còn thưởng hay phạt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cấp tốc hòa giải",
+     "giai_thich": "Chúa dùng dụ ngôn tội nhân ra tòa để thúc ta cấp tốc làm hòa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,58",
+       "doan": "gospel",
+       "trich": "ngươi hãy cố lo liệu cho ổn thoả với nó đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/042.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "bằng dụ ngôn hai người đưa nhau ra tòa, Chúa Giêsu khuyên hãy gấp rút lo hòa giải với nhau trước khi bị tòa kết án",
+       "sha256": "253756621d21a684d7d7b745fdc8124fa058e771ace63181ed75f7e6ae727636",
+       "bam_dong": "0ed32977f9497ed3045717352e526e1cb02b8ef1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời này là dịp hòa giải",
+     "giai_thich": "Dọc đường là thời gian còn sống; đời này là dịp tha thứ và hòa giải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/044.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ở đời này còn là dịp tha thứ và hòa giải, đời sau chỉ còn thưởng hay phạt vĩnh viễn",
+       "sha256": "72820f003ecea8eeb8ad8e33f9fb9ff442229a3be7b68ae8bcf3af2b2d6eed70",
+       "bam_dong": "cce27907fa340f42d064b5dc555004a93b9ff090"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bổn phận bác ái huynh đệ",
+     "giai_thich": "Mátthêu nhấn mạnh bác ái huynh đệ; Luca đặt dụ ngôn trong loạt lời khuyên về sự khẩn thiết phải hối cải.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/043.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Mát-thêu cũng ghi lại dụ ngôn này (Mt 5,25), nhằm nhấn mạnh đến bổn phận bác ái huynh đệ",
+       "sha256": "67fdfe462faaa74558aba2d92faab1f2858014401f87f49045c7a21407e054c6",
+       "bam_dong": "50ddc254b78d2fe9d25b6bf9a11cf83fe67d5180"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dù nhỏ mọn cũng chu toàn",
+     "giai_thich": "“Đồng kẽm cuối cùng” thúc ta chu toàn mọi bổn phận, dù nhỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12,59",
+       "doan": "gospel",
+       "trich": "ngươi sẽ không thể ra khỏi đó cho đến khi nào trả xong đồng xu cuối cùng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/004.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "chu toàn mọi bổn phận dù nhỏ mọn đến đâu đi nữa",
+       "sha256": "99059b5cdb648a5fdd8ead6b39e2d2e99f069aba48bedf5982094d3586f4546a",
+       "bam_dong": "c11e86e1039a0d0155b295508313a5f347604e58"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 12,58-59.",
+   "su_diep": "Hòa giải hôm nay, đừng để đến mai.",
+   "ap_dung": [
+    "Nhắn một tin hòa giải với người mình còn lấn cấn.",
+    "Trả một món nợ nhỏ còn trì hoãn."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Giằng co trong lòng và ơn giải thoát (Rm 7,18-25a)",
+   "chu_de": "Phaolô thấy trong mình điều lành muốn mà không làm; chỉ Đức Kitô cứu khỏi cái xác chết này.",
+   "loi_chua_nen": {
+    "ref": "Rm 7,24",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ai sẽ cứu tôi khỏi cái xác chết này"
+   },
+   "luan_de": "Bài đọc I năm I cho thấy ta cần được cứu: sự tự biết mình yếu là điều kiện để nhận ra thời ân sủng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cuộc giằng co chung của mọi người",
+     "giai_thich": "Chú giải: Phaolô tả chính xác cuộc giằng co giữa điều ta thật muốn và điều ta thật làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 7,24",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ai sẽ cứu tôi khỏi cái xác chết này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It is liberating to hear Paul describe so accurately the struggle each one of us experiences between what we really want and what we actually do",
+       "sha256": "94f7383ef39295b1695140e6bfbfdbeb4e14fc9187e1ed9103621c28a12aba99",
+       "bam_dong": "3752c50039f4ac4df46c80f18c6860bddb90f415"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không thoát bằng sức mình",
+     "giai_thich": "Chú giải: chỉ khi nhận ra quan hệ đúng với Chúa tùy ơn Ngài, không tùy cố gắng nhỏ bé của ta, con người mới thoát khỏi cảnh bất lực.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Only the realization that right relationship with God depends not upon man's puny efforts but upon God's gift in Christ frees man",
+       "sha256": "c023db961acebd79a2399a2a85c88271059087a79ec7d69ec94f2192d7a77be8",
+       "bam_dong": "3aaf9e891fba415031b89b1be23147867d4a87b8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn về Đức Kitô",
+     "giai_thich": "Chỉ có một cách ra khỏi tình trạng đáng buồn của con người: nhìn về Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đó là nhìn về đức Kitô",
+       "sha256": "4f01e6accab3912ec36aff654909451d3915e4aa8e3288b36eb9105e5247a66d",
+       "bam_dong": "846b261f427e28680405b4107072aef2a8886e1c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ân sủng Đức Kitô giải thoát",
+     "giai_thich": "Chú giải: ân sủng Đức Kitô giải thoát người ta khỏi sự vâng phục như nô lệ lề luật và nỗi đau tâm linh kèm theo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/045.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the grace of Christ liberates a man from the slavish obedience to the law",
+       "sha256": "9b8b01fe0e715a02127a2ba3674e6ff7be75393e9a6abdd310699f2bafc3d9db",
+       "bam_dong": "b04dca68359ee879e8c898aec60a547324ee4c1a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 7,18-25a).",
+   "su_diep": "Ơn Chúa cứu hơn sức ta.",
+   "ap_dung": [
+    "Thú nhận một yếu đuối với Chúa."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Một thân thể, một Chúa (Ep 4,1-6)",
+   "chu_de": "Phaolô khuyên sống xứng ơn kêu gọi: khiêm nhượng, hiền hậu, nhẫn nại, giữ hợp nhất.",
+   "loi_chua_nen": {
+    "ref": "Ep 4,2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Anh em hãy hết lòng khiêm nhượng, hiền hậu, nhẫn nại, chịu đựng nhau trong đức ái"
+   },
+   "luan_de": "Bài đọc I năm II cho thấy mặt thực hành của hiệp nhất: những đức tính hằng ngày. Kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu ấn của đời Kitô hữu",
+     "giai_thich": "Chú giải: dấu ấn là khiêm nhường, nhẫn nại, hiền hậu và yêu thương; mọi Kitô hữu đều thống nhất ở điểm này.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4,2",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Anh em hãy hết lòng khiêm nhượng, hiền hậu, nhẫn nại, chịu đựng nhau trong đức ái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Its hall marks are humility, patience, gentleness and love",
+       "sha256": "c17e306d26affed4970d7c7bc89e3438a59a33767b62cf3d3bbdc4f6ff730036",
+       "bam_dong": "b0396324a0f6dca6e7b084c5dcae567b8c16cf55"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một Chúa, một đức tin",
+     "giai_thich": "Chú giải: tuân phục một Chúa, thể hiện bằng một đức tin, một phép rửa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "These Christians pledge obedience to one Lord and this is demonstrated by their allegiance to one faith",
+       "sha256": "f1eb7d38a153708f811ae83f823f897a87dd738b27c7bbec4d8279df6484c9db",
+       "bam_dong": "b1d541cc94044a23d0496c7f7d5860d0d1d5bbfb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiệp nhất trong đời thường",
+     "giai_thich": "Chú giải: Phaolô đề nghị một cách diễn đạt cụ thể của hiệp nhất Kitô hữu trong đời thường.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "to propose a concrete expression of Christian unity in everyday life",
+       "sha256": "21580fd1a653f4783c0b36d5343a765bfed2a8d91bc61b5f91855f3b5a79eefc",
+       "bam_dong": "235b29618bee49d01b531d6d787ecb995379e2a4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiệp nhất nhờ đức tin và phép rửa",
+     "giai_thich": "Chú giải: mọi người hiệp nhất với Đức Kitô nhờ đức tin và phép rửa, nên không được chia rẽ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5295-I-II/046.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "they are all united to Christ through faith and baptism",
+       "sha256": "cba233ad0ecd556b264463700b3a9da4cda109e3854746aa5a31910e6a4007e1",
+       "bam_dong": "fa3eb7715c85c4de87d96305f7bc3d486f97518c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 4,1-6); kho chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Hiệp nhất bắt đầu từ những đức tính nhỏ.",
+   "ap_dung": [
+    "Nhẫn nại với một người trong nhà hôm nay."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5295-I-II/loi-chua.json",
+  "sha256": "6727d48e41e54db125419bb4fb0902d23a160ebe35efc3969df067541817e2bc",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 24,
+  "van_tay": "ca5d9b77624796359f6be800d6eab41af7ce234f06e1daa385b75a710315af20"
+ },
+ "van_tay_nguon": "cbab9591952d4ff4463b7649f1924dce9070512df4d2c6fa0a67018e5bffbb44",
+ "ghi_luc": "2026-12-21T00:17:49.533Z"
+}

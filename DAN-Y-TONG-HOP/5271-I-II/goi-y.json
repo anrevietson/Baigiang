@@ -1,0 +1,588 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5271-I-II",
+ "celebrationCode": "5271",
+ "ten_le": "Thứ Hai tuần XXVII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 9/10 bài giảng độc lập (1 bài trùng nằm ngoài thư mục). Kho không có bài giảng về Gl 1,6-12 (năm II) nên không có gợi ý riêng năm II. Giai thoại (xe lửa Colombia, Antôn và Amôna, sĩ quan Anh Đức) không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5150-C/001.md",
+   "ly_do": "Trùng 97% với 5271-I-II/011.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ai là người thân cận của tôi? Đừng định nghĩa, hãy trở nên người thân cận",
+   "chu_de": "Đức Giêsu trả lời câu hỏi của luật sĩ bằng cách đổi hướng: không hỏi ai là người thân cận của tôi mà hỏi tôi phải làm gì để trở nên người thân cận của kẻ khác.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,29",
+    "doan": "gospel",
+    "trich": "Nhưng ai là anh em của tôi?"
+   },
+   "luan_de": "Câu hỏi của luật sĩ muốn một định nghĩa để biết giới hạn của bổn phận. Dụ ngôn Samaritanô gạt bỏ mọi giới hạn: người thân cận là bất cứ ai cần ta giúp, và điều cần là bắt tay làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Luật sĩ muốn một định nghĩa và một ranh giới",
+     "giai_thich": "Người Do Thái thời đó hiểu người thân cận hẹp, và tầm nhìn của người lãnh đạo bị giới hạn bởi óc bè phái. Luật sĩ muốn biết phải yêu đến đâu thì đủ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,27",
+       "doan": "gospel",
+       "trich": "hãy thương mến anh em như chính mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ông muốn tìm một câu định nghĩa về",
+       "sha256": "9362314b34ba1840b5dce3f543913979189d0b52a2d19f802fd6474c2100a54e",
+       "bam_dong": "8eac9642cf2fed8f347a95356520092c8d036a75"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Cái tầm nhìn của họ bị giới hạn trong óc bè phái, độc quyền và dễ khinh chê người khác",
+       "sha256": "a1e1107ddebdffe8998b1c88fc0ae07fa38145c3e7d1c945057e8abb0f99bafb",
+       "bam_dong": "30b5d6d51547c35303bd72aa2b699cbfb19e924e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người thân cận là bất cứ ai cần ta",
+     "giai_thich": "Người Samari thuộc một dân ly giáo với Do Thái nhưng không cần biết nạn nhân là ai, bạn hay thù. Ông chỉ thấy một người cần giúp.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,33",
+       "doan": "gospel",
+       "trich": "Nhưng một người xứ Samaria đi đường đến gần người ấy, trông thấy và động lòng thương"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người thân cận là bất cứ ai",
+       "sha256": "9362314b34ba1840b5dce3f543913979189d0b52a2d19f802fd6474c2100a54e",
+       "bam_dong": "4715638d919c5a5c4a30dc79d39c58b21cd95bcf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ông không cần biết đó là ai, dân mình hay dân khác, bạn hay thù",
+       "sha256": "2d8d72f8bd1cc8e1333134ebe5cceb3aba052a0a6edcff71bbe94efac805d3e2",
+       "bam_dong": "1e9f59838764200a040eacd3ec1e867a0f239453"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đổi câu hỏi: ai là lân cận của người bị nạn?",
+     "giai_thich": "Chúa Giêsu đổi lại viễn lượng: thay vì tìm ai là người thân cận, hãy tỏ ra mình là người thân cận. Biết câu trả lời chưa đủ để vào Nước Trời, còn phải làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,37",
+       "doan": "gospel",
+       "trich": "Ông cũng hãy đi và làm như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúa Giêsu đã đổi lại viễn lượng",
+       "sha256": "b4bca1a6153a4e2fb32f58e123335084e6e734613b80c550afc8df2b027a7291",
+       "bam_dong": "03d802d5d009870991b6437388da5a6752032573"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tốt hơn nên tỏ ra mình là người thân cận đối với những kẻ đang cần mình giúp đỡ",
+       "sha256": "9362314b34ba1840b5dce3f543913979189d0b52a2d19f802fd6474c2100a54e",
+       "bam_dong": "0529c3ffde12217ae4dc46c1605bc3f9d7bf0c90"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,25-37 là trục chung cho năm I và II (Kim Chỉ Nam §150-152). Bài đọc I không dùng ở gợi ý này. Năm II: kho chưa có bài giảng về Gl 1,6-12.",
+   "su_diep": "Đừng hỏi ai là người thân cận của tôi; hãy hỏi tôi là người thân cận của ai.",
+   "ap_dung": [
+    "Nhớ tên một người quanh mình đang cần giúp và làm một việc cụ thể cho người ấy.",
+    "Xét xem tôi đang đặt ranh giới nào cho tình yêu của mình."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Yêu là cho đi: Samaritanô cho thời giờ, sức lực, tiền của, cả sự an toàn",
+   "chu_de": "Yêu theo Tin Mừng có nghĩa là cho đi; không ai nghèo đến mức không có gì để cho.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,37",
+    "doan": "gospel",
+    "trich": "Ông cũng hãy đi và làm như vậy"
+   },
+   "luan_de": "Bài giảng bắt đầu từ lời ca dao mà ai cũng thuộc, rồi dẫn đến dụ ngôn: Samaritanô cho tất cả. Câu lệnh \"hãy đi và làm như vậy\" có nghĩa là cho đi, và việc ấy đòi hy sinh nên cần ơn Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu nghĩa là cho",
+     "giai_thich": "Bài giảng mượn bài hát dân gian Qua cầu gió bay để nói yêu là cho, rồi nối với dụ ngôn người Samaritanô nhân hậu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Theo đó thì yêu có nghĩa là cho",
+       "sha256": "e202f5e0aa78c73705679ba8e419901aea5866088ac4c9dc7e4daef00f90405c",
+       "bam_dong": "4294cb4e5dd5fe4084bb23f0e6c2ba4a6e2910bd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho đi thời giờ, sức lực, tiền của và an toàn",
+     "giai_thich": "Samaritanô băng bó, đặt nạn nhân lên lừa, đưa về quán trọ và trả tiền. Mọi việc ấy là cho đi chính mình, kể cả sự an toàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,34",
+       "doan": "gospel",
+       "trich": "băng bó những vết thương, xức dầu và rượu"
+      },
+      {
+       "ref": "Lc 10,35",
+       "doan": "gospel",
+       "trich": "Hôm sau, lấy ra hai quan tiền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ông đã cho đi thời giờ, cho đi sức lực, cho đi tiền của",
+       "sha256": "e202f5e0aa78c73705679ba8e419901aea5866088ac4c9dc7e4daef00f90405c",
+       "bam_dong": "99cd5dd78cc6ace36abd56956473ca58e859144c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai nghèo đến mức không có gì để cho",
+     "giai_thich": "Người nghèo vẫn có thời giờ, sức lực, khả năng, nụ cười và sự cảm thông. Quà tặng càng đòi hy sinh càng có giá trị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Người nghèo không có tiền bạc để cho, nhưng người nghèo có thời giờ",
+       "sha256": "e202f5e0aa78c73705679ba8e419901aea5866088ac4c9dc7e4daef00f90405c",
+       "bam_dong": "a326c08e160033dd9ca91a7ab6a5df4bbec7f04f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc đòi hy sinh nên cần xin ơn Chúa",
+     "giai_thich": "Trong xã hội lòng ích kỷ đang hiển trị, làm như Samaritanô là điều khó. Bài giảng mời cùng cầu xin ơn trợ lực.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Đây là một việc làm dòi chúng ta nhiều hy sinh",
+       "sha256": "e202f5e0aa78c73705679ba8e419901aea5866088ac4c9dc7e4daef00f90405c",
+       "bam_dong": "6104f2603de1711eebedf12ad41f37a52ba9dd08"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,25-37.",
+   "su_diep": "Yêu là cho đi, và ai cũng có gì đó để cho.",
+   "ap_dung": [
+    "Cho đi một món quà không tốn tiền: thời giờ, nụ cười, lời an ủi.",
+    "Cầu xin cho nhau ơn vượt qua tính ích kỷ."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Dửng dưng cũng là tội: tư tế, Lêvi và người phú hộ",
+   "chu_de": "Tội của tư tế và Lêvi không phải là làm điều ác mà là bỏ qua nỗi đau của người khác; ngày phán xét sẽ dựa trên bác ái.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,31",
+    "doan": "gospel",
+    "trich": "Tình cờ một tư tế cũng đi qua đường đó, trông thấy nạn nhân, ông liền đi qua"
+   },
+   "luan_de": "Bài giảng nhắc rằng Chúa Giêsu không chỉ khen người Samaritanô mà còn lên án thái độ của hai nhà chuyên viên tôn giáo. Dửng dưng là tội, và bác ái là điều kiện của một đời sống con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dửng dưng trước nỗi khổ người khác cũng là tội",
+     "giai_thich": "Làm cho người khác khổ là tội, nhưng dửng dưng trước nỗi khổ của đồng loại cũng là một hành động tội ác không kém.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "dửng dưng trước nỗi khổ của người đồng loại cũng là một hành dộng tội ác không kém",
+       "sha256": "b63488746ed2781417bb30e180855916d3b699980f2a8f9878bb954f56e0697e",
+       "bam_dong": "99e6071447375e398066888804259fa11c030e38"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những chuyên viên tôn giáo lại đi qua",
+     "giai_thich": "Tư tế và Lêvi lẽ ra phải sống đạo hơn ai hết. Một bài giảng khác giải thích họ để lộ lòng dửng dưng, tình thương tự giới hạn vào người ruột thịt.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,32",
+       "doan": "gospel",
+       "trich": "Cũng vậy, một trợ tế khi đi đến đó, trông thấy nạn nhân, cũng đi qua"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "những chuyên viên về tôn giáo, những người lẽ ra phải sống đạo và tử tế hơn ai hết",
+       "sha256": "b63488746ed2781417bb30e180855916d3b699980f2a8f9878bb954f56e0697e",
+       "bam_dong": "893ad98ebb3e7bdc900f1bd3819523029e4f3015"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tình thương của họ tự giới hạn vào những người ruột thịt, bà con thân thuộc",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "fb8c1001c2eeca1035397e6479e47d66174173e1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người phú hộ và Lazarô",
+     "giai_thich": "Bài giảng liên tưởng đến người phú hộ: ông bị trầm luân không phải vì giàu mà vì dửng dưng với người hành khất trước cửa nhà.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người phú hộ bị trầm luân không phải vì giàu có, mà chỉ vì dửng dưng",
+       "sha256": "b63488746ed2781417bb30e180855916d3b699980f2a8f9878bb954f56e0697e",
+       "bam_dong": "d3c7f1bf305f99b8b60870db18573ed036b862b2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngày phán xét dựa trên bác ái",
+     "giai_thich": "Con người được phán xét dựa trên lòng bác ái. Bác ái là thành phần cấu tạo nên thân phận con người, không phải độc quyền của tín đồ một tôn giáo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Con người được phán xét không dựa trên niềm tin hay bất cứ nhãn hiệu tôn giáo nào mà chỉ dựa trên lòng bác ái mà thôi",
+       "sha256": "b63488746ed2781417bb30e180855916d3b699980f2a8f9878bb954f56e0697e",
+       "bam_dong": "d60c523d88d09c55f0c9f57656fccb8ce8214541"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 10,30-35.",
+   "su_diep": "Đừng quen với đau khổ của người khác; hãy dừng lại.",
+   "ap_dung": [
+    "Nhận ra một nỗi khổ quanh mình mà tôi vẫn đi qua.",
+    "Xin Chúa cho một trái tim mở rộng và nhạy cảm."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa Kitô là Samaritanô nhân hậu: Ngài băng bó ta và sai ta đi",
+   "chu_de": "Samaritanô trước hết là chính Chúa Giêsu, Đấng cúi xuống băng bó vết thương của ta; nhờ Thánh Thể ta có sức làm như Ngài.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,33",
+    "doan": "gospel",
+    "trich": "Nhưng một người xứ Samaria đi đường đến gần người ấy, trông thấy và động lòng thương"
+   },
+   "luan_de": "Một bài giảng đọc dụ ngôn như hình ảnh của chính Chúa Giêsu: Ngài đến gần, nhìn bằng ánh mắt trắc ẩn, băng bó và trả nợ bằng giá máu. Từ đó ta được mời noi gương, bằng những cử chỉ nhỏ như một lời nói, một nụ cười.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người Samaritanô là chính Chúa Giêsu",
+     "giai_thich": "Theo bài giảng, Chúa Giêsu vượt qua luật lệ, đến gần con người và cúi xuống băng bó, chấp nhận chết trên thập giá để đưa họ về quê trời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người Samaritanô nhân hậu được nhắc đến trong Tin mừng hôm nay là chính Chúa Giêsu",
+       "sha256": "f8b1b909af55ff4e77682554b654779b04c1c6359f396620e1a2d6bc85a40e41",
+       "bam_dong": "3aafd7696e64c2b79acf87afb1b2df8ac92554c7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta cũng là nạn nhân được băng bó",
+     "giai_thich": "Biết bao lần ta bị tội lỗi làm tổn thương. Chúa Kitô đoái thương, băng bó, tha thứ, và phục hồi sức khỏe bằng sự sống của Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chúa Kitô, hình ảnh người Samari nhân hậu, luôn đoái thương ta, băng bó tha thứ cho ta",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "0ad42c3715c7b8183128c9389db81f7edc896e51"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiến dâng chính mình làm lễ vật tình yêu",
+     "giai_thich": "Khi Đức Kitô tự hiến trên bàn thờ, ta cũng hiến dâng chính mình và trở thành tấm bánh bẻ ra cho tha nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chúng ta cũng hãy hiến dâng chính chúng ta làm lễ vật tình yêu cho Thiên Chúa",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "fa16e5de809b780e5eb771c367c0241deceae783"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Một lời nói, một nụ cười cũng xoa dịu",
+     "giai_thich": "Nếu không có tiền bạc, một lời nói, một nụ cười, một cử chỉ vẫn có sức xoa dịu nỗi khổ của đồng loại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "một lời nói, một nụ cười, một cử chỉ, một việc làm tốt cũng có sức xoa dịu và cảm thông",
+       "sha256": "f8b1b909af55ff4e77682554b654779b04c1c6359f396620e1a2d6bc85a40e41",
+       "bam_dong": "2188c60739417ab040b83bcf16d244d7bf73c32c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng. Việc đọc Samaritanô như hình ảnh Chúa Giêsu là cách đọc của bài giảng 012, 009.",
+   "su_diep": "Ta đã được Chúa băng bó, nên ta có thể băng bó người khác.",
+   "ap_dung": [
+    "Cảm tạ Chúa vì những lần Ngài đã băng bó ta bằng bí tích hòa giải.",
+    "Chọn một cử chỉ nhỏ để xoa dịu một người gặp khổ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Giôna trốn sứ mạng: Thiên Chúa đưa ông trở lại với anh em",
+   "chu_de": "Giôna không muốn đến Ninivê; bài giảng đọc đó là hình ảnh khuynh hướng tự nhiên tránh người khác, và Thiên Chúa không chấp nhận lối suy nghĩ hẹp hòi ấy.",
+   "loi_chua_nen": {
+    "ref": "Gn 1,2",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ngươi hãy chỗi dậy đi sang Ninivê, một thành rộng lớn"
+   },
+   "luan_de": "Giôna nhận lệnh sang Ninivê nhưng trốn sang Tharsê. Bài giảng nhìn thái độ ấy như khuynh hướng tự nhiên của con người đối với tha nhân, đối chiếu với câu hỏi của luật sĩ trong Tin Mừng. Thiên Chúa đưa ông trở lại với anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giôna thoái thác và đào ngũ",
+     "giai_thich": "Giôna tìm cách thoái thác vì chuyến đi gian khổ và dân Ninivê chưa chắc đón nhận. Ông lẽ ra nghĩ việc họ bị phạt không liên quan đến mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Gn 1,3",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Giona liền chỗi dậy để trốn sang Tharsê lánh xa mặt Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Giôna đã tìm cách thoái thác và đào ngũ trước lời mời gọi và sứ mạng",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "d47b44d2b019122f88f632b80872e323ec176743"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ai là anh em của tôi: dễ trả lời, khó thực hiện",
+     "giai_thich": "Câu hỏi về anh em đơn sơ mà liên hệ đến sự sống đời đời. Con người không được tự đặt hàng rào chủng tộc, màu da, ngôn ngữ hay giai cấp cho tình yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Một câu hỏi thật dễ trả lời, nhưng lại khó thực hiện",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "8af6b40033afb48e55dd6c282f1c35ba6b3f2f15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "con người không được quyền tự đặt ra những giới hạn của tình yêu",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "3c10cef1e4365845552f9356071713e3a4bf2475"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa đưa ông trở lại với anh em",
+     "giai_thich": "Trái với Giôna muốn tránh thành tội lỗi, Thiên Chúa bắt ông trở lại với anh em mình để làm phúc cho họ bằng lời rao giảng thống hối. Bài giảng đối chiếu với mẹ Têrêxa Calcutta giúp người bệnh không xét lý lịch.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5271-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Thiên Chúa đã bắt ông ta trở lại với anh em, chị em của mình để làm phúc cho họ",
+       "sha256": "90b1b61e00fd9acc9b98361eaadae6a440ad110b8a559c74b58f990a115fd20b",
+       "bam_dong": "9748c4ebd3c15eb6a71b387bbe18d08675258e30"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Gn 1,1–2,1.11). Năm II: kho chưa có bài giảng về Gl 1,6-12. Liên hệ Giôna với Tin Mừng là cách trình bày của bài giảng 009.",
+   "su_diep": "Thiên Chúa không để ta trốn khỏi anh em mình; Người đưa ta trở lại.",
+   "ap_dung": [
+    "Nhận ra điều tôi đang trốn tránh vì ngại phải gặp một người cụ thể.",
+    "Cầu nguyện cho những ai đang bị ngăn cách bởi hàng rào chủng tộc, giai cấp."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5271-I-II/loi-chua.json",
+  "sha256": "6d753f60bdf8efdc18762765a3272fb62f414111e616b5a021d54a59081dee8d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 10,
+  "so_doc_lap": 9,
+  "van_tay": "3d5b094081505eccf254e02c910c961d010f50fbf73ec00f4af7bfa280be25b2"
+ },
+ "van_tay_nguon": "b21233c77096c3babc1331f804983eed10dcb30e5a8f61cac2f3b3177bf04f5b",
+ "ghi_luc": "2026-12-20T23:10:31.264Z"
+}

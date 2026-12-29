@@ -1,0 +1,1043 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5072-I-II",
+ "celebrationCode": "5072",
+ "ten_le": "Thứ Ba tuần VII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5072-I-II/001.md",
+   "ly_do": "Trùng 82% với 023.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 5072-I-II và bộ Lời Chúa (năm I Hc 2,1-13; năm II Gc 4,1-10; Mc 9,29-36)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Lần loan báo thứ hai: họ không hiểu",
+   "chu_de": "Chúa Giêsu lại loan báo cuộc Thương Khó và Phục Sinh, nhưng các môn đệ không hiểu và không dám hỏi.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,30-36",
+    "doan": "gospel",
+    "trich": "Con Người sẽ bị nộp vào tay người ta và họ sẽ giết Người"
+   },
+   "luan_de": "Chúa kiên nhẫn huấn luyện các môn đệ; ta cũng hay không muốn hiểu điều mình ngại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa dồn công sức huấn luyện",
+     "giai_thich": "Chúa biết Người chỉ thành công nếu thông điệp được khắc ghi nơi những người Người chọn; nên Người dạy họ bài học khiêm nhường phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Vì Người dạy dỗ và bảo các ông rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu biết rõ rằng Ngài sẽ thất bại, trừ khi Ngài viết được thông điệp của mình trong những người Ngài đã chọn",
+       "sha256": "5b4c7fddc9844513afe13f87a0902dc459559cb7deb8f6a19505fbddc5ed2bd0",
+       "bam_dong": "0f458b7f72015452b9cf6e5b6faa80a5a64dd37d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "đã dậy các tông đồ về bài học khiêm nhường phục vụ",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "61e6ec271aa2769384f48bea5266dc615f4e3914"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con đường qua cái chết đến sự sống",
+     "giai_thich": "Cuộc đời Chúa là loan báo cái chết và sự sống lại; sống lại phát xuất từ quyền năng Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Khi đã bị giết, ngày thứ ba, Người sẽ sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        100,
+        100
+       ],
+       "trich": "đời sống không quan trọng, nhưng là cái chết",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "9a7bae33c85ccdf6d4122e566061898ece1303a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Giêsu ở thế chủ động vì sự sống lại phát xuất từ quyền năng của Thiên Chúa",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "88f39c2b44a70961b16db970a4d42f66750f639b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sợ biết thêm",
+     "giai_thich": "Họ không hỏi vì sợ biết nhiều hơn; tâm trí ta cũng loại bỏ điều không muốn thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Nhưng các ông không hiểu lời đó và sợ không dám hỏi Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Họ như những kẻ đã biết quá nhiều rồi, nên sợ biết nhiều hơn nữa",
+       "sha256": "5b4c7fddc9844513afe13f87a0902dc459559cb7deb8f6a19505fbddc5ed2bd0",
+       "bam_dong": "3e954313f4911602b0cdcc5997fa6e7fbf446112"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tâm trí con người vốn có năng khiếu lạ lùng để loại bỏ điều họ không muốn thấy",
+       "sha256": "5b4c7fddc9844513afe13f87a0902dc459559cb7deb8f6a19505fbddc5ed2bd0",
+       "bam_dong": "c481be684cd06ab0779823faf35fe46534515125"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Các ông không hiểu vì tâm trí các ông đang nghĩ đến một Đấng Cứu Thế hiển hách",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "3c2773de1c151dd9e6a4496cf467784e227a9dff"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin Mừng không tô hồng các tông đồ",
+     "giai_thich": "Các tông đồ kém cỏi như ta; Hội Thánh không chỉ do sức người. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Nhưng các ông không hiểu lời đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "Tin Mừng không tô hồng các tông đồ",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "2f7aed26d09a10ccf68fff1f946370cafd0008a4"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 54.",
+   "su_diep": "Đừng sợ hiểu điều Chúa nói.",
+   "ap_dung": [
+    "Hỏi Chúa về điều mình ngại.",
+    "Học kiên nhẫn như Chúa với môn đệ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ai là người lớn nhất: làm tôi tớ mọi người",
+   "chu_de": "Dọc đường các môn đệ tranh luận ai lớn nhất; Chúa đảo ngược giá trị: làm lớn là làm đầy tớ.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,30-36",
+    "doan": "gospel",
+    "trich": "Ai muốn làm lớn nhất, thì hãy tự làm người rốt hết và làm đầy tớ mọi người"
+   },
+   "luan_de": "Giá trị con người nằm ở sự phục vụ, không ở địa vị; Chúa không hủy cao vọng nhưng uốn nó thành cao vọng phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bản năng thích làm lớn",
+     "giai_thich": "Xưa cũng như nay người ta thích làm lớn, gốc là kiêu ngạo, sinh chiến tranh và chia rẽ; các tông đồ cũng ganh ghét nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Các ông làm thinh, vì dọc đàng các ông tranh luận xem ai là người lớn nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Xưa cũng như nay, người ta thích làm lớn",
+       "sha256": "1126e124611aebb609cb1d2dffa7d2164fba8d90e29c3bb7121a352ea70b9a52",
+       "bam_dong": "76b1c724b7c712c4c842fe1f0e5188cede1dfe0c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nguồn gốc của bản năng đó là kiêu ngạo",
+       "sha256": "1126e124611aebb609cb1d2dffa7d2164fba8d90e29c3bb7121a352ea70b9a52",
+       "bam_dong": "2060f5222ba0ae44a2167a5c994f0245188c4d61"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "tông đồ lại còn ganh ghét nhau",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "bf64696f13a5e6e5780bcb9949178377ea6165ba"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cao vọng đúng và cao vọng sai",
+     "giai_thich": "Chúa không hủy cao vọng nhưng đổi tham vọng thống trị thành cao vọng phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Bấy giờ Người ngồi xuống, gọi mười hai ông lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đức Giêsu không huỷ bỏ cao vọng, nhưng Ngài định nghĩa nó lại cho đúng",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "151873463d8533949bb1d2254473f9798486e9d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Cao vọng sai làm hại cho sự hiệp nhất của cộng đoàn",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "4cc51b83a84c93ae46aee08d6e87e88f7ed636b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ngài đã đem cao vọng phục vụ để thay thế cho tham vọng thống trị",
+       "sha256": "5b4c7fddc9844513afe13f87a0902dc459559cb7deb8f6a19505fbddc5ed2bd0",
+       "bam_dong": "8e09c76a20cbc83e58076c0bc085ee7eede44f47"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tiêu chuẩn của Chúa là phục vụ",
+     "giai_thich": "Ai phục vụ là lớn; trong gia đình, người cha chỉ biết ra lệnh là nhỏ nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "thì hãy tự làm người rốt hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Tiêu chuẩn Chúa đưa ra để đánh giá một người, ấy là sự phục vụ",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "0a39bcba85027c7172415f9460b0bbc2fef19c25"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "giá trị của một con người không phải do địa vị của người đó",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "cdcc3f7ce1ce340eff223349d28eac11c6adf686"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Trong một gia đình, ai là người lớn nhất",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "9faa88d23afdb2bf21699fef084d3c4dd3f4ed11"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tôi tớ của các tôi tớ",
+     "giai_thich": "Các Giáo hoàng ký tên là tôi tớ của các tôi tớ; chuyện Paedaretos vui vì có 300 người hơn mình. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "và làm đầy tớ mọi người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ở cuối các văn kiện Tòa thánh, các Đức Giáo Hoàng thường ghi dòng chữ này cùng với chữ ký của mình",
+       "sha256": "71af440051f58694f9e3830117d80a65756daf9f669092c0de71319d15dc2768",
+       "bam_dong": "85463bc059599649929027412a46bc912e4ce35b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Bài Tin mừng hôm nay vẫn thường được dùng làm kim chỉ nam cho việc thi hành quyền bính trong Giáo hội",
+       "sha256": "71af440051f58694f9e3830117d80a65756daf9f669092c0de71319d15dc2768",
+       "bam_dong": "a1f43378bbc10c94c35dea2db3fd885ac75a6e16"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tôi rất vui vì trong xứ Sparta này còn có 300 người có tài, có đức hơn tôi",
+       "sha256": "5b4c7fddc9844513afe13f87a0902dc459559cb7deb8f6a19505fbddc5ed2bd0",
+       "bam_dong": "7fb8e2bcbc952bb2c92990d946d75f541cf534fb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phục vụ là quên mình",
+     "giai_thich": "Phục vụ là làm cho người khác, như cha mẹ phục vụ con cái; Chúa đứng đầu bằng cách phục vụ đến chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Bấy giờ Người ngồi xuống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Cuộc sống chỉ đáng sống khi sống để phục vụ người khác",
+       "sha256": "44ab03ebd41af75a48849ed08b89ce1b6e1b858dc595f16a85cb3568d62e7cfb",
+       "bam_dong": "98955afd8d4d8ff12b9075892571c81076842485"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chữ phục vụ cũng ngang ngửa với chữ làm việc",
+       "sha256": "44ab03ebd41af75a48849ed08b89ce1b6e1b858dc595f16a85cb3568d62e7cfb",
+       "bam_dong": "f89057913d82a5de765879628c9528bd0ff20065"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "người đứng đầu không phải là người được phục vụ, mà là người phục vụ kẻ khác",
+       "sha256": "046684c3bf1fcd3f943b7a591a045366a792038bd82bd42b78b8e68bb9cf32ff",
+       "bam_dong": "5258d4a925f790f8eebea0190ffed5242a98e5ff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 54.",
+   "su_diep": "Lớn là phục vụ.",
+   "ap_dung": [
+    "Làm một việc phục vụ không ai biết.",
+    "Nhìn người phục vụ quanh mình với sự kính trọng."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Đón nhận trẻ nhỏ vì danh Thầy",
+   "chu_de": "Chúa đặt một em bé giữa các môn đệ để dạy cách đón nhận người nhỏ bé.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,30-36",
+    "doan": "gospel",
+    "trich": "Ai đón nhận một trong những trẻ nhỏ như thế này vì danh Thầy, tức là đón tiếp chính mình Thầy"
+   },
+   "luan_de": "Đón người bé nhỏ, yếu đuối vô vị lợi là đón chính Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Em bé là biểu tượng người bé nhỏ",
+     "giai_thich": "Trẻ nhỏ biểu tượng cho kẻ hèn mọn, bị bỏ rơi, cần chăm sóc mà không trả lại được.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Và Người đem một em bé lại đặt giữa các ông, rồi ôm nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Em nhỏ ở đây, chính là biểu tượng của tất cả những gì bé nhỏ, hèn mọn, tùy thuộc",
+       "sha256": "4362af52fee481b7820306ad29f3b4351b67d24e582e9a265a1e92adb2c16601",
+       "bam_dong": "14b83747758f5fa636018a82a5186fac40f37da0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "những người bị bỏ rơi, bị khinh bỉ",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "05958bc661a6c452b70bee3a48c98edf398b9956"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đón tiếp vô vị lợi",
+     "giai_thich": "Đón tiếp vì mến Chúa, nhìn bằng mắt đức tin; tôi hay xua đuổi người tệ hơn mình, như thế là xua đuổi Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "tức là đón tiếp chính mình Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "đón tiếp cách vô vị lợi",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "f3a324c7d01c7448a77cd0c324be886260f298d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/022.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "lấy con mắt đức tin để nhìn nhận sự hiện diện của Chúa nơi tha nhân",
+       "sha256": "ace751de11fd5bf8311780631fa6634d204fd54a9e62eac1444da867dd286527",
+       "bam_dong": "f75c199a1933551e809c8a4efa07d117d823c516"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/023.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chính vì họ tệ hơn tôi nên tôi thường xua đuổi họ hoặc không thích ở gần họ",
+       "sha256": "daee27db9ac18c10b6fae57d16f3aa8a6a9b066cd18c388f7841a1a129382a1b",
+       "bam_dong": "8b5021e9680ae2177b9e1724240887fd4c1c9570"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bảo vệ sự sống trẻ nhỏ",
+     "giai_thich": "Khước từ trẻ nhỏ là chối bỏ Chúa, nhất là nạn phá thai.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "Và ai đón tiếp Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/004.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "phong trào sát hại các thai nhi",
+       "sha256": "42cf715ee762df8acf7bb30936c8d3f14c274191cecba24c60645ca6fc1960fb",
+       "bam_dong": "9748b27baa62ff52d427c5e362ec1113a5e21b24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/004.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa Giêsu đồng hoá Ngài với những trẻ nhỏ",
+       "sha256": "42cf715ee762df8acf7bb30936c8d3f14c274191cecba24c60645ca6fc1960fb",
+       "bam_dong": "517fcc046d8edc6b4b8a317ccd453032dc1e83f1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình thương vô vụ lợi",
+     "giai_thich": "Ta thương em bé chỉ vì nó là nó; đó là mẫu của tình thương Chúa muốn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,30-36",
+       "doan": "gospel",
+       "trich": "thực ra không phải đón tiếp Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/021.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Một tình thương hoàn toàn vô vụ lợi",
+       "sha256": "8d461ce64013ad02114c425113622ec3c89ef552e3a821c08ded1f3a1dbed23c",
+       "bam_dong": "e89feda41efe3aacafc9c2c0f536711596ba22fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "cầu xin Chúa cho những người có trách nhiệm trong một gia đình",
+       "sha256": "42cf715ee762df8acf7bb30936c8d3f14c274191cecba24c60645ca6fc1960fb",
+       "bam_dong": "6a2f432afe3495cd98398a73edf3c4a94b531103"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 54.",
+   "su_diep": "Đón người nhỏ bé là đón Chúa.",
+   "ap_dung": [
+    "Dành thời giờ cho một em nhỏ hoặc người yếu.",
+    "Cầu nguyện cho sự sống thai nhi."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "I"
+   ],
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chuẩn bị tâm hồn để chịu thử thách",
+   "chu_de": "Ben Sira dặn môn sinh: phụng sự Chúa là chuẩn bị chịu thử thách.",
+   "loi_chua_nen": {
+    "ref": "Hc 2,1",
+    "doan": "firstReading",
+    "trich": "hãy chuẩn bị tâm hồn để chịu thử thách",
+    "nam": "I"
+   },
+   "luan_de": "Thử thách là lò thanh luyện; ta kiên nhẫn tin cậy Chúa, nhất là với ánh sáng Phục Sinh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không ai được miễn thử thách",
+     "giai_thich": "Ben Sira thực tiễn, cho lời khuyên cụ thể thay vì giải bài toán sự dữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 2,1",
+       "doan": "firstReading",
+       "trich": "hãy chuẩn bị tâm hồn để chịu thử thách",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ben Sira là người thực tiễn",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "63b8338784722b7a922c3ffa4508968bb0a085f7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiên nhẫn chờ kết cuộc",
+     "giai_thich": "Hãy chấp nhận mọi điều xảy đến và kiên nhẫn để được thăng tiến trong ngày cuối cùng.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 2,4",
+       "doan": "firstReading",
+       "trich": "Con hãy chấp nhận tất cả những gì xảy đến cho con",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hãy kiên nhẫn để còn được thăng tiến trong ngày cuối cùng",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "c7f38bdd0eb80eb6818c4427e684b3470592ec15"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thử thách như lò đúc",
+     "giai_thich": "Vàng thử trong lửa; thử thách gạn lọc con người, nên tự sống chứ đừng vội khuyên người đau khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 2,5",
+       "doan": "firstReading",
+       "trich": "vàng bạc được thử trong lửa, còn những người được Chúa chọn, thì được thử trong khổ nhục",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thử thách là nguồn thanh tẩy, nguồn mọi giá trị",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "3c0df8057f9e6d44c13adef2967b31745a5aafe6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Đây là một lò đúc",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "c8571a9aa3b70e29b9e31858f9221920c5624d32"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Đôi khi không gì tàn tệ hơn là những người ban phát lời khuyên",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "188678b56aeb98975ad3d368c4b73a7b5a029ee3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ánh sáng Phục Sinh",
+     "giai_thich": "Ta đọc lời hiền nhân với ánh sáng Phục Sinh, áp dụng vào Chúa Giêsu và thử thách của thế giới.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 2,6",
+       "doan": "firstReading",
+       "trich": "Con hãy tin vào Thiên Chúa, và Người sẽ nâng đỡ con",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "với ánh sáng rõ rệt hơn mà lễ Phục sinh mang lại cho ngày Thứ Sáu Tuần Thánh",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "2a942260890879f60420dce2fea3829d38562d6b"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tin cậy Chúa trong đau khổ",
+     "giai_thich": "Đau khổ có thể làm nghi ngờ, nhưng người có đức tin thấy trong sự hiện diện của Chúa một sự khích lệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 2,10",
+       "doan": "firstReading",
+       "trich": "không ai trông cậy vào Chúa mà phải hổ thẹn",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Hãy tin vào Người và phần thưởng của các ngươi sẽ không mất đâu",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "54dd6ddc7b00162b9419f29ffc0e93f74094f9ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "người có đức tin tưởng tình thấy trong sự hiện diện của Chúa một sự khích lệ mà người vô thần thiếu vắng",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "782cc648b90c267193cd1552cf6bc5bccafe182c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,30-36: Chúa loan báo cuộc Thương Khó; Tv 54.",
+   "su_diep": "Thử thách là lò luyện của người được Chúa chọn.",
+   "ap_dung": [
+    "Dâng một thử thách đang gặp cho Chúa.",
+    "Cầu nguyện cho người đang đau khổ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    "II"
+   ],
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bởi đâu có xung đột giữa anh em",
+   "chu_de": "Thánh Giacôbê tìm nguồn gốc các xung đột trong cộng đoàn: những đam mê trong lòng.",
+   "loi_chua_nen": {
+    "ref": "Gc 4,1",
+    "doan": "firstReading",
+    "trich": "Anh em ganh tị mà không được mãn nguyện, nên anh em cạnh tranh và cãi cọ",
+    "nam": "II"
+   },
+   "luan_de": "Xung đột bắt nguồn từ nội tâm: ham muốn, ganh tị, kiêu căng; phương thuốc là khiêm nhường và yêu mến Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thánh Giacôbê lo âu vì xung đột",
+     "giai_thich": "Ngài tìm lý do các xung đột; vấn đề này rất thời sự.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,1",
+       "doan": "firstReading",
+       "trich": "Anh em ham muốn mà không được hưởng, nên anh em giết nhau",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Bởi đâu có chiến tranh, bởi đâu có xưng đột giữa anh em",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "9fd664b3b653cbab55d202cfa700613b153bef2f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/019.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God draws near to those who submit to him",
+       "sha256": "3ae42bf650603cc4292218642165c6c36f6332b6eb1bc6859998990a33b4d1c3",
+       "bam_dong": "802e120668b288833043c35b822e24b2b33268a4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ham muốn và ganh tị",
+     "giai_thich": "Yêu bản thân, thèm khát của cải; so sánh mình với người khác sinh buồn khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,2",
+       "doan": "firstReading",
+       "trich": "Anh em không có, là tại anh em không xin",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Yêu bản thân mình, thèm khát, ham muốn của cải vật chất tiền bạc",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "796275ae3902166c65fb9e23bad775ff8cc7178d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Ta ao ước điều mà người lân cận có",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "8fc153d592b11e5697a33782eb80371477bf0ced"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời cầu nguyện không tốt",
+     "giai_thich": "Ta xin với tà ý, muốn Thiên Chúa phục vụ dự tính ích kỷ của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,3",
+       "doan": "firstReading",
+       "trich": "Anh em xin mà không nhận được, là vì anh em xin không đúng",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Anh em cầu xin với tà ý",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "10ec84d38a018d4c2ebfc6fc75aa87fb7e76a10b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "chúng ta có ý lợi dụng Thiên Chúa",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "7a015aae84678be9df004df6ecb774857fc49542"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu thế gian là xa Chúa",
+     "giai_thich": "Yêu thế gian hơn Chúa như ngoại tình; không ai có thể có hai tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,4",
+       "doan": "firstReading",
+       "trich": "thân thiết với thế gian là thù địch với Thiên Chúa",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Không ai có thể có hai tình yêu",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "07f848da0b4e7a9dae9d0386af7ce743d7d64d97"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Tôi có yêu mến Người",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "2f7a26aced4d78aaa83901c8c8b9694a7b668876"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hạ mình xuống trước mặt Chúa",
+     "giai_thich": "Kiêu căng cũng sinh xung đột; xin lòng khiêm nhường để tôn trọng điều khác biệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 4,10",
+       "doan": "firstReading",
+       "trich": "Anh em hãy hạ mình xuống trước mặt Chúa và Người sẽ nâng anh em lên",
+       "nam": "II"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Đây còn là một nguồn phát sinh các cuộc xung đột",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "cdab2a781fb29e62349a3ae19d0100147b3d1323"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5072-I-II/006.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Xin chúc lành chúng con khỏi óc kiêu căng, bè phái",
+       "sha256": "d54ee655ef240024a58bfea44606582bd99a226c022b362e97327f427597eb6e",
+       "bam_dong": "889e5ac91ea40e63b3393853960ac56521cab316"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 9,30-36: các môn đệ tranh luận ai lớn nhất; Tv 54.",
+   "su_diep": "Xung đột bắt đầu từ lòng tôi.",
+   "ap_dung": [
+    "Xét xem ham muốn nào đang gây xung đột.",
+    "Xin ơn khiêm nhường trong lời cầu nguyện."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5072-I-II/loi-chua.json",
+  "sha256": "9f84bf211fe0b6483cb2735098d5e616036da80ba98e29f87f5788df69310a64",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 12,
+  "van_tay": "9543e42ff52372ed3942eb40ed6280c52e128737641d2f89d6c636cdbfd9312f"
+ },
+ "van_tay_nguon": "d732d763bf38957ce181ef68bd8347e336e6889a3339b43bbcb968a12f68936f",
+ "ghi_luc": "2026-12-17T02:23:04.296Z"
+}

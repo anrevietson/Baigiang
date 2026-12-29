@@ -1,0 +1,974 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4071",
+ "celebrationCode": "4071",
+ "ten_le": "Thứ Hai tuần VII Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4071/005.md",
+   "ly_do": "Trùng 100% với 004.md."
+  },
+  {
+   "duong_dan": "4071/009.md",
+   "ly_do": "Đề tài vâng phục ý Chúa, lạc trọng tâm bài đọc."
+  },
+  {
+   "duong_dan": "4071/013.md",
+   "ly_do": "Trùng 81% với 057.md."
+  },
+  {
+   "duong_dan": "4071/036.md",
+   "ly_do": "Trùng một phần 54% với 034.md."
+  },
+  {
+   "duong_dan": "4071/037.md",
+   "ly_do": "Trùng một phần 64% với 035.md."
+  },
+  {
+   "duong_dan": "4071/053.md",
+   "ly_do": "Trùng 98% với 057.md."
+  },
+  {
+   "duong_dan": "4071/054.md",
+   "ly_do": "Trùng 88% với 006.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4071 và bộ Lời Chúa (Cv 19,1-8; Tv 67; Ga 16,29-33)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Hãy can đảm lên, Thầy đã thắng thế gian",
+   "chu_de": "Sau lời tuyên xưng đức tin của môn đệ, Chúa báo họ sẽ tản mát, nhưng bảo họ can đảm vì Người đã thắng thế gian.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,29-33",
+    "doan": "gospel",
+    "trich": "Giữa thế gian, các con sẽ phải đau khổ, nhưng hãy can đảm lên, Thầy đã thắng thế gian"
+   },
+   "luan_de": "Đức tin của ta còn mong manh, nhưng Chúa không bỏ ta: Cha ở với Người, Người ở với ta, và chiến thắng của Người là chiến thắng cho mọi người theo Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin chưa vững",
+     "giai_thich": "Các môn đệ vừa tuyên xưng đã sắp bỏ trốn: họ tưởng hiểu mà thực ra chưa hiểu việc Chúa ra đi và được tôn vinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Bởi đó chúng con tin Thầy bởi Thiên Chúa mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "các môn đệ lại tuyên xưng đức tin một lần nữa",
+       "sha256": "ec254eaeb047234a011e97fd50369520441b5fa10208ad5b4e2e2efb1267c26d",
+       "bam_dong": "bc3fab7d587bee5979f0c95b224c0eb01cac5d49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "thực ra họ vẫn không hiểu được việc Người ra đi và được tôn vinh như thế nào",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "9cad82134b26cc02cede9fc7243e323bc81af603"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thầy không ở một mình",
+     "giai_thich": "Chúa Giêsu bình tĩnh trấn an: có Cha ở với Người và Cha không bao giờ bỏ rơi Con và những người Con chọn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Nhưng Thầy không ở một mình đâu, vì có Cha hằng ở với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Nhưng Thầy không cô độc đâu, vì Chúa Cha luôn ở với Thầy",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "4e43f6cda1318ba9ca24ca0634995f0f4cdee4f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/011.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Chúa Cha không bao giờ bỏ rơi Chúa Con mà Người yêu thương",
+       "sha256": "e4ef71f1b9e930bc7601b11b88f6a45e270a3f13eb301441ddbe0fe1c00a4ada",
+       "bam_dong": "0dd14ec755de9e950a6a6fce88417402c16c7554"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an trong Thầy",
+     "giai_thich": "Bình an, an toàn, chiến thắng thế gian đều từ đức tin; ta tìm bình an khi phó thác trọn mình cho Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Thầy nói với các con những điều đó để các con được bình an trong Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Peace, security, triumph over the world all spring from faith",
+       "sha256": "95332452bc22bcf441a16d50ce1dc039e5faa295c0e33e028e1ba6e131686627",
+       "bam_dong": "8118e028448860291a29292fd313860315d79b20"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "when we are willing to place our whole selves in his care",
+       "sha256": "f3429acc35c1780dde32e9a0f2b7f7a976bb83ba4cef06b1ae9277b804a63ebc",
+       "bam_dong": "83c6c45a1cf85dc6bf709a673fac8f01dd360a20"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thắng qua đau khổ và sự chết",
+     "giai_thich": "Chúa thắng thế gian không bất chấp mà chính qua đau khổ và chết; biến cố Phục sinh là chiến thắng đã hoàn tất. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Thầy đã thắng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "not despite, but through suffering and death",
+       "sha256": "2ae1028eb7148a4bba5f76d2b21aa39ec1ba257a484ff115d71bea0f9203569b",
+       "bam_dong": "8a1d4205405a161848a30258a800dc96f346bf98"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        63,
+        63
+       ],
+       "trich": "Sự phục sinh của Chúa Giêsu được coi như một biến cố đã hoàn tất",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "b0388dd9e30cf65ebf4dc235760c3bbf3c41822d"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 19,1-8: Phaolô giúp các môn đồ đón nhận Thánh Thần; Tv 67: Chúa chúc phúc và dẫn dắt muôn dân.",
+   "su_diep": "Can đảm lên: Chúa đã thắng và ở với ta.",
+   "ap_dung": [
+    "Phó thác một lo lắng cụ thể cho Chúa.",
+    "Nhớ rằng thử thách không có nghĩa là Chúa bỏ ta."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chúa thắng thế gian bằng tình yêu",
+   "chu_de": "Chúa dùng vũ khí Thập giá, tình yêu và tha thứ để thắng; tình yêu thắng sợ hãi.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,29-33",
+    "doan": "gospel",
+    "trich": "hãy can đảm lên, Thầy đã thắng thế gian"
+   },
+   "luan_de": "Tình yêu không loại trừ đau khổ nhưng làm cho đau khổ có nghĩa và mang lại bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu được ướp mặn bằng gian nan",
+     "giai_thich": "Chúa Cha yêu Con mà để Con chịu nạn; ta cũng có lúc thắc mắc vì sao Chúa thương mà để thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Thầy nói với các con những điều đó để các con được bình an trong Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tình yêu đâu có loại trừ đau khổ, và tình yêu được ướp mặn bằng thứ thách gian nan",
+       "sha256": "ec254eaeb047234a011e97fd50369520441b5fa10208ad5b4e2e2efb1267c26d",
+       "bam_dong": "c20469d2b5fcfbaf299e3eb75baff76a7ad3fd03"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chiến đấu để có Chúa Kitô",
+     "giai_thich": "Thử thách là quy luật của cuộc sống nên ta chiến đấu để có Chúa Kitô và để Người thắng trong ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Giữa thế gian, các con sẽ phải đau khổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chiến đấu để được có Chúa Kitô trong cuộc sống",
+       "sha256": "ec254eaeb047234a011e97fd50369520441b5fa10208ad5b4e2e2efb1267c26d",
+       "bam_dong": "ab80d9bc77a2fe7189231287f88740203493ad29"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thắng bằng tình thương và tha thứ",
+     "giai_thich": "Chúa không thắng bằng kiêu căng, tiền của hay khoa học mà bằng tình thương dám chết; Người đáp trả gian ác bằng tình thương, hận thù bằng tha thứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Thầy đã thắng thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "bằng tình thương chân thật, dám chết cho người mình yêu",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "936089c2a1106df08ab73120e771ab269bff3a05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/004.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ngài đã thắng thế gian bởi Ngài đã đáp trả lại gian ác bằng tình thương, hận thù bằng tha thứ",
+       "sha256": "cafd8af9daf79261fbaf459d64a9a78ae6a101ce712a33bdf83091cec6082fb7",
+       "bam_dong": "933527559c76128b20e2bd854764ebb7e1936118"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu thắng sợ hãi",
+     "giai_thich": "Bài giảng kể chuyện người mẹ sợ đứa con dị tật rồi yêu thương nó, để nói rằng tình yêu thắng vượt mọi sợ hãi; Chúa Giêsu cũng sợ đến đổ mồ hôi máu mà chế ngự được nhờ yêu thương. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "hãy can đảm lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/004.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thì ra tình yêu thắng vượt được mọi thứ sợ hãi nơi con người",
+       "sha256": "cafd8af9daf79261fbaf459d64a9a78ae6a101ce712a33bdf83091cec6082fb7",
+       "bam_dong": "2984a21b72f23fbaa8d1509397083ef0a4f5c5ec"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hãy can đảm lên",
+     "giai_thich": "Vì Chúa luôn ở bên, thử thách có nghĩa và không quá sức ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Nhưng Thầy không ở một mình đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/004.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Hãy can đảm lên, vì chúng ta luôn có Chúa ở bên",
+       "sha256": "cafd8af9daf79261fbaf459d64a9a78ae6a101ce712a33bdf83091cec6082fb7",
+       "bam_dong": "a98e93c600a282b4e9dda69268a61b7c3ce8543c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "không bao giờ Ngài để cho những đau khổ thử thách xảy đến với chúng ta quá sức chúng ta chịu đựng",
+       "sha256": "cafd8af9daf79261fbaf459d64a9a78ae6a101ce712a33bdf83091cec6082fb7",
+       "bam_dong": "a894462236a2a0ca9c88cb7193ec3a37c441358d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 19,1-8: Phaolô can đảm rao giảng ba tháng giữa tranh luận; Tv 67.",
+   "su_diep": "Tình yêu của Chúa mạnh hơn mọi sợ hãi.",
+   "ap_dung": [
+    "Đáp trả một điều xúc phạm bằng lời tử tế.",
+    "Cầu nguyện để tình yêu thắng một nỗi sợ của mình."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chúa luôn ở gần: chuyện dấu chân trên cát",
+   "chu_de": "Ta lo ngày mai và gian nan là thân phận, nhưng Chúa ở gần và bồng ta trên tay.",
+   "loi_chua_nen": {
+    "ref": "Ga 16,29-33",
+    "doan": "gospel",
+    "trich": "Nhưng Thầy không ở một mình đâu, vì có Cha hằng ở với Thầy"
+   },
+   "luan_de": "Hy vọng Kitô giáo là sức mạnh nuôi dưỡng tình yêu; Chúa luôn đồng hành, nhất là lúc ta tưởng bị bỏ rơi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lo ngày mai và gian nan",
+     "giai_thich": "Lo ngày mai là bản tính con người; gian nan khốn khó là thân phận mọi người, và môn đệ còn bị ghét vì theo Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Giữa thế gian, các con sẽ phải đau khổ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Lo lắng cho ngày mai là bản tính của con người",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "4b895a19205fd9b707db92f0160b6dbbc3558967"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Gian nan khốn khó như là thân phận con người và của mọi người",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "c2ab75322d9ce8fea8d76e8ed49ad495034fb1dd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa gần mà ta không nhận ra",
+     "giai_thich": "Như hai môn đệ Emmau; chuyện người đi trên cát thấy một dấu chân vì Chúa bồng trên tay. Chuyện dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "vì có Cha hằng ở với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa ở gần chúng ta luôn mãi để nâng đỡ và che chở chúng ta",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "6a28636a2dd5dabcec8d182f093a362b25b36a39"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/003.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "lúc đó Cha bồng con trên tay",
+       "sha256": "30ca61e0567af31935272531a297c8c0bfed9b02a2aec4aacbcb9b234abb05d9",
+       "bam_dong": "1f2013a95ff289adf040eef44d22049cc330f2cf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng nuôi dưỡng tình yêu",
+     "giai_thich": "Nghịch cảnh còn đó nhưng tình yêu Chúa thắng; hy vọng không phải phần thưởng xoa dịu mà là sức mạnh nuôi dưỡng yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Thầy nói với các con những điều đó để các con được bình an trong Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/011.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "như một sức mạnh có khả năng nuôi dưỡng cho tình yêu chúng ta trên mọi bước đường đời",
+       "sha256": "e4ef71f1b9e930bc7601b11b88f6a45e270a3f13eb301441ddbe0fe1c00a4ada",
+       "bam_dong": "ba2ce01172b3cfe284ebaf0d8521286e1676a750"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện lâu dài",
+     "giai_thich": "Đức tin đòi dấn thân và tiếp xúc lâu dài trong cầu nguyện để nghe từ lòng mình lời \"Tin tưởng lên\".",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "hãy can đảm lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/011.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Cần phải có một sự tiếp xúc lâu dài trong cầu nguyện",
+       "sha256": "e4ef71f1b9e930bc7601b11b88f6a45e270a3f13eb301441ddbe0fe1c00a4ada",
+       "bam_dong": "407cfd25c0ba231d58e1d4501582179697a80e67"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hội Thánh có lúc bị bỏ rơi",
+     "giai_thich": "Hội Thánh đôi khi bị con cái bỏ rơi nhưng vẫn có Chúa hiện diện; Ba Ngôi không để ta một mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "các con sẽ tản mát mỗi người một ngả, bỏ mặc Thầy một mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Hội Thánh đôi lúc bị con cái bỏ rơi khi chúng ta chạy trốn hoặc phản bội",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "52fc800b741cb09df14f6b0af2ad3f64c4b67072"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Ba Ngôi Thiên Chúa không để chúng ta một mình",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "5741ed624508174f183d95d84ee466653c3313c0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 19,1-8: Phaolô đồng hành với các môn đồ ở Êphêsô; Tv 67.",
+   "su_diep": "Chúa không bỏ rơi tôi, kể cả khi tôi không thấy Người.",
+   "ap_dung": [
+    "Nhớ lại một lúc khó khăn và nhận ra Chúa đã nâng đỡ.",
+    "Dành thời gian cầu nguyện đều đặn."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Nay các con mới tin ư?",
+   "chu_de": "Chúa hỏi để thức tỉnh: đức tin ta có đủ vững khi đến giờ thử thách?",
+   "loi_chua_nen": {
+    "ref": "Ga 16,29-33",
+    "doan": "gospel",
+    "trich": "Bây giờ các con mới tin ư"
+   },
+   "luan_de": "Đức tin là tín thác, được thử lửa, và Chúa không bao giờ bỏ ta dù ta có lúc bỏ Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ảo tưởng hiểu biết",
+     "giai_thich": "Các môn đệ tưởng đã hiểu; ta cũng hay tự mãn, không học hỏi, rồi khi thử thách thì muốn bỏ Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Bây giờ các con mới tin ư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Các môn đệ có ảo tưởng về sự hiểu biết của mình đối với Chúa Giêsu",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "ec0623f0c1a101b43bb53deee5cd4f1675d698c5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/006.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "chúng ta thường tự mãn và không chịu học hỏi",
+       "sha256": "4692a2d1d55e4bd275a2c04522a0e2ff9fc56dbc9014c4e2b539d4b7747bb089",
+       "bam_dong": "eacc85b7744b726f132e550400e2ff1f72eccc73"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/058.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "có những lần gặp khốn khó khổ đau chúng ta muốn bỏ Chúa",
+       "sha256": "9d58b657f986be19223a8ebe5c34b4010097720920b98375b4dc71af601845c4",
+       "bam_dong": "6846bbbaa4d0fb94f4c839bacf3f62afe5dcca46"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phúc cho kẻ không thấy mà tin",
+     "giai_thich": "Không ai còn thấy Chúa trước mắt nữa; ta chỉ ôm lấy Người trong đức tin, là yếu tố quyết định sống cho ra sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Bởi đó chúng con tin Thầy bởi Thiên Chúa mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Lòng tin là yếu tố quyết định sống và sống cho ra sống",
+       "sha256": "9c983f47a204743991b7d106d85db23b29342d00143d7f4a5f22be84afd12499",
+       "bam_dong": "3f358d9a92fb9657842c4fce926af28d720a32ac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "muốn được phúc của Chúa phải có lòng tin",
+       "sha256": "9c983f47a204743991b7d106d85db23b29342d00143d7f4a5f22be84afd12499",
+       "bam_dong": "f6c0fbd4a9bbc6a6eb58d713ec1a7473c6cac26e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin là tín thác",
+     "giai_thich": "Abraham, Dacaria tin giữa lúc mọi sự ngược lại; với ta tin là chắc chắn vào ơn cứu rỗi nơi Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Bây giờ chúng con biết rằng Thầy biết mọi sự"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tin là tín nhiệm vào Chúa",
+       "sha256": "9c983f47a204743991b7d106d85db23b29342d00143d7f4a5f22be84afd12499",
+       "bam_dong": "f145e9408b96d5699c27dcdacce883f481e0309a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tin là tín thác vào lời Sứ thần",
+       "sha256": "9c983f47a204743991b7d106d85db23b29342d00143d7f4a5f22be84afd12499",
+       "bam_dong": "03294b9bf9e03e63a3253a32120d851de36baabd"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bỏ Chúa bằng im lặng",
+     "giai_thich": "Ta bỏ Chúa khi im lặng, sợ lên tiếng; nhưng Chúa không bao giờ bỏ ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "bỏ mặc Thầy một mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/043.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We desert Jesus by our silence",
+       "sha256": "164ecadca2fde7db8871bb6e9bbc3e5c17ab3dd3894c93ca4fdaf1a2f06d6ab3",
+       "bam_dong": "1506be12dae4018a65658484bab82a1620f87533"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "There are times when you may abandon him, but he will never abandon you",
+       "sha256": "aec324452212e12ac5b80d9ed84780f4ddd6cc9982d0b7d5b96e7164c55d28ad",
+       "bam_dong": "8ff2564ffe2e9c59a620444db88af093fc17f443"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khẳng định mình cách khiêm nhường",
+     "giai_thich": "Các tông đồ khẳng định mình rồi tản mác; Chúa khẳng định mình trong hiệp thông với Cha; ta khẳng định mình để sửa tật xấu, chứ không để dương oai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16,29-33",
+       "doan": "gospel",
+       "trich": "Nhưng Thầy không ở một mình đâu, vì có Cha hằng ở với Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/030.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "ai trong chúng ta cũng thích khẳng định mình",
+       "sha256": "3836a12187a5ee4b3234871416310f0e3fdb966b0c397016c55c18c4e78f8ee9",
+       "bam_dong": "ffdccd25d239820e9ed7f1569da58e4cc2d41db3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/030.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa Giêsu khi khẳng định mình thì luôn ở trong sự hiệp thông với Cha",
+       "sha256": "3836a12187a5ee4b3234871416310f0e3fdb966b0c397016c55c18c4e78f8ee9",
+       "bam_dong": "2e5336245c9bae0dbbeb08eba2fcebad40095870"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/030.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "khiêm nhường hơn, biết sống đúng với trách nhiệm và khả năng của mình",
+       "sha256": "3836a12187a5ee4b3234871416310f0e3fdb966b0c397016c55c18c4e78f8ee9",
+       "bam_dong": "d7571a9d142cf364bb790bd3a75ad104623c63f9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 19,1-8: các môn đồ của Gioan cần được dẫn đến đức tin đầy đủ; Tv 67.",
+   "su_diep": "Xin Chúa thêm đức tin để không bỏ Người lúc thử thách.",
+   "ap_dung": [
+    "Đọc lại một đoạn Tin Mừng để đào sâu đức tin.",
+    "Lên tiếng cho điều đúng khi cần, không im lặng vì sợ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Phaolô tại Êphêsô: Thánh Thần và Rửa tội",
+   "chu_de": "Phaolô gặp các môn đồ chỉ biết phép rửa của Gioan, dẫn họ đến phép rửa nhân danh Chúa Giêsu và ơn Thánh Thần.",
+   "loi_chua_nen": {
+    "ref": "Cv 19,1-8",
+    "doan": "firstReading",
+    "trich": "Anh em tin mà đã nhận Thánh Thần chưa"
+   },
+   "luan_de": "Phép rửa Kitô giáo là bước tiến mới nhờ Thánh Thần; ta được mời tiếp tục tiến lên và không dừng ở điều đã có.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phép rửa Gioan và phép rửa Kitô giáo",
+     "giai_thich": "Phép rửa của Gioan là dấu sám hối, chuẩn bị; phép rửa Kitô giáo đưa vào trật tự mới nhờ Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 19,1-8",
+       "doan": "firstReading",
+       "trich": "Nghe vậy, họ đã chịu phép rửa nhân danh Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/059.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "phép rửa của Gioan giản dị là một dấu chỉ sám hối",
+       "sha256": "39bc0372437c4d71f4952de325c3ae699aa32880fd8de78065257d031cd947c3",
+       "bam_dong": "377d80e32f76d6642f5abd1330db5607faaf4e09"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "John's baptism was a preparatory one",
+       "sha256": "c7338c09fc2c80b5ea17f3dfcb370278e8d7098d1a0f5567192095e2fffc09ed",
+       "bam_dong": "7717abbacee58baecca0460395c735998cb268be"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thần là sinh khí của Hội Thánh",
+     "giai_thich": "Không có Thánh Thần thì chưa thật sự là Kitô hữu; ân sủng Chúa Kitô qua Thánh Thần cho ta sống yêu thương và theo đường Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 19,1-8",
+       "doan": "firstReading",
+       "trich": "Phaolô đặt tay trên họ, thì Thánh Thần đến ngự xuống trên họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the Spirit is the life-principle of the Church",
+       "sha256": "530180c4855591493c64e23014a4f44ca4c73d76ce90c8c61618f182ac3e7b11",
+       "bam_dong": "232be3ee7e0631e014c2f4b4c7c47a774365293e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/049.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "enables us to live in love and to follow the way of Christ",
+       "sha256": "24ec44cb35cd787ed092946f5b1047de8a9331074a783c9d16566d54596ec554",
+       "bam_dong": "2f0e6db7a3a522cf56dbbb7b52e5a9bdd1d6b0e5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh Thần không ép",
+     "giai_thich": "Hành động của Thánh Thần trong ta có khi không rõ vì Người không cưỡng ép; ta cần sẵn lòng; thêm sức trao sứ mệnh tuyên xưng Chúa là Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 19,1-8",
+       "doan": "firstReading",
+       "trich": "Ngài mạnh dạn rao giảng, tranh luận và thuyết phục về nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "because he does not force",
+       "sha256": "00adae7f92b6099aa1902681173321507b97129b4509d4a0fbcc7e8ab1b19178",
+       "bam_dong": "855676db155a9260ff3df218625878590a99a6f5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "we have been entrusted, by the Holy Spint, with the mission",
+       "sha256": "f36276c44a1c07020691e9202f76581eb47763a125ed06a53733f0498fa5f3b4",
+       "bam_dong": "8242ac4c097903b0fb3e17dc383f57813a56876b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sẵn sàng bước tiếp",
+     "giai_thich": "Chúa hành động theo giai đoạn và mời ta tiến mãi; đừng dừng lại ở an lòng đã có; xin can đảm với đức tin của thiểu số.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 19,1-8",
+       "doan": "firstReading",
+       "trich": "Nguyên việc có Thánh Thần hay không, chúng tôi cũng chưa nghe nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/059.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chúng ta sẵn sàng tiến tới một giai đoạn mới trong cuộc sống không",
+       "sha256": "39bc0372437c4d71f4952de325c3ae699aa32880fd8de78065257d031cd947c3",
+       "bam_dong": "42bb9dae998afc952d2357f986d7acb8235a3046"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4071/059.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Lúc này Thánh Thần dạy chúng tôi tới bước tiến nào",
+       "sha256": "39bc0372437c4d71f4952de325c3ae699aa32880fd8de78065257d031cd947c3",
+       "bam_dong": "6857addf22fb38377ebef94fb42b44a61ede4c88"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 16,29-33: Chúa Giêsu thắng thế gian và ban bình an; Tv 67.",
+   "su_diep": "Thánh Thần luôn mời ta tiến lên một bước nữa.",
+   "ap_dung": [
+    "Hỏi: Thánh Thần đang mời tôi bước tiếp điều gì?",
+    "Nhớ ngày Rửa tội và dâng ơn gọi làm chứng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4071/loi-chua.json",
+  "sha256": "96232084c7244ccce3514a2d180381988f6b745b5813f0dbd886841180e72f12",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 25,
+  "van_tay": "19863e5369f3daa9890e45b89fdc31e27e5447f975fdb47f5ee697cce7d35dfd"
+ },
+ "van_tay_nguon": "fc51366ca6e92840008a50eb85599490c8d8d342419b128878f7c41e01522d23",
+ "ghi_luc": "2026-12-17T02:08:06.798Z"
+}

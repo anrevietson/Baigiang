@@ -1,0 +1,735 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5220-A",
+ "celebrationCode": "5220",
+ "ten_le": "Chúa Nhật XXII Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5220-A/038.md",
+   "ly_do": "Trùng 001"
+  },
+  {
+   "duong_dan": "5220-A/039.md",
+   "ly_do": "Trùng 002"
+  },
+  {
+   "duong_dan": "5220-A/040.md",
+   "ly_do": "Trùng 003"
+  },
+  {
+   "duong_dan": "5220-A/041.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "5220-A/042.md",
+   "ly_do": "Trùng 005"
+  },
+  {
+   "duong_dan": "5220-A/044.md",
+   "ly_do": "Trùng 007"
+  },
+  {
+   "duong_dan": "5220-A/045.md",
+   "ly_do": "Trùng 008"
+  },
+  {
+   "duong_dan": "5220-A/046.md",
+   "ly_do": "Trùng 010"
+  },
+  {
+   "duong_dan": "5220-A/056.md",
+   "ly_do": "Trùng 094"
+  },
+  {
+   "duong_dan": "5220-A/099.md",
+   "ly_do": "Trùng 071"
+  },
+  {
+   "duong_dan": "5220-A/111.md",
+   "ly_do": "Trùng 109"
+  },
+  {
+   "duong_dan": "5220-A/078.md",
+   "ly_do": "Hai câu, đã có ở 089"
+  },
+  {
+   "duong_dan": "5220-A/112.md",
+   "ly_do": "Một câu, đã có ở 083"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lui lại đàng sau Thầy",
+   "chu_de": "Môn đệ đi theo Đấng Kitô trên đường thập giá đến vinh quang",
+   "loi_chua_nen": {
+    "ref": "Mt 16, 21-27",
+    "doan": "gospel",
+    "trich": "Nếu ai muốn theo Thầy, thì hãy từ bỏ mình đi, và vác thập giá mình mà theo Thầy"
+   },
+   "luan_de": "Phêrô đã tuyên xưng đúng nhưng chưa nhận con đường của Thầy. Đức Giêsu đưa ông về chỗ của người môn đệ: đi sau, cùng qua thập giá để đến phục sinh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đá tảng thành đá cản đường",
+     "giai_thich": "Ta cũng có thể tin đúng mà vẫn muốn một Đấng Kitô không thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 16, 21-27",
+       "doan": "gospel",
+       "trich": "con làm cớ cho Thầy vấp phạm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/093.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ông lấy danh Đức Kitô vinh thắng để chối bỏ Đấng Cứu thế đau khổ",
+       "sha256": "ec5b8cf75c34e64b76c931b4a81faebeb51939fa5b5ef3196020a4d608eb2db6",
+       "bam_dong": "9e9cd8f8c26d4dbba8f05555622280a71e1c5855"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "618",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời quở là lời gọi trở về",
+     "giai_thich": "Lui lại đàng sau không phải bị đuổi đi mà là được đặt lại vào vị trí môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 16, 21-27",
+       "doan": "gospel",
+       "trich": "hãy lui ra đàng sau Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/072.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nghĩa là Người muốn ông hãy trở về vị trí của mình là người môn đệ để tiếp tục bước đi theo Thầy",
+       "sha256": "eee666b42cf4cb6cde754541539af1e58f3668dcb87356124b0da78793920a9e",
+       "bam_dong": "071b172fd6030ae155d35546b760ed084807a5ef"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "618",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thập giá luôn đi cùng phục sinh",
+     "giai_thich": "Lời loan báo khổ nạn không dừng ở cái chết; vinh quang là đích của con đường.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 16, 21-27",
+       "doan": "gospel",
+       "trich": "sẽ bị giết và ngày thứ ba thì sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/092.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "bao giờ cũng là thập giá và Phục sinh",
+       "sha256": "37c631af903b5787a787df289b459d05053303391ab82a394b7f3239ddbce2c9",
+       "bam_dong": "75bd9562aef389f93562a9266b4e53c73f8c9a5b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "555, 1460, 2100",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Một số phận với Thầy",
+     "giai_thich": "Môn đệ không đi một mình: Đấng gọi đã đi trước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/092.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cả hai đều liên kết trong cùng một số phận",
+       "sha256": "37c631af903b5787a787df289b459d05053303391ab82a394b7f3239ddbce2c9",
+       "bam_dong": "1bc5d471f4dd13c005951aef2758f99ec3519a7d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/104.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "mà chúng ta cùng lên, nghĩa là Thầy, cả các môn đệ, Chúa và chúng ta",
+       "sha256": "17189314d9f7eb798bda7abfbf9528fdf48a37409720e626cec4b96622af2191",
+       "bam_dong": "9752bb56c40ee8c6dc2ec47a8b42f356ee862cdc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "555, 1460, 2100",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia chịu nhạo báng vì Lời Chúa, hình bóng Đấng phải chịu đau khổ; Phaolô mời tín hữu đổi cách nghĩ để nhận ra ý Chúa, điều Phêrô còn phải học.",
+   "su_diep": "Theo Chúa là để Người đi trước và chấp nhận con đường của Người, không bắt Người đi đường của mình.",
+   "ap_dung": [
+    "Nhận ra một điều tôi đang xin Chúa làm theo ý mình và thưa lại: xin theo ý Chúa.",
+    "Khi làm dấu thánh giá, nhắc mình rằng tôi đã nhận đi theo Thầy."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Mất để được",
+   "chu_de": "Từ bỏ chính mình và nghịch lý của sự sống",
+   "loi_chua_nen": {
+    "ref": "Mt 16, 21-27",
+    "doan": "gospel",
+    "trich": "ai muốn cứu mạng sống mình, thì sẽ mất; còn ai đành mất mạng sống mình vì Thầy, thì sẽ được sự sống"
+   },
+   "luan_de": "Đức Giêsu không bảo ta ghét sự sống. Người chỉ con đường sống đầy hơn: ra khỏi cái tôi khép kín để trao ban.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khép kín thì héo tàn",
+     "giai_thich": "Chỉ lo giữ lấy mình là cách chắc nhất để đánh mất mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/094.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Nếu bạn khép kín, bạn sẽ chết trong khi nghĩ rằng mình giữ được sự sống",
+       "sha256": "af2b02b138011f0fb16f8d349fc5e107bf557c86c479ef3986ea468249f19c69",
+       "bam_dong": "eaec6144e1c910e2385f6ddc36c992900feaaeb2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2015",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bỏ để Chúa lớn lên",
+     "giai_thich": "Từ bỏ không làm con người nghèo đi mà làm nên giống Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/094.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Cái phần \"mình\" được bỏ đi bao nhiêu thì cái phần \"Chúa\" được gia tăng bấy nhiêu",
+       "sha256": "af2b02b138011f0fb16f8d349fc5e107bf557c86c479ef3986ea468249f19c69",
+       "bam_dong": "32aaf4570e7e5749d32a13ea652e5627030c524a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2015",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ bỏ cũng là rèn luyện",
+     "giai_thich": "Nên thánh là việc tập từng ngày, với ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/097.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Không ai mới bước vào nghề mà đã thành thợ giỏi",
+       "sha256": "398e328f000110c1998f516425036e3e56ab7c967bca5f9d7d7773c641af9901",
+       "bam_dong": "498c7534cb109aeac5e4dee9149fd12b4f402aa2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2015",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Những người cho đi là những người sống đẹp",
+     "giai_thich": "Quanh ta, đời sống hữu ích nhất thường là đời sống không tìm dễ dãi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/094.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "là những người không tìm dễ dãi",
+       "sha256": "af2b02b138011f0fb16f8d349fc5e107bf557c86c479ef3986ea468249f19c69",
+       "bam_dong": "40e28cf452d61eef2daba829f5c5deb74c96e309"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/102.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "họ sẵn sàng cho đi phần đời sống họ",
+       "sha256": "02e76539782064c24c86c53a8c8ed52496b6327fe5aaf3702a5ba4d014bf42c7",
+       "bam_dong": "b4dc1425cda3652cddb052d9942e051f3695ae0e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô nói cùng một điều theo hướng tích cực: hiến thân làm của lễ sống động; Giêrêmia đã mất sự yên ổn mà không bỏ được Lời Chúa.",
+   "su_diep": "Điều ta trao đi vì Chúa không mất; chính cái ta giữ khư khư mới mất.",
+   "ap_dung": [
+    "Mỗi ngày bỏ một điều nhỏ của ý riêng để làm vui người trong nhà.",
+    "Dành một khoảng thời gian trong tuần cho người không thể đáp trả."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Thập giá của mình, mỗi ngày",
+   "chu_de": "Đón nhận đau khổ và bổn phận đời thường với Chúa",
+   "loi_chua_nen": {
+    "ref": "Mt 16, 21-27",
+    "doan": "gospel",
+    "trich": "vác thập giá mình mà theo Thầy"
+   },
+   "luan_de": "Thập giá Chúa nói đến không phải điều ta đi tìm, mà là phần của mình trong bổn phận và nghịch cảnh, được vác với Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ai cũng có cái khổ riêng",
+     "giai_thich": "Đừng so đo thập giá mình với người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/101-tach-02.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "đều có những đau khổ của riêng mình",
+       "sha256": "f7857fb2f292c721015c8c99868538ed57221f5a7f5aeca1dcf514ab1d7e58a7",
+       "bam_dong": "1bc805ea3a262a76e77379061b2d5fe92f76fd3d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2427",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không đi tìm, chỉ vác phần của mình",
+     "giai_thich": "Đau khổ tránh được thì nên tháo gỡ; điều không tránh được thì đón nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/026.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "phải đi tìm thập giá để vác",
+       "sha256": "f8080167986504ab362d04a5e36375b37116e9badb15377622ac390ee920edfe",
+       "bam_dong": "1a537aa6b407b3c308d4f1b0c92adffe3ce3c9e5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/098.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Có những đau khổ không cần thiết",
+       "sha256": "139adbff402ef13a515d42f8d071a0214587d13a2cd24de4934a9e6218f1d4d3",
+       "bam_dong": "a7c43862ebfcd240848e43e66d5973702ddeefe8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2427",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bổn phận hằng ngày là thánh giá",
+     "giai_thich": "Làm cha mẹ, con cái, người thợ cho tròn là vác thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/107.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "chu toàn trách nhiệm làm cha, làm mẹ",
+       "sha256": "60e93e95266cf5624ab0a7eea84994237a721f0e6b577488194500757c569983",
+       "bam_dong": "456004b47e8293d18fa84d882c099987c8e3acba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/102.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "người mẹ phải quên đi những mệt mỏi và an nhàn",
+       "sha256": "02e76539782064c24c86c53a8c8ed52496b6327fe5aaf3702a5ba4d014bf42c7",
+       "bam_dong": "b267827835764a39353b6d0b4daaa481fa4f913d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2427",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa thêm sức, không nhất thiết cất gánh",
+     "giai_thich": "Đến với Người để được nâng đỡ và để đau khổ có giá trị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/101-tach-02.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chứ Ngài không cất gánh nặng cho chúng ta đâu",
+       "sha256": "f7857fb2f292c721015c8c99868538ed57221f5a7f5aeca1dcf514ab1d7e58a7",
+       "bam_dong": "dfa6db20988a9b075de1365fca7936b6deba97a7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/104.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ngài đã đến để cùng hiện diện với người đau khổ",
+       "sha256": "17189314d9f7eb798bda7abfbf9528fdf48a37409720e626cec4b96622af2191",
+       "bam_dong": "1cc26870cf0db745b3177ec54d5ef10b230f1145"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đặt vào Thánh lễ",
+     "giai_thich": "Thánh giá nhỏ và lớn được dâng cùng hy lễ của Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/102.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "bỏ tất cả vào chén Thánh",
+       "sha256": "02e76539782064c24c86c53a8c8ed52496b6327fe5aaf3702a5ba4d014bf42c7",
+       "bam_dong": "63974a0a794c9373e26d6f9185bb6b571af424bc"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2427",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giêrêmia mang gánh ơn gọi mỗi ngày; Phaolô gọi chính đời sống thân xác là việc phụng thờ.",
+   "su_diep": "Thập giá đời thường, vác với Chúa và vì yêu, trở thành đường theo Người.",
+   "ap_dung": [
+    "Sáng nay gọi tên một thập giá của mình và dâng cho Chúa.",
+    "Thay một lời than bằng một việc làm trọn bổn phận."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lửa trong xương cốt",
+   "chu_de": "Trung tín với Lời Chúa khi bị chê cười",
+   "loi_chua_nen": {
+    "ref": "Gr 20, 7-9",
+    "doan": "firstReading",
+    "trich": "trong lòng tôi như lửa đốt nóng, âm ỉ trong xương cốt tôi"
+   },
+   "luan_de": "Giêrêmia muốn bỏ cuộc mà không được, vì Lời Chúa trong ông mạnh hơn nỗi nhục. Người đã chịu phép Rửa cũng mang sứ mạng ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được phép nói thật với Chúa",
+     "giai_thich": "Ngôn sứ trút cả cay đắng lên Chúa mà vẫn ở lại với Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 20, 7-9",
+       "doan": "firstReading",
+       "trich": "Tôi sẽ không nhớ đến Người nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/101.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Ông đã thả lỏng miệng lưỡi, nói lên những thất vọng của lòng mình cho Thiên Chúa nghe",
+       "sha256": "68817f5af2de971619b8a06b1c0cf96838e173991e140efe7f5d80e91a1cfb2d",
+       "bam_dong": "afec99745bc35c8392e78168db6795c9b3cd5f3f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Chúa nâng đỡ người mang Lời",
+     "giai_thich": "Sức để tiếp tục không đến từ thành công.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/101.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nó thôi thúc ông đêm ngày",
+       "sha256": "68817f5af2de971619b8a06b1c0cf96838e173991e140efe7f5d80e91a1cfb2d",
+       "bam_dong": "8a924d62af91dc2a481e4bc8c1e5ec4b5c2b0be7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/089.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "the divine call is so powerful",
+       "sha256": "aae170ee998c50401532aa9269e195e6d6b237449a6767412287fe96a85ed173",
+       "bam_dong": "4070f7125969adf2352191a9e1e92e2ebfc22ea1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung tín hơn thành công",
+     "giai_thich": "Sự thật vẫn phải nói dù ít người nghe.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/100.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa đòi buộc chúng ta trung tín không đòi buộc đòi chúng ta thành công",
+       "sha256": "945138189dce9ca7d2aa2ec111bdbfcb892ebb21b46c246082ba6f315883f62b",
+       "bam_dong": "d4229b29dd7c9e7523f815964fb4fc0767f05e34"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống điều mình nói",
+     "giai_thich": "Chứng tá mất sức khi đời sống đi ngược lời tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/035.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "ngoài môi miệng mà không sống thực hành trong đời sống của mình",
+       "sha256": "ae102c247ddade121d68898c76eca030544524ebe331c40366ddd2c57775b084",
+       "bam_dong": "30944a96b396fcfc7fe2150f6f84ab422f4e2323"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đức Giêsu lên Giêrusalem như vị ngôn sứ bị khước từ; Phaolô mời đừng theo thói đời, tức là can đảm khác đi.",
+   "su_diep": "Ai đã để Chúa chinh phục thì không thể giữ Lời Người cho riêng mình.",
+   "ap_dung": [
+    "Mỗi ngày đọc một đoạn Lời Chúa trước khi nói về Người.",
+    "Chọn nói một điều đúng, cách hiền hoà, ở nơi tôi vẫn hay im lặng cho yên."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Của lễ sống động",
+   "chu_de": "Đổi mới tâm trí để đời sống thành việc thờ phượng",
+   "loi_chua_nen": {
+    "ref": "Rm 12, 1-2",
+    "doan": "secondReading",
+    "trich": "hãy hiến thân anh em làm của lễ sống động và thánh thiện, đẹp lòng Thiên Chúa"
+   },
+   "luan_de": "Vì lòng thương xót đã nhận, người tín hữu dâng cả con người mình và để cách nghĩ được đổi mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bắt đầu từ lòng thương xót",
+     "giai_thich": "Dâng hiến là đáp lại, không phải để mua lấy ơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 12, 1-2",
+       "doan": "secondReading",
+       "trich": "vì lượng từ bi Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/103.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chính lòng thương xót của Thiên Chúa là động lực và lý do cho cuộc sống Thánh Giá",
+       "sha256": "f47a17f6a5ce04378ada27988892d122dd9460d9a4791d9d1b2bd40fd1de98c1",
+       "bam_dong": "d9bfaed0a90d72d8f2c9cc84fc5f21e9cf71fa29"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dâng cả con người",
+     "giai_thich": "Hiến thân là hành vi tự do của tình yêu, biến đời sống thành phụng tự.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/094.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "mà cho cả con người của mình",
+       "sha256": "af2b02b138011f0fb16f8d349fc5e107bf557c86c479ef3986ea468249f19c69",
+       "bam_dong": "88a43d9440d2bca80722c7461599575a7ed2b37b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/108.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cái hồn của việc thờ phượng Chúa phải là những tâm tình đạo đức của chúng ta",
+       "sha256": "79d059cbdd8670b7175905940de4619d82fadc795ac07a5fd031fa28e287848c",
+       "bam_dong": "b6f29ba7723a09db26723ef2e3c52a3e97add26c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng rập theo đời này",
+     "giai_thich": "Đổi mới tâm thần để phân định điều đẹp lòng Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 12, 1-2",
+       "doan": "secondReading",
+       "trich": "Anh em đừng theo thói đời này, nhưng hãy canh tân lòng trí anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5220-A/108.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lấy tâm thần của Chúa Ki-tô làm tiêu chuẩn và gương mẫu",
+       "sha256": "79d059cbdd8670b7175905940de4619d82fadc795ac07a5fd031fa28e287848c",
+       "bam_dong": "44cc58712bcde90d84a46e02856627e4e8c72d2e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phêrô nghĩ theo loài người, đúng điều Phaolô bảo đừng theo; Giêrêmia đã dâng cả đời cho Lời.",
+   "su_diep": "Việc thờ phượng kéo dài từ bàn thờ vào cả ngày sống.",
+   "ap_dung": [
+    "Trong phần dâng lễ, đặt vào đó công việc và mệt nhọc của tuần này.",
+    "Xét một thói quen theo đời mà tôi cần đổi."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5220-A/loi-chua.json",
+  "sha256": "7030a73e07cab97ce26adcdd7e12d72e97eefa167ae75b569abef8f8afac36d1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 65,
+  "so_doc_lap": 55,
+  "van_tay": "e6f19f59cd06df56e200e822b00f7316a0719ead987643f74a96fe1d96838bcb"
+ },
+ "van_tay_nguon": "eea3b0b31192636259f8a2ee48b7b785a89f9ed152fcc897f9b387c32dcc72c7",
+ "ghi_luc": "2026-12-28T00:38:07.176Z"
+}

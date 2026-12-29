@@ -1,0 +1,798 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5316-I-II",
+ "celebrationCode": "5316",
+ "ten_le": "Thứ Bảy Tuần XXXI Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Biên soạn từ các bài giảng thư mục 5316-I-II và bộ Lời Chúa của catholic-cal-vn (năm I: Rm 16,3-9.16.22-27; Tv 144; năm II: Pl 4,10-19; Tv 111; Tin Mừng chung Lc 16,9-15). Ngày thường không có mục Phụ lục I nên gợi ý 01 theo nguyên tắc chung. Các dữ kiện, giai thoại và chứng tích trong bài giảng chỉ được dẫn lại kèm nguồn, không khẳng định đã kiểm chứng. Bỏ các bản trùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5316-I-II/017.md",
+   "ly_do": "Trùng 100% với 012.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5316-I-II/042.md",
+   "ly_do": "Trùng 96% với 012.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5316-I-II/044.md",
+   "ly_do": "Trùng 84% với 005.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5316-I-II/026.md",
+   "ly_do": "Bài tiếng Anh trùng 80% với 031.md, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5316-I-II/027.md",
+   "ly_do": "Bài tiếng Anh ngắn, chú giải bài đọc, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5316-I-II/034.md",
+   "ly_do": "Bài tiếng Anh ngắn, chú giải bài đọc, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5316-I-II/040.md",
+   "ly_do": "Bài tiếng Anh ngắn, chú giải bài đọc, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5316-I-II/045.md",
+   "ly_do": "Bài tiếng Anh ngắn, chú giải bài đọc, không phải bài giảng."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Trung tín trong việc nhỏ để được giao việc lớn",
+   "chu_de": "Chúa Giêsu giải thích dụ ngôn quản lý: cách phòng xa tốt nhất là trung tín. Cách ta dùng tiền của, việc nhỏ, là phép thử xem ta có xứng đáng được giao của cải thật là sự sống đời đời không.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,10",
+    "doan": "gospel",
+    "trich": "Ai trung tín trong việc nhỏ, thì cũng trung tín trong việc lớn"
+   },
+   "luan_de": "Tiền của chỉ là việc nhỏ; ai biết trung tín với nó thì Thiên Chúa mới tin tưởng giao phó những điều lớn lao thuộc về sự sống đời đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cách phòng xa tốt nhất là trung tín",
+     "giai_thich": "Một bài giảng nhắc Chúa không khen sự khôn khéo bất lương hôm qua mà muốn nói cách phòng xa tốt nhất là sự trung tín.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,11",
+       "doan": "gospel",
+       "trich": "thì ai sẽ giao phó của chân thật cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "cách phòng xa tốt nhất là sự trung tín",
+       "sha256": "78681158c86517abd495a993a119c9a28f3884cd52cb57956f4cd5e0b1680084",
+       "bam_dong": "3789563541e4306b93308736026989005dbd7f0f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bất trung việc nhỏ thì bất trung việc lớn",
+     "giai_thich": "Một bài giảng cho rằng kinh nghiệm hằng ngày chứng minh lời Chúa: người không trung tín trong việc nhỏ cũng không trung tín trong việc lớn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,10",
+       "doan": "gospel",
+       "trich": "ai gian dối trong việc nhỏ, thì cũng gian dối trong việc lớn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người không trung tín trong việc nhỏ thường cũng không trung tín trong việc lớn",
+       "sha256": "0352452945b30971018ea92c6940e9df2e980d4d0bc461ab03ff3eb7edf03437",
+       "bam_dong": "0b1e7278a7b3d0e4481c6195597f8dc0f1cb8c3b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quản lý tốt việc bé nhỏ để xứng đáng việc quan trọng",
+     "giai_thich": "Bài suy niệm giải thích việc lớn là sự sống đời đời, còn tiền của là việc bé nhỏ; ta được mời quản lý đúng đắn để xứng đáng được giao điều thiêng liêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,11",
+       "doan": "gospel",
+       "trich": "Vậy nếu các con không trung thành trong việc tiền của gian dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/043.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "để xứng đáng quản lý những việc quan trọng hơn, thuộc lãnh vực thiêng liêng",
+       "sha256": "fc988b0cbfa6561c014265081f2f56c33e73378232eabd96d0a69240f8b06378",
+       "bam_dong": "0b85ba5080c9b03b58e51256456db99b58c1ec6b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tiền của là phép thử lòng trung tín",
+     "giai_thich": "Một bài giảng giải thích tiền của là cái để trắc nghiệm lòng trung tín của các môn đệ, vì ai trung tín với việc nhỏ sẽ trung tín với ơn thiêng liêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,9",
+       "doan": "gospel",
+       "trich": "Hãy dùng tiền của gian dối mà mua lấy bạn hữu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "tiền của là cái để trắc nghiệm lòng trung tín của các môn đệ Chúa",
+       "sha256": "7aa928a74eb7050fd62b6af91a5c27dfaed6cc2b6b0935ab90d05f32746f457b",
+       "bam_dong": "d9e6985f2028e2189f7be34025c86f9b7fde01f6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Người gian dối chuyện nhỏ làm sao lo việc nước",
+     "giai_thich": "Bài giảng hỏi nếu đã biển lận tiền của thì người có trách nhiệm cai trị sẽ xây dựng xã hội thế nào, để cho thấy chữ tín liên hệ cả đời sống chung.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,10",
+       "doan": "gospel",
+       "trich": "trung tín trong việc nhỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đã có thể biển lận tiền của, thì người đang có trách nhiệm cai trị quốc gia nhắm xây dựng một thứ xã hội nào",
+       "sha256": "0352452945b30971018ea92c6940e9df2e980d4d0bc461ab03ff3eb7edf03437",
+       "bam_dong": "984920e5e177d4aed9e47ab01c13c4c4e5954938"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 16,9-15) chung cho cả hai năm. Năm I: Bài đọc I Rm 16,3-9.16.22-27 chỉ được một bài giảng (010) nhắc tới trong bối cảnh; năm II: Pl 4,10-19, kho chưa có bài giảng tiếng Việt riêng về bài đọc này. Ngày thường: không có mục Phụ lục I; gợi ý này theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức.",
+   "su_diep": "Trung tín với việc nhỏ hôm nay là chuẩn bị để được giao điều lớn nơi Chúa.",
+   "ap_dung": [
+    "Xét lại một việc nhỏ trong tuần mà mình hay làm cho qua, và làm cho trung thực.",
+    "Dùng tiền bạc ngay thẳng, không gian dối dù chỉ một khoản nhỏ."
+   ],
+   "duyet": {
+    "ghi_chu": "Ngày thường: không có mục Phụ lục I; gợi ý này theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không ai làm tôi hai chủ: chọn Chúa hay chọn tiền của",
+   "chu_de": "Lời Chúa buộc ta chọn dứt khoát giữa Thiên Chúa và Mamôn. Các bài giảng kể chuyện vị ẩn sĩ hai bàn thờ và hỏi Chúa có thật sự chiếm vị trí ưu tiên trong đời ta không.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,13",
+    "doan": "gospel",
+    "trich": "Các con không thể làm tôi Thiên Chúa mà lại làm tôi tiền của được"
+   },
+   "luan_de": "Đi hàng hai thì phải trả giá đắt. Chọn Chúa làm gia nghiệp là chọn dứt khoát một mình Ngài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giá đắt của lối sống hai lòng",
+     "giai_thich": "Chuyện vị ẩn sĩ đặt hai bàn thờ để làm hài lòng cả hai phe rồi bị cả hai giết (do bài giảng kể, chưa kiểm chứng) minh họa cái giá của lối sống hai lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "Không đầy tớ nào có thể làm tôi hai chủ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Vị ẩn sĩ trong câu truyện trên đây đã phải trã một giá thật đắt cho lối sống hai lòng của mình",
+       "sha256": "f90a55614d2bc21470c2cd1f6c53802e497fee913ca0ade973bcbf639b29b3eb",
+       "bam_dong": "4ecdae0e933fc95edeb42bf15f8aecaf8e597e64"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chọn Chúa làm gia nghiệp, chọn một mình Ngài",
+     "giai_thich": "Bài giảng nói chọn lựa đúng là chọn Chúa làm gia nghiệp, chọn lựa dứt khoát là chọn một mình Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "hoặc nó ghét chủ này và mến chủ kia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/004.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chọn lựa đúng là chọn Chúa làm gia nghiệp. Và chọn lựa dứt khoát là chọn một mình Ngài thôi",
+       "sha256": "f90a55614d2bc21470c2cd1f6c53802e497fee913ca0ade973bcbf639b29b3eb",
+       "bam_dong": "7209db8d0f3b71ed1ab8cefba4ee67f231b81d88"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa có địa vị ưu tiên trong đời ta không",
+     "giai_thich": "Bài giảng mời ta xác định vị trí của Chúa: Ngài có thật sự ưu tiên trong sinh hoạt và là chọn lựa cơ bản của ta không.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "hoặc phục chủ này và khinh chủ nọ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài có thực sự chiếm địa vị ưu tiên trong sinh hoạt chúng ta không",
+       "sha256": "97022f572638e2eb61b26a5fb49de44142f1f6c91ce71e2d3065587c14ac0397",
+       "bam_dong": "37a452e4ab35beb51df587542eae3a1ba0adcea7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tiền của biến người sở hữu thành nô lệ",
+     "giai_thich": "Bài giảng nêu hai điều Chúa cho biết: tiền có thể biến chủ nhân thành nô lệ, và có thể được tôn lên ngang hàng Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "làm tôi tiền của"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/012.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "có thể biến người sở hữu nó trở thành nô lệ cho nó",
+       "sha256": "9ba52a353b7ecc4c2c75d87095b3f35dab22df84e0ff4165cf0825e94587bdf2",
+       "bam_dong": "7e09f532361bf2152bf19085fe74fc73d4cb0733"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tự xét: tôi làm chủ hay làm nô lệ tiền",
+     "giai_thich": "Bài giảng đưa tiêu chí: còn làm chủ khi dám cho, dám bỏ, mất mà không như mất hồn; làm nô lệ khi ngày đêm nghĩ đến nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,9",
+       "doan": "gospel",
+       "trich": "Hãy dùng tiền của gian dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/012.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Tôi vẫn còn làm chủ nó : khi tôi dám đem nó đi cho người khác",
+       "sha256": "9ba52a353b7ecc4c2c75d87095b3f35dab22df84e0ff4165cf0825e94587bdf2",
+       "bam_dong": "27ff093a54b807d05be852b5bb302b4359f27a20"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 16,9-15) chung cho cả hai năm. Năm I: Bài đọc I Rm 16,3-9.16.22-27 chỉ được một bài giảng (010) nhắc tới trong bối cảnh; năm II: Pl 4,10-19, kho chưa có bài giảng tiếng Việt riêng về bài đọc này.",
+   "su_diep": "Chọn Chúa dứt khoát và đừng để tiền của làm chủ mình.",
+   "ap_dung": [
+    "Tự hỏi: nếu mất một khoản tiền lớn, tôi có như mất hồn không?",
+    "Dành khoảng thời gian cầu nguyện cố định mỗi ngày trước khi lo việc tiền bạc."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5316-I-II."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tiền của là đầy tớ tốt: dùng nó để mua bạn bè cho đời sau",
+   "chu_de": "Các bài giảng giải thích lời Chúa dạy dùng tiền của gian dối mà mua bạn hữu: tiền là đầy tớ tốt nhưng ông chủ xấu, và dùng nó với bác ái và nghĩa tình sẽ chuẩn bị chỗ đón ta nơi nhà vĩnh cửu.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,9",
+    "doan": "gospel",
+    "trich": "Hãy dùng tiền của gian dối mà mua lấy bạn hữu"
+   },
+   "luan_de": "Tiền của tự nó không xấu; nó xấu khi bị bóp méo hay thành chủ. Biết cho đi và chia sẻ, ta tạo những người bạn sẽ đón tiếp ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đầy tớ tốt, ông chủ xấu",
+     "giai_thich": "Một bài giảng nhắc tiền của có thể mua tất cả trừ nước Thiên Đàng, và là đầy tớ tốt nhưng ông chủ xấu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "Các con không thể làm tôi Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tiền của là một tên đầy tớ tốt nhưng lại là một ông chủ xấu",
+       "sha256": "78681158c86517abd495a993a119c9a28f3884cd52cb57956f4cd5e0b1680084",
+       "bam_dong": "43cee987079e39aa0f590709adc7b7b97d98eed8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chuyện mua nghĩa giúp hiểu Tin Mừng",
+     "giai_thich": "Chuyện Mạnh Thường Quân được dân nhớ ơn nhờ tiền đã mua nghĩa (do bài giảng kể) giúp hiểu việc dùng tiền để có bạn đón tiếp khi thất thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,9",
+       "doan": "gospel",
+       "trich": "thì họ sẽ đón tiếp các con vào chốn an nghỉ đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Câu chuyện mua nghĩa trên có thể giúp chúng ta phần nào hiểu được dễ dàng ý nghĩa của bài Tin Mừng hôm nay",
+       "sha256": "936960cfc9e65a286e014279edb9f27e7d98a09fc06a6f2d18a0f2983992b77c",
+       "bam_dong": "222a61b06ea05d8abd85d609053e08079d32c2b9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dùng tiền vào việc từ thiện",
+     "giai_thich": "Một bài chú giải nói sống ở đời phải biết dùng tiền vào việc từ thiện để chuẩn bị cho cái chết, vì những công phúc ấy là giấy thông hành vào sự sống đời đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,9",
+       "doan": "gospel",
+       "trich": "để khi mất hết tiền bạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/005.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Sống ở đời phải biết dùng tiền của vào việc từ thiện để chuẩn bị cho cái chết của mình",
+       "sha256": "7aa928a74eb7050fd62b6af91a5c27dfaed6cc2b6b0935ab90d05f32746f457b",
+       "bam_dong": "af9c69ff0afe5f32536bb17cf26a1a3f445d32dc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tiền của không làm người nên tốt",
+     "giai_thich": "Bài suy niệm của Quesson nhắc của cải vật chất không làm cho một người trở nên tốt hay hạnh phúc; giá trị đích thực ở chỗ khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,11",
+       "doan": "gospel",
+       "trich": "thì ai sẽ giao phó của chân thật cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/043.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Của cải vật chất không làm cho một người trở nên tốt",
+       "sha256": "fc988b0cbfa6561c014265081f2f56c33e73378232eabd96d0a69240f8b06378",
+       "bam_dong": "2b1d38f7b7541f95905e9b23b4051153328f5a87"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa không kết án của cải, chỉ chống dùng bất chính",
+     "giai_thich": "Bài giảng cho rằng Đức Giêsu không chống của cải bản chất mà chống thói dùng của cải bất chính, và tiền có thể dùng để làm giàu trước mặt Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,10",
+       "doan": "gospel",
+       "trich": "ai gian dối trong việc nhỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đức Giê-su không kết án chống lại của cải bản chất, nhưng chỉ chống lại thói dùng của cải bất chính của con người",
+       "sha256": "ee87ba2cd1771af590c18326505ed78f66e0d9b75ad4c201bf22c76cc43b0158",
+       "bam_dong": "3fa07322140905d47a06c2788509c8b3107c6cbd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 16,9-15) chung cho cả hai năm. Năm I: Bài đọc I Rm 16,3-9.16.22-27 chỉ được một bài giảng (010) nhắc tới trong bối cảnh; năm II: Pl 4,10-19, kho chưa có bài giảng tiếng Việt riêng về bài đọc này.",
+   "su_diep": "Dùng tiền của để làm việc bác ái là gửi trước chỗ ở cho mình nơi nhà Cha.",
+   "ap_dung": [
+    "Quyết định một việc cho đi cụ thể trong tuần này.",
+    "Tạo một mối nghĩa tình bằng việc giúp một người đang túng thiếu."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5316-I-II."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Tham lam và phô trương: điều cao sang trước người đời là ghê tởm trước Chúa",
+   "chu_de": "Người biệt phái ham tiền nghe Chúa dạy thì cười nhạo. Các bài giảng nhìn thấy trong đó cám dỗ tham nhũng, ích kỷ, khước từ chia sẻ và mời ta chống lại nó ngay trong con người mình.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,14",
+    "doan": "gospel",
+    "trich": "Những người biệt phái là những kẻ tham lam"
+   },
+   "luan_de": "Tiền của xấu khi ta tôn thờ nó; mọi hành động ích kỷ, khước từ san sẻ đều là hình thức tham nhũng cần chống từ chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tiền của xấu khi bị tôn thờ như cùng đích",
+     "giai_thich": "Bài giảng nói tiền của tự nó không xấu, chỉ xấu khi con người tôn thờ nó như cùng đích cuộc sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "làm tôi tiền của"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/013.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tiền của tự nó không phải là điều xấu, nó chỉ xấu khi con người tôn thờ nó như cùng đích cuộc sống",
+       "sha256": "ac06340b3ca9f6d5d0b3b1f5bfbd2842b8d561585eac6a79f2327feed1ff026f",
+       "bam_dong": "0ea5c91a4fe39eeea9de2644350851b70d854b06"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chống tham nhũng ngay trong mình",
+     "giai_thich": "Bài giảng khuyên thà thắp một ngọn nến hơn nguyền rủa bóng tối: chống tham lam, lừa đảo, ích kỷ ngay trong sinh hoạt hằng ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,11",
+       "doan": "gospel",
+       "trich": "không trung thành trong việc tiền của gian dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúng ta hãy bắt đầu chống tham nhũng, lừa đảo, ích kỷ ngay trong con người của chúng ta",
+       "sha256": "ac06340b3ca9f6d5d0b3b1f5bfbd2842b8d561585eac6a79f2327feed1ff026f",
+       "bam_dong": "faa977c6a18a40bc6ab94e4757a6c1dbe122d45b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khước từ chia sẻ cũng là tham nhũng",
+     "giai_thich": "Bài giảng mở rộng: của cải để mọi người cùng hưởng; mọi hành động ích kỷ, khước từ san sẻ là một hình thức tham nhũng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "Không đầy tớ nào có thể làm tôi hai chủ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "bất cứ hành động ích kỷ nào, bất cứ khước từ san sẻ nào cũng là một hình thức tham nhũng",
+       "sha256": "ac06340b3ca9f6d5d0b3b1f5bfbd2842b8d561585eac6a79f2327feed1ff026f",
+       "bam_dong": "cc87912bd720fb714d7edc535e1be79ac0ffb638"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa thấu tâm hồn, ghê tởm đạo đức giả",
+     "giai_thich": "Bài chú giải nói Chúa cho biết biệt phái không trung thành mà là kẻ tự mãn, giả hình; Thiên Chúa thấu suốt lòng họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,15",
+       "doan": "gospel",
+       "trich": "Thiên Chúa biết lòng các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/005.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Thiên Chúa thấu suốt tâm hồn họ, và Thiên Chúa ghê tởm lối sống đạo đức giả của họ",
+       "sha256": "7aa928a74eb7050fd62b6af91a5c27dfaed6cc2b6b0935ab90d05f32746f457b",
+       "bam_dong": "02cb94fa0521868d3447e66324d4aa816431d0d6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vinh quang người đời là gớm ghiếc trước Chúa",
+     "giai_thich": "Bài giảng nói chỉ lòng tin vững chắc mới làm nên công chính; vinh quang trước mặt người đời là thứ gớm ghiếc trước mặt Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,15",
+       "doan": "gospel",
+       "trich": "điều gì cao sang đối với người ta, thì lại là ghê tởm trước mặt Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Vinh quang trước mặt người đời là thứ gớm ghiếc trước mặt Thiên Chúa",
+       "sha256": "ee87ba2cd1771af590c18326505ed78f66e0d9b75ad4c201bf22c76cc43b0158",
+       "bam_dong": "391f4f0b2d44c0b8f960fb5827474a447c96ae96"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Lc 16,9-15) chung cho cả hai năm. Năm I: Bài đọc I Rm 16,3-9.16.22-27 chỉ được một bài giảng (010) nhắc tới trong bối cảnh; năm II: Pl 4,10-19, kho chưa có bài giảng tiếng Việt riêng về bài đọc này.",
+   "su_diep": "Đừng để tham lam và ích kỷ làm chủ; hãy chia sẻ và chống tham nhũng bắt đầu từ chính mình.",
+   "ap_dung": [
+    "Nhận ra một chỗ mình đang giữ riêng quá mức và chia sẻ bớt.",
+    "Không dùng cách gian dối nhỏ trong tiền bạc, dù người khác vẫn làm."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5316-I-II."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Thời buổi cấp bách: quyết định ngay hôm nay như các tín hữu thời Phaolô",
+   "chu_de": "Một bài giảng đặt lời Chúa trên đường lên Giêrusalem, giờ quyết định của Đức Giêsu, và nối với danh sách các tín hữu gương mẫu trong Rm 16 đã sống cho Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "Lc 16,9",
+    "doan": "gospel",
+    "trich": "để khi mất hết tiền bạc, thì họ sẽ đón tiếp các con vào chốn an nghỉ đời đời"
+   },
+   "luan_de": "Những lời khuyên về tiền của, trung tín và chọn Chúa được nói trong giờ quyết định của Đức Giêsu; ta cũng được mời quyết định kịp thời, ngay từ bây giờ, chứ không đợi lúc sắp xuôi tay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giờ quyết định trên đường lên Giêrusalem",
+     "giai_thich": "Bài giảng nhắc Đức Giêsu đang tiến gần giờ chu toàn sứ mạng và mời người ta xem đây là thời buổi cấp bách để quyết định kịp thời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,9",
+       "doan": "gospel",
+       "trich": "Hãy dùng tiền của gian dối mà mua lấy bạn hữu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/010.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đây là giai đoạn quyết định của đời Ngài",
+       "sha256": "14535b0d875e9d26447cb1c86b993bef3d02bb7d49b172938541d50a264dd0b2",
+       "bam_dong": "647a50ded5b779838bfc66f2458ee4494e48bbbf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bốn lời khuyên thực tế cho thời cấp bách",
+     "giai_thich": "Bài giảng gom các lời khuyên: dùng của cải tạm để sắm điều đời đời, trung tín việc nhỏ, dứt khoát làm tôi Thiên Chúa, tránh ham danh.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,13",
+       "doan": "gospel",
+       "trich": "Các con không thể làm tôi Thiên Chúa mà lại làm tôi tiền của được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "phải dứt khoát chọn con đường làm tôi Thiên Chúa và xa rời con đường làm tôi của cải",
+       "sha256": "14535b0d875e9d26447cb1c86b993bef3d02bb7d49b172938541d50a264dd0b2",
+       "bam_dong": "6b935c3b9c0a2cf02fc216fb9ad4311815a47325"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gương các tín hữu trong thư Rôma",
+     "giai_thich": "Bài giảng nêu những tín hữu thánh Phaolô gọi tên: người cộng sự, người liều mất đầu cứu ngài, người cùng chịu tù đày, đã biết chết cho thế gian để sống cho Chúa phục sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,10",
+       "doan": "gospel",
+       "trich": "Ai trung tín trong việc nhỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đã biết chết cho thế gian, để miệt mài sống cho Chúa phục sinh",
+       "sha256": "14535b0d875e9d26447cb1c86b993bef3d02bb7d49b172938541d50a264dd0b2",
+       "bam_dong": "313458860c1c3b6f5ef31be01ceb43b63154dcd8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Quyết tâm ngay hôm nay, không đợi sắp xuôi tay",
+     "giai_thich": "Bài giảng kết bằng lời mời mỗi lần dự lễ nhớ Nước Trời đã đến, quyết tâm sống cho Chúa ngay hôm nay chứ không đợi đến lúc sắp xuôi tay.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16,11",
+       "doan": "gospel",
+       "trich": "thì ai sẽ giao phó của chân thật cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5316-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "quyết tâm ngay từ bây giờ, ngay từ tiện tại, ngay hôm nay",
+       "sha256": "14535b0d875e9d26447cb1c86b993bef3d02bb7d49b172938541d50a264dd0b2",
+       "bam_dong": "154c78ced63e299536587d64a222d40cbdb5237a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I: Bài đọc I (Rm 16,3-9.16.22-27) là lời chào các tín hữu, được bài giảng 010 dùng làm gương sống Tin Mừng. Năm II: kho chưa có bài giảng tiếng Việt về Pl 4,10-19.",
+   "su_diep": "Giờ quyết định là hôm nay: chọn Chúa và sống Tin Mừng ngay bây giờ.",
+   "ap_dung": [
+    "Quyết định hôm nay một việc đã hoãn lâu để sống đúng Tin Mừng.",
+    "Cảm ơn Chúa vì một người cộng sự trong đức tin của mình."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý năm I dựa trên một bài giảng duy nhất (010.md)."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5316-I-II/loi-chua.json",
+  "sha256": "5939e6121a3970d4f1a412050204cdb1b17f65c1dcd904af5d9778d506ab2ba8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 29,
+  "so_doc_lap": 25,
+  "van_tay": "5b1903ca0f94ed5df996f199766890ed8f98bc5ffd5ed7255ffc3b57685a3d0a"
+ },
+ "van_tay_nguon": "c25027f40d87174f55cb0f9b9488c38f69467a6ddd25060d101aa19756071713",
+ "ghi_luc": "2026-12-22T03:28:04.492Z"
+}

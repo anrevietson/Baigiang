@@ -1,0 +1,955 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4023",
+ "celebrationCode": "4023",
+ "ten_le": "Thứ Tư tuần II Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4023/011.md",
+   "ly_do": "Trùng 91% với 010.md."
+  },
+  {
+   "duong_dan": "4023/040.md",
+   "ly_do": "Trùng 90% với 039.md."
+  },
+  {
+   "duong_dan": "4023/056.md",
+   "ly_do": "Trùng 98% với 059.md."
+  },
+  {
+   "duong_dan": "4023/059.md",
+   "ly_do": "Trùng 74% với 017.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4023/039.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn."
+  },
+  {
+   "duong_dan": "4023/041.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn."
+  },
+  {
+   "duong_dan": "4023/049.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn."
+  },
+  {
+   "duong_dan": "4023/051.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn."
+  },
+  {
+   "duong_dan": "4023/054.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 24 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Thiên Chúa yêu thế gian đến nỗi ban Con Một",
+   "chu_de": "Tình yêu của Thiên Chúa là điều Chúa Giêsu mạc khải: Người ban chính Con Một để ai tin thì được sống muôn đời.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,16",
+    "doan": "gospel",
+    "trich": "Thiên Chúa đã yêu thế gian đến nỗi đã ban Con Một"
+   },
+   "luan_de": "Trí khôn con người khó đạt tới chắc chắn rằng Thiên Chúa là tình yêu; chỉ nhờ Chúa Giêsu ta biết. Món quà càng lớn, ta càng nhận ra tấm lòng người cho, và ta được mời chia sẻ tình yêu ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mạc khải tóm gọn Tin Mừng",
+     "giai_thich": "Lý trí khó đạt tới kết luận chắc chắn về Thiên Chúa là tình yêu; chính Chúa Giêsu cho ta biết điều đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,16",
+       "doan": "gospel",
+       "trich": "Thiên Chúa đã yêu thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/060.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Đây là một mạc khải quan trọng tóm gọn nội dung của Tin mừng",
+       "sha256": "8b7c8b6e18afd19151800f9c1a6c7245c9ff092f00fa54d04640ca0393aa1073",
+       "bam_dong": "34d2a53aa52fa7db57ad18c936f6e87fbd980eca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/060.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Chỉ nhờ mạc khải của Chúa Giêsu, Con Một Thiên Chúa đã yêu thương con người đến nỗi đã cho đi điều quí giá nhất là chính Con của Ngài",
+       "sha256": "8b7c8b6e18afd19151800f9c1a6c7245c9ff092f00fa54d04640ca0393aa1073",
+       "bam_dong": "fe35b702d17162ab75223f80a06db93c7ab748cb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một ân huệ không thụ động",
+     "giai_thich": "Ta tin người thương yêu ta; Thiên Chúa ban Con để làm một điều cho ta: cho ta sống vĩnh cửu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,16",
+       "doan": "gospel",
+       "trich": "để tất cả những ai tin ở Con của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/002.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Vì thường, chúng ta tin những ai thương yêu chúng ta và sẵn sàng nghe lời người ấy",
+       "sha256": "e033df69d156a053801eb5f31664cb97b53904d661d3d11619c572a726d27533",
+       "bam_dong": "2a856d108cec0f178504d44ecfd8bc2aa389f0c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/013.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Không phải là một ân huệ thụ động, nhưng một ân huệ của Đấng muốn thực hiện một điều gì đó cho con người",
+       "sha256": "78b975bdddf25b94ecbd5c8d8627cb138be0a082dbd5d2395b546c17e0be6070",
+       "bam_dong": "813ba8b2db39b94e9c7f1c075e65d44fdce6a826"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn món quà, nhận ra tấm lòng",
+     "giai_thich": "Càng chiêm ngắm lời nói và việc làm của Chúa Giêsu, ta càng cảm nghiệm tình thương Thiên Chúa dành cho ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,16",
+       "doan": "gospel",
+       "trich": "đã ban Con Một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nhìn ngắm món quà tặng, nhận ra tâm tình của người cho",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "b20623dbb384c65e99ad10f4ded2295712edf236"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu không phải một lần",
+     "giai_thich": "Thiên Chúa không chỉ yêu trong quá khứ; Chúa Giêsu vẫn hiện diện với ta, nhất là qua các bí tích.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,16",
+       "doan": "gospel",
+       "trich": "thì không phải hư mất, nhưng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/060.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa không chỉ yêu thương có một lần trong quá khứ",
+       "sha256": "8b7c8b6e18afd19151800f9c1a6c7245c9ff092f00fa54d04640ca0393aa1073",
+       "bam_dong": "0393b846b5a26448bed25176c5509a3f83a5ebfe"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Được yêu thì đem tình yêu cho người khác",
+     "giai_thich": "Được Chúa yêu, ta tin tưởng bất chấp tội lỗi mình và chia sẻ tình yêu ấy qua bác ái, phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,17",
+       "doan": "gospel",
+       "trich": "nhưng để thế gian nhờ Con của Người mà được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Tôi được Chúa yêu thương, thì tôi phải chia sẻ tình yêu ấy cho tha nhân bằng việc bác ái, từ thiện và phục vụ tha nhân",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "7cead6ab02babc21cc8030ce161b01a9070fa408"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/060.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ước gì chúng ta luôn biết tin tưởng vào tình thương của Chúa, bất chấp khó khăn, thử thách và ngay cả tội lỗi của chúng ta",
+       "sha256": "8b7c8b6e18afd19151800f9c1a6c7245c9ff092f00fa54d04640ca0393aa1073",
+       "bam_dong": "c3a2d6eda0276ebc2d65bd51c03fb80c8984aa32"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 5,19: Thiên Thần Chúa mở cửa ngục cứu các tông đồ — dấu chỉ Thiên Chúa không bỏ rơi những ai thuộc về Người.",
+   "su_diep": "Chúa đã yêu trước, hãy tin và yêu lại.",
+   "ap_dung": [
+    "Nhìn Thánh Giá và nhắc: Chúa đã ban Con Một vì tôi.",
+    "Làm một việc bác ái cụ thể để đáp lại tình yêu được nhận."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Ánh sáng đã đến thế gian",
+   "chu_de": "Chúa Giêsu là ánh sáng soi cho ta thấy tình trạng tâm hồn mình; ánh sáng chiếu mỗi giây, miễn ta mở cửa lòng.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,19",
+    "doan": "gospel",
+    "trich": "sự sáng đã đến thế gian"
+   },
+   "luan_de": "Như tia sáng qua vòm cầu cho biết độ nghiêng của giáo đường, ánh sáng Giêsu cho ta biết mình đang đứng thẳng hay lệch; điều cần là mở cửa tâm hồn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sáng soi cho thấy độ nghiêng",
+     "giai_thich": "Ánh sáng Giêsu được Chúa Cha chiếu vào thế gian để soi những lầm lạc, như tia sáng cho biết giáo đường Florence nghiêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,19",
+       "doan": "gospel",
+       "trich": "sự sáng đã đến thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/005.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Ánh sáng Giêsu đã được Thiên Chúa Cha chiếu vào thế gian để soi dọi những lầm lạc",
+       "sha256": "00f7ba7a5f718885387534af8da4a63eb552187c56c65731e939842acf05d91f",
+       "bam_dong": "ce466ad7a657ef3f96d77c2a5e6639a1ea3b7634"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/005.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "để nhờ ánh sáng Giêsu chiếu soi, chúng ta có thể biết được tình trạng tâm hồn chúng ta",
+       "sha256": "00f7ba7a5f718885387534af8da4a63eb552187c56c65731e939842acf05d91f",
+       "bam_dong": "2459af817d0575336a8579a961b657cbb0a50c89"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ánh sáng chiếu vào chiếc chậu úp",
+     "giai_thich": "Ánh sáng có đó nhưng nếu không chịu tiếp nhận thì vô ích; học Lời Chúa và cầu nguyện là lúc ta để ánh sáng chiếu vào.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,20",
+       "doan": "gospel",
+       "trich": "ghét sự sáng, và không đến cùng sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/005.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "nhưng nếu người ta không chịu tiếp nhận thì cũng vô ích",
+       "sha256": "00f7ba7a5f718885387534af8da4a63eb552187c56c65731e939842acf05d91f",
+       "bam_dong": "b21543ab978e978c7406c6c2fb473f3fccb680a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/005.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Những lúc mà chúng ta học hỏi lời Chúa, những lúc mà chúng ta cầu nguyện tâm giao với Chúa",
+       "sha256": "00f7ba7a5f718885387534af8da4a63eb552187c56c65731e939842acf05d91f",
+       "bam_dong": "3304ca26d44c9e09b193907f52c8b64e0af02caf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ánh sáng cần thiết cho sự sống",
+     "giai_thich": "Không có ánh sáng thì không có sự sống; Thiên Chúa là nguồn sáng, con cái Ngài là gương phản chiếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,19",
+       "doan": "gospel",
+       "trich": "sự sáng đã đến thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/015.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ánh sáng rất cần thiết",
+       "sha256": "35c7233f38c273a2d155ef296d7af1f25d24ae5f8faf81b242b4d60cffc3ddbf",
+       "bam_dong": "7ec376d4312134ad5865926ee359f60559549c78"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/015.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thiên Chúa là nguồn sáng, con cái Ngài là thứ gương phản chiếu ánh sáng đó",
+       "sha256": "35c7233f38c273a2d155ef296d7af1f25d24ae5f8faf81b242b4d60cffc3ddbf",
+       "bam_dong": "8be27778c174029fc5d430f07278a2c0f1b19c45"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không có ánh sáng thì dám làm điều dữ",
+     "giai_thich": "Khi không còn ánh sáng Chúa, ta coi trời bằng vung; có ánh sáng ấy, ta sinh hoa quả sự sáng: việc lành, công chính, sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,19",
+       "doan": "gospel",
+       "trich": "người đời đã yêu sự tối tăm hơn sự sáng, vì hành động của họ xấu xa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/015.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Một khi không còn ánh sáng của Chúa, chúng ta dám làm bất cứ thứ tội ác nào, coi trời bằng vung",
+       "sha256": "35c7233f38c273a2d155ef296d7af1f25d24ae5f8faf81b242b4d60cffc3ddbf",
+       "bam_dong": "245fd720f67a5c35611636174f5e97306518bc01"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cây đèn nhỏ đủ soi tới cuối đường",
+     "giai_thich": "Đời Kitô hữu có khi tăm tối; Chúa luôn cho đủ ánh sáng cho mỗi bước đi, miễn ta lên đường.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,21",
+       "doan": "gospel",
+       "trich": "ai hành động trong sự thật, thì đến cùng sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "chiếc đèn này chỉ chiếu sáng chút xíu trên đường, con sợ quá",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "196f987080b94e1de403ef1f31db3de6e5e80178"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chúa luôn ban đủ ánh sáng cho mỗi bước đi",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "6613310ed9c0454d5b358c9e6cac38771eb0bb9c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 5,17-26: đêm trong ngục và ánh sáng ban mai khi các tông đồ vào đền thờ giảng dạy.",
+   "su_diep": "Mở cửa lòng cho ánh sáng.",
+   "ap_dung": [
+    "Dành vài phút đọc Lời Chúa mỗi ngày để ánh sáng soi vào việc mình làm.",
+    "Cuối ngày xét xem hôm nay có việc nào mình ngại để ánh sáng chiếu vào."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Con người tự xét xử chính mình",
+   "chu_de": "Thiên Chúa không đến để lên án; chính lựa chọn của ta trước Chúa Giêsu là bản án hay là ơn cứu độ.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,17",
+    "doan": "gospel",
+    "trich": "không sai Con của Người giáng trần để luận phạt thế gian"
+   },
+   "luan_de": "Chúa không phải quan tòa nghiêm khắc mà là mục tử nhân lành; ta chọn ánh sáng hay bóng tối ngay từ bây giờ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải quan tòa nghiêm khắc",
+     "giai_thich": "Công lý con người bất toàn nên ta mong một quan tòa; Chúa Giêsu lại đến như mục tử tốt lành tha thứ dịu ngọt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,17",
+       "doan": "gospel",
+       "trich": "Thiên Chúa không sai Con của Người giáng trần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Công lý của con người vốn bất toàn là thế",
+       "sha256": "ecb5bb4646c0e737265ae96971637683078aca26fc66178a8ff9cc0973aeb16c",
+       "bam_dong": "8cafa7afd4c9848175ba6155e46e6b0d6c1f607a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thay cho một quan toà nghiêm khắc, người ta chỉ thấy một vị mục tử tốt lành",
+       "sha256": "ecb5bb4646c0e737265ae96971637683078aca26fc66178a8ff9cc0973aeb16c",
+       "bam_dong": "7733957bb1c91f020c5c26971af7a8f06e8b36bb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mỗi hành động xấu đã là một bản án",
+     "giai_thich": "Sự phán xét không phải biến cố bên ngoài mà là thái độ ta đáp lại lời mời của Chúa Giêsu; ta tự đặt mình vào án phạt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,18",
+       "doan": "gospel",
+       "trich": "Ai không tin thì đã bị luận phạt rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/013.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "con người tự xét xử và lên án chính mình, đặt mình vào tình trạng bị án phạt",
+       "sha256": "78b975bdddf25b94ecbd5c8d8627cb138be0a082dbd5d2395b546c17e0be6070",
+       "bam_dong": "a9ec69a574c1365871f9dae7adf5b53c7e6cbc58"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Sự hư mất ấy (luận phạt) là do chính những người ấy tự chọn cho mình",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "849fa72718d064fa8c13929853053ebf589d118b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên đàng và hỏa ngục bắt đầu từ đời này",
+     "giai_thich": "Ai bước đi trong ánh sáng chân lý đã nếm thiên đàng; mỗi lần khước từ Chúa là tự giam mình vào hỏa ngục.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,19",
+       "doan": "gospel",
+       "trich": "đây là án luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Con người có thể hưởng nếm Thiên đàng ngay từ cuộc sống này khi nó bước đi trong ánh sáng chân lý của Chúa Giêsu",
+       "sha256": "ecb5bb4646c0e737265ae96971637683078aca26fc66178a8ff9cc0973aeb16c",
+       "bam_dong": "df29abe2001e4c391e2fa5e3d0a229cef6ea45a6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng đổ cho Chúa",
+     "giai_thich": "Ta khôn khéo đổ trách nhiệm lên Chúa nhưng thật ra sợ Lời Ngài tố giác; Chúa chỉ tôn trọng lựa chọn của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,20",
+       "doan": "gospel",
+       "trich": "sợ những việc làm của mình bị khiển trách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/013.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Con người khôn khéo lắm nên họ muốn đổ lên Chúa trách nhiệm về việc từ chối của mình",
+       "sha256": "78b975bdddf25b94ecbd5c8d8627cb138be0a082dbd5d2395b546c17e0be6070",
+       "bam_dong": "901a5674d9e3afbe86e8cf764adb077be261eef1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Một Thiên Chúa không để ta thao túng",
+     "giai_thich": "Ta hay vẽ Thiên Chúa thành quan tòa theo sách để thao túng người khác; nhưng Người là Chúa của sự sống muốn mọi người được cứu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,17",
+       "doan": "gospel",
+       "trich": "nhưng để thế gian nhờ Con của Người mà được cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Because we can manipulate such a God especially in relation to others",
+       "sha256": "35fd9df86788be0d605b92d3cfbb83e913c0d610fe0f563b08ce653017a0ee2b",
+       "bam_dong": "0b68e5fb1fd6312bf8c0231afad05b8d4b6ccd49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Kẻ hư mất là kẻ thiếu cương quyết rời bỏ bóng tối để bước ra ánh sáng",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "f9483fd10a55cf90d30d1375aeef68354af14ec8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 5,26: viên lãnh binh dẫn các tông đồ đi \"không dùng bạo lực, vì sợ bị dân chúng ném đá\" — kẻ cầm quyền tự xét mình bằng nỗi sợ.",
+   "su_diep": "Chọn ánh sáng là chọn cứu độ.",
+   "ap_dung": [
+    "Khi định đoán xét ai, nhớ Chúa chưa bao giờ đến để lên án.",
+    "Mỗi tối xét lại một lựa chọn hôm nay: hướng về ánh sáng hay bóng tối?"
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Sống theo sự thật, đến cùng ánh sáng",
+   "chu_de": "Tin vào Chúa Giêsu là sống theo điều mình tin, can đảm bước ra khỏi bóng tối của mình.",
+   "loi_chua_nen": {
+    "ref": "Ga 3,21",
+    "doan": "gospel",
+    "trich": "ai hành động trong sự thật, thì đến cùng sự sáng"
+   },
+   "luan_de": "Đức tin không dừng ở lời nói: nhìn cách sống là biết ta có tin hay không. Trong ta ai cũng có bóng tối; cứu độ bắt đầu khi ta dám bước ra ánh sáng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tin là sống theo ánh sáng",
+     "giai_thich": "Hoạt động của đức tin là sống theo điều mình tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,21",
+       "doan": "gospel",
+       "trich": "để hành động của họ được sáng tỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tin đây nghĩa là sống theo ánh sáng",
+       "sha256": "e033df69d156a053801eb5f31664cb97b53904d661d3d11619c572a726d27533",
+       "bam_dong": "6163ebc9b54d8b91e9e4ff0cc482950187bba20c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Hoạt động của đức tin là sống theo điều mình tin",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "e9a798bce5f110eb26bed59875739f84fecb2bc9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin chết",
+     "giai_thich": "Ai cứ sống theo đam mê tội lỗi thì chứng tỏ mình không tin; ma quỉ cũng tin mà vẫn sa hỏa ngục.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,18",
+       "doan": "gospel",
+       "trich": "Ai tin Người Con ấy, thì không bị luận phạt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/002.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nếu ta cứ sống theo đam mê tội lỗi thì ta chứng tỏ mình không tin",
+       "sha256": "e033df69d156a053801eb5f31664cb97b53904d661d3d11619c572a726d27533",
+       "bam_dong": "0a117cdf2aaeca817d103e06bfcd90cc3d140935"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cùng chết và sống lại với Đức Kitô",
+     "giai_thich": "Tin vào Đấng cứu chuộc là cởi bỏ tội lỗi, thói hư và mặc lấy con người mới; Mùa Phục Sinh nhắc ta sống bí tích Thánh Tẩy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,16",
+       "doan": "gospel",
+       "trich": "nhưng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "chúng ta cùng chết với Đức Kitô bằng cách cởi bỏ tội lỗi, thói hư tật xấu",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "6dd08bd6ee7198b03ac123dcf5de45786193c8dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Trong Mùa Phục Sinh, Hội Thánh muốn chúng ta năng suy niệm về Chúa Kitô để sống bí tích Thánh Tẩy",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "8cca5bb2a19cf40bf3296635b89c50239af1ad6d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có tật thì giật mình",
+     "giai_thich": "Khi lơ là với Chúa, đó là dấu ta bị bóng tối chi phối; ta cần xét mình, sám hối.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,20",
+       "doan": "gospel",
+       "trich": "ai hành động xấu xa thì ghét sự sáng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/007.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "khi chúng ta lơ là với Chúa và những công việc thuộc về Chúa",
+       "sha256": "d0ae36e3bdb4b6331cf9d21aee18e8e2cf417ad4a4c6ade0c2319826a78bdee9",
+       "bam_dong": "4e10460f243d1e0b023c639b017c5e3f8ddd4b48"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Can đảm bước ra ánh sáng",
+     "giai_thich": "Trong tôi cũng có bóng tối và muốn che giấu; nhưng phải bước ra thì mới được soi đường, như người kể chuyện nhận ra mình làm từ thiện vì chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3,21",
+       "doan": "gospel",
+       "trich": "đến cùng sự sáng, để hành động của họ được sáng tỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Trong tôi cũng có bóng tối",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "54a7fbda5b5cc305da1ac48f73df32a2da8b477d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/017.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Bây giờ tôi mới rõ, tôi làm việc từ thiện chỉ vì chính mình!",
+       "sha256": "4405025aa3448b5a3c8772e461f33c1b824fa88b3cfb2126bfe0c3ac91c87d26",
+       "bam_dong": "96bb9488bd9aa7cabab66fdf1a774717438c9519"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 5,21: các tông đồ sáng sớm vào đền thờ giảng dạy — sống ngay thẳng giữa ánh sáng ban ngày.",
+   "su_diep": "Dám để ánh sáng thấy việc mình làm.",
+   "ap_dung": [
+    "Nhận ra một việc mình hay giấu và thưa với Chúa trong xưng tội.",
+    "Làm một việc tốt không cần ai biết."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Lời hằng sống không bị xiềng xích",
+   "chu_de": "Nhà ngục không giam được Lời Chúa; thiên thần mở cửa và các tông đồ lại giảng trong đền thờ.",
+   "loi_chua_nen": {
+    "ref": "Cv 5,20",
+    "doan": "firstReading",
+    "trich": "Hãy đi vào đền thờ giảng dạy cho dân chúng biết mọi lời hằng sống này"
+   },
+   "luan_de": "Quyền lực tôn giáo tưởng bỏ tù là bịt được Lời, nhưng Thiên Chúa cứu các tông đồ và Lời tiếp tục vang lên; ngày nay ta cần tiếng nói ngôn sứ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giam người là không giam được Lời",
+     "giai_thich": "Giảng Lời Chúa trong thánh thiện là làm ngôn sứ; quyền bính thấy bất tiện, cứ tưởng nhà tù bịt được Lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5,18",
+       "doan": "firstReading",
+       "trich": "họ ra tay bắt các tông đồ tống ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "To preach the word of God with holiness is to prophesy",
+       "sha256": "0b03ae77257dd08da7c2dd3565475d61b83f797299f2eb3bc77b7de42a1279e3",
+       "bam_dong": "0f3609c3ae8c07755d9d12b1bb15be1eb26773b4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên thần mở cửa ngục",
+     "giai_thich": "Dù qua nhiều gian nan, luôn có người rao giảng; ngay trong ngục thiên thần đến đưa kẻ bị giam về tự do của con cái Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5,19",
+       "doan": "firstReading",
+       "trich": "Thiên Thần Chúa mở cửa ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/050.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The message of the Lord cannot be shutout and through all kinds of tribulations there will always be preachers to spread the message far and wide",
+       "sha256": "bffb8501d10428547d1c10526ec7454b8bf6d05e7010269a119552daece1417d",
+       "bam_dong": "8dca4c0677a0f1ed29eff3700f2258c641e6dad1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đêm và sức sống mới",
+     "giai_thich": "Luca dùng hình ảnh đêm để kể cuộc giải thoát; sau gian nan các tín hữu rao giảng với sức sống mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5,19",
+       "doan": "firstReading",
+       "trich": "Nhưng đến đêm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/053.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Luke uses the image of the night in this dramatic account of the apostles release from prison",
+       "sha256": "581b7d4ee2e6eaa468e43b494e82e903e6e2d17eb82252c7263326ba17aa0f56",
+       "bam_dong": "fedbfc3be31fa2543903d87b7b0846aaa11ca860"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chịu khổ vì Danh Chúa",
+     "giai_thich": "Thiên Chúa che chở các lãnh đạo Giáo Hội sơ khai; việc chấp nhận đau khổ vì Danh làm lời rao giảng hiệu quả.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5,20",
+       "doan": "firstReading",
+       "trich": "Hãy đi vào đền thờ giảng dạy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/052.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This reading shows God's protection of the leaders of the early Church",
+       "sha256": "6c4e3a51611d37c27807b7ac4448d3df76c3cd7e1c620e91d6d78b89d3744224",
+       "bam_dong": "e2259535c56dad8f57d7d036238ffa71376046d7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cần tiếng nói ngôn sứ hôm nay",
+     "giai_thich": "Các tông đồ bị bắt lại, lại được giải thoát và vẫn rao giảng; lời hứa là tiếng nói ngôn sứ không bị bóp nghẹt.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5,25",
+       "doan": "firstReading",
+       "trich": "hiện đang đứng giảng dạy dân chúng trong đền thờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4023/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Re-arrested, the apostles are once again delivered and persist in preaching",
+       "sha256": "b79b6354ade55b0a567bd3637127bcbfdc1bb7c4740f04ca5e2bf418ebef1a2d",
+       "bam_dong": "b0078b2f9bfa831f9d605fe9960fe1ffc66d1c03"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý dựa trên Bài đọc I (Cv 5,17-26); Tin Mừng nói về ánh sáng không bị ngăn.",
+   "su_diep": "Lời Chúa không bị xiềng xích.",
+   "ap_dung": [
+    "Cầu nguyện cho các Kitô hữu đang bị cầm tù vì đức tin.",
+    "Hôm nay nói một lời tốt đẹp về Chúa với một người."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4023/loi-chua.json",
+  "sha256": "4b19ec91c2e3ae5c3a7bca69dbd9aee29c310ec528cbf7db1c87b2a5e10f3867",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 23,
+  "so_doc_lap": 20,
+  "van_tay": "ac11163d6d1b7ee1f27558801586de1cd154118ec113785e0f3784e2d2d8fe56"
+ },
+ "van_tay_nguon": "9ce06f73ebc45c359013856e40b2b769f0ccbc55556ca9c3785a48d870e4def5",
+ "ghi_luc": "2026-12-15T10:14:37.540Z"
+}

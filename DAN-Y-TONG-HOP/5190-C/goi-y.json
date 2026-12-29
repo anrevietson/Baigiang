@@ -1,0 +1,665 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5190-C",
+ "celebrationCode": "5190",
+ "ten_le": "Chúa Nhật XIX Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5190-C/037.md",
+   "ly_do": "Chỉ một câu dẫn nhập"
+  },
+  {
+   "duong_dan": "5190-C/039.md",
+   "ly_do": "Chỉ một câu"
+  },
+  {
+   "duong_dan": "5190-C/042.md",
+   "ly_do": "Lời dẫn và nghi thức phụng vụ"
+  },
+  {
+   "duong_dan": "5190-C/077.md",
+   "ly_do": "Một câu, trùng ý 035"
+  },
+  {
+   "duong_dan": "5190-C/021.md",
+   "dong": [
+    50,
+    58
+   ],
+   "ly_do": "Lời nguyện giáo dân"
+  },
+  {
+   "duong_dan": "5190-C/059.md",
+   "dong": [
+    23,
+    29
+   ],
+   "ly_do": "Lời nguyện chung"
+  },
+  {
+   "duong_dan": "5190-C/074.md",
+   "dong": [
+    116,
+    138
+   ],
+   "ly_do": "Lời nguyện và nghi thức"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Ra đi trong đức tin",
+   "chu_de": "Cùng Abraham bước theo lời hứa với lòng hy vọng",
+   "loi_chua_nen": {
+    "ref": "Dt 11, 1-2, 8-19",
+    "doan": "secondReading",
+    "trich": "Abraham đáp lại tiếng Chúa gọi, để ra đi"
+   },
+   "luan_de": "Có khi nào ta phải bước tới mà chưa thấy đường?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vâng nghe trước khi thấy rõ",
+     "giai_thich": "Đức tin đặt đời mình vào tay Chúa rồi lên đường.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11, 1-2, 8-19",
+       "doan": "secondReading",
+       "trich": "ông ra đi mà không biết mình đi đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/059.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tin vào lời Chúa, ông đã bỏ quê cha đất tổ của mình",
+       "sha256": "84829b258fe9efbad5312f3bec8614a2207608e5704c0f642225d5d6bc249f3c",
+       "bam_dong": "4ac018db65623d525aacef3b8ba58fe238e93d93"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "144-149",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trông cậy khi mọi sự như hết lối",
+     "giai_thich": "Abraham và Sara già nua vẫn tin Đấng đã hứa.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11, 1-2, 8-19",
+       "doan": "secondReading",
+       "trich": "Ðấng đã hứa sẽ trung tín giữ lời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/067.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cụ trông cậy vào Thiên Chúa ngay cả trong hòan cảnh xem ra tuyệt vọng",
+       "sha256": "7e6e19248b69200eb19bae68f62beeba7338b20f20c9002912480009dc352758",
+       "bam_dong": "72f6e1640b29ab87e261e24a44bd40a131f54306"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "144-146, 165, 2572, 2676",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng giữ cho người ta thức",
+     "giai_thich": "Người chờ Chúa sống hôm nay tích cực vì biết mình đi về đâu.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11, 1-2, 8-19",
+       "doan": "secondReading",
+       "trich": "những kẻ ấy đã chết trước khi nhận lãnh điều đã hứa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/017.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tỉnh thức và sẵn sàng chính là khơi dậy niềm hy vọng của chúng ta",
+       "sha256": "cc299a96f572030cea712a8240c0968ef4c2935deb709149bac94994b17c9d60",
+       "bam_dong": "3b2d9e8c2a0c68c980732203a681eb439ca0e52d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1817-1821",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tỉnh thức nhờ cầu nguyện",
+     "giai_thich": "Lời cầu khiêm tốn giữ con tim khỏi ngủ quên.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "hãy làm như người đợi chủ đi ăn cưới về"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/067.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Lúc ấy mới có khả năng tỉnh thức thực sự",
+       "sha256": "7e6e19248b69200eb19bae68f62beeba7338b20f20c9002912480009dc352758",
+       "bam_dong": "adedd555b739c50ccde0ab4e02f0cfb5b0b6dbb7"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2729-2733",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đoàn bé nhỏ đừng sợ",
+     "giai_thich": "Điều ta đi tới trước hết là quà Cha ban.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "Hỡi đoàn bé nhỏ, các con đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/052.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nước của Thiên Chúa không phải là một cuộc chinh phục đang thắng lợi nhưng là một ơn của Chúa Cha",
+       "sha256": "15e99d4ebaeb1cea34e54cbd988d0cdbb27d16764079518c71c713ee0a8f5b1a",
+       "bam_dong": "188dd6e50e34d786b0d7e55f056afe2f3c0b5d61"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đêm vượt qua được báo trước, Abraham ra đi, đoàn bé nhỏ được hứa ban Nước: cùng một Chúa trung tín.",
+   "su_diep": "Tin là bước đi vì biết Đấng đã hứa không thất tín.",
+   "ap_dung": [
+    "Gọi tên một nỗi sợ và phó nó cho Chúa mỗi tối.",
+    "Dành mười phút thinh lặng đọc lại Dt 11."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Kho tàng ở đâu, lòng ở đó",
+   "chu_de": "Sắm kho tàng không hao mòn bằng việc chia sẻ",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 32-48",
+    "doan": "gospel",
+    "trich": "Vì kho tàng các con ở đâu, thì lòng các con cũng ở đó"
+   },
+   "luan_de": "Tối nay điều gì còn chiếm lấy tâm trí ta lâu nhất?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Của cải không giữ được thời gian",
+     "giai_thich": "Tiền bạc cho cảm giác an toàn nhưng không kéo dài được giờ sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "giờ nào các con không ngờ, thì Con Người sẽ đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/061.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "của cải trần thế không đủ sức giúp con người làm chủ thời gian",
+       "sha256": "d088f1a3215782bae966769dbd0e69770d2b814e2e933598f803e97554640005",
+       "bam_dong": "f2c7749bb065483226baf941a88d4eaaf0c4513d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cho đi mà giàu thêm",
+     "giai_thich": "Cách tính của Chúa ngược với thói tích trữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "Các con hãy bán những của các con có mà bố thí"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "càng cho đi ta càng trở nên giàu có",
+       "sha256": "b313795ead82baf654fe5f38d5ccbba199e796ddde35fd30cbc49681e2a1a643",
+       "bam_dong": "ddf30de8d06b335c5a8bd8c348f34652d351330c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đôi giày trong đêm áp lễ",
+     "giai_thich": "Một lời hứa lỡ quên được đền bằng món đồ mình quý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "tôi có thể tặng cho cháu đôi giầy của tôi được không",
+       "sha256": "b313795ead82baf654fe5f38d5ccbba199e796ddde35fd30cbc49681e2a1a643",
+       "bam_dong": "6d6035f83eabdb3437f34723e5a5458f5bf5360f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bàn tay rộng rãi của Cha",
+     "giai_thich": "Chúa chăm người thiếu thốn qua cộng đoàn biết san sẻ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "Cha các con đã vui lòng ban nước trời cho các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/062.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa giúp đỡ những gia đình nghèo đói qua bàn tay rộng rãi của những nhà hảo tâm",
+       "sha256": "b89272bfb7238c29a98674490ed66091659b3c32fa34b95d66270ffbbecac88a",
+       "bam_dong": "b63d18c9659c63c40e6c059aed5971be016012a1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kho tàng phải được luân chuyển",
+     "giai_thich": "Của cải và hiểu biết cất kín là vốn chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "kho tàng không hao mòn trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/064.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Một khi kho tàng được luân chuyển, nó sẽ làm tăng thêm của cải, cho mình và cho mọi người",
+       "sha256": "b8c6397c57d23aeeaaacfcd75ad263bf9aafb136b4b12587c15dbcd6792272de",
+       "bam_dong": "e33a99339294ec18d6b9b2ca607014ee400e5756"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân giao ước xưa đồng hưởng vinh nhục; đoàn bé nhỏ hôm nay được mời chia sẻ để lòng hướng về quê trời.",
+   "su_diep": "Điều trao đi trong yêu thương là điều còn mãi.",
+   "ap_dung": [
+    "Chọn một món mình quý để tặng người đang cần.",
+    "Trích một phần thu nhập tuần này cho người nghèo."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thắt lưng, thắp đèn",
+   "chu_de": "Tỉnh thức giữa việc bổn phận hằng ngày",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 32-48",
+    "doan": "gospel",
+    "trich": "Các con hãy thắt lưng, hãy cầm đèn cháy sáng trong tay"
+   },
+   "luan_de": "Nếu chỉ còn một giờ, ta sẽ làm gì?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Làm tốt việc đang làm",
+     "giai_thich": "Sẵn sàng không đợi xong hết mọi việc, chỉ cần đang trung thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "khi chủ về, thấy nó đang làm như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/074.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "mà là lúc nào cũng đang làm tốt việc bổn phận",
+       "sha256": "bb8ff91b7605e6223c3b61a79869739def1703f2c3c6462caf555cc568c19ac0",
+       "bam_dong": "deb8b3eb0a0ee7e54420619dd162ad6888b0c8bf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biến việc làm thành lời nguyện",
+     "giai_thich": "Người bận rộn vẫn kết hiệp với Chúa trong từng việc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/002.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "nhưng lại có thể cầu nguyện khi làm bất cứ điều gì",
+       "sha256": "f6371afc94ada713492dbd8767272a7b1a12a5d2eae53d8233dd45b9e7db87c3",
+       "bam_dong": "0784af3896f464c8fe2d6328ba9ea4c46433da77"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống để yêu và phục vụ",
+     "giai_thich": "Kinh kệ đủ mà ngủ quên trước đòi hỏi Tin Mừng thì vẫn chưa thức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/065.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "sự tỉnh thức của chúng ta là ý thức rằng sống là để yêu thương và phục vụ",
+       "sha256": "79b74e861b72041ac839fe6afa3fde95f99bcd60c098c00f395a61e978fbc8ef",
+       "bam_dong": "fd22edd29219e5cad95a37fd16bacde2f38d5cc8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đọc ra Chúa đang đến",
+     "giai_thich": "Không chỉ chờ phút cuối đời, ta nhận Người trong từng biến cố.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "khi chủ về gõ cửa, thì mở ngay cho chủ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/064.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "nhận ra Người vẫn đang đến, vẫn hoạt động, vẫn cứu độ trong từng giây phút",
+       "sha256": "b8c6397c57d23aeeaaacfcd75ad263bf9aafb136b4b12587c15dbcd6792272de",
+       "bam_dong": "298df16dee4701446d3219302f8c23d6d445e2f1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ông chủ cúi xuống hầu bàn",
+     "giai_thich": "Phần thưởng là được chính Chúa phục vụ, vượt mọi trật tự thường tình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "chủ sẽ thắt lưng, đặt chúng vào bàn ăn, và đi lại hầu hạ chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/060.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chính ông chủ phục vụ người tôi tớ",
+       "sha256": "1a642d4d05f19a31b111716f25e5d2b0af66aa0e27d9a16d37810b00276942fd",
+       "bam_dong": "b20f803fe5f5bac589970d447c66c5e74f5a8a39"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân Chúa xưa thức đón đêm giải thoát; môn đệ hôm nay thức bằng đôi tay làm việc.",
+   "su_diep": "Ngọn đèn sáng là một đời trung thành trong việc nhỏ.",
+   "ap_dung": [
+    "Làm trọn một việc đang bỏ dở trước Chúa Nhật tới.",
+    "Dâng ngày cho Chúa mỗi sáng bằng một lời ngắn."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người quản lý trung tín",
+   "chu_de": "Được trao nhiều để chăm lo người khác",
+   "loi_chua_nen": {
+    "ref": "Lc 12, 32-48",
+    "doan": "gospel",
+    "trich": "Vì người ta đã ban cho ai nhiều, thì sẽ đòi lại kẻ ấy nhiều"
+   },
+   "luan_de": "Ai đang được giao vào tay ta trong tuần này?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trách nhiệm trong cộng đoàn",
+     "giai_thich": "Người coi sóc anh em trả lời trước Chúa trước hết.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "người quản lý trung tín khôn ngoan"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/053.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "như những người quản lý các mầu nhiệm của Thiên Chúa",
+       "sha256": "2a386a078053cff6e9a5c068506e9af9ab59b626202c94798e6be69af13668b7",
+       "bam_dong": "5029435db63b5ee57c412f8d31c92b4f3cded8e9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cha mẹ quản lý một kho quý",
+     "giai_thich": "Con cái là phần gia nhân được Chúa ký thác.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "đến giờ phân phát phần lúa thóc cho họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/071.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa đã trao trách nhiệm cho các cha, mẹ đối với số con em",
+       "sha256": "a9e9a0304724e62f9ed9dc40b390ff7375f847397a3ae4ba845f06a08cb743d3",
+       "bam_dong": "9797cb88089aaa35e297e5b8d81abfd68e6d6104"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung thành hơn thành công",
+     "giai_thich": "Chúa nhìn lòng tận tuỵ hơn kết quả phô trương.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "Phúc cho đầy tớ đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/058.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "được gọi chỉ để làm người trung thành",
+       "sha256": "33aa1171cd658b40416d85af6e21d02959b68001c8e84f12b35d75b0854222ea",
+       "bam_dong": "d07f5721fe2fcf4835951c67469288cb71d049b8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng hẹn đến mai",
+     "giai_thich": "Cám dỗ tinh vi nhất là nghĩ mình còn nhiều giờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "Chủ tôi về muộn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/075.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "để gần chết rồi hãy ăn năn đền tội",
+       "sha256": "e5c4b2eecb97e480ffc59c0ca72caf287fc63d82324e8f2c6cc7cc71f1ace87a",
+       "bam_dong": "3f5fc99c71aed22c1ba3e391106298ad6ed367bb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xét mình thật, xét người khoan",
+     "giai_thich": "Ai biết nhiều thì tự hỏi mình nhiều hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 12, 32-48",
+       "doan": "gospel",
+       "trich": "đầy tớ nào đã biết ý chủ mình mà không chuẩn bị sẵn sàng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5190-C/052.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "phán xét chính mình với sự thật",
+       "sha256": "15e99d4ebaeb1cea34e54cbd988d0cdbb27d16764079518c71c713ee0a8f5b1a",
+       "bam_dong": "0f5909e35227c5082524db54848a9ea7593c0671"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đoạn Tin Mừng khép lại bằng lời đòi hỏi người được giao nhiều, soi vào đức trung tín của các tổ phụ.",
+   "su_diep": "Ơn càng lớn, việc phục vụ càng phải tận tâm.",
+   "ap_dung": [
+    "Lắng nghe trọn một người dưới quyền hay con cái mình.",
+    "Mỗi tối xét một việc được giao đã làm ra sao."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5190-C/loi-chua.json",
+  "sha256": "a4bc2b33c874f07699cb7540fd32cbfaf3f0ceb12bd1507c36bb5976ef287c20",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 47,
+  "so_doc_lap": 47,
+  "van_tay": "2855472f1121d7dc3aa595a255de0c9e550630181ade934c8d80b737b24fdbfd"
+ },
+ "van_tay_nguon": "cb8f8c24c87d320a8f5802a87f68228c20a2e1b68b3a519ac853274d592c37ad",
+ "ghi_luc": "2026-12-29T02:11:48.804Z"
+}

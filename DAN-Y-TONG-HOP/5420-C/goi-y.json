@@ -1,0 +1,602 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5420-C",
+ "celebrationCode": "5420",
+ "ten_le": "Chúa Nhật Lễ Chúa Ba Ngôi",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5420-C/002.md",
+   "ly_do": "Trùng 034"
+  },
+  {
+   "duong_dan": "5420-C/027.md",
+   "ly_do": "Trùng 025"
+  },
+  {
+   "duong_dan": "5420-C/028.md",
+   "ly_do": "Trùng 026"
+  },
+  {
+   "duong_dan": "5420-C/040.md",
+   "ly_do": "Trùng 010"
+  },
+  {
+   "duong_dan": "5420-C/054.md",
+   "ly_do": "Trùng 024"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Được đưa vào đời sống Ba Ngôi",
+   "chu_de": "Mầu nhiệm được mạc khải để Hội Thánh cầu nguyện và sống",
+   "loi_chua_nen": {
+    "ref": "Ga 16, 12-15",
+    "doan": "gospel",
+    "trich": "Tất cả những gì Cha có đều là của Thầy"
+   },
+   "luan_de": "Mỗi ngày ta làm dấu thánh giá nhiều lần: ta đang tuyên xưng điều gì?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Giêsu mạc khải Ba Ngôi",
+     "giai_thich": "Chúa Cha, Chúa Con và Thánh Thần được tỏ cho ta qua lời và cuộc đời Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16, 12-15",
+       "doan": "gospel",
+       "trich": "Người sẽ làm vinh danh Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/041.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đức Giêsu đã mạc khải một mầu nhiệm vô cùng quan yếu của niềm tin Kitô giáo",
+       "sha256": "0fae76271689d7050b28bcf15db6461641f163a34ce6b8b4e20a1617daff5790",
+       "bam_dong": "5383dad5823a54986dc7e5c581a44b0e15b7150b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "202, 232-260, 684, 732",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hội Thánh mang hình ảnh Ba Ngôi",
+     "giai_thich": "Cộng đoàn hiệp nhất và cử hành phụng vụ nhờ Chúa Cha, qua Chúa Con, trong Thánh Thần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Giáo Hội vừa là hình ảnh, vừa là thể hiện mầu nhiệm Chúa Ba Ngôi.",
+       "sha256": "9a74dd6c33a08af36092690b7948d93265a601b4013059c248d5a4f2994ca854",
+       "bam_dong": "2b3cac991e1dfe93a09e8c618eead8cb14975605"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "249, 813, 950, 1077-1109, 2845",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện trong tâm tình con thảo",
+     "giai_thich": "Thánh Thần dạy ta thưa với Cha như Đức Giêsu đã thưa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 5, 1-5",
+       "doan": "secondReading",
+       "trich": "lòng mến Chúa được Thánh Thần, Ðấng ban cho chúng ta, đổ xuống lòng chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/045.md",
+       "dong": [
+        264,
+        264
+       ],
+       "trich": "đọc lên với cả tâm tình con thảo như Chúa Giêsu và do Chúa Thánh Thần khơi lên trong lòng chúng ta",
+       "sha256": "febc036c2feb33bb73926973eaf61b9e2be3f01edfc5c21b95a4a7e584452050",
+       "bam_dong": "6737fe1e19031535dc0c64d3ecc062e9761afb87"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2655, 2664-2672",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gia đình phản chiếu sự hiệp thông",
+     "giai_thich": "Yêu thương và chia sẻ trong nhà là cách cụ thể nhất để sống mầu nhiệm này.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/045.md",
+       "dong": [
+        198,
+        198
+       ],
+       "trich": "không có hình ảnh nào diễn tả đẹp hơn mầu nhiệm Ba Ngôi cho bằng hình ảnh một gia đình",
+       "sha256": "febc036c2feb33bb73926973eaf61b9e2be3f01edfc5c21b95a4a7e584452050",
+       "bam_dong": "440df3cd4fa8d466e89deaca8c3a47a33383ae44"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2205",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dấu thánh giá làm chậm rãi, ý thức là một lời tuyên xưng và một lời cầu nguyện.",
+   "su_diep": "Ta được tạo nên bởi tình yêu, được cứu bởi tình yêu và được mời sống trong tình yêu ấy.",
+   "ap_dung": [
+    "Làm dấu thánh giá chậm và ý thức mỗi sáng tối.",
+    "Cả nhà cùng đọc kinh Sáng Danh và kinh Lạy Cha một lần trong ngày."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thiên Chúa không đơn độc: Người là Tình Yêu",
+   "chu_de": "Sự trao ban giữa Ba Ngôi soi sáng ơn gọi làm người",
+   "loi_chua_nen": {
+    "ref": "Cn 8, 22-31",
+    "doan": "firstReading",
+    "trich": "gặp thấy hạnh phúc ở giữa con cái loài người"
+   },
+   "luan_de": "Nếu Thiên Chúa chỉ có một mình thì Người yêu ai trước khi có ta?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một sự trao đổi vĩnh cửu",
+     "giai_thich": "Cha trao ban, Con đón nhận, Thánh Thần là tình yêu nối kết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/009.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Thiên Chúa là Tình yêu; trong Ba Ngôi Thiên Chúa luôn có một sự trao đổi vĩnh cửu",
+       "sha256": "3df33094959a6b855fdf1164e9dacab65258a07acefb2eb840c7a0fe3b7f0a9d",
+       "bam_dong": "128edd3517c4b44f435405b4a99356197c9c2832"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu thật không co cụm",
+     "giai_thich": "Tình yêu luôn ra khỏi mình để cho đi và đón nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/024.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tình yêu không đơn độc, cô lập, co mình lại",
+       "sha256": "c37642f5644bb21fb4b60668749512a696350bb5486ad39cf9d2357d8360929d",
+       "bam_dong": "377163cfa0241d37f6811dcf770fc3d4f95fc17d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ trong cung lòng đến với thụ tạo",
+     "giai_thich": "Tình yêu giữa Ba Ngôi tràn ra trong công trình tạo dựng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cn 8, 22-31",
+       "doan": "firstReading",
+       "trich": "bấy giờ ta làm việc ở sát bên Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/049.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Đó là hai chiều kích của tình yêu mà chỉ nơi Thiên Chúa mới có.",
+       "sha256": "a70a428688192eac89601af6d5cd41e79286f5b5d7da20ba9670913ed8bc7990",
+       "bam_dong": "3ebdf710d4a5ec0eee9fcac26e174b98668b6034"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phẩm giá người biết yêu",
+     "giai_thich": "Được dựng theo hình ảnh Đấng là Tình Yêu, ta chỉ trọn vẹn khi biết yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lễ Ba Ngôi không chỉ là lời ca tụng tình yêu của Thiên Chúa mà còn là một tuyên xưng về phẩm giá con người.",
+       "sha256": "9a74dd6c33a08af36092690b7948d93265a601b4013059c248d5a4f2994ca854",
+       "bam_dong": "8d8cf4efd2a244554bac3c9119faff6f153cb708"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Khép mình lại là đi ngược với hình ảnh đã in trong ta.",
+   "su_diep": "Càng cho đi, ta càng giống Đấng đã dựng nên mình.",
+   "ap_dung": [
+    "Chủ động quan tâm một người đang sống cô đơn.",
+    "Dành thời giờ trọn vẹn cho người thân, không chia trí."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Thần Khí dẫn vào sự thật toàn vẹn",
+   "chu_de": "Chúa kiên nhẫn đưa người môn đệ đi từng bước vào mầu nhiệm",
+   "loi_chua_nen": {
+    "ref": "Ga 16, 12-15",
+    "doan": "gospel",
+    "trich": "Thầy còn nhiều điều phải nói với các con, nhưng bây giờ các con không thể lĩnh hội được"
+   },
+   "luan_de": "Có những điều chỉ hiểu được sau khi đã đi qua.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải mạc khải khác",
+     "giai_thich": "Thánh Thần không thêm giáo thuyết riêng mà giúp hiểu sâu lời Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16, 12-15",
+       "doan": "gospel",
+       "trich": "Người không tự mình mà nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/034.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thánh Thần không mang lại một mạc khải mới, nhưng chỉ liên tục giải thích mạc khải của Đức Kitô",
+       "sha256": "bf06dc78a185620015d174f67f369e5d56417adc99d8c62ba25a83a9dd676985",
+       "bam_dong": "f24806095a6d5a8e08270de2549771ae138d3cef"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin lớn dần",
+     "giai_thich": "Tin không phải là nắm được một lần là xong.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/033.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng ta không nên biến đức tin thành một Đức tin tĩnh",
+       "sha256": "8aa469f41e6636275c0340ae40a866db150e78a9b1f5d2106a3cf870ed134978",
+       "bam_dong": "bf7c5d1d674ee70fab20eb7ca90def65ba03d73d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người dẫn đường, ta vẫn phải bước",
+     "giai_thich": "Thánh Thần dẫn dắt nhưng tôn trọng tự do.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/033.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "người dẫn đường không thay thế bạn được : chính bạn phải bước theo",
+       "sha256": "8aa469f41e6636275c0340ae40a866db150e78a9b1f5d2106a3cf870ed134978",
+       "bam_dong": "81770541a35d9036a6a40a38b84aba29b488e636"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sự thật đi qua thập giá",
+     "giai_thich": "Điều các môn đệ khó chịu nổi nhất là con đường khiêm hạ và đau khổ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 16, 12-15",
+       "doan": "gospel",
+       "trich": "Khi Thần Chân lý đến, Người sẽ dạy các con biết tất cả sự thật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/042.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "sự thật toàn vẹn là các môn đệ phải chấp nhận số phận của Thầy mình",
+       "sha256": "d1d419d0e5ca95b7d88e814d32a8b92efe7ec5e4013458209dbc2cf3a4864d58",
+       "bam_dong": "ae1b4d90ec3aa424ef87292ff1c34b6ea32723f9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kiên nhẫn với mình và với người đang đi chậm trên đường đức tin.",
+   "su_diep": "Xin Thần Khí dẫn con thêm một bước nữa.",
+   "ap_dung": [
+    "Mỗi tuần đọc một đoạn Tin Mừng và xin Thánh Thần soi sáng.",
+    "Xét mình cách thành thật trước mặt Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Hiệp nhất mà không đồng nhất",
+   "chu_de": "Ba Ngôi là khuôn mẫu cho một cộng đoàn biết tôn trọng khác biệt",
+   "loi_chua_nen": {
+    "ref": "Ga 16, 12-15",
+    "doan": "gospel",
+    "trich": "Tất cả những gì Cha có đều là của Thầy"
+   },
+   "luan_de": "Sống chung khó nhất là chấp nhận người kia khác mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khác biệt trong một Thiên Chúa",
+     "giai_thich": "Ba Ngôi phân biệt mà không tách rời, không Ngôi nào thống trị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/024.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Gia đình Ba Ngôi đúng là mô hình hiệp nhất trong đa dạng.",
+       "sha256": "c37642f5644bb21fb4b60668749512a696350bb5486ad39cf9d2357d8360929d",
+       "bam_dong": "5f6d16646e6affda3ee000b9861dfa40618474c2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cám dỗ muốn ai cũng giống mình",
+     "giai_thich": "Ép mọi người nghĩ như mình không phải là hiệp nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/010.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "hợp nhất trong đa dạng, chứ không phải hợp nhất trong đồng nhất",
+       "sha256": "dd12568ef7cbbbaef246cee7ea457f264b8e5e7095acfae7fa9ab453ccd730f2",
+       "bam_dong": "c32fc28f5b341e69a3064d8be3f5d8d99b221d2d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cần cái nhìn của nhau",
+     "giai_thich": "Mỗi người chỉ thấy một phần; cởi mở thì cùng thấy rộng hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/047.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Giả như họ cởi mở trước quan điểm của người khác",
+       "sha256": "dbc51dcd400b65b4c17baa81b3512f6cc6d6aeadd57fd0cd61b3df5c85c922e8",
+       "bam_dong": "0417fa942800b3f47e6c015a80d7f257f55492b6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn gọi hiệp thông",
+     "giai_thich": "Cộng đoàn mở ra cho mọi người, không phân biệt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/014.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "bản chất thần linh của Thiên Chúa Ba Ngôi là Hiệp Thông và Cộng Đoàn",
+       "sha256": "ee3001ea7044b967fad05102564fc1412d94a191d92402695954e86be3784263",
+       "bam_dong": "9bf020d60bb498e512d07026d769eedcc3e078f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong giáo xứ, hội đoàn, gia đình: lắng nghe trước khi quyết định.",
+   "su_diep": "Một cộng đoàn yêu nhau trong khác biệt là bài giảng rõ nhất về Ba Ngôi.",
+   "ap_dung": [
+    "Hỏi ý kiến người thường ít được hỏi.",
+    "Bỏ một lần áp đặt ý mình."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Bình an và hy vọng giữa gian truân",
+   "chu_de": "Được Cha yêu, nhờ Con giao hoà, có Thánh Thần ở cùng",
+   "loi_chua_nen": {
+    "ref": "Rm 5, 1-5",
+    "doan": "secondReading",
+    "trich": "chúng ta được bình an trong Chúa nhờ Ðức Giêsu Kitô"
+   },
+   "luan_de": "Mầu nhiệm Ba Ngôi có nói gì với người đang khổ không?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bình an là quà tặng",
+     "giai_thich": "Nhờ đức tin vào Đức Kitô, ta được giao hoà và đứng vững trong ân sủng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chính Đức Kitô là bình an của Thiên Chúa",
+       "sha256": "2f20ef85598bc4e68f36d8d232f5c32e39ce7f3aa3be45c6eab3477e320b7b10",
+       "bam_dong": "724158f1c383e8f722b1a604b9b4d3847cd331c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gian nan không có nghĩa là bị bỏ rơi",
+     "giai_thich": "Cuộc đời Đức Giêsu cho thấy đau khổ không tách ta khỏi Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 5, 1-5",
+       "doan": "secondReading",
+       "trich": "gian nan rèn nhẫn nại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "when suffering comes to us it does not mean that we are forsaken by God",
+       "sha256": "cb124128417bc1b9f51827f15753687cd8fe398990394d47193aeac778b815e2",
+       "bam_dong": "da54c662a4f4ddf5801f236e669e4a647754cbcc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/053.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "biến các gian nan thành cơ hội tốt cho đời sống thiêng liêng",
+       "sha256": "2f20ef85598bc4e68f36d8d232f5c32e39ce7f3aa3be45c6eab3477e320b7b10",
+       "bam_dong": "f7377ef697458979701aac375bdbeab11cc2b411"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng mến cho sức chịu đựng",
+     "giai_thich": "Tình yêu được đổ vào lòng giúp người ta đón nhận điều tưởng không chịu nổi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/017.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chính lòng mến Chúa đã ban sức mạnh cho người phụ nữ Brazin trên",
+       "sha256": "a4b51b89688ea1eea0d749fcb429a7fc8d71ef9d74c9f6111549ec691fa1f042",
+       "bam_dong": "59e71e314bfd67891eccc87ec60246fe407b9855"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không còn cô đơn",
+     "giai_thich": "Thiên Chúa không ở xa: Người ngự trong lòng người tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5420-C/046.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Khi ta cảm nghiệm được Thiên Chúa ở trong ta, sự cô độc sẽ chẳng còn là vấn đề lớn đối với ta",
+       "sha256": "569f4ea68056177e3ad9682119a9f14fdbc1d04d100085afbc154d5005145153",
+       "bam_dong": "ecbbeb8b52fd198c5a779387cca825bd45ab9add"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người đang gặp thử thách cần một sự hiện diện hơn là lời giải thích.",
+   "su_diep": "Trông cậy không làm ta thất vọng vì tình yêu đã được đổ vào lòng.",
+   "ap_dung": [
+    "Thăm hoặc gọi cho một người đang đau khổ.",
+    "Giữa lúc khó, lặp lại: Sáng danh Đức Chúa Cha, và Đức Chúa Con, và Đức Chúa Thánh Thần."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5420-C/loi-chua.json",
+  "sha256": "06d2fb2c4f09fbf8ee498a0cba299daee0167d995751b5597c3bf15fcf6b8f61",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 38,
+  "so_doc_lap": 33,
+  "van_tay": "4fd6f22ed9883f1db3dfcbd8076e7ce99888d019c3b53132f444d32543683913"
+ },
+ "van_tay_nguon": "a984688f6ecc8ffd59996cf2a360b8a3f38a8bbcd04ae8d0d2f05e98031fbb78",
+ "ghi_luc": "2026-12-28T02:21:17.057Z"
+}

@@ -1,0 +1,688 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80812",
+ "celebrationCode": "80812",
+ "ten_le": "Đức Maria Vô Nhiễm Nguyên Tội (8/12)",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Biên soạn từ 28 bài của thư mục (27 bài độc lập; nhiều bài tiếng Anh là hướng dẫn cử hành nên không dùng) và bộ bài đọc riêng của lễ (saintsReading 80812). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (Other Holy Days — December 8)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "80812/008.md",
+   "ly_do": "Bài hướng ý trước thánh lễ và lời nguyện cộng đoàn cho một giáo họ, không phải bài giảng"
+  },
+  {
+   "duong_dan": "80812/012.md",
+   "ly_do": "Bài giảng lễ an táng cho một người, xếp nhầm vào lễ Vô Nhiễm"
+  },
+  {
+   "duong_dan": "80812/022.md",
+   "ly_do": "Trùng 100% với 80812/020.md (bản chính)"
+  },
+  {
+   "duong_dan": "80812/023.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, lời nguyện tín hữu, suy niệm hiệp lễ)"
+  },
+  {
+   "duong_dan": "80812/025.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, sám hối, lời nguyện tín hữu, kết lễ)"
+  },
+  {
+   "duong_dan": "80812/027.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, lời nguyện tín hữu, suy niệm hiệp lễ)"
+  },
+  {
+   "duong_dan": "80812/029.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, lời nguyện tín hữu, suy niệm hiệp lễ)"
+  },
+  {
+   "duong_dan": "80812/031.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, sám hối, lời nguyện tín hữu, thánh thi)"
+  },
+  {
+   "duong_dan": "80812/033.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn nhập, sám hối, lời nguyện tín hữu, suy niệm hiệp lễ)"
+  },
+  {
+   "duong_dan": "80812/009.md",
+   "dong": [
+    17,
+    17
+   ],
+   "ly_do": "Đoạn bút chiến về “anh em của Chúa”, không hợp bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thiên Chúa chuẩn bị: từ lời hứa trong vườn Địa Đàng đến “Đấng đầy ơn phúc”",
+   "chu_de": "Ngay sau tội nguyên tổ, Thiên Chúa đã hứa chiến thắng; Người chuẩn bị cho Con mình một người Mẹ được gìn giữ khỏi mọi vết nhơ nhờ công nghiệp của chính Đức Kitô — hoa trái đầu tiên của ơn cứu chuộc, vầng đông của Mùa Vọng.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,28",
+    "doan": "gospel",
+    "trich": "Kính chào trinh nữ đầy ơn phúc, Thiên Chúa ở cùng trinh nữ"
+   },
+   "luan_de": "Lễ hôm nay không chỉ tôn vinh một đặc ân riêng của Mẹ, mà chiêm ngắm công trình chuẩn bị của Thiên Chúa: lời hứa St 3,15, sự chọn lựa từ trước muôn đời (Ep 1), và lời chào “đầy ơn phúc”. Tất cả đều phát xuất từ thập giá và phục sinh của Đức Kitô, Đấng Mẹ sẽ cưu mang.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa đầu tiên: người nữ và miêu duệ chiến thắng",
+     "giai_thich": "Ngay khi con người vừa sa ngã, Thiên Chúa đã hứa một người nữ và miêu duệ sẽ đạp đầu con rắn. Truyền thống thấy nơi Maria được gìn giữ từ lúc thụ thai một chiến thắng trọn vẹn: không có lúc nào sự dữ chiếm được Mẹ.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,15",
+       "doan": "firstReading",
+       "trich": "người miêu duệ đó sẽ đạp nát đầu mi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngay từ những trang đầu của sách Sáng Thế ký Chúa đã hứa cho nhân loại một phụ nữ đặc biệt và con của Ngài sẽ đạp dập đầu rắn dữ.",
+       "sha256": "d1e2289df303febc382369dedaf7fe26e55e18895b3c00f53c0d45884e6b194d",
+       "bam_dong": "14ec38efe46774672d9ff23aca85b87d62cb08d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Còn một lúc mà quyền lực hỏa ngục khoe khoang rằng: có thể làm cho ơn thánh bị vô hiệu, đó là lúc thụ thai.",
+       "sha256": "51c99e5e2e502c3812dc2d305dc9ff2604803d3527b80bf8c55fb6ad8351692b",
+       "bam_dong": "c85c619541133e04737256c21b22539b619e941a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "411, 489-493, 722, 2001, 2853",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "“Đầy ơn phúc”: một tên mới",
+     "giai_thich": "Sứ thần không gọi tên Maria mà gọi bằng một danh hiệu mới. Mẹ không thể “đầy” ơn nếu đã có lúc vương tội; danh xưng ấy nói lên Mẹ đã được cứu độ trước và gìn giữ trọn vẹn để làm Mẹ Đấng Cứu Thế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thiên sứ không gọi đến danh tính Maria mà gọi đến danh hiệu mới: Đấng đầy ơn sủng",
+       "sha256": "727533b5aeb472e476165a13353e3a7cd37b93a4a8ae8f7973136674293a21f6",
+       "bam_dong": "241c88f5663cff84d6016b60ec1f6ba2540b172d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Danh xưng này cho thấy Mẹ không thể đầy ơn nếu không hoàn toàn được cứu độ trước và được gìn giữ khỏi mọi hình bóng tội lỗi.",
+       "sha256": "d1e2289df303febc382369dedaf7fe26e55e18895b3c00f53c0d45884e6b194d",
+       "bam_dong": "a0d5bc56c6c8efc5f175125872b4bf72c2f4a3df"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "411, 489-493, 722, 2001, 2853",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhờ công nghiệp thập giá của Đức Kitô",
+     "giai_thich": "Ơn Vô Nhiễm không tách khỏi Mầu nhiệm Vượt Qua: Maria được gìn giữ nhờ cái chết cứu độ của chính Con mình. Vì thế lễ hôm nay hướng về công trình của Thiên Chúa và về đời sống chúng ta, không phải một đặc ân xa lạ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức Maria được hưởng hồng ân lớn lao này là nhờ Đức Giêsu Kitô, qua công nghiệp của cái chết thập giá cứu độ của Người.",
+       "sha256": "40219bcd7c6b230ee342d9a71663aa409b5133ed24be242ef7a40c971f7b9f1c",
+       "bam_dong": "5c19029dd7f7a001828d414104456725b2c5a777"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/026.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "rather than on seeing the gracing of Mary as a personal privilege divorced either from the mystery of redemption or from our own lives",
+       "sha256": "f0352dbc7da40f52cce2d82b24b6d575d1da5d1b4278f9c258ec5c04169a7474",
+       "bam_dong": "f2561beef9e7e862c85b1e58698d797944ee3b7d"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hoa trái đầu tiên, vầng đông của Mùa Vọng",
+     "giai_thich": "Chiến thắng trên tội đến với Đức Kitô, và hoa trái đầu tiên là Maria Vô Nhiễm. Mừng lễ trong Mùa Vọng là mừng cuộc chuẩn bị cho Đấng Cứu Thế, vầng đông của một Hội Thánh không tì vết; Thánh Thể hôm nay cho ta thông phần cùng chiến thắng ấy để “cứu chúng con khỏi sự dữ”.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 97,1",
+       "doan": "psalms",
+       "trich": "vì Người đã làm nên những điều huyền diệu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/020.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This victory came with Christ and the first fruits of it was the immaculate conception of Mary.",
+       "sha256": "4482fa8a5af4d3965219968f24212c2992d6835ff43dfa04657c63cd127d4121",
+       "bam_dong": "156e4bc276a5e37bc0963bad9a029235c83ddc29"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "vầng đông sáng tươi của một Hội Thánh không tì vết",
+       "sha256": "51c99e5e2e502c3812dc2d305dc9ff2604803d3527b80bf8c55fb6ad8351692b",
+       "bam_dong": "966680065f3b19a6ae707da9079fcc250527072d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "411, 489-493, 722, 2001, 2853",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "St 3 (lời hứa giữa cảnh sa ngã), Ep 1 (được chọn từ trước muôn đời để nên thánh thiện tinh tuyền) và Lc 1 (lời chào “đầy ơn phúc”) là ba chặng của cùng một kế hoạch chuẩn bị. Phụ lục I: “God’s preparation; the Immaculate Conception”.",
+   "su_diep": "Thiên Chúa không bao giờ chịu thua tội lỗi: ngay từ đầu Người đã chuẩn bị chiến thắng, và Maria là bằng chứng đầu tiên.",
+   "ap_dung": [
+    "Đọc chậm kinh Kính Mừng, dừng lại ở hai chữ “đầy ơn phúc” và tạ ơn Chúa vì kế hoạch của Người.",
+    "Đọc kinh Lạy Cha hôm nay với ý thức câu “cứu chúng con khỏi sự dữ” đã được nhậm lời nơi Mẹ."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I Kim Chỉ Nam (December 8): GLHTCG 411, 489-493, 722, 2001, 2853."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Eva mới: từ “Ngươi đang ở đâu?” đến “Này tôi là tôi tớ Chúa”",
+   "chu_de": "Eva ẩn núp vì sợ; Maria đáp lại bằng lời xin vâng. Nút dây do bất tuân thắt lại được gỡ ra nhờ vâng phục, và Maria trở thành Mẹ của chúng sinh mới.",
+   "loi_chua_nen": {
+    "ref": "St 3,9",
+    "doan": "firstReading",
+    "trich": "Ngươi đang ở đâu?"
+   },
+   "luan_de": "Hai bài đọc đặt hai người nữ đối diện nhau. Một bên là nỗi sợ, đổ lỗi và ẩn núp; bên kia là sự lắng nghe và lời thưa “xin vâng”. Lời ấy không chỉ của ngày xưa: nó có thể thành lời của ta mỗi ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con người ẩn núp",
+     "giai_thich": "Quay lưng với Thiên Chúa, con người sợ hãi và tự trói mình trong bóng tối. Câu hỏi “Ngươi đang ở đâu?” vẫn vang lên với mỗi người và với những người trẻ đang lạc lối hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,10",
+       "doan": "firstReading",
+       "trich": "con sợ hãi, vì con trần truồng và con đang ẩn núp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/016.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Quay lưng với Thiên Chúa, con người tự đánh mất cái phẩm giá cao cả của mình, để tự trói cột mình trong cõi tối tăm, sư chết.",
+       "sha256": "c1f7e9252d75d29a72f20945c7029cb2c3fb25538d961dd842a647ca40b71529",
+       "bam_dong": "3c0ca6b3d197e439b7761c48be633cd2a2eaf557"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa không bỏ cuộc",
+     "giai_thich": "Ngay giữa cảnh sa ngã, Thiên Chúa hứa đưa nhân loại ra khỏi xiềng xích của sự dữ nhờ dòng dõi một người nữ; và Eva vẫn được gọi là “mẹ của chúng sinh”.",
+     "kinh_thanh": [
+      {
+       "ref": "St 3,20",
+       "doan": "firstReading",
+       "trich": "vì lẽ bà là mẹ của chúng sinh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/014.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thiên Chúa hứa sẽ dẫn đưa nhân loại ra khỏi vòng xiềng xích của ma quỷ, nhờ dòng dõi của một người nữ",
+       "sha256": "7e0dd2b617471550314f386dacd740b3e24e475fd3403a1f40bed71e11b7c449",
+       "bam_dong": "1175831ff801c44c39895474c5145d6c2a8624f1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nút dây được gỡ",
+     "giai_thich": "Công đồng Vaticanô II dẫn lời các Giáo phụ: điều Eva thắt lại vì bất tuân, Maria gỡ ra nhờ vâng phục. Maria là Eva mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,38",
+       "doan": "gospel",
+       "trich": "Này tôi là tôi tớ Chúa, tôi xin vâng như lời Thiên thần truyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/015.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nút dây đã bị thắt là do sự bất tuân của Eva nay được gỡ ra nhờ sự vâng phúc của Đức Maria",
+       "sha256": "8ccee667db583c17ef816596bbf7f8d03fb448b04cadca2a3758a8799451d7da",
+       "bam_dong": "8930058c117bee4464b372f4f6c2cbca72d45973"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/004.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Đức Maria được ví như Eva Mới",
+       "sha256": "40219bcd7c6b230ee342d9a71663aa409b5133ed24be242ef7a40c971f7b9f1c",
+       "bam_dong": "0acc1491f4c213fcd6f9d5f183fe90229c28af75"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời xin vâng kéo dài đến hôm nay",
+     "giai_thich": "Tiếng “xin vâng” của Mẹ không phải là một lời nói nhất thời trong quá khứ; ta thuộc về dòng dõi của sự sống khi lặp lại lời ấy giữa bệnh tật, bất lực, hiểu lầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "tiếng “xin vâng” của Đức mẹ không phải là một phát ngôn nhất thời trong dĩ vãng",
+       "sha256": "727533b5aeb472e476165a13353e3a7cd37b93a4a8ae8f7973136674293a21f6",
+       "bam_dong": "250b1db8988d84b2ed3fd35f1dab95f991499b8a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/014.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "bằng cách họa lại lời xin vâng mỗi ngày, ngay giữa những bệnh tật khổ đau",
+       "sha256": "7e0dd2b617471550314f386dacd740b3e24e475fd3403a1f40bed71e11b7c449",
+       "bam_dong": "152bc2e7cba1ce02829c0a5100993b412f4dbe50"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "St 3,9-15.20 và Lc 1,26-38 được đặt cạnh nhau: Eva và Maria, ẩn núp và xin vâng. Đáp ca Tv 97 ca tụng chiến thắng của Thiên Chúa.",
+   "su_diep": "Nơi Eva con người trốn Chúa; nơi Maria con người mở cửa cho Chúa. Mỗi ngày ta chọn đứng về phía nào.",
+   "ap_dung": [
+    "Khi Chúa “hỏi” qua lương tâm, đừng ẩn núp hay đổ lỗi; hãy thưa thật.",
+    "Chọn một việc khó trong tuần để nói “xin vâng” với ý Chúa."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đầy ơn phúc và tự do cộng tác",
+   "chu_de": "Không có việc gì Thiên Chúa không làm được, nhưng Người không làm một mình: Người chờ sự cộng tác tự do của Maria, và của ta.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,37",
+    "doan": "gospel",
+    "trich": "vì không có việc gì mà Chúa không làm được"
+   },
+   "luan_de": "Ơn Vô Nhiễm không biến Maria thành con rối: Mẹ bối rối, hỏi, rồi tự do thưa “xin vâng”. Không vướng tội là được tự do trọn vẹn để yêu. Ơn Chúa ban cho ta cũng thế: chỉ sinh hoa trái khi ta dùng đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bối rối để tìm thánh ý",
+     "giai_thich": "Maria bối rối không vì nghi ngờ như Dacaria, mà vì muốn hiểu ý Chúa. Còn ta, trước khó khăn thường chỉ than trách mà không tìm xem Chúa muốn nói gì.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,34",
+       "doan": "gospel",
+       "trich": "Việc đó xảy đến thế nào được, vì tôi không biết đến người nam?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Sự bối rối ấy không đến từ sự hoang mang nghi ngờ như trường hợp ông Dacaria, nhưng đến từ sự băn khoăn muốn tìm hiểu thánh ý Thiên Chúa.",
+       "sha256": "40219bcd7c6b230ee342d9a71663aa409b5133ed24be242ef7a40c971f7b9f1c",
+       "bam_dong": "49259951f85b531269e224a749bca939a71b90c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa thích có người cộng tác",
+     "giai_thich": "Trinh thai cho thấy con người bất lực tự cứu mình; nhưng cũng cho thấy Thiên Chúa “bất khả” nếu con người không cộng tác. Người đã xin lời thưa của một thiếu nữ Nadarét.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/004.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "thường Thiên Chúa không làm một mình, Ngài thích có sự hợp tác của con người",
+       "sha256": "40219bcd7c6b230ee342d9a71663aa409b5133ed24be242ef7a40c971f7b9f1c",
+       "bam_dong": "25e1cd0ae77f8f729dd5b6d2199d16da028cac39"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/010.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "vừa nói lên khía cạnh bất khả thi của Thiên Chúa nếu con người không cộng tác",
+       "sha256": "727533b5aeb472e476165a13353e3a7cd37b93a4a8ae8f7973136674293a21f6",
+       "bam_dong": "6970b615980c17476d7e2b514c9d1f522f9fd8b9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không tội là tự do trọn vẹn",
+     "giai_thich": "Không vướng tội, Maria được tự do: tự do chấp nhận làm Mẹ, không bị kiêu hãnh hay sợ hãi trói buộc. Đó là mẫu gương giải phóng thật cho mọi người, nam cũng như nữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,30",
+       "doan": "gospel",
+       "trich": "Ma-ri-a đừng sợ, vì đã được ơn nghĩa với Chúa."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Mẹ Maria đồng trinh hoàn toàn tự do, không vương mắc tội tổ tông.",
+       "sha256": "7e22f27a1d3b4b263432adde1b8a38ca87e7d15db81d68e9f05b1c5326c69650",
+       "bam_dong": "159e3ccdb5e119ba883bdd1aa4871d0fc7e43f11"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/002.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài tự do chấp nhận chức năng làm mẹ Thiên Chúa nhập thể.",
+       "sha256": "7e22f27a1d3b4b263432adde1b8a38ca87e7d15db81d68e9f05b1c5326c69650",
+       "bam_dong": "5f1a9a2cc5630d8a1bbae94097e368effd35fdd9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn không dùng thì vô ích",
+     "giai_thich": "Như chiếc đồng hồ báo thức bị tắt đi mỗi sáng, ơn Chúa không giúp được ai không chịu dùng nó. Ơn Vô Nhiễm cũng không loại trừ nỗ lực và sự cộng tác của Mẹ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/004.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Bao nhiêu ơn Chúa ban cho ta cũng đều vô dụng nếu ta không xử dụng đến.",
+       "sha256": "40219bcd7c6b230ee342d9a71663aa409b5133ed24be242ef7a40c971f7b9f1c",
+       "bam_dong": "fbb2b8c04cb1a4181c1cafc25b90b2354da46007"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/016.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "điều ấy không loại trừ sự nỗ lực và sự cộng tác của Mẹ với ơn Chúa",
+       "sha256": "c1f7e9252d75d29a72f20945c7029cb2c3fb25538d961dd842a647ca40b71529",
+       "bam_dong": "7ae0581c6f3d6f6001272105c9d0fcdb36f363ea"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Lc 1,26-38 (đối thoại giữa sứ thần và Maria); St 3 cho thấy tự do bị dùng sai, Lc 1 cho thấy tự do được dùng trọn.",
+   "su_diep": "Ơn Chúa không thay thế tự do của ta mà giải phóng nó, để ta có thể thưa “xin vâng” trọn vẹn.",
+   "ap_dung": [
+    "Trước một khó khăn, thay vì than trách, hỏi Chúa: “Chúa muốn nói gì với con qua việc này?”",
+    "Nhận ra một ơn Chúa ban mà mình đang để “tắt chuông”, và bắt đầu dùng nó."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chúng ta cũng được chọn để nên thánh thiện tinh tuyền",
+   "chu_de": "Điều Thiên Chúa làm trọn nơi Maria ngay từ đầu, Người cũng muốn cho mỗi chúng ta: được chọn trong Đức Kitô từ trước muôn đời để nên thánh thiện và tinh tuyền.",
+   "loi_chua_nen": {
+    "ref": "Ep 1,4",
+    "doan": "secondReading",
+    "trich": "hầu cho chúng ta được thánh thiện và tinh tuyền trước mặt Người"
+   },
+   "luan_de": "Thư Êphêsô cho thấy lễ hôm nay cũng là lễ của chúng ta. Maria có ngay từ đầu điều ta chỉ mong đạt tới cuối đời. Nơi Mẹ ta thấy sự thánh thiện là có thể; nhờ Rửa Tội và Giải Tội, ta được trao lại chiếc áo trắng mỗi khi làm hoen ố.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Được chọn trước cả khi ta biết chọn",
+     "giai_thich": "Ơn gọi nên thánh là quà tặng có trước khi ta dùng tự do đáp lại Thiên Chúa. Những người ta gọi là thánh là những người mang dấu ấn sự chọn lựa ấy, như Maria.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "is a free gift already offered to us before ever we exercise our freedom in relation to God",
+       "sha256": "e7fae245c0190321f28c5494d98c2f30b8acbe27a5545f187baefc8a71bbbd6a",
+       "bam_dong": "38cf975244df1d6490c49f760e2852cefaf226f4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/030.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Perhaps those we name as particularly holy are those who, like Mary, bear the imprint of that choice.",
+       "sha256": "3dee68f7b3f8ccf5392f4709c7dd14d7ebe0adf860e62814fba871e052df751a",
+       "bam_dong": "59b909e647041aa6a17df24866a7d14cc6d20001"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Maria đáp lại trọn vẹn nhất",
+     "giai_thich": "Trong mọi thụ tạo, không ai đáp lại lời gọi nên thánh trọn vẹn như Maria; Mẹ đáp lại nhờ quyền năng Thánh Thần — cùng Thánh Thần đã được ban cho ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "none responded to this call so fully and so fundamentally as Mary",
+       "sha256": "e7fae245c0190321f28c5494d98c2f30b8acbe27a5545f187baefc8a71bbbd6a",
+       "bam_dong": "82b82e6ebf59ada18720ebe6a408b89cbfba7283"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Mary responds to the call to holiness through the power of the Spirit in a singular and extraordinary way.",
+       "sha256": "38ec89623dc23542a6473931556ff1dcedd725b44712c768b7b3d2f14d0c08e8",
+       "bam_dong": "ec142259964c909b78bf1e2e82cb8f1378718725"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời mình là một quà tặng",
+     "giai_thich": "Mẹ Têrêsa thay chữ “vấn đề” bằng “quà tặng”. Được làm con Thiên Chúa là quà tặng; ai nhận ra điều đó sẽ biến đời mình thành quà tặng cho anh em, như Maria.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 1,5",
+       "doan": "secondReading",
+       "trich": "Trong tình thương, Người đã tiền định cho chúng ta được làm dưỡng tử đối với Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/013.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "chúng ta được mời gọi, để nhìn ra cuộc đời mình như một quà tặng Thiên Chúa ban",
+       "sha256": "c60f90a85f7fcf356faf22162aef991ad349f06dd9dc583957f72e915dd6a93b",
+       "bam_dong": "8f9ab87645105b2a711bd6d7b00512318b55028f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/013.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "thì chúng ta noi gương Mẹ, biến đời mình như một món quà cho anh em",
+       "sha256": "c60f90a85f7fcf356faf22162aef991ad349f06dd9dc583957f72e915dd6a93b",
+       "bam_dong": "9217da1cd67b8907f58598a8856250cddd311d66"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giữ áo trắng, dọn lòng đón Chúa",
+     "giai_thich": "Ta đã làm hoen ố áo trắng Rửa Tội, nhưng có thể mau mắn đến với Bí tích Giải Tội. Như Đaminh Saviô, giữ mắt và lòng trong sạch để “nhìn thấy thiên đàng”. Mẹ là mẫu gương của tâm hồn chuẩn bị đón Chúa trong Mùa Vọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/015.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Mỗi khi chúng ta có sa ngã phạm tội, chúng ta hãy mau mắn để đến với Bí Tích Giải Tội",
+       "sha256": "8ccee667db583c17ef816596bbf7f8d03fb448b04cadca2a3758a8799451d7da",
+       "bam_dong": "82fe415df2d174d77f508d380bb100ded350f3ba"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/016.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Tôi không muốn mắt tôi nhìn những dơ bẩn, để tôi có thể nhìn thấy thiên đàng.",
+       "sha256": "c1f7e9252d75d29a72f20945c7029cb2c3fb25538d961dd842a647ca40b71529",
+       "bam_dong": "a878fce237869b9611736af1c45b2cc91ab5e2ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80812/013.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Giáo Hội luôn nhìn vào Mẹ như là một mẫu gương của một tâm hồn chuẩn bị đón chờ Chúa đến.",
+       "sha256": "c60f90a85f7fcf356faf22162aef991ad349f06dd9dc583957f72e915dd6a93b",
+       "bam_dong": "95b259bb0f8832e30a46a25ae089b2c101232bf9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (Ep 1,3-6.11-12) là nền: điều Thiên Chúa làm trọn nơi Maria (Lc 1,28) là điều Người muốn cho mọi người được chọn trong Đức Kitô.",
+   "su_diep": "Lễ Vô Nhiễm không đặt Mẹ xa ta, mà cho ta thấy điều Thiên Chúa muốn làm nơi ta: thánh thiện là có thể.",
+   "ap_dung": [
+    "Xưng tội trong Mùa Vọng để “giặt lại áo trắng” trước lễ Giáng Sinh.",
+    "Chọn một cách cụ thể để giữ mắt và lòng trong sạch (phim ảnh, mạng xã hội) trong tuần này."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80812/loi-chua.json",
+  "sha256": "26dee76e170cd9f155d113d01ad307c64b503648804f0b2700c01ca2a005efd8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 28,
+  "so_doc_lap": 27,
+  "van_tay": "1da7fcc90d8509745ee2a0655aedbe4da5fff63f5062f70d76fcc42a21c8f62e"
+ },
+ "van_tay_nguon": "c9dfa872e53a19da670017204995afc084e06c5bc44219b0e4c9629bc5026850",
+ "ghi_luc": "2026-12-02T12:59:32.637Z"
+}

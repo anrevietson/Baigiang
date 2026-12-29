@@ -1,0 +1,853 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5290-B",
+ "celebrationCode": "5290",
+ "ten_le": "Chúa Nhật XXIX Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục 5290-B và bộ Lời Chúa năm B của catholic-cal-vn (Is 53,10-11; Tv 32,4-5.18-19.20.22; Dt 4,14-16; Mc 10,35-45). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Twenty-ninth Sunday in Ordinary Time. Các dữ kiện, giai thoại và nhân vật trong bài giảng chỉ được dẫn lại kèm nguồn, không khẳng định đã kiểm chứng. Bỏ các bản trùng và các bài về Chúa nhật Truyền giáo xếp nhầm."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5290-B/004.md",
+   "ly_do": "Trùng 90% với 056.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5290-B/005.md",
+   "ly_do": "Trùng 99% với 018.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-05.md",
+   "ly_do": "Trùng 90% với 056.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-06.md",
+   "ly_do": "Trùng 93% với 071.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-07.md",
+   "ly_do": "Trùng 91% với 058.md."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-16.md",
+   "ly_do": "Trùng 95% với 018.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-26.md",
+   "ly_do": "Trùng 93% với 015-tach-20.md; bài này cũng là Chúa nhật Truyền giáo."
+  },
+  {
+   "duong_dan": "5290-B/062.md",
+   "ly_do": "Trùng 86% với 018.md."
+  },
+  {
+   "duong_dan": "5290-B/068.md",
+   "ly_do": "Trùng 97% với 018.md."
+  },
+  {
+   "duong_dan": "5290-B/069.md",
+   "ly_do": "Trùng 99% với 018.md."
+  },
+  {
+   "duong_dan": "5290-B/070.md",
+   "ly_do": "Trùng 97% với 018.md."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-18.md",
+   "ly_do": "Sứ điệp Ngày Thế giới Truyền giáo, không bàn Mc 10,35-45."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-19.md",
+   "ly_do": "Bàn Mc 16,15 về truyền giáo, xếp nhầm ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-20.md",
+   "ly_do": "Bàn Mc 16,15-20 về truyền giáo, xếp nhầm ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-21.md",
+   "ly_do": "Truyền giáo theo gương Mẹ Têrêxa, không bàn Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-22.md",
+   "ly_do": "Bàn Mc 16,15-20 về truyền giáo, xếp nhầm ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-23.md",
+   "ly_do": "Bàn Lc 18,1-8 (bài đọc năm C), xếp nhầm ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-24.md",
+   "ly_do": "Bài giảng Thánh lễ Truyền Dầu về truyền giáo của linh mục, không phải Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-25.md",
+   "ly_do": "Bàn Mt 28,18-20 về truyền giáo, xếp nhầm ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-27.md",
+   "ly_do": "Bài Chúa nhật Truyền giáo, không bàn Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5290-B/015-tach-28.md",
+   "ly_do": "Bài Chúa nhật Truyền giáo, không bàn Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5290-B/051.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5290-B/018.md",
+   "dong": [
+    233,
+    385
+   ],
+   "ly_do": "Phần Khánh nhật truyền giáo, truyện cười, bồi dưỡng tinh thần, chuyện phiếm; không dùng."
+  },
+  {
+   "duong_dan": "5290-B/071.md",
+   "dong": [
+    50,
+    56
+   ],
+   "ly_do": "Phần Chúa nhật XXX (Bartimê) và Chúa nhật XXXIII nối đuôi, xếp nhầm ngày."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Con Người đến để phục vụ: Người Tôi Tớ chịu khổ và Vị Thượng Tế biết cảm thương",
+   "chu_de": "Phụ lục I Kim Chỉ Nam gợi chủ đề cái chết cứu chuộc của Đức Kitô trong kế hoạch cứu độ, việc Người tự hạ làm gương, và Người là Thượng Tế. Bài đọc I (Is 53) nói về Người Tôi Tớ gánh tội muôn người; thư Do Thái nói về Vị Thượng Tế biết cảm thương; Tin Mừng kết bằng câu Con Người đến để phục vụ và hiến mạng sống.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,45",
+    "doan": "gospel",
+    "trich": "Vì chính Con Người cũng không đến để được phục vụ, nhưng để phục vụ và ban mạng sống mình làm giá cứu chuộc cho nhiều người"
+   },
+   "luan_de": "Ba bài đọc cùng chỉ về một Đấng: Người Tôi Tớ mà Isaia báo trước, Vị Thượng Tế biết thông cảm yếu đuối của ta, và Con Người đến để phục vụ. Hiểu Đức Kitô như thế thì lời mời làm đầy tớ không còn là gánh nặng mà là bước theo chính Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người Tôi Tớ gánh lấy tội ác của muôn người",
+     "giai_thich": "Isaia nói về người tôi tớ hiến thân làm lễ vật đền tội và gánh lấy tội ác của nhiều người. Một bài giảng trong kho nhận ra người tôi tớ ấy chính là Đức Giêsu Kitô. Nhờ vậy ta hiểu lời cuối của Tin Mừng: Người không bước lên ngai vàng để thống trị mà hiến thân vì ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 53,11",
+       "doan": "firstReading",
+       "trich": "sẽ gánh lấy những tội ác của họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/064.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người tôi tớ mà Isaia đã nhắc đến không phải là ai khác mà chính là Đức Giêsu Kitô Con Thiên Chúa",
+       "sha256": "eff2705ba7babe04adfb835e13798aa2d93a216a5529b573c3e6545c38e41cb4",
+       "bam_dong": "561f38856196ac7c748c02a954bcbeb185b2057a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "599-609",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chén đắng nằm trong ý định cứu độ",
+     "giai_thich": "Chúa hỏi hai môn đệ có uống nổi chén Người sắp uống không. Chén ấy là con đường khổ nạn Người đi vì ta. Một bài giảng nhận xét điều kiện Chúa đòi ở hai anh em là có sẵn sàng chịu đau khổ với Người không, nên nói về chén không thể tách khỏi thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,38",
+       "doan": "gospel",
+       "trich": "Các con có thể uống chén Thầy sắp uống và chịu cùng một phép rửa Thầy sắp chịu không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-12.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "điều kiện mà Chúa đòi hỏi hai anh em Giacôbê và Gioan là có sẵn sàng chịu đau khổ với Ngài không",
+       "sha256": "db1a38f34ec8544fad0e9ed69eef3db925743798627779439caf6b6c6c4aa11b",
+       "bam_dong": "0ee8b22b992cb8882a6db53add72a6d53f65ad95"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "599-609",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đấng ở trên cao đã đi xuống và chọn chỗ rốt hết",
+     "giai_thich": "Người không dành cho mình quyền thống trị mà chọn chỗ rốt hết, từ nơi sinh ra cho đến cái chết. Lời cầu nguyện trong bài giảng nói rằng đó chính là chọn lựa cứu độ của Chúa. Lời Chúa ngày hôm nay vì thế vừa là lời dạy vừa là gương Người để lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,45",
+       "doan": "gospel",
+       "trich": "nhưng để phục vụ và ban mạng sống mình làm giá cứu chuộc cho nhiều người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/021.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Chúa là Đấng ở trên cao mà Chúa đã đi xuống và đã chọn chỗ rốt hết",
+       "sha256": "b55757287f54b762d3df3cf69a019163414fb6d1ede6cdb86c0ba1e166d350ea",
+       "bam_dong": "c2342e387fa19e7c4bb80d09a2188f9006dc449e"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "520",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vị Thượng Tế biết cảm thương yếu đuối của ta",
+     "giai_thich": "Thư Do Thái cho ta biết Thượng Tế của ta từng chịu thử thách như ta, trừ tội lỗi. Bài giảng nói Người cảm thông yếu đuối tội lỗi của ta nên mới dâng chính thân mình làm lễ vật. Vì thế ta không phải sợ khi đến với Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 4,15",
+       "doan": "secondReading",
+       "trich": "Người đã từng chịu thử thách bằng mọi cách như chúng ta, ngoại trừ tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/064.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Ngài đã làm như vậy, chỉ vì Ngài cảm thông với những yếu đuối tội lỗi của chúng ta",
+       "sha256": "eff2705ba7babe04adfb835e13798aa2d93a216a5529b573c3e6545c38e41cb4",
+       "bam_dong": "10a1b108b82f51f9db3d925dd95f403dcc62bc85"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "467, 540, 1137",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mạnh dạn đến gần ngai ân sủng khi phục vụ thành chén đắng",
+     "giai_thich": "Phục vụ nhiều khi chỉ nhận lại nghi ngờ, hiểu lầm và chống đối. Thư Do Thái mời ta tiến đến trước toà ân sủng để được xót thương và nhận ơn trợ giúp. Bài giảng gợi ý nhìn lên thập giá để tìm sức mạnh cậy trông và tín thác.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 4,16",
+       "doan": "secondReading",
+       "trich": "chúng ta hãy cậy trông vững vàng mà tiến đến trước toà ân sủng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/064.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Trong những giờ phút đó, chúng ta có biết nhìn lên thập giá để nhìn ra lý tưởng và nhất là sức mạnh để cậy trông và tín thác không",
+       "sha256": "eff2705ba7babe04adfb835e13798aa2d93a216a5529b573c3e6545c38e41cb4",
+       "bam_dong": "242524774d5ddc1174810a71ce0145992829cf0c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Is 53,10-11) nói về Người Tôi Tớ gánh tội muôn người; Đáp ca (Tv 32) nói Chúa để mắt trông nom những ai cậy trông Người; Bài đọc II (Dt 4,14-16) nói về Vị Thượng Tế cảm thương; Tin Mừng (Mc 10,35-45) kết bằng lời Con Người đến để phục vụ. Đây là gợi ý theo Phụ lục I Kim Chỉ Nam, không phải dàn ý chính thức.",
+   "su_diep": "Đức Kitô là Người Tôi Tớ và là Thượng Tế biết cảm thương; Người đã đi xuống trước, nên ta có thể tin tưởng bước theo.",
+   "ap_dung": [
+    "Đọc lại Is 53,10-11 và Mc 10,45 trong thinh lặng, rồi thưa với Chúa điều mình biết ơn Người đã gánh thay.",
+    "Khi việc phục vụ làm mình nản, dừng lại nhìn thánh giá và xin ơn trợ giúp kịp thời."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Phụ lục I Kim Chỉ Nam; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Các con không biết các con xin gì",
+   "chu_de": "Hai môn đệ xin chỗ ngồi vào lúc Chúa vừa nói về khổ nạn. Chúa hỏi họ muốn gì, rồi sửa lại lời xin. Cũng thế, nhiều khi lời cầu nguyện của ta cần được Chúa chỉnh cho đúng ý Người.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,38",
+    "doan": "gospel",
+    "trich": "Các con không biết các con xin gì"
+   },
+   "luan_de": "Giacôbê và Gioan xin điều họ chưa hiểu. Chúa không mắng mà hỏi lại, rồi mở cho họ thấy điều thật sự đáng xin. Ta cũng cần để Người thăm dò và sửa lại những điều mình xin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời xin vào lúc không đúng chỗ",
+     "giai_thich": "Chúa vừa loan báo khổ nạn lần thứ ba thì hai ông xin chỗ tả hữu. Một bài chú giải ghi nhận lời xin ấy chẳng thích đáng chút nào trong bối cảnh đó. Điều đáng buồn không phải là có ước muốn mà là không nghe điều Chúa đang nói.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,37",
+       "doan": "gospel",
+       "trich": "Xin cho chúng con một người ngồi bên hữu, một người ngồi bên tả Thầy trong vinh quang của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "lời xin xỏ của Giacôbê và Gioan chẳng thích đáng chút nào trong bối cảnh đó",
+       "sha256": "758358a82e4253ca0dc2ccdd23408c32d54d5f1fdb03c497959566d2e0b1e725",
+       "bam_dong": "ddc7c82a1cf198084f0f5b413b84f779503b15ec"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa hỏi: các con muốn Thầy làm gì?",
+     "giai_thich": "Chúa không gạt lời xin đi mà hỏi lại để họ tự nói ra. Bài giảng của Standaert nhấn mạnh Chúa thăm dò mọi khát vọng của ta, kể cả những ước muốn mà chính ta cũng không hiểu rõ. Cầu nguyện thật là để Chúa nhìn vào những ước muốn ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,36",
+       "doan": "gospel",
+       "trich": "Các con muốn Thầy làm gì cho các con?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/071.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Đức Giêsu thăm dò, tìm hiểu hết mọi khát vọng của ta, đôi khi những ước muốn mà chính ta cũng không hiểu rõ",
+       "sha256": "a6b962327a6094ccfceb821288c243bb0441112caec7bdeff56cf9516a502884",
+       "bam_dong": "01cd0d8e187baf492486b6b0cd1e9d3120fc2c1e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không học hỏi và cầu nguyện thì cũng xin điều lố bịch",
+     "giai_thich": "Hai ông theo Chúa khá lâu mà vẫn không hiểu Thầy. Bài giảng cảnh báo rằng nếu ta không học hỏi và cầu nguyện đều đặn để tìm thánh ý Chúa thì cũng dễ xin những điều trái với ý Người. Xin ơn hiểu biết đi trước xin ơn được toại nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,35",
+       "doan": "gospel",
+       "trich": "chúng con muốn Thầy ban cho chúng con điều chúng con sắp xin Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/067.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "nếu chúng ta không lo học hỏi và cầu nguyện liên lĩ để tìm hiểu thánh ý Chúa cho đời mình, chắc chắn chúng ta cũng sẽ mở miệng xin xỏ những điều lố bịch, trái ngược với ý Chúa",
+       "sha256": "012a3c45bd49b5c8dabb332c6ce9bbbf95dd8ee62ff56bbd3cdd3cc3c38086dc",
+       "bam_dong": "2203a41d14bd7aea9bb9668b7ba67c0df1b02ff7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để Chúa sửa lời xin của mình",
+     "giai_thich": "Chúa trả lời rằng chỗ ngồi không thuộc quyền Người ban mà dành cho ai đã được chỉ định. Một bài giảng mời ta để Chúa dời mình đi, để Chúa sửa đổi lời xin. Điều hai ông nhận được về sau không phải ngai vinh hiển mà là chính con đường của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,40",
+       "doan": "gospel",
+       "trich": "thì không thuộc quyền Thầy ban, nhưng là dành cho những ai đã được chỉ định"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/056.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "cho Người sửa đổi lời xin của chúng ta",
+       "sha256": "6954fdbf97e448073c71699100dd9b31a160a034fab91d5b780949a82f0db05c",
+       "bam_dong": "675cd167e12b9b33446dcd8da63f333a58bdc516"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Người ăn xin chỉ xin được nhìn thấy",
+     "giai_thich": "Trong kho có một bài chú giải về Bartimê (Mc 10,46-52), đoạn liền sau ở sách Máccô; ở đây chỉ dùng như một tương phản. Cùng câu hỏi của Chúa, người ăn xin chỉ xin được thấy, còn các môn đệ muốn áp đặt tham vọng. Phần sau bài giảng giúp cộng đoàn đón nhận lời đã nghe để sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/072.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Các môn đệ muốn áp đặt tham vọng của mình, còn người ăn xin thì chỉ xin được nhìn thấy",
+       "sha256": "61c038ede764a1d493a1adf5d6e1dcbf4c99270e3d61eb72e6579f71acd226c7",
+       "bam_dong": "80aa47671a140ceea4555082b7fb95009a46b895"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,35-45 là trục chính. Bài đọc I (Is 53,10-11) và thư Do Thái (Dt 4,14-16) được dùng ở gợi ý 01. Đây là gợi ý theo bài giảng trong kho, không phải dàn ý chính thức.",
+   "su_diep": "Cầu nguyện là để Chúa hỏi ta muốn gì, rồi chỉnh lại cho đúng ý Người.",
+   "ap_dung": [
+    "Dành vài phút nghe Chúa hỏi: Con muốn Thầy làm gì cho con? và thưa thật với Người.",
+    "Xét xem trong những điều mình hay xin, có điều nào chỉ để mình được chỗ cao hơn."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý dựa trên bài giảng trong kho."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Chén Thầy uống, các con cũng sẽ uống",
+   "chu_de": "Chúa không hứa cho hai môn đệ vinh quang mà hứa cho họ chén và phép rửa. Theo Người là chia sẻ cái giá Người đã trả, nhưng Người đã uống trước và không bỏ ta một mình.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,39",
+    "doan": "gospel",
+    "trich": "Chén Thầy uống, các con cũng sẽ uống, và phép rửa Thầy sắp chịu, các con cũng sẽ chịu"
+   },
+   "luan_de": "Hình ảnh chén và phép rửa nói về đau khổ và cái chết. Hai môn đệ trả lời quá nhanh, nhưng Chúa vẫn mở cho họ con đường theo Người đến cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chén là hình ảnh cuộc đời pha ngọt và đắng",
+     "giai_thich": "Kinh Thánh dùng chén để nói về đời sống: có lúc đầy ngọt ngào, có lúc đắng cay, có lúc trống rỗng. Chúa hỏi hai ông có uống nổi chén của Người, tức là có dám đi qua đau khổ Người sắp chịu không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,38",
+       "doan": "gospel",
+       "trich": "Các con có thể uống chén Thầy sắp uống và chịu cùng một phép rửa Thầy sắp chịu không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-15.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Một trong những hình ảnh mà Kinh Thánh dùng để chỉ đời sống là cái chén",
+       "sha256": "606b26b7eeb83c107e284e25914ebd1d94723adc4f3eb99248955fdf8136a381",
+       "bam_dong": "9450644de62d98ca3a717170584b2e29a471183f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phép rửa là bị dìm xuống",
+     "giai_thich": "Chữ baptizein có nghĩa là nhúng, là bị chìm ngập. Barclay giải thích rằng ở đây Chúa nói đến việc bị nhận chìm trong thù ghét, đau khổ và cái chết, chứ không chỉ là nghi thức. Vì vậy phép rửa ở đây là con đường thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-03.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Động từ Hy văn baptizein có nghĩa là nhúng",
+       "sha256": "327c0ad5715ca18a4425c72e5a0cc60837a265e443459b4f64166dd66df17514",
+       "bam_dong": "460147cfe7c865bf78b55214ea6f5238f8353482"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thưa được: nói thì dễ, làm mới khó",
+     "giai_thich": "Hai ông đáp ngay rằng họ có thể, nhưng một bài giảng nhắc rằng nói là một chuyện mà làm lại là chuyện khác. Người môn đệ cần can đảm thừa nhận mình yếu, và xin sức mạnh để uống chén.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,39",
+       "doan": "gospel",
+       "trich": "Thưa được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/032.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Nhưng nói là một chuyện mà làm lại là chuyện khác",
+       "sha256": "12713a867781331cfdf49e2ba94490e54971ae0f1d34b6b64eebf6a6f40d29df",
+       "bam_dong": "7865569423bab74da1c448766a227567d30738b5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đã uống trước, các môn đệ để Người uống một mình",
+     "giai_thich": "Ở vườn Ghết-sê-ma-ni Chúa ba lần xin cất chén, nhưng vẫn uống. Một bài giảng nhận xét các tông đồ khi ấy không cùng uống mà để Người uống một mình. Ta được mời đừng bỏ Chúa một mình trong những chén đắng của anh em mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-15.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thế nên khi giờ của Chúa đến, họ không cùng uống chén ấy với Người mà để Người uống chén đắng cay ấy một mình",
+       "sha256": "606b26b7eeb83c107e284e25914ebd1d94723adc4f3eb99248955fdf8136a381",
+       "bam_dong": "9f29f01c27216703ed140149be139f396ea262b0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chia chén thập giá thì chia vinh quang phục sinh",
+     "giai_thich": "Chén đời có thể quá đắng, nhưng ta không uống một mình. Bài giảng khẳng định ai chia sẻ với Người chén đắng của thập giá thì cũng sẽ chia sẻ vinh quang phục sinh. Phần sau bài giảng giúp cộng đoàn chuẩn bị cử hành Thánh Thể, nơi ta đón nhận chén của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-15.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nhưng những ai chia sẻ với Người chén đắng cay của thập giá Người thì cũng sẽ chia sẻ với Người vinh quang phục sinh của Người",
+       "sha256": "606b26b7eeb83c107e284e25914ebd1d94723adc4f3eb99248955fdf8136a381",
+       "bam_dong": "f5ff28675c84fdf5a390aa68f334cc027d5ed992"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,38-40 là trục chính. Bài đọc II (Dt 4,14-16) nói về Thượng Tế từng chịu thử thách như ta. Đây là gợi ý theo bài giảng trong kho, không phải dàn ý chính thức.",
+   "su_diep": "Chén của Chúa đắng, nhưng Người đã uống trước và đi cùng ta.",
+   "ap_dung": [
+    "Nhìn lại chén đắng đang đặt trước mình hôm nay và thưa với Chúa: Với sự giúp đỡ của Chúa, con sẽ uống.",
+    "Bớt lời hứa lớn, chọn một việc nhỏ cụ thể để cùng uống chén với một người đang khổ."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý dựa trên bài giảng trong kho."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Giữa anh em thì không phải như vậy: quyền bính là phục vụ",
+   "chu_de": "Mười môn đệ bực tức vì cũng muốn chỗ cao. Chúa gọi họ lại và đảo ngược cách hiểu quyền bính: làm lớn là làm đầy tớ. Quyền bính vẫn cần, nhưng để phục vụ và giúp người khác lớn lên.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,43",
+    "doan": "gospel",
+    "trich": "ai trong các con muốn làm lớn, thì hãy tự làm đầy tớ anh em"
+   },
+   "luan_de": "Cả hai nhóm môn đệ đều ham chỗ cao, chỉ khác là nhóm này dám nói ra. Chúa không bỏ quyền bính nhưng đổi ý nghĩa của nó: quyền là để phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mười người kia bực vì cũng muốn như thế",
+     "giai_thich": "Mười môn đệ bực không phải vì thấy hai ông sai mà vì sợ bị chơi trội trong cuộc chạy đua địa vị. Hóa ra tất cả cùng một tâm trạng. Ta dễ bực bội với người khác vì chính ta cũng ngầm muốn điều ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,41",
+       "doan": "gospel",
+       "trich": "Mười môn đệ kia nghe chuyện đó liền bực tức với Giacôbê và Gioan"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/001.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "10 môn đệ kia bực tức. Không phải vì cho rằng hai môn đệ này sai mà vì nghĩ họ đã muốn",
+       "sha256": "06b49730fb8b3896f22bb10315ba0565946c0ca6df15b7d2e52ae32a1d9d46bf",
+       "bam_dong": "d4dfe013a56165df75500356f888ca2742d28529"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai loại quyền bính của Jean Vanier",
+     "giai_thich": "Vanier phân biệt quyền bính áp đặt, thống trị, điều khiển với quyền bính đồng hành, lắng nghe, giải phóng và làm cho người khác tự tin. Hai ông xin quyền thuộc loại thứ nhất; Chúa chỉ dạy loại thứ hai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-13.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Jean Vanier phân biệt hai loại quyền bính: một quyền bính áp đặt, thống trị và điều khiển",
+       "sha256": "cc373ec3d2a86aa809e29b7dc726914d1782102f3366210ade22743290752bf9",
+       "bam_dong": "009795ae3e19cf5f53438787208fac440bdaeecf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quyền bính không xấu, cái xấu là lạm dụng",
+     "giai_thich": "Chúa không bảo bỏ chức vụ. Một bài giảng nhắc rằng chức quyền, như tiền bạc, tự nó không xấu; bất cứ nơi nào cũng cần người phụ trách. Điều Chúa cấm là kiểu thủ lãnh sai khiến như ông chủ và lấy uy quyền mà trị dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,42",
+       "doan": "gospel",
+       "trich": "Các con biết rằng những người được coi là lãnh tụ các nước, thì sai khiến dân chúng như ông chủ, và những người làm lớn thì lấy uy quyền mà trị dân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/071.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Chức quyền cũng như tiền bạc, tự nó không xấu",
+       "sha256": "a6b962327a6094ccfceb821288c243bb0441112caec7bdeff56cf9516a502884",
+       "bam_dong": "b97bc8b07580729d1c16f089448ed2b04a69f6a1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Quyền hành là giúp người khác lớn lên",
+     "giai_thich": "Từ auctoritas gốc là augere, nghĩa là làm cho lớn lên. Bài giảng của Quesson nói quyền hành là sự phục vụ giúp các thành viên dám tự chịu trách nhiệm. Cha mẹ, thầy cô, người đứng đầu giáo xứ đều có thể soi vào tiêu chuẩn ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/071.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Đối với Đức Giêsu, chính là như vậy: quyền hành là sự phục vụ trong một nhóm, nhằm giúp các thành viên lớn lên, dám tự mình chịu trách nhiệm",
+       "sha256": "a6b962327a6094ccfceb821288c243bb0441112caec7bdeff56cf9516a502884",
+       "bam_dong": "5ed0a1148595dda805bcf7a1b57b513fc80ea152"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phá bỏ khoảng cách giữa chủ và tôi tớ",
+     "giai_thich": "Bài giảng kể chuyện đồng hồ đeo tay và đồng hồ tháp: mỗi người một việc, đừng chê nhau. Điều Chúa làm là xóa khoảng cách giữa người trên và người dưới. Phần sau bài giảng giúp cộng đoàn đón nhận lời để sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-14.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đức Giêsu phá bỏ khoảng cách giữa ông chủ và tôi tớ",
+       "sha256": "e368e8c2e59d90705f254e5f331389e24a249decbaf6efbecfcf4bcf84d8f0b0",
+       "bam_dong": "02fb35b40c826c625a265bb77cf0a112d81092fd"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,41-45 là trục chính. Bài đọc I (Is 53) và thư Do Thái được dùng ở gợi ý 01. Đây là gợi ý theo bài giảng trong kho, không phải dàn ý chính thức.",
+   "su_diep": "Quyền được trao để phục vụ và giúp người khác lớn lên, không để đứng trên họ.",
+   "ap_dung": [
+    "Nhìn lại chút quyền mình đang có ở gia đình, nơi làm việc, giáo xứ và hỏi: tôi dùng nó như ông chủ hay như đầy tớ?",
+    "Khi thấy bực vì ai đó được chỗ cao, hỏi xem mình có ngầm muốn điều ấy không."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý dựa trên bài giảng trong kho."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hiến mạng sống làm giá chuộc và phục vụ bắt đầu từ việc nhỏ",
+   "chu_de": "Câu cuối của Tin Mừng nói Chúa đến để phục vụ và hiến mạng sống. Gương ấy đòi ta phục vụ cụ thể, bắt đầu từ gia đình và những việc nhỏ.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,44",
+    "doan": "gospel",
+    "trich": "ai muốn thành người cầm đầu trong các con, thì hãy tự làm nô lệ cho mọi người"
+   },
+   "luan_de": "Chúa không chỉ nói mà đã làm: rửa chân, chịu chết thay. Ta bước theo bằng những cử chỉ phục vụ rất nhỏ nhưng thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa quỳ xuống rửa chân",
+     "giai_thich": "Bài giảng nhắc rằng chính Chúa đã làm điều Người dạy: ở bữa Tiệc Ly Người quỳ xuống rửa chân các môn đệ. Lời Chúa về làm đầy tớ có sức nặng vì chính Người là người đầu tiên sống nó.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-09.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Trong bữa tiệc ly vào buổi chiều ngày thứ năm tuần thánh, Ngài đã quỳ xuống rửa chân cho các môn đệ",
+       "sha256": "15ebe02ff3d660023ab348f421d385debc5564ba6538e8f7d52c41684082a78d",
+       "bam_dong": "9c2622a445741f68f95349cb41c33a7849dfecbd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người cha nhận lấy hình phạt thay cho con",
+     "giai_thich": "Một câu chuyện trong bài giảng kể về cậu bé về trễ và người cha đổi đĩa ăn của mình cho con. Hình ảnh ấy giúp hiểu lời Chúa về giá cứu chuộc: Người nhận lấy điều đáng lẽ ta phải gánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,45",
+       "doan": "gospel",
+       "trich": "ban mạng sống mình làm giá cứu chuộc cho nhiều người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/064.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ông bố đã nhận lấy hình phạt mà chính cậu đáng lẽ phải gánh chịu",
+       "sha256": "eff2705ba7babe04adfb835e13798aa2d93a216a5529b573c3e6545c38e41cb4",
+       "bam_dong": "f4be0d703cafc6bb2cc5d7e3f74792c0bf6e927e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giá chuộc là thập giá, đừng hỏi trả cho ai",
+     "giai_thich": "Barclay nhắc lịch sử các thuyết cho rằng giá chuộc được trả cho ma quỷ, rồi kết luận lời Chúa là cách nói gợi hình. Điều cần biết là Chúa phải trả bằng chính mạng sống để đưa ta trở về tình thương của Chúa Cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015-tach-03.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nó có nghĩa rằng cái giá phải trả để chúng ta được cứu rỗi chính là thập giá",
+       "sha256": "327c0ad5715ca18a4425c72e5a0cc60837a265e443459b4f64166dd66df17514",
+       "bam_dong": "4bc024f1ec9dfdf633b13b4833ac2920ce848fb5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phục vụ bằng một nụ cười, một lắng nghe",
+     "giai_thich": "Phục vụ không phải là việc anh hùng. Bài giảng gợi ý ở mọi nơi ta đều có thể làm: một nụ cười, một ánh mắt, một sự lắng nghe, một lời cảm thông. Nhỏ bé nhưng là quà tặng thật cho người bên cạnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/015.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chẳng hạn như một nụ cười, một ánh mắt, một sự lắng nghe, một lời nói cảm thông, an ủi và khích lệ",
+       "sha256": "dcb72b2ed67dc79fd0e7076dda7505760016723fbc55f82fe11d556e34de659a",
+       "bam_dong": "f2bd5d14718814ca57572d048b135518e0481605"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bắt đầu từ những người Chúa giao phó",
+     "giai_thich": "Nếu chưa làm được như các thánh anh hùng thì ít nhất mỗi ngày âm thầm phục vụ người thân và cộng đoàn mình. Phần sau bài giảng giúp cộng đoàn đón nhận lời để chuẩn bị cử hành Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5290-B/018.md",
+       "dong": [
+        159,
+        159
+       ],
+       "trich": "thì ít là mỗi ngày chúng ta hãy âm thầm phục vụ hết mình những người thân yêu, những người Chúa giao phó trong gia đình mình, trong cộng đoàn mình",
+       "sha256": "056eee814f2f676b34cd551fca03807e9cdfaa6716bbfabf22813a05c9d0e6d7",
+       "bam_dong": "40aa779a24e682ccff73059831fa4277288190c7"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,44-45 là trục chính. Bài đọc I (Is 53,10-11) được dùng ở gợi ý 01. Đây là gợi ý theo bài giảng trong kho, không phải dàn ý chính thức.",
+   "su_diep": "Chúa đã phục vụ đến cùng; ta bước theo từ việc nhỏ trong gia đình.",
+   "ap_dung": [
+    "Chọn một việc phục vụ âm thầm cho người thân trong tuần này.",
+    "Trước khi rước lễ, xin Chúa cho mình biết hiến thân phục vụ anh chị em."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý dựa trên bài giảng trong kho."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5290-B/loi-chua.json",
+  "sha256": "93d7548553a4b6f6966d2f5fd3fc86be1fd4194d3ec5dac7e77ef1f1bce526d2",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 58,
+  "so_doc_lap": 47,
+  "van_tay": "c0d42d818a4eb8b96d7dd4a6a52c96cb87b35f55cad977d6d4865e88d9c2692c"
+ },
+ "van_tay_nguon": "b5bf07c3adfc59684f8b01046da1729224912114d74011504f13d144a4623e51",
+ "ghi_luc": "2026-12-22T02:02:33.583Z"
+}

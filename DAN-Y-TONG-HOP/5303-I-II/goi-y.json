@@ -1,0 +1,680 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5303-I-II",
+ "celebrationCode": "5303",
+ "ten_le": "Thứ Tư tuần XXX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc I năm II chỉ có chú giải tiếng Anh ngắn. Chuyện kể cụ thể không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5210-C/001.md",
+   "ly_do": "Ngoài thư mục 5303-I-II"
+  },
+  {
+   "duong_dan": "5303-I-II/003.md",
+   "ly_do": "Trùng 35% với bài 009, truyện báo chí"
+  },
+  {
+   "duong_dan": "5303-I-II/009.md",
+   "ly_do": "Truyện báo chí, trùng bài 003"
+  },
+  {
+   "duong_dan": "5303-I-II/007.md",
+   "ly_do": "Chuyện thiền sư, ý trùng bài khác"
+  },
+  {
+   "duong_dan": "5303-I-II/011.md",
+   "ly_do": "Ý trùng bài khác"
+  },
+  {
+   "duong_dan": "5303-I-II/013.md",
+   "ly_do": "Ngắn, ý trùng bài khác"
+  },
+  {
+   "duong_dan": "5303-I-II/025.md",
+   "ly_do": "Chú giải gộp hai đoạn"
+  },
+  {
+   "duong_dan": "5303-I-II/001.md",
+   "dong": [
+    20,
+    20
+   ],
+   "ly_do": "Chuyện cha Feuillet"
+  },
+  {
+   "duong_dan": "5303-I-II/008.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện phim"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng hỏi bao nhiêu người được cứu, hãy chiến đấu qua cửa hẹp",
+   "chu_de": "Chúa Giêsu không trả lời về con số mà mời mỗi người nỗ lực vào qua cửa hẹp.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,24",
+    "doan": "gospel",
+    "trich": "hãy cố gắng vào qua cửa hẹp"
+   },
+   "luan_de": "Câu trả lời “sai câu hỏi” của Chúa đưa ta từ chuyện con số về trách nhiệm của chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng thắc mắc về số lượng",
+     "giai_thich": "Chúa chỉ trả lời trong giờ phán xét; việc cần là thẳng tiến và chuẩn bị hành trang.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,24",
+       "doan": "gospel",
+       "trich": "hãy cố gắng vào qua cửa hẹp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/005.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Chúng ta đừng bao giờ thắc mắc về số lượng những người được lên Thiên Đàng",
+       "sha256": "9ded834b34b5c9dd00fc045d53b3592c3be864defdb24128e4311da5842c0151",
+       "bam_dong": "6b3c6e97a1dc11b2c5027ad7b2884f74749e97df"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nếu ít thì thất vọng",
+     "giai_thich": "Trả lời “ít” sẽ khiến người ta thất vọng, trả lời “nhiều” sẽ khiến buông lỏng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "nếu trả lời ít người được cứu rỗi, thì người ta sẽ thất vọng",
+       "sha256": "9ded834b34b5c9dd00fc045d53b3592c3be864defdb24128e4311da5842c0151",
+       "bam_dong": "cebb27527204cddcf3aa84ac53aa5465084c658c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cám dỗ buông xuôi",
+     "giai_thich": "Biết nhiều người được cứu dễ khiến ta sống buông xuôi; vì thế Chúa từ chối trả lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/033.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "chúng ta dễ bị cám dỗ sống buông xuôi",
+       "sha256": "61671985a73909091344873198ecac3240ac4412c7945bb6fb86ff1a747b30ae",
+       "bam_dong": "0ad936e370c6d2eac74352b14e71177c2536f402"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chiến đấu với chính mình",
+     "giai_thich": "Cuộc chiến trước hết là chiến đấu với chính mình để sống Phúc âm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "trước hết phải chiến đấu với chính mình để sống Phúc âm",
+       "sha256": "bc92816b97c413898c4601e0cc6106151f88660d71ddd358bb3adc1226d3b936",
+       "bam_dong": "1cd57f74bdfd512b466a36ec11f69b23503502e0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Quyết tâm chiến đấu",
+     "giai_thich": "Chỉ ai quyết tâm chiến đấu mới vào được; thập giá và phục sinh là con đường của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chỉ có những ai quyết tâm chiến đấu, kẻ đó mới có thể vào được mà thôi",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "d31f0fbf775955dbc3654143152f209496070fdd"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,22-24, chung cho năm I và II.",
+   "su_diep": "Không hỏi “bao nhiêu”, nhưng hỏi “tôi đang làm gì”.",
+   "ap_dung": [
+    "Bỏ một thói quen dễ dãi hôm nay."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cửa hẹp là theo Chúa Kitô trên đường thập giá",
+   "chu_de": "Đức tin không phải là mớ luật phải giữ mà là bước theo một Con Người, vì tình mến.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,24",
+    "doan": "gospel",
+    "trich": "hãy cố gắng vào qua cửa hẹp"
+   },
+   "luan_de": "Cửa hẹp là con đường thập giá của Chúa; điều quyết định là đáp lại tình mến của Ngài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trọng tâm là một Con Người",
+     "giai_thich": "Trọng tâm không phải mớ điều phải giữ mà là Chúa Giêsu Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,24",
+       "doan": "gospel",
+       "trich": "hãy cố gắng vào qua cửa hẹp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Trọng tâm của niềm tin Kitô giáo không phải là một mớ những điều phải làm, phải giữ, mà là một con người",
+       "sha256": "340e9c4d354d66cb064e0c366a819cb9c98f75e3e31dab3555552517a1209691",
+       "bam_dong": "0799bf1fa4fafaa822dc87fd2a048b25122edd22"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đường hẹp là thập giá",
+     "giai_thich": "Người Kitô hữu phải cùng đi với Chúa trên con đường thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Con đường mà Chúa Giêsu đã chọn là con đường chật hẹp của Thập giá",
+       "sha256": "340e9c4d354d66cb064e0c366a819cb9c98f75e3e31dab3555552517a1209691",
+       "bam_dong": "0d353251a49e57b74640f72737c8c845f32c160c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cứu rỗi là việc của tình mến",
+     "giai_thich": "Cứu rỗi không phải chuyện con số hay chấm thi, mà là tình mến từ hai phía.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Việc cứu rỗi trước tiên là việc của tình mến",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "537cbd0aaecbd86cc477acb5e1d7e56bc1a58a91"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hy sinh, hãm mình",
+     "giai_thich": "Tin Chúa không phải tin suông; người ta bước mãi trên con đường thập giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "bước vào con đường hẹp của Chúa, hy sinh, hãm mình",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "d10f70d21569372fc1133d2a46710ebcb644d67a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tình mến định đoạt",
+     "giai_thich": "Việc được cứu tùy việc ta đáp lại tình mến của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Chính tình mến sẽ định đoạt tất cả",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "206f4afc6750a284af30495be26e7ab000d4141e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,24.",
+   "su_diep": "Cửa hẹp có tên là Chúa Giêsu.",
+   "ap_dung": [
+    "Dâng một hy sinh nhỏ vì yêu mến Chúa."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng ỷ lại danh hiệu và đừng đến trễ",
+   "chu_de": "Ăn uống trước mặt Chúa hay thuộc dòng Abraham chưa đủ; cửa sẽ đóng và tiệc mở cho muôn dân.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,25",
+    "doan": "gospel",
+    "trich": "Khi chủ nhà đã vào đóng cửa lại"
+   },
+   "luan_de": "Điều quyết định là vâng nghe và sống Lời Chúa ngay hôm nay, không ỷ lại danh hiệu, trong khi Chúa yêu thương mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không đủ dòng giống Abraham",
+     "giai_thich": "Vào Nước Trời là vâng nghe và sống lời Chúa, không do nguồn gốc.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,29",
+       "doan": "gospel",
+       "trich": "người ta sẽ từ đông chí tây, từ bắc chí nam đến dự tiệc trong nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "không phải cứ hễ là thuộc dòng giống Abraham là được vào nước Trời, nhưng là những kẻ vâng nghe và sống lời Người",
+       "sha256": "bc92816b97c413898c4601e0cc6106151f88660d71ddd358bb3adc1226d3b936",
+       "bam_dong": "a6ebfccac2fdfaeec143f2696d07d302b1d81f4b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng tự mãn về danh hiệu Công giáo",
+     "giai_thich": "Rút kinh nghiệm người Do Thái: không ỷ lại, không khinh bỉ người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/005.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "chúng ta không được ỷ lại đến tự mãn về danh hiệu của mình là người công giáo",
+       "sha256": "9ded834b34b5c9dd00fc045d53b3592c3be864defdb24128e4311da5842c0151",
+       "bam_dong": "cdc6cb9c1bfd219610862052f7395ea140e71311"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Rước lễ chưa đủ nếu không vâng lời",
+     "giai_thich": "Rửa tội, nghe Tin Mừng, rước Mình Chúa không đủ nếu ta không vâng lời Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/033.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tất cả điều đó không đủ sức cứu rỗi chúng ta, nếu chúng ta không vâng lời Ngài",
+       "sha256": "61671985a73909091344873198ecac3240ac4412c7945bb6fb86ff1a747b30ae",
+       "bam_dong": "180e65ebfca7d0511c72f78b818d86f046ded338"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cửa đóng thì hết",
+     "giai_thich": "Coi chừng vào cho kịp vì cửa đóng rồi sẽ không cho ai vào nữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,25",
+       "doan": "gospel",
+       "trich": "Khi chủ nhà đã vào đóng cửa lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/005.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Coi chừng vào cho kịp, vì khi cửa đóng lại rồi, sẽ không cho ai vào nữa",
+       "sha256": "9ded834b34b5c9dd00fc045d53b3592c3be864defdb24128e4311da5842c0151",
+       "bam_dong": "43b4fd7c3b1d970c5a47f46968164c710cf2fb9d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa yêu thương mọi người",
+     "giai_thich": "Chúa yêu hết mọi người, chỉ đặt giới hạn thời gian cho sự chọn lựa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Người yêu thương hết mọi người, không loại trừ ai, không phân biệt ai",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "9e7b8051908d5c7ad159df779df6aad100a87f39"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,25-30.",
+   "su_diep": "Hôm nay là lúc cửa còn mở.",
+   "ap_dung": [
+    "Quyết định sửa một điều xấu ngay hôm nay."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Thánh Thần cầu nguyện trong ta (Rm 8,26-30)",
+   "chu_de": "Thánh Thần nâng đỡ sự yếu hèn và Thiên Chúa dẫn mọi sự đến điều lành cho người yêu mến Ngài.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,26",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "chính Thánh Thần cầu xin cho chúng ta bằng những tiếng than khôn tả"
+   },
+   "luan_de": "Đường hẹp không do ta đi một mình: Thánh Thần cầu xin trong ta và đích đến là vinh quang. Có chú giải tiếng Anh ngắn và một bài giảng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thánh Thần cầu nguyện trong ta",
+     "giai_thich": "Chú giải: ta không bị bỏ mặc; Thánh Thần cầu nguyện trong ta, mọi sự đều đưa đến điều lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,28",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "những kẻ yêu mến Thiên Chúa, thì Người giúp họ được sự lành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The Spirit prays within us and everything contributes to the good for those who love God",
+       "sha256": "5b77e247435add3288c3b3581694953ae6e505c9c4383f8c8cd40912e8128ae9",
+       "bam_dong": "ba13145dae8fef709f58dcb8b0f065e240af73fa"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống mật thiết với Thánh Thần",
+     "giai_thich": "Thánh Thần nâng đỡ yếu hèn, dạy cầu nguyện và cầu xin theo ý Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hãy có đời sống mật thiết với Thánh Thần",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "50b611356fec993d41b8fd3fbd5a1b87f8de56cc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tiếng rên siết của Thần Khí",
+     "giai_thich": "Giữa cuộc chiến đấu, chính Chúa rên siết trong ta; Ngài không ở xa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "tiếng rên siết thứ ba, đó là tiếng rên siết khôn tả của Thần khí",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "ec3e46912932a5e88e2749c2db0eced071f86427"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đường hẹp dẫn đến vinh quang",
+     "giai_thich": "Đáp lại lời mời nên thánh là chấp nhận đường hẹp, nhưng đỉnh con đường là vinh quang.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chấp nhận đi vào đường hẹp, nhưng chóp đỉnh con đường đó là vinh quang chờ đợi",
+       "sha256": "ce6c2c9b46beeedd8d92326cd709f64d5af95f4fb2b6486396a9bea216561991",
+       "bam_dong": "d0453a217dd3c05638bcb3eeeded209cc770f60a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kiến trúc sư của ơn cứu độ",
+     "giai_thich": "Chú giải: Chúa Cha khởi xướng và tiếp tục qua Chúa Con; ta vươn tới tình yêu ấy không vô ích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The great architect of our salvation is God the Father",
+       "sha256": "6275335e0772ee8f10d56e1f6460e668126284f72249c85e7080660241838eb1",
+       "bam_dong": "827dc09abba1b5b718d0b88d1fe9068acbf73643"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 8,26-30).",
+   "su_diep": "Ta không đi một mình trên đường hẹp.",
+   "ap_dung": [
+    "Cầu nguyện xin Thánh Thần cầu nguyện trong tôi."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Bổn phận gia đình và công bằng trước Chúa (Ep 6,1-9)",
+   "chu_de": "Con cái thảo kính, cha mẹ giáo dục, chủ nhân công bằng, vì Chúa không tây vị ai.",
+   "loi_chua_nen": {
+    "ref": "Ep 6,1",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "hãy vâng phục cha mẹ trong Chúa"
+   },
+   "luan_de": "Bài đọc năm II tóm các bổn phận gia đình và xã hội, đặt dưới cái nhìn của Chúa. Kho chỉ có các chú giải tiếng Anh ngắn cho bài này.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con cái vâng phục, cha mẹ hướng dẫn",
+     "giai_thich": "Chú giải: con cái vâng phục cha mẹ; cha mẹ sửa dạy và hướng dẫn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 6,1",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "hãy vâng phục cha mẹ trong Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/026.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Children owe obedience to their parents. Parents must correct and guide their children.",
+       "sha256": "31ffc9763b5ad0acf3b4610f99758c5b5ac6a1359ffc05dea5ca18c840bbd6bd",
+       "bam_dong": "72d81ce4e05f4ea345ae4692363ed7c6cef061bb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phục vụ trọn vẹn",
+     "giai_thich": "Chú giải: ta tôn trọng người khác vì giá trị của họ, không vì danh tiếng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "we reverence others because of their innate worth",
+       "sha256": "c5230e22d40ce49cef324ec74c589b8153943c9288646e2c7c4b5b0bc2ec8b89",
+       "bam_dong": "6150d726813418e04f772ce29b6945be01762332"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chủ nhân công bằng",
+     "giai_thich": "Chú giải: chủ nhân phải quan tâm và công bằng với người làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Employers should care for and be just towards their employees",
+       "sha256": "d3437655e68cd2806e33dead85482747312e12bd97ca41998d4361544fc91a54",
+       "bam_dong": "15ab5ec93af19796c0b0fcae8a319913c7a412c7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa là ông chủ thật",
+     "giai_thich": "Chú giải: trước mặt Chúa, ông chủ thật, mọi người đều bằng nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 6,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Người không tây vị một ai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5303-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "before God (who is the real boss) everyone is equal",
+       "sha256": "5c202ee9181991e6bca95ab1d23020c44df7a34a9ccf9c82e8d3d0fc57fe5ae7",
+       "bam_dong": "88688b3e311d60c207b409cf4af36c0ebb901303"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 6,1-9); chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Mọi quan hệ đều đặt dưới ánh mắt công bằng của Chúa.",
+   "ap_dung": [
+    "Cư xử công bằng với người làm việc cho mình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5303-I-II/loi-chua.json",
+  "sha256": "dfc2d25168334bffcba173edad141d8decc7b960466d5a80fb5ab2db9022b4e0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 18,
+  "van_tay": "1276863fc0fbb494efa0346bfccd1d3e053eef131455e1070552ad6b09566063"
+ },
+ "van_tay_nguon": "4480660e2f88f646e7b9c389ca91af152961f513753b3447a13cb92450d8e189",
+ "ghi_luc": "2026-12-21T00:24:21.734Z"
+}

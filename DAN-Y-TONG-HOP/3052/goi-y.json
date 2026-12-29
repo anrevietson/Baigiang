@@ -1,0 +1,632 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3052",
+ "celebrationCode": "3052",
+ "ten_le": "Thứ Ba tuần V Mùa Chay",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3052/009.md",
+   "ly_do": "Bản trùng của 043"
+  },
+  {
+   "duong_dan": "3052/023.md",
+   "ly_do": "Cùng nội dung 019"
+  },
+  {
+   "duong_dan": "3052/038.md",
+   "ly_do": "Bản trùng của 043"
+  },
+  {
+   "duong_dan": "3052/048.md",
+   "ly_do": "Bản trùng của 047"
+  },
+  {
+   "duong_dan": "3052/051.md",
+   "ly_do": "Cùng nội dung 049"
+  },
+  {
+   "duong_dan": "3052/054.md",
+   "ly_do": "Bản trùng của 052"
+  },
+  {
+   "duong_dan": "3052/056.md",
+   "ly_do": "Chỉ tóm lại bài đọc một"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 25 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nhìn lên thì được sống",
+   "chu_de": "Con rắn đồng báo trước thập giá: ai nhận mình bị thương và ngước nhìn Đấng được giương cao thì được chữa lành.",
+   "loi_chua_nen": {
+    "ref": "Ds 21,8",
+    "doan": "firstReading",
+    "trich": "kẻ nào bị rắn cắn mà nhìn lên rắn đồng, thì được sống"
+   },
+   "luan_de": "Thuốc Thiên Chúa ban cho dân phản loạn không phải là phép thuật mà là một cái nhìn tin tưởng. Cái nhìn ấy nay dừng lại nơi Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết mình bị thương",
+     "giai_thich": "Mệt mỏi sinh kêu trách, kêu trách sinh xa cách. Quay lại khi dám nói: chúng con đã phạm tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 21,7",
+       "doan": "firstReading",
+       "trich": "Chúng tôi đã phạm tội"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thử thách lớn lao, là nghi ngờ chính Thiên Chúa.",
+       "sha256": "5fbf427417be12403d6842bfebed21da76d381d8f8506adf95a6ef7dba3ddb2c",
+       "bam_dong": "dc7c72f2407ad9d6158060fd05a837d94a93cbc1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/044.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "xin đừng để chúng con bị đè bẹp vì nản lòng.",
+       "sha256": "5fbf427417be12403d6842bfebed21da76d381d8f8506adf95a6ef7dba3ddb2c",
+       "bam_dong": "f5c8fc64ad0df914fa8786cc7fb5424a3142a5f7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ rắn đồng đến thập giá",
+     "giai_thich": "Điều tưởng là thất bại lại là chiến thắng: Người không chỉ bị treo mà được đưa lên làm nguồn ơn cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,28",
+       "doan": "gospel",
+       "trich": "Khi nào các ông đưa Con Người lên cao, các ông sẽ nhận biết Ta là ai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/043.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài không “bị” mà “được” đưa lên cao",
+       "sha256": "328930bd9d0018a2c990cae4316b0a73707053428b4bb1390316f4c2e41eb161",
+       "bam_dong": "49d3e8666b2d735375ac3d80a65f10002bb8ca8c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/052.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Today it is upon the radiant figure of the risen Christ that the sinner gazes and asks pardon.",
+       "sha256": "02a64d05585ea81577e3c19bf6cca08380d9d92faee3a76b79b5e203026c8f3f",
+       "bam_dong": "6c83459b7c82f9a23762446941a0cb8d01fdf5ac"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái nhìn nói được nhiều điều",
+     "giai_thich": "Đứng trước thánh giá, ta thấy tội mình, tình Chúa và ý nghĩa của khổ đau, dù không thốt một lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/043.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Nhìn lên Thập giá, ta có thể thấy được rất nhiều điều",
+       "sha256": "328930bd9d0018a2c990cae4316b0a73707053428b4bb1390316f4c2e41eb161",
+       "bam_dong": "850f27ec6ac02903475e4bb75b66c7bcb642e92b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/044.md",
+       "dong": [
+        51,
+        51
+       ],
+       "trich": "Đây là kinh nguyện rất giản dị, không cần lời.",
+       "sha256": "5fbf427417be12403d6842bfebed21da76d381d8f8506adf95a6ef7dba3ddb2c",
+       "bam_dong": "bd05218372471b928f36aebd84a7c62b22d1ecdc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ơn ban nhưng không",
+     "giai_thich": "Không phải công của ta: ta chỉ đón lấy điều Con Thiên Chúa đã đạt cho mình, nhất là nơi bàn tiệc Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/043.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "không phải công lao của bà mà bà được cứu độ, mà là công lao của Con Thiên Chúa trên núi Can vê",
+       "sha256": "328930bd9d0018a2c990cae4316b0a73707053428b4bb1390316f4c2e41eb161",
+       "bam_dong": "f3300cfc56c016cda20dd6551a821f5d72d37718"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rắn đồng treo trên cột trong sa mạc và Con Người được đưa lên cao: cùng một Thiên Chúa chữa lành kẻ đã phản nghịch.",
+   "su_diep": "Đừng nhìn mãi vào vết cắn: hãy ngước lên.",
+   "ap_dung": [
+    "Mỗi ngày dừng vài phút nhìn thánh giá trong nhà.",
+    "Cầu nguyện thay cho một người đang chán nản, như Mô-sê."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Ông là ai?",
+   "chu_de": "Đức Giêsu mạc khải Người là Đấng Hằng Hữu, và thập giá là nơi ta nhận ra điều đó.",
+   "loi_chua_nen": {
+    "ref": "Ga 8,25",
+    "doan": "gospel",
+    "trich": "Là Nguyên thuỷ đang nói với các ông đây!"
+   },
+   "luan_de": "Câu hỏi của những người đối chất vẫn là câu hỏi của đời tín hữu. Câu trả lời không nằm trong tranh luận mà ở nơi Đấng được giương cao.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một danh xưng của Thiên Chúa",
+     "giai_thich": "Lời Người nói về mình gợi lại bụi gai bốc cháy: không người nghe nào có thể hiểu lầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/039.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đó là Tên mà Thiên Chúa tự nhận cho mình tại bụi gai rực cháy",
+       "sha256": "4097bf7e54e299d64c4df9ac798724657b403148b38523def092afdf3de94be6",
+       "bam_dong": "59ae5bb41510ff8144a36751d23e9925706958f4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/039.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Không có một thính giả nào của Đức Giêsu có thể lầm lẫn được.",
+       "sha256": "4097bf7e54e299d64c4df9ac798724657b403148b38523def092afdf3de94be6",
+       "bam_dong": "e74fea29d1ffa6ed2c2e8538a4cf00d5fe5a9ae6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá cho thấy Người là ai",
+     "giai_thich": "Ở đó lộ ra một tình yêu không bỏ cuộc. Muốn biết Chúa, hãy nhìn Người trên thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,28",
+       "doan": "gospel",
+       "trich": "các ông sẽ nhận biết Ta là ai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/003.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Chỉ đến lúc Chúa Giêsu bị treo lên, chúng ta mới thật sự thấy được Ngài là ai.",
+       "sha256": "a6be8ef922e9315e63f24dbc7907960551b2ab17976c9886cac722a8b3acf072",
+       "bam_dong": "da7ae931831a5e9eb4f86dc0bfcf9c87c3476810"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/004.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chính Ngài, Ngài đã biến Thập Giá thành một đài vinh quang",
+       "sha256": "f324deff10444f9ba1f24c51ccf104c285fdceef6aab56c2ede0c104ac2a22e0",
+       "bam_dong": "29efeac9235cfd945bc901f62728ba76ad0ddf6a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hỏi để tìm, không hỏi để bắt bẻ",
+     "giai_thich": "Cùng một câu hỏi có thể mở lòng hoặc khoá lòng. Người không nhận ra mình thì khó nhận ra Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,25",
+       "doan": "gospel",
+       "trich": "Ông là ai?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "họ hỏi không để mà biết mà là cố tình từ chối sự hiểu biết về Ngài",
+       "sha256": "05475d8e272daaac302c6f9bbf46760893bede8e3f538353c4af0ffe6bb1ec53",
+       "bam_dong": "48a12353de622955b85031c903a998f8cfe9eadd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đã không nhận ra mình thì làm sao nhận ra người khác.",
+       "sha256": "05475d8e272daaac302c6f9bbf46760893bede8e3f538353c4af0ffe6bb1ec53",
+       "bam_dong": "a557dc2f5c1008dc8916a3995dd894258245f1af"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tuyên xưng bằng đời sống",
+     "giai_thich": "Câu trả lời của ta không chỉ là kinh Tin Kính trên môi mà là cách ta sống, kể cả khi phải từ bỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/004.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "không phải bằng lời nói như khi chúng ta đọc kinh Tin Kính, mà là bằng cách sống của chúng ta",
+       "sha256": "f324deff10444f9ba1f24c51ccf104c285fdceef6aab56c2ede0c104ac2a22e0",
+       "bam_dong": "02bdea1ff085e0aaef3094f788a93ca63e8abc7e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đấng đã nghe Mô-sê và chữa dân trong sa mạc nay tỏ mình nơi Đức Giêsu, Đấng được đưa lên cao.",
+   "su_diep": "Hãy để thập giá trả lời câu hỏi Chúa là ai.",
+   "ap_dung": [
+    "Viết ra câu trả lời của riêng bạn: với tôi, Đức Giêsu là ai?"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đừng để lỡ cơ hội",
+   "chu_de": "Khước từ tin là tự đóng mình trong tội; hôm nay là lúc mở lòng.",
+   "loi_chua_nen": {
+    "ref": "Ga 8,24",
+    "doan": "gospel",
+    "trich": "nếu các ông không tin Ta, các ông sẽ chết trong tội của các ông"
+   },
+   "luan_de": "Lời cảnh báo nghiêm khắc của Chúa là lời của người muốn cứu: còn thời giờ thì còn đường về.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thời giờ có hạn",
+     "giai_thich": "Không ai biết giới hạn đời mình. Quyết định theo Chúa không nên để đến ngày mai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,21",
+       "doan": "gospel",
+       "trich": "Ta ra đi, các ông sẽ tìm kiếm Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đời sống và thời giờ vốn có giới hạn",
+       "sha256": "a6be8ef922e9315e63f24dbc7907960551b2ab17976c9886cac722a8b3acf072",
+       "bam_dong": "4187cdbb850382d8dcd790938dfd2cac253508be"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tội là trật đích",
+     "giai_thich": "Không tin thì đời người dở dang: được dựng nên để đến với Thiên Chúa mà lại quay đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,24",
+       "doan": "gospel",
+       "trich": "các ông sẽ chết trong tội của các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/003.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Yếu tính của tội lỗi là phân rẽ chúng ta với Thiên Chúa.",
+       "sha256": "a6be8ef922e9315e63f24dbc7907960551b2ab17976c9886cac722a8b3acf072",
+       "bam_dong": "e50195b5bf54a8b7a5d9802620be44da7052a5e8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/019.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The sin that leads to death is blinding oneself to the identity of Jesus",
+       "sha256": "4d608ef648cf9a51e0d6254e1a5cd4a015c3d01a755c6fdb145e908e56dc6d88",
+       "bam_dong": "b53ad686a346032af0afe1d7a78eec506448b997"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dửng dưng cũng là cứng lòng",
+     "giai_thich": "Có khi ta không chống đối mà chỉ hờ hững: tin hay không tin cũng chẳng khác gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "con người thời đại chúng ta, kể cả người Kitô hữu lại dửng dưng với đức tin",
+       "sha256": "e42c36f99fb11161cc23d9fd5a5921ab16233a7ff84b8dae05dea82c2876161d",
+       "bam_dong": "2e4346890d6b41b80c5d533820b41d5ac7f7d5d6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/008.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "chúng ta sẽ đúc ra thần tượng khác để thờ",
+       "sha256": "e8d482d19eef449777468402409f0ec2a0383b478eee68ec0ecd9cc297635571",
+       "bam_dong": "897a13b662824c4ab4c033391ce952f91f1adff0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mở ra một chút cho ánh sáng",
+     "giai_thich": "Chúa không đòi hiểu hết mới tin. Một chút đón nhận là đủ để Người soi tiếp.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,30",
+       "doan": "gospel",
+       "trich": "có nhiều kẻ tin vào Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chỉ cần chúng ta biết tiếp nhận một chút ánh sáng",
+       "sha256": "e8d482d19eef449777468402409f0ec2a0383b478eee68ec0ecd9cc297635571",
+       "bam_dong": "6e0f8d130584139220b1fc9fa14d24edaf081bee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tin và sống theo đức tin đó mới là điều quan trọng.",
+       "sha256": "e42c36f99fb11161cc23d9fd5a5921ab16233a7ff84b8dae05dea82c2876161d",
+       "bam_dong": "a2246cf1f5351767cf7e5f10ec6cc364df251dc6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân trong sa mạc chạy đến xin Mô-sê khi còn kịp; Tin Mừng kết bằng việc nhiều người tin.",
+   "su_diep": "Tin đi, và sống điều mình tin, ngay hôm nay.",
+   "ap_dung": [
+    "Đến với bí tích Hoà Giải trong tuần này.",
+    "Bỏ một thứ đang chiếm chỗ của Chúa trong ngày."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người không để tôi cô độc",
+   "chu_de": "Đức Giêsu sống hướng trọn về Cha và mời ta vào cùng một tâm tình con thảo.",
+   "loi_chua_nen": {
+    "ref": "Ga 8,29",
+    "doan": "gospel",
+    "trich": "Ðấng đã sai Ta đang ở với Ta; Ngài không để Ta một mình"
+   },
+   "luan_de": "Bí quyết đứng vững của Chúa trước chống đối là tương quan với Cha. Làm đẹp lòng Cha thì không bao giờ lẻ loi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không quy về mình",
+     "giai_thich": "Chúa nhận mọi sự từ Cha và hướng về Cha. Đó là cách sống của tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,28",
+       "doan": "gospel",
+       "trich": "Ta không tự mình làm điều gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/039.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Người không tập trung nơi mình. Người tập trung vào một Đấng khác.",
+       "sha256": "4097bf7e54e299d64c4df9ac798724657b403148b38523def092afdf3de94be6",
+       "bam_dong": "448033eaac61ea3776e30311bcf23dfb1352070e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/040.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Đức Giêsu hoàn toàn hướng về Chúa Cha",
+       "sha256": "554e6fd3eea32437a867463a6a721e9e9d4901bb1f62c85036f26f6ead71eec4",
+       "bam_dong": "2cee260c568135e2e8eaaa707ab74adc0cf9935a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được chia sẻ sự thân mật ấy",
+     "giai_thich": "Nhờ Phép Rửa, ta không phải đứng một mình trước cuộc đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,29",
+       "doan": "gospel",
+       "trich": "Ngài không để Ta một mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/039.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Nhờ Đức Giêsu và trong Người, ngay cả sự sống thân mật của Người với Thiên Chúa : cũng được hiến tặng cho tôi.",
+       "sha256": "4097bf7e54e299d64c4df9ac798724657b403148b38523def092afdf3de94be6",
+       "bam_dong": "1ebe6cfd5f69836af1a369922ad620b7833223b7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm điều đẹp lòng Cha",
+     "giai_thich": "Không phải thỉnh thoảng mà trong từng việc nhỏ: cầu nguyện, sống thật, phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 8,29",
+       "doan": "gospel",
+       "trich": "Ta luôn luôn làm điều đẹp lòng Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/040.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "hãy lo tìm kiếm để thực hiện những gì đẹp lòng Chúa Cha",
+       "sha256": "554e6fd3eea32437a867463a6a721e9e9d4901bb1f62c85036f26f6ead71eec4",
+       "bam_dong": "3afab9809ae2d53b7331f5f67c0b6eb50c4c11ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Thực hiện thánh ý Chúa từng giây phút hiện tại",
+       "sha256": "b0d1308784094ce28f1a65c19158c6e786ec1c4321b3152eb07673f8523141de",
+       "bam_dong": "913280e73222d4c6f46ee23c6b45acaf27d62e6a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3052/003.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Chúa Giêsu vâng lời Thiên Chúa liên tục, đầy đủ và hoàn toàn.",
+       "sha256": "a6be8ef922e9315e63f24dbc7907960551b2ab17976c9886cac722a8b3acf072",
+       "bam_dong": "1fee86fc2067c1872c8183876ce57aa563ef1265"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân Chúa trong sa mạc ngỡ mình bị bỏ rơi mà kêu trách; Đức Giêsu giữa thù nghịch vẫn biết Cha ở cùng.",
+   "su_diep": "Làm điều đẹp lòng Cha, và bạn sẽ không cô đơn.",
+   "ap_dung": [
+    "Đầu ngày dâng công việc cho Chúa Cha.",
+    "Tối xét xem việc nào hôm nay đã làm đẹp lòng Người."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3052/loi-chua.json",
+  "sha256": "f6abe0f4cfa75845f27333c5a63bcfb3231878e95e2a6402a7201ca059339251",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 21,
+  "van_tay": "eda23b479192f0ee062b022f3ac0429e95378045b1cc444bc080bfd21d444f0a"
+ },
+ "van_tay_nguon": "a9521191ef6e05db8cdce01c419f797ae02102f493195362dc75b4494f9b7355",
+ "ghi_luc": "2026-12-11T03:07:36.492Z"
+}

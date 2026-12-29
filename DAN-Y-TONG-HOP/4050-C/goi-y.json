@@ -1,0 +1,602 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4050-C",
+ "celebrationCode": "4050",
+ "ten_le": "Chúa Nhật V Phục Sinh",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4050-C/003.md",
+   "ly_do": "Trùng 004-tach-02"
+  },
+  {
+   "duong_dan": "4050-C/004-tach-05.md",
+   "ly_do": "Trùng 008"
+  },
+  {
+   "duong_dan": "4050-C/043.md",
+   "ly_do": "Trùng 004-tach-06"
+  },
+  {
+   "duong_dan": "4050-C/044.md",
+   "ly_do": "Trùng 004"
+  },
+  {
+   "duong_dan": "4050-C/036.md",
+   "ly_do": "Lời dẫn và lời nguyện phụng vụ"
+  },
+  {
+   "duong_dan": "4050-C/038.md",
+   "ly_do": "Lời dẫn phụng vụ"
+  },
+  {
+   "duong_dan": "4050-C/042.md",
+   "ly_do": "Ghi chú ngắn"
+  },
+  {
+   "duong_dan": "4050-C/070.md",
+   "dong": [
+    32,
+    66
+   ],
+   "ly_do": "Phần bình luận thời sự chính trị, không phải gợi ý bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Lời trối trong Tiệc Ly mở ra trời mới",
+   "chu_de": "Điều răn mới giữa lòng mầu nhiệm Vượt Qua",
+   "loi_chua_nen": {
+    "ref": "Ga 13, 31-33a. 34-35",
+    "doan": "gospel",
+    "trich": "Thầy ban cho các con điều răn mới, là các con hãy yêu thương nhau"
+   },
+   "luan_de": "Trước khi chịu nộp, Chúa nói về vinh quang, để lại điều răn mới và cầu cho các môn đệ nên một. Tình yêu ấy là mầm của trời mới đất mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đấng cầu cho ta nên một",
+     "giai_thich": "Điều răn yêu thương gắn với ước nguyện hiệp nhất của Chúa trong Tiệc Ly.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13, 31-33a. 34-35",
+       "doan": "gospel",
+       "trich": "Thiên Chúa được vinh hiển nơi Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "tình bác ái huynh đệ phải tạo ra giữa loài người mối hiệp nhất theo gương TC",
+       "sha256": "ee10736550a9853623590c6c4c88b548c4f6c07f0d571372ed7c809a867b84fc",
+       "bam_dong": "f8b6026c54e4f83c4d3b9b7d2bf686b6dd24eddf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2746-2751",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Như Thầy đã yêu",
+     "giai_thich": "Cái mới nằm ở mẫu mực và nền tảng: tình yêu hiến mạng của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13, 31-33a. 34-35",
+       "doan": "gospel",
+       "trich": "Như Thầy đã yêu thương các con, thì các con cũng hãy yêu thương nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/001.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Đây là một luật mới vì đặt cơ sở trên một biến cố mới",
+       "sha256": "ee10736550a9853623590c6c4c88b548c4f6c07f0d571372ed7c809a867b84fc",
+       "bam_dong": "777dcce9c80d78f6823e803cf47e7c3346e67706"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "459, 1823, 2074, 2196, 2822, 2842",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trời mới đất mới",
+     "giai_thich": "Lịch sử đi tới chỗ Thiên Chúa ở với loài người, và sự chết không còn.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 21, 1-5a",
+       "doan": "secondReading",
+       "trich": "Này đây, Ta đổi mới mọi sự"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "it will entail the elimination of death and everything connected with death.",
+       "sha256": "5bbdcf68f20b293eae6528b817fc01bb078af265f96a8d811eafb1c5974fd47f",
+       "bam_dong": "1ddb365e3aeaff19068bfdbdff211239e06fba7e"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "756, 865, 1042-1050, 2016, 2817",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng cho điều răn; Công vụ cho thấy các cộng đoàn sống điều răn ấy giữa gian truân; Khải Huyền cho thấy đích đến.",
+   "su_diep": "Yêu nhau hôm nay là khởi đầu của thành mới.",
+   "ap_dung": [
+    "Cầu nguyện cho sự hiệp nhất trong giáo xứ, gia đình.",
+    "Làm hòa với một người mình đang xa cách."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "“Như Thầy”: nguồn trước, mẫu sau",
+   "chu_de": "Yêu bằng tình yêu đã nhận",
+   "loi_chua_nen": {
+    "ref": "Ga 13, 31-33a. 34-35",
+    "doan": "gospel",
+    "trich": "Như Thầy đã yêu thương các con"
+   },
+   "luan_de": "Chúa không chỉ bảo ta bắt chước. Người yêu trước, và chính tình yêu ấy chảy qua ta đến anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu có nguồn",
+     "giai_thich": "Chữ “như” vừa là so sánh vừa chỉ nơi phát xuất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/004-tach-03.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "liên từ đó còn biểu thị nguồn gốc của tình yêu mà Đức Giêsu đòi hỏi nơi các môn đệ.",
+       "sha256": "12e2ffb3c40cab73c300654ff4485692483af714aea41749e3d5a0884aa8a959",
+       "bam_dong": "44f57d9c7f9fae53c95990658381b364686fe4a0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đi bước trước",
+     "giai_thich": "Không đợi người kia đến, như Chúa đã tìm đến người tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/004.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Một tình yêu đi bước trước.",
+       "sha256": "6207a52ef50168e577cc47ae867e226005a5897753d6faedeaa2713f577aa575",
+       "bam_dong": "a317a59d57a5082d07a7afff2656717038af43c6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm được điều khó",
+     "giai_thich": "Người đã được cứu chuộc có thể tha thứ điều tự sức mình không tha nổi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/004-tach-03.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "ta có thể làm điều ấy vì ta là những kẻ đã được cứu chuộc",
+       "sha256": "12e2ffb3c40cab73c300654ff4485692483af714aea41749e3d5a0884aa8a959",
+       "bam_dong": "af82a597bae6ca451a406a305be65dea1540a052"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kín múc nơi Thánh Thể",
+     "giai_thich": "Muốn yêu như Người, cần kết hợp với Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/007.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tôi phải liên hiệp với Chúa nhờ Bí Tích thánh thể, để tôi nên giống Ngài",
+       "sha256": "f215b28033bbb994c72a70773d91d031ebc55cc7f7252417ef79176389e23d4a",
+       "bam_dong": "4981f3044759398c0d6006fa521f48d0e52b214a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca ca tụng Chúa nhân ái, chậm bất bình: đó là tình yêu người môn đệ nhận lấy.",
+   "su_diep": "Được yêu trước, mới yêu nổi.",
+   "ap_dung": [
+    "Trước khi gặp người khó chịu, xin Chúa cho mượn trái tim của Người.",
+    "Tha một điều cụ thể trong tuần."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Căn cước người môn đệ",
+   "chu_de": "Người ta nhận ra ta nhờ đâu?",
+   "loi_chua_nen": {
+    "ref": "Ga 13, 31-33a. 34-35",
+    "doan": "gospel",
+    "trich": "Căn cứ vào điều này mà mọi người nhận biết các con là môn đệ của Thầy"
+   },
+   "luan_de": "Chúa không chọn phẩm phục hay nghi thức làm dấu nhận diện, mà là tình yêu người ta thấy được.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu thấy được",
+     "giai_thich": "Tình yêu phải cụ thể đến mức người ngoài đọc ra.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/001.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Bác ái giữa người Kitô hữu với nhau phải hiện thực và rõ ràng",
+       "sha256": "ee10736550a9853623590c6c4c88b548c4f6c07f0d571372ed7c809a867b84fc",
+       "bam_dong": "e6d4181cb78023920277fbb3b16183a18359d8bc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bắt đầu từ người thân",
+     "giai_thich": "Nhà mình là nơi thử thật nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/040.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "Yêu thương phải bắt đầu từ những người thân rồi mới lan xa tới những người khác",
+       "sha256": "fdbd2961df2d4d58385a3c5a60c23c6e2fc0138ef4fd3ffee9c24a0cabdc2938",
+       "bam_dong": "8664228cd09d99f9189feb1ea30e9a3a019489a1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hành động hơn cảm xúc",
+     "giai_thich": "Phục vụ khi người ta cần, không đợi mình thấy thích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/063.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Yêu thương là phục vụ người khác khi họ cần",
+       "sha256": "131eb5369d0136a8901756436933e6725cf6f731ce1752d3b4a537d44c590f28",
+       "bam_dong": "77bf90c1ea4df730e00e70ade47e7ff6d4fb0e23"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phản chứng khi thiếu yêu",
+     "giai_thich": "Cộng đoàn chia rẽ làm người ta khó tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/004-tach-04.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tại vì chúng ta không yêu thương nhau.",
+       "sha256": "6e50d9352756a2e93017ec4f8007e85175135327fc9b5658387ba01ba8860948",
+       "bam_dong": "04981f50603b375005c3e510725307b5180c0094"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời loan báo đầu tiên",
+     "giai_thich": "Sống yêu thương đã là làm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14, 20b-26",
+       "doan": "firstReading",
+       "trich": "đã mở lòng cho nhiều dân ngoại nhận biết đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/046.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Nó là lời giảng đầu tiên của việc Phúc âm hóa",
+       "sha256": "e173aa062e82e1882729bf007cb50353d4a7c722591398d61b8caeac80bee353",
+       "bam_dong": "aded72090b30b8a33eee63dc0a65c9f915eec6c8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô và Barnaba về kể việc Chúa làm; một cộng đoàn biết nghe và nâng đỡ nhau là tiếp nối việc ấy.",
+   "su_diep": "Dấu của môn đệ là tình yêu người khác thấy được.",
+   "ap_dung": [
+    "Làm một việc phục vụ trong nhà mà không đợi nhờ.",
+    "Thôi nói xấu một người trong cộng đoàn."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vinh quang đi qua thập giá",
+   "chu_de": "Gian truân trong đời môn đệ",
+   "loi_chua_nen": {
+    "ref": "Cv 14, 20b-26",
+    "doan": "firstReading",
+    "trich": "Chúng ta phải trải qua nhiều nỗi gian truân mới được vào nước Thiên Chúa"
+   },
+   "luan_de": "Ngay lúc Giuđa ra đi, Chúa nói về vinh quang. Người không gọi đau khổ là tốt, nhưng biến giờ bị phản bội thành giờ yêu đến cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vâng ý Cha làm nên vinh quang",
+     "giai_thich": "Giá trị không ở nỗi đau, mà ở tình yêu và sự vâng phục trong đó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 13, 31-33a. 34-35",
+       "doan": "gospel",
+       "trich": "Bây giờ Con Người được vinh hiển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/004-tach-04.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không phải đau khổ tự nó là tôn vinh, mà vì qua đau khổ Chúa Giêsu thực hiện ý muốn của Chúa Cha.",
+       "sha256": "6e50d9352756a2e93017ec4f8007e85175135327fc9b5658387ba01ba8860948",
+       "bam_dong": "5a303e7a1b18af9730bc674b29f8d331377d730a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu không nản",
+     "giai_thich": "Bị chống đối và hiểu lầm vẫn tiếp tục yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/047.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chúa Giêsu muốn ta phải có một tình yêu mà sự chống đối, thất vọng",
+       "sha256": "47a8d7383909b1b4e6b63bbeb3207e65bf752bfe0c949419e9f022721146ded7",
+       "bam_dong": "a35f695e3dab5d8b0db28366d5df66f80d51fb7d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy sinh âm thầm",
+     "giai_thich": "Phần lớn thập giá là việc nhỏ không ai thấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/050.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "những hy sinh nhỏ nhặt hàng ngày không ai nhìn thấy trong âm thầm",
+       "sha256": "4e7b2976514e67600ff16929d02c62a8f081e3173bc7a54ca64615f793311c96",
+       "bam_dong": "1dbb9bc08ee8e8f7f990c7db3a1f6b30489ae740"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dâng đau khổ",
+     "giai_thich": "Nỗi đau được dâng lên có thể làm vinh danh Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/048.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đau khổ của bà là một phần trong chương trình của Thiên Chúa",
+       "sha256": "0c89961015c146ba393b8b0fa9dddb39b337301bbc9d524b60cc9334462a93bd",
+       "bam_dong": "709ed2980fd78e5bcf2eb6dab6e22a8cbff4e252"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hai Tông đồ củng cố các môn đệ bằng chính kinh nghiệm thập giá; Khải Huyền hứa lau mọi giọt lệ.",
+   "su_diep": "Yêu đến cùng là con đường vào vinh quang.",
+   "ap_dung": [
+    "Dâng một nỗi khó của hôm nay cùng với Thánh lễ.",
+    "Đến khích lệ một người đang muốn bỏ cuộc."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Sống hôm nay bằng ánh sáng thành mới",
+   "chu_de": "Hy vọng trở thành việc làm",
+   "loi_chua_nen": {
+    "ref": "Kh 21, 1-5a",
+    "doan": "secondReading",
+    "trich": "Thiên Chúa ở với loài người"
+   },
+   "luan_de": "Thị kiến trời mới đất mới không để ta khoanh tay chờ. Nó cho biết nên xây cuộc sống hiện tại theo hướng nào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tương lai soi hiện tại",
+     "giai_thich": "Người tin sống như công dân của thành đang đến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/065.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thị kiến về tương lai xác định hiện tại",
+       "sha256": "6ae35e42c8c32e4daaed07580a54cc6d4cbe81da84b0e6d85fa2012c0e8c7f8f",
+       "bam_dong": "5be8e0348da52b8a0e55256f44efa62dc820b7a4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mỗi người một viên đá",
+     "giai_thich": "Thành mới được xây từ sự góp phần của từng người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/052.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "mỗi người phải làm một viên đá sống động xây dựng thành thánh đó",
+       "sha256": "d421f0591e610e49ee0c447f147a61c679d4be8baa41e95fa0c2c86a0f11669f",
+       "bam_dong": "8a2daac33efc13dea23262fb8ab8dcf85d3f0bad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lau nước mắt cho nhau",
+     "giai_thich": "Chúa hứa lau mọi giọt lệ; người môn đệ bắt đầu từ giọt lệ gần mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 21, 1-5a",
+       "doan": "secondReading",
+       "trich": "Người sẽ lau khô mọi giọt lệ ở mắt họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/041.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đức Giêsu luôn hiện diện trong mọi người đang cần đến tôi và tôi đang phục vụ",
+       "sha256": "50b2d3eb1754e49cf641f15a126217ad3eaa0d2b28fc2a143680f732bbec6513",
+       "bam_dong": "efbf40be5aae7dbf3cb511185ee70c7c81354488"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gánh chung",
+     "giai_thich": "Giáo xứ là nơi tập sống chung số phận với nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-C/065.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Chúng ta phải gánh chung số phận của giáo xứ",
+       "sha256": "6ae35e42c8c32e4daaed07580a54cc6d4cbe81da84b0e6d85fa2012c0e8c7f8f",
+       "bam_dong": "767fb4232aab7baa10f9b296cb8ea0de49b9cd62"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Các cộng đoàn trong Công vụ có người chăm sóc và cầu nguyện chung: những viên gạch đầu của thành mới.",
+   "su_diep": "Điều ta chờ là điều ta bắt đầu làm.",
+   "ap_dung": [
+    "Thăm một người đau yếu hay mới mất người thân.",
+    "Nhận một phần việc chung trong giáo xứ."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4050-C/loi-chua.json",
+  "sha256": "74da7c257ef3de12f7357d80ee0c07c15ec2de6df557c98cf6d64811e4361dfe",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 39,
+  "so_doc_lap": 35,
+  "van_tay": "203fef1f02383b0fa2fb1c33eaae41aba5aab954490e609fcd2abffb722107df"
+ },
+ "van_tay_nguon": "434c164a84086c47c4fb4fe8c6f0ec548602dbd108f204e12128a1c2938f9403",
+ "ghi_luc": "2026-12-28T02:13:59.505Z"
+}

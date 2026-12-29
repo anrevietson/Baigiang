@@ -1,0 +1,1179 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4054",
+ "celebrationCode": "4054",
+ "ten_le": "Thứ Năm tuần V Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4054/039.md",
+   "ly_do": "Trùng 100% với 045.md."
+  },
+  {
+   "duong_dan": "4054/040.md",
+   "ly_do": "Trùng 92% với 045.md."
+  },
+  {
+   "duong_dan": "4054/050.md",
+   "ly_do": "Trùng 97% với 054.md, bản này thuộc 4050-B."
+  },
+  {
+   "duong_dan": "4054/053.md",
+   "ly_do": "Trùng 91% với 056.md."
+  },
+  {
+   "duong_dan": "4054/054.md",
+   "ly_do": "Bản bài giảng Chúa nhật V Phục Sinh năm B (Ga 15,1-8), thuộc mã 4050-B (đã gộp vào đó); phần suy niệm trùng một phần 70% với 014.md, dùng bản 014 ở đây."
+  },
+  {
+   "duong_dan": "4054/058.md",
+   "ly_do": "Trùng 96% với 056.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4054 và bộ Lời Chúa (Cv 15,7-21; Tv 95; Ga 15,9-11)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Hãy ở lại trong tình yêu của Thầy",
+   "chu_de": "Chúa yêu ta như Cha yêu Người, và mời ta ở lại trong tình yêu ấy bằng việc giữ lệnh Người truyền.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,9",
+    "doan": "gospel",
+    "trich": "Như Cha đã yêu mến Thầy, Thầy cũng yêu mến các con"
+   },
+   "luan_de": "Mối liên hệ của ta với Chúa Giêsu theo mô hình của Chúa Con với Chúa Cha: yêu thương, vâng phục, trung tín và tự do.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Như Cha đã yêu mến Thầy",
+     "giai_thich": "Tình yêu Chúa Giêsu dành cho ta cũng chính là tình yêu Người được Cha yêu; thật là khó tin, thật là kỳ diệu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Thầy cũng yêu mến các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Tình yêu mà Đức Giêsu yêu ta, cũng chính là tình yêu mà Người được Chúa Cha yêu quý",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "e1c41202c5ca8d7a5155b8c6c710ed867fc2d4b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Sự kết hợp của ta với Đức Giêsu, được so sánh với sự kết hợp của Đức Giêsu với Cha Người",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "ca730418bf6a374364e577f2e426457240d6628e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he loves us in the same way that the Father loves him",
+       "sha256": "9f05d3de224999db7abc6e01a46c0292530d4721f44b83a7e3eda4a60c61acc4",
+       "bam_dong": "5f87e8877d7b933294786feaeda6a73e7bbc6e14"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một mô hình song song",
+     "giai_thich": "Môn đệ ở trong tình yêu của Chúa Giêsu như Người ở trong tình yêu của Cha; giữ điều răn như Người giữ điều răn của Cha, kể cả khi đau đớn ở Vườn Cây Dầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "cũng như Thầy đã giữ lệnh truyền của Cha Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "Cả hai đều như nhau",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "d5c91c0441979d1d28c1f63ea93f98e0988f695c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Cần phải giữ điều răn của Đức Giêsu: cũng như Đức Giêsu giữ điều răn của Chúa Cha",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "6bc8df42dfb6b27fac96027ee097056e6ed6a107"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "lạy Cha, không nên theo ý Con, mà là ý Cha",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "36ea83aedfa113178007633ba0d0d8df8d59c664"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chữ nếu và tự do của ta",
+     "giai_thich": "Chữ nếu làm ta lo ngại vì đó là tự do trách nhiệm của ta; mối tương quan với Chúa không tự động.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "Nếu các con tuân giữ lệnh Thầy truyền, các con sẽ ở trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "thật đáng lo ngại cho ta",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "e4ab36c2891ac088a87848aee2e993feab6b057d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Đó là tự do trách nhiệm của ta",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "5ef04c7d8eb9c6dca6255ae60ac25e52c164ae6b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Mối tương quan với Thiên Chúa không phải là một điều gì tự động",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "6c8d7fdb0e25705817c0befce4251e9408848ca8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tôi yêu Chúa nhưng lúc có lúc không",
+     "giai_thich": "Tình yêu của tôi lúc nồng lúc lạnh, nghĩa là tôi chưa ở lại; hễ yêu ai thì muốn lấy sở thích của người ấy làm của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Hãy ở lại trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/014.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tình yêu tôi đối với Ngài lúc có lúc không, có khi nồng nàn, có khi lạnh nhạt",
+       "sha256": "f1249a40ab0c663fbec704db1194d0e8f7dac52b157776464ef56f4d48682a59",
+       "bam_dong": "c28e07f4bf12c73865320763ebd9f044ec76e0b0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/014.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "lấy sở thích của người ấy làm sở thích của mình",
+       "sha256": "f1249a40ab0c663fbec704db1194d0e8f7dac52b157776464ef56f4d48682a59",
+       "bam_dong": "3828f2d70ea5cb08e9ceed58d639158efb22de80"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiện diện đặc biệt với người yêu mến",
+     "giai_thich": "Thiên Chúa yêu cả tội nhân và không vắng mặt với họ, nhưng hiện diện đặc biệt với người yêu mến và giữ điều răn; ở lại thì được tình yêu tắm gội. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "các con sẽ ở trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Thiên Chúa yêu thương tội nhân, và không vắng mặt đối với họ",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "e436c324553cb887fdfed8aafe859e0d26d68416"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "Thiên Chúa có những cách hiện diện khác nhau",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "aa404c06fdf1a7ee9012764ab524081d81db40a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/055.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Lưu lại trong tình yêu con người sẽ được tình yêu tắm gội và biến đổi",
+       "sha256": "12178d3071391b6966b5ade713432f4cddf0b75198eeb5acf3da0822b141c5a9",
+       "bam_dong": "23062199bfb1aca63507af7c74e81cea83f60830"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,7-21: Thiên Chúa không phân biệt, tình yêu của Người mở rộng cho mọi dân; Tv 95: hãy tường thuật phép lạ Chúa giữa chư dân.",
+   "su_diep": "Chúa yêu tôi như Cha yêu Người; tôi ở lại bằng việc giữ lời.",
+   "ap_dung": [
+    "Chọn một lệnh truyền của Chúa và giữ trọn trong ngày.",
+    "Cuối ngày xét lại: hôm nay tôi ở lại hay rời xa tình yêu Chúa?"
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Tình yêu của Thiên Chúa là có thật",
+   "chu_de": "Thiên Chúa yêu ta từ muôn thuở và yêu cả khi ta là tội nhân; tình yêu ấy không vô tác dụng.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,9",
+    "doan": "gospel",
+    "trich": "Thầy cũng yêu mến các con"
+   },
+   "luan_de": "Tình yêu của Chúa không xa vời mà là sức năng động và sự dấn thân của Người để dẫn ta tới sự viên mãn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu từ muôn thuở",
+     "giai_thich": "Thiên Chúa yêu và tạo dựng ta từ hư vô; mọi sự rồi qua đi nhưng con người tồn tại mãi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Như Cha đã yêu mến Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thiên Chúa yêu con và tạo dựng con từ hư vô",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "36df9f136a7555684058287c26183ed702f52f93"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Trong khi mọi sự qua đi thì chính con người tồn tại mãi mãi",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "81ee5a348fc1e25d97fc1f8d94210bfb067b0c4e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hơn tình cha mẹ, kể cả với kẻ thù",
+     "giai_thich": "Không tình yêu nào vượt tình cha mẹ, nhưng Chúa bày tỏ tình yêu với ta ngay khi ta phản bội Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "Nếu các con tuân giữ lệnh Thầy truyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "còn thứ tình yêu nào vượt hơn được tình yêu cha mẹ đối với con cái",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "e8078102b2f2058eb1556c04ff076c66a0cda7bd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Nhưng Thiên Chúa đã bày tỏ tình yêu cho chúng ta ngay khi chúng ta là tội nhân phản bội Ngài",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "c7ae30f07e3b5e08b25dc3c89f2159cfd5bcca50"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng trách Trời",
+     "giai_thich": "Khi nghĩ đến tai họa ta than trách Trời; như cha mẹ nghiêm khắc để rèn luyện, hãy cũng đếm những ngày hạnh phúc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,11",
+       "doan": "gospel",
+       "trich": "để niềm vui của Thầy ở trong các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chúng ta hay nghĩ đến tai bay vạ gió, lụt lội, hạn hán, mất mùa",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "1c282dd4eeec4d217dd9ee85953c345851130c80"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Mối liên hệ của chúng ta đối với Thiên Chúa cũng tương tự phần nào như giữa cha mẹ và con cái",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "bb822e0d196a9373b33da91f7f570bd2f5cf8c2c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/013.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "tại sao lại không đếm những ngày hạnh phúc chúng ta đã được hưởng",
+       "sha256": "13aaa3a9adc0e4c23d2a7b4a3fba6edbdb972301c9ba4517d89f31c23f78d8bf",
+       "bam_dong": "aa368e9dcae7a3f83f2ee80243498bacc80aeb54"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu xa vời thì vô nghĩa",
+     "giai_thich": "Ta tưởng tình yêu Chúa vô tác dụng vì không cảm thấy Người liên đới với ta; nhưng đó là lời cam kết dẫn ta đến sự hoàn thiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Hãy ở lại trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Tình yêu mà Thiên Chúa dành cho chúng ta thì vô tác dụng, không hiện thực",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "691779e076b50ad3f460ede24269eaf325cb20d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chúng ta không cảm thấy Người liên đới với chúng ta trong những cuộc mạo hiểm",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "f802c0a66f75b50264236c502bb81ad746e6cec3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một lời cam kết của Thiên Chúa rằng Người sẽ hướng dẫn chúng ta đến sự hoàn thiện",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "9d4a500916bfb6d150fbfb0f7896efec2bcbbce6"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa Giêsu là bí tích của Thiên Chúa",
+     "giai_thich": "Chính Chúa Giêsu là dấu chỉ của Thiên Chúa; nhờ đức tin, tình yêu và các bí tích ta được đưa vào Người và qua Người vào Thiên Chúa; lời mời của Chúa là sự chờ mong ta khá hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,11",
+       "doan": "gospel",
+       "trich": "niềm vui của các con được trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus himself, in his humanity, is a 'sign' or sacrament of God",
+       "sha256": "3724401d63ae3ddbc1e862453e7fb24c4238dd85c26701f3993d957f9b99013d",
+       "bam_dong": "67bb513d56c14da8a06234d490f8a4305d30521a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "một lời mời gọi, một sự chờ mong của Người để chúng ta khá hơn",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "a2e42b99dd57d3dc7269711a8a20a42ec6593809"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "một sức năng động và một sự dấn thân của Thiên Chúa đối với con người",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "d6cf33a98f502f25e00657b2aa6556abfacd98e9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,7-21: Chúa chọn Phêrô để dân ngoại nghe Tin Mừng, minh chứng tình yêu của Người; Tv 95: tường thuật kỳ công Chúa.",
+   "su_diep": "Tình yêu của Chúa không xa vời mà đang dấn thân với tôi.",
+   "ap_dung": [
+    "Liệt kê ba điều hạnh phúc đã nhận trong tuần để tạ ơn.",
+    "Khi muốn trách Trời, dừng lại cầu nguyện một phút."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Niềm vui của Thầy ở trong các con",
+   "chu_de": "Chúa Giêsu nói điều này để niềm vui của Người ở trong ta và niềm vui của ta được trọn vẹn.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,11",
+    "doan": "gospel",
+    "trich": "Thầy nói với các con điều đó, để niềm vui của Thầy ở trong các con, và niềm vui của các con được trọn vẹn"
+   },
+   "luan_de": "Niềm vui Kitô giáo bắt nguồn từ việc được Cha yêu và yêu Cha; tình yêu mang lại ý nghĩa và bình an.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hãy tươi cười lên, Thiên Chúa yêu thương bạn",
+     "giai_thich": "Tin Mừng như lá thư ngắn gửi ta khi nóng giận hoặc mệt mỏi, nhưng ta thường không thấy hạnh phúc trước mặc khải ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,11",
+       "doan": "gospel",
+       "trich": "niềm vui của các con được trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Hãy tươi cười lên, Thiên Chúa yêu thương bạn",
+       "sha256": "ae5344db28d2a0fe617fbadc6c76cd67e6310b3742e6632eeb0f09c083beb588",
+       "bam_dong": "683e203cc70e0cc00701b7f1a16a943044ca847d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui của Chúa Giêsu",
+     "giai_thich": "Niềm vui của Người là ở trong tình yêu của Cha; niềm vui chính là được yêu và yêu Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,11",
+       "doan": "gospel",
+       "trich": "để niềm vui của Thầy ở trong các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        101,
+        101
+       ],
+       "trich": "Niềm vui của Đức Giêsu, đó là được yêu và yêu Thiên Chúa",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "b3f0f5a49e8285b1bd9ea4920f44a1f29691cc9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        99,
+        99
+       ],
+       "trich": "để anh em được hưởng niềm vui của Thầy",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "1078ae7427e16e2267686bae29c88c64d45ee0b5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui tỏa chiếu xuyên suốt Tin Mừng",
+     "giai_thich": "Từ Giáng sinh đến Phục sinh; niềm vui có tỏ ra từ đời sống tôi không? Sống theo ý Chúa làm sâu thêm sự hiện diện của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,11",
+       "doan": "gospel",
+       "trich": "niềm vui của các con được trọn vẹn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        103,
+        103
+       ],
+       "trich": "Niềm vui tỏa chiếu xuyên suốt Tin Mừng, từ đầu đến cuối",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "5e96b5d5e3969f61fc35b690c58ae59082cd8698"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Living according to the will of God deepens the Lord's presence and love within us",
+       "sha256": "03f011ba2f7256ba2bbb2137b1d9730a12aee23fb97255db5840d84a0887b7f7",
+       "bam_dong": "875c7957b6d77317295caafe9fe2bc862612643e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tình yêu cho cuộc đời ý nghĩa và bình an",
+     "giai_thich": "Tình yêu không chỉ là cảm tính; ở lại trong tình yêu cho cuộc đời ý nghĩa và bình an, và dẫn ta yêu người khác vô vị lợi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "các con sẽ ở trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/055.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Tình yêu không chỉ là trạng thái cảm tính",
+       "sha256": "12178d3071391b6966b5ade713432f4cddf0b75198eeb5acf3da0822b141c5a9",
+       "bam_dong": "a827727d65659ef05a13cd0bbb4c79ecf23da708"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/055.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "tình yêu sẽ làm cho cuộc đời có ý nghĩa và đem lại bình an cho tâm hồn",
+       "sha256": "12178d3071391b6966b5ade713432f4cddf0b75198eeb5acf3da0822b141c5a9",
+       "bam_dong": "7c83cd187a03ec933fcce05c8d503dd2abdf7bfc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/055.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "biết yêu thương người khác",
+       "sha256": "12178d3071391b6966b5ade713432f4cddf0b75198eeb5acf3da0822b141c5a9",
+       "bam_dong": "4fc5898a6f38fd90ab006bf882714d03ad349b18"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,7-21: niềm vui khi dân ngoại tin; Tv 95: hát mừng Chúa.",
+   "su_diep": "Chúa muốn niềm vui của Người ở trong tôi.",
+   "ap_dung": [
+    "Tặng ai đó một nụ cười hôm nay như dấu chỉ Chúa yêu họ.",
+    "Cuối ngày tạ ơn Chúa vì một niềm vui nhỏ."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Yêu thương và vâng phục: điều răn là mái ấm",
+   "chu_de": "Chúa Con yêu Cha bằng cách giữ điều răn; yêu thương thật sự là vâng phục và tôn trọng người khác.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,10",
+    "doan": "gospel",
+    "trich": "Nếu các con tuân giữ lệnh Thầy truyền, các con sẽ ở trong tình yêu của Thầy"
+   },
+   "luan_de": "Điều răn không phải xiềng xích mà là mái ấm bảo vệ tình yêu; học yêu thương là học tôn trọng sự khác biệt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu thương và vâng phục là một",
+     "giai_thich": "Tình yêu thật sẵn sàng hy sinh quan điểm của mình vì người yêu, không vì sợ hay tính toán; sự tuân phục lẫn nhau là tiêu chuẩn tình yêu trưởng thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "cũng như Thầy đã giữ lệnh truyền của Cha Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/009.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "yêu thương thật sự và trọn hảo là sẵn sàng hy sinh quan điểm của mình",
+       "sha256": "5bc80b8821f91c9dd2951262056a2e13febb1351dc66eab1a1f064598c3275a8",
+       "bam_dong": "9741b7e187d23f5152c46cea19700859eb5fb5bd"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Học sống yêu thương, tôn trọng khác biệt",
+     "giai_thich": "Đức Gioan Phaolô II kêu gọi từ bỏ ý thức hệ bạo động; tình yêu đích thực chấp nhận khác biệt, và ta xin một quả tim mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Hãy ở lại trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/009.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Lời kêu gọi của Đức thánh cha tựu trung là một lời kêu gọi học sống yêu thương",
+       "sha256": "5bc80b8821f91c9dd2951262056a2e13febb1351dc66eab1a1f064598c3275a8",
+       "bam_dong": "63bf832fd8aad5aa278c36ea4b2ed5469ddc292d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một tình yêu đích thực đòi hỏi phải chấp nhận và tôn trọng sự khác biệt của người khác",
+       "sha256": "5bc80b8821f91c9dd2951262056a2e13febb1351dc66eab1a1f064598c3275a8",
+       "bam_dong": "073c0ebb8abb183615c2f248d08ab350821926a6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "một quả tim biết yêu thương, biết tôn trọng phẩm giá và tự do của người khác",
+       "sha256": "5bc80b8821f91c9dd2951262056a2e13febb1351dc66eab1a1f064598c3275a8",
+       "bam_dong": "7d7ea085f201d2fcbbb5d7e8819ed4015d0ec4f5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Điều răn như vách rào và bảng chỉ đường",
+     "giai_thich": "Từng thấy điều răn là bắt buộc, nay tôi thấy chúng như bức vách che mưa nắng, bảng chỉ đường giúp tôi không sa ngã.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,10",
+       "doan": "gospel",
+       "trich": "các con sẽ ở trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Tôi nghe nhưng tôi dường như thấy bắt buộc phải thi hành nên không thấy hứng thú lắm",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "1390dcbd4ea1da83a0a26bd5ed97be1021881d5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Song tôi nhìn nó như là một bức vách tường nhà để che mưa che nắng",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "596c7ff8e9b89bce53dc08034fe3e0b825b31eb3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Người như bảng chỉ đường để cho tôi không lạc lối",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "60eb7f422171d86fb0fa9929a0aff33269eeb9d4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời người cha",
+     "giai_thich": "Người kể về người cha mất sớm, luôn muốn con ở gần và biết chọn bạn mà chơi; từ đó hiểu Chúa yêu thương và dạy bảo như cha. Đây là lời chứng cá nhân dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Như Cha đã yêu mến Thầy, Thầy cũng yêu mến các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Cha tôi mất sớm khi tôi lên 14 tuổi",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "6117b036e21213a8055abe9d3054ac10a3311d9c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "cha tôi bảo tôi đừng đi xa nhà và hãy chơi gần ở cha",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "793ea674a91df1ede2eb28209fbc214f0b400c0e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/033.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "cha cũng thương con như vậy",
+       "sha256": "fcd75b5fbb2adecff2bd97dbf3da1fca8ed54ca6dedbebbd3be1430cce6dad2c",
+       "bam_dong": "0f893ccfc68652c9358715216278e3e16320ee4c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giấc mơ của Martin Luther King",
+     "giai_thich": "Ông kiên quyết theo đuổi giấc mơ bất chấp khó khăn, và ước mơ của ông thành của hàng triệu người; xin cho con ở lại trong tình thương của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,9",
+       "doan": "gospel",
+       "trich": "Hãy ở lại trong tình yêu của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/014.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Tôi ước mơ một ngày kia",
+       "sha256": "f1249a40ab0c663fbec704db1194d0e8f7dac52b157776464ef56f4d48682a59",
+       "bam_dong": "ae10c64d621cf1f5548f8492189a44d49e86bfa6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/014.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "ước mơ của ông đã trở thành ước mơ của hàng triệu người trên thế giới",
+       "sha256": "f1249a40ab0c663fbec704db1194d0e8f7dac52b157776464ef56f4d48682a59",
+       "bam_dong": "59434a8a2b31369671451456161fa35d726bb64f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/014.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "xin cho con biết ở lại trong tình thương của Chúa",
+       "sha256": "f1249a40ab0c663fbec704db1194d0e8f7dac52b157776464ef56f4d48682a59",
+       "bam_dong": "1646f4a3e5e35067b9b418b448f57f6511b14364"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 15,7-21: không đặt ách lên cổ môn đồ, nhưng giữ điều cốt yếu; Tv 95: hãy dâng lên Chúa vinh quang.",
+   "su_diep": "Điều răn là mái ấm của tình yêu, không là xiềng xích.",
+   "ap_dung": [
+    "Nhìn lại một điều răn mình thấy nặng nề và xin ơn hiểu nó như mái ấm.",
+    "Tôn trọng một người có quan điểm khác mình."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Công đồng Giêrusalem: chỉ đức tin và ân sủng cứu rỗi",
+   "chu_de": "Sau tranh luận, Phêrô tuyên bố Chúa không phân biệt, Giacôbê đề nghị vài hạn chế vì bác ái.",
+   "loi_chua_nen": {
+    "ref": "Cv 15,9",
+    "doan": "firstReading",
+    "trich": "Người không phân biệt chúng ta với họ, vì dùng đức tin thanh tẩy tâm hồn họ"
+   },
+   "luan_de": "Giáo hội phải chấp nhận tranh luận thẳng thắn và thẩm quyền, mở rộng đón dân ngoại và đối thoại tế nhị.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tranh luận hăng hái rồi Phêrô đứng lên",
+     "giai_thich": "Cuộc tranh luận hăng hái, mỗi bên tin lập trường mình bảo đảm đức tin; Phêrô đứng lên như thủ lãnh, Giáo hội chấp nhận tranh luận thẳng thắng và thẩm quyền.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,7",
+       "doan": "firstReading",
+       "trich": "khi đã cứu xét kỹ càng, Phêrô đứng lên nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Tôi mường tượng ra khung cảnh cuộc tranh luận thật hăng hái",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "72b09005f88828fcdb21d2599c15236542ea0287"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Rõ ràng Người tỏ ra là thủ lãnh Tông đồ đoàn",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "cb85d6c32b7a05836e3942dbf53fdaa12fc9d3f5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Cả cuộc tranh luận thẳng thắng",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "407006081b1e01356bf66af3073ef656be68b410"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "thẩm quyền của hàng giáo phẩm và của Đức Thánh Cha là Đấng quyết định tối hậu",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "325d1c7de0df233bc9316f7552f7818d4c92fc46"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ đức tin và ân sủng mới cứu rỗi",
+     "giai_thich": "Phêrô ám chỉ việc ông Cornêliô trở lại; mọi người đều bình đẳng, không phân biệt Do thái hay lương dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,11",
+       "doan": "firstReading",
+       "trich": "chúng ta được cứu độ cùng một thể thức như họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Giáo Hội vì thế giới của Giáo hội mở rộng đón các lương dân",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "2ec52dcb4ba04a199021d7094c0347319409f8e7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chỉ có đức tin và ân sủng mới cứu rỗi",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "dcaa4a720cf01722ffdb41010e7c03e7e00cac43"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Thiên Chúa không phân biệt chúng ta với họ",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "ec7b63e14d1dc902480f770fda24334647ecf1de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Peter urges that gentiles should be free of the law, for salvation is through Christ",
+       "sha256": "2b75b5233d64fd3ee6afb7d57f9c136416ee21b706a7e090211479b787e7a788",
+       "bam_dong": "5cd6c859878b5f6047b49af013625e33022cca10"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giacôbê và sự tế nhị",
+     "giai_thich": "Khi thần học đã quyết định thì phải sống với nhau; Giacôbê đề nghị kiêng vài điều vì bác ái, sự tế nhị với người khác vượt trên quyền lợi cá nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,19",
+       "doan": "firstReading",
+       "trich": "tôi xét là không nên làm khó dễ các người dân ngoại trở về với Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "nếu vấn đề thần học đã được quyết định",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "4e69f2d8c663bc4e9e99fea70d6bcab0bc4b876f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Sự tế nhị đối với những người khác vượt lện trên những quyền lợi cá nhân",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "68d99fbbc31a1e0c3aa40d531a6e30e38f536b42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "But James urged some restrictions on grounds of charity",
+       "sha256": "51f6829fd7ff4558d1a5fe0d5ebea2f750e2b0dcf644b74caf25cd1664fda3b5",
+       "bam_dong": "49b7726ec615092433c10cea7653ff39ae3222d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "xin giúp con biết lắng nghe quan điểm của người khác",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "f7ec378e4d19c113ef6e510367546ad087398faf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng đóng vai Thiên Chúa",
+     "giai_thich": "Ta được mời loan báo và dẫn người đến Chúa Giêsu chứ không quyết định ai được vào Nước Trời; đừng đặt ách lên cổ người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 15,10",
+       "doan": "firstReading",
+       "trich": "sao anh em thách thức Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We are not called to decide or judge who may enter the Kingdom of heaven",
+       "sha256": "159b5f04b30328464bdc6f2effdeddec1cf7901b110c441cb992fae3e841b7bf",
+       "bam_dong": "71fe0d2effb1e87f1b353f48d14ee1a0a2231a6a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/056.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "sao anh em thách thức Thiên Chúa khi anh em đặt lên cổ các môn đệ cái ách",
+       "sha256": "844e4de376ddbe7fdfaf4f30addf48dae71cbd71eb8cd8c481ff44cc34ea8479",
+       "bam_dong": "93de3c88dcf7320025d573a648b045750caee01d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 15,9-11: ở lại trong tình yêu Chúa là điều cốt yếu, không cần ách của luật; Tv 95: tường thuật kỳ công Chúa giữa chư dân.",
+   "su_diep": "Chúa không phân biệt: ơn cứu độ đến nhờ đức tin và ân sủng.",
+   "ap_dung": [
+    "Lắng nghe người khác ý trước khi phản bác.",
+    "Cầu nguyện cho Giáo hội biết đối thoại và đón nhận mọi người."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4054/loi-chua.json",
+  "sha256": "acf0c97f0482d5410adf092a9a9e048b4bf522564450895eb57794a30c70d529",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 14,
+  "van_tay": "53a65045cadda8eca2ff7927807f57691f65ca3a98d93cc47f970b433d381def"
+ },
+ "van_tay_nguon": "668ac58ec4efcf4803cd0cefe0b67ac77ec06a56b3f7e2f721ed99b44baca51e",
+ "ghi_luc": "2026-12-17T01:47:04.595Z"
+}

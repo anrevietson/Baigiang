@@ -1,0 +1,915 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5113-I-II",
+ "celebrationCode": "5113",
+ "ten_le": "Thứ Tư Tuần XI Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 7 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 6,1-6.16-18 chung; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho các bài đọc này."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ba việc đạo đức: bố thí, cầu nguyện, ăn chay",
+   "chu_de": "Làm việc lành vì Chúa chứ không để người ta thấy.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,1",
+    "doan": "gospel",
+    "trich": "đừng phô trương công đức trước mặt người ta"
+   },
+   "luan_de": "Gợi ý theo mạch: ba cột trụ đời sống đạo, ba mối tương quan, động cơ lệch lạc, Chúa thấy nơi kín nhiệm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ba cột trụ của đời sống đạo",
+     "giai_thich": "Bố thí, cầu nguyện, chay tịnh là ba cột trụ của người Do thái; Chúa Giêsu không tranh luận về chúng mà chỉ khó chịu về động cơ sai lạc.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "ba cột trụ lớn làm cơ sở cho cuộc đời tốt lành",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "ebf1dd80f1434ddba118390993eef3db529761d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ba mối tương quan",
+     "giai_thich": "Bố thí nối ta với người khác, cầu nguyện với Thiên Chúa, ăn chay với chính mình; đó là hình thức bên ngoài bộc lộ điều bên trong.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/006.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Chúng diễn tả ba mối tương quan của con người",
+       "sha256": "7676f8c7c3b1ed3c24a61edcd82a6c46c9c0cc4b117856f1a3c0ae444c236848",
+       "bam_dong": "aa99310f188ceb441aad7c1747499a153b231fb2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bố thí là lời yêu thương gửi đến người khác",
+       "sha256": "7676f8c7c3b1ed3c24a61edcd82a6c46c9c0cc4b117856f1a3c0ae444c236848",
+       "bam_dong": "05550df05fc40d8216ed91f539646b549ca0dbce"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Động cơ làm đổi giá trị việc làm",
+     "giai_thich": "Việc lành chỉ nhằm đem vinh hiển cho mình thì mất phần lớn giá trị; có thể bố thí, cầu nguyện, ăn chay chỉ để được khen.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,2",
+       "doan": "gospel",
+       "trich": "đừng thổi loa báo trước"
+      },
+      {
+       "ref": "Mt 6,5",
+       "doan": "gospel",
+       "trich": "họ đã được thưởng công rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "làm việc lành chỉ nhằm đem vinh hiển cho chính mình thì đã mất đi phần lớn giá trị",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "0cf0f44a187573c406fe6f316c5410f2b92b92cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa Giêsu lên án thái độ phô trương mà Ngài gọi là đạo đức giả",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "1e3937eac013aaf9dead5e15e0ff8b7356013a7f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa thấy nơi kín nhiệm",
+     "giai_thich": "Ba lần Chúa nhắc Cha thấu suốt mọi bí ẩn sẽ thưởng công; điều quan trọng là Chúa thấy, không phải người ta thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,18",
+       "doan": "gospel",
+       "trich": "sẽ trả công cho con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ý chính là “Chúa thấy”, đó mới là điều quan trọng",
+       "sha256": "1378f0ee958d05fa069bfcd4be02bc09235309698e72ef5236d4df6dfe1300b7",
+       "bam_dong": "51c672c652f19c893d0736cd4f0fb2770bd357ab"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,1-6.16-18 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Làm mọi việc đạo đức để đẹp lòng Chúa chứ không để được người đời khen.",
+   "ap_dung": [
+    "Chọn một việc lành làm kín đáo hôm nay.",
+    "Xin ơn ý ngay lành."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Họ đã được thưởng công rồi: phần thưởng đời này và đời sau",
+   "chu_de": "Ai làm để được khen thì đã nhận phần thưởng; phải tìm phần thưởng nơi Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,5",
+    "doan": "gospel",
+    "trich": "họ đã được thưởng công rồi"
+   },
+   "luan_de": "Gợi ý bàn về chữ đã nhận đủ trong tờ biên nhận, hai loại phần thưởng, lời tuyên bố dứt khoát và tay trái tay phải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tờ biên nhận đã trả đủ",
+     "giai_thich": "Cụm từ ba lần xuất hiện là từ thương mại Hi văn nghĩa là đã nhận đủ số phải trả; người được khen khâm phục là xong.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,5",
+       "doan": "gospel",
+       "trich": "họ đã được thưởng công rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chúng đã nhận đủ số tiền phải trả rồi",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "005e171cf0c2c5e771d117df8ff12db23aa325b9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai loại phần thưởng",
+     "giai_thich": "Hoặc được thưởng ngay từ loài người, hoặc chờ phần thưởng đời sau nơi thiên đàng; tìm thưởng đời này rồi sẽ ân hận.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,5",
+       "doan": "gospel",
+       "trich": "họ đã được thưởng công rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "hoặc là được khen thưởng ngay ở hiện tại, từ nơi loài người",
+       "sha256": "1378f0ee958d05fa069bfcd4be02bc09235309698e72ef5236d4df6dfe1300b7",
+       "bam_dong": "db522d8ea323fc1d72ad82289d04978112c60bc0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời tuyên bố dứt khoát",
+     "giai_thich": "Giữa Thiên Chúa và thế gian có cách biệt rõ ràng; tìm giá trị trần gian thì khó vươn tới giá trị đích thực; đó là lời tuyên bố với người chạy theo giá trị trần thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,5",
+       "doan": "gospel",
+       "trich": "họ đã được thưởng công rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/006.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Giữa Thiên Chúa và thế gian đã có một cách biệt rõ ràng",
+       "sha256": "7676f8c7c3b1ed3c24a61edcd82a6c46c9c0cc4b117856f1a3c0ae444c236848",
+       "bam_dong": "f41ca038357bba19cdf94641667db91c729ceba3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng để tay trái biết",
+     "giai_thich": "Tay phải làm việc chính, tay trái gần nhất; nghĩa là kể cả người thân nhất cũng không cần biết để họ ca tụng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,3",
+       "doan": "gospel",
+       "trich": "làm sao đừng để tay trái biết việc tay phải làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tay phải là tay hành động chính, còn tay trái là chủ thể gần gũi nhất",
+       "sha256": "1378f0ee958d05fa069bfcd4be02bc09235309698e72ef5236d4df6dfe1300b7",
+       "bam_dong": "fcf091cce4bd74e2464ffdf61692a4fe7e72d486"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đừng để cho tay trái biết việc tay phải làm",
+       "sha256": "f2794ea9da96255202c269fe75e688d34eac9aa47c80dc86fcaa5b6ba1d348fd",
+       "bam_dong": "14832eb27a09ea8b353b4f2f338afec8a2ff3406"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Việc tầm thường Chúa vẫn thưởng",
+     "giai_thich": "Công việc đời thường người đời cho là tầm thường hoặc không ai biết, Chúa thấu suốt sẽ thưởng; phải nhìn bằng ánh mắt Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,18",
+       "doan": "gospel",
+       "trich": "sẽ trả công cho con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Công việc chỉ có giá trị khi người kitô hữu biết nhìn công việc bằng ánh mắt của Đức Kitô",
+       "sha256": "7676f8c7c3b1ed3c24a61edcd82a6c46c9c0cc4b117856f1a3c0ae444c236848",
+       "bam_dong": "da34522c51a321ff520d012f3b67e00a0e065aff"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,1-6.16-18 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chọn phần thưởng của Chúa thay cho lời khen của người.",
+   "ap_dung": [
+    "Làm một việc không ai biết và đừng kể lại.",
+    "Cảm tạ Chúa vì Ngài thấy mọi việc nhỏ."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Giả hình: tiếng tăm thay cho nhân cách",
+   "chu_de": "Giả hình là diễn viên mang mặt nạ; làm mất nhân cách, ơn Chúa và ảnh hưởng thuộc linh.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,1",
+    "doan": "gospel",
+    "trich": "đừng phô trương công đức trước mặt người ta"
+   },
+   "luan_de": "Gợi ý bàn về nguyên nghĩa Hi lạp của giả hình, hậu quả, ảnh hưởng xấu và bước đầu chiến thắng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giả hình là diễn viên mang mặt nạ",
+     "giai_thich": "Nguyên ngữ Hi lạp là diễn viên mang mặt nạ; người giả hình dùng tôn giáo che giấu tội lỗi và đề cao thành tích.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đạo đức giả hay giả hình theo nguyên ngữ Hi lạp có nghĩa là",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "850f67e6d6ad0586a4af77142f0bdd27dfe27190"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hậu quả: chỉ còn hình thức",
+     "giai_thich": "Việc đạo đức chỉ còn hình thức, thậm chí có người làm bộ cầu nguyện lâu giờ, ăn chay nhiều ngày để lừa gạt người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,5",
+       "doan": "gospel",
+       "trich": "họ đã được thưởng công rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/011.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "các việc đạo đức ấy có thể chỉ có hình thức",
+       "sha256": "95d60b6d3e1d4fbefac268f828cb7b98c295d12d3b4e23321ab944cd56064a67",
+       "bam_dong": "d24b1d587ff002d36db636cf5433892e663fe54d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giả hình gieo ảnh hưởng xấu",
+     "giai_thich": "Người giả hình làm mất ảnh hưởng thuộc linh; những ai kính trọng họ tưởng được giúp mà thực ra bị tổn thương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người giả hình gieo ảnh hưởng xấu",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "200dde4d92de77afefe0d8dc82bb1b444044d5b9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nguy cơ rơi vào giả hình",
+     "giai_thich": "Khi làm việc đạo đức, ta dễ nghĩ mình ngay lành hơn người khác; ước mơ thầm kín được ghi trên bảng vàng giáo xứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,2",
+       "doan": "gospel",
+       "trich": "đừng thổi loa báo trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tuy nhiên, khi biểu dương niềm tin, các Kitô hữu chúng ta dễ rơi vào nguy cơ giả hình",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "0255d9d429ecb3c7048c7b1c45d696f9e5d5c288"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bước đầu chiến thắng giả hình",
+     "giai_thich": "Thành thật với Thiên Chúa trong đời sống riêng tư, vun xới tấm lòng nơi kín nhiệm; khi tiếng tăm quan trọng hơn nhân cách là lúc ta trở thành giả hình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,6",
+       "doan": "gospel",
+       "trich": "hãy vào phòng đóng cửa lại mà cầu xin với Cha con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bước đầu tiên để chiến thắng giả hình là phải thành thật với Thiên Chúa",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "2a239dcc24c71a9de7eb954bd1c8c3b7f7221601"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,1-6.16-18 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Đừng đeo mặt nạ trước Chúa.",
+   "ap_dung": [
+    "Xét xem tôi làm việc đạo đức vì ai.",
+    "Cầu nguyện thật lòng, không rỗng tuếch."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Biểu dương niềm tin: bảng vàng, bảng hiệu và ý ngay lành",
+   "chu_de": "Chúa không cấm biểu dương đức tin, nhưng đòi ý hướng ngay lành; nhìn lại các hình thức khen tặng ở giáo xứ.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,2",
+    "doan": "gospel",
+    "trich": "đừng thổi loa báo trước"
+   },
+   "luan_de": "Gợi ý bàn về bảng vàng sổ vàng, bảng hiệu tranh cử, việc tuyên xưng đức tin cần thiết, cầu nguyện chung hay riêng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bảng vàng, sổ vàng khi xây nhà thờ",
+     "giai_thich": "Các nhà thờ xuống cấp cần sửa chữa và cần tiền; dùng bảng vàng, chuông, pháo hay khắc tên có hợp lời Chúa không?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,2",
+       "doan": "gospel",
+       "trich": "đừng thổi loa báo trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "BẢNG VÀNG hay SỔ VÀNG",
+       "sha256": "f2794ea9da96255202c269fe75e688d34eac9aa47c80dc86fcaa5b6ba1d348fd",
+       "bam_dong": "d8667ab0c405125e2ef289372363630a005887fe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "khắc ghi tên tuổi vào cột nhà thờ hay vào bàn thờ",
+       "sha256": "f2794ea9da96255202c269fe75e688d34eac9aa47c80dc86fcaa5b6ba1d348fd",
+       "bam_dong": "9ae9a1ea2185b9626d70d9e9de328ee21eaea0a3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thói thường muốn được khen",
+     "giai_thich": "Ai cũng thích được đề cao; lời Chúa là dẹp khuynh hướng ấy; tâm thức thường tình làm việc tốt để kể công, như bảng hiệu ghi ơn dân biểu thời tranh cử.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thường thì ai mà lại chẳng thích được đề cao",
+       "sha256": "f2794ea9da96255202c269fe75e688d34eac9aa47c80dc86fcaa5b6ba1d348fd",
+       "bam_dong": "232c85d60d3a3292a5e4edae473e3348ca643846"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/011.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "bảng hiệu ghi ơn dân biểu",
+       "sha256": "95d60b6d3e1d4fbefac268f828cb7b98c295d12d3b4e23321ab944cd56064a67",
+       "bam_dong": "5bc49e1b2a088ce18894bf60fe41be080a52a642"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa không chối bỏ biểu dương tôn giáo",
+     "giai_thich": "Có người lấy lời Chúa để kết án mọi biểu dương; thật ra Chúa không khuyến khích xa lánh sinh hoạt cộng đoàn; đức tin không việc làm là chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nhiều người dựa vào giáo huấn trên đây của Chúa Giêsu để kết án mọi thứ biểu dương tôn giáo",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "40771aa315863eccc9794ac130e2a15eb408dc1a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đức tin không có việc làm là đức tin chết",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "3d7cefa1b16f32a55e62659f0dd1954c9c1b3aa3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện chung hay riêng",
+     "giai_thich": "Chúa không cấm cầu nguyện nơi đông người; điều Chúa nhắm là tấm lòng; đóng cửa lại để mở rộng tâm hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,6",
+       "doan": "gospel",
+       "trich": "hãy vào phòng đóng cửa lại mà cầu xin với Cha con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Dĩ nhiên Chúa không cấm chúng ta cầu nguyện nơi đông người bao giờ",
+       "sha256": "1378f0ee958d05fa069bfcd4be02bc09235309698e72ef5236d4df6dfe1300b7",
+       "bam_dong": "03238749fd790df3c58d675c46e70cca87974700"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Việc đạo đức tự nó có ích nếu ý ngay lành",
+     "giai_thich": "Chúa cảnh giác thứ đạo đức vụ hình thức; việc đạo đức có ích cho bản thân, tha nhân, đáng được Chúa thưởng với ý ngay lành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,18",
+       "doan": "gospel",
+       "trich": "sẽ trả công cho con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu cảnh giác chúng ta đề phòng thứ đạo đức vụ hình thức",
+       "sha256": "95d60b6d3e1d4fbefac268f828cb7b98c295d12d3b4e23321ab944cd56064a67",
+       "bam_dong": "154c5093277c2be93910a8d4fe1fde0bd59283fb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,1-6.16-18 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Biểu dương đức tin để vinh danh Chúa, không để khoe mình.",
+   "ap_dung": [
+    "Xét một hình thức khen tặng ở giáo xứ mình.",
+    "Làm việc đạo đức với ý hướng ngay lành."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hãy để Chúa nhìn ta: kín đáo và khiêm tốn",
+   "chu_de": "Thiên Chúa yêu những người đơn sơ, khiêm tốn, kín đáo; con người thuộc trọn về Chúa và chỉ tìm vinh danh Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,17",
+    "doan": "gospel",
+    "trich": "hãy xức dầu thơm trên đầu và rửa mặt"
+   },
+   "luan_de": "Gợi ý bàn về hai cách nhìn: người nhìn và Chúa nhìn; ăn chay không làm bộ; con người được dựng cho Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hãy nhìn tôi đây",
+     "giai_thich": "Ta thích người khác thấy việc tốt mình làm; ta rất tinh nhận ra người khoe nhưng ít nhận ra chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,1",
+       "doan": "gospel",
+       "trich": "đừng phô trương công đức trước mặt người ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ta thích cho người khác nhìn thấy việc tốt ta làm",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "0207678b9cfd92d5fd67a52486db82f251d5db57"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi người khác có dựng ý khoe khoang",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "821b8b7cd77af3d0debc0a4fdcca8756856030e1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Trong một tuần ta đã xin khen bao lần",
+     "giai_thich": "Nhớ lại chỉ trong một tuần, biết bao lần ta làm để được khen dễ thương, quảng đại; nhiều hơn ta tưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,2",
+       "doan": "gospel",
+       "trich": "đừng thổi loa báo trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "biết bao lần ta đã làm hết sức để cho người ta khen ta là dễ thương",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "f4ec52cbbe210380e4989212efc53561cc068708"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Bố thí không khua chiêng đánh trống",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "ae9b1f66ffa1490131ed718844686d8e86ba1fad"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa yêu người kín đáo",
+     "giai_thich": "Chúa yêu người đơn sơ, khiêm tốn, kín đáo; kẻ thích làm ngôi sao nhỏ là kiêu ngạo; Chúa chỉ đoái nhìn người không tìm cách làm người ta nhìn mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,6",
+       "doan": "gospel",
+       "trich": "hãy vào phòng đóng cửa lại mà cầu xin với Cha con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa yêu thích những con người đơn sơ, khiêm tốn và kín đáo",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "4b99e8d7626f5e2b967191880e000558e219eabe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thiên Chúa chỉ đoái nhìn và xót thương những ai không tìm cách",
+       "sha256": "ba9bb3782e39cf7e3cdcf81d3c14ac2c8f2daf53c39b64c04f7fd3dc219fd17c",
+       "bam_dong": "be59c9122cdf48e8ebd89dcc2268cc022a8e4646"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ăn chay không làm bộ",
+     "giai_thich": "Ăn chay để làm gì và vì mục đích gì; đừng nhăn nhó cho người khác biết mình nhịn đói; xức dầu thơm là đừng hiểu nghĩa đen; Chúa biết rồi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,17",
+       "doan": "gospel",
+       "trich": "hãy xức dầu thơm trên đầu và rửa mặt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúng ta nhớ nguyên tắc này",
+       "sha256": "1378f0ee958d05fa069bfcd4be02bc09235309698e72ef5236d4df6dfe1300b7",
+       "bam_dong": "812afb94e3df0e0be4a9095de79b21767f53e227"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/002.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Còn anh, khi ăn chay, nên rửa mặt cho sạch",
+       "sha256": "b11d65c9b5fff70cbf892963ca15085c41fd5c8feebeb1912187731ca864e967",
+       "bam_dong": "9967775331d54cdfa4c329dc5833378628584f10"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Con người được dựng cho Thiên Chúa",
+     "giai_thich": "Con người thuộc trọn về Ngài; cơn cám dỗ nguyên tổ muốn gạt Chúa ra khỏi đời sống; Chúa Giêsu đưa ta về chân lý ấy bằng vâng phục cho đến chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,18",
+       "doan": "gospel",
+       "trich": "sẽ trả công cho con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "con người được tạo dựng cho Thiên Chúa để thuộc trọn về Ngài",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "dc1f10e8f4d54c53f442fc8c99c9c68049681b5c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa Giêsu đã đến để đưa con người trở về với chân lý nguyên thủy",
+       "sha256": "554d12b5c95ec8d17a4684d071548ffe098774142432e289521bd919fe434765",
+       "bam_dong": "77a6e74ecf5cdb5eb206109fbf626b70ec1c8c65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5113-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nguyện  danh Cha cả sáng",
+       "sha256": "f2794ea9da96255202c269fe75e688d34eac9aa47c80dc86fcaa5b6ba1d348fd",
+       "bam_dong": "71f21b50dd4f64a040ac63b1ed366a7bebe2b634"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 6,1-6.16-18 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 9,6-11; năm II: 2 V 2,1.6-14) nhưng kho không có bài giảng riêng cho hai bài đọc này, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Sống để Chúa nhìn, đừng sống để người ta nhìn.",
+   "ap_dung": [
+    "Xin ơn khiêm tốn và kín đáo.",
+    "Dâng mọi việc để danh Cha cả sáng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5113-I-II/loi-chua.json",
+  "sha256": "f255a7cccbbc43865890c2b45def71c00c01cc28a0a01434665fabd3d8c0666d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 7,
+  "so_doc_lap": 7,
+  "van_tay": "ee781128867ec699a2e066fc5806ec60cb828ff1800d6233e4aa9e7c73656a72"
+ },
+ "van_tay_nguon": "3ebfe6a17c9e669ba2e23d35bb161561050f5e67a2abbef5860f9a0e1604c0ea",
+ "ghi_luc": "2026-12-18T04:18:03.418Z"
+}

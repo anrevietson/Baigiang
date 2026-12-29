@@ -1,0 +1,635 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5261-I-II",
+ "celebrationCode": "5261",
+ "ten_le": "Thứ Hai tuần XXVI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Bài đọc I năm II (G 1) không có bài giảng nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5261-I-II/034.md",
+   "dong": [
+    35,
+    73
+   ],
+   "ly_do": "Phần \"Thứ Ba\" (G 3; Dcr 8,20-23) thuộc ngày khác."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ai lớn nhất? Trở nên bé nhỏ để phục vụ",
+   "chu_de": "Chúa Giê-su lật ngược thang giá trị của các môn đệ đang mơ làm lớn.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 48",
+    "doan": "gospel",
+    "trich": "Vì kẻ nào bé nhỏ nhất trong tất cả các con, đó là người cao trọng nhất"
+   },
+   "luan_de": "Cao trọng trong Nước Chúa không đo bằng quyền hành mà bằng lòng khiêm tốn phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngay bên Thầy, các môn đệ vẫn bận tâm ai hơn ai.",
+     "giai_thich": "Tham vọng ấy có nơi mỗi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 46",
+       "doan": "gospel",
+       "trich": "ai trong các ông sẽ là người cao trọng nhất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đoạn Phúc âm nầy cho thấy",
+       "sha256": "6d0a039c8f88859f5dbc55e391d1588104beaf728fe40d9ad2c78514b891d333",
+       "bam_dong": "763276c7809ba9bcf7bf75bc698af51adf606e41"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/034.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tôi có thể lợi dụng sự kiện trên để kiểm soát",
+       "sha256": "03db7f7ff0be61a9aa5857443c1be6cc4487ed29e7ee91323dc969d0cccb35d7",
+       "bam_dong": "cf40d8841c89e1959b87438a8f25af763938e856"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bé nhỏ không phải ngây thơ mà là nhận mình yếu và cậy vào Chúa.",
+     "giai_thich": "Sống đúng sự thật về mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Theo Tin Mừng của Thánh Mathêu",
+       "sha256": "6d0a039c8f88859f5dbc55e391d1588104beaf728fe40d9ad2c78514b891d333",
+       "bam_dong": "e96869df3b26d31c71d86fe2b1aeb659a49d2fcf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Một em bé đứng trước người lớn",
+       "sha256": "fbe3f483945a1e4b052c93b0288ba47c5cdd786ff86bc3415843d4737ebfaa86",
+       "bam_dong": "4997b8722ff932b57a6a1c5ed837b708f2f10431"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ai đang ở vị trí đứng đầu thì làm lớn bằng cách phục vụ.",
+     "giai_thich": "Quyền bính là trách nhiệm.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/033.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nếu con đang “làm nhỏ”",
+       "sha256": "27f1e754c0af649fa3515c1f8c0faceeca20c2561adffd404e829b01fe06276d",
+       "bam_dong": "46f7816aefcb9d0c3d0e83a27f70ca340d16af8b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Còn lời nào ngược đời",
+       "sha256": "c5c8b62b8eb5c812c954485400da192014f640f5460e251e50c6ffc4d3df5309",
+       "bam_dong": "6e952529faa6b29f6a7e09889ded97a38a7dafa2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chính Chúa đã đi con đường ấy trước khi dạy ta.",
+     "giai_thich": "Nhìn Người mới đủ sức bước theo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/001.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Giêsu muốn trở nên bé nhỏ như một em bé",
+       "sha256": "6d0a039c8f88859f5dbc55e391d1588104beaf728fe40d9ad2c78514b891d333",
+       "bam_dong": "1c62a36c3ef5abc4df56dd93be9ba2d1d9fee2c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/034.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Điều cao trọng, không phải là thống trị",
+       "sha256": "03db7f7ff0be61a9aa5857443c1be6cc4487ed29e7ee91323dc969d0cccb35d7",
+       "bam_dong": "456851398a227f5ceb20bf70ced1db8fb89630cb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chúa vừa loan báo cuộc Thương Khó thì môn đệ lại tranh ngôi; bé nhỏ là đường của Đấng chịu nạn.",
+   "su_diep": "Muốn lớn trước mặt Chúa thì cúi xuống phục vụ.",
+   "ap_dung": [
+    "Nhận một việc thầm lặng không ai khen.",
+    "Để người khác được nói trước và được ghi công."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đón một trẻ nhỏ vì danh Thầy là đón chính Thầy",
+   "chu_de": "Cách ta tiếp người bé mọn là cách ta tiếp Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 48",
+    "doan": "gospel",
+    "trich": "Hễ ai đón nhận trẻ nhỏ này vì danh Thầy, tức là đón nhận Thầy"
+   },
+   "luan_de": "Chúa Giê-su tự đồng hóa với người không có địa vị, nên đức tin đi qua cánh cửa tiếp đón.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trẻ nhỏ đại diện cho mọi người thấp cổ bé miệng.",
+     "giai_thich": "Người không đem lại lợi gì cho ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/021.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:46-50) In today",
+       "sha256": "e6fa17f7402b84d77c8813d2d019e46475d257d0afd7de892622a8775b4c695b",
+       "bam_dong": "0d93bae98379851c4261ee6776fa812b4f58777d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người liền đem một em nhỏ đặt bên cạnh mình mà",
+       "sha256": "c5c8b62b8eb5c812c954485400da192014f640f5460e251e50c6ffc4d3df5309",
+       "bam_dong": "9c9a9a57eb9c78791017cb7faf2e289b725756db"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta thường niềm nở với người có lợi và xua người làm phiền.",
+     "giai_thich": "Xét lại thái độ trong nhà và trong xứ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/033.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "4. Về thái độ đón tiếp",
+       "sha256": "27f1e754c0af649fa3515c1f8c0faceeca20c2561adffd404e829b01fe06276d",
+       "bam_dong": "aa2334a0f2eba7d53de25b4bd01631d9309286b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/033.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Câu nói ngây thơ của đứa trẻ",
+       "sha256": "27f1e754c0af649fa3515c1f8c0faceeca20c2561adffd404e829b01fe06276d",
+       "bam_dong": "5bc2f20eab829b0626e5d5ff994cc8277e18ea99"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thấy Chúa nơi người nghèo làm việc phục vụ trở thành lời chứng.",
+     "giai_thich": "Mẹ Têrêxa và các nữ tu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Trong một bài nói chuyện, Mẹ Têrêxa",
+       "sha256": "b1df37bdb7561f92fbbec00226f29c4daf6e137b7dfa561933cae7cecd642e12",
+       "bam_dong": "472ae5c24c54e7ab8e32953478971f397d870df3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Một ký giả đã hỏi Mẹ",
+       "sha256": "b1df37bdb7561f92fbbec00226f29c4daf6e137b7dfa561933cae7cecd642e12",
+       "bam_dong": "a9c2e332a2f7212292a3018516bb3dc69f83cda1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón tiếp kẻ bé mọn là nét làm nên Hội Thánh.",
+     "giai_thich": "Chúa tiếp tục sống trong cộng đoàn biết đón.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Danh Chúa Giêsu không những có sức mạnh chữa lành",
+       "sha256": "75391d8a4aa31217b578275fdf6cc35e0b53a9547afef3c29bd0c0d75a6c868f",
+       "bam_dong": "973d4b35c4595713a2df4e93ea33ca4870184cf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:46-50).",
+       "sha256": "abf7e2d9489f7d9b56c5dc402f608bd651c6fead56eb67e33ace7b6e9ee7e81d",
+       "bam_dong": "af2e5de5d419c2ef4f1db3ca417f509bee18f085"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câu trả lời cho cuộc tranh ngôi là một em nhỏ được đặt bên cạnh Chúa.",
+   "su_diep": "Chỗ cạnh Chúa dành cho người bé nhất, ta hãy dành giờ cho họ.",
+   "ap_dung": [
+    "Lắng nghe một đứa trẻ mà không gạt đi.",
+    "Thăm một người già hay người bị bỏ quên."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chớ ngăn cản: không ai độc quyền làm điều thiện nhân danh Chúa",
+   "chu_de": "Chúa Giê-su sửa óc phe nhóm của Gioan.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 50",
+    "doan": "gospel",
+    "trich": "ai không chống nghịch các con, tức là thuận với các con"
+   },
+   "luan_de": "Danh Chúa là để phục vụ, không phải đặc quyền của một nhóm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gioan ngăn một người chỉ vì người ấy không cùng nhóm.",
+     "giai_thich": "Ta cũng hay xét theo phe.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 49",
+       "doan": "gospel",
+       "trich": "chúng con đã ngăn cản nó, vì nó không theo Thầy cùng với chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/033.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "5. Thuận và nghịch : nhân danh",
+       "sha256": "27f1e754c0af649fa3515c1f8c0faceeca20c2561adffd404e829b01fe06276d",
+       "bam_dong": "5206128683dc22843e6d6ceb85852133538b744d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/034.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Tinh thần chuộng uy quyền",
+       "sha256": "03db7f7ff0be61a9aa5857443c1be6cc4487ed29e7ee91323dc969d0cccb35d7",
+       "bam_dong": "5391eab64edac83ec034173c655f6d4dcf601a06"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quyền năng Chúa hoạt động rộng hơn khuôn khổ ta vạch.",
+     "giai_thich": "Vui khi người khác làm được việc tốt.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Gospel (Lk 9:46-50).",
+       "sha256": "72d328c85c1746e14bcd135048bb306509a7720d65d0101ad93085ffcc7bf17f",
+       "bam_dong": "979ee7380bdd5d0366c21f661f2f123d5b9732aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong Tin mừng hôm nay, thánh Luca cũng ghi lại",
+       "sha256": "75391d8a4aa31217b578275fdf6cc35e0b53a9547afef3c29bd0c0d75a6c868f",
+       "bam_dong": "16f195cfbb64138d5a00f954ad788ec2810b15c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Danh Giê-su không phải bùa chú mà là tương quan với một Đấng đang sống.",
+     "giai_thich": "Kêu danh Người là thuộc về Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngày nay, Giáo hội cũng nhân Danh Chúa",
+       "sha256": "4b83f1da8e6eaf56c84b84d5fa4f1525cda0f7b12932d45bae676a20c17b81d7",
+       "bam_dong": "9feb17393b88b88a2ca3f356aac71ce9c002698f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Xét cho cùng, niềm tin của chúng ta",
+       "sha256": "4b83f1da8e6eaf56c84b84d5fa4f1525cda0f7b12932d45bae676a20c17b81d7",
+       "bam_dong": "bf68eb3fbb692cec8ac7cafca7a79fddcb21bd20"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mang danh Chúa mà sống ngược tinh thần Người mới là điều đáng sợ hơn người ngoài nhóm.",
+     "giai_thich": "Xét mình trước khi ngăn người khác.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/006.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nhưng Danh Giêsu cũng có thể bị lạm dụng",
+       "sha256": "bded3d012e1c20d7bcad7b34d0649c82fb4374474d5475472b0a9c8f6aa5736d",
+       "bam_dong": "e16ee654dcd69077f01ba01da0ee70e8c1f3fa65"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta thường nói đến tội kêu tên Chúa vô cớ",
+       "sha256": "75391d8a4aa31217b578275fdf6cc35e0b53a9547afef3c29bd0c0d75a6c868f",
+       "bam_dong": "1cfad11989db11d99121918e685fadab92c59dcc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sau bài học bé nhỏ, chuyện Gioan cho thấy óc phe nhóm cũng là một kiểu muốn làm lớn.",
+   "su_diep": "Hãy coi người làm điều thiện là bạn đồng hành.",
+   "ap_dung": [
+    "Cộng tác với một nhóm khác trong việc bác ái.",
+    "Bỏ một lời phê phán người không cùng phe."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Chúa trở về ngự giữa Giêrusalem: hy vọng cho một số sót mệt mỏi",
+   "chu_de": "Lời hứa qua ngôn sứ Da-ca-ri-a cho dân vừa hồi hương.",
+   "loi_chua_nen": {
+    "ref": "Dcr 8, 3",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ta trở về Sion, và sẽ ngự giữa Giêrusalem"
+   },
+   "luan_de": "Khi dân đã mất hết và đang chán nản, Chúa hứa chính Người sẽ về ở với họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa vang lên lúc người hồi hương đang vất vả dựng lại đền thờ.",
+     "giai_thich": "Chúa nói với người đang mỏi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Năm 538 trước Công nguyên",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "9ee029d956d933ebaaa2b68e272a1e8c424b1cb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đấy là một viễn tượng hết sức huy hoàng",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "0821aed2fb2779717a1fd028ca927f98f6a9e395"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa trung tín nên sẽ về, và dân lại được làm dân của Người.",
+     "giai_thich": "Giao ước được nhắc lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Dcr 8, 8",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúng sẽ là dân Ta và Ta sẽ là Thiên Chúa của chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa là đấng tín thành",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "eea9379231486d1dd0adfb16c791e8c71e94389d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa cũng là Đấng Thánh",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "9591e1b058c7b342cb5e7372dbedf499d0195a97"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời sấm chỉ trọn vẹn khi Ngôi Lời đến ở giữa loài người.",
+     "giai_thich": "Đức Giê-su là đền thờ mới.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Từ khi ấy, đức Giêsu là đền thờ mới",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "dcc0de8fa8044468fa3fac00ab02a90c93303ca5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tuy nhiên, đến khi nào lời sấm",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "70bff70cda966d812bdc5a2337f3e1797d768bde"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phúc lành ấy dành cho dân bé nhỏ biết quay về, nên ta đừng ngại nhận mình yếu.",
+     "giai_thich": "Nối với lời Chúa về kẻ bé nhất.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Thiên Chúa tuyên bố những điều rất phấn khởi",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "59b6d1df503de0f769142ce0315527719d64a683"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5261-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thánh lễ chúng ta sắp tiếp tục cử hành",
+       "sha256": "9ea9a412a68c55b7a208d087d2a0d919fa76bc941cbc5c6351d765fef90ab827",
+       "bam_dong": "92118a8b975794282230f98156cbf9cb58d2b7f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Số sót yếu thế của Da-ca-ri-a và trẻ nhỏ trong Tin Mừng cùng cho thấy Chúa ở với người bé mọn.",
+   "su_diep": "Chúa không bỏ dân đang đổ nát; Người đến ở cùng.",
+   "ap_dung": [
+    "Trao cho Chúa một điều đang làm ta nản.",
+    "Nâng đỡ một người vừa phải làm lại từ đầu."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5261-I-II/loi-chua.json",
+  "sha256": "a46667e0735cdc7ba400e9ec555c0adb73bc63200d80895334a203a41fc6031a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 13,
+  "so_doc_lap": 13,
+  "van_tay": "8374d25b728caa37f1378bf50196bb035f03b8720aec1d8da489f259cc9b6795"
+ },
+ "van_tay_nguon": "6f4fed811db048b5168b692f1bae10573e4180bd16f280bdab6d6ba4d3ac6f5c",
+ "ghi_luc": "2026-12-20T10:25:50.941Z"
+}

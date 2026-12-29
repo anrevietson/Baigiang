@@ -1,0 +1,1079 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5106-I-II",
+ "celebrationCode": "5106",
+ "ten_le": "Thứ Bảy Tuần X Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 16 bài của thư mục (10 bài tiếng Việt độc lập; các bài tiếng Anh một dòng và bản trùng không dùng; phần Thứ Hai tuần XI trong bài 034 không dùng) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mt 5,33-37 chung; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21) nhưng kho không có bài giảng tiếng Việt riêng cho các bài đọc này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5106-I-II/030.md",
+   "ly_do": "Tiếng Anh một dòng về Bài đọc I năm I, quá ngắn"
+  },
+  {
+   "duong_dan": "5106-I-II/031.md",
+   "ly_do": "Tiếng Anh một dòng"
+  },
+  {
+   "duong_dan": "5106-I-II/033.md",
+   "ly_do": "Trùng một phần 76% với 012.md"
+  },
+  {
+   "duong_dan": "5106-I-II/035.md",
+   "ly_do": "Trùng 86% với 005.md"
+  },
+  {
+   "duong_dan": "5106-I-II/037.md",
+   "ly_do": "Trùng 81% với 012.md"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa kiện toàn luật phụng sự Thiên Chúa: đừng thề",
+   "chu_de": "Sau luật xã hội và gia đình, Chúa kiện toàn luật phụng sự Thiên Chúa: lời nói của con người đáng tin tự nó.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,33",
+    "doan": "gospel",
+    "trich": "nhưng hãy giữ lời ngươi đã thề với Chúa"
+   },
+   "luan_de": "Gợi ý theo mạch: vị trí đoạn Tin Mừng, luật cũ và điệp khúc Còn Thầy bảo, nội tâm hóa luật, lấy tạo vật mà thề cũng là lấy Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vị trí trong bài giảng trên núi",
+     "giai_thich": "Chúa kiện toàn luật về đời sống xã hội (cấm giết người), gia đình (ngoại tình, ly dị), rồi luật phụng sự Thiên Chúa (cấm thề gian nói dối).",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,33",
+       "doan": "gospel",
+       "trich": "nhưng hãy giữ lời ngươi đã thề với Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức Giê-su kiện toàn luật phụng sự Thiên Chúa",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "a4433fa14a00f0088cd5abe0f172e69e5c6682fa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cấm thề gian nói dối để kiện toàn điều răn thứ hai và thứ bảy",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "c13781373ed324f25e8af9121a441ed62afa2cc9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điệp khúc Còn Thầy, Thầy bảo",
+     "giai_thich": "Điệp khúc nói lên sức mạnh đổi mới và quyền tối thượng của Đức Giêsu; luật cũ đã giúp người nói sự thật bằng cách cấm thề gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,34",
+       "doan": "gospel",
+       "trich": "đừng lấy trời mà thề, vì là ngai của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/034.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Điệp khúc này cứ được lặp đi lặp lại, để nói lên sức mạnh đổi mới của Tin Mừng",
+       "sha256": "8dc7a48190ec267863c403ef7507b08b5292a67c86338dcaa1be1f61662d85f9",
+       "bam_dong": "12c4159b547054ce0903ee147b10a0a0672d668b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/034.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Luật cũ cũng đã quan tâm giúp đỡ còn người nói sự thật",
+       "sha256": "8dc7a48190ec267863c403ef7507b08b5292a67c86338dcaa1be1f61662d85f9",
+       "bam_dong": "4e0ea8bd2041271b11c8fa46c6e4db3c952ea556"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thề bằng tạo vật cũng là thề bằng Chúa",
+     "giai_thich": "Luật cũ cấm thề gian và cho thề nhưng chỉ chú trọng lời thề nhân danh Chúa; Chúa nói trời, đất, Giêrusalem, đầu đều thuộc về Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,34",
+       "doan": "gospel",
+       "trich": "đừng lấy trời mà thề, vì là ngai của Thiên Chúa"
+      },
+      {
+       "ref": "Mt 5,36",
+       "doan": "gospel",
+       "trich": "vì con không thể làm cho một sợi tóc ra trắng hoặc ra đen được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Luật cũ cấm thề gian (Lv 19,12) và như vậy là cho thề",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "8933ef0f0a0082e099d2d2b960dbde5cc3e19ce1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "khi người ta thề nhân danh một tạo vật nào đó, thì cũng là lấy tên Chúa mà thề",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "6365762c7351402b20c4b546b0d5546ce3c3a5b1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nội tâm hóa để phục hồi giá trị của lời nói",
+     "giai_thich": "Đức Giêsu giữ lại tinh thần của Luật và kiện toàn bằng nội tâm hóa: luôn nói sự thật nên thề thốt là vô ích, lời nói tự nó có giá trị.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/034.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đức Giêsu chỉ giữ lại tinh thần của Luật, và kiện toàn Luật",
+       "sha256": "8dc7a48190ec267863c403ef7507b08b5292a67c86338dcaa1be1f61662d85f9",
+       "bam_dong": "30e8fa1d8580570b6680056315d30a352dc6c9c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/034.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức Giêsu muốn phục hồi giá trị cho lời nói của con người",
+       "sha256": "8dc7a48190ec267863c403ef7507b08b5292a67c86338dcaa1be1f61662d85f9",
+       "bam_dong": "1116d496b9fcb5f3fbea05b222bee1d22d15510d"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,33-37 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21): năm I trong kho chỉ có một chú thích tiếng Anh một dòng, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chúa trả lại cho lời nói của con người giá trị đích thực.",
+   "ap_dung": [
+    "Xét xem lời nói của tôi có đáng tin không cần thề.",
+    "Xin Chúa dạy tôi giữ lời đã hứa."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lời thề trong Cựu Ước và lý do Chúa cấm thề",
+   "chu_de": "Lời thề từng là điều tốt trong Cựu Ước nhưng bị lạm dụng; Chúa muốn cuộc sống không còn khu vực nào ngoài Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,34",
+    "doan": "gospel",
+    "trich": "đừng lấy trời mà thề, vì là ngai của Thiên Chúa"
+   },
+   "luan_de": "Gợi ý theo bối cảnh Do Thái: người Do Thái nhấn mạnh nói thật, lạm dụng lời thề, Thiên Chúa ở khắp nơi, uy tín từ cuộc sống, ngoại lệ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người Do Thái đề cao sự thật",
+     "giai_thich": "Các giáo sư Do Thái nhấn mạnh phải nói thật; lời thề trong Cựu Ước dùng để kết ước và bảo đảm lời hứa, nhưng sau lưu đày bị lạm dụng thành thề gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,33",
+       "doan": "gospel",
+       "trich": "nhưng hãy giữ lời ngươi đã thề với Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Các giáo sư Do thái luôn luôn nhắn mạnh đến sự bắt buộc phải nói thật",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "022e21cb73fed60ec387c749d4099cd6f2c2a384"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/010.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Trong Cựu ước, người ta trao đổi lời thề với nhau",
+       "sha256": "3db2bb37826a23b493f8c783aee048f562c17ec5331510755a52aadcb1877a00",
+       "bam_dong": "bbf1237b26484253fbeba89d3b48343ddf8ed1c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai lạm dụng thời Chúa Giêsu",
+     "giai_thich": "Thề bừa bãi vô ý thức; và chia lời thề làm hai hạng, nhân danh Chúa thì phải giữ, chỉ trời chỉ đất thì được bỏ qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,34",
+       "doan": "gospel",
+       "trich": "đừng lấy trời mà thề, vì là ngai của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Danh thánh phải dành giữ cho các việc thánh",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "9a1c5dbf6e949e475aed30859c72b8236382e547"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người Do thái chia lời thề làm hai hạng",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "7359aae20fa49c5579da1cf3d2aae0e5a4e2b31c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cuộc sống không chia khu vực",
+     "giai_thich": "Thiên Chúa không chỉ có mặt ở vài lãnh vực; Ngài hiện diện nơi căn nguyên mọi lời ta nói, không có tiêu chuẩn riêng cho nhà thờ và cho kinh doanh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,36",
+       "doan": "gospel",
+       "trich": "vì con không thể làm cho một sợi tóc ra trắng hoặc ra đen được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Cuộc sống không thể chia thành nhiều khu vực mà Thiên Chúa chỉ có thể dự vào một số",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "7955c34ae7de619ab8bb3c75a9ba09bbee6f9d93"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Thiên Chúa hiện diện nơi căn nguyên của mọi lời ta nói",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "34ffc3d5552c9e60b5eae31c5957b97a83d8b6af"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Uy tín đến từ chính con người",
+     "giai_thich": "Điều tốt nhất là không cần thề để bảo đảm điều mình nói; Chúa trả lại cho con người giá trị của lời nói, đó là vinh dự.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Điều tốt nhất là một người không cần phải thề mới bảo đảm được điều mình nói là thật",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "d62d8aa6f762628a7fd8e00dbf3a6b15fe7ab868"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Đức Giê-su muốn trả lại cho con người giá trị đích thực của lời nói",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "50e76f873f7c4e1d5e928b9df8dd455b4c3bba10"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Có ngoại lệ không?",
+     "giai_thich": "Thánh Phaolô cũng thề, Chúa không phản đối khi thượng tế bắt thề; lời thề cần chỉ vì thế gian gian ác; Chúa cấm lời thề phục vụ lợi ích trần thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Có những hoàn cảnh chính thánh Phaolô cũng thề",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "39cb1fb699bf559662828175a6bb42fe2e86fc9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lời thề cần chỉ vì sự gian ác của thế gian",
+       "sha256": "2204c976f516a1046dbdbd24a3f7b90683750aa37b7d432e8631b70dfe602f23",
+       "bam_dong": "c31ca7d22d071ed821d9d7b3d65b6b4957fb8e07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Chúa Giê-su không chấp nhận thứ lời thề để phục vụ những tương quan loại này",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "f716327b120e01cb6bd29880f59966d72b101049"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,33-37 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21): năm I trong kho chỉ có một chú thích tiếng Anh một dòng, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Ước gì không còn cần lời thề vì mọi người đều chân thật.",
+   "ap_dung": [
+    "Biến nơi tôi sống thành nơi lời nói đáng tin.",
+    "Cầu nguyện cho xã hội bớt dối trá."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Có thì nói có, không thì nói không",
+   "chu_de": "Thề là dấu có gian dối; Chúa dạy thành thật đến mức không cần thề, trong một xã hội dối trá đã thành luật sống.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,37",
+    "doan": "gospel",
+    "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+   },
+   "luan_de": "Gợi ý bàn về sống thật: thề vì không tin nhau, xã hội đồ giả, nhìn lại mình, vun trồng sự thật, và biết nghe phê bình thành thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thề là dấu có gian dối",
+     "giai_thich": "Nếu không gian dối thì không cần thề; thề là tự vệ, che dấu sự thiếu tin tưởng; thề nghĩa là không tin giá trị lời nói của người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/005.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Thề là dấu có điều gian dối, vì nếu không có gian dối, thì không cần thề",
+       "sha256": "5e89952c272c55a3c834505dec9c9c994025b01775fdb668d8bc32677a2a8abf",
+       "bam_dong": "b933bfeaa4684e1b3425736467829d81598ed4e6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lời thề là một phương thế để tự vệ",
+       "sha256": "5486f681c7b25a000918cce2f45aadef8f242cdee8fe465ffc9c55714db9ba5a",
+       "bam_dong": "e6569cddfb6909542f5d73f9a5c7b0d18a7ec250"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xã hội đồ giả và dối trá thành luật sống",
+     "giai_thich": "Đồ dổm, lời lừa gạt, chữ tín bị xem nhẹ; có người nói thật thà thì thiệt thòi; sống thành thật phải can đảm và chịu thiệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/001.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Xã hội hôm nay đang sống với mọi thứ đồ giả, đồ dổm",
+       "sha256": "e3986d2d2e0630f08dd3858f831cf3aae1b951bc49fc56cd200d3f46f2ca44d4",
+       "bam_dong": "f7034300ea1f8c5e159b8ec6e4fc20a6003d35d4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Trong một xã hội mà dối trá lừa đảo đã trở thành luật sống",
+       "sha256": "9c27cad2243dcf33500651ee2d2d27a8159894667a0eb63a748eef9c33df5352",
+       "bam_dong": "b54f1ab02dd001244ecf41ce0cc2157f40824e57"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn vào mình",
+     "giai_thich": "Ta thấy người khác dối trá, nhưng cũng cần nhìn mình: nói nửa vời, lấp lửng, thêm thắt, bịa chuyện, quanh co.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Ta có cảm tưởng như chung quanh ta mọi người đều dối trá cả",
+       "sha256": "25a052e849f5314a9229550dd20f69cbbbe168b6f00a1b8e1dcabd040e655ccf",
+       "bam_dong": "5c0b8f24eae272925607292ed26aeb7546fe0332"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiết tưởng cũng nên nhìn vào mình một chút",
+       "sha256": "25a052e849f5314a9229550dd20f69cbbbe168b6f00a1b8e1dcabd040e655ccf",
+       "bam_dong": "8be87872487e84f749b98ccb2f00933e7b035d5b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vun trồng sự thật",
+     "giai_thich": "Chúa yêu cầu nói có hay không rõ ràng dứt khoát; phải tập ngay từ bây giờ; sự thành thật đem lại uy tín.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Giêsu yêu cầu ta vun trồng sự thật",
+       "sha256": "25a052e849f5314a9229550dd20f69cbbbe168b6f00a1b8e1dcabd040e655ccf",
+       "bam_dong": "f22f4367eb66f3bc268cb7dda009303c0df0c1df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Sự thành thật sẽ đem đến uy tín, chứ khỏi phải thề",
+       "sha256": "e3986d2d2e0630f08dd3858f831cf3aae1b951bc49fc56cd200d3f46f2ca44d4",
+       "bam_dong": "e00f09a0cf34d478acba06ede42583e04373c511"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Biết nghe lời phê bình thành thật",
+     "giai_thich": "Nhà vua cứu chữa người hay chê bình mình; nghe phê bình thật là khó; người đồ đệ không trả thù mà lấy thiện thắng ác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/004.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Lắng nghe những lời phê bình thành thật trong tinh thần xây dựng và cầu tiến, thì quả là một việc rất khó",
+       "sha256": "4f687a29697eea2b8f24acbd1946db7828b3ff52d3c3c051628de7b300540c96",
+       "bam_dong": "28694dfc7077418df45b08c778f58a3dec5cb682"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "người đồ đệ của chúa không có thái độ trả thù",
+       "sha256": "4f687a29697eea2b8f24acbd1946db7828b3ff52d3c3c051628de7b300540c96",
+       "bam_dong": "277444b5ae0b418958100cd1029be3d820fd868d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,33-37 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21): năm I trong kho chỉ có một chú thích tiếng Anh một dòng, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Nói thật để không ai phải nghi ngờ.",
+   "ap_dung": [
+    "Hôm nay chỉ nói điều đúng sự thật, đúng chỗ.",
+    "Biết ơn một người dám nói thật với tôi."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cái lưỡi và việc nói hết sự thật",
+   "chu_de": "Lưỡi vừa quý nhất vừa xấu nhất; chân thật không chỉ là không nói dối mà còn nói hết sự thật vì thương người.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,37",
+    "doan": "gospel",
+    "trich": "nói thêm thắt là do sự dữ mà ra"
+   },
+   "luan_de": "Gợi ý theo các câu chuyện: Xénophon, người thợ săn, nói lệch đi một chút, chân thật vì yêu thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu chuyện cái lưỡi của Xénophon",
+     "giai_thich": "Món ngon nhất và món dở nhất đều là cái lưỡi: lưỡi dẫn đến khôn ngoan mà cũng đến phản bội, bất công, chiến tranh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Xénophon bị bắt làm nô lệ trong một nước láng giềng",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "f8b7fa955f88970dc3d3ca2f3f482822e9f92753"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tất cả đều do cái lưỡi",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "f40508de6f9a9f929ef325f58269a1ff8d64942d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời dối là xúc phạm Chúa",
+     "giai_thich": "Một lời dối trá là lừa đảo người khác và đánh đổ hình ảnh Thiên Chúa chân thật; sở dĩ có thề thốt vì có dối trá nên Chúa bãi bỏ cả lời thề.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Một lời dối trá cũng là một lừa đảo người khác",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "85244ea8e756f0e351521778b533e5333f65e508"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Sở dĩ có thề thốt là vì có dối trá",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "e87f0932f41418ddc6b8a6ed569bd3ffd4c99213"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người thợ săn và hồ có cá sấu",
+     "giai_thich": "Người thợ săn trả lời đủ câu hỏi nhưng không nói điều quan trọng; nói chưa hết sự thật có khi hại hơn nói láo.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/009.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Có hai người bạn vào rừng đi dạo gặp một hồ nước trong",
+       "sha256": "5486f681c7b25a000918cce2f45aadef8f242cdee8fe465ffc9c55714db9ba5a",
+       "bam_dong": "21ab2ce486a5ae13d581db5c4bf77db402caab74"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "người thợ săn đã trả lời các câu hỏi, nhưng chưa nói hết sự thật",
+       "sha256": "5486f681c7b25a000918cce2f45aadef8f242cdee8fe465ffc9c55714db9ba5a",
+       "bam_dong": "9d3318746ee13431368defe351a8ab637958089f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lỗi trung thực không chỉ là nói dối",
+     "giai_thich": "Còn là xuyên tạc một chút, hứa mà không làm, hẹn mà không giữ; thời nay lời nói thành phương tiện đạt mục đích.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/012.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lỗi về sự trung thực không phải chỉ là nói dối",
+       "sha256": "89d7aa98678be4a40c703685863e48e3712c3f3c121394cfed145214e0273f77",
+       "bam_dong": "800ca987470a51e1c27db207eca27d3ee69c918a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thời nay, nói thay vì để thông đạt sự thật",
+       "sha256": "89d7aa98678be4a40c703685863e48e3712c3f3c121394cfed145214e0273f77",
+       "bam_dong": "750e2ec26666937c760b5be28e252de20877d075"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chân thật từ yêu thương và không hai lòng",
+     "giai_thich": "Uy tín không đến từ thề thốt bên ngoài mà từ thái độ chân thành vì yêu thương; không úp mở hai lòng; không qua mặt được Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "phương thế hữu hiệu nhất để tạo sự tin tưởng không phải là sự thề thốt bên ngoài",
+       "sha256": "5486f681c7b25a000918cce2f45aadef8f242cdee8fe465ffc9c55714db9ba5a",
+       "bam_dong": "1ab4bef4c14338f39765a98cb21bbb74ba55f055"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "nghĩa là không được nói hai ý, úp mở hai lòng",
+       "sha256": "3db2bb37826a23b493f8c783aee048f562c17ec5331510755a52aadcb1877a00",
+       "bam_dong": "f6652d093b7a89ff2a1f88b8a25566d00e23bb59"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,33-37 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21): năm I trong kho chỉ có một chú thích tiếng Anh một dòng, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Chân thật là thương người đủ để nói điều họ cần biết.",
+   "ap_dung": [
+    "Hôm nay nói rõ điều cần nói, không thêm không bớt.",
+    "Cầu nguyện: xin làm chủ miệng lưỡi."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lời chân thật của Thiên Chúa và gương sống",
+   "chu_de": "Thiên Chúa là Đấng chân thật; con người là hình ảnh Ngài nên phẩm giá thể hiện ở sự trung thực; Chúa Giêsu sống đến cùng lời Ngài.",
+   "loi_chua_nen": {
+    "ref": "Mt 5,37",
+    "doan": "gospel",
+    "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+   },
+   "luan_de": "Gợi ý bàn về Lời của Thiên Chúa, phẩm giá con người, lời mẹ dặn, thơ Phùng Quán, và Chúa sống đến cùng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời của Thiên Chúa hữu hiệu",
+     "giai_thich": "Thiên Chúa giữ lời, nơi Ngài lời và hành động là một; Chúa Giêsu là lời chân thật và đến giải thoát ta khỏi thần dối trá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nơi Ngài lời hành động là một",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "3342aa78d3abdbb110ccbd9b9856ee27af6e7c84"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa Giêsu đến để giải thoát chúng ta khỏi thần dối trá",
+       "sha256": "a17faa722f20f174cb7c153b55a202daa8e545d948bd78a2383c2931bb114b38",
+       "bam_dong": "1047e6d2d172e02ba2aec569317ae66b986d5a53"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phẩm giá con người là chân thật",
+     "giai_thich": "Con người là hình ảnh của Đấng chân thật nên thuộc tính cơ bản là chân thật; bản sắc Kitô hữu tùy ở mức độ trong suốt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/013.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Con người là hình ảnh của Thiên Chúa, mà Thiên Chúa là Đấng chân thật",
+       "sha256": "9c27cad2243dcf33500651ee2d2d27a8159894667a0eb63a748eef9c33df5352",
+       "bam_dong": "52a1c0abff27ed2e270b12e49979b317f4d7854b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Phẩm giá ấy được thể hiện hay không là tùy ở mức độ trung thực của họ",
+       "sha256": "9c27cad2243dcf33500651ee2d2d27a8159894667a0eb63a748eef9c33df5352",
+       "bam_dong": "9823199ab12b0ece998c71348d819253336d2d89"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời mẹ dặn",
+     "giai_thich": "Người mẹ dặn con sống thật thà với Chúa, với mọi người và với chính mình; lời mẹ dạy cũng là lời Chúa dạy, nhưng dễ như gió thoảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/012.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "con phải sống thật thà với Chúa, với mọi người xung quanh và với chính mình",
+       "sha256": "89d7aa98678be4a40c703685863e48e3712c3f3c121394cfed145214e0273f77",
+       "bam_dong": "1a5e7d5db016ce52360da0ef0acb2e4b80bac083"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/012.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Lời dặn của mẹ là lời dạy của Chúa còn đó",
+       "sha256": "89d7aa98678be4a40c703685863e48e3712c3f3c121394cfed145214e0273f77",
+       "bam_dong": "f5c276162e14900227cf4cef1e4d559ff6acc15a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thơ Phùng Quán: chân thật trọn đời",
+     "giai_thich": "Yêu ai cứ bảo là yêu, ghét ai cứ bảo là ghét; dù ai cầm dao dọa giết cũng không nói ghét thành yêu; chân thật là khó như đi dây.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "có thì nói có, không thì nói không; nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/012.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Suốt đời phải làm người chân thật",
+       "sha256": "89d7aa98678be4a40c703685863e48e3712c3f3c121394cfed145214e0273f77",
+       "bam_dong": "3e7ea3c7eb30b6a4dea32cc904a3c858c4209ac7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/013.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Yêu ai cứ bảo rằng yêu",
+       "sha256": "9c27cad2243dcf33500651ee2d2d27a8159894667a0eb63a748eef9c33df5352",
+       "bam_dong": "3bae4ab39b3c68d636abb6e263e37044f78c6e24"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa sống đến cùng lời Ngài",
+     "giai_thich": "Cái chết cũng không khóa được lời sự thật của Chúa; nhiều người chờ lời chân thật từ cuộc sống ngay thẳng của Kitô hữu; Thiên Chúa là sự thật, Xatan là dối trá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5,37",
+       "doan": "gospel",
+       "trich": "nói thêm thắt là do sự dữ mà ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/013.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Chúa Giêsu đã sống cho đến cùng những lời Ngài rao giảng",
+       "sha256": "9c27cad2243dcf33500651ee2d2d27a8159894667a0eb63a748eef9c33df5352",
+       "bam_dong": "1f2f1917b3ecbb447eeba83f91c5f9edbe07b77c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5106-I-II/034.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa là sự thật : Xatan là dối trá",
+       "sha256": "8dc7a48190ec267863c403ef7507b08b5292a67c86338dcaa1be1f61662d85f9",
+       "bam_dong": "ddb966b2fd4e721ab2257efb7d934629a9ca635a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mt 5,33-37 chung cho năm I và II; Bài đọc I khác nhau (năm I: 2 Cr 5,14-21; năm II: 1 V 19,19-21): năm I trong kho chỉ có một chú thích tiếng Anh một dòng, năm II không có bài, nên các gợi ý chỉ dựa vào Tin Mừng.",
+   "su_diep": "Lời chân thật là chứng tá lớn nhất của người môn đệ.",
+   "ap_dung": [
+    "Xin can đảm làm chứng cho lời chân lý.",
+    "Đọc lại thơ Lời mẹ dặn và suy gẫm."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5106-I-II/loi-chua.json",
+  "sha256": "9c51e75cd93874c4bec106763f130311c5ece334e3e1f9cce97ea3ef3843196e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 14,
+  "van_tay": "f9ad422394a197fe39cfb5b4740a4444b3b014b307ce776fbdb3914023f942b1"
+ },
+ "van_tay_nguon": "237efbaf38e73caf9ae762b68c660726eca8262fe52ac4f513d298e2b0d3a4b0",
+ "ghi_luc": "2026-12-18T04:13:44.068Z"
+}

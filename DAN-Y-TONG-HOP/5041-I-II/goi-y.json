@@ -1,0 +1,533 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5041-I-II",
+ "celebrationCode": "5041",
+ "ten_le": "Thứ Hai Tuần IV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "5041-I-II/031.md",
+   "ly_do": "Ghi chú vắn bị lỗi nhận dạng chữ, không có ý đủ rõ"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-10",
+  "ghi_chu": "Biên soạn từ bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn. Tin Mừng (Mc 5,1-20) chung cho năm I và II; Bài đọc I khác nhau."
+ },
+ "goi_y": [
+  {
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Ngồi đó, mặc quần áo và trí khôn tỉnh táo”: con người được trả lại cho chính mình",
+   "chu_de": "Đức Giêsu vượt biển đến một người bị bỏ rơi và trả lại cho anh phẩm giá mà sự dữ đã lấy mất.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,15",
+    "doan": "gospel",
+    "trich": "nhìn thấy kẻ trước kia bị quỷ ám ngồi đó, mặc quần áo và trí khôn tỉnh táo"
+   },
+   "luan_de": "Bài giảng ngày thường đi từ cảnh anh sống giữa mồ mả đến cảnh anh ngồi yên bên Chúa, rồi đưa cộng đoàn đến Thánh Thể, nơi cùng một Chúa đến với chúng ta.",
+   "luan_diem": [
+    {
+     "tieu_de": "Chúa tự đi tìm đến người không ai muốn đến",
+     "giai_thich": "Sau một ngày mệt và cơn bão, Người sang tận bờ dân ngoại vì một người bị gia đình và xã hội bỏ rơi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,2",
+       "doan": "gospel",
+       "trich": "một người bị quỷ ô uế ám từ các mồ mả ra gặp Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/003.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "anh vẫn là đối tượng của lòng yêu thương của Chúa Giêsu",
+       "sha256": "e76d82dcef15d80862d189acb1262f819beb7d608d42d4ec7e2a516467ceb639",
+       "bam_dong": "666d75865232e7a83d57fffb9e1d725026aed319"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/043.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Lần đầu tiên Chúa Giêsu tự ý vượt qua một ranh giới",
+       "sha256": "941f6bc3549be05dcb94b16bbf0f0e7067946e2b864154ddd8a15fbd190ca3ae",
+       "bam_dong": "8b8cfdc0a3a7a2e16b260787efd5b4d09640a889"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Sự dữ làm con người mất mình",
+     "giai_thich": "Anh mất tương giao, mất tự do, tự làm hại mình, mất phẩm giá. Đó cũng là những dấu hiệu của nô lệ hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,5",
+       "doan": "gospel",
+       "trich": "kêu la và lấy đá rạch mình mẩy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/051.md",
+       "dong": [
+        20,
+        24
+       ],
+       "trich": "Mất tự do đích thực",
+       "sha256": "e8bb90a920356dddb5ad3c9f2123768f3e852e4bb9f14bec00ada2e83df6359a",
+       "bam_dong": "800eac058431a9d66c09ab09a5ec26b402cf6a5a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "ngày nay nó lại dùng mưu chước khác",
+       "sha256": "25c6df1602134cdfcf482acec094e3ee53c1eb3a466e42fa82a3ffa624d5cbbf",
+       "bam_dong": "4bebb686fc0cd7a899356cfa4dcff0e637a3737e"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Chúa trả lại điều đã mất và mở rộng biên giới trong ta",
+     "giai_thich": "Được giải thoát, anh có lại nhân phẩm, gắn bó, gia đình và sứ vụ. Trong mỗi người còn những vùng ánh sáng Chúa chưa soi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,8",
+       "doan": "gospel",
+       "trich": "Hỡi thần ô uế, hãy ra khỏi người này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/051.md",
+       "dong": [
+        26,
+        29
+       ],
+       "trich": "Hội nhập lại trong tương giao đồng loại",
+       "sha256": "e8bb90a920356dddb5ad3c9f2123768f3e852e4bb9f14bec00ada2e83df6359a",
+       "bam_dong": "c1f47dc7d48c3919fe76ebe59fdd79449af39ee7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/043.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Biên giới ngoại giáo vượt qua khỏi tâm hồn ta",
+       "sha256": "941f6bc3549be05dcb94b16bbf0f0e7067946e2b864154ddd8a15fbd190ca3ae",
+       "bam_dong": "612550c921f5e9bb90cab7dcfcad963340922df7"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Từ Lời Chúa đến bàn thờ",
+     "giai_thich": "Theo Kim Chỉ Nam, phần sau bài giảng dẫn cộng đoàn vào Thánh Thể; ngày thường nên ngắn gọn.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      },
+      {
+       "loai": "loi-chua",
+       "doan": "gospel"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng là trục; câu Tung hô (Tv 129,5: trông cậy ở lời Chúa) hợp với người đang chờ một lời giải thoát. Không gượng ép nối với Bài đọc I.",
+   "su_diep": "Không ai bị bỏ đến mức Chúa không còn đến tìm.",
+   "ap_dung": [
+    "Chủ động thăm hỏi một người mà mọi người đang tránh.",
+    "Khi rước lễ, dâng lên Chúa “vùng” trong mình chưa muốn để Người đụng đến."
+   ],
+   "so": 1,
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày thường; gợi ý này theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bầy heo hay Đấng Cứu Độ?",
+   "chu_de": "Quyến luyến của cải có thể khiến con người mời Chúa đi nơi khác.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,17",
+    "doan": "gospel",
+    "trich": "Họ liền xin Chúa Giêsu rời khỏi ranh giới họ"
+   },
+   "luan_de": "Người dân Ghêrasa thấy một người được cứu và một mất mát lớn; họ chọn nhìn vào mất mát. Người môn đệ được hỏi mình quý điều gì hơn.",
+   "luan_diem": [
+    {
+     "tieu_de": "Một linh hồn quý hơn một đàn heo",
+     "giai_thich": "Phép lạ khiến người ta kinh hoảng, nhưng điều họ tiếc là của cải.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,13",
+       "doan": "gospel",
+       "trich": "cả đàn chừng hai ngàn con lao mình xuống biển và chết đuối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/007.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Họ quí bầy heo của mình hơn là xin Chúa xa khỏi làng mạc của họ.",
+       "sha256": "a5dcdf48ac7e0e2c4e67187d6de71b0dac3376d2088cc35f64835b6b0185e9e3",
+       "bam_dong": "5d435354e48063811fd9f8fec2b2e287dcf9f444"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/050.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Họ từ khước Chúa Giêsu bởi họ quyến luyến của cải vật chất hơn hết.",
+       "sha256": "c09db46cec6cd7eee78e44b744963a87f108fec412054bb63375fc21f7f0fc8c",
+       "bam_dong": "a6e66cc1704e034d59365d0a9c59306712f8f5ca"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Bám của cải thì sự dữ bám ta",
+     "giai_thich": "Đầu mối của việc từ chối Chúa nằm trong lòng người: điều ta không dám mất sẽ cầm giữ ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/051.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Khi ta bám vào của cải vật chất thì ma quỷ cũng theo đó mà bám víu ta.",
+       "sha256": "e8bb90a920356dddb5ad3c9f2123768f3e852e4bb9f14bec00ada2e83df6359a",
+       "bam_dong": "7e219bfb024c379bb155af8c2e69165756d144fe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tôi có sẵn sàng đón nhận Chúa Giêsu hơn quyền lợi riêng tư của tôi chăng",
+       "sha256": "c09db46cec6cd7eee78e44b744963a87f108fec412054bb63375fc21f7f0fc8c",
+       "bam_dong": "95dce04045408aff90b34e86c797f7e68105331e"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Theo Đấng bị khước từ",
+     "giai_thich": "Chúa bị mời đi ngay lúc chiến thắng; đó là bóng thập giá. Người theo Người cũng phải chấp nhận lội dòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chính khi Chúa Giêsu chiến thắng ma quỉ, thì đó là lúc con người lại khước từ Ngài.",
+       "sha256": "b17cf889495d6f52b8c9ac25291ae6f56a4925ab5a0ab8b05cb9ec55bdf0bc6e",
+       "bam_dong": "5c4db01628dbd3d694cbd28cd9a1740cd3b91176"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/010.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Là môn đệ Chúa Giêsu là chấp nhận lội dòng.",
+       "sha256": "c92b4b1334955e952b363aeb2a8caf2d9842ae237011930ba3a683b9dbed04ab",
+       "bam_dong": "b7d66c8114530a1aadb9c9dae5019dc6f0392fc4"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Đặt trên Tin Mừng nên dùng cho cả hai năm; không nối ép với Bài đọc I.",
+   "su_diep": "Đừng mời Chúa đi chỉ vì Người làm xáo trộn tính toán của mình.",
+   "ap_dung": [
+    "Xét một quyết định gần đây: tôi đã để lợi lộc đứng trước con người nào?",
+    "Bớt một khoản chi cho riêng mình để giúp một người đang cần."
+   ],
+   "so": 2
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "“Hãy về nhà”: kể lại lòng Chúa thương mình",
+   "chu_de": "Người được thương xót được sai về với người thân để loan báo điều Chúa đã làm.",
+   "loi_chua_nen": {
+    "ref": "Mc 5,19",
+    "doan": "gospel",
+    "trich": "Con hãy về nhà với thân quyến, và loan truyền cho họ biết những gì Thiên Chúa đã làm cho con và đã thương con"
+   },
+   "luan_de": "Chúa không giữ anh lại bên mình mà trao cho anh một sứ vụ ngay trong nhà; việc truyền giáo bắt đầu từ chỗ anh đang sống.",
+   "luan_diem": [
+    {
+     "tieu_de": "Lời từ chối là một lời sai đi",
+     "giai_thich": "Anh xin theo, Chúa bảo về. Ơn đã nhận không để giữ riêng mà để chảy sang người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,18",
+       "doan": "gospel",
+       "trich": "kẻ trước kia bị quỷ ám xin theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/051.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Người chỉ muốn ơn ban chảy tràn đến mọi người",
+       "sha256": "e8bb90a920356dddb5ad3c9f2123768f3e852e4bb9f14bec00ada2e83df6359a",
+       "bam_dong": "cdc2088ee26ae1551b311e4930d39542a4b4d073"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/007.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa muốn anh về sống làm nhân chứng nhãn tiền",
+       "sha256": "a5dcdf48ac7e0e2c4e67187d6de71b0dac3376d2088cc35f64835b6b0185e9e3",
+       "bam_dong": "31b7fcb238ccc88c2d9e70ef847ead6bf13704c4"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Làm chứng ngay trong hoàn cảnh của mình",
+     "giai_thich": "Không cần đi xa mới là tông đồ: nhà mình, vùng mình là chỗ đầu tiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 5,20",
+       "doan": "gospel",
+       "trich": "Người đó liền đi và bắt đầu tuyên xưng trong miền thập tỉnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "those who are healed and become followers of Jesus must remain where they are and proclaim the good news there",
+       "sha256": "c433b50b67a707c410526b6bb9d11d806fe8fc2d40ddf0d39d5bbeedd1a96bc9",
+       "bam_dong": "d9c0b35e29ab6fb063236fcf23e305d226b49ae2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/049.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "được lệnh cứ ở lại quê nhà làm tông đồ",
+       "sha256": "ed43b473c35c5b35d4251b15328f4a998c9704a949b3f39204e1d83fc4e44879",
+       "bam_dong": "48f127dd5f63b52000d23a56415b9351dc9f5106"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Hội Thánh còn nhiều “miền dân ngoại” đang chờ",
+     "giai_thich": "Chúng ta xin cho Nước Cha trị đến và được mời cộng tác bằng đời sống Phúc Âm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Hằng ngày chúng ta xin cho nước Cha trị đến nhưng không chỉ xin mà thôi",
+       "sha256": "25c6df1602134cdfcf482acec094e3ee53c1eb3a466e42fa82a3ffa624d5cbbf",
+       "bam_dong": "594b778f613c9f085e10cb8c02c212f6870c21bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/043.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Sứ vụ là một đặc tính cốt yếu của Giáo hội",
+       "sha256": "941f6bc3549be05dcb94b16bbf0f0e7067946e2b864154ddd8a15fbd190ca3ae",
+       "bam_dong": "e0bc15d05d3cf7047d11023dd5885416e3917181"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên phần kết Tin Mừng (c.18-20), dùng cho cả hai năm.",
+   "su_diep": "Chuyện đời được Chúa thương là bài giảng gần gũi nhất.",
+   "ap_dung": [
+    "Kể cho một người trong nhà một ơn Chúa đã ban cho mình.",
+    "Làm một việc cụ thể giúp một người quen đang xa Chúa thấy lòng thương của Người."
+   ],
+   "so": 3
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Được nâng đỡ bởi đoàn người tin",
+   "chu_de": "Những người đã chịu khổ vì đức tin mời chúng ta làm chứng trong thời của mình.",
+   "loi_chua_nen": {
+    "ref": "Dt 11,39-40",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "tất cả họ đều nhờ bằng chứng đức tin mà lãnh nhận lời hứa tốt lành"
+   },
+   "luan_de": "Thư Do Thái đặt trước mắt ta gương những người tin: chiến thắng và cả chịu đựng đều là việc của đức tin.",
+   "luan_diem": [
+    {
+     "tieu_de": "Gương tổ tiên để noi theo",
+     "giai_thich": "Họ đã chịu đau khổ vì đức tin; chúng ta được mời sẵn sàng làm chứng hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,36",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Lại có những người đành chịu nhục nhã, đòn vọt, kể cả xiềng xích và tù ngục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5041-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Our ancestors have suffered for the faith.",
+       "sha256": "41364e573b584ded5f929c781f5c8b84bdeb081905767950d934be891ca24614",
+       "bam_dong": "5501e4d214a004bda78bf68bd8d681f014747cef"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Đức tin đợi chờ điều tốt hơn",
+     "giai_thich": "Họ chưa nhận điều đã hứa, vì Thiên Chúa muốn ta cùng đạt tới sự hoàn hảo với họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 11,40",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa đã dự liệu cho chúng ta một cái gì tốt hơn"
+      },
+      {
+       "ref": "Tv 30,25",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Lòng chư vị hãy can trường mạnh bạo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "loi-chua",
+       "doan": "firstReading",
+       "nam": "I"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Chúa che chở người cậy trông",
+     "giai_thich": "Đáp ca đáp lại gương các chứng nhân: lòng nhân hậu Chúa che chở người nương tựa nơi Người, nên hãy can trường.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 30,21",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Chúa che chở họ dưới bóng long nhan Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "loi-chua",
+       "doan": "psalms",
+       "nam": "I"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Bài đọc I năm I; người được chữa trong Tin Mừng cũng thành chứng nhân. Nối kết này do AI đề xuất.",
+   "su_diep": "Ta không tin một mình.",
+   "ap_dung": [
+    "Nhớ đến một người đã truyền đức tin cho mình và cầu nguyện cho họ."
+   ],
+   "so": 4,
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I. Nguồn rất mỏng (1 bài vắn) — cần duyệt kỹ. Năm II: kho chưa có bài giảng về 2 Sm 15–16."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5041-I-II/loi-chua.json",
+  "sha256": "984ceea56610dcbc94310a12409ec8a4bdb0597edcb510f84974f24e47f96b3a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 15,
+  "van_tay": "dbc875c483614f628ec366a9fa3665627bb655621421a09e2690ef07aec49858"
+ },
+ "van_tay_nguon": "575d35a74b91a28be0e1ef31428c550a599d553180a24c93032f528847b38a8c",
+ "ghi_luc": "2026-12-10T04:06:59.002Z"
+}

@@ -1,0 +1,572 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "70001",
+ "celebrationCode": "70001",
+ "ten_le": "Mồng Một Tết – Cầu Bình An Năm Mới",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "70001/008.md",
+   "ly_do": "Nghi thức suy tôn, không phải bài giảng"
+  },
+  {
+   "duong_dan": "70001/009.md",
+   "ly_do": "Trùng 94% với 010"
+  },
+  {
+   "duong_dan": "70001/010.md",
+   "ly_do": "Bản văn bài đọc, dẫn lễ và lời nguyện lễ tạ ơn"
+  },
+  {
+   "duong_dan": "70001/011.md",
+   "ly_do": "Bản văn bài đọc, dẫn lễ và lời nguyện lễ tạ ơn"
+  },
+  {
+   "duong_dan": "70001/014.md",
+   "ly_do": "Tập truyện kể rời, không bàn bài đọc ngày Tết"
+  },
+  {
+   "duong_dan": "70001/017.md",
+   "ly_do": "Trùng 99% với 015"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-10",
+  "ghi_chu": "Biên soạn từ bài giảng của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Của lễ đầu năm: dâng trọn thời gian cho Chúa",
+   "chu_de": "Thánh lễ đầu năm đặt cả năm mới, vui buồn và dự tính, vào tay Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "St 1,14",
+    "doan": "firstReading",
+    "trich": "trở thành dấu chỉ thời gian, ngày và năm tháng"
+   },
+   "luan_de": "Thời gian được Chúa tạo dựng tốt đẹp; người tin đón nhận như quà và dâng lại trong Thánh Thể.",
+   "luan_diem": [
+    {
+     "tieu_de": "Thời gian là quà được trao",
+     "giai_thich": "Năm mới nằm dưới sự quan phòng đầy tình thương.",
+     "kinh_thanh": [
+      {
+       "ref": "St 1,18",
+       "doan": "firstReading",
+       "trich": "Thiên Chúa thấy tốt đẹp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "dưới sự quan phòng đầy tình thương của Thiên Chúa",
+       "sha256": "de081a66d2f5c0dc4308c4da57af028b2dd5c8e2a5650f67e8797d94f60833fb",
+       "bam_dong": "d2fd559153b2747068e015169668c5113935f590"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Dâng quá khứ, hiện tại, tương lai",
+     "giai_thich": "Cả cuộc sống là phẩm vật đầu xuân.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 89,12",
+       "doan": "psalms",
+       "trich": "Xin dạy chúng tôi biết đếm ngày giờ, để chúng tôi luyện được lòng trí khôn ngoan"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/005.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chúng ta hãy dâng lên Chúa, năm, tháng, ngày giờ",
+       "sha256": "de081a66d2f5c0dc4308c4da57af028b2dd5c8e2a5650f67e8797d94f60833fb",
+       "bam_dong": "8c99f16af15ba90bb1b5e43639266b5280438af4"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Từ Lời Chúa đến Thánh Thể",
+     "giai_thich": "Phần sau bài giảng dọn cộng đoàn vào hy lễ tạ ơn.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "hãy năng đến với Chúa Giêsu Thánh Thể",
+       "sha256": "da8003324b98c8a54cb2acd4aa2fcbf0fc10a238b8699e8b3591c6c6d6561ecd",
+       "bam_dong": "5ec7b0a6a3ff4666cb0c32b776ec0c788455b9a3"
+      }
+     ],
+     "so": 3
+    },
+    {
+     "tieu_de": "Gọn và đúng lúc",
+     "giai_thich": "Ngày Tết đông người, một vài suy niệm rõ ràng giúp Lời sinh hoa trái.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ],
+     "so": 4
+    }
+   ],
+   "lien_he_bai_doc": "St 1 và Tv 89 nói về ngày tháng; Mt 6 dạy không lo cho ngày mai.",
+   "su_diep": "Năm mới là của Chúa trao, hãy dâng lại cho Người.",
+   "ap_dung": [
+    "Gia đình đọc một kinh dâng năm mới.",
+    "Mang một dự định lớn vào lời nguyện khi dâng lễ."
+   ],
+   "so": 1,
+   "duyet": {
+    "ghi_chu": "Kim Chỉ Nam Phụ lục I không có dàn ý cho lễ này; gợi ý theo nguyên tắc chung, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Chớ áy náy lo lắng”: đứa con có Cha trên trời",
+   "chu_de": "Phó thác không phải buông xuôi; tin Cha biết ta cần gì thì lòng được tự do.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,26",
+    "doan": "gospel",
+    "trich": "thế mà Cha các con trên trời vẫn nuôi chúng"
+   },
+   "luan_de": "Đầu năm ai cũng lo; Chúa Giêsu đổi nỗi lo thành lòng tín thác của người con.",
+   "luan_diem": [
+    {
+     "tieu_de": "Cha đã biết con cần gì",
+     "giai_thich": "Người ta hay mải lo mà quên điều ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 6,32",
+       "doan": "gospel",
+       "trich": "cha các con biết rõ các con cần đến những điều đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/004.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "đôi khi chúng ta quên rằng Thiên Chúa Cha thừa biết con cái mình cần gì",
+       "sha256": "e4dca4bfbf48f7c1242db794c8f02c3f38d253d80d7d3d04090ff55019289187",
+       "bam_dong": "972c7b89f46fb0e06824a8eaa74b200cad2ae26d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/015.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Vì chúng ta có Cha trên trời lo sẵn cho ta rồi",
+       "sha256": "799d872e48eee40907ab289b1c3d2e316883e985d7db30728ad9ade457415147",
+       "bam_dong": "1ee41a8a3323916ccfc91aa243f6b9bc746ae6c1"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Phó dâng là dám đón nhận cùng Chúa",
+     "giai_thich": "Đời có vui buồn; phó thác giúp vượt qua chứ không trốn tránh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "phó dâng không phải là trốn tránh",
+       "sha256": "da8003324b98c8a54cb2acd4aa2fcbf0fc10a238b8699e8b3591c6c6d6561ecd",
+       "bam_dong": "80ef622ce37870ba9b210fd0402f956a3b7bc924"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "phải là một cuộc sống bao gồm cả vui lẫn buồn",
+       "sha256": "da8003324b98c8a54cb2acd4aa2fcbf0fc10a238b8699e8b3591c6c6d6561ecd",
+       "bam_dong": "fdf2437e59a5a8c95b691fd6716eb7da0753fff3"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Tin cậy không miễn trừ khó khăn nhưng cho sức mạnh",
+     "giai_thich": "Niềm vui trong Chúa vẫn có giữa nghịch cảnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 4,6",
+       "doan": "secondReading",
+       "trich": "Anh em đừng lo lắng gì cả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/013.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không miễn trừ cho chúng ta các khó khăn",
+       "sha256": "6dfdc688872be22a599b36c05f571fb2fcec5685f4d69fb3ec84c198cceb4b64",
+       "bam_dong": "98aa806393268793b09f17ef7f1faa9bcce50ea0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Phó thác tức là đặt Nước Thiên Chúa vào mọi nỗ lực của mình",
+       "sha256": "38e30596c2ca31a1c5406f7e14a969dde2b54db8726421864b858d6e8e5e8330",
+       "bam_dong": "90265d05e747fbc013b8a5879682403c7184a805"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Mt 6,25-34 là trục; Pl 4 mời đem điều lo lắng thành lời cầu và tạ ơn.",
+   "su_diep": "Con có Cha, con không phải lo một mình.",
+   "ap_dung": [
+    "Viết ra một nỗi lo rồi thưa với Chúa mỗi tối.",
+    "Đừng để kiêng kỵ ngày Tết chi phối lòng tin."
+   ],
+   "so": 2
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Tiên vàn hãy tìm kiếm nước Thiên Chúa”: xếp lại thứ tự",
+   "chu_de": "Điều đáng xin nhất đầu năm là biết ý Chúa và làm theo.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,33",
+    "doan": "gospel",
+    "trich": "Tiên vàn các con hãy tìm kiếm nước Thiên Chúa và sự công chính của Người"
+   },
+   "luan_de": "Bài Tin Mừng không bảo đừng làm gì mà bảo lo đúng việc phải lo.",
+   "luan_diem": [
+    {
+     "tieu_de": "Có điều đừng lo và điều phải lo",
+     "giai_thich": "Đoạn Tin Mừng định hướng cho cả năm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/015.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "đoạn Tin Mừng này định hướng cho cả năm",
+       "sha256": "799d872e48eee40907ab289b1c3d2e316883e985d7db30728ad9ade457415147",
+       "bam_dong": "6bf1b32d9ba3d4471a649cf67f1bb0206b54df27"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/015.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Bài Tin Mừng này dạy ta đảo ngược thứ tự lại",
+       "sha256": "799d872e48eee40907ab289b1c3d2e316883e985d7db30728ad9ade457415147",
+       "bam_dong": "86c2abb5c1ec426d44e7817acb64e1e53053b9e6"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Xin điều quý nhất",
+     "giai_thich": "Tiền bạc, sống lâu chưa chắc là hạnh phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "xin cho mình được biết ý Chúa và làm theo ý Chúa",
+       "sha256": "d1fd1de86f967828785d1c291fbb3023cbcbed5e35e53b7a425bb0b6588d2c6c",
+       "bam_dong": "f4515a3830b8bb12e3a43df8dd49d97e26859432"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "có nhiều tiền là hạnh phúc",
+       "sha256": "d1fd1de86f967828785d1c291fbb3023cbcbed5e35e53b7a425bb0b6588d2c6c",
+       "bam_dong": "31df0ca7f1847994fd25cf1ecf9167cca3fb5ed2"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Người bạn đi cùng đến cùng",
+     "giai_thich": "Việc lành theo ta, còn tiền của ở lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/015.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Người bạn thứ ba là các Việc Lành",
+       "sha256": "799d872e48eee40907ab289b1c3d2e316883e985d7db30728ad9ade457415147",
+       "bam_dong": "01029535e2b994ccb09656014496bba333f04efe"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Pl 4,8 chỉ ra những điều đáng để ý: chân thật, cao quý, chính trực.",
+   "su_diep": "Lo việc Cha trước, Cha lo việc con.",
+   "ap_dung": [
+    "Đầu mỗi ngày hỏi: hôm nay Chúa muốn con làm gì?",
+    "Chọn một việc lành làm đều trong năm."
+   ],
+   "so": 3
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chúa là chủ thời gian: chọn Người trong từng ngày",
+   "chu_de": "Nhìn mốc năm mới bằng hy vọng vì Chúa có mặt trong lịch sử.",
+   "loi_chua_nen": {
+    "ref": "Mt 6,34",
+    "doan": "gospel",
+    "trich": "Vậy các con chớ áy náy lo lắng về ngày mai"
+   },
+   "luan_de": "Không bi quan trước tương lai, cũng không phó mặc may rủi: sống từng phút giây với Chúa.",
+   "luan_diem": [
+    {
+     "tieu_de": "Nhìn thời gian bằng đức tin",
+     "giai_thich": "Cả trong rủi ro vẫn có bàn tay yêu thương dẫn dắt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/006.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa là Chủ của lịch sử",
+       "sha256": "1e1c68e79b38edc632cf9d1478f09d5ba53326df5b6abd763a06a389bf924eb1",
+       "bam_dong": "fe1909fc12b840af670da34e682b286ebd165c2e"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Ánh sáng Phục Sinh trên mọi biến cố",
+     "giai_thich": "Thập giá không phải đường cùng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tất cả mọi biến cố xẩy đến phải được chúng ta nhìn trong ánh sáng Phục Sinh",
+       "sha256": "1e1c68e79b38edc632cf9d1478f09d5ba53326df5b6abd763a06a389bf924eb1",
+       "bam_dong": "4a8860b1f88904a550cf0666d3f231c7f6214c04"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Chọn Chúa trong từng phút giây",
+     "giai_thich": "Làm việc như con thảo, lo cho sự nghiệp của Cha.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/006.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "mỗi người chúng ta chọn cho từng phút giây ấy phải là Thiên Chúa",
+       "sha256": "1e1c68e79b38edc632cf9d1478f09d5ba53326df5b6abd763a06a389bf924eb1",
+       "bam_dong": "5d8dd575bfc6730c94708d5ae0771e172d75aea3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/006.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "sẵn sàng làm con thảo của Chúa",
+       "sha256": "1e1c68e79b38edc632cf9d1478f09d5ba53326df5b6abd763a06a389bf924eb1",
+       "bam_dong": "9cd0402e8c3ff838dd8c54fe54e3fff73386abc4"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "St 1: ngày đêm do Chúa đặt; Tv 89: ngàn năm như ngày hôm qua.",
+   "su_diep": "Ngày mai trong tay Chúa, hôm nay trong tay con.",
+   "ap_dung": [
+    "Dâng ngày mới bằng một lời nguyện ngắn.",
+    "Khi gặp chuyện xui, đừng đổ cho vận hạn mà cầu nguyện."
+   ],
+   "so": 4
+  },
+  {
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Mùa xuân cho nhau: bình an từ lòng ngay thẳng",
+   "chu_de": "Lời chúc thành sự thật khi ta tha thứ, làm hoà và sống công chính.",
+   "loi_chua_nen": {
+    "ref": "Pl 4,7",
+    "doan": "secondReading",
+    "trich": "bình an vượt lên trên mọi hiểu biết, sẽ giữ cho lòng trí anh em được kết hợp với Đức Ki-tô Giê-su"
+   },
+   "luan_de": "Bình an nhận từ Chúa được trao lại cho nhau bằng việc làm.",
+   "luan_diem": [
+    {
+     "tieu_de": "Trao nhau điều tốt lành",
+     "giai_thich": "Không chỉ chúc mà làm, và kéo dài suốt năm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "xây dựng cho nhau và đem đến cho nhau những điều tốt lành",
+       "sha256": "da8003324b98c8a54cb2acd4aa2fcbf0fc10a238b8699e8b3591c6c6d6561ecd",
+       "bam_dong": "9b22cbbb31f62b3848267ff2eb3a71bfdd7be91a"
+      }
+     ],
+     "so": 1
+    },
+    {
+     "tieu_de": "Bình an khởi từ việc nhận Chúa làm chủ",
+     "giai_thich": "Bất an khi tưởng mình kiểm soát được hết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/013.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "chúng ta nghĩ rằng mình là chủ cuộc sống của mình",
+       "sha256": "6dfdc688872be22a599b36c05f571fb2fcec5685f4d69fb3ec84c198cceb4b64",
+       "bam_dong": "3d92110a3deb1a849d682b9d6cd11fd3e67869e7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/013.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nhận Ngài là chủ mọi sự",
+       "sha256": "6dfdc688872be22a599b36c05f571fb2fcec5685f4d69fb3ec84c198cceb4b64",
+       "bam_dong": "7f0172c457dc8631fc73e934b0414f13d0aca6c2"
+      }
+     ],
+     "so": 2
+    },
+    {
+     "tieu_de": "Lòng thanh sạch thì an",
+     "giai_thich": "Lánh tội, làm điều công chính.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 4,8",
+       "doan": "secondReading",
+       "trich": "những gì là chân thật, cao quý"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "70001/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "sự bình an thật sự chỉ có nơi những tâm hồn thanh sạch",
+       "sha256": "6dfdc688872be22a599b36c05f571fb2fcec5685f4d69fb3ec84c198cceb4b64",
+       "bam_dong": "09fdd5b1aa007bb4403572d51424dac034fabbaa"
+      }
+     ],
+     "so": 3
+    }
+   ],
+   "lien_he_bai_doc": "Pl 4,4-8 gắn niềm vui, hiền hoà và bình an; Tin Mừng cho nền tảng là lòng tín thác.",
+   "su_diep": "Muốn được bình an, hãy mang bình an.",
+   "ap_dung": [
+    "Đến chúc Tết một người mình đang giận.",
+    "Bỏ một thói gian dối trong làm ăn."
+   ],
+   "so": 5
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/70001/loi-chua.json",
+  "sha256": "a48515bac1dcf318f9138be4963c00d04251f5716e8b99bc07231145d9ab007e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 14,
+  "van_tay": "3065aceefeb463402d40475202a6a40205d2c7a1e79e8a335c7f55484a9a8a6d"
+ },
+ "van_tay_nguon": "cc93102a4904adbfb66775267b09628e7b6ee2b98eebbbc5211c6391aae36b25",
+ "ghi_luc": "2026-12-11T02:24:17.326Z"
+}

@@ -1,0 +1,433 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5212-I-II",
+ "celebrationCode": "5212",
+ "ten_le": "Thứ Ba Tuần XXI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ 16 bài của thư mục."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5212-I-II/024.md",
+   "ly_do": "Cùng nội dung với 023"
+  },
+  {
+   "duong_dan": "5212-I-II/036.md",
+   "ly_do": "Trùng 92% với 039"
+  },
+  {
+   "duong_dan": "5212-I-II/037.md",
+   "ly_do": "Trùng 93% với 004"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng quên điều nặng nhất",
+   "chu_de": "Việc đạo đức nhỏ chỉ có nghĩa khi đi cùng công bình, lòng nhân và thành tín.",
+   "loi_chua_nen": {
+    "ref": "Mt 23,23",
+    "doan": "gospel",
+    "trich": "đáng lẽ phải làm những điều này và không bỏ các điều kia"
+   },
+   "luan_de": "Đức Giêsu không chê việc nhỏ; Người chê việc nhỏ được dùng để né việc lớn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhân nghĩa là linh hồn lề luật",
+     "giai_thich": "Thiếu nó, tập tục đạo đức chỉ còn là xác không hồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "lòng nhân nghĩa, dạ chính trực phải là linh hồn của mọi thứ lề luật",
+       "sha256": "fffbd2b8ae9dc01647507bb8fe2c6b8c9bd6f68b9c3971eac9be66d72923dd9f",
+       "bam_dong": "aa6973152b6c8eb83632c6e871e1c7abb27a07c6"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công bằng trước đã",
+     "giai_thich": "Với người làm công, người buôn bán nhỏ, phải sòng phẳng và tôn trọng rồi mới nói đến làm phúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Hãy ở công bằng rồi mới tính tới việc bác ái",
+       "sha256": "6a75d8c7181a0107fe434e4bcdcc6e78365ee91c44501b00f4da14a7aea8c847",
+       "bam_dong": "f94854cc6084136643fe8b95144184d3d56668ff"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đạo ra khỏi nhà thờ",
+     "giai_thich": "Siêng đọc kinh dự lễ mà sống thiếu công bình, nhân ái thì đạo chưa vào đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/038.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đạo ở VN là đạo nhà thờ chứ chưa phải đạo của cuộc sống",
+       "sha256": "4970c9a274473c66c652d279471f37de21829b4bf4acb09a5efcb7479aeee78f",
+       "bam_dong": "7d1646c2f74ef7aadf3ed76c83946cde4857c2a8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trả lại từng xu",
+     "giai_thich": "Lincoln thời trẻ đi bộ đường xa trả mấy xu thừa: thành tín bắt đầu từ chuyện nhỏ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/038.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đi bộ tới nhà bà già cách đó 3 dặm",
+       "sha256": "4970c9a274473c66c652d279471f37de21829b4bf4acb09a5efcb7479aeee78f",
+       "bam_dong": "429b1593845fad08c77ebd52b74c6cde5a7eb10a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Phụng tự và đời sống",
+     "giai_thich": "Nghi thức trung thành phải phản ánh một đời yêu thương trung thành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        98,
+        98
+       ],
+       "trich": "việc trung thành tuân giữ nghi thức phụng tự cần phản ánh việc trung thành thực thi tình yêu",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "8f8a3f35419fd06f1dbd3e0c90affaa865de1267"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô trao cả mạng sống chứ không chỉ lời giảng (năm I) và xin anh em bền vững trong việc lành lời lành (năm II).",
+   "su_diep": "Giữ điều nhỏ, đừng bỏ điều lớn.",
+   "ap_dung": [
+    "Xét lại một khoản công nợ, tiền lương hay lời hứa còn bỏ dở và giải quyết sòng phẳng.",
+    "Sau thánh lễ, làm một việc bác ái cụ thể cho người trong khu xóm."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Rửa bên trong trước",
+   "chu_de": "Sự hoán cải của con tim phải đi trước mọi vẻ đẹp bên ngoài.",
+   "loi_chua_nen": {
+    "ref": "Mt 23,26",
+    "doan": "gospel",
+    "trich": "hãy rửa bên trong chén đĩa trước đã, để bên ngoài cũng được sạch"
+   },
+   "luan_de": "Ta có thể che mắt người đời nhưng không che được Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vở kịch rồi cũng hạ màn",
+     "giai_thich": "Sống như mặc đồ thuê là đóng kịch với người, với Chúa và với chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "đóng kịch với người khác,đóng kịch với Chúa và cũng đóng kịch với chính mình",
+       "sha256": "083bd98a7473846b7dcb734db60df1c0a9b8af04f5cf1745e0729dc30e7340e0",
+       "bam_dong": "2e28a726f0c7458dd2af6a29859f849c80ab3a5a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái vỏ giả tạo",
+     "giai_thich": "Trật tự bên ngoài không phát xuất từ nội tâm thì chỉ là lớp sơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "thì nó chỉ là một cái vỏ giả tạo",
+       "sha256": "fffbd2b8ae9dc01647507bb8fe2c6b8c9bd6f68b9c3971eac9be66d72923dd9f",
+       "bam_dong": "8509180d820e9c19d58e89408237367af5715656"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Để ơn Chúa biến đổi",
+     "giai_thich": "Đọc kinh ngoài môi miệng chưa đủ; cần để Chúa đổi mới tận bên trong.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/022.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "cần phải để cho ơn Chúa biến đổi tận bên trong tâm hồn",
+       "sha256": "0942ba2a0c6b17d71b17ca074621b0f3daa4e160409bce868811b72318b3426c",
+       "bam_dong": "2d5559a90e1f7cb3e923782fe2cef28b9a815940"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dọn lòng trước ngày lễ",
+     "giai_thich": "Lo trang trí, y phục mà quên dọn tâm hồn là lỡ điều cốt yếu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/004.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "sao lãng điều cốt yếu là dọn tâm hồn thanh sạch",
+       "sha256": "d546ed473c6da3fbf145ba2a71a7a5413ecbbfa7fd026cbdd160d044cbd75cda",
+       "bam_dong": "edff1c46483a118153f9b2bd7f5dbebfa9b0c2b9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 138 (năm I) nhắc rằng Chúa dò thấu tư tưởng ta từ xa.",
+   "su_diep": "Chúa nhìn vào trong chén.",
+   "ap_dung": [
+    "Xét mình chân thành và đi xưng tội.",
+    "Chọn một thói quen \"làm cho người ta thấy\" để làm lại với ý ngay lành."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Người loan Tin Mừng không diễn kịch",
+   "chu_de": "Phaolô chỉ tìm làm đẹp lòng Chúa nên dám yêu dân như mẹ yêu con.",
+   "loi_chua_nen": {
+    "ref": "1 Tx 2,4",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "không muốn làm đẹp lòng người đời, nhưng muốn làm đẹp lòng Thiên Chúa"
+   },
+   "luan_de": "Trái với người giả hình, vị tông đồ có trong ngoài như một.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không mị dân",
+     "giai_thich": "Sứ giả không mua chuộc lòng người mà tìm thánh ý Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Không tìn cách mua chuộc lòng người",
+       "sha256": "4d0366eaffe0ab6df4893577c6322cc0eb54f71015ebffde27135652c09f9ed6",
+       "bam_dong": "5ff566055a7ef44f51fe85bfc8f8c16367ee14ae"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không trục lợi",
+     "giai_thich": "Không cầu lợi cầu danh, sẵn sàng hy sinh vì người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Không nhắm trục lợi riêng tư",
+       "sha256": "4d0366eaffe0ab6df4893577c6322cc0eb54f71015ebffde27135652c09f9ed6",
+       "bam_dong": "ce6dc116b18073f0ba81f326b55b2172f6ea1b9b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nói bằng cách sống",
+     "giai_thich": "Cha mẹ, linh mục, người hữu trách giảng bằng thái độ trước khi bằng lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "bằng những thái độ của mình",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "310a6dc8619c0af990ca5662a96fdb677f99a492"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thương thì mới nói được",
+     "giai_thich": "Tin Mừng đi cùng tình mẫu tử và sự trao hiến chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Người ta chỉ có thể nói Tin Mừng cho những ai người ta yêu thương",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "a48e574b8ed124571a8b2f1dad7ab43f4d2c864a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đức Giêsu trách người dẫn đường đui mù; Phaolô cho thấy người dẫn đường lấy chính đời mình soi lối.",
+   "su_diep": "Muốn nói cho người khác, hãy thương họ trước.",
+   "ap_dung": [
+    "Trước khi khuyên con cái hay đàn em, làm gương điều ấy trước.",
+    "Cầu nguyện cho các mục tử và giáo lý viên của giáo xứ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Đứng vững mà chờ Chúa",
+   "chu_de": "Tin Chúa sẽ đến không làm ta hoảng sợ hay bỏ bê, mà giúp ta bền chí trong việc lành.",
+   "loi_chua_nen": {
+    "ref": "2 Tx 2,3",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ðừng để ai lừa dối anh em cách nào"
+   },
+   "luan_de": "Niềm trông đợi đích thực hiện ra trong bổn phận hằng ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không bỏ việc bổn phận",
+     "giai_thich": "Có tín hữu mải ngóng ngày Chúa đến mà lơ là công việc; Phaolô đưa họ trở về thực tại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "họ lơ là với các bổn phận thường ngày",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "32dd884caa74385baed1098049a66811d9bfd605"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngày ấy bắt đầu từ bây giờ",
+     "giai_thich": "Càng sống mật thiết với Đức Kitô, ta càng đang bước vào ngày hoàn tất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "ngày thế mạt đã bắt đầu trong mức độ mà ta tập sống",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "1cf5c7a465b4b4c898b3e2803fffb46527dbc5e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng hiện trên khuôn mặt",
+     "giai_thich": "Giữa người thất vọng, cách nói và cách làm của tôi cho thấy tôi biết mình tin vào ai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5212-I-II/039.md",
+       "dong": [
+        78,
+        78
+       ],
+       "trich": "tôi biết tôi tin vào ai",
+       "sha256": "35fd391110e21e7ae2283197168278fe57afbdcea0ac9a0f21685f126a05671b",
+       "bam_dong": "a9f4b4648bdec9cac45dc6ae57b3474708269134"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 95 ca mừng Chúa ngự đến cai quản địa cầu; chờ Người là chờ sự công chính mà Tin Mừng đòi hỏi.",
+   "su_diep": "Chờ Chúa bằng cách làm tốt việc hôm nay.",
+   "ap_dung": [
+    "Làm trọn một bổn phận đang bị trì hoãn.",
+    "Đem một lời an ủi đến người đang hoang mang vì tin đồn về ngày tận thế."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5212-I-II/loi-chua.json",
+  "sha256": "a301811111f718e6bb0636efc627f7f020b45c3edf30a0612093308b4977e7a6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 14,
+  "van_tay": "94f36fa76c7e9933d976a5f213e2a7b9e3897b848e1551dd6b63bcd2e492d727"
+ },
+ "van_tay_nguon": "0ae78a7aff0445b3c3e5c51d9daf590db786d81d67b6389823e479af48475ea9",
+ "ghi_luc": "2026-12-28T00:24:41.567Z"
+}

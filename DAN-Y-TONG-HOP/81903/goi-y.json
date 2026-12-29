@@ -1,0 +1,784 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "81903",
+ "celebrationCode": "81903",
+ "ten_le": "Thánh Giuse, bạn trăm năm Đức Maria (19/3)",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "81903/045.md",
+   "ly_do": "Bản trùng của 030"
+  },
+  {
+   "duong_dan": "81903/046.md",
+   "ly_do": "Trùng ý với 030, phần còn lại thuộc lễ Truyền Tin"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 17 bài của thư mục và bộ Lời Chúa của catholic-cal-vn. Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (Other Holy Days — March 19)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Con vua Đavít đặt tên cho Đấng Cứu Độ",
+   "chu_de": "Qua thánh Giuse, lời Chúa hứa với nhà Đavít được thực hiện; Hội Thánh mừng ngài trong ánh sáng mầu nhiệm Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,21",
+    "doan": "gospel",
+    "trich": "bà sẽ sinh hạ một con trai mà ông đặt tên là Giê-su: vì chính Người sẽ cứu dân mình khỏi tội"
+   },
+   "luan_de": "Mọi vinh dự của thánh Giuse đều phát xuất từ Đức Giêsu: ngài nhận Người vào dòng dõi Đavít, che chở Người, và được Người ở bên.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời hứa với nhà Đavít",
+     "giai_thich": "Đavít muốn xây nhà cho Chúa, Chúa lại hứa xây nhà cho Đavít; việc Giuse đặt tên cho Hài Nhi đưa Đức Giêsu vào dòng dõi ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Sm 7,16",
+       "doan": "firstReading",
+       "trich": "Nhà của ngươi và triều đại của ngươi sẽ vững chắc đến muôn đời trước mặt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Thiên Chúa đã thực hiện trọn vẹn lời hứa của mình với vua Đavít.",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "86cd9505f85c496ed7caa5527b0e83cea24d7fa5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "437, 497, 532-534, 1014, 1846, 2177",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đấng được cưu mang bởi Thánh Thần",
+     "giai_thich": "Hài Nhi không do ý muốn loài người; Giuse được mời đón lấy một mầu nhiệm ngài không tự làm ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 1,20",
+       "doan": "gospel",
+       "trich": "đừng ngại nhận Ma-ri-a về nhà làm bạn mình, vì Ma-ri-a mang thai là bởi phép Chúa Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/030.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngài là một đứa con đặc biệt",
+       "sha256": "9de32645027449b811f8cf2d4a2fcfeb56dab527c4220b7fad93d91c5e5a8622",
+       "bam_dong": "d4632095619ff9d9bb509618c521f6b8a907590d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/031.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Giuse thờ lạy những kế đồ khôn dò của Thiên Chúa",
+       "sha256": "08b2b03246bc08974a3c7b62a8023dcd9cff3880431dc8325749552b008e7d5d",
+       "bam_dong": "6325987352e21dcb24dcb6b538ef7a8a50e5688c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tên Giêsu: Đấng cứu khỏi tội",
+     "giai_thich": "Việc đầu tiên người cha được giao là gọi tên con, một cái tên nói lên lòng thương xót của Thiên Chúa dành cho tội nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/031.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ông sẽ đặt tên cho con trẻ là Giêsu, bởi vì Người sẽ cứu dân Người cho khỏi tội.",
+       "sha256": "08b2b03246bc08974a3c7b62a8023dcd9cff3880431dc8325749552b008e7d5d",
+       "bam_dong": "1cdeeb5fbe81a8521b6512da605a4c19612144d7"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "437, 497, 532-534, 1014, 1846, 2177",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mái nhà Nadarét",
+     "giai_thich": "Giuse dạy Con Thiên Chúa làm người và làm thợ; gia đình ngài soi cho bổn phận của cha mẹ và lòng hiếu thảo của con cái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        124,
+        124
+       ],
+       "trich": "thánh Giuse đã chỉ dạy cho Chúa Giêsu từng lời ăn tiếng nói",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "05f0bfe552f34020d8e4348b4cece5ab3dede470"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        130,
+        130
+       ],
+       "trich": "vâng lời cha mẹ đó là vâng lời Chúa",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "ff5c5712d5ead3da73a4e02f2252b7eaec0e226a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2214-2220",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng bảo trợ cho giờ sau hết",
+     "giai_thich": "Truyền thống hình dung ngài qua đời bên Đức Giêsu và Đức Maria, nên Hội Thánh xin ngài chuyển cầu ơn chết lành; lễ hôm nay quy tụ ta quanh bàn thờ để nhận lấy chính Đấng ngài đã bồng ẵm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/031.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "người ta kêu cầu thánh Giuse như Đấng bảo trợ cho được chết lành",
+       "sha256": "08b2b03246bc08974a3c7b62a8023dcd9cff3880431dc8325749552b008e7d5d",
+       "bam_dong": "a66424582b1722304a8c62f0d7afcc7384d52485"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "437, 497, 532-534, 1014, 1846, 2177",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I trao lời hứa cho nhà Đavít, bài đọc II mở lời hứa ấy cho mọi kẻ tin, Tin Mừng cho thấy một người con nhà Đavít khiêm tốn đón nhận.",
+   "su_diep": "Chúa giữ lời hứa qua những con người dám đón Đức Giêsu vào nhà mình.",
+   "ap_dung": [
+    "Gọi tên Giêsu trong lời cầu nguyện mỗi tối của gia đình.",
+    "Xin thánh Giuse cầu cho mình và người thân được ơn chết lành."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tin trong đêm tối",
+   "chu_de": "Như Áp-ra-ham, thánh Giuse tin vào lời hứa khi mọi sự xem ra không thể.",
+   "loi_chua_nen": {
+    "ref": "Rm 4,18",
+    "doan": "secondReading",
+    "trich": "Mặc dầu tuyệt vọng, ông vẫn tin rằng mình sẽ trở thành cha nhiều dân tộc"
+   },
+   "luan_de": "Đức tin không xóa bóng tối, nhưng cho ta đủ ánh sáng để bước tiếp vì Đấng hứa thì trung thành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con cháu đức tin của Áp-ra-ham",
+     "giai_thich": "Lời hứa không đến nhờ lề luật nhưng nhờ lòng tin; Giuse thuộc về dòng những người nhận ơn như quà tặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 4,13",
+       "doan": "secondReading",
+       "trich": "nhưng là nhờ sự công chính của đức tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/032.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Joseph stands in the tradition of Abraham",
+       "sha256": "ed8c04fad48fa37849c4b727b06ddd659ec43cdb57357cfec9b1ede6de8f5936",
+       "bam_dong": "d20b1748414f32b2133743998e8d6caeedc8a67d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This promise was fulfilled through those who put faith in Christ, the son of Abraham.",
+       "sha256": "b1f59ff69ccfd350419253e7b1983c993c9b2db18b939fce1f2b6281f4d7465c",
+       "bam_dong": "cf33b0129e6f88e21be0794db6ba0ebd008ccb09"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa trung thành dù lời hứa xem ra xa vời",
+     "giai_thich": "Điểm tựa của người tin là chính Thiên Chúa, Đấng làm được điều con người không dám mong.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 4,17",
+       "doan": "secondReading",
+       "trich": "Ðấng cho kẻ chết sống lại, và kêu gọi cái không có như có"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "to a person of faith God remains true to his promises and utterly reliable",
+       "sha256": "16be2bec05c1c16c11fb39e78c8675faa6676e05fc1fa01a5636ae9b17f08f45",
+       "bam_dong": "74a2a45c7531e845a547c105b410e90403a926f4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Tin là chấp nhận đúng sự thật lời nói của Thiên Chúa",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "fc30adf7ecc6b25d468a5fbded5a7a10cf986a23"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bước đi mà chưa hiểu hết",
+     "giai_thich": "Giuse sống bên những huyền nhiệm, canh giữ điều mình không thấu, và vẫn yêu mến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/042.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Không hiểu mà vẫn phải tin, phải yêu.",
+       "sha256": "149b970bb6f8f4adebde8e03f2f59152d907bc376030234d20d53917fa5ba2e5",
+       "bam_dong": "f6372f4b5bbc4e49604cc271e0c7281b128f2c9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/042.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Ngài có ngọn lửa đức mến soi đường.",
+       "sha256": "149b970bb6f8f4adebde8e03f2f59152d907bc376030234d20d53917fa5ba2e5",
+       "bam_dong": "ca8b2a0230e30dec22357f7c452304b331fc550e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thử thách luyện đức tin",
+     "giai_thich": "Không một lời than trách: nhận lấy vì lòng mến, gian nan trở thành phương thế nên thánh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/036.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đức vâng lời của ngài cũng là một đức vâng lời bị thử thách",
+       "sha256": "fcf378e8f972870d8126636b7361d4ebaccd92601288b4ff8b06f4ba2d1f9ce9",
+       "bam_dong": "51d43cf38a39a0e2a7b7334b403083a70fccd1ad"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "những gian nan thử thách sẽ thanh luyện các nhân đức",
+       "sha256": "fcf378e8f972870d8126636b7361d4ebaccd92601288b4ff8b06f4ba2d1f9ce9",
+       "bam_dong": "558bf93cdae590c43b02d778bca6072fea3d5151"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II đặt tên cho điều Tin Mừng kể: một đức tin được kể là công chính.",
+   "su_diep": "Khi chưa thấy đường, hãy cứ nắm lấy Đấng đã hứa.",
+   "ap_dung": [
+    "Nêu tên một nỗi tối tăm đang gặp và phó thác nó cho Chúa.",
+    "Đọc lại Rm 4 trong giờ cầu nguyện."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người công chính tỉnh dậy và làm",
+   "chu_de": "Công chính là để ý Chúa đi trước toan tính của mình, rồi thi hành ngay.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,24a",
+    "doan": "gospel",
+    "trich": "Khi tỉnh dậy, Giu-se đã thực hiện như lời Thiên thần Chúa truyền"
+   },
+   "luan_de": "Thánh Giuse từ bỏ phương án tốt đẹp của mình để nhận phương án của Thiên Chúa, và gánh trách nhiệm ấy suốt đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu không kết án",
+     "giai_thich": "Trước điều không hiểu nổi, ngài chọn cách không làm tổn thương người mình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 1,19",
+       "doan": "gospel",
+       "trich": "không muốn tố cáo bà, nên định tâm lìa bỏ bà cách kín đáo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Ngài tôn trọng cõi riêng của Đức Maria.",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "52b5b91f2903f66c5995380c1eaa1d57232ec024"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "ông im lặng ôm lấy nổi đau và âm thầm trả Ma-ri-a về với bí mật của cô",
+       "sha256": "5725bc285fda465653331a12bf7702ed7b2ade0454ca56379c4bb1a2620a9bb3",
+       "bam_dong": "7f4783ea681c442d352bff75f961660465b9f610"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đổi chọn lựa theo ý Chúa",
+     "giai_thich": "Một giải pháp hợp tình hợp lý vẫn có thể chưa phải điều Chúa muốn; chọn theo ý Người có cái mất và cái được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/004.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Thiên Chúa đã mời gọi thánh Giuse phải có một chọn lựa khác",
+       "sha256": "6f61d18ee6ebc0aadc14de6a241c1db964ab500f71c3aeb62e749cef21417788",
+       "bam_dong": "062f90a57df31435191b55a2dc8c467eaf6c006b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/004.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chọn lựa bao gồm cả sự Được và Mất.",
+       "sha256": "6f61d18ee6ebc0aadc14de6a241c1db964ab500f71c3aeb62e749cef21417788",
+       "bam_dong": "c716e5e50f80b5568117474d5af297a6b6f52974"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vâng lời mau mắn",
+     "giai_thich": "Đức tin của ngài đi đôi với hành động dứt khoát, không đợi thêm dấu lạ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/044.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ông chỉ cần một dấu hiệu cỏn con là đọc được thánh ý Chúa và thực thi ngay lập tức",
+       "sha256": "5725bc285fda465653331a12bf7702ed7b2ade0454ca56379c4bb1a2620a9bb3",
+       "bam_dong": "3be1fb5ceb429737ddd9821a7a3a462126ad7851"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/037.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "đức tin đi đôi với hành động mau mắn",
+       "sha256": "3bef580153e3297f2c85b1fa3d9bf158f45afd9fc4e93c987e1b3dd56b4b29dd",
+       "bam_dong": "079d83a9dff38c1a64d14a179328560751db7c46"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự do và trách nhiệm",
+     "giai_thich": "Chúa trao việc, không làm thay: Giuse phải tự cân nhắc, tính toán, có sáng kiến trong từng hoàn cảnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/037.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Chúa để Ngài tự do. Và Ngài phải chịu trách nhiệm về sự tự do của mình.",
+       "sha256": "3bef580153e3297f2c85b1fa3d9bf158f45afd9fc4e93c987e1b3dd56b4b29dd",
+       "bam_dong": "3ed00c22fa41859510e1b73321907174e9ff337f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        148,
+        148
+       ],
+       "trich": "công chính là trung tín với nhiệm vụ",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "d54d734a8a85b0ff61bb97e4702d1d4695e5a6ba"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Như Đavít phải bỏ dự tính riêng để nghe lời Chúa trong bài đọc I, Giuse bỏ toan tính của mình để đón điều Chúa định.",
+   "su_diep": "Nghe được ý Chúa thì đừng hoãn.",
+   "ap_dung": [
+    "Làm ngay một việc bổn phận đang trì hoãn.",
+    "Trước một quyết định, dành giờ hỏi xem Chúa muốn gì."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thinh lặng đầy Thiên Chúa",
+   "chu_de": "Tin Mừng không ghi một lời nào của thánh Giuse; sự thinh lặng của ngài là lắng nghe, cầu nguyện và phục vụ.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,20",
+    "doan": "gospel",
+    "trich": "Thiên thần hiện đến cùng ông trong giấc mơ"
+   },
+   "luan_de": "Thinh lặng tích cực không phải là rút lui, mà là dành chỗ cho Chúa nói để mình làm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải thinh lặng nào cũng tốt",
+     "giai_thich": "Có im lặng vì sợ, vì giận, vì dửng dưng; im lặng của Giuse là vâng phục đức tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/038.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "sự thinh lặng của thánh Giuse là một hoạt động thường xuyên tích cực",
+       "sha256": "276731edfde86ada9c4199f4c95a5f2f663ab1762cf43b8f84cbfc6423dc4287",
+       "bam_dong": "45e5a61ce8c016824cc5a7d4df977543c6d4d47d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "Đây là một sự lặng im chứa đầy Thiên Chúa",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "cccea5484cd6a6a985b51201f4173979cdd415ab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sa mạc trong tâm hồn",
+     "giai_thich": "Chính trong thinh lặng, Chúa đào tạo cho ngài một sự tự do mới: sẵn sàng bỏ ý riêng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/038.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "sa mạc là tâm hồn thinh lặng của Ngài",
+       "sha256": "276731edfde86ada9c4199f4c95a5f2f663ab1762cf43b8f84cbfc6423dc4287",
+       "bam_dong": "59c2ac6e883259a546290390d4e518650b6ed46a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        213,
+        213
+       ],
+       "trich": "Ai cầu nguyện suy gẫm và chiêm niệm trong thinh lặng sẽ dễ gặp được Chúa.",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "a018472e84a8c73bc4b21563493c44d1d6e5e5fc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời nói là việc làm",
+     "giai_thich": "Giữa thế giới ồn ào, người ta cần chứng nhân làm nhiều hơn nói.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/030.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Lời nói của Người là làm bổn phận",
+       "sha256": "9de32645027449b811f8cf2d4a2fcfeb56dab527c4220b7fad93d91c5e5a8622",
+       "bam_dong": "28ccee937326d9dc2bd3eacbefb6cd38bf06c147"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        135,
+        135
+       ],
+       "trich": "Người làm nhiều nhưng nói ít.",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "18152f8d51f14d97c046397abcf1929a75aeb2a9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiện diện tỏa sáng",
+     "giai_thich": "Một đời sống có chiều sâu nội tâm có thể nói về Tin Mừng mà không cần nhiều lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/038.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Nhiều khi sự hiện diện thinh lặng vẫn có sức gây được cảm tưởng tốt về Tin Mừng",
+       "sha256": "276731edfde86ada9c4199f4c95a5f2f663ab1762cf43b8f84cbfc6423dc4287",
+       "bam_dong": "5b94463624926970f43e2f4d87b3dfec56c950ff"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đavít bàn bạc để xây đền cho Chúa; Giuse lặng lẽ biến đời mình thành nơi Chúa ở.",
+   "su_diep": "Bớt một chút tiếng ồn để nghe được tiếng Chúa.",
+   "ap_dung": [
+    "Giữ mười phút thinh lặng mỗi ngày, không điện thoại.",
+    "Thay một lời phàn nàn bằng một việc phục vụ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Người gìn giữ âm thầm",
+   "chu_de": "Đấng đã gìn giữ Đức Giêsu và Đức Maria nêu gương và chuyển cầu cho Hội Thánh, cho mọi gia đình.",
+   "loi_chua_nen": {
+    "ref": "Mt 1,16",
+    "doan": "gospel",
+    "trich": "Gia-cóp sinh Giu-se là bạn của Ma-ri-a"
+   },
+   "luan_de": "Được trao điều quý nhất của Thiên Chúa, ta gìn giữ bằng phục vụ khiêm tốn, không phải bằng phô trương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Điểm tựa trong lúc khó khăn",
+     "giai_thich": "Ngài che chở Thánh Gia; Hội Thánh tin ngài cũng che chở các chi thể của Chúa Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/039.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài được coi như điểm tựa của Đức Mẹ Maria và Chúa Giêsu",
+       "sha256": "9b47df8390a5772613c77a795821155e8e6728eb64c2fd52dad8d7a56efad701",
+       "bam_dong": "608d628acd346e20483dcc3604ebc2877309017f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "ngài cũng sẽ bênh vực gìn giữ và bảo vệ các phần tử như thế",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "3d390b72ba11efd8d7be5f8ce12e71ed098268f4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nội tâm rồi đi vào đời",
+     "giai_thich": "Từ chỗ nghe Chúa, ngài đi vào cuộc sống xóm làng, chia sẻ đức tin bằng chính đời mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/041.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "thánh Giuse chia sẻ Đức Tin bằng chính đời sống của ngài hơn là bằng lời nói",
+       "sha256": "7ae606f8a8f0161641e8d29415b579e0318488192e7ef2d22f8297ff7cbf7595",
+       "bam_dong": "e17c249cc79ee7f913cd22bfbcf0a8cade0174bc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/041.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Ngài đi sâu vào cuộc sống con người để phục vụ.",
+       "sha256": "7ae606f8a8f0161641e8d29415b579e0318488192e7ef2d22f8297ff7cbf7595",
+       "bam_dong": "379b5fc8939742be63e68aac69f711c2d4f78625"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gia đình đang cần nâng đỡ",
+     "giai_thich": "Giữa những rạn nứt, gia đình học nơi ngài lắng nghe Lời Chúa và hy sinh cho nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/040.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Có những bình an và có những khủng hoảng.",
+       "sha256": "c29e590ca8c8c98911fa2352476891cb25fd009d3456122bc8ac102a23383538",
+       "bam_dong": "514dee4069404de58a6bef375fc6f8269073845c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/040.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "nhờ Ngài mà được hạnh phúc nhờ sự lắng nghe Chúa và thi hành ý Chúa",
+       "sha256": "c29e590ca8c8c98911fa2352476891cb25fd009d3456122bc8ac102a23383538",
+       "bam_dong": "336b05b5aa751a884556721a795285333ff1d789"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đi tìm khi lạc mất",
+     "giai_thich": "Người gìn giữ không bỏ cuộc: cha mẹ học kiên nhẫn đi tìm con trong chính thế giới của con.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        187,
+        187
+       ],
+       "trich": "Hãy bắt chước Thánh Giuse: Đi tìm.",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "6db02768d16016989a52c7425678c509b80cab11"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81903/043.md",
+       "dong": [
+        188,
+        188
+       ],
+       "trich": "Muốn đi tìm thì phải hy sinh, phải quên mình",
+       "sha256": "b79ad3d1d52ecaf0a93ec9eae0a6fba412832253fd3616442e5e80c2ac7ad32c",
+       "bam_dong": "3233a3e2ddc95ef9afd305f9ff2688533fc9da56"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ngôi nhà Chúa hứa dựng cho Đavít được gìn giữ trong mái nhà của Giuse và còn tiếp tục trong Hội Thánh.",
+   "su_diep": "Giữ lấy điều Chúa trao, âm thầm mà tận tụy.",
+   "ap_dung": [
+    "Dành một buổi tối trọn vẹn cho gia đình.",
+    "Cầu nguyện với thánh Giuse cho Hội Thánh Việt Nam."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/81903/loi-chua.json",
+  "sha256": "09ff3dce6636e85032977d0cfe2cfbf65d91c0c057c31799704fb740dc113090",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 16,
+  "van_tay": "152f49364d71caa0e860ad8efa429d6738cfd0c9803ca1b1605699e08fea7e41"
+ },
+ "van_tay_nguon": "8489b2a83d994b187356734928dc57500d005e1beaf7da974f1c3b8a2ed45241",
+ "ghi_luc": "2026-12-11T03:11:26.600Z"
+}

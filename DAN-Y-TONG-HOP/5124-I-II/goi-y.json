@@ -1,0 +1,713 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5124-I-II",
+ "celebrationCode": "5124",
+ "ten_le": "Thứ Năm Tuần XII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": "Không có mục Phụ lục I cho mã này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5124-I-II/033.md",
+   "ly_do": "Bản trùng 83% với 032"
+  },
+  {
+   "duong_dan": "5124-I-II/037.md",
+   "ly_do": "Chỉ tóm lược biến cố 2 V 24 trong một đoạn"
+  },
+  {
+   "duong_dan": "5124-I-II/041.md",
+   "ly_do": "Bản trùng 75% với 038"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không chỉ nói Lạy Chúa",
+   "chu_de": "Thi hành ý Cha",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-29",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Không phải tất cả những ai nói với Thầy: “Lạy Chúa, Lạy Chúa”, là được vào nước trời, nhưng chỉ có người thực hiện ý Cha Thầy ở trên trời, kẻ ấy mới được vào nước trời"
+   },
+   "luan_de": "Lời cầu nguyện thật dẫn đến việc làm: điều mở cửa Nước Trời là thi hành ý Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ý Cha là tiêu chuẩn",
+     "giai_thich": "Đọc kinh và lãnh bí tích là tốt, nhưng điều quyết định là sống lời Chúa dạy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "chỉ có người thực hiện ý Cha Thầy ở trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cái có tính quyết định là thi hành ý Cha, sống những lời dạy của Chúa Giêsu.",
+       "sha256": "282970cc4852dc37364872f059acd647dc3850b93837357411200d655792ec50",
+       "bam_dong": "6d88bf0aa6ab2701c152944858786aa1a0628caf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hành động chứng minh lòng thành",
+     "giai_thich": "Lời đẹp không thay được việc làm; yêu thì vâng nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Lạy Chúa, Lạy Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Những lời nói bóng bảy không thay thế được việc làm.",
+       "sha256": "16d45e2481ec1dff15ac7eb120fe2bbe1cf22d703ec1cc3ac93c0d8243c83fa2",
+       "bam_dong": "8be8b7c3731e2a311f5f73a68725f1b15626ac85"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đi lễ mà chưa sống đạo",
+     "giai_thich": "Người dự lễ đều đặn mà không thực hành Tin Mừng cũng phải xét lại mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Ta chẳng hề biết các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Những Kitô hữu đi lễ ngày chủ nhật mà không thực hành Phúc âm thì cùng chính là những người không sống đạo mà còn tệ hơn.",
+       "sha256": "8c2e81cd29475baa205373670d79c20b54e7b26f60c388a8a836282bd8b47ee6",
+       "bam_dong": "38a7a74d0da35a7291ac7a56b61e03260a362ef8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không có ngăn kéo cho đức tin",
+     "giai_thich": "Đức tin không chia đời tư với đời công, nhưng là linh hồn của mọi phản ứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "ai nghe những lời Thầy nói đây và đem thực hành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người đó sẽ không còn phân ranh giữa đời sống tư với đời sống công, cũng không đặt niềm tin vào một trong những ngăn kéo của trái tim họ.",
+       "sha256": "d5977ff954a45ed89f9bca70e7545f0cfc7194881b864752817a62ce8bcfbb16",
+       "bam_dong": "d6cedccd9e33112df901c381b02185ee33274d36"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời cảnh báo của Chúa Giêsu khép lại Bài Giảng Trên Núi: mọi điều đã nghe phải thành đời sống.",
+   "su_diep": "Hôm nay hãy làm một điều bạn đã nghe.",
+   "ap_dung": [
+    "Thánh lễ ngày thường",
+    "Xét mình buổi tối"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhà trên đá",
+   "chu_de": "Nền móng đời Kitô hữu",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-29",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "thì giống như người khôn ngoan, đã xây nhà mình trên đá; mưa có đổ xuống, nước có tràn vào, gió bão có thổi đến và lùa vào nhà đó, nhà đó vẫn không sập, vì nhà ấy được xây trên đá"
+   },
+   "luan_de": "Bão đến với cả hai ngôi nhà; khác nhau là nền: nghe lời Chúa rồi đem ra thực hành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe trước đã",
+     "giai_thich": "Muốn làm theo thì trước hết để Chúa có dịp nói, qua Kinh Thánh, người hướng dẫn và thinh lặng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "ai nghe những lời Thầy nói đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/005.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Trước hết, Ngài nói với chúng ta qua Thánh kinh qua những giới răn mà Ngài đã ban bố.",
+       "sha256": "bbbbc25a6f6b652dc4b1e2ab342c741bdd9ec8ed5d2ff6cf8726845b7b765dc9",
+       "bam_dong": "ad036e6f060038fa71e31f424aadab303429847c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biết phải thành làm",
+     "giai_thich": "Kiến thức đạo chưa đủ; lý thuyết phải trở thành sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "không đem ra thực hành, thì giống như người ngu đần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Kiến thức phải biến thành hành động, lý thuyết phải được thực hành, thần học phải được trở thành sự sống.",
+       "sha256": "6455d00ba1993d453410cbee382a7d22085d5716a2e9027f6143cc937dd8ebcf",
+       "bam_dong": "f6c77f386c77182bc04ac5fa4703faa6038cedf2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đứng vững khi bị thử thách",
+     "giai_thich": "Lời đã thấm vào đời thường mới giữ được người tín hữu trong cơn bách hại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "mưa có đổ xuống, nước có tràn vào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Bổn phận của chúng ta là phải đặt nền móng cho ngôi nhà bằng cách thực thi lời Chúa dạy và làm cho lời Chúa thấm nhập vào đời sống hằng ngày, chẳng vậy sẽ không thể đứng vững khi mưa sa bão táp của thử thách bách hại kéo đến.",
+       "sha256": "99e2db57c8f5af632121c5d740e7c46bb45c35490a4a8094a0a798b42c747c57",
+       "bam_dong": "50e4b844b0f851c7c6b22e4031d06e795463a448"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chưa muộn để xây lại",
+     "giai_thich": "Ai nhận ra mình đang đứng trên cát vẫn còn thời giờ làm lại nền.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "nhà sẽ sập và sẽ trở nên đống hoang tàn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/005.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Nếu chẳng may nó đang nằm trên nền cát, thì cũng chưa phải là muộn, để chúng ta làm lại.",
+       "sha256": "bbbbc25a6f6b652dc4b1e2ab342c741bdd9ec8ed5d2ff6cf8726845b7b765dc9",
+       "bam_dong": "752a6a1cb4fa5fb8f28274e24043d9cbe8603a4a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xây nhà cho người khác",
+     "giai_thich": "Lối sống đúc theo lời Chúa là cách loan báo Tin Mừng hữu hiệu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "đã xây nhà mình trên đá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/005.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Chúng ta chỉ có thể truyền giáo cách hữu hiệu bằng chính lối sống của chúng ta, một lối sống được khuôn đúc theo những lời Chúa dậy.",
+       "sha256": "bbbbc25a6f6b652dc4b1e2ab342c741bdd9ec8ed5d2ff6cf8726845b7b765dc9",
+       "bam_dong": "b4cab5ea857a0163b1a4312d0e46cc17255e6049"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Hình ảnh mưa lũ nói đến thử thách mà dân Chúa trong sách Các Vua quyển hai đã nếm khi thành bị vây.",
+   "su_diep": "Đời bạn đứng được là nhờ điều bạn thực hành.",
+   "ap_dung": [
+    "Hôn phối",
+    "Khai giảng lớp giáo lý"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Coi chừng đạo đức tự mãn",
+   "chu_de": "Khiêm tốn trước mặt Chúa",
+   "loi_chua_nen": {
+    "ref": "Mt 7, 21-29",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "nào chúng con đã không nhân danh Chúa mà nói tiên tri, nhân danh Chúa mà trừ quỷ, và nhân danh Chúa mà làm nhiều phép lạ đó ư?"
+   },
+   "luan_de": "Cả việc đạo và việc phục vụ lớn lao cũng không thay được một cuộc đời vâng theo Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chức vụ không bảo đảm",
+     "giai_thich": "Người giảng dạy, người có trách nhiệm càng cần sống khớp với lời mình nói.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "nhân danh Chúa mà trừ quỷ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Một chức vụ trong Giáo hội, một vai trò của kẻ hữu trách …không thể là một bảo đảm được.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "75069cab0ee8fdb14e7809a6bb00eb40e9b4362d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đọc kinh rồi tự mãn",
+     "giai_thich": "Chuyện vị tu sĩ ngủ quên nhắc rằng tự mãn làm người ta bớt đề phòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "là được vào nước trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/038.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "- Những ngày ông có đọc kinh cầu nguyện buổi sáng, ông cảm thấy tự mãn và do đó không đề phòng, nên tôi dễ cám dỗ ông hơn.",
+       "sha256": "3edef31192eba2de6460547ed4fc33697ac9c8f881f54793c24194f237b6401a",
+       "bam_dong": "6c817d5d3fdab90fe216907c8eff5c342bae2801"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ đạo để ai thấy",
+     "giai_thich": "Sống đạo cho người khác thán phục là lạc khỏi ý Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "hãy lui ra khỏi mặt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Cho nên có khi chúng ta giữ đạo chỉ để người ta thấy chứ không phải để Thiên Chúa thấy, để cho người khác thán phục thôi.",
+       "sha256": "3ab382ed7faff3eb9abf6da5bf16ef36cef5816ec518f3468804e5b07402e450",
+       "bam_dong": "48d5720a96cd7b581d4b4e5b18d883dc74e10d74"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện đổi ngày sống",
+     "giai_thich": "Thước đo lời cầu nguyện là nó có làm ngày sống khác đi không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 7, 21-29",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Lạy Chúa, Lạy Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Sau hết, lời cầu nguyện của tôi có được thể hiện không ?",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "f2b6448266cfb0805d0f0f158ad6a72c45040283"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân chúng kinh ngạc vì Chúa dạy như Đấng có quyền: Người không để họ dừng ở hình thức.",
+   "su_diep": "Chúa biết lòng thật của bạn; hãy để Người uốn nắn.",
+   "ap_dung": [
+    "Tĩnh tâm ban hành giáo",
+    "Người phục vụ phụng vụ"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Chúa nghe tiếng người khốn khó",
+   "chu_de": "Thiên Chúa trong chuyện nhà rối ren",
+   "loi_chua_nen": {
+    "ref": "St 16, 1-12. 15-16",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Chúa đã nghe biết sự khốn khó của ngươi"
+   },
+   "luan_de": "Giữa một gia đình tổn thương vì những toan tính riêng, Thiên Chúa vẫn đi tìm người bị đẩy ra và mời gọi bước đi với Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa nói qua chuyện đời",
+     "giai_thich": "Abraham là người bằng xương bằng thịt đang loay hoay; Thiên Chúa vẫn lên tiếng trong chính kinh nghiệm ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "St 16, 1-12. 15-16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Và Abram nghe theo lời bà Sarai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God is always speaking to us in our human experiences.",
+       "sha256": "1e780c107a52b4a35bd8f08fca019530aebefd77e2bda0045f3c9dc85249aa64",
+       "bam_dong": "26d77da2b6a41b32358bd471d487b044753df5b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đời sống là chất liệu cầu nguyện",
+     "giai_thich": "Nỗi khổ không con của Abraham là đề tài giữa ông với Chúa; nỗi lo của ta cũng vậy.",
+     "kinh_thanh": [
+      {
+       "ref": "St 16, 1-12. 15-16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ta sẽ tăng số con cháu ngươi nhiều không thể đếm được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Thiên Chúa nói với Abraham \"ngay trong lòng cuộc đời ông”.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "1a1f983c0f70393969893480d6e7755da7dbda2e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đứng dậy mà đi",
+     "giai_thich": "Chúa bảo Agar trở về; Người cũng đòi ta đừng thụ động nhưng bước đi trước mặt Người.",
+     "kinh_thanh": [
+      {
+       "ref": "St 16, 1-12. 15-16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Hãy trở về với bà chủ ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Lời đầu tiên. Đó là điều Chúa đòi con trước tiên. “Hãy đi\" “Hãy tiến lên !\" Đừng thụ động.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "df4f0fc12208ca9a5ce985aadccd309c8a762557"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống giao ước nhờ ơn Chúa",
+     "giai_thich": "Gắn bó với Thiên Chúa không dựa sức riêng mà dựa vào ơn Người trong Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "St 16, 1-12. 15-16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ngươi sẽ đặt tên cho nó là Ismael"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Lạy Chúa, không phải dựa sức riêng mà chúng con có thể sống “liên kết” với Chúa.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "5611502762a6202042ae6db33448f9b79377bb1b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I: chuyện Agar cho thấy điều Chúa Giêsu dạy không chỉ là khẩu hiệu: nghe Chúa rồi làm, cả khi nhà mình đang rối.",
+   "su_diep": "Chúa đã nghe nỗi khổ của bạn.",
+   "ap_dung": [
+    "Năm lẻ",
+    "Cầu cho gia đình gặp khó"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Lời hứa giữa đổ nát",
+   "chu_de": "Chúa không bỏ dân Người",
+   "loi_chua_nen": {
+    "ref": "2 V 24, 8-17",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Vua đã đem toàn thể Giêrusalem đi đày"
+   },
+   "luan_de": "Khi thành thánh bị cướp phá và dân bị lưu đày, chỗ dựa không còn là đền đài mà là sự hiện diện trung tín của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe tiếng ngôn sứ",
+     "giai_thich": "Vua không nghe Giêrêmia mà cậy vào mưu lược chính trị: một kiểu xây trên cát.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 24, 8-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Vua làm điều mất lòng Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Nhưng Sédécias không nghe.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "f7a1242cf7f5fdafe0bd1543128d6f02c3f59fba"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời hứa không miễn thử thách",
+     "giai_thich": "Hội Thánh cũng không được hứa tránh khỏi những hình thức chết chóc bên ngoài.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 24, 8-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Vua này mang về tất cả kho tàng của đền thờ Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "Phải suy nghĩ và cầu nguyện nhiều qua các biến cố như thế Bởi vì chúng có một ý nghĩa cho mọi thời đại, cho thời đại chúng ta, cho Giáo hội Hôm Nay. Các lời hứa của Đức Kitô ( Các lực lượng hỏa ngục sẽ không phá nổi hội Thánh. . . Thầy sẽ ở lại với anh em mọi ngày cho đến tận thế ) cũng không miễn trừ cho Hội thánh tránh khỏi những hình thức chết chóc bên ngoài...",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "61e6737e1741bc4f89520807fcecae4601201928"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiện diện giữa sự chết",
+     "giai_thich": "Điều được bảo đảm là Chúa ở đó và dẫn đến sự sống mới.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 24, 8-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "không sót lại gì cả, ngoại trừ đám dân nghèo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Những lời hứa của Đức Kitô không nhằm bảo toàn Giáo hội, nhưng đủ xác quyết sự hiện diện của Người ngay giữa sự chết để dẫn đến một sự sống mới.",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "c01d327eca35db74c9406820112f0d1f7a961382"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin trong đêm tối",
+     "giai_thich": "Dân được tinh luyện sẽ trở về; tin vào điều ấy khi mọi sự có vẻ thất bại là khó nhưng là đường Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "2 V 24, 8-17",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Vua Babylon dẫn họ sang Babylon làm tù binh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5124-I-II/039.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "Dân sẽ từ nơi lưu đày trở về .",
+       "sha256": "d6bf05a03250b6901ed95e796618c42d3b10c33ec3d324d80b6b3ffe5c56504e",
+       "bam_dong": "3cca99eee6fe35c9b0caf6efcfe6f3ee444991bf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm II: cảnh Giêrusalem thất thủ đặt cạnh ngôi nhà bị lũ cuốn, hỏi ta đang dựa đời mình vào đâu.",
+   "su_diep": "Nhà cửa có thể mất; Chúa thì ở lại.",
+   "ap_dung": [
+    "Năm chẵn",
+    "Cầu cho người di tản, tị nạn"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5124-I-II/loi-chua.json",
+  "sha256": "668e1bc58559c42ebd0ab2aa0341a0d604958738b733f24433168fa1ca89bb2c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 15,
+  "van_tay": "610817e256653ae14b75d88410f72d7a603b9b579245f5c65f16c4cad3ef9617"
+ },
+ "van_tay_nguon": "44760d0efa5a1165310b404c69cbce3dfe3f6cc348a5134172316eca02f5e743",
+ "ghi_luc": "2026-12-27T04:17:21.191Z"
+}

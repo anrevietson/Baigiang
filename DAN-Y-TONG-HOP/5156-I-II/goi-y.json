@@ -1,0 +1,596 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5156-I-II",
+ "celebrationCode": "5156",
+ "ten_le": "Thứ Bảy Tuần XV Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục và Lời Chúa năm I, II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5156-I-II/039.md",
+   "ly_do": "Trùng 043"
+  },
+  {
+   "duong_dan": "5156-I-II/040.md",
+   "ly_do": "Trùng 005"
+  },
+  {
+   "duong_dan": "5156-I-II/042.md",
+   "ly_do": "Trùng 043"
+  },
+  {
+   "duong_dan": "5156-I-II/041.md",
+   "dong": [
+    30,
+    122
+   ],
+   "ly_do": "Mục lục lẫn vào bài"
+  },
+  {
+   "duong_dan": "5156-I-II/007.md",
+   "dong": [
+    14,
+    18
+   ],
+   "ly_do": "Giai thoại ghi sai niên đại"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Người Tôi Trung Chúa yêu dấu",
+   "chu_de": "Bị tìm cách giết, Đức Giêsu vẫn lặng lẽ chữa lành.",
+   "loi_chua_nen": {
+    "ref": "Mt 12,18",
+    "doan": "gospel",
+    "trich": "Này là tôi tớ Ta đã chọn, là người Ta rất yêu dấu"
+   },
+   "luan_de": "Con đường của Đấng Mêsia là phục vụ khiêm tốn đến thập giá, và qua đó công chính toàn thắng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Rút lui mà không bỏ cuộc",
+     "giai_thich": "Người lánh đi vì giờ chưa đến, rồi tiếp tục sứ mạng nơi khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/003.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài rút lui vì giờ chạm trán chưa tới.",
+       "sha256": "cd41de2e884d300f156838b5644d16c897d381f7388f1ce63e957ec92fe4d58f",
+       "bam_dong": "361f54091ee6ffa316d173a2df05ae6e974503c4"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá chứ không phải ngai vàng",
+     "giai_thich": "Cái nhìn bên ngoài thấy thất bại; hạt giống chết đi mới sinh hoa trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/004.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "như hạt giống phải chết đi mới sinh được những hoa trái mới",
+       "sha256": "56131a35d7d443cab1f47bd69e5b7d438d838dcf95a77fc2ec32fa9c394900ce",
+       "bam_dong": "3e049977c79406f7cb28818113dc6500929d4fc6"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đẹp lòng Cha trong lời và việc",
+     "giai_thich": "Tôi tớ là người phục vụ và hiến mạng sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Nói đến chữ tôi tớ là nói đến phục vụ không điều kiện",
+       "sha256": "6acc3a215767747acc9361dcd864905cb72ee6445b67c85b079c011733ae9870",
+       "bam_dong": "1a47ea31a30e5522976ad546bc4e7e6cafa2ef4e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ra đi giới thiệu lòng thương bằng đời sống",
+     "giai_thich": "Khi không thể nói, vẫn còn cách rao giảng âm thầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nếu không thể rao giảng bằng lời nói, thì vẫn còn nhiều cách thế khác âm thầm nhưng không kém hữu ích.",
+       "sha256": "9a2300214075369d1715b84d2090594d78a47165c37600cedb6bc85b8fc1cf5e",
+       "bam_dong": "f80421ed6c8d2138f406dfedc935c6eefd407889"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm. Năm I xem gợi ý 4, năm II xem gợi ý 5.",
+   "su_diep": "Người hiền lành ấy đi đến cùng.",
+   "ap_dung": [
+    "Làm một việc tốt mà không cho ai biết."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Cây lau bị giập, tim đèn còn khói",
+   "chu_de": "Chúa không vứt bỏ điều yếu ớt còn lại nơi con người.",
+   "loi_chua_nen": {
+    "ref": "Mt 12,20",
+    "doan": "gospel",
+    "trich": "Người không bẻ gãy cây sậy đã giập"
+   },
+   "luan_de": "Ai được Chúa kiên nhẫn nâng lên thì cũng được gọi giữ lại đốm sáng nơi người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khích lệ chứ không làm nản",
+     "giai_thich": "Người đến để ngọn lửa sắp tàn lại cháy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Điều vô cùng quí báu về Chúa Giêsu là ngài làm phấn kích chứ không làm nản lòng.",
+       "sha256": "cd41de2e884d300f156838b5644d16c897d381f7388f1ce63e957ec92fe4d58f",
+       "bam_dong": "07d2e15a2c430b968837edbf7f505cef1f9bdcd7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiên nhẫn chờ người trở về",
+     "giai_thich": "Lời nói với người phụ nữ ngoại tình cho thấy lòng chờ đợi của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu vẫn kiên nhẫn chờ đợi hy vọng mọi người trở về với Ngài",
+       "sha256": "51a46f8d1994a57eaab8d16923a908cb7a8f9868f1d663be554be9d6455fefd2",
+       "bam_dong": "8fa3eb20d9105f74388567da709a08da2729d587"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái nhìn thấy vẻ đẹp",
+     "giai_thich": "Đừng để mắt chỉ còn thấy cái xấu nơi người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/043.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Nơi mỗi người, vẻ đẹp của Thiên Chúa vẫn còn chiếu sáng.",
+       "sha256": "3fe2601a50c06f0785ac215802a90bf60111b6253f9a702b0aa814ba1ec2fda5",
+       "bam_dong": "b080c6c406e2ec548b35a3d5dcb648e5a4f2e971"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nuôi dưỡng điều tốt còn lại",
+     "giai_thich": "Nhất là nơi người bị coi là đã hỏng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/043.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "trân trọng bảo vệ, khuyến khích và nuôi dưỡng những gì tốt đẹp còn lại",
+       "sha256": "3fe2601a50c06f0785ac215802a90bf60111b6253f9a702b0aa814ba1ec2fda5",
+       "bam_dong": "7d99799a17d0457ed95ce969baf815ff7018553e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm.",
+   "su_diep": "Với Chúa, còn khói là còn hy vọng.",
+   "ap_dung": [
+    "Nói một lời khích lệ với người đang bị cả nhà chê."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Sức mạnh của sự hiền từ",
+   "chu_de": "Không cãi vã, không đáp trả bằng bạo lực mà công chính vẫn thắng.",
+   "loi_chua_nen": {
+    "ref": "Mt 12,19",
+    "doan": "gospel",
+    "trich": "Người không cãi cọ hay dức lác"
+   },
+   "luan_de": "Hiền lành của Đức Giêsu không phải yếu đuối mà là cách tình yêu đi vào lòng người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hiền để thấm vào",
+     "giai_thich": "Không buông xuôi, nhưng đi đến cùng cho công chính toàn thắng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/012.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài hiền lành không phải để buông xuôi, mà là để thâm nhập tâm hồn con người",
+       "sha256": "51a46f8d1994a57eaab8d16923a908cb7a8f9868f1d663be554be9d6455fefd2",
+       "bam_dong": "f05b2d36f8abb819fc3d8efe8aacb3911f76ff08"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bạo lực sinh bạo lực",
+     "giai_thich": "Người mạnh thật là người hiền.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/010.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Bạo lực chỉ có thể sinh thêm bạo lực mà thôi.",
+       "sha256": "8bd14ceb63d109c58f617d10673c7a803cb455a5bd310a3f8f77d03a0ca0690c",
+       "bam_dong": "80fe518df25280237c4c559856bf6a41ced4a11a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tâm hồn đầy Chúa thì biết nhẫn",
+     "giai_thich": "Đạo không phải ý thức hệ để ép người, mà là một Đấng ở trong lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Kitô giáo không phải là một ý thức hệ khiến chúng ta phải dùng mọi phương kế để cưỡng bách người khác tin đạo.",
+       "sha256": "7dd69ab473f5f956be96c4cddd27b65c439147bfd3561dec54bba0066096a5fc",
+       "bam_dong": "9a06951d940a08c3b54fce41258a032c8c30e495"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhịn khi còn nhịn được",
+     "giai_thich": "Đối đầu và trả đũa không phải cách hay nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/043.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Khi nào còn có thể nhường thì nhường, còn có thể nhịn thì nhịn.",
+       "sha256": "3fe2601a50c06f0785ac215802a90bf60111b6253f9a702b0aa814ba1ec2fda5",
+       "bam_dong": "c7702edb257da36fd5ee3273db9699c346391324"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Một thìa mật",
+     "giai_thich": "Câu của thánh Phanxicô Salê (bài giảng dẫn) cho người làm tông đồ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/005.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Một thìa mật bắt được nhiều ruồi, hơn một thùng dấm chua!",
+       "sha256": "aea2994ce4e93f17f011770c95e2e056d35538eae57343fbab10df0f5551e04e",
+       "bam_dong": "07bcab8e9bc9d357840978c0735a7c9aaaf00d56"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trục là Tin Mừng, dùng chung cho hai năm.",
+   "su_diep": "Nhẹ giọng không làm sự thật yếu đi.",
+   "ap_dung": [
+    "Khi bị nói nặng, chờ một lúc rồi mới trả lời."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Đêm lên đường",
+   "chu_de": "Chúa canh thức đưa dân từ nô lệ sang tự do.",
+   "loi_chua_nen": {
+    "ref": "Xh 12,42",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Ðêm đó là đêm phải giữ"
+   },
+   "luan_de": "Dân ra đi vội vã với bột chưa men, phó mình cho Chúa trên một hành trình chưa biết trước.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ bóng tối sang tự do",
+     "giai_thich": "Cuộc ra đi ban đêm là bước khỏi đêm nô lệ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/045.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "out of the darkness of slavery into the freedom of God's people",
+       "sha256": "8b3416f0692cc5a5dfa355c33b6baf5df309eb336f04837552de21e8d6b3b026",
+       "bam_dong": "21c41a433ad7bfc489d69cac5c10b8a1c089b73e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tin mà đi",
+     "giai_thich": "Hành trình bấp bênh, dân vừa tin vừa tỉnh thức cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 12,39",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "họ bị thối thúc rời Ai-cập"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "It is an uncertain adventure and they stay alert and pray.",
+       "sha256": "c4bb4f9d6571783171c6b202aefbfe9b157cb0d59f113714b983631f357d6f22",
+       "bam_dong": "fa560e057f06c8a16758e64be72bc00594147d13"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ký ức làm nên một dân",
+     "giai_thich": "Trình thuật hùng tráng đọc biến cố như ngày Chúa lập một dân tộc; đáp ca ca ngợi tình thương muôn thuở.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 135, 1 và 23-24. 10-12. 13-15",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Người đã nhớ chúng tôi, khi chúng tôi bị nhục nhằn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Because Yahweh had destined them to become a nation they are already represented as such",
+       "sha256": "194d953bd4bd4bd714881dab4a078959e3b0f5cad44a3f01dcc3f83ec332435e",
+       "bam_dong": "ad81a77c83adbf2ebe8e788feee4e1bf2be18851"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm I. Đấng đã đưa dân ra khỏi ách nay nâng cây lau bị giập.",
+   "su_diep": "Chúa nhớ đến dân Người trong đêm.",
+   "ap_dung": [
+    "Dành vài phút tối nay để nhớ một lần Chúa đưa mình qua khó khăn."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Khốn cho mưu chiếm đoạt",
+   "chu_de": "Chúa đứng về phía người bị lấy mất đất, mất nhà.",
+   "loi_chua_nen": {
+    "ref": "Mk 2,2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Chúng tham lam và dùng võ lực chiếm lấy ruộng đất, nhà cửa kẻ khác"
+   },
+   "luan_de": "Ngôn sứ Mikha cho thấy bất công xã hội là tội chống lại chính Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tính toán điều ác",
+     "giai_thich": "Không chỉ làm mà còn bày mưu từ đêm và thực hiện khi có quyền.",
+     "kinh_thanh": [
+      {
+       "ref": "Mk 2,1",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Khốn cho những kẻ suy tính điều gian ác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/046.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "các kẻ không chỉ lành sự dữ, mà còn “tính toàn\" và \"gây tạo\" sự dữ",
+       "sha256": "55ed61e9de3da6981bc62f37e1aad6193bb1ddbb8fc20d1f11e888d8009dc435",
+       "bam_dong": "dc813438b1ce2dfc6c5faa4ed34fa0f9f9ed588e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không chỉ chuyện ngày xưa",
+     "giai_thich": "Tài sản tích lũy trên thiệt hại của người nghèo vẫn còn, cả giữa các nước.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "một phần của mục sống chúng ta vượt xa hơn mức sống của thế giới thứ ba",
+       "sha256": "55ed61e9de3da6981bc62f37e1aad6193bb1ddbb8fc20d1f11e888d8009dc435",
+       "bam_dong": "e3c1fe406d5923519f090b9500dcb5cdffa86cd9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tội chống Thiên Chúa",
+     "giai_thich": "Không chỉ là chuyện luật pháp mà là nghĩa vụ trước mặt Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mk 2,3",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ðây Ta toan giáng hoạ trên dòng giống này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/046.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Vì đó là một tội chống lại Thiên Chúa.",
+       "sha256": "55ed61e9de3da6981bc62f37e1aad6193bb1ddbb8fc20d1f11e888d8009dc435",
+       "bam_dong": "34c1ba6d5ce79dc15d6fbe816eb7439e2b6fe822"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu từ mình",
+     "giai_thich": "Xin thi hành sự thật khi giao tiếp và can đảm thay đổi.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 10, 1-2. 3-4. 7-8. 14",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "người nghèo bị hại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5156-I-II/046.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "xin giúp con thi hành sự thật khi giao tiếp với kẻ khác",
+       "sha256": "55ed61e9de3da6981bc62f37e1aad6193bb1ddbb8fc20d1f11e888d8009dc435",
+       "bam_dong": "cc1a049a803cde057190554c970e951cae1c1f12"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dành cho năm II. Người Tôi Trung trong Tin Mừng đem công lý đến toàn thắng mà không bẻ cây lau.",
+   "su_diep": "Chúa nghe người không còn ai bênh.",
+   "ap_dung": [
+    "Xem lại một khoản chi phung phí và dành nó cho người thiếu."
+   ],
+   "duyet": {
+    "ghi_chu": "Năm II chỉ có một bài giảng trong kho về Mk 2,1-5."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5156-I-II/loi-chua.json",
+  "sha256": "4990a7be6ea114a931345e29456dd50392134e8fd445562310975ee65dda4a58",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 16,
+  "van_tay": "c82e2d532379fb6ddd6abc3fa4b57b0941652839bb2cbc4ce926179aa20b9ee6"
+ },
+ "van_tay_nguon": "6dbce57998109ea48d0b721efa0028036b296ff300f85d21289e6d23182fa738",
+ "ghi_luc": "2026-12-19T08:04:11.419Z"
+}

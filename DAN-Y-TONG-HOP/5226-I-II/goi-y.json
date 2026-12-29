@@ -1,0 +1,620 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5226-I-II",
+ "celebrationCode": "5226",
+ "ten_le": "Thứ Bảy Tuần XXII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tin Mừng dùng chung năm I và II; gợi ý dựa bài đọc I ghi rõ năm."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5226-I-II/036.md",
+   "dong": [
+    32,
+    79
+   ],
+   "ly_do": "Phần bài đọc tuần XXIII, không thuộc ngày này."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Luật vì con người",
+   "chu_de": "Lề luật là phương tiện đưa đến Thiên Chúa và tha nhân.",
+   "loi_chua_nen": {
+    "ref": "Lc 6,3",
+    "doan": "gospel",
+    "trich": "khi ông và các người tuỳ tùng bị đói"
+   },
+   "luan_de": "Các môn đệ đói bứt lúa, người biệt phái chỉ thấy điều cấm; Đức Giêsu nhìn đến con người đang đói.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giữ luật vì mục đích của luật",
+     "giai_thich": "Giữ luật vì luật có thể biến việc tốt thành việc xấu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "giữ luật vì luật chứ không phải giữ luật vì mục đích của luật",
+       "sha256": "b32ffa4c6b237525613507fe2e40cea50740af870b5abb889931dd15f39c8989",
+       "bam_dong": "9fa872e25abbd13e313d7a332db08e1f773c925c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "gán cho “phương tiện” tầm mức quan trọng quá đáng",
+       "sha256": "c2789fe54e8fbde7f8aa9cfc0d4ab398b418ab5371441978ebb52f41ab8c92cf",
+       "bam_dong": "1c904e678fb2e0560a76f7f3359c0bef8c770455"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhu cầu của người anh em đi trước",
+     "giai_thich": "Lòng bác ái là đích của mọi quy định.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "human needs are more important",
+       "sha256": "a5d5cc42a889c1c03c2e5b4aacd2ade825db1d1c4bcec99f5250802aa02b83d7",
+       "bam_dong": "fd22e51383d85fc3c2639f43ae944b8d5cd4ece2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/037.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "luật chỉ là phương tiện, còn bác ái mới là mục đích",
+       "sha256": "e72808af28da85d2c538d117dd4bdc6914c0165e902b1d7bcc7b8c53cd261aa1",
+       "bam_dong": "2ecf37f0deb42ae78c30a0c057b97c19586f3999"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng dùng luật để phê phán",
+     "giai_thich": "Người câu nệ hình thức dễ kết án mà không thấy điều chính yếu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "không rơi vào sự phê phán theo luật lệ hình thức bên ngoài",
+       "sha256": "8f402697511f1696ce098b1f0fe9e7798e926c89d3b4e6373328292d6c06ab8e",
+       "bam_dong": "c4d887aa647d45f91b6cd6b24a2ec68327a13720"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/039.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "càng làm cho người khác khổ sở thêm",
+       "sha256": "8e884d22acb753e3e64877ba25ff9149b647d715f17968aa0dedbc098a378d66",
+       "bam_dong": "a0175f6dfc856d39ac80b7370c3188f91380a40f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đavít được ăn bánh thánh khi đói; ta cũng được Chúa nuôi bằng bánh của Người.",
+   "su_diep": "Giữ luật Chúa với đôi mắt nhìn đến người đang cần.",
+   "ap_dung": [
+    "Gác một thói quen đạo đức ít phút để giúp người đang cần.",
+    "Trước khi trách ai lỗi luật, hỏi xem họ đang gặp gì."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Con Người làm chủ ngày Sabát",
+   "chu_de": "Ngày của Chúa được sống bằng lòng mến và sự nghỉ ngơi giải thoát.",
+   "loi_chua_nen": {
+    "ref": "Lc 6,5",
+    "doan": "gospel",
+    "trich": "Con Người làm chủ cả ngày Sabbat"
+   },
+   "luan_de": "Đức Giêsu có quyền trên ngày thánh và trả lại cho ngày ấy ý nghĩa giải thoát con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngày được giải thoát",
+     "giai_thich": "Nghỉ ngơi để nhận biết quyền của Thiên Chúa và không làm nô lệ cho của cải.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/009.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "giải thoát con người ra khỏi sự nô lệ của sự vật và tiền bạc",
+       "sha256": "3da26ab1fd599b53314b84ecb376b8a73c3a92b5f8f7d864bc2e4609e0e3a54e",
+       "bam_dong": "b8535b3038207f7150b44a189f87d9b9585aaf6e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "thoả mãn nhu cầu con người",
+       "sha256": "85e4d84c98181f91917a1d5aa6a0e492b041c1b7b9fc7badbf58df890223c1a1",
+       "bam_dong": "fe160fe9d0ba07f7aff64b1931de89835624c372"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh hoá hơn là chỉ nghỉ việc",
+     "giai_thich": "Dự lễ cần đi liền với yêu Chúa và quan tâm anh em.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/039.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tôi còn phải yêu mến Chúa nhiều hơn",
+       "sha256": "8e884d22acb753e3e64877ba25ff9149b647d715f17968aa0dedbc098a378d66",
+       "bam_dong": "2d3e73e005b0b21ebbf1f1bd7da162ec6a8c7236"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/039.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bây giờ tôi đến với thánh lễ không phải vì những luật lệ",
+       "sha256": "8e884d22acb753e3e64877ba25ff9149b647d715f17968aa0dedbc098a378d66",
+       "bam_dong": "8fad70f07e80591bc5238b43842f759cfc7fa457"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quy hướng về Chúa của ngày ấy",
+     "giai_thich": "Đấng làm chủ ngày Sabát chính là điều ngày ấy nhắm tới.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu hiện diện giữa họ là mục đích và là chủ",
+       "sha256": "8f402697511f1696ce098b1f0fe9e7798e926c89d3b4e6373328292d6c06ab8e",
+       "bam_dong": "31f219735926032a4e1af4f051346cb53f47eeae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh lễ Chúa nhật là nơi Chúa của ngày nghỉ đón ta.",
+   "su_diep": "Đến với ngày của Chúa bằng tấm lòng người con.",
+   "ap_dung": [
+    "Dành Chúa nhật một giờ cho gia đình và người cô đơn.",
+    "Đi lễ sớm hơn để cầu nguyện."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vâng lời Thiên Chúa khi phẩm giá bị chà đạp",
+   "chu_de": "Luật chống lại con người không còn buộc lương tâm.",
+   "loi_chua_nen": {
+    "ref": "Lc 6,2",
+    "doan": "gospel",
+    "trich": "Tại sao các ông làm điều không được phép làm"
+   },
+   "luan_de": "Đức Giêsu chấp nhận bị chống đối để bảo vệ con người khỏi thứ luật đè bẹp.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Luật phải phục vụ",
+     "giai_thich": "Luật để giúp con người thăng tiến, không phải để giết hại.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "luật là để giúp con người thăng tiến",
+       "sha256": "8b9e28c1d2a0622a9c9803cb70e268b7dca6ba33fb63bef743ba356cba4c684c",
+       "bam_dong": "58dee557f12a79fb357dd77a778cadb8dd4d39e8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/012.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "luật pháp đánh mất ý nghĩa",
+       "sha256": "e5a332c14193ed6152e1c35f432276c020137018f2366a922ddb16e90dfb2c32",
+       "bam_dong": "726720ede35d99e0960acd859f0e9fe5a599b77e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bảo vệ sự sống và lương tâm",
+     "giai_thich": "Khi luật cho tước đoạt sự sống, người tin không thể đồng lõa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/012.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "cho phép phá thai",
+       "sha256": "e5a332c14193ed6152e1c35f432276c020137018f2366a922ddb16e90dfb2c32",
+       "bam_dong": "89265156af417fbca33cb1d2a4cc7f84fd54ee9f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Vâng lời Thiên Chúa hơn là vâng lời loài người \", đó là nguyên tắc",
+       "sha256": "cbc7dfc5c8e5a2a796c0262c7bfab2d2f0e47ebeff6745343b56e9ff26264737",
+       "bam_dong": "466a6739db10ec6818d49c6d6638edbff596d372"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chấp nhận trả giá trong bình tĩnh",
+     "giai_thich": "Đứng về phía con người có thể bị loại trừ; Chúa đáp lại mà không nóng nảy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Kẻ thù không tha cho ai muốn lãnh đạo hay phục vụ",
+       "sha256": "8b9e28c1d2a0622a9c9803cb70e268b7dca6ba33fb63bef743ba356cba4c684c",
+       "bam_dong": "03a8e737eaf2a4bca141a4f56468b58c50e99c92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "mềm mỏng, bình tĩnh",
+       "sha256": "8f402697511f1696ce098b1f0fe9e7798e926c89d3b4e6373328292d6c06ab8e",
+       "bam_dong": "969d217b3cac9308c6cdc3a30d2a02ab2d39463e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đấng tự xưng là Con Người sẽ trả giá bằng thập giá mà ta tưởng niệm.",
+   "su_diep": "Can đảm nói không với điều loại trừ con người.",
+   "ap_dung": [
+    "Lên tiếng nhẹ nhàng khi thấy ai bị chèn ép vì quy định.",
+    "Cầu nguyện cho người làm luật."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Đã được giao hoà, hãy kiên trì",
+   "chu_de": "Thiên Chúa đi bước trước; phần ta là đứng vững trong đức tin.",
+   "loi_chua_nen": {
+    "ref": "Cl 1,22",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Thiên Chúa đã giao hoà anh em trong xác thịt của Ðức Kitô"
+   },
+   "luan_de": "Từ xa lạ thành người được thánh hoá, tín hữu Côlôxê được mời không rời niềm hy vọng Tin Mừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chính Chúa tìm đến",
+     "giai_thich": "Giao hoà không do ta dâng lễ đền bù mà do Thiên Chúa trả giá.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/040.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "mà chính Thiên Chúa tìm kiếm loài người",
+       "sha256": "0624ae2e959707c3f06c2a3f943183c2ccecdcce61f9a706f6e1d85fb2ba412f",
+       "bam_dong": "3eddab1a7e60bcb2eb118f8ab88a870c884d81d7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/043.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "merciful and loving initiative of God",
+       "sha256": "6da9b9d174323cb968c710c600f93d32aa4fc8687ae87d3cb960cc179c34aee3",
+       "bam_dong": "6be3ea6117cc3fe6838303e05aab2c2837855fed"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được trở nên bạn hữu để sống thánh",
+     "giai_thich": "Ơn đã nhận đòi một đời sống không đáng trách.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/044.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "they have become friends of God",
+       "sha256": "f75a22e83a58f689192fde237bcad04683d0fbf78751afd8a940428c448c62a0",
+       "bam_dong": "8e6304cb0dd64d5e264931f5eba4cd2ba8e37e09"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/041.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "you are able to appear before him holy",
+       "sha256": "72e7b6fedc6dcda7b851ccb99794d7eedf31cb9a2228ce2d69add1391975bcc9",
+       "bam_dong": "79636d6cd915b060efa2b323847178a483d5c8fc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bền vững trong hy vọng",
+     "giai_thich": "Điều kiện là kiên trì trên nền đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1,23",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "bền vững và không lay chuyển khỏi lòng trông cậy vào Tin Mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/040.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "phải kiến tạo tương lai cùng với Chúa",
+       "sha256": "0624ae2e959707c3f06c2a3f943183c2ccecdcce61f9a706f6e1d85fb2ba412f",
+       "bam_dong": "4cd4504d820562597a25491db08061b39f95bbf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "kiên trì trong đức tin và không lay chuyển",
+       "sha256": "3da26ab1fd599b53314b84ecb376b8a73c3a92b5f8f7d864bc2e4609e0e3a54e",
+       "bam_dong": "4baf0931bd099f736c638d1c3f4bbb92aa032cac"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thịt và máu Đức Kitô trên bàn thờ là giá của ơn giao hoà.",
+   "su_diep": "Sống như người đã được làm hoà.",
+   "ap_dung": [
+    "Đi xưng tội nếu đã lâu.",
+    "Giữ giờ kinh cả khi khô khan."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Có gì mà không do nhận lãnh",
+   "chu_de": "Biết mọi sự là quà tặng thì hết cớ kiêu căng và chia phe.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 4,7",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Nào ngươi có điều gì mà không phải là ngươi đã nhận lãnh"
+   },
+   "luan_de": "Thánh Phaolô đối chiếu sự tự mãn của người Côrintô với phận các tông đồ để đưa họ về khiêm tốn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn ban không để khoe",
+     "giai_thich": "Đức tin và mọi điều kèm theo đều là quà cho không.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christian faith and all it involves, is a free gift",
+       "sha256": "d9763a6606a153af81dd2a44beb8f2ac00db0f4900d6795cca28777f92b71183",
+       "bam_dong": "b2a3c896c9eecfd25feb62b4f48d11c53de88b83"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Pride is at the root of their dissensions",
+       "sha256": "2c240b6fe7a42b7a4173ecadae987f371995856090ccd10952f577aae8c2de17",
+       "bam_dong": "56e1772aa7d4fda47f011c58232a05c558057641"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người tông đồ hạng chót",
+     "giai_thich": "Gương mặt người được sai là gương mặt Đấng chịu đóng đinh.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "chúng tôi là những tông đồ rốt hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/040.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nên giống Đức Giêsu, Đấng chịu tử hình",
+       "sha256": "0624ae2e959707c3f06c2a3f943183c2ccecdcce61f9a706f6e1d85fb2ba412f",
+       "bam_dong": "1b70cf262fbd563e40034e92e5b42d024293eac8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/040.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Sống thỏa mãn về chính mình",
+       "sha256": "0624ae2e959707c3f06c2a3f943183c2ccecdcce61f9a706f6e1d85fb2ba412f",
+       "bam_dong": "890567501d33156ad95bd3672b3b0ccd8a60101a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời nhắc của người cha",
+     "giai_thich": "Sửa dạy để gầy dựng chứ không làm nhục.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4,15",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "nhờ Tin Mừng, tôi đã sinh anh em ra"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/031.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "to a fatherly appeal",
+       "sha256": "2c240b6fe7a42b7a4173ecadae987f371995856090ccd10952f577aae8c2de17",
+       "bam_dong": "9f3c5c2346456da203c24713c1c49d1ef35118b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5226-I-II/040.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "để sửa dạy anh em như những người con yêu quí",
+       "sha256": "0624ae2e959707c3f06c2a3f943183c2ccecdcce61f9a706f6e1d85fb2ba412f",
+       "bam_dong": "a268f8f5fe4521f73bfb10fdb678b6aa3e161a45"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ta đến bàn tiệc với tay không để nhận lãnh.",
+   "su_diep": "Thay lời khoe bằng lời tạ ơn.",
+   "ap_dung": [
+    "Kể ra ba điều mình đã nhận từ người khác.",
+    "Làm một việc hèn mọn không ai thấy."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5226-I-II/loi-chua.json",
+  "sha256": "1141cdcb162d9a990279705eb6880f0e2fffd701d70fbff49f28e565e2d36979",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 22,
+  "so_doc_lap": 20,
+  "van_tay": "0d8e02445ecaa0827cb2c2e24467a54c738ce596afd461e34e86352062bf7d3b"
+ },
+ "van_tay_nguon": "5e87a07e22510e11a054a8964eb91bed84c82495d6ec624dcadaef90b39dda75",
+ "ghi_luc": "2026-12-20T09:29:54.139Z"
+}

@@ -1,0 +1,648 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5336-I-II",
+ "celebrationCode": "5336",
+ "ten_le": "Thứ Bảy tuần XXXIII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc II năm II chỉ có chú giải tiếng Anh ngắn. Chuyện kể và nội dung ngày khác không dùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5336-I-II/001.md",
+   "ly_do": "Ý trùng các bài khác"
+  },
+  {
+   "duong_dan": "5336-I-II/002.md",
+   "ly_do": "Tản mạn về cái chết, có bài thơ"
+  },
+  {
+   "duong_dan": "5336-I-II/006.md",
+   "dong": [
+    14,
+    16
+   ],
+   "ly_do": "Chuyện hồi sinh ở Hoa Kỳ"
+  },
+  {
+   "duong_dan": "5336-I-II/028.md",
+   "ly_do": "Nội dung lễ Dâng Đức Mẹ, của ngày khác"
+  },
+  {
+   "duong_dan": "5336-I-II/029.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5336-I-II/030.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5336-I-II/040.md",
+   "dong": [
+    32,
+    74
+   ],
+   "ly_do": "Bài của ngày khác"
+  },
+  {
+   "duong_dan": "5336-I-II/041.md",
+   "dong": [
+    23,
+    25
+   ],
+   "ly_do": "Kinh nghiệm cận tử"
+  },
+  {
+   "duong_dan": "5336-I-II/041.md",
+   "dong": [
+    27,
+    27
+   ],
+   "ly_do": "Chuyện chị bạn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thiên Chúa của kẻ sống: nền tảng là Đức Kitô Phục sinh",
+   "chu_de": "Chúa Giêsu trả lời phái Sa-đốc: Thiên Chúa là Thiên Chúa của kẻ sống.",
+   "loi_chua_nen": {
+    "ref": "Lc 20,38",
+    "doan": "gospel",
+    "trich": "Thiên Chúa không phải là Thiên Chúa của kẻ chết, mà là của kẻ sống, vì mọi người đều sống cho Chúa"
+   },
+   "luan_de": "Không lý luận nào thay được bằng chứng là Chúa Kitô đã sống lại; Thiên Chúa là nguồn sự sống và đã trao sự sống ấy cho ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bằng chứng hiển nhiên nhất",
+     "giai_thich": "Chúa không chỉ lý luận mà trao câu trả lời là chính sự phục sinh của Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 20,38",
+       "doan": "gospel",
+       "trich": "Thiên Chúa không phải là Thiên Chúa của kẻ chết, mà là của kẻ sống, vì mọi người đều sống cho Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngài đã sống lại, đó là bằng chứng hiển nhiên nhất của sự sống mai hậu",
+       "sha256": "0d6e65cf1dd6d5a29020d7af326d927f879e30345dc1d4d01d90ad6f429547ee",
+       "bam_dong": "5962c2d729be526ae3615b79712342ec59d107e2"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lý chứng tối hậu",
+     "giai_thich": "Chúa dùng Cựu Ước, nhưng lý chứng tối hậu là chính Phục sinh của Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Nhưng lý chứng tối hậu về sự sống lại mà Chúa Giêsu có thể đưa ra là sự phục sinh của Ngài",
+       "sha256": "0492c561851863b3e3d0dd32fe23af3d6cda1c65f558e730c899b0dfafefe79b",
+       "bam_dong": "db5ca490437df539b8092a91b1694fb751dbaf67"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa là sự sống",
+     "giai_thich": "Thiên Chúa không chỉ cho sống mà còn giữ sự sống ngay cả sau khi chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Thiên Chúa là sự sống. Ngài ban và duy trì sự sống ngay cả sau khi chết",
+       "sha256": "98dd719b7271ba3d49e805a88d9fc67881c07f4ab60dfc646cb012ad49d89f1c",
+       "bam_dong": "ce6e6d73dec548fafc8540656102cc92980ec80f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đấng ban sự sống",
+     "giai_thich": "Cả đời Chúa Giêsu cho thấy Thiên Chúa là Đấng ban sự sống, là Đấng làm cho sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thiên Chúa là Đấng ban sự sống, là Đấng làm cho sống",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "4e34c879d0c6b637923dc1fea8f544c7d29de570"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không cần biết thế nào",
+     "giai_thich": "Chúa quả quyết có sự sống lại nhưng không giải thích thế nào, vì điều đó không quan trọng cho ơn cứu rỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu quả quyết có sự sống lại, nhưng Ngài không giải thích sự việc sẽ xảy ra thế nào và khi nào sẽ xảy ra biến cố sống lại",
+       "sha256": "76aa5e203bd0169b7a8f57c4e07f613be3a6cf7954e074981e60b52f44ef8845",
+       "bam_dong": "3d6b934f6e8668ed2875e91b5f02be0740decacd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 20,37-38, chung cho năm I và II.",
+   "su_diep": "Thiên Chúa là Chúa của kẻ sống.",
+   "ap_dung": [
+    "Cầu nguyện cho người đã khuất như những người đang sống trong Chúa."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vì sao phái Sa-đốc không tin sự sống lại",
+   "chu_de": "Giai cấp giàu có, dựa vào Ngũ Thư, đặt câu hỏi cạm bẫy chế nhạo niềm tin.",
+   "loi_chua_nen": {
+    "ref": "Lc 20,27",
+    "doan": "gospel",
+    "trich": "có mấy người thuộc phái Sa-đốc, là những người chối không tin có sự sống lại"
+   },
+   "luan_de": "Phía sau câu hỏi là sự tự mãn vì của cải và lối nghĩ vật chất về đời sau; Chúa trả lời bằng chính Ngũ Thư họ chấp nhận.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giàu có làm tự mãn",
+     "giai_thich": "Của cải khiến họ tự mãn, không còn cần một cuộc sống khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Của cải trần thế khiến họ tự mãn và như vậy không màng tới chuyện đời hay sự sống lại",
+       "sha256": "0492c561851863b3e3d0dd32fe23af3d6cda1c65f558e730c899b0dfafefe79b",
+       "bam_dong": "d01a552a5a457270943faf5c12fc5935359b2306"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chế nhạo niềm tin",
+     "giai_thich": "Câu hỏi giả tưởng nhằm chế nhạo kẻ tin và đánh bại giáo huấn của Chúa Giêsu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Sa-đu-sê đặt vấn nạn có ý chế nhạo kẻ tin vào sự sống lại",
+       "sha256": "98dd719b7271ba3d49e805a88d9fc67881c07f4ab60dfc646cb012ad49d89f1c",
+       "bam_dong": "30e3dd059e096bdfbb0223f98a3a6d166e350bef"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quan niệm vật chất về đời sau",
+     "giai_thich": "Họ hình dung đời sau cũng cưới vợ lấy chồng và hưởng lạc thú như đời này.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/041.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "ở đời sau người ta cũng cưới vợ lấy chồng sinh con và hưởng thụ tất cả những lạc thú như đời này",
+       "sha256": "15b2eef3259f26eabdfb456ce7c97906e5340af4d1f5eecc6ba187e66aa00386",
+       "bam_dong": "7487bf1973dc6b9ab7571bd9a66f945be4984cc9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trả lời bằng Ngũ Thư",
+     "giai_thich": "Chúa dùng chính Ngũ Thư mà mọi người, kể cả Sa-đốc, chấp nhận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Câu trả lời của Chúa Giêsu đã dựa vào sách Ngũ Thư",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "0bf3ca7dfca433c7e69f02bfae782f220ec7918c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vấn nạn không lối thoát",
+     "giai_thich": "Ngày nay ta cũng dễ tự khép mình trong những câu hỏi không quan trọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/040.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đôi khi trong thời đại ta, chúng ta cũng tự mình khép chặt trong những vấn nạn không quan trọng",
+       "sha256": "86fde62d1e36eb134a6feb449bf57e9d580a6a99ec14ce5a7ea57fef68ab2b56",
+       "bam_dong": "5c913b07d81cac6ffae4a4eeb3ccc22b268f3e0d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 20,27-33.",
+   "su_diep": "Đừng để của cải và lý sự làm nguội niềm tin.",
+   "ap_dung": [
+    "Xét xem mình có để của cải làm mờ niềm hy vọng đời sau không."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Con cái của sự sống lại: đời sau được biến đổi",
+   "chu_de": "Người được dự phần đời sau không cưới vợ lấy chồng, vì không chết nữa.",
+   "loi_chua_nen": {
+    "ref": "Lc 20,35-36",
+    "doan": "gospel",
+    "trich": "Con cái đời này cưới vợ lấy chồng, song những ai sẽ xét đáng được dự phần đời sau"
+   },
+   "luan_de": "Đời sau là sự biến đổi, hạnh phúc là ở gần Chúa; đời sống độc thân vì Nước Trời và bí tích rửa tội làm ta thuộc về thế giới ấy ngay bây giờ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bất tử nên không cần hôn nhân",
+     "giai_thich": "Đời sau không chết nữa nên không cần truyền nòi giống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 20,36",
+       "doan": "gospel",
+       "trich": "họ là con cái Thiên Chúa: vì họ là con cái của sự sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/041.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Đời sau người ta sẽ bất tử, do đó không cần lưu truyền nói giống, cho nên cũng không cần cưới vợ lấy chồng",
+       "sha256": "15b2eef3259f26eabdfb456ce7c97906e5340af4d1f5eecc6ba187e66aa00386",
+       "bam_dong": "deb935834a0691fed598dc8a3f2154193f6da1ce"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hạnh phúc là ở gần Chúa",
+     "giai_thich": "Quan tâm duy nhất của người sống đời sau là ở gần Chúa mà phụng thờ như thiên thần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/041.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Hạnh phúc duy nhất và cũng là quan tâm duy nhất của người sống đời sau là được ở gần Chúa để phụng thờ Chúa, như các thiên thần vậy",
+       "sha256": "15b2eef3259f26eabdfb456ce7c97906e5340af4d1f5eecc6ba187e66aa00386",
+       "bam_dong": "ad9bdb45251ff66466f5050f6e2b776d6382c8eb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dấu chỉ của Thiên Đàng",
+     "giai_thich": "Đời sống độc thân vì Nước Trời nhắc mọi người có một thế giới tương lai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sống trinh khiết, sống độc thân vì Nước Trời là một lời nhắc nhở cho mọi người về sự hiện hữu của một thế giới tương lai là Thiên Đàng",
+       "sha256": "f0bf0797a2b66e2a748037f829c1f4ab5153e891e6dac4a7447804b76210b2cb",
+       "bam_dong": "fb6b94e2e95c9c5bfafd237dd13a48f5e4c452c8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhờ rửa tội",
+     "giai_thich": "Nhờ rửa tội ta thuộc về Đức Kitô nên cũng là con cái Thiên Chúa trong sự sống lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chúng ta đã được tháp nhập vào thân thể của đức Kitô qua bí tích rửa tội",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "2c9ba6d794f09424b2c47461d45fab7cff9f6994"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kiểm điểm cách sống",
+     "giai_thich": "Đời sống hiện tại của ta có là bằng chứng cụ thể về Nước Trời không.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta phải kiểm điểm lại xem, đời sống hiện tại của chúng ta có phải là một bằng chứng cụ thể về sự hiện hữu của Nước Trời không",
+       "sha256": "f0bf0797a2b66e2a748037f829c1f4ab5153e891e6dac4a7447804b76210b2cb",
+       "bam_dong": "8835566e7eea1bec88e619b7a76f92ecbde5df19"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 20,34-36.",
+   "su_diep": "Sống như con cái của sự sống lại.",
+   "ap_dung": [
+    "Chọn một thói quen hưởng thụ để từ bỏ như dấu chỉ Nước Trời."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Vua Antiôcô và ngày cuối đời (1 Mcb 6,1-13)",
+   "chu_de": "Vua có tất cả nhưng chết nơi đất khách trong hối hận.",
+   "loi_chua_nen": {
+    "ref": "1 Mcb 6,1-13",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Trẫm nhìn nhận là vì các việc ấy mà phải khốn khổ như thế này"
+   },
+   "luan_de": "Bài đọc I cho thấy quyền lực và giàu sang qua đi; lời Chúa Giêsu về sự sống lại mở ra đời sống vĩnh cửu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Những vấn nạn cơ bản",
+     "giai_thich": "Giữa đau khổ ta hỏi vì sao phải chết và chết rồi đi về đâu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "những vấn nạn cơ bản và sau xa luôn đè nặng trên tâm trí chúng ta",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "e03cf9603e1575980919d93da52834d32e094408"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Có tất cả mà thất bại",
+     "giai_thich": "Vua có quyền lực, danh vọng, giàu sang nhưng bị thất bại và chết trong hối hận.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Mcb 6,1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Trẫm nhìn nhận là vì các việc ấy mà phải khốn khổ như thế này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Ông đã có tất cả: quyền lực, danh vọng và sự giàu sang tột bậc",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "b2ea14ef845ea3ca9db6d35c1f71a2dd9b5b2c04"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tất cả sẽ qua đi",
+     "giai_thich": "Không có gì vĩnh cửu trong đời bể dâu, tất cả biến đổi theo thời gian.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Trong cuộc đời bể dâu này, tất cả đều biến đổi theo thời gian, không có một cái gì vĩnh cửu nhưng tất cả sẽ qua đi",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "c9f2b801966ce4516a5832a9e279fdfbe2555934"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa Kitô giải thoát khỏi chết",
+     "giai_thich": "Chết là hậu quả của tội, nhưng nhờ tử nạn và phục sinh con người được giải thoát.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "tất cả mọi người đều phải chết, đó là thân phận nghiệt ngã của con người, do hậu quả tất yếu của tội lỗi gây nên",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "b1ac16280382ac76b814c3ae82ac4f6cad17fdd5"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xây dựng đời sống vĩnh cửu",
+     "giai_thich": "Đừng bám vào bảo đảm vật chất, hãy tham dự bàn tiệc Thánh Thể.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/008.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chúng ta hãy tích cực tìm kiếm và xây dựng đời sống vĩnh cửu bằng việc chuyên cần tham dự bàn tiệc Thánh Thể",
+       "sha256": "9ee73180f8995c4373dc92f881bba7e02025945f805afe9dcd53a61b7b4c7140",
+       "bam_dong": "6f3f321487522d8eb455b5d1424e64c3a2933642"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (1 Mcb 6,1-13); bài giảng 008 nối bài đọc I với Tin Mừng.",
+   "su_diep": "Chỉ Chúa là bảo đảm đời đời.",
+   "ap_dung": [
+    "Xin Chúa dạy ta biết lượng giá của cải trước ngày cuối đời."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Hai chứng tá và chiến thắng của sự sống (Kh 11,4-12)",
+   "chu_de": "Hai chứng tá bị giết rồi đứng dậy, được đem lên trời.",
+   "loi_chua_nen": {
+    "ref": "Kh 11,4-12",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Hai chứng tá của Ta là hai cây ôliu và hai cây đèn đặt trước mặt Chúa Tể địa cầu"
+   },
+   "luan_de": "Kho chỉ có các chú giải tiếng Anh ngắn về bài đọc II: chiến thắng của sự dữ chỉ ngắn, Chúa đứng về phía chứng nhân trung thành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giáo hội được đem lên trời",
+     "giai_thich": "Chú giải: hai chứng tá tượng trưng cho cả Giáo hội sau thời bách hại.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 11,4-12",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Và các ngài đứng dậy, khiến cho những người trông thấy phải khiếp sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/020.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "In either case they surely stand for the Church as a whole which is to be taken up to heaven after the period of persecution",
+       "sha256": "c2efa707b24f82cb42d451e023d358c20cade35f3b409f8b6657e6179334fc59",
+       "bam_dong": "5af2c52231df940234ca66dac1773c4f3d163cde"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sự dữ thắng rất ngắn",
+     "giai_thich": "Chú giải: Chúa đứng về phía chứng nhân như đã đứng về phía Con Ngài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "But the triumph of evil is brief. God stands by his faithful witnesses as he did by his Son",
+       "sha256": "836e51989df1c4cfcbd5cc2f22448007efdada4081e532dad316adb6f4cd506a",
+       "bam_dong": "3cdd6c5a2cee64ba6abe7d3340b15ca0121ddb72"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống và chết vì đức tin",
+     "giai_thich": "Chú giải: ta phải sống noi gương Chúa cả khi sống lẫn khi chết.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5336-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "All of us must live in imitation of the Lord both in life and in death",
+       "sha256": "504e2fdbebf48897765c53fb031db322bd901a5b751073e414336f2c3fd81bb5",
+       "bam_dong": "e46f3e9048dddc73f6248cf87ef2fed42e181c13"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Kh 11,4-12); chỉ có chú giải tiếng Anh ngắn, nên gợi ý chỉ 3 luận điểm.",
+   "su_diep": "Chứng nhân thắng nhờ Chúa.",
+   "ap_dung": [
+    "Làm chứng đức tin bằng một việc cụ thể trong tuần."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5336-I-II/loi-chua.json",
+  "sha256": "2e4c69c3d0977e651214a52f441e4eb6713f9d6d1ffe85c9e6b3d5aa3056cabb",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 16,
+  "van_tay": "37b6e7ccc97696f59e7a153e1510ed9ecf084eb4cd71b3c49790e41f858da025"
+ },
+ "van_tay_nguon": "1faddfee4225592ec847216e3896a69a7a161d8339f93d2cb4cffcb0aae8f3b7",
+ "ghi_luc": "2026-12-21T02:41:25.540Z"
+}

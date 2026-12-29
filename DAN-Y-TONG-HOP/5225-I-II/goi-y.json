@@ -1,0 +1,544 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5225-I-II",
+ "celebrationCode": "5225",
+ "ten_le": "Thứ Sáu Tuần XXII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tin Mừng dùng chung năm I và II; gợi ý dựa bài đọc I ghi rõ năm."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5225-I-II/044.md",
+   "dong": [
+    31,
+    73
+   ],
+   "ly_do": "Phần bài đọc ngày thứ Bảy, không thuộc ngày này."
+  },
+  {
+   "duong_dan": "5225-I-II/010.md",
+   "dong": [
+    14,
+    32
+   ],
+   "ly_do": "Gợi ý đầu dựa trên bài đọc khác, không thuộc ngày này."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chàng rể đang ở giữa chúng ta",
+   "chu_de": "Niềm vui là tâm tình căn bản của người được ở với Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "Lc 5,34",
+    "doan": "gospel",
+    "trich": "đang khi tân lang còn ở với họ chăng"
+   },
+   "luan_de": "Đức Giêsu ví thời của Người như tiệc cưới: ăn chay hay mừng vui đều tùy ở tương quan với chàng rể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thời cứu độ đã khai mạc",
+     "giai_thich": "Điều dân mong đợi qua chay tịnh nay đã đến nơi Đức Giêsu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "hôn lễ là hình ảnh chỉ thời cứu độ",
+       "sha256": "1861c966dcb73d7fc8e6297802935777bd3e93a38ebc297b885b3abf67f05a0d",
+       "bam_dong": "9c578d4591d914fffdae12bbb6bcfd2bd2cb6200"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài chính là Đấng Cứu Thế và họ không còn phải mong đợi gì nữa",
+       "sha256": "af49f4ce42b5e5da37912018d64d22c22451596a1279988ecfb9afeebda3ac19",
+       "bam_dong": "8b40915bb419af98b6187321d258a4cd338f0893"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui thành bác ái",
+     "giai_thich": "Gương mặt vui của người tin nâng đỡ những người đang chán nản.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "sẽ trở thành một thể hiện của đức Bác Ái",
+       "sha256": "407ea80a3771ea3a41a8a4d57c766bc9dc1b6b93254c4c026f357ff4c3bea0ab",
+       "bam_dong": "5bc78c01b68f482a5b0824e01825221241734c05"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/045.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Cuộc sống không vui tươi của chúng ta làm sao hấp dẫn được người khác",
+       "sha256": "87cfcfa85076ecf104a44a655a9a67d83ce19116c41b204690031b4affb6d1b9",
+       "bam_dong": "e05a9492b3cb39d1be3d7d357855c453d9bab7b1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chay tịnh để nhớ Đấng bị đem đi",
+     "giai_thich": "Ăn chay của người Kitô hữu gắn với cuộc khổ nạn và lòng mong Chúa trở lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 5,35",
+       "doan": "gospel",
+       "trich": "tân lang phải đem đi khỏi họ, bấy giờ họ sẽ ăn chay"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/044.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hoàn toàn nhắm tới việc tưởng nhớ Tân Lang",
+       "sha256": "e6eac5decbe360063b53dd2a0d72ac83ef31a1051591dd2770793ddb0bd9a95b",
+       "bam_dong": "61a1ad5d97bf8d26647e191e7ec8ebd3fd2d363b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "refers to the death of Jesus",
+       "sha256": "240be9c22eff5ac2bfedccb4ed76e168cbc05ec83dc2f4a8ad79046331531977",
+       "bam_dong": "5b34d661de15431ca208f2608f852c77b0ae3b25"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh lễ là tiệc cưới ta được mời, nơi chàng rể hiện diện.",
+   "su_diep": "Sống vui vì Chúa ở cùng.",
+   "ap_dung": [
+    "Mang một gương mặt vui đến bàn ăn gia đình.",
+    "Giữ chay ngày thứ Sáu với lòng nhớ đến cuộc khổ nạn."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Rượu mới cần bầu mới",
+   "chu_de": "Tin Mừng không vá víu vào nếp cũ mà đòi đổi mới cả con người.",
+   "loi_chua_nen": {
+    "ref": "Lc 5,38",
+    "doan": "gospel",
+    "trich": "rượu mới phải đổ vào bầu da mới"
+   },
+   "luan_de": "Hai hình ảnh áo và rượu cho thấy điều Đức Giêsu mang đến không thể pha trộn nửa vời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thỏa hiệp",
+     "giai_thich": "Muốn theo Chúa mà vẫn giữ điều nghịch Tin Mừng là đánh mất chính mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "không nên có thái độ ba phải, nước đôi hay thỏa hiệp",
+       "sha256": "7a8fcf323dc9a02070935e27189469159d349a499d3cc3efa76b9569058f51e5",
+       "bam_dong": "365bd0d2eb6d9ccff069cc35c39d2084a90c54c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thỏa hiệp vốn là cơn cám dỗ triền miên",
+       "sha256": "9ada111a520de86c3a9e9082a7b3ae1518d219c2a7a4b6dc57c3bd2eac2ba10a",
+       "bam_dong": "11bb36e472ada95c2835ded21ee5b2dcb1ac2cab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngại đổi vì quen cái cũ",
+     "giai_thich": "Ở yên trong nếp cũ dễ hơn đón nhận đòi hỏi trở lại của Tin Mừng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 5,39",
+       "doan": "gospel",
+       "trich": "Rượu cũ thì ngon hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/010.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "cũng dễ hơn là chấp nhận sự mới mẻ của Phúc âm",
+       "sha256": "b3657729179845b79032f9441863dc73382e0c6642674942d4f5fe5202044493",
+       "bam_dong": "58eb86dc237123bf40539dd2febc8f447c889240"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/011.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Không phải tái sinh là chấp vá",
+       "sha256": "b885957fda4de127437f80cdff93ceb7530c451b4eabe5b42ff4ca96cbbbe883",
+       "bam_dong": "cefbad209ff7cfc1455343a238e21fdd4c420196"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời sống khớp với niềm tin",
+     "giai_thich": "Áo mới đi với vải mới: tin sao thì sống vậy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/008.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "niềm tin phải đi đôi với cuộc sống",
+       "sha256": "e81370c9ebdd0d53c733e5803668b0a91457c48ca82383ff7f579dc31b40588e",
+       "bam_dong": "dd025d0f3bb6d30655847821dd0a4dce26a7077c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "từ bỏ nếp sống cũ nếp sống theo đam mê",
+       "sha256": "1861c966dcb73d7fc8e6297802935777bd3e93a38ebc297b885b3abf67f05a0d",
+       "bam_dong": "97b16701e55612d4fb88c5c1f9d69b2ff36e4bae"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trước bàn tiệc, ta xin Chúa làm mới lòng mình.",
+   "su_diep": "Chọn dứt khoát một điều mới theo Tin Mừng.",
+   "ap_dung": [
+    "Bỏ một thói quen lâu nay vẫn tự dung túng.",
+    "Xét xem lời nói và việc làm trong ngày có khớp nhau."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Người quản lý trung tín",
+   "chu_de": "Người phục vụ mầu nhiệm chịu trách nhiệm trước Chúa, nên ta đừng vội xét đoán.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 4,2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "mỗi người phải trung tín"
+   },
+   "luan_de": "Thánh Phaolô coi mình là thừa tác viên và người phân phát; Đấng xét xử ngài là chính Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phân phát chứ không chiếm giữ",
+     "giai_thich": "Ơn đã lãnh là để trao lại và sẽ phải tính sổ.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4,1",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "những người phân phát các mầu nhiệm của Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đâu có phép chiếm hữu các sự ấy",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "7d1e836ab3481fdfb03bdaf95eb459422ed05780"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "đừng thích nghi sứ mệnh theo thị hiếu thời đại",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "a26b7a077947b98171e4360466874e4b13f22065"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Để Chúa xét xử",
+     "giai_thich": "Lương tâm yên ổn chưa đủ làm ta nên công chính; Chúa mới thấu lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 4,4",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ðấng đoán xét tôi chính là Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "đừng đoán xét, bởi vì sự xét xử của anh em luôn đi",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "f571b8caa72adee9e6c27c27e5f2569f17fdb0ed"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "trước Thiên Chúa",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "15f87c001ad2032f101e6cc8ae30264d6f324e2a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng lấy mình làm chuẩn",
+     "giai_thich": "Giữ đạo kỹ hơn không cho ta quyền lên án người khác, như người biệt phái xưa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/045.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "buộc người khác phải theo họ",
+       "sha256": "87cfcfa85076ecf104a44a655a9a67d83ce19116c41b204690031b4affb6d1b9",
+       "bam_dong": "26ca449feb4aedd0eff914fa8b1ebdeecd37c62a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/045.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "con vẫn thường nhìn anh em con bằng con mắt dò xét",
+       "sha256": "87cfcfa85076ecf104a44a655a9a67d83ce19116c41b204690031b4affb6d1b9",
+       "bam_dong": "c610caa293d31b28b69a069950dea24ee603384a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người chủ tế và cộng đoàn cùng là kẻ phục vụ trước một Chúa.",
+   "su_diep": "Làm trọn phần được trao và để phần phán xét cho Chúa.",
+   "ap_dung": [
+    "Hoãn một lời phê bình khi chưa biết đủ.",
+    "Chu toàn một việc nhỏ không ai kiểm tra."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Mọi sự tồn tại trong Đức Kitô",
+   "chu_de": "Đức Kitô là hình ảnh Thiên Chúa vô hình, đứng đầu tạo dựng và Hội Thánh.",
+   "loi_chua_nen": {
+    "ref": "Cl 1,17",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "mọi loài tồn tại trong Người"
+   },
+   "luan_de": "Thánh thi Côlôxê đặt Đức Kitô ở khởi đầu, trung tâm và đích điểm của muôn loài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thấy Chúa Cha nơi Đức Kitô",
+     "giai_thich": "Thiên Chúa vô hình tỏ mình nơi Người Con.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1,15",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hình ảnh của Thiên Chúa vô hình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/053.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the visible manifestation of the invisible deity",
+       "sha256": "d4359045263d55f73046408fcb6b566d4d9879ab14cf8591c54904416101089e",
+       "bam_dong": "cc880cad351129d35f908ede823d2f340a312bb9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/052.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "resembles the Father and reveals him to us",
+       "sha256": "87ef31f733dcf09cdf5ade50bf8b8bf38094ccfa319ee27c97f8713a0662fac3",
+       "bam_dong": "8eb6ccf1696b30cd3d53ec90add2072eb5acd8b7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta đang được giữ trong hiện hữu",
+     "giai_thich": "Tạo dựng còn tiếp diễn; Đức Kitô liên kết mọi sự ngay lúc này.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Lúc này, Chúa Kitô đang tạo thành tôi",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "e28c64888dde25b3fad6f4951b0677abcd2cfe8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/050.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "and in him all things hold together",
+       "sha256": "8cf384cda858ef097626953616dbc2701ee14a24af2a179b5243cd306aaa80f4",
+       "bam_dong": "178e98fbc06e23aef7f92ca6badb7c248f72192a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hòa bình nhờ thập giá",
+     "giai_thich": "Ơn giao hoà phát xuất từ máu Người đổ ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 1,20",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa ban hoà bình trên trời dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/047.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Nhờ thập giá của Người, nhờ tình yêu đến cùng",
+       "sha256": "df47042dda8a47afec10b1da399054c6f7c0dc60823dc33ff5685ba58822d0e2",
+       "bam_dong": "d700840d016b2c1096e4435ea5e728927f5092c9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5225-I-II/049.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "when he made peace",
+       "sha256": "94026ed36bcd70bb8e8803a76d39db0905b8519a5e08cd8db5d77c74ec4b8d34",
+       "bam_dong": "1b45c3f77b4709f6791e1fe3eb62f3acc2cbddc9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thân thể Đức Kitô trên bàn thờ quy tụ ta thành thân thể Người là Hội Thánh.",
+   "su_diep": "Đặt Đức Kitô đứng đầu trong ngày sống.",
+   "ap_dung": [
+    "Dâng ngày mới cho Chúa trước mọi việc.",
+    "Làm hòa với một người đang xa cách."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5225-I-II/loi-chua.json",
+  "sha256": "891a3d42078ca95ce7e66d848326b6f65a04faccf19dcd835269ef7d1b73df6c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 20,
+  "so_doc_lap": 17,
+  "van_tay": "f9691167a8bf4409e4e1bac9462e4f5fa37a06e4c23217622eb7e0427be36833"
+ },
+ "van_tay_nguon": "a1d4812957ba908e8bac4513eeebd5bf458e2b4198c47491a590d9e1dd22a8eb",
+ "ghi_luc": "2026-12-20T09:29:09.176Z"
+}

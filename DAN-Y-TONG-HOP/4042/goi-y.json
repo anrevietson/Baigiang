@@ -1,0 +1,1046 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4042",
+ "celebrationCode": "4042",
+ "ten_le": "Thứ Ba tuần IV Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4040-C/006.md",
+   "ly_do": "Trùng 90% với 4042/061.md."
+  },
+  {
+   "duong_dan": "4042/006.md",
+   "ly_do": "Trùng 99% với 007.md."
+  },
+  {
+   "duong_dan": "4042/033.md",
+   "ly_do": "Trùng một phần 73% với 001.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4042/037.md",
+   "ly_do": "Trùng một phần với 039.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4042/040.md",
+   "ly_do": "Trùng một phần 79% với 038.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4042/059.md",
+   "ly_do": "Trùng 80% với 008.md."
+  },
+  {
+   "duong_dan": "4042/068.md",
+   "ly_do": "Trùng 95% với 064.md."
+  },
+  {
+   "duong_dan": "4042/067.md",
+   "dong": [
+    11,
+    26
+   ],
+   "ly_do": "Bài giảng Chúa nhật Truyền giáo, bàn về Ga 17 và Is 2, không thuộc ngày này; chỉ dùng L27-L28 về Bài đọc I."
+  },
+  {
+   "duong_dan": "4042/067.md",
+   "dong": [
+    29,
+    35
+   ],
+   "ly_do": "Phần về Ga 17, thánh Têrêsa Hài Đồng và ngày 1 tháng 11, không thuộc ngày này."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4042 và bộ Lời Chúa của catholic-cal-vn (Cv 11,19-26; Tv 86; Ga 10,22-30)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Chiên tôi nghe tiếng tôi: được biết, được yêu và đi theo",
+   "chu_de": "Chúa Phục sinh là mục tử biết từng con chiên bằng tình yêu; chiên đáp lại bằng cách nghe tiếng và bước theo cả đàn.",
+   "loi_chua_nen": {
+    "ref": "Ga 10,27",
+    "doan": "gospel",
+    "trich": "Chiên Tôi thì nghe tiếng Tôi, Tôi biết chúng và chúng theo Tôi"
+   },
+   "luan_de": "Được Chúa biết nghĩa là được yêu; đáp lại, ta nghe tiếng Người và đi theo Người trong đàn chiên Giáo hội.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biết là yêu thương",
+     "giai_thich": "Chữ biết theo Gioan không phải tri thức khô khan mà là cái biết của con tim, như cha mẹ biết con; mục tử sống mãi với bầy chiên nên biết rõ và yêu từng con.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,27",
+       "doan": "gospel",
+       "trich": "Tôi biết chúng và chúng theo Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tôi biết chiên của tôi. Biết theo thánh Gioan là yêu thương",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "b01c26655787ab5e135f695fc2310baff60079f3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/032.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Biết đây không phải thứ tri thức khô khan, nhưng cái biết của con tim",
+       "sha256": "63d9cab37dbc32a11008c7e01d79927cd2eab7d33fc53e68d2e5012a34830d77",
+       "bam_dong": "25b0ce44f4e5f9b87bf13f3d9e37cc0e3d384221"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/014.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "mục tử dần dà biết rõ từng con chiên một và yêu thương chúng",
+       "sha256": "b988d187b4dec44bfe9eb0e0d218dcd2bb9f9579951678403072fe5722a3c169",
+       "bam_dong": "f3e6a5bdef7f8246e3820b63cc98ca86edde7627"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mục tử không giận con chiên đi lạc",
+     "giai_thich": "Chuyện truyền kỳ kể Môsê đi tìm con chiên bỏ đàn vì khát, không giận mà cảm thông và mang nó về; người dân bộ tộc Phi châu không đếm cừu nên mất một con là mất một bộ mặt. Đây là chuyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,28",
+       "doan": "gospel",
+       "trich": "chúng sẽ không bao giờ hư mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "nhưng cảm thông với nó và mang nó trở về",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "50965f218e3a3b71212d1273223b4560f7f16490"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/061.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Không phải tôi mất một con số, mà mất một bộ mặt",
+       "sha256": "4cb48f1acc477a22c08f95b88e884e78a3dc89ebb72f46bc800ac818fc7ca0b8",
+       "bam_dong": "ac53aaa11a5d688a1afe8c5f203105b96dfb1630"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghe tiếng là bước theo cả đàn",
+     "giai_thich": "Nghe tiếng chủ chiên là nghe rồi bước theo bầy; tách khỏi đàn để đi lối riêng có thể là tiếng giả hiệu của sói. Chuyện ba người chăn ở Syrie cho thấy chiên chỉ nghe tiếng chủ, chỉ chiên bệnh mới theo bất cứ ai.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,27",
+       "doan": "gospel",
+       "trich": "Chiên Tôi thì nghe tiếng Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/010.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Nghe tiếng chủ chiên còn là nghe để bước theo bầy",
+       "sha256": "0e8833c0748ae997b0ea3ebf547c2f558a16fdea5e27c336ce0ddbbe6b6d5555",
+       "bam_dong": "c71aa7e1487c9289beacf9030f8eaded79cd5ee3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "một khi lạc xa đàn, chúng ta sẽ không thể tìm được đồng cỏ và suối nước trong",
+       "sha256": "0e8833c0748ae997b0ea3ebf547c2f558a16fdea5e27c336ce0ddbbe6b6d5555",
+       "bam_dong": "ec173895f586408a8a585699c0f9a933ea9f0e48"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Vài con chiên bị bệnh, nó sẽ đi theo bất cứ ai",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "0ffe2246ed8694194942568d4544c76ccd7fdc21"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mục tử đi trước, không lùa chiên từ phía sau",
+     "giai_thich": "Chúa đã đi trước từ Bêlem đến Núi Sọ rồi về trời và mời ta bước theo; người chỉ lùa chiên từ sau lưng không phải là mục tử, có thể đang lùa chiên đi làm thịt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,27",
+       "doan": "gospel",
+       "trich": "chúng theo Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/014.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa đã bước đi trước và mời chúng ta bước theo",
+       "sha256": "b988d187b4dec44bfe9eb0e0d218dcd2bb9f9579951678403072fe5722a3c169",
+       "bam_dong": "c161770274467e8019bcde3704aeab5a81507493"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "tôi đâu phải là người chăn chiên, tôi đang lùa chiên đi làm thịt đấy",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "a8d5ab44bb51a099804e9dd1a5eec62381c3bc86"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Mục tử đi qua dòng nước trước đàn chiên",
+     "giai_thich": "Chuyện mục tử dắt chiên con xuống sông trước để cả đàn theo giúp một người cha bớt sợ chết; trong mùa Phục sinh, ta nhìn Chúa Kitô đã đi qua cái chết trước ta. Bài giảng trong Mùa Phục sinh đọc bài đọc dưới ánh sáng Mầu nhiệm Vượt Qua, đây không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,28",
+       "doan": "gospel",
+       "trich": "Tôi cho chúng được sống đời đời, chúng sẽ không bao giờ hư mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Cuối cùng ông lựa ra một con chiên con rồi cùng đi với nó xuống dòng nước",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "d1ae22800433cbb1769b0a8241077cae2babba85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/001.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Một mai có phải theo con tôi về với Chúa, tôi chẳng sợ",
+       "sha256": "191adc3e83def5c8b18651fe1de17e01549da6d7883bccd83bb91c05b7f06726",
+       "bam_dong": "1ccd632f9f7e69db3a704b98b333cf483dbb5f4b"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 86: Hỡi muôn dân, hãy ngợi khen Chúa; Cv 11,19-26: các môn đồ nghe và đi theo tiếng Chúa đến tận Antiôkia.",
+   "su_diep": "Chúa biết tên tôi và đi trước tôi: hãy nghe tiếng Người và ở lại trong đàn.",
+   "ap_dung": [
+    "Mỗi tối dành năm phút nhớ lại xem hôm nay mình đã nghe tiếng Chúa ở đâu.",
+    "Tìm một người đã lạc xa cộng đoàn và nhắn tin thăm hỏi họ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Các ông không tin vì không thuộc đàn chiên của tôi",
+   "chu_de": "Trước câu hỏi gài bẫy trong lễ Cung Hiến, Chúa Giêsu trả lời bằng việc Người làm; đức tin là ơn của Cha chứ không do chứng minh.",
+   "loi_chua_nen": {
+    "ref": "Ga 10,26",
+    "doan": "gospel",
+    "trich": "các ông không thuộc về đàn chiên tôi"
+   },
+   "luan_de": "Không phải thiếu bằng chứng mà là thiếu tâm hồn sẵn sàng: đức tin là ơn Cha ban, và Chúa Giêsu cùng Cha là một.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Câu hỏi gài bẫy trong lễ Cung Hiến",
+     "giai_thich": "Người Do Thái vây quanh Chúa trong lễ Cung Hiến để gài bẫy: nhận là Đấng Kitô thì bị buộc tội, chối thì bị bỏ; câu hỏi của họ mang tính chính trị, chờ một Đấng Kitô như vua Đavít.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,24",
+       "doan": "gospel",
+       "trich": "Ông còn để chúng tôi thắc mắc cho đến bao giờ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Dân Do Thái vây quanh, đặt câu hỏi để gài bẫy",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "9784aabc8d4e8fa719a80345c5c9c0e5475a9e5f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Their question was one of politics and not of spirituality",
+       "sha256": "3fadb02bced0dc9c37e2dc5510b101d2c1287123465a33b4da2f8e9bcf94a60a",
+       "bam_dong": "00c245ca488178aac18d87f81de9bea0f94ae1ab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/048.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "If he tells them yes then they will most likely stone him for blasphemy",
+       "sha256": "71c3640db2ff7e60687f6fa15b9080c5491e191c0aa9c84732cc8338794fa763",
+       "bam_dong": "e80d282c46d939b6f4585ce27223389e3ac53f4f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa trả lời bằng việc Người làm",
+     "giai_thich": "Chúa không đi thẳng vào câu hỏi mà chỉ vào các việc làm nhân danh Cha như những chứng cớ; lời và việc từ khi Người rao giảng đã đủ để mặc khải. Chúa không đưa ra bằng chứng kiểu khoa học vì lời Người phải gặp đáp trả trong tim.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,25",
+       "doan": "gospel",
+       "trich": "Những việc Tôi làm nhân danh Cha Tôi, làm chứng về Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Những việc tôi làm nhân danh Cha tôi, những việc đó làm chứng cho tôi",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "71182b1c08e713973311063950b1862533726d6b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/062.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "đã quá đủ để mạc khải Ngài là ai rồi",
+       "sha256": "542bdcb34559e0a21792f1524b3dc047f4feb4ba0aee21ed7ee1f578af2c3965",
+       "bam_dong": "46bbb67fe3631a1913021693ddaa68547a50ff3a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/041.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This Jesus refuses to give",
+       "sha256": "6ab98e0a7d3655bd934b210b63dc64d24b02a03cfd11dc3a1601e07e072dc5ac",
+       "bam_dong": "194ac5fbdc45740162475bf9f8dbda81f87a5a8d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin là ơn nhưng không của Cha",
+     "giai_thich": "Đức tin không do lý luận hay chứng minh mà trước hết là ơn Chúa Cha ban; lý luận thần học chỉ giúp thêm xác tín, nên ta xin như Phêrô: xin ban thêm đức tin cho con.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,26",
+       "doan": "gospel",
+       "trich": "các ông không thuộc về đàn chiên tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/003.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đức tin không do lý luận, không do chứng minh, nhưng trước hết là một ơn nhưng không của Thiên Chúa",
+       "sha256": "cc620b54d8882a6c76fa6339f27d95ccd226bd1848c90f6f968176de514439c8",
+       "bam_dong": "c34d96e79f8e03b63caaa03078412af81c5ae3af"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Lạy Chúa xin ban thêm đức tin cho con",
+       "sha256": "cc620b54d8882a6c76fa6339f27d95ccd226bd1848c90f6f968176de514439c8",
+       "bam_dong": "f7d1ae4d5a64c0aee23bd2279c176c43590c03e1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tâm hồn sẵn sàng và sự cứng lòng ngày nay",
+     "giai_thich": "Không có thái độ nội tâm sẵn sàng thì không đón nhận mạc khải; ngày nay cũng có người vô thần trong lối sống, và chính ta khi gặp thử thách cũng đặt câu hỏi như người Do Thái xưa. Mỗi người tự hỏi mình có là cớ cho người khác mất niềm tin không.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,25",
+       "doan": "gospel",
+       "trich": "Tôi đã nói với các ông mà các ông không tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/007.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Tình trạng nghèo khó quê mùa dốt nát tâm linh, gây nên bởi tội lỗi làm cho chúng ta không thấy được Thiên Chúa",
+       "sha256": "baadf43eacb4b5c60996882106d04ca6086bc021718df846f8df54a27a53c356",
+       "bam_dong": "0e80b1e314094b30eb78e17de08fb5eb0faf48f0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/063.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Không có thái độ nội tâm sẵn sàng, thì không có thái độ đón nhận lời Chúa mạc khải và cũng không tin nhận Ngài",
+       "sha256": "5ea186c760df47d35ad913d791fab1e095d0769b44788949082847ff50c0e2a7",
+       "bam_dong": "d1d7c27b0f71a406867be047bab3934fdb74c50e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/031.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Ngày nay chúng ta cũng không khác gì những người Do Thái xưa",
+       "sha256": "34b42022387701872dcd13bae3732e3c0e3ab3cf68323c9e24cc8cc5747c1f00",
+       "bam_dong": "013d225143965a0df801dcb98608b3305a1afb24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/031.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "mình có là cớ cho người khác mất niềm tin nơi Thiên Chúa",
+       "sha256": "34b42022387701872dcd13bae3732e3c0e3ab3cf68323c9e24cc8cc5747c1f00",
+       "bam_dong": "b73fbc89df42e4c401c628df4bacd77c261ef918"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tôi và Cha tôi là một",
+     "giai_thich": "Chữ một nghĩa là đồng bản tính và cùng quyền năng; thấy Chúa Giêsu là thấy Chúa Cha, và lời ấy làm ta xác tín hơn khi đọc kinh Tin Kính.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,30",
+       "doan": "gospel",
+       "trich": "Tôi và Cha Tôi là một"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Người và Chúa Cha cùng có một quyền năng chung",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "6697349e034ab878f1d683cad90d089659f373ce"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/007.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "do đó thấy Chúa Giêsu là thấy Chúa Cha",
+       "sha256": "baadf43eacb4b5c60996882106d04ca6086bc021718df846f8df54a27a53c356",
+       "bam_dong": "458b8b3b8c9fdd7d60f3c04750021d35b876a368"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/032.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thấy Ngài là thấy Cha",
+       "sha256": "63d9cab37dbc32a11008c7e01d79927cd2eab7d33fc53e68d2e5012a34830d77",
+       "bam_dong": "a8b272de3db00b27d58b45c9ba34e8cfe0ab7208"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        91,
+        91
+       ],
+       "trich": "Lời tuyên bố này giúp chúng ta xác tín hơn khi đọc kinh Tin Kính",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "7dd1a14a90d0c189351adf8a70660be0ee3c44da"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 11,19-26: Thánh Thần mở lòng người Hy Lạp để tin; Tv 86: muôn dân được ghi là sinh ra tại Sion.",
+   "su_diep": "Đức tin là ơn Cha ban: hãy xin và mở lòng đón nhận.",
+   "ap_dung": [
+    "Xin Chúa ban thêm đức tin vào đúng điều mình đang còn thắc mắc.",
+    "Tránh làm cớ vấp phạm cho người khác bằng một lời hay việc cụ thể trong tuần."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Không ai cướp được chúng khỏi tay tôi",
+   "chu_de": "Chúa biết, ban sự sống đời đời và gìn giữ chiên trong tay Người; lòng trung tín của Chúa đòi ta cũng trung tín với nhau.",
+   "loi_chua_nen": {
+    "ref": "Ga 10,28",
+    "doan": "gospel",
+    "trich": "không ai có thể cướp được chúng khỏi tay Tôi"
+   },
+   "luan_de": "Chúa bảo đảm ba điều: biết ta, ban sự sống đời đời và giữ ta trong tay Người; ta đáp lại bằng niềm tin tưởng và lòng trung tín.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ba bảo đảm của Chúa",
+     "giai_thich": "Chúa đưa ra ba bảo đảm về lòng trung tín: Người biết ta, ban sự sống đời đời, quan tâm gìn giữ ta trong tay Người; lòng trung tín ấy là điều Thiên Chúa đã loan báo trong Cựu Ước.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,28",
+       "doan": "gospel",
+       "trich": "Tôi cho chúng được sống đời đời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/013.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Ngài biết chúng ta. Ngài ban sự sống đời đời. Ngài quan tâm gìn giữ chúng ta trong bàn tay Ngài",
+       "sha256": "a5b6b6186a9080dadb6671504b09228b0207db328ed7c0abb32576f73b797ef1",
+       "bam_dong": "bc0701165d4d274565844df0a054b6a86a1b4ad4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/013.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Thiên Chúa không bao giờ xét lại Giao ước của Người",
+       "sha256": "a5b6b6186a9080dadb6671504b09228b0207db328ed7c0abb32576f73b797ef1",
+       "bam_dong": "4f16c774cd81b5db8bae2a04f55268823a301fa9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin như lòng tin của người tình",
+     "giai_thich": "Đức tin không xóa đi căng thẳng và vấn nạn, nhưng là sự tin tưởng như người tình dành cho người mình yêu, bất chấp chuyện gì xảy ra.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,24",
+       "doan": "gospel",
+       "trich": "xin ông nói rõ cho chúng tôi biết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/013.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Đức tin không xóa đi những căng thẳng",
+       "sha256": "a5b6b6186a9080dadb6671504b09228b0207db328ed7c0abb32576f73b797ef1",
+       "bam_dong": "57083c66d457a7115ce1a721664a7f31abeed0aa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/013.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "mặc cho chuyện gì xảy ra, tôi sẵn sàng chung tình, giữ lòng trung tín đối với anh",
+       "sha256": "a5b6b6186a9080dadb6671504b09228b0207db328ed7c0abb32576f73b797ef1",
+       "bam_dong": "eaa3a9ef6ef2c805cb7dadb93aeb45667772878a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa biết từng người như Cha biết Con",
+     "giai_thich": "Chúa quả quyết Ngài biết từng người như biết Chúa Cha, không như biết một cái tên hay con số, và giữ họ trong vòng tay toàn năng của Thiên Chúa quan phòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,28",
+       "doan": "gospel",
+       "trich": "không ai có thể cướp được chúng khỏi tay Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/014.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa quả quyết Ngài biết từng người như biết Đức Chúa Cha của Ngài vậy",
+       "sha256": "b988d187b4dec44bfe9eb0e0d218dcd2bb9f9579951678403072fe5722a3c169",
+       "bam_dong": "dd006efd237ef9f9282f0affdcdf2af99e0d9dac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/014.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa gìn giữ họ trong vòng tay Thiên Chúa toàn năng quan phòng",
+       "sha256": "b988d187b4dec44bfe9eb0e0d218dcd2bb9f9579951678403072fe5722a3c169",
+       "bam_dong": "c9284d615323233fcf4d874eabd8ed440f60d300"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giáo hội còn đó nhờ bàn tay mục tử",
+     "giai_thich": "Lời hứa gìn giữ không chỉ cho các Tông đồ mà trải dài hai mươi thế kỷ: nhiều thế lực muốn triệt hạ Giáo hội nhưng Giáo hội vẫn tồn tại nhờ sự bảo vệ của chủ chăn; ta không bao giờ mất nếu ở trong Cha nhờ Chúa Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,29",
+       "doan": "gospel",
+       "trich": "không ai có thể cướp được khỏi tay Cha Tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "nhưng Giáo Hội vẫn tồn tại nhờ sự bảo vệ đầy quyền năng của chủ chăn",
+       "sha256": "0e8833c0748ae997b0ea3ebf547c2f558a16fdea5e27c336ce0ddbbe6b6d5555",
+       "bam_dong": "f85de35231fefc43b2f49c326ecd94d4a7badd8a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We can never be lost",
+       "sha256": "b7530db33394ef82a3fdf2e2f8cdb54a0839b8234b7af8cee79e59b45a625e24",
+       "bam_dong": "2647dea8466c9f6315f4323b6bace69c7a517b31"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "no one or nothing can separate us from him",
+       "sha256": "3993eb90078e4bcf23452da9ac9a852525a5695a395706be217fd7c266461a38",
+       "bam_dong": "555f35756d1bcc71d707a1e2615d6a39d82bb48f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hiệp thông bằng cách nghe và giữ Lời",
+     "giai_thich": "Hiệp thông với Chúa bằng cách nghe và tuân giữ Lời Chúa thì được bảo đảm sự sống đời đời, vì Chúa là Đấng Hằng Sống; nhờ đó ta nói được: Chúa là mục tử, tôi không sợ chi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 10,28",
+       "doan": "gospel",
+       "trich": "chúng sẽ không bao giờ hư mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        79,
+        79
+       ],
+       "trich": "Hiệp thông với Chúa bằng cách nghe và tuân giữ Lời Chúa, thì được bảo đảm sự sống đời đời",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "310da400ddf8778a4ac3fc4f069e1a6adb14e966"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/008.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Chúa là Đấng Hằng Sống",
+       "sha256": "397d8ffec9fd53deed80ec9e44338667e9aa77a0f5221133464f93aa78799c31",
+       "bam_dong": "a3f85609c3f45a98cfbc98073f875a737c772729"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/061.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa là mục tử... tôi không sợ chi, tôi không thiếu gì",
+       "sha256": "4cb48f1acc477a22c08f95b88e884e78a3dc89ebb72f46bc800ac818fc7ca0b8",
+       "bam_dong": "b9ee7ec7e2e40c3e16957cf11a03d8335d9450a6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 11,19-26: dù bị bách hại tản mác, tay Chúa vẫn ở với họ; Tv 86: Chúa ghi vào sổ sách chư dân.",
+   "su_diep": "Ai ở trong tay Chúa thì không gì cướp được: hãy tin tưởng và trung tín.",
+   "ap_dung": [
+    "Khi lo sợ, đọc chậm Ga 10,27-30 và thưa: con ở trong tay Chúa.",
+    "Giữ lòng trung tín với một người thân đang cần mình, như Chúa trung tín với ta."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Antiôkia: bách hại hóa mở rộng, và danh xưng Kitô hữu",
+   "chu_de": "Cơn bách hại làm các môn đồ tản mác nhưng Chúa dùng đó để Lời lan tới người Hy Lạp; Barnaba và Saolô xây Hội Thánh Antiôkia, nơi lần đầu gọi là Kitô hữu.",
+   "loi_chua_nen": {
+    "ref": "Cv 11,26",
+    "doan": "firstReading",
+    "trich": "chính tại Antiôkia mà các môn đồ lần đầu tiên nhận tên là Kitô hữu"
+   },
+   "luan_de": "Chúa hướng dẫn lịch sử của Hội Thánh: bách hại thành mở rộng, khác biệt ơn gọi thành hiệp nhất, và danh hiệu Kitô hữu là lời mời sống giống Chúa Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bị bắt bớ mà Hội Thánh lớn lên",
+     "giai_thich": "Bị săn đuổi khỏi Giêrusalem, các môn đồ thiết lập cộng đoàn mới nơi họ tản mác tới; những kẻ bắt bớ không tìm hiệu quả đó. Ta tự hỏi mình có tin Chúa hướng dẫn lịch sử không.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,19",
+       "doan": "firstReading",
+       "trich": "vì cơn bách hại xảy ra nhân dịp Têphanô bị giết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Bị bắt bớ ở Giêrusalem, bị săn đuổi khỏi thành phố sinh quán, họ thiết lập các cộng đoàn mới",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "62ef110a50acee7b0fae3b87c4be08b0adc465bf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/050.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "even persecution is used to the benefit of the Word",
+       "sha256": "e9f6769a7ea467a6909a3b8a666e44533b1e769d28e064b3aeb95a53688e130a",
+       "bam_dong": "52c70aa3d08878664083f5ceb38b21fac17722ac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Lạy Chúa, con tin rằng, Chúa hướng dẫn lịch sử",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "96ee8de699d33a596d802ad3ced3727f335bbf36"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Rao Chúa Giêsu cho cả người Hy Lạp",
+     "giai_thich": "Ban đầu họ chỉ rao cho người Do Thái, nhưng nhờ Thánh Thần Lời cũng đến với người Hy Lạp; các tín hữu tản mác không đi như chuyên viên truyền giáo nhưng nơi nào cũng sống đạo và nói về Tin Mừng bằng ngôn ngữ của người nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,20",
+       "doan": "firstReading",
+       "trich": "họ cũng rao giảng Chúa Giêsu cho người Hy-lạp nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "through the action of the Spirit the Message was also proclaimed to the Greeks",
+       "sha256": "80d5af103a9b3073833cf03e289d2306837c976e3b4fa1d16861490cf48e3b1d",
+       "bam_dong": "be50ac0f4cd681b1843ba0ab1c4c73cffea06dab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "một vấn đề kiểu mẫu của mọi thời sự kính trọng những ơn gọi khác nhau",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "8b3b9fbd7486970ed7faac6b1494ecc9843b09dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/067.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Biết nói tiếng Do thái thì họ nói với người Do thái",
+       "sha256": "85e10e8d688e75493b2f912273b1a66351d537fc7d6e5aec65867a27b95df24b",
+       "bam_dong": "daac77cd26e2fd001f82ed84f8a2dc1dfdc6c06f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/055.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Numbers of Gentiles follow the Lord in faith",
+       "sha256": "f9d35872a90071961cd44edba1d2d0ed4ecfb66bae1511b26b53b06cd95629c3",
+       "bam_dong": "550f369262f9b05998375b8ececba3c933c3252f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Barnaba: vui mừng và đi tìm Saolô",
+     "giai_thich": "Barnaba thấy ơn Chúa thì vui mừng, khuyến khích mọi người rồi đi Tarxê tìm Saolô; ông chân thành nhận biết việc Chúa nơi cộng đoàn khác và biết mời người khác góp sức.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,24",
+       "doan": "firstReading",
+       "trich": "Barnaba vốn là người tốt lành, đầy Thánh Thần và lòng tin"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "ông chân thành nhận biết công việc của Chúa tại đó",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "14c0029028b164e2e0652ddfd6d4789ed8aaba22"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/067.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "ông đã đi Tarsô tìm Saulô",
+       "sha256": "85e10e8d688e75493b2f912273b1a66351d537fc7d6e5aec65867a27b95df24b",
+       "bam_dong": "cd8a830ac9a7090e5101e048235fc854eb346862"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/047.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The finding of Saul by Barnabas is the start of a friendship",
+       "sha256": "c480b060ea1fb0e78e35225cf1dea8b868fe30d3f46ca303f350275fe73e8c40",
+       "bam_dong": "dbc658a0445a1c2e4490623d0f89c37af7d6db7e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nối kết các Giáo hội trong hiệp nhất",
+     "giai_thich": "Giáo hội Giêrusalem không bằng lòng lập các Giáo hội địa phương biệt lập nên sai Barnaba đến; xin đừng có cộng đoàn nào thành nhóm biệt lập hay câu lạc bộ riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,22",
+       "doan": "firstReading",
+       "trich": "người ta sai Barnaba đến Antiôkia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Người ta lo nối kết các Giáo hội vào hiệp nhất trong Giáo hội duy nhất",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "62983573153f3c191fdc56d03514b6221f66cd97"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "đừng có cộng đoàn nào thành một nhóm biệt lập",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "f68fd2394e0063964c180bfb3ec4ff82d5210e4f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Danh hiệu Kitô hữu đòi buộc nhiều",
+     "giai_thich": "Antiôkia là thủ phủ Kitô giáo phương Đông và là nơi từ Kitô hữu ra đời; danh hiệu ấy đòi buộc nhiều nên mỗi người tự hỏi mình có thực sự là một Kitô không.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 11,26",
+       "doan": "firstReading",
+       "trich": "các môn đồ lần đầu tiên nhận tên là Kitô hữu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Antioch was for some centuries to be a capital of Christianity in the East",
+       "sha256": "0b19601206394a73c4d67b92f5912f3ff549bbe0a4feec89a7fde973af4fbe42",
+       "bam_dong": "0ae5f92c6aa300a71e009ea4fa5c29a461147f72"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4042/064.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Danh hiệu đòi buộc nhiều",
+       "sha256": "25e23e5bfe73efac5161074f194e14f813ce018ce7923895b85978480ca62293",
+       "bam_dong": "e71a33cd5c7619bd9e16edd0e9da910057efe219"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 10,22-30: chiên của Chúa nghe tiếng Người ở bất cứ đâu, kể cả nơi dân ngoại; Tv 86: muôn dân được kể là sinh ra tại Sion.",
+   "su_diep": "Bách hại, khác biệt hay khó khăn đều nằm trong tay Chúa: hãy sống xứng danh Kitô hữu.",
+   "ap_dung": [
+    "Một lần trong tuần, nói một lời chứng đơn sơ về Chúa với người chưa biết Người.",
+    "Cầu nguyện cho sự hiệp nhất giữa giáo xứ mình và một cộng đoàn khác."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4042/loi-chua.json",
+  "sha256": "e11e1c910e8d307cc4d7009e2ff973bae76afd64b631a38eea7b1784d130f134",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 33,
+  "so_doc_lap": 29,
+  "van_tay": "e9f40a6d25ab7eae70faf4baae6cad252406a29aea5940efd22acfbfa66ee2ee"
+ },
+ "van_tay_nguon": "b9b706486bac71e632eee457cbc0cff3176cdcb546f581ba2f24b15d6d5169b5",
+ "ghi_luc": "2026-12-17T01:29:28.880Z"
+}

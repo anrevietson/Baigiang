@@ -1,0 +1,1383 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4030-B",
+ "celebrationCode": "4030",
+ "ten_le": "Chúa nhật III Phục Sinh",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4030-B/002.md",
+   "ly_do": "Trùng 90% với 042.md."
+  },
+  {
+   "duong_dan": "4030-B/017.md",
+   "ly_do": "Trùng 88% với 007-tach-02.md."
+  },
+  {
+   "duong_dan": "4030-B/044.md",
+   "ly_do": "Trùng 100% với 013.md."
+  },
+  {
+   "duong_dan": "4030-B/054.md",
+   "ly_do": "Trùng 95% với 013.md."
+  },
+  {
+   "duong_dan": "4030-B/055.md",
+   "ly_do": "Trùng 89% với 013.md."
+  },
+  {
+   "duong_dan": "4030-B/064.md",
+   "ly_do": "Trùng 86% với 007.md."
+  },
+  {
+   "duong_dan": "4030-B/051.md",
+   "ly_do": "Cùng tác giả và cùng ý với 050.md (bản thứ hai của bài)."
+  },
+  {
+   "duong_dan": "4030-B/007-tach-05.md",
+   "ly_do": "Chia sẻ cá nhân về một chuyến giao lưu lớp giáo lý, ít liên quan Lời Chúa."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ gói bài giảng của thư mục 4030-B (năm B) và Phụ lục I Kim Chỉ Nam; bài đọc theo bộ Lời Chúa năm B (Cv 3,13-15.17-19; Tv 4; 1 Ga 2,1-5a; Lc 24,35-48)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "tieu_de": "Đấng Phục Sinh mở trí hiểu Kinh Thánh, bẻ bánh Emmau và sai chúng ta làm chứng",
+   "chu_de": "Chúa Phục Sinh thật sự là Thầy, giải thích Kinh Thánh, hiện diện trong việc bẻ bánh, sai các môn đệ làm chứng và là Đấng Bảo Trợ cho chúng ta trước nhan Chúa Cha.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,45",
+    "doan": "gospel",
+    "trich": "Rồi Người mở trí cho các ông am hiểu Kinh Thánh"
+   },
+   "luan_de": "Đấng Phục Sinh vẫn là Đấng bị đóng đinh; Người mở trí chúng ta hiểu Kinh Thánh, ở lại trong việc bẻ bánh, và sai chúng ta làm chứng, vì Người là Đấng Bảo Trợ của chúng ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chính Thầy đây, không phải ma",
+     "giai_thich": "Chúa cho xem tay chân và ăn trước mặt các môn đệ để xác nhận Người sống lại thật, vẫn mang dấu thương tích của Đấng bị đóng đinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,39",
+       "doan": "gospel",
+       "trich": "ma đâu có xương thịt như các con thấy Thầy có đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-03.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Một là khó tin có chuyện người chết sống lại",
+       "sha256": "7d3c98fabb2b2fec7a43284996df916f63742e8ff620b24c2b2b67299f2f8c12",
+       "bam_dong": "d93f7970f004d53b80cd638e5384df6e0eb0e785"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/057.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Trước hết, những vết thương đó chứng tỏ rằng Đức Giêsu sống lại cũng chính là Đấng đã chịu đóng đinh",
+       "sha256": "08064db7e57f0860f4438293786ccc3e01136ce1676ea8d17a2cf4bbdb09c721",
+       "bam_dong": "e8cadf938a745c259742b23c0614e23e095449cf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/080.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Sự kiện Chúa đã thực sự sống lại sống trong chính thân xác",
+       "sha256": "470d5f007d829b39a88e8ad62c672d552bb3e0e810cf388fb3e33d4eb83e8eff",
+       "bam_dong": "f5d1cbf0bd144d32239d7f2be119a521d99128fb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người mở trí cho chúng ta hiểu Kinh Thánh",
+     "giai_thich": "Kinh Thánh trọn bộ nói về Đức Giêsu; chỉ nhờ Người giải thích, ta mới hiểu mầu nhiệm khổ nạn và phục sinh được ứng nghiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,45",
+       "doan": "gospel",
+       "trich": "Rồi Người mở trí cho các ông am hiểu Kinh Thánh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/041.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "đều nói về Đức Giêsu",
+       "sha256": "3aa389809afd56c13d51fe9ae12d95e557ca8d5df259ff77afcf86f852bf235f",
+       "bam_dong": "08744716f494dfe467f9a8b4d0a59893710928b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/013.md",
+       "dong": [
+        102,
+        102
+       ],
+       "trich": "Điều thứ nhất là nhờ suy gẫm Sách Thánh",
+       "sha256": "d840d084da6a14a4b063c41657d3b4c1bab8ee473c7af8541e1882289243b503",
+       "bam_dong": "294d924ac869e04287fe04003eb17f21b00f2e49"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/080.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Kinh thánh phải là chìa khóa giải thích để đi vào mầu nhiệm Chúa kitô",
+       "sha256": "470d5f007d829b39a88e8ad62c672d552bb3e0e810cf388fb3e33d4eb83e8eff",
+       "bam_dong": "665213e8a4d333cff4ebdfc91c26002dbc2a953d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "102, 601, 426-429, 2763",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận ra Người khi bẻ bánh",
+     "giai_thich": "Hai môn đệ Emmau nhận ra Chúa lúc bẻ bánh; Thánh Thể là nơi Chúa Phục Sinh tiếp tục hiện diện và nuôi dưỡng đức tin của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,35",
+       "doan": "gospel",
+       "trich": "hai ông đã nhận ra Người lúc bẻ bánh như thế nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/013.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "Điều thứ hai là Bí tích Thánh Thể",
+       "sha256": "d840d084da6a14a4b063c41657d3b4c1bab8ee473c7af8541e1882289243b503",
+       "bam_dong": "d21e1b1ff04b197db13cc577e91ebc2f9caace7e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/045.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chính qua cử chỉ bẻ bánh mà các môn đệ nhận ra Đức Giêsu Phục Sinh",
+       "sha256": "6725756842553fddda017b2b72e8d8a7463413a71266e5d13bf5e32b05b492c5",
+       "bam_dong": "fa9440daf96fc9e4d07f2f2336053ae2848d6905"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/059.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Nếu có lần nào ta chiêm ngắm Chúa Kitô như tấm bánh bẻ ra",
+       "sha256": "56e35c9bf7b2fdda36ff5cfcbfea4a625e26672d5d682e78ecf0e1eefd9f6bb0",
+       "bam_dong": "ea1efcef1206013f2714c1fcf9e659a1607266c6"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1346-1347",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Anh em là chứng nhân",
+     "giai_thich": "Các tông đồ, từ chỗ sợ hãi, nhờ Chúa Phục Sinh mà trở thành chứng nhân; ta cũng được sai đi làm chứng bằng chính cuộc sống đổi mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,48",
+       "doan": "gospel",
+       "trich": "các con sẽ làm chứng nhân về những điều ấy"
+      },
+      {
+       "ref": "Cv 3,15",
+       "doan": "firstReading",
+       "trich": "điều đó chúng tôi xin làm chứng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Các ngài đã lớn tiếng rao giảng, lớn tiếng loan báo",
+       "sha256": "517bbbc791ebbc8e2e83df6ec4104d5d4be202b71753b8f74d2208e965895044",
+       "bam_dong": "2de47d377633af2143dae1066fb5e769ad37d07a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/067.md",
+       "dong": [
+        96,
+        96
+       ],
+       "trich": "Làm chứng cho Đức Giêsu là dùng chính cuộc sống đã được đổi mới của mình",
+       "sha256": "ace52d84dd23741ac0d0f1f4a1a4bf9f66d106e0608a3402891c7d6ea756d318",
+       "bam_dong": "b5ded534e5ee5bc4e26a4729f977da7209804d92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/065.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nhưng chính những con người yếu hèn, kém lòng tin và quá vật chất như thế",
+       "sha256": "d6d6ccc3b359d4b6e02934c74a63288afff67012d052926212189cefa7522d22",
+       "bam_dong": "e9e9be393beccee9126d69bb0bf0b105ec09687d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "642-644, 857, 995-996",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đấng Bảo Trợ của chúng ta nơi Chúa Cha",
+     "giai_thich": "Đức Giêsu công chính là của lễ đền tội và là trạng sư của chúng ta; nhờ Người, ta không tuyệt vọng khi vấp ngã nhưng được kêu gọi sám hối.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 2,2",
+       "doan": "secondReading",
+       "trich": "Chính Người là của lễ đền tội chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/066.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Người trở thành Đấng Bảo Trợ vô cùng",
+       "sha256": "2a33ad3c335dafc381e97276cf350176fb51e2f3ce94aff146b51e00af9b7e62",
+       "bam_dong": "dd9bdfe0763cfb339d4d008fc68c8f42b583ea3b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/009.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chính Người là của lễ đền tội, không những cho chúng ta mà thôi",
+       "sha256": "87473147bb6e8181def11993fcb8aa4fbb68d7c232a87d6688ca775861d5efa2",
+       "bam_dong": "da842d64524e479ad2903271cf43557d42996ee6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/034.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Lord Jesus, you are our advocate with the Father",
+       "sha256": "71b58d6a66dbd74965f390c344704b92acf380b2525a163536abb16051bc2c85",
+       "bam_dong": "8187bdad092c76f757ac63c53f06bf1163b6e9ae"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "519, 662, 1137",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,13-19: Phê-rô làm chứng Chúa đã sống lại và kêu gọi sám hối; 1 Ga 2,1-5a: Đức Giêsu là Đấng Bảo Trợ và của lễ đền tội.",
+   "su_diep": "Đấng Phục Sinh mở trí, bẻ bánh và sai chúng ta; hãy để Người dạy dỗ trong Lời Chúa và Thánh Thể rồi đi làm chứng.",
+   "ap_dung": [
+    "Mỗi ngày đọc một đoạn Kinh Thánh và xin Chúa mở trí hiểu như Người đã làm với các môn đệ.",
+    "Tham dự thánh lễ như cuộc gặp gỡ Đấng Phục Sinh trong việc bẻ bánh, rồi chọn một cách làm chứng cụ thể trong tuần."
+   ],
+   "ap_dung_nam": [
+    "B"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chính Thầy đây, đừng sợ: Chúa Phục Sinh hiện diện, không phải bóng ma",
+   "chu_de": "Các môn đệ tưởng thấy ma vì sợ hãi và yếu đức tin; Chúa Phục Sinh chủ động đến và vẫn hiện diện, kể cả trong thất bại và thử thách của chúng ta.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,36",
+    "doan": "gospel",
+    "trich": "Bình an cho các con! Thầy đây, đừng sợ"
+   },
+   "luan_de": "Chúng ta cũng hay tưởng Chúa là bóng ma trong thử thách; nhưng Người vẫn hiện diện, kiên nhẫn đến củng cố đức tin và đổi mới cuộc đời ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Những bóng ma tưởng tượng",
+     "giai_thich": "Các môn đệ bị cái chết của Thầy ám ảnh nên tưởng Chúa là ma; nhiều khi ta cũng coi Chúa là đe dọa trong thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,37",
+       "doan": "gospel",
+       "trich": "Nhưng mọi người bối rối tưởng mình thấy ma"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-02.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Rất nhiều lần trong đời ta tưởng Chúa là bóng ma",
+       "sha256": "c60284ecaafaa56bec5b9139ee88df9651bdeff646451a14957fbdad0b2ad562",
+       "bam_dong": "c2120a8a91dbc89b74f1e481a9de2be65a9cb40d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-02.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Họ đang bị cái chết đau thương của Người ám ảnh",
+       "sha256": "c60284ecaafaa56bec5b9139ee88df9651bdeff646451a14957fbdad0b2ad562",
+       "bam_dong": "9c5fb145aecf4f86f2b1d820fd5c59889fa5abbb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/042.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Nhiều người coi Chúa là ma và sợ Chúa như sợ ma",
+       "sha256": "c4096e97ceff1cf438583fd62e85790b2bbc8903108766dc0165415168fe82b0",
+       "bam_dong": "a48bd0293ce5b22dfa52afa2dc7e9509448358a9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiện diện nhưng cách khác trước",
+     "giai_thich": "Chúa Phục Sinh không còn lệ thuộc không gian và thời gian, vô hình nhưng luôn bên cạnh; Người không phải nhân vật của quá khứ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,43",
+       "doan": "gospel",
+       "trich": "Người ăn trước mặt các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/042.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Mục đích cuộc hiện ra lần này là giúp các môn đệ biết rằng",
+       "sha256": "c4096e97ceff1cf438583fd62e85790b2bbc8903108766dc0165415168fe82b0",
+       "bam_dong": "4605b86032d2ece51a341a278f4b7835a9f8b795"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/010.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "thân xác Phục Sinh của Đức Kitô từ nay không còn lệ thuộc không gian và thời gian",
+       "sha256": "517bbbc791ebbc8e2e83df6ec4104d5d4be202b71753b8f74d2208e965895044",
+       "bam_dong": "2475a0f5d0b3bae5a221d2681e42a63bffb51000"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu không phải là một nhân vật của quá khứ",
+       "sha256": "c4096e97ceff1cf438583fd62e85790b2bbc8903108766dc0165415168fe82b0",
+       "bam_dong": "729bbdd97bc20ea566279dc32f228dc7c3960966"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiện diện bằng thần khí trong chúng ta",
+     "giai_thich": "Chúa không còn hiện hữu bằng thân xác nhưng bằng thần khí, bên cạnh và bên trong ta; ta cần tập ý thức thường xuyên sự hiện diện ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,39",
+       "doan": "gospel",
+       "trich": "Hãy xem tay chân Thầy: chính Thầy đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/070.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Tuy Ngài không hiện hữu bằng thân xác của Ngài, nhưng Ngài vẫn hiện hữu một cách thiêng liêng",
+       "sha256": "297caeb5bc4e9f9872dc425679638acbbf62f73cf1e209d01877cd3564c37c32",
+       "bam_dong": "4cae87f5b0ccbcf69557ab2289b1af4ec89bdccc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/070.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "chúng ta phải tập luyện ý thức thường xuyên sự hiện diện và hoạt động của Ngài",
+       "sha256": "297caeb5bc4e9f9872dc425679638acbbf62f73cf1e209d01877cd3564c37c32",
+       "bam_dong": "f86d8046219d7184dd963016eaf7e92d8da5239c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/059.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Đức Kitô Phục sinh có mặt, nhưng không hữu hình như xưa",
+       "sha256": "56e35c9bf7b2fdda36ff5cfcbfea4a625e26672d5d682e78ecf0e1eefd9f6bb0",
+       "bam_dong": "6b156b001f45bec02d49093a216c26491fd96360"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa hiện diện ngay trong thất bại",
+     "giai_thich": "Thánh An-phong hiểu sau này rằng Chúa đã hiện diện trong thất bại; nhìn biến cố bằng con mắt đức tin, ta thấy Chúa trong niềm vui nỗi buồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,38",
+       "doan": "gospel",
+       "trich": "Sao các con bối rối và lòng các con lo nghĩ như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-02.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chính Chúa đã hiện diện trong những thất bại",
+       "sha256": "c60284ecaafaa56bec5b9139ee88df9651bdeff646451a14957fbdad0b2ad562",
+       "bam_dong": "d771a0cf4d4626d4c9bc3bd00be3b71238bc67a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-02.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Ta sẽ nhìn thấy Chúa trong tất cả các biến cố vui buồn của đời sống",
+       "sha256": "c60284ecaafaa56bec5b9139ee88df9651bdeff646451a14957fbdad0b2ad562",
+       "bam_dong": "8b4a80fb47a355fb3e0479f403b8d0397e0d19b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/045.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Hãy biết nhìn các biến cố trong cuộc đời bằng con mắt đức tin",
+       "sha256": "6725756842553fddda017b2b72e8d8a7463413a71266e5d13bf5e32b05b492c5",
+       "bam_dong": "33a17926fa49d1c80affecea51d2dd6f8aee8e75"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa kiên nhẫn đến củng cố đức tin",
+     "giai_thich": "Chúa không chờ họ tìm Người, không trách móc; Người ân cần hiện đến nhiều lần để củng cố niềm tin yếu kém, biến họ thành chứng nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,41",
+       "doan": "gospel",
+       "trich": "vì vui mừng mà bỡ ngỡ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-03.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Sở dĩ Ngài ân cần với các ông",
+       "sha256": "7d3c98fabb2b2fec7a43284996df916f63742e8ff620b24c2b2b67299f2f8c12",
+       "bam_dong": "b8c916d4ca2a7b9ea29fa3dc44c34931c841e2d5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đức Giêsu không chờ đợi họ đến với Người",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "c3149c3ec5f988934d8ac8aa7c9fb574d5b993e2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nỗi sợ hãi, thái độ nghi ngờ, lòng tin yếu kém của các đồ đệ",
+       "sha256": "517bbbc791ebbc8e2e83df6ec4104d5d4be202b71753b8f74d2208e965895044",
+       "bam_dong": "6d26cfbffd53b6245c48ae22cde63860f04160bf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 4: lòng phó thác bình an giữa cơn khốn khó; 1 Ga 2,1-2: nếu có ai phạm tội, ta có Đấng Bảo Trợ.",
+   "su_diep": "Đừng sợ: Chúa Phục Sinh đang ở bên ta, kể cả khi ta tưởng Người là bóng ma của thử thách.",
+   "ap_dung": [
+    "Nhìn lại một thất bại hoặc nỗi sợ gần đây và tự hỏi Chúa đã hiện diện ở đâu.",
+    "Mỗi tối dành vài phút ý thức Chúa đang ở bên mình, thưa chuyện thân mật với Người."
+   ],
+   "ap_dung_nam": [
+    "B"
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Đấng Kitô phải chịu khổ hình rồi mới vào vinh quang",
+   "chu_de": "Đường lối lạ lùng của Thiên Chúa: thập giá dẫn tới Phục Sinh; con người chống lại nhưng Thiên Chúa dùng cả điều đó để cứu độ và kêu gọi hoán cải.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,46",
+    "doan": "gospel",
+    "trich": "và ngày thứ ba Người sẽ từ cõi chết sống lại"
+   },
+   "luan_de": "Đức Kitô đi qua đau khổ để vào vinh quang; ai theo Người cũng đi con đường ấy, với lòng hoán cải và tin cậy lòng thương xót của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con đường duy nhất tới vinh quang",
+     "giai_thich": "Luca lặp đi lặp lại: Đấng Mêsia phải chịu khổ hình mới đạt vinh quang; muốn vinh quang phải qua đau khổ, vì khổ đau tôi luyện con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,46",
+       "doan": "gospel",
+       "trich": "và ngày thứ ba Người sẽ từ cõi chết sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/068.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Muốn vinh quang phải trải qua khổ đau",
+       "sha256": "05079dc390dd9dbf36cba976850696273f409885e96badb5ad846f8e75dd5573",
+       "bam_dong": "42b83d3bf0e51e01b594cda1024a5f3883ca9d80"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/062.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đức Kitô đã đi con đường đau khổ để tiến tới vinh quang",
+       "sha256": "d515c9fac61f6531cdd3f0577f2bdc63591e6650c6ad12a7ef11add0021c49f8",
+       "bam_dong": "9331a0fabbf1b0b7b5a61c5f90bc810e4c872331"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "nắn hình đúc dạng giúp ta nên một người trưởng thành",
+       "sha256": "87473147bb6e8181def11993fcb8aa4fbb68d7c232a87d6688ca775861d5efa2",
+       "bam_dong": "427ac59182453afc88a65d4937c9a474e1d135a9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá là yêu thương",
+     "giai_thich": "Thập giá là điên rồ đối với thế gian nhưng là mạc khải Tình Yêu của Thiên Chúa; hai ý muốn tương phản của loài người và Thiên Chúa gặp nhau nơi Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,18",
+       "doan": "firstReading",
+       "trich": "Thiên Chúa đã hoàn tất việc Người dùng miệng các tiên tri mà báo trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/068.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Vậy, thập giá có nghĩa là yêu thương",
+       "sha256": "05079dc390dd9dbf36cba976850696273f409885e96badb5ad846f8e75dd5573",
+       "bam_dong": "6cee8f6daf2bbbcbf3bc785683c05bd744c27989"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/066.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Đúng là sự điên rồ của một Thiên Chúa mà bản chất là Tình Yêu",
+       "sha256": "2a33ad3c335dafc381e97276cf350176fb51e2f3ce94aff146b51e00af9b7e62",
+       "bam_dong": "a4e72d8182c086a6acab4b10829d3caaccb1ea45"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/080.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "có hai ý muốn tương phản nhau",
+       "sha256": "470d5f007d829b39a88e8ad62c672d552bb3e0e810cf388fb3e33d4eb83e8eff",
+       "bam_dong": "5393fb8e1aa735fcc9f8414d2aaf2362c41b2834"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mê lầm, hoán cải và lòng khoan dung của Thiên Chúa",
+     "giai_thich": "Phê-rô nói người Do Thái hành động vì không biết, để họ vẫn tin cậy lòng khoan dung của Thiên Chúa và hoán cải: dứt khoát với cái tôi ích kỷ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,17",
+       "doan": "firstReading",
+       "trich": "tôi biết rằng anh em đã hành động vì không biết"
+      },
+      {
+       "ref": "Cv 3,19",
+       "doan": "firstReading",
+       "trich": "Vậy anh em hãy ăn năn hối cải, ngõ hầu tội lỗi anh em được xoá bỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/053.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Dù đáng tội đến đâu, sự mê lầm của họ vẫn là một duyên do",
+       "sha256": "a31fd002eea12307ed79fa29ce750e8b83a13f917d52d9bc06af694b644b235a",
+       "bam_dong": "5a5d7777c8dc15b052e59a8f86f540f07c19c22d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/053.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Hoán cải có nghĩa là dứt khoát với những quyến rũ của cái tôi ích kỷ",
+       "sha256": "a31fd002eea12307ed79fa29ce750e8b83a13f917d52d9bc06af694b644b235a",
+       "bam_dong": "1bf41351a1a8d81440f13243fb915755f96a4e82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/053.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Đức Ki-tô không phải là một mãnh tướng háo thắng",
+       "sha256": "a31fd002eea12307ed79fa29ce750e8b83a13f917d52d9bc06af694b644b235a",
+       "bam_dong": "a5273cc19baf2d5b14dc47f5e371dbbf8e00dc35"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bỏ ảo tưởng về Đấng Mêsia vinh quang",
+     "giai_thich": "Nhiều người chờ một Đấng Mêsia không biết đau khổ; khi Đức Giêsu chịu đóng đinh thì ảo tưởng tan vỡ và họ gặp lại Người trong chân lý mới của Phục Sinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,13",
+       "doan": "firstReading",
+       "trich": "đã làm vinh danh Chúa Giêsu, Con của Ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/056.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nhiều người theo đuổi ảo tưởng về một Đấng mêsia vinh quang",
+       "sha256": "f6e7bcb9bd7660d5be576c2748cba0a42cef38a6fbba3e26804a46ece1a59960",
+       "bam_dong": "37d3ea48078678d3c55bae40ffd068ab454c14a0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/056.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chính thông qua nỗi đau và cái chết của Người, mà Người mới đi vào vinh quang",
+       "sha256": "f6e7bcb9bd7660d5be576c2748cba0a42cef38a6fbba3e26804a46ece1a59960",
+       "bam_dong": "aae10ff59e4fd17467853428b191ca3fbe7d857f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/071.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Sự sống lại của Đức Giêsu không phải là một sự trở lại với đời sống cũ",
+       "sha256": "0631e0c60932768edbe63556cbfe2622a9ce61c2d84338f826fc80529fa95192",
+       "bam_dong": "de3319fafe2f650933d14de2466adf4f6aa1ea5e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Theo Chúa qua đau khổ",
+     "giai_thich": "Đau khổ không biến mất nhưng được Phục Sinh soi sáng; như lưỡi kéo tỉa cành, đau khổ giúp ta sinh nhiều hoa trái khi biết chấp nhận vì yêu mến Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 4,2",
+       "doan": "psalms",
+       "trich": "Chúa đã giải thoát con trong cơn khốn khó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/062.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Đức Kitô đã đi con đường thập giá để tiến tới Phục sinh, thì chúng ta cũng vậy",
+       "sha256": "d515c9fac61f6531cdd3f0577f2bdc63591e6650c6ad12a7ef11add0021c49f8",
+       "bam_dong": "141b957cc1ed2c13f7b46179d3c7edb7b25e97f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/062.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Đau khổ là một lưỡi kéo của người thợ",
+       "sha256": "d515c9fac61f6531cdd3f0577f2bdc63591e6650c6ad12a7ef11add0021c49f8",
+       "bam_dong": "477f333b9de8b77c0db70f00520f2b10ad1399d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Biến cố Phục sinh không lấy đi nỗi đau khổ",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "8cffc3a7b56948fa7a265e5b6326897669052461"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,13-19: Phê-rô công bố Đấng Kitô phải chịu khổ hình; 1 Ga 2,2: Người là của lễ đền tội cho cả thế gian.",
+   "su_diep": "Thập giá không phải ngõ cụt: đó là con đường Thiên Chúa dẫn tới Phục Sinh.",
+   "ap_dung": [
+    "Dâng một thử thách đang gặp cho Chúa và xin sức chịu đựng vì yêu mến.",
+    "Xét lại điều mình đang cố chấp và quyết tâm hoán cải một việc cụ thể."
+   ],
+   "ap_dung_nam": [
+    "B"
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bình an của Đấng Phục Sinh cho người sợ hãi và tội lỗi",
+   "chu_de": "Lời chào đầu tiên của Đấng Phục Sinh là bình an; bình an ấy không phải là sự yên ổn bề ngoài mà là ân huệ của người biết phó thác, được hòa giải và đổi mới.",
+   "loi_chua_nen": {
+    "ref": "Tv 4,9",
+    "doan": "psalms",
+    "trich": "duy có Chúa cho con yên hàn"
+   },
+   "luan_de": "Chúa Phục Sinh ban bình an cho những người đang sợ hãi và phản bội; ai phó thác và hòa giải với Chúa sẽ có bình an nội tâm để xây dựng bình an chung quanh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời chào đầu tiên: Bình an cho các con",
+     "giai_thich": "Trong mọi lần hiện ra, lời đầu tiên của Chúa Phục Sinh là bình an; đó là bình an Chúa đã hứa và ban cho các môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,36",
+       "doan": "gospel",
+       "trich": "Bình an cho các con!"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "lời đầu tiên của Chúa Giê-su Phục Sinh luôn luôn là lời chúc bình an",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "80a375776752099bcf016e0351f14946c3e8ea19"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/069.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Lời chào đầu tiên mà Chúa thốt ra với các tông đồ",
+       "sha256": "8e09636efe190473fc9079bee892d07dc97e486186882897fd5c08b5f74838d1",
+       "bam_dong": "e79d60600239b079be0a0df4cfce83a15e32351f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Bình an có tầm mức quan trọng là thế",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "1465b7da1240e69b7727d78120aec84a7b90c257"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bình an đòi chiến đấu với chính mình",
+     "giai_thich": "Lời Chúa không mâu thuẫn nhưng sống Lời Chúa đòi từ bỏ bản thân, gây xáo trộn và cả xung đột với người sống thiếu lương thiện.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 2,1",
+       "doan": "secondReading",
+       "trich": "Cha viết những điều này cho các con, để các con đừng phạm tội"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Người không hề có bất cứ một mảy may mâu thuẫn nào",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "e542c20181bd766eefe98590e32e53f680a1ae00"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Có ai sống Lời Chúa mà không thoát khỏi những lúc phải từ bỏ chính bản thân",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "286f56802c69bd449c210e0fdc4cd60fa43cdc35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đó là nơi bản thân. Trong tương quan với anh chị em",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "ecb66910cdd081b6a78020b9f54a9273a91bf7d1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bình an của người phó thác",
+     "giai_thich": "Chúa Ki-tô phó thác cả khi chịu đau đớn nên có bình an tận tâm hồn; ta cũng đặt trọn niềm tin cậy và lo âu vào lòng từ ái của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 4,9",
+       "doan": "psalms",
+       "trich": "duy có Chúa cho con yên hàn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Chỉ có phó thác, chỉ có đặt tất cả cuộc đời",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "5bb66555721b0410fa0007087137c3bbef0b8eb1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Chúa Giê-su vẫn một lòng phó thác chính bản thân Người",
+       "sha256": "c6b7a9205be782f2fcda508c662df11447f878e909265d32046a54c7e2561dcb",
+       "bam_dong": "496c250693b7133e5c6ca6f28a1e9f6655f70f3e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/069.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Chúa muốn ta đặt trọn niềm tin cậy, phó thác vào chương trình quan phòng của Chúa",
+       "sha256": "8e09636efe190473fc9079bee892d07dc97e486186882897fd5c08b5f74838d1",
+       "bam_dong": "901303c9e36897caf544c1f0b18ea81fdb7aeead"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa không quở trách mà chữa lành",
+     "giai_thich": "Các tông đồ bị thương vì sợ hãi và phản bội; Chúa Phục Sinh không buộc tội mà ban bình an, tha thứ và đổi mới hy vọng cho họ.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 2,1",
+       "doan": "secondReading",
+       "trich": "Nhưng nếu có ai đã phạm tội"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đột nhiên, một điều vĩ đại nhất và tuyệt vời của ơn bình an",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "9c35fb6c0825e7c119a77e4f2a4c322c7eabc724"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Phương pháp của Đức Giêsu thật êm dịu",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "dec9ebc04f3597dff0b11e68dd2db209481a6afa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Các tông đồ đều bị thương tích theo tính cách cá nhân",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "c68c57607502f21951b78da9cfc39c5d11395f59"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Bình an nội tâm sinh bình an chung quanh",
+     "giai_thich": "Hòa bình phải bắt đầu từ tâm hồn: làm hòa với Chúa qua bí tích hòa giải rồi mới có thể có bình an trong gia đình và thế giới, và niềm vui âm thầm giữa chúng ta.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 4,7",
+       "doan": "psalms",
+       "trich": "xin chiếu sáng thiên nhan Chúa trên mình chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/069.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Hoà bình sẽ ngự trị trong tâm hồn ta, và xung quanh ta",
+       "sha256": "8e09636efe190473fc9079bee892d07dc97e486186882897fd5c08b5f74838d1",
+       "bam_dong": "5cb23f1a9dac099cda478378b7225e3df3d14b9d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/069.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Để có được sự bình an nội tâm, người ta cần làm hoà với Chúa qua Bí tích Cáo giải",
+       "sha256": "8e09636efe190473fc9079bee892d07dc97e486186882897fd5c08b5f74838d1",
+       "bam_dong": "ae265d35cc591311b38d709b632f015229b70b4a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/058.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Do đó, giữa chúng ta có một niềm vui âm thầm",
+       "sha256": "37e0c3e40d865ba482f89102489374fb94f05098fc3977cc46481ab643f61925",
+       "bam_dong": "d5a1820826d0e4c10581e612e80f69b9371e3a63"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 4,9: nằm xuống bình an vì có Chúa; 1 Ga 2,1-2: có Đấng Bảo Trợ khi ta vấp ngã.",
+   "su_diep": "Bình an của Đấng Phục Sinh là quà tặng cho người biết phó thác và hòa giải.",
+   "ap_dung": [
+    "Xưng tội để làm hòa với Chúa và sống bình an nội tâm.",
+    "Chúc bình an hoặc hòa giải với một người trong gia đình trong tuần này."
+   ],
+   "ap_dung_nam": [
+    "B"
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chính anh em là chứng nhân: làm chứng bằng đời sống",
+   "chu_de": "Người ta cần chứng nhân hơn thầy giảng; các tông đồ được Thánh Thần biến đổi, còn chúng ta làm chứng bằng đời sống và tránh trở thành phản chứng.",
+   "loi_chua_nen": {
+    "ref": "Lc 24,48",
+    "doan": "gospel",
+    "trich": "Còn các con, các con sẽ làm chứng nhân"
+   },
+   "luan_de": "Đức Kitô trao cho mọi tín hữu sứ mạng làm chứng: bằng lời nói nhưng nhất là bằng một đời sống giữ lời Chúa, để người khác nhờ đó tin vào Đấng Phục Sinh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chứng nhân hơn thầy giảng",
+     "giai_thich": "Người ta cần những chứng nhân sống động hơn là những nhà giảng thuyết; sự phục sinh của Đức Kitô được minh chứng trước hết qua các chứng nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,48",
+       "doan": "gospel",
+       "trich": "Còn các con, các con sẽ làm chứng nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/050.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Hôm nay người ta cần đến những chứng nhân hơn là những nhà giảng thuyết",
+       "sha256": "7f5053b311ee6b684310d7b9edf46b837d4ae3d3f85ee42ae4dfe936d60c031a",
+       "bam_dong": "9056769739c43a1d39549a52a4c97b24c6125a32"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Nếu anh muốn thiên hạ theo đạo của anh",
+       "sha256": "7f5053b311ee6b684310d7b9edf46b837d4ae3d3f85ee42ae4dfe936d60c031a",
+       "bam_dong": "b7a4d35e5810e49a06aa4e50e3deb81f5d872b67"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/050.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Câu trả lời của Barras",
+       "sha256": "7f5053b311ee6b684310d7b9edf46b837d4ae3d3f85ee42ae4dfe936d60c031a",
+       "bam_dong": "edef8c33c03c545e6d54772e133c3008df1bd949"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm chứng bằng đời sống phục vụ",
+     "giai_thich": "Albert Schweitzer bỏ danh vọng sang Phi Châu phục vụ người nghèo; ai cũng có thể làm chứng bằng đời sống lương thiện, gương mẫu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,47",
+       "doan": "gospel",
+       "trich": "sự ăn năn để lãnh ơn tha tội cho muôn dân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Albert Schweitzer là cậu bé rất thông minh",
+       "sha256": "1da8e1c0196c8f2d756c91db6e0ae9de9d2ea28cc99168407779e6c6ba7c5946",
+       "bam_dong": "8a821a60a3cfb4169561c232479836bce79e5e50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/011.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Không có lời chứng nào sinh động, hữu hiệu và cao đẹp",
+       "sha256": "1da8e1c0196c8f2d756c91db6e0ae9de9d2ea28cc99168407779e6c6ba7c5946",
+       "bam_dong": "577a65577b318c5570606b624c537e6cf1c6ac8d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/011.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chỉ có một số người làm chứng bằng lời nói",
+       "sha256": "1da8e1c0196c8f2d756c91db6e0ae9de9d2ea28cc99168407779e6c6ba7c5946",
+       "bam_dong": "53c9088978bdd394db92a72c6da25fe3f86cfbdd"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng trở thành phản chứng",
+     "giai_thich": "Đời sống của chúng ta nhiều khi làm cớ cho người ta từ chối Chúa; biết Chúa mà không giữ giới răn là nói dối.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 2,4",
+       "doan": "secondReading",
+       "trich": "Ai nói mình biết Người, mà không giữ giới răn Người, là kẻ nói dối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/011.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Nhưng nhiều khi đời sống chúng ta làm cớ cho nhiều người từ chối Chúa",
+       "sha256": "1da8e1c0196c8f2d756c91db6e0ae9de9d2ea28cc99168407779e6c6ba7c5946",
+       "bam_dong": "9908199df58ed8198138bf043cfb7b90eac6ee85"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/061.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tôi đã đọc Tin Mừng, cuốn sách hay quá",
+       "sha256": "260d3aec48a879dbd6546aec09df971c8a3edba9c8bbcbc090b4409feff92f16",
+       "bam_dong": "04f11114a837b525a2defff0b11c8115ca9cf71c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/063.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Tại sao bạn chưa chịu giữ giới răn Người",
+       "sha256": "da675fa734ccaf8b3383290ad1bc21bf89fffb55fcdb517b09028d2b813f44a8",
+       "bam_dong": "8806f7bfaf717389b9ade887c8154d33fadaca91"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ nhút nhát đến can đảm nhờ Thánh Thần",
+     "giai_thich": "Các tông đồ ít học, từng thất vọng, nhờ Đấng Phục Sinh và Thánh Thần mà trở nên can đảm làm chứng, bất chấp tù ngục.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 3,15",
+       "doan": "firstReading",
+       "trich": "nhưng Thiên Chúa đã cho Người từ cõi chết sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/050.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thật vật, làm sao mà các Tông Đồ",
+       "sha256": "7f5053b311ee6b684310d7b9edf46b837d4ae3d3f85ee42ae4dfe936d60c031a",
+       "bam_dong": "e544b3e7e82ca0781301c4a06ace8903502aecdc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/065.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Điều hứa đó đã thực hiện vào ngày lễ Ngũ Tuần",
+       "sha256": "d6d6ccc3b359d4b6e02934c74a63288afff67012d052926212189cefa7522d22",
+       "bam_dong": "1bf9863c7598b0d1d1896966385cbdf0d6a3e2ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/007-tach-03.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "sau lúc đầu kinh hoàng nghi ngờ, các Tông Đồ đã tin thật",
+       "sha256": "7d3c98fabb2b2fec7a43284996df916f63742e8ff620b24c2b2b67299f2f8c12",
+       "bam_dong": "41ddaf73b8a044c800affeb57a0ea8d58febd2f3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Sứ mạng đến muôn dân, bắt đầu từ nơi mình sống",
+     "giai_thich": "Sứ mạng bắt đầu từ Giêrusalem rồi lan khắp nơi; ta dễ ngại ngần, thu mình, nhưng được mời tìm cách cụ thể để giới thiệu Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 24,47",
+       "doan": "gospel",
+       "trich": "bắt đầu từ thành Giêrusalem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/067.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Hoạt động truyền giáo của các tông đồ vừa theo một tiến trình ưu tiên nhất định",
+       "sha256": "ace52d84dd23741ac0d0f1f4a1a4bf9f66d106e0608a3402891c7d6ea756d318",
+       "bam_dong": "8ef611edf916a9fbe5f23a7ddc54005c68ccf7fd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/066.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Chúng ta sẽ gặp phải sự ươn lười, nhát gan",
+       "sha256": "2a33ad3c335dafc381e97276cf350176fb51e2f3ce94aff146b51e00af9b7e62",
+       "bam_dong": "f6ee967801088438a45ea4cf23b76940d94826e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-B/067.md",
+       "dong": [
+        126,
+        126
+       ],
+       "trich": "Bạn sẽ chọn cách truyền giảng Tin Mừng nào",
+       "sha256": "ace52d84dd23741ac0d0f1f4a1a4bf9f66d106e0608a3402891c7d6ea756d318",
+       "bam_dong": "1c8afbd4b92b43c8c509e9e583ed2f871a0fa378"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 3,15: Chúng tôi xin làm chứng; 1 Ga 2,3-5: biết Chúa là giữ giới răn của Người.",
+   "su_diep": "Lời chứng thuyết phục nhất là một đời sống giữ lời Chúa và phục vụ như Đấng Phục Sinh.",
+   "ap_dung": [
+    "Chọn một việc bác ái cụ thể làm chứng cho Chúa trong gia đình hoặc nơi làm việc.",
+    "Xét mình: đời sống tôi có làm cớ cho ai xa Chúa không, và sửa một điều."
+   ],
+   "ap_dung_nam": [
+    "B"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4030-B/loi-chua.json",
+  "sha256": "95d56e870d7760ec2f825e9900200c4e62ae5ae4c7d1fe8d2b3860c799ab75c1",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 45,
+  "so_doc_lap": 39,
+  "van_tay": "2bc3583b60a597c3200fbff7260dd4b71dccb817e45151ece60a6f58c8aeb9c6"
+ },
+ "van_tay_nguon": "ba9ea0ad83d598b73164e77d7a5478a0667c0e24fe5be6bd4c4a49b6edd7eb94",
+ "ghi_luc": "2026-12-15T10:39:15.935Z"
+}

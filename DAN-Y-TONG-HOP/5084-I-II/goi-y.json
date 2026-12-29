@@ -1,0 +1,1008 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5084-I-II",
+ "celebrationCode": "5084",
+ "ten_le": "Thứ Năm Tuần VIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ 17 bài của thư mục (14 bài độc lập) và bộ Lời Chúa của catholic-cal-vn. Tin Mừng Mc 10,46-52 chung; Bài đọc I khác nhau (năm I: Hc 42,15-26; năm II: 1 Pr 2,2-5.9-12)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5084-I-II/020.md",
+   "ly_do": "Trùng 99% với 027.md"
+  },
+  {
+   "duong_dan": "5084-I-II/026.md",
+   "ly_do": "Trùng 84% với 005.md"
+  },
+  {
+   "duong_dan": "5084-I-II/023.md",
+   "ly_do": "Xếp nhầm: nội dung Mt 16 (lời tuyên xưng của Phêrô), không phải Mc 10,46-52"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Người mù thấy rõ hơn những kẻ sáng mắt",
+   "chu_de": "Giữa đám đông sáng mắt, chính người mù nhận ra Chúa là Con vua Đavít; đức tin là cái nhìn đúng về Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,47",
+    "doan": "gospel",
+    "trich": "xin thương xót tôi"
+   },
+   "luan_de": "Bartimê mù mà thấy, trong khi đám đông và cả các môn đệ chưa thấy. Gợi ý này đi từ lời tuyên xưng của anh, tới sự đối nghịch mù–sáng, tới vị trí của phép lạ ngay trước Giêrusalem.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thấy Chúa trong lòng trước khi thấy bằng mắt",
+     "giai_thich": "Giữa đám đông rầm rộ đi theo Chúa, chỉ người mù xưng Chúa là Con vua Đavít; một người không trông thấy Người lại nói đúng tên Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,47",
+       "doan": "gospel",
+       "trich": "Khi anh ta nghe biết đó là Chúa Giêsu Nagiarét"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "anh đã thấy Chúa trong lòng trước khi thấy Chúa bằng con mắt",
+       "sha256": "62ffe61edae994d3ed7e67ee1bcf01d8a6e23f9eb85a793fb5cd0aa233991009",
+       "bam_dong": "a3ad9bf851b926d06303954ca3de6f1bbd84a944"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Một người không trông thấy Người lại nói đúng tên Người",
+       "sha256": "42e5c02b283f3b6e74acf442fa30ecb5dba484694ef119d5a1b8096c7efd588e",
+       "bam_dong": "bcb07e8c5fe34859709b8e86eccd1de9eb285de2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mù thể xác nhưng sáng tâm linh, và ngược lại",
+     "giai_thich": "Các tông đồ sáng mắt mà tranh địa vị, vì chưa hiểu đúng Chúa; người mù ngồi bên đường lại đặt trọn niềm tin vào Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,47",
+       "doan": "gospel",
+       "trich": "liền kêu lên rằng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/003.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "tuy anh này mù về thể xác, nhưng anh lại sáng về mặt tâm linh",
+       "sha256": "e8e2b880dbfbf11a87950e5a763ce7341b27654d1c8f3cc89c698ff3f67a5fcb",
+       "bam_dong": "2ff6bb52b6da93d76486e378dd8b920fa0ffc218"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Trong ngày hôm đó, chỉ có người mù thấy đường, còn tất cả những người sáng mắt thì lại mù",
+       "sha256": "e8e2b880dbfbf11a87950e5a763ce7341b27654d1c8f3cc89c698ff3f67a5fcb",
+       "bam_dong": "c6e1a13b68a0b04ca1db09ca1f499d68cc5037fc"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hiểu biết chưa đủ, nhưng đức tin đủ",
+     "giai_thich": "Bartimê hiểu thiếu sót về Đấng Mêsia nhưng đức tin của anh hàn gắn khuyết điểm thần học; lời kêu của anh vừa là cầu xin vừa là tuyên xưng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,48",
+       "doan": "gospel",
+       "trich": "nhưng anh càng kêu to hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Batimê vốn có đức tin và đức tin ấy đã hàn gắn cho khuyết điểm về thần học của mình",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "29322e9eba615dd6896e02f9065158f0e05ac10f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/003.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Đó là một lời kêu xin, nhưng cũng còn là một lời tuyên xưng lòng tin của anh mù",
+       "sha256": "e8e2b880dbfbf11a87950e5a763ce7341b27654d1c8f3cc89c698ff3f67a5fcb",
+       "bam_dong": "2bd4c1296e215ab884b96377089bea81b813f7df"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phép lạ ngay trước khi vào Giêrusalem",
+     "giai_thich": "Mác-cô đặt chuyện anh mù ngay sau chuyện hai anh em xin chỗ ngồi, như để mở mắt các môn đệ nhận ra Người là Đấng Mêsia.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,46",
+       "doan": "gospel",
+       "trich": "thì có con ông Timê tên là Bartimê, một người mù ăn xin đang ngồi ở vệ đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/021.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tác giả Mác-cô đặt trình thuật chữa anh mù Ba-ti-mê ngay trước khi Đức Giê-su vào thành Giê-ru-sa-lem",
+       "sha256": "0b52540d7488da4833613bd3f9a7c769eeafc4e11fc82ecea391ee0e6e08a22a",
+       "bam_dong": "c22b813fce93ecb8e56271a9ad3d3d5af7fc9d79"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/022.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Mc viết tiếp chuyện anh Bartimê như để",
+       "sha256": "4436594b8e102313a2357422ab84be7ca22616a28c7bb414dfe92d7057f7a1c6",
+       "bam_dong": "c40fe5a7466aab01adc6a3678ed8b0c056fd6912"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lời nhắc cho bài giảng ngày thường",
+     "giai_thich": "Bài giảng ngày thường ngắn, đúng lúc, giúp cộng đoàn đón nhận Lời và đưa vào Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đức tin của anh đã chữa anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Mc 10,46-52 chung cho năm I và II; Bài đọc I khác nhau (năm I: Hc 42,15-26; năm II: 1 Pr 2,2-5.9-12), xem gợi ý 04 và 05.",
+   "su_diep": "Ai có đức tin thì thấy Chúa trước cả khi thấy đường.",
+   "ap_dung": [
+    "Mỗi sáng xin Chúa “cho con được thấy” điều Người muốn trong ngày.",
+    "Nhớ một người “mù” mà đã chỉ đường cho mình bằng đức tin."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Kim Chỉ Nam §13, §150 (đã đối chiếu). Phần tiếng Việt là diễn ý của AI; ví dụ sương mù Luân Đôn 1952 do bài 003 kể, chưa kiểm chứng."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Người ngồi bên lề, đám đông quát nạt và Chúa dừng lại",
+   "chu_de": "Bartimê bị gạt ra bên lề; Chúa dừng chân vì tiếng kêu của anh và trả lại cho anh chỗ đứng giữa mọi người.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,48",
+    "doan": "gospel",
+    "trich": "Và nhiều người mắng anh bảo im đi, nhưng anh càng kêu to hơn"
+   },
+   "luan_de": "Gợi ý này đi theo anh mù từ bên lề, qua đám đông quát nạt, tới sự dừng lại của Chúa, vai trò của mỗi người làm trung gian, và việc phẩm giá được trả lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngồi bên lề xã hội",
+     "giai_thich": "Mọi người đi còn anh ngồi; người nghèo, người bị loại như anh vẫn ở quanh ta, và Chúa để ý đến họ trước tiên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,46",
+       "doan": "gospel",
+       "trich": "một người mù ăn xin đang ngồi ở vệ đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "anh bị xã hội loại trừ, ngồi bên lề của cuộc sống xã hội",
+       "sha256": "62ffe61edae994d3ed7e67ee1bcf01d8a6e23f9eb85a793fb5cd0aa233991009",
+       "bam_dong": "6786671717b4911c89238d683f79a613c00a3959"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/021.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Anh hoàn toàn bị gạt ra khỏi cuộc sống xã hội",
+       "sha256": "0b52540d7488da4833613bd3f9a7c769eeafc4e11fc82ecea391ee0e6e08a22a",
+       "bam_dong": "24b7a5fd457bc4011bdb43d5500f043db31594a6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đám đông quát nạt rồi đổi giọng",
+     "giai_thich": "Tiếng thét của anh bị coi là xúc phạm; nhưng khi Chúa gọi, đám đông đổi từ quát mắng sang khích lệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,48",
+       "doan": "gospel",
+       "trich": "nhưng anh càng kêu to hơn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "thì tiếng thét to đó là một xúc phạm",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "73758317373a82acda3e40bef3f19ba9e62762a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/018.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Chúa Giêsu vừa mới gọi anh mù, tức thì thái độ dân chúng thay đổi",
+       "sha256": "7418bc19a4324a1c73a79b542eed59834887fc6eaa50da228fbdc25e257a5b3d",
+       "bam_dong": "e132bb23cab1e3b630f1e520b2374ae35d34e7ee"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa dừng lại giữa tiếng ồn",
+     "giai_thich": "Chúa Giêsu nghe được một tiếng kêu lạc lõng; tiếng kêu cầu của ta cũng dễ bị nhấn chìm bởi ồn ào xã hội.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,49",
+       "doan": "gospel",
+       "trich": "Chúa Giêsu dừng lại và truyền gọi anh đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/018.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Cử chỉ dừng lại : nói lên Chúa Giêsu chấp nhận lời thỉnh cầu của người mù",
+       "sha256": "7418bc19a4324a1c73a79b542eed59834887fc6eaa50da228fbdc25e257a5b3d",
+       "bam_dong": "835d2d073367f2ecb5ef4e53741db2b66c2fb273"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "tiếng kêu cầu ấy đã bị tắt lịm vì tiếng ồn ào của xã hội chung quanh",
+       "sha256": "58f096f19f69ceca557223cb18ac11a022ab451c9c6f11a002ac356c252c837a",
+       "bam_dong": "ee89484c50ab35f4e480f8b8ba4c4834d01c658d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tôi là người trung gian hay người cản trở?",
+     "giai_thich": "Tha nhân có khi cản trở, có khi trợ lực để ta đến với Chúa; ta có biết nói với người bất hạnh “hãy yên tâm, Chúa đang chờ anh” không?",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,49",
+       "doan": "gospel",
+       "trich": "Hãy vững tâm đứng dậy, Người gọi anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/001.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "có bao giờ tôi là người trung gian",
+       "sha256": "62ffe61edae994d3ed7e67ee1bcf01d8a6e23f9eb85a793fb5cd0aa233991009",
+       "bam_dong": "9ef9df4b863f98ae2dbf2aa57e79faf11d2d3791"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/027.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tha nhân có khi là cản trở, có khi là trợ lực giúp ta đến với Chúa",
+       "sha256": "ebe1293591bea96313ff44298c57e88bb6e3932a549f009e3269be03a6f5e744",
+       "bam_dong": "faf3c1bbb0b2cf4abaf95a3c3b3d486bc7a18807"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa trả lại phẩm giá làm người",
+     "giai_thich": "Chúa chữa mắt anh và trả lại phẩm giá; anh chấm dứt tình trạng bị gạt ngoài lề, cùng dòng người đi theo Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "Tức thì anh ta thấy được và đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/024.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "để trả lại cho anh ta phẩm giá làm người",
+       "sha256": "e73973d8eb67a3e257da6e747cb7089560a68e024efbdd5501555fda5d0ac52a",
+       "bam_dong": "fef3d99577bd270688d989d61845e21bd101b51f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/021.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Chấm dứt tình trạng bị gạt ngoài lề xã hội",
+       "sha256": "0b52540d7488da4833613bd3f9a7c769eeafc4e11fc82ecea391ee0e6e08a22a",
+       "bam_dong": "923ed330f1af5b1444448c9580aea74f96a5f864"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 10,46-49 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Chúa dừng lại vì tiếng kêu của người bị gạt ra bên lề.",
+   "ap_dung": [
+    "Dừng lại trước một người ngồi bên lề: hỏi han, giúp đỡ.",
+    "Khi cầu nguyện lúc ồn ào, hãy kêu thêm to hơn lòng tin."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Vất áo choàng, đứng phắt dậy và đi theo",
+   "chu_de": "Bartimê bỏ tài sản duy nhất, chạy đến, nói đúng điều mình cần, và sau khi thấy thì đi theo.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,50",
+    "doan": "gospel",
+    "trich": "Anh ta liệng áo choàng, đứng dậy, đến cùng Chúa Giêsu"
+   },
+   "luan_de": "Gợi ý này đi theo các động tác của anh: vất áo, đáp ngay, tỏ đúng nhu cầu, đến bằng chính con người mình, rồi đi theo, đối chiếu với người thanh niên giàu có hôm qua.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vất áo choàng: bỏ điều cản bước",
+     "giai_thich": "Áo choàng là tài sản duy nhất của người nghèo; anh vất đi để đến với Chúa, điều mà người thanh niên giàu có không làm được.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,50",
+       "doan": "gospel",
+       "trich": "Anh ta liệng áo choàng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/001.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Anh mù Bactimê đã làm được cái mà anh thanh niên giàu có không làm được là biết can đảm vất bỏ",
+       "sha256": "62ffe61edae994d3ed7e67ee1bcf01d8a6e23f9eb85a793fb5cd0aa233991009",
+       "bam_dong": "7a58c8f54544e198bad0f502313bec481fd21292"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/021.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Áo choàng là tài sản duy nhất của người nghèo",
+       "sha256": "0b52540d7488da4833613bd3f9a7c769eeafc4e11fc82ecea391ee0e6e08a22a",
+       "bam_dong": "1ef8a7843bd061cb871d7bdf90a73d329937fae6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kiên trì và đáp ngay",
+     "giai_thich": "Anh kiên trì kêu gọi và đáp ngay khi được gọi, không như người nói “hãy chờ một chút”.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,49",
+       "doan": "gospel",
+       "trich": "Người ta gọi người mù và bảo anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Có sự kiên trì triệt để của Batimê",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "65d06f1eff1cc3245008ac4e17fea6865ea1d2c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nhiều người khi được nghe tiếng gọi của Chúa Giêsu đã thật sự tự nhủ",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "1e1aaaa3460d13f3bce91e3465a265b028cb5209"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết đúng điều mình cần",
+     "giai_thich": "Chúa hỏi không phải để biết mà để người mù tỏ đức tin công khai và tự do; anh nói rõ nhu cầu của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,51",
+       "doan": "gospel",
+       "trich": "Anh muốn Ta làm gì cho anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Anh biết đúng nhu cầu của mình đang cần được sáng mắt",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "6857719ccb62cc58be41412fd5702d40b23b29ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa hỏi như thế không phải để biết anh ta muốn gì, xin gì",
+       "sha256": "4943e9ba248d78beec1bb3e6a3b1c872b76eb7f6be884bfd68b7b945bbf9f4b8",
+       "bam_dong": "bb76c061dcc2ce0948a963ba533839b380237d7d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến với Chúa bằng chính con người mình",
+     "giai_thich": "Chuyện vị tu sĩ gõ cửa thiên đàng: Chúa mở khi ta đến tay không, không dựa vào công nghiệp; cần thành thực về sự yếu đuối của đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,51",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin cho tôi được thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "đến với Chúa bằng chính thực tế con người mình",
+       "sha256": "9b8519f0d9cf19ef31388aabc920a4d0bb0522e57ea4e1ac3e2616d0f6ff8eea",
+       "bam_dong": "4992f43471eae27831d1969a453f4d5a61db1d5b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/024.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúng ta cũng cần khiêm nhường và thành thực nhận ra sự yếu đuối của đức tin",
+       "sha256": "e73973d8eb67a3e257da6e747cb7089560a68e024efbdd5501555fda5d0ac52a",
+       "bam_dong": "ec2f8db1480e46f6af9460bb674337b205d1efab"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức tin cứu và đi theo Chúa",
+     "giai_thich": "Anh bắt đầu bằng nhu cầu, tiếp bằng biết ơn, kết bằng trung thành; cách cám ơn tốt nhất là theo Chúa, và nhận biết chân lý thì phải sống nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "Tức thì anh ta thấy được và đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Anh ta bắt đầu với nhu cầu, tiếp tục bằng lòng biết ơn và kết thúc bằng sự trung thành",
+       "sha256": "d4ebf5edddf9bb31c1e7efa58c9d7e0556d4ae621b27abd2b07302fc43543dd5",
+       "bam_dong": "b209940411c15fe054f2dd5734b692f68e3c937a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/024.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Cách cám ơn Chúa giá trị nhất là theo Chúa",
+       "sha256": "e73973d8eb67a3e257da6e747cb7089560a68e024efbdd5501555fda5d0ac52a",
+       "bam_dong": "eaa35cb339d7c1e1d7d89162780bc1bce8d4c342"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/025.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "nhận ra chân lý mà thôi chưa đủ, còn phải sống chân lý đó nữa",
+       "sha256": "95ff340e42a21554f4286772063ab48da7e477f5187579c80bad0c41e585b5a6",
+       "bam_dong": "17d30ab8a034a1518b5b392014b49ad97cb5f779"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mc 10,50-52 trong Tin Mừng chung năm I và II.",
+   "su_diep": "Thấy rồi thì đi theo.",
+   "ap_dung": [
+    "Chọn một thói quen cần vất bỏ như chiếc áo choàng.",
+    "Đáp ngay khi lương tâm gọi, đừng hẹn lúc khác."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ghi nhớ công trình của Chúa nơi thiên nhiên (Hc 42)",
+   "chu_de": "Ben Sira mở mắt chiêm ngưỡng Chúa nơi tạo vật; thán phục dẫn đến cầu nguyện và khiêm tốn.",
+   "loi_chua_nen": {
+    "ref": "Hc 42,15",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Tôi sẽ ghi nhớ công trình của Chúa, và sẽ thuật lại những điều tôi đã thấy"
+   },
+   "luan_de": "Bài đọc I năm I nói về việc “nhìn thấy” công trình của Chúa trong thiên nhiên. Liên hệ với Tin Mừng (người mù được thấy) là đề xuất của AI; nguồn chỉ có bài 005 (Noël Quesson).",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ghi nhớ công trình của Chúa bằng lời Chúa",
+     "giai_thich": "Ben Sira chiêm ngưỡng Chúa nơi thiên nhiên trước khi kể can thiệp của Chúa trong lịch sử.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 42,15",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Nhờ lời Chúa mà Chúa đã thực hiện những kỳ công"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Tôi sẽ ghi nhớ công trình của Chúa, và sẽ thuật lại những điều tôi đã thấy",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "7782569ba983556e1cef25631b2f54233004bf3d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ben Sira chiếm ngưỡng Chúa nơi tác phẩm trong thiên nhiên",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "cad803d70cf7d06930b33a267a5bdf1b0b115766"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mặt trời và lời ca của thánh Phanxicô",
+     "giai_thich": "Mặt trời là biểu tượng của sự sống; thán phục thiên nhiên dẫn ta tới cầu nguyện ngợi khen Đấng tạo thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 42,16",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Mặt trời chiếu soi vạn vật, và công trình của Chúa đầy ánh vinh quang của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Hãy nghĩ tới một lúc không còn mặt trời",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "e23a7ff9c072ac1bf31286dc1a163b3dd7752713"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Người ta hiểu được tại sao thánh Phanxicó, thánh Assisiô đã có thể ca ngợi mặt trời",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "8fad843d2f4427d3918cc3bb5ef00c3a722492f8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chỉ Chúa khôn ngoan: con người khiêm tốn",
+     "giai_thich": "Ben Sira ý thức giới hạn của mình; khoa học tiến bộ nhưng thất vọng dẫn các nhà thông thái tới khiêm tốn hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 42,18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Người dò xét vực thẳm và lòng con người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ben Sira đối với thời đó, là một người thông thái, lại rất ý thức về những sự thiếu hiểu biết của mình",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "ab1c37415301d947e1e3a5646e6df3e08ba34f7c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Các thất vọng nặng nề đã dẫn các nhà thông thái chân chính tới một sự khiêm tốn hơn",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "1073a1046357f2e89b41f081ba38064e982c401e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi vật đi từng đôi, làm nổi bật nhau",
+     "giai_thich": "Ta có thể chiêm ngắm một đóa hoa, một cảnh đẹp, một khuôn mặt trẻ thơ để tôn vinh Đấng sáng tạo.",
+     "kinh_thanh": [
+      {
+       "ref": "Hc 42,24",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Vật này làm nổi bật vẻ đẹp cho vật kia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Vật này làm nổi bật cho vật kia",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "6ae8ddb9d07e53e68e3739e4266eb3d5ab91b6cc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "tại sao tôi lại không đặt mình trước một đóa hoa tươi",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "115af157f887c08fda479aa9fa8490d53f0caa77"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm I: Bài đọc I Hc 42,15-26. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (005); bài 026 trùng 84%.",
+   "su_diep": "Chúa mở mắt ta nhìn công trình của Người.",
+   "ap_dung": [
+    "Dành vài phút nhìn thiên nhiên và cảm tạ Chúa.",
+    "Cầu nguyện cho những nhà khoa học."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I; nguồn chỉ một bài (005)."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Anh em là viên đá sống động (1 Pr 2,2-5.9-12)",
+   "chu_de": "Phêrô nhắc người được thanh tẩy khao khát Lời Chúa, là viên đá sống động, dân tư tế và được xót thương.",
+   "loi_chua_nen": {
+    "ref": "1 Pr 2,2",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "anh em hãy thèm khát sữa thiêng liêng trong sạch"
+   },
+   "luan_de": "Gợi ý chỉ dựa vào bài 005 (Noël Quesson), từ sữa thiêng liêng tới viên đá sống động, dân tư tế, và lòng xót thương. Liên hệ với Tin Mừng (xin thương xót) là đề xuất của AI.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khao khát Lời Chúa như trẻ sơ sinh",
+     "giai_thich": "Thánh Phêrô ước ta thèm khát sữa tinh tuyền là Lời Chúa; lớn lên nhờ đồng hóa Lời Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 2,2",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "để nhờ đó, anh em được lớn lên trong ơn cứu độ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Được thanh tẩy là khao khát lời Chúa",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "150b8f16651a04e908f8bb9d6e29f3b03e1fee59"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Thánh Phêrô cầu mong cho tất cả chúng ta có sự thèm khát như thế",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "8d4f427157ccf38bdc1964c6a7858e903a20b81c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức Kitô là viên đá sống động, ta là đền thờ mới",
+     "giai_thich": "Đền thờ đích thực là Đức Giêsu; ai chấp nhận thái độ con thảo của Đức Kitô là xây dựng đền thờ mới.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 2,4",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Anh em hãy tiến đến viên đá sống động bị người ta loại bỏ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "Anh em hãy tiến lại gần Đức Kitô, viên đá sống động đã được Thiên Chúa chọn lựa",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "7450c02c274000eccd1a93b411b66dbab59578b8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "là kể xây dựng đền thờ mới",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "463fde28483023d87edc53b604e53f20448b2392"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Toàn dân Kitô hữu là dân tư tế",
+     "giai_thich": "Của lễ thiêng liêng chính là cuộc sống của ta kết hiệp với Chúa Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 2,9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Anh em là dòng giống được tuyển chọn, là hàng tư tế vương giả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Vì toàn dân Kitô hữu đã lãnh nhận nhiệm vụ tư tế",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "d4010715537491af861651ce9edad9a515098053"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Được thanh tẩy là tiến dâng cho Thiên Chúa một của lễ thiêng liêng",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "5d3059e94ca79feb9ce6724c9fa1dc0583a8361d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được xót thương để loan báo kỳ công",
+     "giai_thich": "Xưa chưa được xót thương, nay đã được; vì vậy người được thanh tẩy loan báo những kỳ công của Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Pr 2,10",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "nhưng nay được thương xót"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        86,
+        86
+       ],
+       "trich": "Xưa anh em chưa được hưởng lòng thương xót, nay anh em đã được xót thương",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "d4683684e7ec45226798ff751ec923ca27ca0195"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5084-I-II/005.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "Được thanh tẩy là loan báo những kỳ công của Thiên Chúa",
+       "sha256": "af47aa4700703b08ed8469ba014adac8962aa4a60276618cd1945f09eeec0837",
+       "bam_dong": "8c0c7933cb6ab928d80539a7f8bbbd95a09e00a5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng cho năm II: Bài đọc I 1 Pr 2,2-5.9-12. Liên hệ với Tin Mừng là đề xuất của AI. Nguồn chỉ một bài (005).",
+   "su_diep": "Ta là dân được xót thương để loan báo kỳ công của Chúa.",
+   "ap_dung": [
+    "Đọc Lời Chúa mỗi ngày như thức ăn thiêng liêng.",
+    "Nhớ lại ngày chịu phép Rửa và cảm tạ."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II; nguồn chỉ một bài (005)."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5084-I-II/loi-chua.json",
+  "sha256": "b83958ccb47f3bee296553df5bdb4b19afeb4bd3eee8680eb0079dc5e55854ed",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 17,
+  "so_doc_lap": 15,
+  "van_tay": "7bdeb4676a78b6586e3b1fdb52069d876348a0ad075e97695b6752896a245d33"
+ },
+ "van_tay_nguon": "74616f6fc14ec7782f26b9321a803bc0d085cdd729576ae8641aa567c4c0354e",
+ "ghi_luc": "2026-12-18T03:27:48.668Z"
+}

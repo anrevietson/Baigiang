@@ -73,7 +73,7 @@ CREATE TABLE IF NOT EXISTS vector (
   vec BLOB NOT NULL
 );
 
--- Tầng 3: gợi ý bài giảng do AI biên soạn (nguồn: AI-DAN-Y/OUTPUT/<thư mục>/goi-y.json).
+-- Tầng 3: gợi ý bài giảng do AI biên soạn (nguồn: DAN-Y-TONG-HOP/<thư mục>/goi-y.json).
 -- Tách riêng khỏi bài giảng gốc. Nạp bằng AI-DAN-Y/CONG-CU/nap-csdl.mjs.
 CREATE TABLE IF NOT EXISTS goi_y_bo (
   thu_muc TEXT PRIMARY KEY,            -- vd "1010-A"

@@ -1,0 +1,1056 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4051",
+ "celebrationCode": "4051",
+ "ten_le": "Thứ Hai tuần V Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4051/002.md",
+   "ly_do": "Trùng 98% với 003.md."
+  },
+  {
+   "duong_dan": "4051/004.md",
+   "ly_do": "Trùng 92% với 050.md."
+  },
+  {
+   "duong_dan": "4051/006.md",
+   "ly_do": "Trùng 93% với 007.md."
+  },
+  {
+   "duong_dan": "4051/031.md",
+   "ly_do": "Trùng 86% với 028.md."
+  },
+  {
+   "duong_dan": "4051/048.md",
+   "ly_do": "Trùng 98% với 052.md."
+  },
+  {
+   "duong_dan": "4051/051.md",
+   "ly_do": "Trùng 98% với 054.md."
+  },
+  {
+   "duong_dan": "4051/057.md",
+   "ly_do": "Trùng một phần 62% với 056.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4051/059.md",
+   "ly_do": "Trùng một phần 77% với 042.md, cùng nội dung."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4051 và bộ Lời Chúa của catholic-cal-vn (Cv 14,5-17; Tv 113B; Ga 14,21-26)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Yêu mến Chúa là giữ lời Chúa",
+   "chu_de": "Chúa Phục sinh cho biết dấu chỉ của tình yêu thật: nghe và tuân giữ lời Người, không chỉ qua việc đạo đức bề ngoài.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,21",
+    "doan": "gospel",
+    "trich": "Ai nghe các giới răn Thầy truyền và tuân giữ, người ấy là kẻ yêu mến Thầy"
+   },
+   "luan_de": "Yêu Chúa là sống lời Chúa trong từng hoàn cảnh; giữ vì yêu chứ không vì sợ, và mọi lời Chúa tóm lại trong chữ Yêu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu hệ tại sống lời Chúa",
+     "giai_thich": "Giới răn của Chúa đồng nghĩa với lời Chúa; tình yêu không phải thứ tình cảm phai nhạt hay việc đạo đức bề ngoài. Ta không thể yêu Chúa mà phá giới răn của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,21",
+       "doan": "gospel",
+       "trich": "Ai nghe các giới răn Thầy truyền và tuân giữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/001.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "tình yêu Chúa hệ tại ở việc sống lời Chúa trong cuộc sống của ta hay không, chứ không phải là một thứ tình cảm phôi pha nào",
+       "sha256": "143672a78391d17aeea3699f9afeb112f2b04f512263d638e9e69c238235ecdc",
+       "bam_dong": "49d4636661a158da23af7eaf99ac6a6f18b21892"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "yêu mến Chúa là làm một số việc đạo đức bên ngoài",
+       "sha256": "143672a78391d17aeea3699f9afeb112f2b04f512263d638e9e69c238235ecdc",
+       "bam_dong": "fc62f16c8fe96f5f0698134fa3766a5b556a6e9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/034.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We cannot love God while breaking his commandments",
+       "sha256": "a301f9b60cca2b32c82dde17f9e2c13dcf4c75daf477403db218a1438f7e6dfb",
+       "bam_dong": "a0f909c7ff07cdd3e7d69e86f024ed954e6b172c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chuyện thánh Phanxicô và người hành khất",
+     "giai_thich": "Người hành khất mù què hứa dâng cả đời nếu được chữa; Chúa đã dựng nên ta lành lặn và chịu chết cứu chuộc ta, nên yêu Chúa là bổn phận; yêu là giữ lời Chúa một cách tích cực, có sáng kiến đem lời ra thực hành. Đây là chuyện kể dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,21",
+       "doan": "gospel",
+       "trich": "người ấy là kẻ yêu mến Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ngài lại còn chịu chết để cứu chuộc anh nữa",
+       "sha256": "f10a412359890fefeaafdfc971e58bb9d88b552222d5a2d805f1aa1b4ec06e26",
+       "bam_dong": "83df6929d1f0f13e3cd5565fe0b711135c4b97be"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/003.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Như vậy yêu mến Chúa là giữ lời Chúa truyền",
+       "sha256": "f10a412359890fefeaafdfc971e58bb9d88b552222d5a2d805f1aa1b4ec06e26",
+       "bam_dong": "9127c487ce92c0438e0347dc32fc4e23713c0a9e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/003.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "có sáng kiến đem lời Chúa ra thực hành trong mọi hoàn cảnh của cuộc sống",
+       "sha256": "f10a412359890fefeaafdfc971e58bb9d88b552222d5a2d805f1aa1b4ec06e26",
+       "bam_dong": "f9baacaf85588ab4ddaf1ff53589648eead928a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/037.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Those who love the Lord keep the commandments",
+       "sha256": "dda75fc8156446f180c37c90bf24e755c9f30570cffb437d848c3ee9b1d64400",
+       "bam_dong": "7d51056d6f4aadaabb63770de93afc273f69c28a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mọi lời Chúa gói trong một chữ Yêu",
+     "giai_thich": "Muốn thực hành, ta tự hỏi nếu Chúa ở hoàn cảnh này sẽ làm gì; biết mà không sống điều mình biết thì không lợi gì mà còn thành án phạt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,24",
+       "doan": "gospel",
+       "trich": "Kẻ không yêu mến Thầy, thì không giữ lời Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/003.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Tất cả những lời của Chúa gồm tóm rất gọn trong một lời này",
+       "sha256": "f10a412359890fefeaafdfc971e58bb9d88b552222d5a2d805f1aa1b4ec06e26",
+       "bam_dong": "310b9c6da103a12e80adbe11c39ba42cd3003bfb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "nếu biết mà không sống điều mình biết, thì không những là không lợi ích gì",
+       "sha256": "f10a412359890fefeaafdfc971e58bb9d88b552222d5a2d805f1aa1b4ec06e26",
+       "bam_dong": "9f10c7149b9f2e74120aa4f32e20e6980aa188df"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giữ lời vì yêu, không vì sợ",
+     "giai_thich": "Trung thành chỉ qua lề luật thì mới bề mặt; nhiều Kitô hữu giữ lời vì sợ bị phạt, nên đòi hỏi nên thánh thành cái ách nặng; khi quan hệ dựng trên tình yêu thì lòng trung thành tự nhiên đến.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,23",
+       "doan": "gospel",
+       "trich": "Ai yêu mến Thầy, sẽ giữ lời Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/009.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "ta có thể chỉ trung thành với Người thông qua lề luật",
+       "sha256": "3b7a75f3260ebdb6a6e5c742d06b9060775e7f16ee415fcffbc652c84816281f",
+       "bam_dong": "2f094e79c0e71aaff60ebfa58962c16d90f56766"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/009.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "họ giữ lời Người vì sợ bị phạt chứ không phải vì yêu thương",
+       "sha256": "3b7a75f3260ebdb6a6e5c742d06b9060775e7f16ee415fcffbc652c84816281f",
+       "bam_dong": "4a3ff0341d3b63c5c7d1662ef8537566c9123559"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/009.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tình yêu đòi hỏi phải có lòng trung thành",
+       "sha256": "3b7a75f3260ebdb6a6e5c742d06b9060775e7f16ee415fcffbc652c84816281f",
+       "bam_dong": "09a85db69df032198558d02ef67dfc183633581a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Làm đẹp lòng người mình yêu",
+     "giai_thich": "Tình yêu đúng nghĩa là tìm cách làm đẹp lòng người yêu, tự ý từ bỏ quan điểm riêng; lời trăn trối của vị thầy là Hãy hành động vì lòng yêu mến. Bài giảng trong Mùa Phục sinh đọc bài đọc dưới ánh sáng Mầu nhiệm Vượt Qua, đây không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,21",
+       "doan": "gospel",
+       "trich": "người ấy là kẻ yêu mến Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/052.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "một tình yêu đúng nghĩa là luôn luôn tìm cách làm đẹp lòng người yêu",
+       "sha256": "4f92b23738788eeaf2d73922ee978e696eff69c997562f09f001ffdccecc1907",
+       "bam_dong": "4c396711b8655aaa147ecf38bd35dd0a7bb91f8e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/052.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Hãy hành động vì lòng yêu mến",
+       "sha256": "4f92b23738788eeaf2d73922ee978e696eff69c997562f09f001ffdccecc1907",
+       "bam_dong": "31f11a23cad5f7ccb1c9cfdd246b71ca4ae97d5e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/052.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Hẳn Chúa cũng rất vui khi tôi quan tâm lắng nghe và tuân giữ Lời Ngài",
+       "sha256": "4f92b23738788eeaf2d73922ee978e696eff69c997562f09f001ffdccecc1907",
+       "bam_dong": "99d4c79fc2437f5c82160f08ec8f697fb5fd0681"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        53,
+        53
+       ],
+       "trich": "Khi ta yêu người nào, ta dễ có khả năng tự ý từ bỏ quan điểm riêng của mình",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "687e1a0258a0dae62947d9bb80274e347889a7ec"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,5-17: Phaolô và Barnaba sống lời Chúa dù bị bách hại; Tv 113B: không phải cho chúng con, nhưng xin cho danh Ngài rạng sáng.",
+   "su_diep": "Yêu Chúa không phải cảm xúc mà là sống lời Người hôm nay.",
+   "ap_dung": [
+    "Chọn một lời Chúa trong Tin Mừng hôm nay và thực hành cụ thể trước khi tối.",
+    "Trước một quyết định, hỏi: nếu Chúa là tôi, Người sẽ làm gì."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cha Thầy và Thầy sẽ đến và ở lại với người ấy",
+   "chu_de": "Thiên Chúa Ba Ngôi ngự trong người yêu mến và giữ lời; Chúa chỉ tỏ mình trong tâm hồn mở cửa vì tình yêu, và tôn trọng tự do.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,23",
+    "doan": "gospel",
+    "trich": "Ai yêu mến Thầy, sẽ giữ lời Thầy, và Cha Thầy sẽ yêu mến người ấy, và Chúng Ta sẽ đến và ở trong người ấy"
+   },
+   "luan_de": "Tâm hồn ta là nơi cư ngụ của Thiên Chúa; ta cảm nhận và làm chứng cho sự hiện diện ấy bằng đời sống yêu thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đền thờ nay là tâm hồn",
+     "giai_thich": "Đền thờ của Thiên Chúa từ nay là tâm hồn con người nhờ phép Rửa; nơi cư ngụ không phải đền thờ bằng đá mà là tôi, nếu tôi trung thành giữ lời; không cần tìm Chúa ở đâu xa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,23",
+       "doan": "gospel",
+       "trich": "Chúng Ta sẽ đến và ở trong người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đền thờ Thiên Chúa từ nay sẽ là tâm hồn con người",
+       "sha256": "e901bb034833b95ccc833641c66966cdd0d61905946b09e1a9420b2b703810d1",
+       "bam_dong": "9e359ee3dfcbe30a16fd9d39f091efc2fa2e2a5c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/050.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Đâu phải là một đền thờ bằng đá",
+       "sha256": "f29a855e20a02c92f670ddec574fe0578a817bf6d3e682115ddc5091e001b295",
+       "bam_dong": "d6f35b632ee7e20908a8e0128029130a76a4356c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "Không cần phải tìm Người ở đâu xa... Người đang ở đó",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "ba3578d14cd2d94d477da954c3cd99d65b7639c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cầu nguyện để ở trong tay Chúa",
+     "giai_thich": "Chuyện vị tu sĩ bị bắt không cầu nguyện để thoát khỏi tay công an mà để ở trong tay Chúa cho thấy mục đích của đời sống đức tin: được Chúa cư ngụ trong tâm hồn. Đây là lời chứng dẫn lại từ bài giảng, không khẳng định đã kiểm chứng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,23",
+       "doan": "gospel",
+       "trich": "Cha Thầy sẽ yêu mến người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "chúng tôi không cầu nguyện để thoát khỏi tay các ông, mà để được ở trong tay Chúa",
+       "sha256": "e901bb034833b95ccc833641c66966cdd0d61905946b09e1a9420b2b703810d1",
+       "bam_dong": "28905b0b6a687fe0868a3f04132acb60f70aeb8c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "để được Chúa cư ngụ trong tâm hồn, đó là mục đích của cuộc sống đức tin",
+       "sha256": "e901bb034833b95ccc833641c66966cdd0d61905946b09e1a9420b2b703810d1",
+       "bam_dong": "99b6ab48bf80706bbf726d1cde67045459741dd0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm chứng cho sự hiện diện của Chúa",
+     "giai_thich": "Không ai cho đi điều mình không có: Kitô hữu chỉ làm chứng nếu đời sống tỏa lan sự hiện diện của Chúa, như người ngoài từng thốt lên về cộng đoàn tiên khởi; sự hiện diện ấy không chỉ ở nơi thờ phượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,23",
+       "doan": "gospel",
+       "trich": "Chúng Ta sẽ đến và ở trong người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/007.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "người Kitô hữu sẽ không là chứng nhân sự hiện diện của Chúa nếu cuộc sống của họ không có sức tỏa lan sự hiện diện ấy",
+       "sha256": "e901bb034833b95ccc833641c66966cdd0d61905946b09e1a9420b2b703810d1",
+       "bam_dong": "4bbfd4010123bf01279646066f1dad1c566ac49a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "đáp trả tình yêu ấy bằng những cố gắng sống yêu thương, quảng đại",
+       "sha256": "e901bb034833b95ccc833641c66966cdd0d61905946b09e1a9420b2b703810d1",
+       "bam_dong": "b20989ad1cdf201d0ebda8d5024160b05a13c0e7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa không xông vào, tôn trọng tự do",
+     "giai_thich": "Chúa chỉ tỏ mình trong tâm hồn những ai yêu mến; Người không cưỡng bách hay làm điều ngoạn mục để áp lực ta tin, và chính con người mới ngăn cản; Kitô hữu giữ vai trò trung gian giới thiệu Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,22",
+       "doan": "gospel",
+       "trich": "tại sao Thầy sẽ tỏ mình ra cho chúng con, mà không tỏ cho thế gian"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "chỉ tỏ mình trong tâm hồn những ai yêu mến Người",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "a496b4064dc01132ed7aad44a39f57e326ccd508"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Chúa tôn trọng tự do của mọi người: Tình yêu không thể áp đặt",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "839ce7f573ae808bfd4489396979e84f7948ce06"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/009.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa không cưỡng bách con người chấp nhận sự hiện diện của Người",
+       "sha256": "3b7a75f3260ebdb6a6e5c742d06b9060775e7f16ee415fcffbc652c84816281f",
+       "bam_dong": "91d89e644119e83a3dc9af8bc25c73212b2f2b44"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/053.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "chỉ có con người mới là kẻ ngăn cản và chống lại sự thật của Chúa",
+       "sha256": "320ba30c272b14ae9e624ed0d6d46433a61b712622b51c2b685be69ab3980c8c",
+       "bam_dong": "fafc15280e48ce240e4e0b3196102a791df96999"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ba Ngôi ngự trong người sống lời Chúa",
+     "giai_thich": "Mỗi lần cố gắng sống lời Chúa là có Cha và Con ngự trong ta; làm Kitô hữu là gia nhập gia đình yêu thương của Ba Ngôi, và ai sống giới luật yêu thương, dù Công giáo hay không, đều có Thiên Chúa ngự.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,23",
+       "doan": "gospel",
+       "trich": "Chúng Ta sẽ đến và ở trong người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/001.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "mỗi lần tôi cố gắng sống lời Chúa thì tôi có Chúa Cha lẫn Chúa Con ngự trong tôi",
+       "sha256": "143672a78391d17aeea3699f9afeb112f2b04f512263d638e9e69c238235ecdc",
+       "bam_dong": "e8126eab3bb6854d1412bbad1e6d2e8d6b2e98c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/052.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Làm kitô hữu là được gia nhập gia đình yêu thương của Thiên Chúa Ba Ngôi",
+       "sha256": "4f92b23738788eeaf2d73922ee978e696eff69c997562f09f001ffdccecc1907",
+       "bam_dong": "3e3a72190a4c41eef357f141230af42024858770"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/028.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This is the basis for the doctrine called the indwelling of the divine persons",
+       "sha256": "4f916ec07e027f6d53a280273317ee94e5ade068a21925021e78006b361f5b10",
+       "bam_dong": "34ffff3cf679984cdd934e4b411bbcbfcf765120"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,5-17: hai tông đồ từ chối bị coi là thần, vì chính Thiên Chúa hằng sống mới ngự; Tv 113B: Chúa ở trên trời, dựng nên trời đất.",
+   "su_diep": "Thiên Chúa muốn ở trong tôi: hãy mở cửa bằng tình yêu và lời Người.",
+   "ap_dung": [
+    "Dành năm phút thinh lặng để nhận ra Chúa đang ngự trong mình.",
+    "Một việc yêu thương cụ thể để người khác cảm nhận sự hiện diện của Chúa nơi mình."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Đấng Phù Trợ sẽ dạy các con mọi điều",
+   "chu_de": "Chúa về trời không bỏ rơi môn đệ; Người hiện diện qua Lời và Thánh Thần, Đấng nhắc và hoàn tất công việc của Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 14,26",
+    "doan": "gospel",
+    "trich": "chính Người sẽ dạy các con mọi điều và sẽ nhắc nhở cho các con tất cả những gì Thầy đã nói với các con"
+   },
+   "luan_de": "Lời Chúa là lời hằng sống vì có Thánh Thần làm nền; Hiện Xuống tiếp diễn mỗi ngày trong Giáo hội và trong mỗi tín hữu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa không bỏ rơi môn đệ",
+     "giai_thich": "Lúc ấy môn đệ rất bối rối trước giờ Chúa chịu nạn; Chúa về trời không phải bỏ rơi họ mà chuyển sang hiện diện qua lời giảng dạy, và loan báo một Đấng khác là Thần Khí.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,25",
+       "doan": "gospel",
+       "trich": "Thầy đã nói với các con những điều này khi còn ở với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngài về Trời không phải là bỏ rơi họ",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "19e2b0c607715aba0798e067a200438657a87185"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Những môn đệ này đều rất bối rối",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "23875e1415ed8a877371673a3f82f39bfcc1d16f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Đức Giêsu biết Người sắp ra đi",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "fdfa8020dd8ad0374e579a7c15b0ed2b565c65d4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời Chúa là lời hằng sống",
+     "giai_thich": "Lời Chúa không phải thứ văn chương nay còn mai mất mà là lời truyền sức sống; Thánh Thần là nền tảng nhưng hiện diện âm thầm như chim câu, lửa hay gió.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,26",
+       "doan": "gospel",
+       "trich": "chính Người sẽ dạy các con mọi điều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "không phải là thứ văn chương nay còn mai mất",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "0a3f0ac9d37f2f30a86829b9df507b3addb4f24a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Thánh Thần không hiện diện rõ rệt như Chúa Giêsu",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "1299ce32e1873cf046a75ef304b61994ee749592"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh Thần tiếp tục và hoàn tất công việc của Chúa",
+     "giai_thich": "Chúa Cha nhân danh Chúa Con sai Thánh Thần tiếp tục công việc của Chúa Giêsu; Thánh Thần là nguồn để tông đồ rao giảng và làm chứng, còn ta cũng có nhiều câu hỏi như các môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,26",
+       "doan": "gospel",
+       "trich": "sẽ nhắc nhở cho các con tất cả những gì Thầy đã nói với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/050.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Chúa Cha sẽ nhân danh Chúa Con, sai Thánh Thần xuống tiếp tục và hoàn tất công việc của Chúa Giêsu",
+       "sha256": "f29a855e20a02c92f670ddec574fe0578a817bf6d3e682115ddc5091e001b295",
+       "bam_dong": "a4358de6dbc4d93f912c88536971e0cc4547640e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Thánh Thần là nguồn để các tông đồ thực thi sứ mệnh tiên tri là rao giảng lời Chúa",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "86a7928b778a41a7b0002b86e60b616169f5eada"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The disciples have many questions to put to Jesus, just as we have",
+       "sha256": "5259813e4eea3589ce2c72c6d4d3abb88af49a32b7954cdcc3c53a3adcd8a5b4",
+       "bam_dong": "3f079562e74be4254c52c8f5c3eb090f46af77f9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hiện Xuống tái diễn mỗi ngày",
+     "giai_thich": "Lễ Hiện xuống hằng tái diễn trong Giáo hội và đời sống mỗi tín hữu; mọi người được mời làm tông đồ truyền Lời, và bước chân gieo chân lý hằng sống thật đẹp.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,26",
+       "doan": "gospel",
+       "trich": "chính Người sẽ dạy các con mọi điều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Ngày lễ Hiện xuống hằng tái diễn trong Giáo hội và trong đời sống hằng ngày của mỗi tín hữu",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "634703e237b7753904c4c818b864977439b19d34"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/010.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đẹp thay những bước chân gieo mầm chân lý hằng sống là lời Thiên Chúa",
+       "sha256": "d33d5884825b497ff21d074d060aaa7b30ae05dbd7febe7c86916b32fa5e76ec",
+       "bam_dong": "415ee01392ceb0d6b9a44340c89b3397d10e6675"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xin Thánh Thần soi sáng khi nghe và quyết định",
+     "giai_thich": "Ta lắng nghe Thánh Thần mỗi khi khởi sự việc quan trọng và khi đọc Lời Chúa; Lời thấm vào tận tâm hồn thì biến đổi ta; Thánh Thần củng cố ta ở lại trong tình yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 14,26",
+       "doan": "gospel",
+       "trich": "chính Người sẽ dạy các con mọi điều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/050.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Chúng ta hãy lắng nghe tiếng Chúa Thánh thần dạy bảo, soi sáng, hướng dẫn",
+       "sha256": "f29a855e20a02c92f670ddec574fe0578a817bf6d3e682115ddc5091e001b295",
+       "bam_dong": "b7461629659bf6bd9b0bcc8e106a0c6fab86df38"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Through the Holy Spirit we will be strengthened in this love",
+       "sha256": "778c4240bf0ac576a391391a0b5d2ead5780e1b74501140635aad615dc58cdfc",
+       "bam_dong": "789241ed4f16528a7bcdecbf38c16ac3fcf0f696"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/053.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "lời Chúa sẽ thám nhập và đi vào tận lâm hồn họ, biến đổi họ",
+       "sha256": "320ba30c272b14ae9e624ed0d6d46433a61b712622b51c2b685be69ab3980c8c",
+       "bam_dong": "1bb2f5583d22bec9f17362c441cc8f229541fd07"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/056.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "who will help us to understand more fully the word of Jesus",
+       "sha256": "f52dbca4f3bf20bd6f073a77402c37c0bc1faa32a9dbe7c005aa2e335a0a121e",
+       "bam_dong": "81c1d08eafde273f152af94784bdc68396b7d3f9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 14,5-17: Thánh Thần làm cho Phaolô nói đúng lúc đúng chỗ; Tv 113B: Chúa nhớ đến chúng con và chúc phúc.",
+   "su_diep": "Chúa không để ta mồ côi: Thánh Thần dạy ta mọi điều.",
+   "ap_dung": [
+    "Trước khi đọc Lời Chúa, cầu xin Thánh Thần soi sáng.",
+    "Trước một việc quan trọng trong ngày, dừng lại một phút lắng nghe Thánh Thần."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phaolô và Barnaba ở Lystra: chúng tôi cũng là người",
+   "chu_de": "Sau phép lạ chữa người bại chân, dân coi hai tông đồ là thần; hai ông xé áo từ chối và hướng họ về Thiên Chúa hằng sống.",
+   "loi_chua_nen": {
+    "ref": "Cv 14,15",
+    "doan": "firstReading",
+    "trich": "Chúng tôi cũng là loài hay chết, là người như các ngươi"
+   },
+   "luan_de": "Người rao giảng chỉ là người; mọi vinh quang quy về Thiên Chúa hằng sống, và đừng để ngẫu tượng chiếm chỗ Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bị bách hại, không lui bước",
+     "giai_thich": "Bị người dân ngoại và Do Thái định ném đá, hai tông đồ trốn sang thành khác và tiếp tục rao Tin Mừng; mọi thử thách thành dịp đi xa hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,5",
+       "doan": "firstReading",
+       "trich": "định ngược đãi và ném đá Phaolô và Barnaba"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "đừng bao giờ lui bước trước cơn bách hại hay nỗi khó khăn",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "b250751defad542071cdd7f66870570952f13917"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/044.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Paul and Barnabas are once again under attack from pagans as well as Jews",
+       "sha256": "7d197070f4af112c8a7920fc675de01464d50e3bb79dee13187c34a034cb5171",
+       "bam_dong": "68015130153c8ac4db9535db319992939f70b5b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hãy trỗi dậy: ơn lành cho lương dân",
+     "giai_thich": "Phaolô chữa người bại chân từ lòng mẹ khi thấy anh có lòng tin, làm điều kỳ diệu như Phêrô và Chúa Giêsu, nhưng lần này ơn ban cho một lương dân; ta xin mở rộng ơn Chúa trên người chưa biết Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,10",
+       "doan": "firstReading",
+       "trich": "Hãy chỗi dậy và đứng thẳng chân lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Phaolô thực hiện cùng những điều kỳ diệu như Phêrô và Chúa Giêsu",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "69f8c5e0ce14638deea711171242b4d6d8f0bfa1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "xin mở rộng những ân huệ Chúa trên những người chưa nhận biết Chúa",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "467344bec57a8ee01bfaca07d43da319b37bd02d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Phaolô chăm chú nhìn anh, thấy anh có lòng tin để cứu chữa",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "e8a7d96a90d95248aec381f236b2b0e17df5f948"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người rao giảng không phải là thần",
+     "giai_thich": "Dân Lystra gọi Barnaba là Giupitê và Phaolô là Mercuriô; có hai cách đón sai người rao giảng: sợ hãi hoặc tôn như thần. Tông đồ chia sẻ thân phận con người, không mặc cảm tự tôn.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,11",
+       "doan": "firstReading",
+       "trich": "Các vị thần mặc lớp người phàm đã xuống với chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The preaching of the gospel can give the wrong impression",
+       "sha256": "e4f73386be7a937a34cb4195e258fdc636d8ea506e4417ceed821f965ab47e23",
+       "bam_dong": "3dea10077d3a30221ddc6c91e14a65cefbf4f471"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/046.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "equally mistaken ways in which the ministers or preachers of the Gospel are received",
+       "sha256": "53cb37c4bbe19e6378752751e973d277dff847b4b22ffcddc1f8acc956a3c526",
+       "bam_dong": "bd2df726cf94fde38d54fdaa663eec0791981dd9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Các tông đồ, các Kitô hữu không phải là một nhân loại siêu vượt",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "cb950dfe8b84b1349aaf1d28118ea3d7e1cefb0d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngẫu tượng và Thiên Chúa hằng sống",
+     "giai_thich": "Ngẫu tượng là mọi điều chiếm chỗ của Thiên Chúa, kể cả điều tốt đẹp; chúng hư không và rốt cuộc làm ta thất vọng; chỉ nương tựa vào Chúa mới vững.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,15",
+       "doan": "firstReading",
+       "trich": "bỏ các thần này mà trở về với Thiên Chúa hằng sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Một ngẫu tượng, là tất cả những gì chiếm chỗ của Thiên Chúa",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "153075159b576222671849461bb3bf89cd3e785c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đặc tính của ngẫu tượng là hư không... trống rỗng",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "8611724751779934a182418b3464dbad4be9f26a"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thiên nhiên và mưa nắng là ơn Chúa",
+     "giai_thich": "Phaolô dựa vào dấu chứng nơi thiên nhiên để rao Thiên Chúa cho người ngoại; khi tương đối hóa mọi sự trần gian, ta nhận lại mưa, mùa màng, no thỏa như ơn Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 14,17",
+       "doan": "firstReading",
+       "trich": "Người ban phát muôn ơn lành, cho mưa từ trời xuống cho các ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/042.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "he appeals to the evidence in nature that God really exists",
+       "sha256": "c6b3efc5bcdc52442cbc17ec4c162fe8b72afbc8f05ca23f506969328af0462b",
+       "bam_dong": "0a12f9e2f4c644d9480ad83cf11510ccf434610e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4051/054.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "người ta có thể gặp lại mọi sự này như ơn Chúa: mưa rơi, mùa màng, no thỏa, hạnh phúc",
+       "sha256": "fc666a119a577b857028b03b663cc3267e3c42198c8aff649db240208ccd9472",
+       "bam_dong": "a514889fb8443e1c4fc9aee8a85991d0202d654e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 14,21-26: chỉ Thiên Chúa Ba Ngôi mới được thờ lạy và ngự trong ta; Tv 113B: ngẫu tượng của dân ngoại chỉ là vàng bạc, Chúa ở trên trời.",
+   "su_diep": "Mọi vinh quang quy về Thiên Chúa hằng sống, người rao giảng chỉ là người.",
+   "ap_dung": [
+    "Khi được khen, đáp: đó là ơn Chúa, tôi cũng chỉ là người.",
+    "Nhận ra một ngẫu tượng nhỏ trong đời mình và đặt lại vị trí cho Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4051/loi-chua.json",
+  "sha256": "54ec677c88de3b1f544382e8fa2ab0869529a718e168f1523c18610042da0662",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 27,
+  "so_doc_lap": 21,
+  "van_tay": "950a1c4310f0ca01385c67f16d3929e8da0e888f73de9d27a40c1db62847f291"
+ },
+ "van_tay_nguon": "1abfe6cb278d6d94b63c71053c706caf7d65dbf7a39461cc71d53c2b52e17bf9",
+ "ghi_luc": "2026-12-17T01:40:50.061Z"
+}

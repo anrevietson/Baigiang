@@ -1,0 +1,707 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5325-I-II",
+ "celebrationCode": "5325",
+ "ten_le": "Thứ Sáu tuần XXXII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Không có bài giảng riêng cho 2 Ga 4-9. Chuyện kể, tin tức không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5325-I-II/002.md",
+   "dong": [
+    18,
+    18
+   ],
+   "ly_do": "Dự đoán năm 2000"
+  },
+  {
+   "duong_dan": "5325-I-II/002.md",
+   "dong": [
+    26,
+    26
+   ],
+   "ly_do": "Tin bão Linda"
+  },
+  {
+   "duong_dan": "5325-I-II/006.md",
+   "dong": [
+    14,
+    22
+   ],
+   "ly_do": "Chuyện Thiền sư"
+  },
+  {
+   "duong_dan": "5325-I-II/011.md",
+   "dong": [
+    14,
+    14
+   ],
+   "ly_do": "Chuyện phim Hollywood"
+  },
+  {
+   "duong_dan": "5325-I-II/038.md",
+   "dong": [
+    26,
+    29
+   ],
+   "ly_do": "Chuyện Elena và mục sư King"
+  },
+  {
+   "duong_dan": "5325-I-II/018.md",
+   "ly_do": "Trùng bài 019"
+  },
+  {
+   "duong_dan": "5325-I-II/019.md",
+   "ly_do": "Trùng bài 018"
+  },
+  {
+   "duong_dan": "5325-I-II/021.md",
+   "ly_do": "Chú giải ngắn, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5325-I-II/022.md",
+   "ly_do": "Chú giải ngắn, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5325-I-II/023.md",
+   "ly_do": "Chú giải ngắn, ý đã có ở bài khác"
+  },
+  {
+   "duong_dan": "5325-I-II/024.md",
+   "ly_do": "Chú giải ngắn, ý đã có ở bài khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ngày của Con Người đến bất ngờ: hãy sẵn sàng",
+   "chu_de": "Như thời Nô-ê và Lót, ngày Con Người đến khi người ta vẫn ăn uống, mua bán.",
+   "loi_chua_nen": {
+    "ref": "Lc 17,26",
+    "doan": "gospel",
+    "trich": "trong ngày Con Người cũng xảy đến như vậy"
+   },
+   "luan_de": "Điều quan trọng không phải là biết khi nào hay ở đâu, mà là thái độ sẵn sàng, tích cực phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một sự thật bất ngờ",
+     "giai_thich": "Ngày Chúa đến là sự thật cho mỗi người, không sớm thì muộn, thường đến bất ngờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17,26",
+       "doan": "gospel",
+       "trich": "trong ngày Con Người cũng xảy đến như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngày Chúa đến là một sự thật cho mỗi người. Không sớm thì muộn, một sự thật thường đến bất ngờ",
+       "sha256": "1310f9f036bb779b1ca9bc2d04f9f28a2e8de2c076d33ad3bcc0e6ed51f216d7",
+       "bam_dong": "bba9e2c427552e759628558b2e03333f740e9b68"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điềm triệu để tỉnh thức",
+     "giai_thich": "Nhận ra điềm triệu không phải để sợ hãi mà để tỉnh thức và sống theo kế hoạch của Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/002.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nhận ra được những điềm triệu của ngày Chúa trở lại không phải để chúng ta lo sợ",
+       "sha256": "82316adc2158e1cc8399c07d30cdcaa16763eafaf9130313fc04f5d1ca3654e9",
+       "bam_dong": "645e924d98580add7da2190034c5688609fc42a4"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng tò mò thời gian, nơi chốn",
+     "giai_thich": "Các môn đệ hỏi ở đâu; Chúa trả lời bằng hình ảnh xác và diều hâu, nhắc ta lo sẵn sàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17,37",
+       "doan": "gospel",
+       "trich": "Xác ở đâu thì diều hâu tựu lại đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/005.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "những câu hỏi tò mò nên không phải là điều quan trọng đáng quan tâm",
+       "sha256": "11de17a17bda55fbc62b2b30652a7635441d1cb1bcf10618e0bc9a70a2459086",
+       "bam_dong": "cbaa74653decfc5cd6127ffcd207c27ec0302c60"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không ngồi chờ, mà phục vụ",
+     "giai_thich": "Cách chuẩn bị tốt nhất là dấn thân phục vụ, không thụ động ngồi chờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cách tốt nhất để chuẩn bị đón Chúa đến, là không thụ động ngồi chờ, nhưng tích cực hướng về Chúa và dấn thân phục vụ",
+       "sha256": "85ae3e47f5598d8cf97a2e076ac4462acf8032e95b8a0cd7269bb957cef01fb1",
+       "bam_dong": "591fee8f82bce8d1e90c38e6998eac6c0f6c77f3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chúa đến mỗi ngày",
+     "giai_thich": "Chúa còn đến bất ngờ qua tha nhân, nhất là người bé mọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/006.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài đến qua mỗi một tha nhân, nhất là những kẻ bé mọn nhất trong xã hội",
+       "sha256": "29e85dadeaad75c54b6188d77c1d2d479c5dcae5665765d281905528e4f8dd17",
+       "bam_dong": "e32f43bdddedcfec2067546988da0d88ae72c988"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 17,26-37, chung cho năm I và II.",
+   "su_diep": "Sống mỗi ngày như ngày gặp Chúa.",
+   "ap_dung": [
+    "Dành năm phút cuối ngày xét mình đã sẵn sàng gặp Chúa chưa."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đừng bám vào thế gian",
+   "chu_de": "Ai lo giữ mạng sống mình thì mất; vợ ông Lót nhìn lại đàng sau.",
+   "loi_chua_nen": {
+    "ref": "Lc 17,33",
+    "doan": "gospel",
+    "trich": "Ai lo cứu mạng sống mình thì sẽ mất, còn ai đành mất sự sống mình thì giữ được nó"
+   },
+   "luan_de": "Việc ăn uống, xây cất không có tội, nhưng nếu chỉ lo cho đời này mà bỏ phần rỗi thì hư mất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không làm việc phải làm",
+     "giai_thich": "Người thời Nô-ê, Lót chết không vì làm điều tội, mà vì không làm việc phải làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/038.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Không phải vì họ làm gì tội, mà vì họ không làm những việc phải làm",
+       "sha256": "6d4591ded985a95a5f201b05a7c366656824ce1a18e4eb91c4b5781b423348a8",
+       "bam_dong": "796be07ce5ffad685d70b17e3d07f82d2d63c495"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ăn chơi dù biết phải chết",
+     "giai_thich": "Người ta biết chắc phải chết nhưng vẫn lao vào ăn chơi cho đã đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Biết chắc phải chết, nhưng người ta vẫn thích ăn chơi cho đã đời",
+       "sha256": "77aa51cc5b03dcd6f7eb85c49f0e5fbd1d46e0fb685a772bbabe705f210a9498",
+       "bam_dong": "7dd3595444827a3f91eb00762a7832ec76a4bf0b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đồ đạc vô dụng",
+     "giai_thich": "Đến ngày ấy mọi của cải vô dụng, chỉ còn phần rỗi đời đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17,31",
+       "doan": "gospel",
+       "trich": "ai ở trên mái nhà có đồ vật trong nhà, thì chớ xuống lấy đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/038.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tới ngày chết, tất cả mọi đồ đạc của cải đều vô dụng",
+       "sha256": "6d4591ded985a95a5f201b05a7c366656824ce1a18e4eb91c4b5781b423348a8",
+       "bam_dong": "7be8f678e4d3be135bbb6ce9a6f0b8f0859984d9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Vợ ông Lót luyến tiếc",
+     "giai_thich": "Vợ ông Lót đi theo chồng nhưng lòng luyến tiếc những gì phải bỏ lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Vợ ông Lót miễn cưỡng đi theo chồng, nhưng lòng luôn luyến tiếc những cái phải bỏ lại",
+       "sha256": "77aa51cc5b03dcd6f7eb85c49f0e5fbd1d46e0fb685a772bbabe705f210a9498",
+       "bam_dong": "ea48a2dac3118b2054440acdddeecfd01e047c39"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Liều mất để giữ được",
+     "giai_thich": "Sống theo Phúc Âm là liều mình; vác thập giá theo Chúa thành phương thế cứu rỗi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17,33",
+       "doan": "gospel",
+       "trich": "Ai lo cứu mạng sống mình thì sẽ mất, còn ai đành mất sự sống mình thì giữ được nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tìm cách giữ mạng sống mình thì sẽ mất còn ai liều mạng sống mình thì lại giữ được mạng sống",
+       "sha256": "1310f9f036bb779b1ca9bc2d04f9f28a2e8de2c076d33ad3bcc0e6ed51f216d7",
+       "bam_dong": "5e5fc9521be24849645470bdd49055e2175b8081"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 17,28-33.",
+   "su_diep": "Chọn sự sống đời đời.",
+   "ap_dung": [
+    "Tìm một thứ mình đang bám quá chặt và tập buông bớt."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hai người bề ngoài giống nhau, số phận khác nhau",
+   "chu_de": "Hai người một giường, hai người xay cối: một được đem đi, một bị để lại.",
+   "loi_chua_nen": {
+    "ref": "Lc 17,34",
+    "doan": "gospel",
+    "trich": "Trong đêm ấy sẽ có hai người trên một giường, thì một người bị đem đi, và người kia sẽ được để lại"
+   },
+   "luan_de": "Bề ngoài giống nhau nhưng thái độ chuẩn bị làm nên khác biệt; cảnh giác phải được mài sắc mỗi ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngày phán xét phân định",
+     "giai_thich": "Kiểu nói hai người không chỉ số lượng mà chỉ tính cách: ngày phán xét phân định lành dữ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/003.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "nhưng trong ngày phán xét thì phân định kẻ lành người dữ",
+       "sha256": "9ae0a551b4e76d65ec981d9fc8b785dbebf6e715dce3a4c44cd8bdcee6155880",
+       "bam_dong": "32cea87c5f606cf5c9a838a5220ebc76033a9448"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giống nhau mà khác số phận",
+     "giai_thich": "Khác biệt là có chuẩn bị cho đời sau hay không.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/038.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "những người bề ngoài hoàn toàn giống nhau, nhưng số phận đời đời khác hẳn nhau",
+       "sha256": "6d4591ded985a95a5f201b05a7c366656824ce1a18e4eb91c4b5781b423348a8",
+       "bam_dong": "311835ed664cb743cdeb8bc4a40647f88aa1e239"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mài sắc cảnh giác",
+     "giai_thich": "Như con dao không dùng sẽ rỉ, sự cảnh giác không mài giũa sẽ cùn nhụt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/038.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Sự cảnh giác phải thường xuyên mài giũa, nếu không nó sẽ tự động cùn nhụt đi",
+       "sha256": "6d4591ded985a95a5f201b05a7c366656824ce1a18e4eb91c4b5781b423348a8",
+       "bam_dong": "e1c00c30773b86741df124c2dc6248732991ce1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng vun quén đời này",
+     "giai_thich": "Đừng bám vào thế gian mà lo dồn sức cho sự sống đời đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/003.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "đừng lo vun quén cho sự sống thế tục của mình",
+       "sha256": "9ae0a551b4e76d65ec981d9fc8b785dbebf6e715dce3a4c44cd8bdcee6155880",
+       "bam_dong": "6dd902f48c00b192b1866603fe530ea968be7e7f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hãy lúc nào cũng sẵn sàng",
+     "giai_thich": "Chúa trả lời như không trả lời để kéo các ông về điều cần: sẵn sàng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 17,37",
+       "doan": "gospel",
+       "trich": "Xác ở đâu thì diều hâu tựu lại đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/038.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Hãy lo lúc nào cũng sẵn sàng",
+       "sha256": "6d4591ded985a95a5f201b05a7c366656824ce1a18e4eb91c4b5781b423348a8",
+       "bam_dong": "a26fcd3d4661809357b4ae3edf42c0423d694c28"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 17,34-37.",
+   "su_diep": "Chuẩn bị làm nên khác biệt.",
+   "ap_dung": [
+    "Chọn một việc đạo đức nhỏ để giữ đều mỗi ngày."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Từ kỳ công đến Đấng Hóa công (Kn 13,1-9)",
+   "chu_de": "Người ta nhìn kỳ công mà chưa nhận ra Đấng đã tạo nên.",
+   "loi_chua_nen": {
+    "ref": "Kn 13,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Khờ dại thay tất cả những người không chịu nhận biết Chúa, và cả những người không biết căn cứ vào các sự vật hữu hình để tìm hiểu"
+   },
+   "luan_de": "Họ vừa không đáng trách vì có ý tìm Chúa, vừa đáng trách vì không đi trọn con đường; ta có bổn phận giúp họ nhận biết Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đi một phần đường",
+     "giai_thich": "Họ thấy kỳ công mà lầm tưởng núi sông, sấm chớp là Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 13,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Khờ dại thay tất cả những người không chịu nhận biết Chúa, và cả những người không biết căn cứ vào các sự vật hữu hình để tìm hiểu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/008.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Họ chỉ mới đi được một phần con đường đến với Thiên Chúa",
+       "sha256": "7e46ad58eede85f8c652de323518a8eb56f1a71160c105eb03b54ca816364b7c",
+       "bam_dong": "57442f15f06f20369be4720e8d8fdccd0109ac79"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kinh nghiệm Chúa trong đời",
+     "giai_thich": "Chú giải: ta cảm nghiệm Chúa trong đời sống và lịch sử hơn là trong lý luận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "He also reminds us that we experience God more in life and history than in rational arguments",
+       "sha256": "cb0fa282c8a6598ba6954fade4755edc9260ab5f6e4544a5b2da43a79d8e7fdb",
+       "bam_dong": "48a670225b2a235bdcf33f3bb2d19b95de082a33"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thấy kỳ công là ơn riêng",
+     "giai_thich": "Chú giải: nhìn kỳ công như công trình của Chúa là ơn đặc biệt cho người tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "To see the wonders around us as the work of God is a special gift given to the believer",
+       "sha256": "630c62dd6b7f03146274e19917b00e735f5e0e75a76f2864de7841a688d61cc8",
+       "bam_dong": "4cee352bf8456da66f327e6eb29db422b77e7818"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giống điều mình yêu",
+     "giai_thich": "Chú giải: người ta nên giống điều mình yêu, nên cần yêu đúng Đấng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "A man becomes the image of the thing he loves",
+       "sha256": "03462910251c0612d26ce0520bf9e377be31996a42627b5810231d6ba0d3a4aa",
+       "bam_dong": "44558eb65ec5fb802b2618963d085c8591ce5af3"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Giúp họ nhận biết Chúa",
+     "giai_thich": "Dùng lời nói, tiếp xúc thân tình và chứng tá đời sống để giúp họ nhận biết Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "để giúp họ nhận biết Thiên Chúa",
+       "sha256": "7e46ad58eede85f8c652de323518a8eb56f1a71160c105eb03b54ca816364b7c",
+       "bam_dong": "505f184f90a1b17371733f7153b58eed709318aa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Kn 13,1-9); bài 032, 034, 036 là chú giải tiếng Anh ngắn.",
+   "su_diep": "Từ kỳ công nhìn đến Đấng dựng nên.",
+   "ap_dung": [
+    "Ngắm một cảnh thiên nhiên và dâng lời ngợi khen Đấng tạo dựng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Lưu lại trong Đức Kitô, sống đời tạo vật mới (2 Ga 4-9)",
+   "chu_de": "Sống theo luật yêu mến và lưu lại trong giáo huấn của Đức Kitô.",
+   "loi_chua_nen": {
+    "ref": "2 Ga 1,4-9",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "mệnh lệnh chúng ta có từ ban đầu: là chúng ta phải thương yêu nhau"
+   },
+   "luan_de": "Kho chỉ có bài giảng về thời cánh chung, không có bài riêng cho 2 Ga; gợi ý nối ngày Chúa đến với đời sống lưu lại trong Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa phục sinh đang tác động",
+     "giai_thich": "Ngày của Chúa đã khởi đầu từ Phục sinh; ai lưu lại trong Ngài là tạo vật mới.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Ga 1,4-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Kẻ nào lưu lại trong giáo huấn, kẻ ấy được có Cha và Con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/011.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Kitô phục sinh đang có mặt và tác động trong lịch sử loài người",
+       "sha256": "39faafa9d384296bb4b5ebb60a286dbd535595dbe36e3e86448f6fec3d3e4b89",
+       "bam_dong": "b37a403f9791b72a7070cbdd823d811b0e080116"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chứng tá khả tín",
+     "giai_thich": "Chứng tá của Giáo hội khả tín tùy ở đời sống khả tín của Kitô hữu, nhất là yêu thương.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Ga 1,4-9",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "mệnh lệnh chúng ta có từ ban đầu: là chúng ta phải thương yêu nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Dấu chứng ấy khả tín hay không là tùy ở cuộc sống có khả tín hay không của các kitô hữu",
+       "sha256": "39faafa9d384296bb4b5ebb60a286dbd535595dbe36e3e86448f6fec3d3e4b89",
+       "bam_dong": "a9523d14d7b20a7b6d23912a328b7a90ed28f6d7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thuộc về Chúa rồi",
+     "giai_thich": "Ai đã thuộc về Chúa không phải sợ ngày tận thế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "lúc nào ta cũng đã thuộc về Chúa và kể như chết cho thế giới cũ rồi",
+       "sha256": "7e46ad58eede85f8c652de323518a8eb56f1a71160c105eb03b54ca816364b7c",
+       "bam_dong": "36461c79d84caf0c415ea3c3b7677412c0f42dc0"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Gặp Chúa trong thánh lễ",
+     "giai_thich": "Mỗi thánh lễ ta gặp Chúa phục sinh và thuộc về thời cánh chung.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5325-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Mỗi khi tham dự thánh lễ, ta hãy nhớ là mình đang gặp Chúa phục sinh",
+       "sha256": "7e46ad58eede85f8c652de323518a8eb56f1a71160c105eb03b54ca816364b7c",
+       "bam_dong": "d23e585a77f3eb10e471cd74e837bd39c228dd36"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (2 Ga 4-9); kho không có bài giảng riêng cho bài đọc này, nên gợi ý nối qua chủ đề cánh chung.",
+   "su_diep": "Lưu lại trong Chúa, sống yêu thương.",
+   "ap_dung": [
+    "Đọc lại điều răn yêu thương và chọn một việc cụ thể trong tuần."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5325-I-II/loi-chua.json",
+  "sha256": "bc48dc0a45454c3621e3e451491314ae3ed058401f2f4c012dc516c10f263a97",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 19,
+  "van_tay": "eabc70bc68061a38a566dcb24d5ab60a682784193a9bd536cf1b48c98a83e839"
+ },
+ "van_tay_nguon": "af07cc4a092bdf7b42d5a8363d1b40c780cd99775be3336ee57e544d99e02e5d",
+ "ghi_luc": "2026-12-21T02:39:52.753Z"
+}

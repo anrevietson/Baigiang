@@ -1,0 +1,620 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5210-B",
+ "celebrationCode": "5210",
+ "ten_le": "Chúa Nhật XXI Thường Niên, năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Biên soạn từ toàn bộ bài giảng của thư mục và mục Phụ lục I Kim Chỉ Nam cho Chúa Nhật XXI năm B."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đức Kitô và Hội Thánh: một tình yêu trung tín",
+   "chu_de": "Hội Thánh là Hiền Thê được Đức Kitô hiến mình; hôn nhân trong Chúa phản chiếu tình yêu ấy.",
+   "loi_chua_nen": {
+    "ref": "Ep 5,25",
+    "doan": "secondReading",
+    "trich": "yêu thương vợ mình, như Ðức Kitô yêu thương Hội Thánh và phó mình vì Hội Thánh"
+   },
+   "luan_de": "Phụ lục I mở ba hướng: Hội Thánh là Hiền Thê, Thiên Chúa trung tín, và hôn nhân trong Chúa. Cả ba quy về việc Đức Kitô trao chính mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hiền Thê được Đức Kitô yêu",
+     "giai_thich": "Trước khi nói về bổn phận, thư Êphêsô nói về việc Người đã hiến mình.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "796",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Paul presents Christ's love for the Church as a model for married love",
+       "sha256": "6c33fee32d3997b8f17d64a68d709b30c7753f1bd16f1f4ed3f36d4c180e4d21",
+       "bam_dong": "2ccaff2733ce843838039ed48df6ea33bea15981"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/030.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "is a mirror of how Christ loves the Church",
+       "sha256": "d086bc1d8b15bf1c59024aa85b772be027baa98e3f4cc28f45fd7f7c3ace3110",
+       "bam_dong": "d1746c59fde1ff20b45c4a527b43d758c707b976"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa trung tín đến cùng",
+     "giai_thich": "Ơn trung thành của ta dựa trên lòng trung thành đi trước của Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Gs 24,17",
+       "doan": "firstReading",
+       "trich": "Người đã làm những việc kỳ diệu cả thể trước mắt chúng tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "1061-1065",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/040.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chúa Giêsu Thánh Thể tự hiến trên bàn thờ",
+       "sha256": "4467ca253bcd7a600e495eebbc8d92f6d66c53f52028065add31db0c68eb179b",
+       "bam_dong": "c9e31f02c69a995e10df187611ce154a7554d64d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/029.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "loyalty that is at the heart of submissiveness",
+       "sha256": "37705ff021f0a5a3b595f1fe37ee60be49d8c639b7d60e1c52aeec8aaa5653f5",
+       "bam_dong": "a3ba3eb789dd2e5ddb8c900b7086a1e859293906"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hôn nhân trong Chúa",
+     "giai_thich": "Vợ chồng tùng phục nhau và mưu cầu phẩm giá cho nhau; yêu như Đức Kitô là hiến mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 5,21",
+       "doan": "secondReading",
+       "trich": "hãy phục tùng nhau trong sự kính sợ Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "1612-1617, 2360-2365",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "a call to seek the honour and well-being of his wife",
+       "sha256": "38cbdb9ab317c2beb14bb38c56622ace8497931022c9f7a69757bc0e6f81c2a7",
+       "bam_dong": "7f887b1bbaa1f893d3aa38834f27704c50b7db74"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân ở Sikem cam kết với Chúa, Phêrô ở lại với Đức Giêsu, vợ chồng được mời sống giao ước: cùng một chữ trung tín.",
+   "su_diep": "Được Đức Kitô yêu đến cùng, hãy trung thành với Người và với nhau.",
+   "ap_dung": [
+    "Vợ chồng đọc lại lời hứa ngày cưới và cám ơn nhau.",
+    "Không dùng Êphêsô 5 để biện minh cho bạo lực hay áp chế; người bị hại cần được bảo vệ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hôm nay bạn chọn thờ ai?",
+   "chu_de": "Đức tin không chỉ thừa hưởng; mỗi người phải tự nói lên lựa chọn của mình.",
+   "loi_chua_nen": {
+    "ref": "Gs 24,15",
+    "doan": "firstReading",
+    "trich": "hôm nay, các ngươi hãy tuỳ ý chọn phải tôn thờ ai hơn"
+   },
+   "luan_de": "Giosuê đặt dân trước ngã ba đường, và Đức Giêsu hỏi Nhóm Mười Hai cùng một câu. Chúa muốn lời đáp tự do.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa để ta tự do",
+     "giai_thich": "Người không níu kéo ai, vì yêu thì không ép.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/054.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đức Kitô không cưỡng bách một ai đi theo Ngài",
+       "sha256": "ede1cea94043f81bdaeab3e11f5277c39931a6fcf20099b78b11062cda858fb2",
+       "bam_dong": "dc1d41d96a63904cbcdb08ddec06302f32b6ebb7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/055.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Sự kiện Thiên Chúa tôn trọng tự co của chúng ta",
+       "sha256": "1f571a1d7fa9c2e1ed331cf2c9e774fb6f71862a38a2b212f5002aebc7c633b3",
+       "bam_dong": "02f3b52af2def23ec762a19bcefc739d3d88ccd8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin của chính mình",
+     "giai_thich": "Sinh ra trong đạo là quà, còn phải đáp lại đích thân.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/007.md",
+       "dong": [
+        154,
+        154
+       ],
+       "trich": "Sinh ra trong đức tin thì chưa đủ",
+       "sha256": "f823f626c32f5cf95b4293a56c29dd06f6efaf11fedf4818eb48a7f8f82c09af",
+       "bam_dong": "1ed79822f0e10e578800392296ce45e5126486ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/050.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "mỗi người phải đích thân dứt khoát",
+       "sha256": "1dd410aa88a1003637e1c14828a2bea297f07d3d64db98179770999bc82dc3de",
+       "bam_dong": "0b039a9c404571fdb4e32a53e9ce8c8bf27c3797"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chọn trong những việc hằng ngày",
+     "giai_thich": "Gian lận hay công bằng, giận dữ hay tha thứ: đó là nơi ta thờ Chúa hay thờ thần khác.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/056.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chúng ta phải chọn lòng tham hay là đức công bình",
+       "sha256": "9168e177cfb124096ebc1567ece326caf3c72b7134a419b52271742b90e4cb63",
+       "bam_dong": "42c4e38a9cec952dadbfbb145b0655c4c2df7ad0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/062.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hoặc trung thành với tình yêu hôn nhân",
+       "sha256": "7ce6169f799ebdfb0b2eea62aff2272d040007836d33a16d3ab4fb63b3a3af4f",
+       "bam_dong": "17408a87e323a5963a5e07370e474f498d4c73b9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân Sikem trả lời sau khi nhớ lại ơn Chúa giải thoát; Phêrô trả lời sau khi đã ở với Thầy.",
+   "su_diep": "Chọn Chúa hôm nay, bằng việc làm hôm nay.",
+   "ap_dung": [
+    "Trong lời nguyện sáng, nói rõ một câu chọn Chúa.",
+    "Xét một chỗ mình đang bắt cá hai tay."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Khi Lời Chúa nghe chói tai",
+   "chu_de": "Điều khó không chỉ là hiểu mà là để Lời ấy đổi cách nghĩ và cách sống.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,61",
+    "doan": "gospel",
+    "trich": "Lời này chói tai quá! Ai nghe được!"
+   },
+   "luan_de": "Nhiều môn đệ bỏ đi vì không chấp nhận. Đức Giêsu không làm lời mình nhẹ đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khó chấp nhận hơn là khó hiểu",
+     "giai_thich": "Lời đòi quy phục và đổi đời nên đụng đến ta.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "không phải là khó hiểu nhưng có nghĩa là khó chấp nhận",
+       "sha256": "1b97859c226bc999abd807396ed44d392ac2a5b32fe3f686572d3b4dfbd01315",
+       "bam_dong": "47ef6902fae0651476216d6995b7e16386680a24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/043.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "đòi hỏi tiêu chuẩn đạo đức cao nhất",
+       "sha256": "0906a5f51f402ebf2d7999f63ed6bef7c75b24e115b9339f5c31af743776507e",
+       "bam_dong": "5e7ff017f0f27efa353318f2a98d63af69ae77fc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cái tôi khép cửa",
+     "giai_thich": "Ai tự xét điều gì Chúa có thể làm thì không còn nghe được điều mới.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/039.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Trí óc họ đóng cửa lại",
+       "sha256": "b28ac897245d2006bf71fd928d6df7f59025ae4801ee848bf8a518acf0d88bec",
+       "bam_dong": "aba6d541882fe12e98ffbe4a2012a1e2420536ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/017.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Người ta dễ dàng chọn lựa theo những gì hợp với ý riêng",
+       "sha256": "caf1b0c57f0406bd1fcbde3e743053e9632f1827ba953f36cc2123b745093c98",
+       "bam_dong": "13b654429ab2cef9e5e9723c24c403a838752c2f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ở lại dù chưa hiểu hết",
+     "giai_thich": "Khiêm tốn tin Thầy trong khi còn tìm hiểu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/057.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Đó là thái độ khiêm nhường nhưng rất hợp lý",
+       "sha256": "7f343356b11ccb0b431b7bec43455f590e3de59a1771f34d5a98815e13fd672e",
+       "bam_dong": "d17b9824a4e3f507d1fcac98d233fac89d8a708b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/037.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Không phải vì ông và các bạn hiểu được lời Thầy Giêsu",
+       "sha256": "8624d6e59db9c757e3b69efa20810edbf0a937b7a97ea3da428d21a0fc8771f4",
+       "bam_dong": "777c4ed4ad144c709a8e883257c691b9f68f2495"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giosuê không che giấu cái giá của việc thờ Chúa; Đức Giêsu cũng vậy.",
+   "su_diep": "Đừng bỏ đi khi Lời làm mình khó chịu; hãy ở lại và hỏi Chúa.",
+   "ap_dung": [
+    "Chọn một lời Tin Mừng mình thường né và cầu nguyện với nó.",
+    "Người giảng nói rõ mà hiền, không lấy sự gay gắt làm trung thành."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thầy mới có lời ban sự sống",
+   "chu_de": "Lời tuyên xưng của Phêrô là cách ta đến với bàn tiệc Thánh Thể.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,69",
+    "doan": "gospel",
+    "trich": "Thầy mới có những lời ban sự sống đời đời"
+   },
+   "luan_de": "Diễn từ Bánh Hằng Sống kết thúc bằng một lời tin. Tin vào Lời Đức Giêsu gồm cả tin vào quà Người hứa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gắn bó với một con người",
+     "giai_thich": "Đức tin trước hết là theo Đức Giêsu, không chỉ đồng ý với mệnh đề.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/046.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tuyên xưng đức tin không phải là gắn bó với những chân lý trừu tượng",
+       "sha256": "5e2c4c2b1c4906601b71a1bef8a12e572cbccda00079b616e9fc16ac18a9f1d1",
+       "bam_dong": "89dc58fdbfc5dc9741252bbf869fa0a3f91b314b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/043.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nó là sự đáp ứng cá nhân",
+       "sha256": "0906a5f51f402ebf2d7999f63ed6bef7c75b24e115b9339f5c31af743776507e",
+       "bam_dong": "2c5d165965fc1f36c2662ab0eb68d075f32e4bf5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin Thánh Thể",
+     "giai_thich": "Mầu nhiệm không giải được bằng lý trí một mình; ta đón nhận vì tin Đấng nói.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/036.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức Kitô làm cho đức tin vào Thánh Thể",
+       "sha256": "900b8f8be459ba5f8279e8a29af24bf1548e360fc13d16392f38c6bd3c865a84",
+       "bam_dong": "3d726c91fd8c0b202b415b6b441374b3a737b8ee"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/042.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mầu nhiệm Thánh Thể là mầu nhiệm mà Chúa Giêsu đích thân dạy dỗ",
+       "sha256": "e7f604b600e50da4d39776938b5a43a706054b9697931ee632ce59ac6b5c6e1a",
+       "bam_dong": "140886363b404fc52afef014fc1255e09d201f78"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ bàn thờ ra đời sống",
+     "giai_thich": "Rước Chúa rồi sống thành lễ vật kéo dài.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/035.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "cuộc sống phải trờ thành thánh lễ",
+       "sha256": "997e7c1416c65cbec686c33e1a4eb146fda3a932d96f3a8eea7840368b73595a",
+       "bam_dong": "6f39a90193c477d8a927f73d6c5b2ba8a548c210"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/029.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Eucharist is the sacrament par excellence",
+       "sha256": "37705ff021f0a5a3b595f1fe37ee60be49d8c639b7d60e1c52aeec8aaa5653f5",
+       "bam_dong": "29cbcfd635de67b4b8bc2332ea24b54d61f293e6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dân ở Sikem nhớ Chúa đã nuôi và giữ họ; chúng ta được nuôi bằng chính Đức Kitô.",
+   "su_diep": "Không ai thay được Đức Giêsu; hãy đến với Người trong Lời và Bánh.",
+   "ap_dung": [
+    "Dọn mình và thinh lặng tạ ơn khi rước lễ.",
+    "Người chưa rước lễ được vẫn được mời đến dự lễ và hiệp thông thiêng liêng."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ở lại qua cơn khủng hoảng",
+   "chu_de": "Trung thành không phải điều đạt một lần; Chúa nâng đỡ người bắt đầu lại.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,68",
+    "doan": "gospel",
+    "trich": "Lạy Thầy, chúng con sẽ đi theo ai?"
+   },
+   "luan_de": "Ngay trong Nhóm Mười Hai cũng có yếu đuối và phản bội. Ở lại là ơn phải xin và quyết định phải làm mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin đi qua đêm tối",
+     "giai_thich": "Lúc không còn thấy an ủi là lúc tình yêu được thử.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/038.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tin tưởng khi thời cơ thuận lợi thì thật dễ dàng",
+       "sha256": "dab92105c5cab25c5f5ea936fc310b32b860dd6083b80851144e718c7e1e0761",
+       "bam_dong": "30560fed61cd6e2ad7c66531fae1ff7aa132275f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/049.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đức tin đích thật được tỏ lộ",
+       "sha256": "6ba9a43962dbf3393a55b01aa679b2036d2e1a531d7274f3a21935d81fdf78a9",
+       "bam_dong": "e06d0def3cc95be9def92f2766e2549b29b78e53"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không ai tự giữ được mình",
+     "giai_thich": "Ơn Cha ban là chỗ tựa, không phải sức riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,66",
+       "doan": "gospel",
+       "trich": "Không ai có thể đến với Ta, nếu không được Cha Ta ban cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/040.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chỉ có ơn Chúa mới có thể giúp ta trung thành",
+       "sha256": "4467ca253bcd7a600e495eebbc8d92f6d66c53f52028065add31db0c68eb179b",
+       "bam_dong": "1e503602123c4af99773a2c50d762385a73d7082"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/044.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "không bao giờ chiếm hữu được sự trung thành",
+       "sha256": "8a62aed612a889922f88e67fe84f75da98fd28bd1362ad94dbaed80412ffdc91",
+       "bam_dong": "e7658f858cd54863f58c13538e8fb993b6120919"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ lấy một sợi dây nhỏ",
+     "giai_thich": "Khi yếu, hãy làm điều mình làm được: một kinh, một Thánh lễ, một lời cầu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/041.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Bạn hãy làm những gì bạn có thể làm được",
+       "sha256": "c6a253f7a95f49100da90c9901f9489fb21692f84d5aae57b7c30d12e2c0289c",
+       "bam_dong": "dff8b1022cac7a1d2d55dda3acc476b7eb014a43"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5210-B/051.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Muốn có đức tin, bạn phải quì gối xuống và cầu nguyện",
+       "sha256": "7ee584f0d6b413edf5d7ff139391c3a0f6a018d8e605de3e7a06829ef5c727f1",
+       "bam_dong": "d1ce72dd4446e69ba263159884bdf1eddfe1d3b7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phêrô nói thay cho người ở lại; Hội Thánh hôm nay được thư Êphêsô gọi là thân thể được Đức Kitô nâng niu.",
+   "su_diep": "Bỏ Người thì đi đâu: hãy bắt đầu lại hôm nay.",
+   "ap_dung": [
+    "Hỏi thăm một người đã xa nhà thờ, không trách móc.",
+    "Ai đang khủng hoảng đức tin được mời nói chuyện với một người hướng dẫn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5210-B/loi-chua.json",
+  "sha256": "74d4ad60619b7a4b3513a5419d7d9be1c74238c16b94811ccbb121468a694b5d",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 49,
+  "so_doc_lap": 43,
+  "van_tay": "cd131238a1b8d3e5cb00596951046fe346b237e6aeef873e8967490d440809cc"
+ },
+ "van_tay_nguon": "52acaf4d4712229cc929168847c9bfa740f3b8f78fd64a7d8fe0865724116151",
+ "ghi_luc": "2026-12-20T08:13:41.707Z"
+}

@@ -1,0 +1,539 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5130-C",
+ "celebrationCode": "5130",
+ "ten_le": "Chúa Nhật XIII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5130-C/068.md",
+   "ly_do": "Trùng 067"
+  },
+  {
+   "duong_dan": "5130-C/071.md",
+   "ly_do": "Trùng 069"
+  },
+  {
+   "duong_dan": "5130-C/080.md",
+   "ly_do": "Trùng 030"
+  },
+  {
+   "duong_dan": "5130-C/036.md",
+   "dong": [
+    22,
+    29
+   ],
+   "ly_do": "Lời nguyện tín hữu, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5130-C/051.md",
+   "dong": [
+    111,
+    117
+   ],
+   "ly_do": "Lời nguyện cho mọi người, không phải bài giảng"
+  },
+  {
+   "duong_dan": "5130-C/057.md",
+   "dong": [
+    34,
+    46
+   ],
+   "ly_do": "Lời nguyện chung, không phải bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Người cương quyết lên Giêrusalem",
+   "chu_de": "Theo Đức Giêsu trên đường tự hiến đòi một quyết định ngay hôm nay",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 51-62",
+    "doan": "gospel",
+    "trich": "Người cương quyết lên đường đi Giêrusalem"
+   },
+   "luan_de": "Thầy đã rắn mặt đi tới, còn ta đang đi về đâu?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con đường đã chọn với trọn ý thức",
+     "giai_thich": "Người biết điều đang chờ và can đảm thắng nỗi sợ để thi hành ý Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 51-62",
+       "doan": "gospel",
+       "trich": "Vì gần tới thời gian Chúa Giêsu phải cất khỏi đời này"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/055.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "bày tỏ một quyết tâm dùng can đảm để vượt qua nỗi sợ hãi",
+       "sha256": "f50167dcea1a546d7c64ee293586612385e20715eca080d0a854febde3ff6221",
+       "bam_dong": "c6ff3353e6a7c0a216354b4bfae1b0aca033e526"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "587",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Môn đệ đi cùng một hành trình",
+     "giai_thich": "Thân phận của trò gắn với thân phận của Thầy: không có gì bảo đảm ngoài Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 51-62",
+       "doan": "gospel",
+       "trich": "Con Người không có chỗ gối đầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/077.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "muốn theo Chúa Giê-su thì phải chấp nhận đồng số phận với Ngài",
+       "sha256": "80fc974978f11c8a7eef4a806a44586d5ff0b0cc136db8ea8c593d49d14dc0d9",
+       "bam_dong": "06f73603edf80b5fe03684a2c06e99ef3779c97a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2052-2055",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ưu tiên khẩn trương của Nước Chúa",
+     "giai_thich": "Bổn phận gia đình không bị coi nhẹ, nhưng khi xung đột thì Nước Chúa đứng trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 51-62",
+       "doan": "gospel",
+       "trich": "phần con, hãy đi rao giảng Nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/001.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Điều kiện thứ hai là phải dành ưu tiên cho bổn phận đối với Nước Thiên Chúa, trên cả những bổn phận đối với thân nhân.",
+       "sha256": "c2adfef4ec456ae4b19f803d9a04eef02cdaca67ee80fafc3bdd48ebe3621580",
+       "bam_dong": "4e04d8a0bac0fc7d45ee15804b09cdde51978734"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1036, 1816",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời mời tôn trọng tự do",
+     "giai_thich": "Chúa đề nghị, không ép buộc; mỗi người tự trả lời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/065.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Đức Giêsu đề nghị, nhưng luôn tôn trọng tự do của từng người.",
+       "sha256": "b171cddd59a2956333b7776b9f8fc6d94a47f9c7be6f200f7cc47996965ebc2d",
+       "bam_dong": "c4fdff0d01f55bb27dcfbe1bf5ee7c2a5f988923"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Êlisê đáp lại tiếng gọi bằng việc bỏ nghề; Phaolô nhắc ta được gọi vào tự do; Tin Mừng cho thấy Đấng đi trước.",
+   "su_diep": "Theo Chúa bắt đầu bằng một bước đi hôm nay, không phải một lời hẹn.",
+   "ap_dung": [
+    "Nêu tên điều đang khiến mình nói \"trước đã\" và cầu nguyện về điều đó.",
+    "Đăng ký một việc phục vụ đã trì hoãn lâu."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Không khiến lửa xuống",
+   "chu_de": "Môn đệ mang tinh thần cứu chữa, không trả đũa",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 51-62",
+    "doan": "gospel",
+    "trich": "Con Người đến, không phải để giết, nhưng để cứu chữa người ta"
+   },
+   "luan_de": "Khi bị từ chối, lòng ta bốc lửa hay biết đi sang làng khác?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nóng giận đội lốt sốt sắng",
+     "giai_thich": "Hai môn đệ muốn dùng quyền của Thầy để trút giận.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 51-62",
+       "doan": "gospel",
+       "trich": "Thầy muốn chúng con khiến lửa bởi trời xuống thiêu huỷ chúng không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Lạm dụng quyền hành : ỷ mình là môn đệ Chúa Giêsu",
+       "sha256": "c2adfef4ec456ae4b19f803d9a04eef02cdaca67ee80fafc3bdd48ebe3621580",
+       "bam_dong": "fa7c15d4e7cf990c0de79a15cc9870212c2bb870"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phe mình không phải là Thiên Chúa",
+     "giai_thich": "Đồng hóa kẻ chống ta với kẻ chống Chúa là cạm bẫy của óc bộ tộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/056.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "ai chống đối ta thì không những là kẻ thù của ta mà còn là kẻ thù của Chúa nữa",
+       "sha256": "bbed2c0d35b61e35b1a0ac4c57e0f15a7efa498c0d2d0bc11d53972e0d758dee",
+       "bam_dong": "ff9d6273c3bef0f023519ee29cc45d36e37ba61f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không trả đũa là sức mạnh",
+     "giai_thich": "Kìm mình đòi can đảm hơn đánh trả, và chỉ điều tốt thắng điều xấu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/051.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Trả thù thì dễ. Không trả thù mới khó",
+       "sha256": "6208e8a3cb76b1bd8782bd6766248caabdcab430b6c58ef5be211d8a26a17b49",
+       "bam_dong": "b191d703e14e6fd3effc1a7425abc4fc8a964859"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bỏ cái tôi tập thể",
+     "giai_thich": "Đề cao nhóm mình khiến người khác khó gặp được Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/052.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "sớm muộn «cái tôi» ấy sẽ quơ lại tất cả những gì nó đã từ bỏ trước đó",
+       "sha256": "61ea3dadec7980c9f310ac2e8d09fe8aa774fcd2b2b0e67d1555b5a88057d8f0",
+       "bam_dong": "22182689c54ad56f54073ab96cc7337971e27251"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gl 5 cảnh báo cắn xé nhau thì huỷ diệt nhau; Chúa Giêsu quở trách tinh thần ấy.",
+   "su_diep": "Tin Mừng chỉ được đón nhận trong tự do.",
+   "ap_dung": [
+    "Hoãn lời đáp một đêm khi đang giận.",
+    "Cầu cho người không đón nhận mình."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đã tra tay vào cày",
+   "chu_de": "Dứt khoát và kiên trì như Êlisê",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 51-62",
+    "doan": "gospel",
+    "trich": "Ai đã tra tay vào cày mà còn ngó lại sau lưng"
+   },
+   "luan_de": "Ta còn giữ con đường nào để quay về khi theo Chúa trở nên khó?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đốt cày, không còn đường lui",
+     "giai_thich": "Êlisê dứt bỏ kế sinh nhai để đi theo trọn vẹn.",
+     "kinh_thanh": [
+      {
+       "ref": "1 V 19, 16b. 19-21",
+       "doan": "firstReading",
+       "trich": "bắt một đôi bò làm thịt, lấy cày làm củi đốt quay thịt cho dân ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Elisha's response is total",
+       "sha256": "eb7c42b75401b95db40526779ad0750738cded4d292278098e512e2425ef39ce",
+       "bam_dong": "3d2b0901d1cda4db03fabf45d3d95512c1c197a8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhìn về phía trước",
+     "giai_thich": "Người cày ngoái lại thì luống cày lệch; lòng chia đôi thì mất sức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/057.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Lòng nhiệt thành của chúng ta sẽ bị chia đi một nửa.",
+       "sha256": "0c713f6d61adeb73f15a8c402a4a83806aa9111b1a935409fd3b05016bd07002",
+       "bam_dong": "b7ed8364d3300e935e147a554c2707ec4ba58386"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn gọi giữa công việc hằng ngày",
+     "giai_thich": "Chúa gọi Êlisê đang cày, gọi ta trong bổn phận đang làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/075-tach-02.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Ơn gọi tiêu biểu của mỗi cá nhân là ở trong bổn phận của mình.",
+       "sha256": "23b62c86c84b5d9567ad22b390833bc669e1aca9ea55c9a954733d8ba803bdbd",
+       "bam_dong": "00b6d871c38775e0add35c49c71ae43b685d494d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bí quyết bền đỗ",
+     "giai_thich": "Gặp Chúa mỗi sáng trong Lời và cầu nguyện nuôi lòng trung thành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/008.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "bởi vì anh tìm gặp Đức Kitô mỗi buổi sáng trong giờ cầu nguyện",
+       "sha256": "7aa7b831293043a3087fd8528a997fa3dd01aa59f65b85d8fa8fa0afc8ac00e2",
+       "bam_dong": "9c9c58053ba1eda17395ea886d328524f0f87299"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Trung thành qua năm tháng",
+     "giai_thich": "Khởi đầu dễ, đi đến cùng cần ơn Chúa trợ giúp.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/058.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Trung thành không phải con đường dễ dàng.",
+       "sha256": "de2a039a4596f8505a4114a5095a640fd40e867528621a2dfba0d765f67fb52d",
+       "bam_dong": "da6edadec20c2ae9c3cdca5a08bb731d1b64f19d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca Tv 15: Chúa là phần gia nghiệp; ai có Chúa làm gia nghiệp thì dám buông cày.",
+   "su_diep": "Cái cày phía trước đáng hơn điều bỏ lại phía sau.",
+   "ap_dung": [
+    "Mỗi sáng đọc Tin Mừng mười phút.",
+    "Làm lại một cam kết đang nguội lạnh."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Được gọi để tự do",
+   "chu_de": "Tự do của Đức Kitô được sống bằng yêu thương phục vụ",
+   "loi_chua_nen": {
+    "ref": "Gl 4, 31b – 5, 1. 13-18",
+    "doan": "secondReading",
+    "trich": "anh em hãy lấy bác ái của Thánh Thần mà phục vụ lẫn nhau"
+   },
+   "luan_de": "Tự do để làm gì nếu cuối cùng chỉ phục vụ mình?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức Kitô giải thoát ta",
+     "giai_thich": "Tự do là quà tặng cần đứng vững mà giữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 5, 1",
+       "doan": "secondReading",
+       "trich": "chính để chúng ta được tự do mà Ðức Kitô đã giải thoát chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/073.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "this freedom must be understood within the context of mutual charity",
+       "sha256": "0088c7a056b5c9d373ed6559f775ec5c54f91791a199da43daca640130c7d7b1",
+       "bam_dong": "dcdf25cc05d72754f67b8f7e737f80180510d8de"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thần Khí dẫn từ bên trong",
+     "giai_thich": "Người Kitô hữu không buông tuồng vì được Thần Khí hướng dẫn bằng đức mến.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 4, 31b – 5, 1. 13-18",
+       "doan": "secondReading",
+       "trich": "Anh em hãy sống theo thần trí"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/069.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he is nevertheless guided by the Spirit",
+       "sha256": "ab41e2413e6c11d6750f3b4c24aeb73968352cbe2adc766f642c7cb24d7dd722",
+       "bam_dong": "34af340390868e5c8f4c12e9d4eefaa87152891a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biến đổi là chặng đường dài",
+     "giai_thich": "Cuộc giằng co giữa Thần Khí và nếp cũ kéo dài; đừng nản.",
+     "kinh_thanh": [
+      {
+       "ref": "Gl 4, 31b – 5, 1. 13-18",
+       "doan": "secondReading",
+       "trich": "đam mê xác thịt thì chống thần trí"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/069.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Taking on the life of the Spirit, or conversion, is a gradual process",
+       "sha256": "ab41e2413e6c11d6750f3b4c24aeb73968352cbe2adc766f642c7cb24d7dd722",
+       "bam_dong": "292e8b47d553880842e4cc0c7d3ae2923ea09085"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tự do để phục vụ",
+     "giai_thich": "Ai thoát khỏi ràng buộc riêng mới rảnh tay cho anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5130-C/075.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chỉ có con người tự do mới có một tinh thần siêu thoát",
+       "sha256": "bd6847f49c9d242efd5bb542d6949b798066fc8ddbc30f68666100e7cc62fe8e",
+       "bam_dong": "96541dfed74859c297d490bc98150a6f07cc537a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người cương quyết lên Giêrusalem là Đấng tự do nhất; Người không oán dân làng đã xua đuổi.",
+   "su_diep": "Tự do đích thực là dám yêu.",
+   "ap_dung": [
+    "Chọn một thói quen đang trói mình và bớt một phần trong tuần.",
+    "Phục vụ một người mà không đợi cảm ơn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5130-C/loi-chua.json",
+  "sha256": "0bf61eaa2965db3f85408368ae07b37bf6f3703ec7c212b4144c48dd71ca4a8e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 41,
+  "so_doc_lap": 38,
+  "van_tay": "95edbc6d02808ad548a909f23ad543156a23e810aa3d793bc3543130ad7f3f43"
+ },
+ "van_tay_nguon": "d22371c4c98d59b9354a27d03d826877a7e785e64f0214552c8208b5cc35b888",
+ "ghi_luc": "2026-12-29T02:03:13.314Z"
+}

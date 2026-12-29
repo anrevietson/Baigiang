@@ -1,0 +1,710 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5345-I-II",
+ "celebrationCode": "5345",
+ "ten_le": "Thứ Sáu tuần XXXIV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Chuyện kể không dùng làm nguồn. Phần chú giải tiếng Anh ngắn chỉ dùng khi bổ sung."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5345-I-II/001.md",
+   "ly_do": "Ý đã có ở các bài khác"
+  },
+  {
+   "duong_dan": "5345-I-II/007.md",
+   "dong": [
+    14,
+    16
+   ],
+   "ly_do": "Dụ ngôn nhà thám hiểm"
+  },
+  {
+   "duong_dan": "5345-I-II/043.md",
+   "dong": [
+    16,
+    17
+   ],
+   "ly_do": "Dụ ngôn nhà thám hiểm"
+  },
+  {
+   "duong_dan": "5345-I-II/043.md",
+   "dong": [
+    21,
+    25
+   ],
+   "ly_do": "Chuyện Tây Du Ký"
+  },
+  {
+   "duong_dan": "5345-I-II/044.md",
+   "dong": [
+    12,
+    33
+   ],
+   "ly_do": "Trùng bài 005"
+  },
+  {
+   "duong_dan": "5345-I-II/044.md",
+   "dong": [
+    37,
+    73
+   ],
+   "ly_do": "Bài của ngày hôm sau"
+  },
+  {
+   "duong_dan": "5345-I-II/025.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/027.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/029.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/030.md",
+   "ly_do": "Chú giải ngắn, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/045.md",
+   "ly_do": "Chú giải ngắn Kh, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/047.md",
+   "ly_do": "Chú giải ngắn Kh, ý đã có"
+  },
+  {
+   "duong_dan": "5345-I-II/048.md",
+   "ly_do": "Chú giải ngắn Kh, ý đã có"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đọc dấu chỉ thời đại: nhận ra Chúa trong biến cố",
+   "chu_de": "Như thấy cây vả đâm chồi biết mùa hè gần, ta đọc dấu chỉ để biết Nước Thiên Chúa gần đến.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,31",
+    "doan": "gospel",
+    "trich": "khi các con xem thấy những sự đó xảy ra, thì hãy biết rằng nước Thiên Chúa đã gần đến"
+   },
+   "luan_de": "Mỗi biến cố là tiếng gọi của Chúa; dấu chỉ chỉ đáng sợ với người thiếu tin yêu và là lời mời hoán cải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu chỉ không đáng sợ với người tin",
+     "giai_thich": "Nước Thiên Chúa là nước của yêu thương, nên dấu chỉ chỉ đáng sợ với người thiếu tin yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,29",
+       "doan": "gospel",
+       "trich": "Các con hãy xem cây vả và mọi thứ cây cối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Những dấu chỉ dễ sợ kia chỉ đáng sợ với những ai thiếu tin yêu mà thôi",
+       "sha256": "8f95ec3efa61832b325ad7345e8f46ec29f66929c91d2cdf8a9a06a731c6a5f4",
+       "bam_dong": "f5447f199755961d8c7fc6d1b3a9386608a98276"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Biến cố là tiếng gọi",
+     "giai_thich": "Mỗi biến cố ẩn chứa tiếng gọi của Chúa, nên cả khi thất bại khổ đau ta vẫn tin Ngài yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "mỗi biến cố xẩy đến đều ẩn chứa một tiếng gọi của Ngài",
+       "sha256": "62e82c7ad1acb4d7ab5a16e73c368ca9fc557fe43c6f783482e7e159ea513e98",
+       "bam_dong": "34ee11d75f01b295e3784cd655b6a06ce28dd984"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa nói bằng hai cách",
+     "giai_thich": "Thiên Chúa nói qua Kinh Thánh và qua biến cố hằng ngày; ta dễ nhận cách thứ nhất, ít nhận cách thứ hai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Theo cha Lausade, Thiên Chúa nói với chúng ta bằng hai cách",
+       "sha256": "1909ca1ef9dfe8449d387b7f8cad89b7f5bd8decd697ef99ff8827fa111a8fc6",
+       "bam_dong": "55c90d0fbccb34d07d052bc3c160059b770d3caa"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Dấu chỉ mời hoán cải",
+     "giai_thich": "Những tệ trạng thế giới là lời mời hoán cải tâm thức, tư tưởng và lối sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đó là lời mời gọi hoán cải, thay đổi tâm thức, tư tưởng và lối sống",
+       "sha256": "31b70570766ababb844f9bc437fe56d13b601eed0902bb6cd30883ae12357b28",
+       "bam_dong": "b0f1ad19467b0274d302a1e2a1b042ac0fb2764f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nước Chúa đã đến trong Đức Kitô",
+     "giai_thich": "Chú giải: Nước Chúa đã đến trong đời sống, cái chết và phục sinh của Đức Kitô; phần trọn vẹn còn ở tương lai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We know, however, that God's kingdom has come in one sense in the life, death and resurrection of Christ",
+       "sha256": "f10b2e34e1065966ca54d1278ca54ab58a0ce732756a4d2bec3e5ddb8640fa8b",
+       "bam_dong": "445dca6ae40500c83676a6a3542bafcbb3d6b4a2"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,29-31, chung cho năm I và II.",
+   "su_diep": "Đọc dấu chỉ bằng đức tin.",
+   "ap_dung": [
+    "Nhìn lại một biến cố gần đây và hỏi Chúa muốn nói gì qua đó."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đứng thẳng, ngẩng đầu: hy vọng và tin tưởng",
+   "chu_de": "Khi các biến cố xảy ra, người tin được mời ngẩng đầu vì ơn giải thoát gần đến.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,31",
+    "doan": "gospel",
+    "trich": "khi các con xem thấy những sự đó xảy ra, thì hãy biết rằng nước Thiên Chúa đã gần đến"
+   },
+   "luan_de": "Điều người tin cần là hy vọng và tin tưởng Thiên Chúa không thất bại; thời cuối là lúc hân hoan.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khởi đầu cứu độ",
+     "giai_thich": "Điều tưởng như tàn phá và kết án thì với người tin lại là khởi đầu cứu độ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Đối với nhiều người, sự việc xuất hiện như một cuộc tàn phá, một kết án khủng khiếp, thì trái lại, đối với những kẻ tin, phải là khởi đầu cho công cuộc cứu độ",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "b2c93a4393aba557d24fd3fdb0ad16f71bf86e9f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giờ giải thoát đã gần",
+     "giai_thich": "Mùa hè đã tới: giờ giải thoát của ta đã đến gần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        126,
+        126
+       ],
+       "trich": "bởi vì giờ giải thoát của bạn đã đến gần",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "753ef8d9ac90fc7fda4a14e367b7c622a7c02a70"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thái độ thứ nhất: hy vọng",
+     "giai_thich": "Trước lời loan báo cánh chung, thái độ đầu tiên là hy vọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        138,
+        138
+       ],
+       "trich": "Thái độ đầu tiên trước những lời loan báo cánh chung, là Hy vọng",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "4005a88b885d46948245eab58b0471ca96b15adc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thái độ thứ hai: tin tưởng",
+     "giai_thich": "Tin Thiên Chúa không thể thất bại và Lời Người bền vững.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,33",
+       "doan": "gospel",
+       "trich": "nhưng lời Thầy nói sẽ chẳng qua đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        142,
+        142
+       ],
+       "trich": "Tin rằng Thiên Chúa không có thể thất bại, và Lời Người bền vững, không mỏng dòn, không suy giảm",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "8372a0d27b2d707d133ed725630287ac137c8172"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thời cuối là hân hoan",
+     "giai_thich": "Sự rùng rợn của thời cuối không còn là phần của người được Chúa yêu thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/009.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Nhưng sự rùng rợn và khủng khiếp của thời cuối hết không còn là phần của họ nữa",
+       "sha256": "0cb9425e85dc05bff6ee9bfb8d1689469f3ea78f9e5dedb7ba29cbb223a891f2",
+       "bam_dong": "6adee81e0fe684930551cf07469ee2a54cb981f9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,28-33.",
+   "su_diep": "Ngẩng đầu lên, vì ơn cứu độ gần rồi.",
+   "ap_dung": [
+    "Trước một khó khăn, thầm nhắc mình: Chúa không thất bại."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Bài học cây vả: lời Chúa không qua đi",
+   "chu_de": "Chúa dạy bằng hình ảnh cây vả quen thuộc: Lời Ngài vững hơn trời đất.",
+   "loi_chua_nen": {
+    "ref": "Lc 21,33",
+    "doan": "gospel",
+    "trich": "nhưng lời Thầy nói sẽ chẳng qua đâu"
+   },
+   "luan_de": "Chúa dạy bằng hình ảnh gần gũi; mùa xuân Nước Trời đã mở ra, và ta đón Lời cùng Mình Thánh Chúa với lòng tin.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dạy bằng ví dụ quen thuộc",
+     "giai_thich": "Chúa dùng hình ảnh quen thuộc, người giảng nên noi gương Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,29",
+       "doan": "gospel",
+       "trich": "Các con hãy xem cây vả và mọi thứ cây cối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/004.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Để diễn tả chân lý cho người nghe dễ hiểu, người ta thường dùng những ví dụ",
+       "sha256": "18a5c8aa703e61ad00ff4ebaa50d6ab68b988ef9bcba5094c0898934ef40aa31",
+       "bam_dong": "5166a17e0b15419ac5d302f45b02f50ba3c06a91"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mùa xuân Nước Trời",
+     "giai_thich": "Chúa đến trần gian là mùa xuân Nước Trời, báo hiệu mùa gặt cánh chung; ta sống tư thế đứng thẳng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/004.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "sự kiện Chúa Giê-su đến trần gian khởi đầu cho việc cứu chuộc, và đó là mùa Xuân Nước Trời",
+       "sha256": "18a5c8aa703e61ad00ff4ebaa50d6ab68b988ef9bcba5094c0898934ef40aa31",
+       "bam_dong": "d1e5ccf613e10c3321feea3f9ca38bbf13deb868"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lòng tin khi rước lễ",
+     "giai_thich": "Ý thức bằng lòng tin khi chịu lễ để sống sự sống của Chúa mỗi ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/004.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Hãy ý thức bằng lòng tin khi chịu lễ để xứng đáng đón nhận Chúa ngự vào lòng",
+       "sha256": "18a5c8aa703e61ad00ff4ebaa50d6ab68b988ef9bcba5094c0898934ef40aa31",
+       "bam_dong": "74ab1f77cefbf68e156914fbf7b73be5d847a314"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời Chúa xác thực",
+     "giai_thich": "Chúa khẳng định lời Ngài xác thực để ta thực hành trong đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/004.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Chúa khẳng định về tính xác thực những lời Chúa nói",
+       "sha256": "18a5c8aa703e61ad00ff4ebaa50d6ab68b988ef9bcba5094c0898934ef40aa31",
+       "bam_dong": "3682b538ee280a3f02736d9560a38784e531cbb7"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ta qua đi, Lời Chúa ở lại",
+     "giai_thich": "Ta sẽ qua đi nhưng lời Chúa không qua; hãy lắng nghe để được sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 21,33",
+       "doan": "gospel",
+       "trich": "nhưng lời Thầy nói sẽ chẳng qua đâu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Điều cần thiết phải nhớ là chúng ta sẽ qua đi, nhưng lời Chúa nói không bao giờ qua đi",
+       "sha256": "591cba19620826ccd27ba45031a725169121918689a93896421636880ddecfd4",
+       "bam_dong": "472a71de33669203de670bec9a1e596496af1bc4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 21,29-33.",
+   "su_diep": "Giữ Lời Chúa vì Lời không qua đi.",
+   "ap_dung": [
+    "Đọc một đoạn Lời Chúa trước khi ngủ và chọn một câu để giữ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Con Người đến trên mây (Đn 7,2-14)",
+   "chu_de": "Bốn con thú dấy lên, rồi Con Người được trao vương quốc không bao giờ bị phá huỷ.",
+   "loi_chua_nen": {
+    "ref": "Đn 7,13",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Trong một thị kiến ban đêm, tôi ngắm nhìn, và đây tôi nhìn thấy Con Người đến trong đám mây trên trời"
+   },
+   "luan_de": "Những hình ảnh thú dữ nói về các đế quốc vô nhân; Thiên Chúa phán xét lịch sử và Con Người mang lại niềm cậy trông.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng coi hình ảnh là ấu trĩ",
+     "giai_thich": "Các hình ảnh chứa một triết học lịch sử: các đế quốc vô thần kế tiếp nhau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Đừng vội bỏ qua những hình ảnh này, coi chúng là ấu trĩ",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "e9cf96985f041e6d88b48218d0d33d4fd91b9269"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa Giêsu nhận mình là Con Người",
+     "giai_thich": "Trước tòa Caipha, Chúa Giêsu áp dụng bản văn này cho mình nên bị kết án.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "đã áp dụng cho mình bản văn này",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "69cb9ca598be3061a9334a97d7ddc8de0ea56cf7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa phán xét lịch sử",
+     "giai_thich": "Đaniel báo trước kết cuộc các vương quốc trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Đn 7,13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Trong một thị kiến ban đêm, tôi ngắm nhìn, và đây tôi nhìn thấy Con Người đến trong đám mây trên trời"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Đây là cuộc Thiên Chúa phán xét lịch sử",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "483b4b808282c046c61e4ee84d7c48ac7465c2ab"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Niềm cậy trông đích thực",
+     "giai_thich": "Niềm cậy trông không chỉ là giải phóng chính trị mà là giải phóng nội tâm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "Đây là niềm cậy trông đích thực",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "5750dbbd6015f2602107343ea570bc6234c51271"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thủ lãnh dân chư thánh",
+     "giai_thich": "Con Người là thủ lãnh của dân chư thánh, được trao vương quyền.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "CON NGƯỜI là thủ lãnh của dân chư thánh",
+       "sha256": "0cb9425e85dc05bff6ee9bfb8d1689469f3ea78f9e5dedb7ba29cbb223a891f2",
+       "bam_dong": "f1d0cfd01914e352b98b77d5df2ea20bf4d210a2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Đn 7,2-14); bài 005 và 009 nối bài đọc I với Tin Mừng.",
+   "su_diep": "Con Người là niềm hy vọng.",
+   "ap_dung": [
+    "Cầu nguyện cho những nơi còn bị áp bức."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Phán xét và trời mới đất mới (Kh 20,1–21,2)",
+   "chu_de": "Tòa lớn trắng tinh, sách sự sống và thành thánh Giêrusalem mới như tân nương.",
+   "loi_chua_nen": {
+    "ref": "Kh 20,11",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Tôi lại thấy một toà lớn trắng tinh và vị đang ngự trên toà ấy"
+   },
+   "luan_de": "Phán xét là thật vì đời sống không phải trò đùa; kết cuộc là trời mới đất mới, nhân loại như tân nương của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cuộc đời không là trò đùa",
+     "giai_thich": "Quang cảnh tòa án cho thấy đời người nghiêm túc: Thiên Chúa trao trách vụ cho từng người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đời sống nhân loại không phải là một trò đùa, làm cách giả vờ",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "3dba7a4bde791e96d13fdc9b29a9410bce1d85c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta đang thiết lập phán xét",
+     "giai_thich": "Hôm nay ta đang thiết lập phán xét bằng đời sống và quyết định của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "hôm NAY, trong giờ phút này, ta đang thiết lập sự phán xét",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "97a2a95b032b95e6e3d6110fd0ae9d2ad74364cf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Một cuộc tạo thành mới",
+     "giai_thich": "Thiên Chúa chuẩn bị trời mới đất mới, nhân loại tiến đến tuổi tươi trẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Thiên Chúa chuẩn bị một trời mới, đất mới, một cuộc tạo thành mới",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "e41018fae318397a277d6f6deaf5d137fada265a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhân loại như tân nương",
+     "giai_thich": "Hình ảnh đẹp nhất: nhân loại mới như tân nương của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Nhân loại mới như một tân nương cho Thiên Chúa",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "ed51e7851c443002b07ba2d9133cd07453496b9c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khải huyền là mạc khải",
+     "giai_thich": "Khải huyền không phải tai ương mà là mạc khải về cách Thiên Chúa nhìn ngày cuối.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5345-I-II/005.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Không, Khải huyền không đồng nghĩa với tai ương thảm họa",
+       "sha256": "ddf7f567895f59f96746c99f13ee935d00876124a9acac1ce4359f15321fbfbd",
+       "bam_dong": "24f3eed4cbf83a7bab4eb6665bd8e6b288bd1a51"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Kh 20,1–21,2); bài 005 là Quesson cho cả hai bài đọc.",
+   "su_diep": "Một trời mới đất mới đang đợi.",
+   "ap_dung": [
+    "Sống hôm nay như đang viết vào cuốn sách sự sống."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5345-I-II/loi-chua.json",
+  "sha256": "20e6bfb87adac068491a8c837df2872ef6f42e0743dd0bf78bb30f2acd3e620f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 19,
+  "van_tay": "5c4a080c43440a0dad3087183906e1bc92ad378a030ac90a0df4ece96a6bbc2f"
+ },
+ "van_tay_nguon": "f4ab81309b4e46627781d60631f37d34f44d375449cd2b61fa7812382ec2f6d8",
+ "ghi_luc": "2026-12-21T02:53:16.013Z"
+}

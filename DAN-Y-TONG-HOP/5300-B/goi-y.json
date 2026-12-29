@@ -1,0 +1,744 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5300-B",
+ "celebrationCode": "5300",
+ "ten_le": "Chúa Nhật XXX Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-22",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục 5300-B và bộ Lời Chúa năm B của catholic-cal-vn (Gr 31,7-9; Tv 125; Dt 5,1-6; Mc 10,46-52). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Thirtieth Sunday in Ordinary Time. Các dữ kiện, giai thoại và nhân vật trong bài giảng chỉ được dẫn lại kèm nguồn, không khẳng định đã kiểm chứng. Bỏ các bản trùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5300-B/003.md",
+   "ly_do": "Trùng 80% với 074.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/004.md",
+   "ly_do": "Trùng 90% với 046.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/005.md",
+   "ly_do": "Trùng 97% với 014.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/017.md",
+   "ly_do": "Trùng 95% với 022.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/018.md",
+   "ly_do": "Trùng 97% với 025.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/050.md",
+   "ly_do": "Trùng 99% với 014.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/054.md",
+   "ly_do": "Trùng 94% với 014.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/055.md",
+   "ly_do": "Trùng 92% với 014.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/058.md",
+   "ly_do": "Trùng 86% với 046.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/060.md",
+   "ly_do": "Trùng 90% với 045.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/070.md",
+   "ly_do": "Trùng 92% với 014.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/077.md",
+   "ly_do": "Trùng 88% với 026.md, trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/069.md",
+   "ly_do": "Bản chép lại bài 056.md (trùng 68%), trích bản chính."
+  },
+  {
+   "duong_dan": "5300-B/041.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5300-B/043.md",
+   "ly_do": "Dẫn lễ và lời nguyện tín hữu bằng tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5300-B/061.md",
+   "ly_do": "Bàn việc canh giữ con mắt, lệch trọng tâm Tin Mừng ngày."
+  },
+  {
+   "duong_dan": "5300-B/073.md",
+   "ly_do": "Chỉ một câu tóm tắt bài đọc I bằng tiếng Anh."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Dấu chỉ của Đấng Thiên Sai, đức tin là ơn Chúa và lòng tin tưởng khi cầu nguyện",
+   "chu_de": "Phụ lục I Kim Chỉ Nam gợi ba chủ đề cho Chúa nhật XXX: Chúa Giêsu làm các dấu chỉ thiên sai, đức tin là một ơn Chúa ban, và lòng tin tưởng của người con khi cầu nguyện. Bài đọc I báo tin Chúa dẫn cả kẻ mù què về, thư Do Thái nói về Thượng Tế biết cảm thông, Tin Mừng kể người mù Bartimê được chữa nhờ đức tin.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,52",
+    "doan": "gospel",
+    "trich": "đức tin của anh đã chữa anh"
+   },
+   "luan_de": "Chúa không chỉ chữa đôi mắt của Bartimê, nhưng làm cho anh thấy Người là Đấng Thiên Sai. Đức tin ấy là ơn Chúa ban, và nó lớn lên khi ta dám tin tưởng kêu xin như con cái với Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa dẫn cả kẻ đui mù về với Người",
+     "giai_thich": "Ngôn sứ Giêrêmia báo tin Chúa quy tụ dân lưu đày, trong đó có cả kẻ đui mù và què quặt. Một bài giảng nhìn người mù thành Giêricô như hình ảnh phần còn lại của Israel được Chúa cứu. Việc Chúa chữa người mù vì thế là dấu chỉ Đấng Thiên Sai đang thực hiện lời đã hứa.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 31,8",
+       "doan": "firstReading",
+       "trich": "trong bọn chúng sẽ có kẻ đui mù, què quặt"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/072.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Hãy reo mừng, hãy hoan hô, hãy ca tụng vì Chúa đã cứu dân Người",
+       "sha256": "d23902c32a0329cbb26620446a20838c33a47b8cb4844d96711425564d779f6a",
+       "bam_dong": "dbf9a76872a66669a30df6a2f783d37359fc01a5"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "547-550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vị Thượng Tế biết cảm thông yếu đuối",
+     "giai_thich": "Thư Do Thái cho biết Thượng Tế của ta thông cảm với kẻ lầm lạc vì chính Người đã chịu thử thách. Bài suy niệm cho thấy Đức Kitô đã quan tâm đến người cùng khổ, nên ta có thể đến với Người mà không sợ.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 5,2",
+       "doan": "secondReading",
+       "trich": "Người có thể thông cảm với những kẻ mê muội và lầm lạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/076.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Vị ấy có khả năng cảm thông với những kẻ ngu muội và những kẻ lầm lạc",
+       "sha256": "9357595907a3973bb8f6ac373ed68ff4a5214421c3b360bee35dd1b1768de7d4",
+       "bam_dong": "56d158239719ba88b6b52757f1b8a889fcd9a9a9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin kéo lòng thương xót của Chúa",
+     "giai_thich": "Giữa đám đông chỉ có anh ăn mày tin Đức Giêsu là Đấng Thiên Sai. Bài giảng nói chính đức tin hiếm có ấy đã kéo lòng thương xót của Chúa. Đức tin là ơn ta nhận lãnh, và ta xin cho đức tin lớn lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đức tin của anh đã chữa anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/075.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chính đức tin hiếm có này đã lôi kéo được lòng thương xót của đức Giêsu",
+       "sha256": "a3027e3af16e271dcdd3e144699e2d04f9117dfba681d3cdd9df560c6159b348",
+       "bam_dong": "3a80f71ad7def0fe26329916328a2c5552c84427"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1814-1816",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin tưởng kêu xin như con với Cha",
+     "giai_thich": "Bài giảng nhắc rằng Chúa là Cha nhân từ nên mọi lời cầu xin, dù được hay chưa được, đều nằm trong tình thương của Người. Bartimê dạy ta kêu xin với lòng tin của người con.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,47",
+       "doan": "gospel",
+       "trich": "xin thương xót tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/062.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thiên Chúa là Cha nhân từ luôn yêu thương chúng ta",
+       "sha256": "416b4faaae7fc8c8446fa330cd256cab9a71c320b770896c64137064cc0bdfd9",
+       "bam_dong": "4cd09a1cf57ef621dd77f40fcf3221fb38bedc59"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2734-2737",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Gr 31,7-9) hứa dẫn về cả kẻ mù què; Đáp ca (Tv 125) hát niềm vui sau lưu đày; Bài đọc II (Dt 5,1-6) nói về Thượng Tế biết cảm thông; Tin Mừng (Mc 10,46-52) kể Bartimê được chữa nhờ đức tin. Đây là gợi ý theo Phụ lục I Kim Chỉ Nam, không phải dàn ý chính thức.",
+   "su_diep": "Chúa Giêsu là Đấng Thiên Sai biết cảm thông; đức tin là ơn Người ban và lớn lên trong lời kêu xin tin tưởng.",
+   "ap_dung": [
+    "Đọc lại Mc 10,46-52 và thưa với Chúa điều mình cần được thấy.",
+    "Xin Chúa thêm đức tin, rồi kêu xin Người như con cái với Cha."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý theo Phụ lục I Kim Chỉ Nam; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Càng bị ngăn cản, anh càng kêu to hơn",
+   "chu_de": "Bartimê kêu xin Chúa thương xót, bị nhiều người mắng bảo im đi nhưng anh càng kêu to hơn. Khi Chúa dừng lại, chính những người ấy đổi giọng bảo anh yên tâm đứng dậy. Câu chuyện hỏi ta: ta là rào cản hay là người dẫn người khác đến với Chúa?",
+   "loi_chua_nen": {
+    "ref": "Mc 10,48",
+    "doan": "gospel",
+    "trich": "Và nhiều người mắng anh bảo im đi, nhưng anh càng kêu to hơn"
+   },
+   "luan_de": "Tiếng kêu của người nghèo thường bị bịt lại. Bartimê không chịu im, và Chúa dừng lại nghe. Ta được mời đừng làm rào cản mà làm người chuyển lời Chúa gọi: hãy vững tâm, đứng dậy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sức mạnh của người nghèo nằm ở tiếng kêu",
+     "giai_thich": "Anh mù không có gì ngoài tiếng kêu. Bài suy niệm nói đó là tiếng kêu thống thiết của người đau khổ nhưng đầy tin tưởng và hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,47",
+       "doan": "gospel",
+       "trich": "xin thương xót tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/048.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tất cả sức mạnh của anh nằm ở tiếng kêu",
+       "sha256": "582604f2a2e6bf914370768f195db9f0f46d63aedb731e8922d898e81268332d",
+       "bam_dong": "7e9ebe49cb1e090f33311173b2be82c65ad2fe18"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Những người trở thành rào cản",
+     "giai_thich": "Đáng lẽ đám đông phải dẫn anh đến với Chúa, nhưng họ lại bảo anh im. Một bài giảng mời ta xét xem lời nói và cách sống của mình có chặn người khác đến với Chúa không.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,48",
+       "doan": "gospel",
+       "trich": "Và nhiều người mắng anh bảo im đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/047.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Đáng lẽ họ phải nắm lấy tay anh mà dẫn tới Chúa, thì họ lại túm cổ, lôi anh ra xa Ngài",
+       "sha256": "f1ea44b396b7216bdaf6dfdfccb30c78ac73bdf42d188b2c0ce11ef263a85bf9",
+       "bam_dong": "90d6e63823f75926ef4740ee75c687c691cca054"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa dừng lại và nhờ Giáo Hội chuyển lời gọi",
+     "giai_thich": "Chúa không tự đi gọi mà sai những người quanh Người chuyển lời. Bài giảng nhắc Giáo Hội là chính chúng ta, và ta được mời chuyển lời Chúa gọi đến người nghèo, người bệnh và kẻ tội lỗi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,49",
+       "doan": "gospel",
+       "trich": "Hãy vững tâm đứng dậy, Người gọi anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/051.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Đức Kitô nói với nhân loại qua trung gian Giáo Hội của Người",
+       "sha256": "50e3e99250c263c445328797e79835299200fc6f315a4f110e298170a29937db",
+       "bam_dong": "2ce0911ce293a08c583c868af6abb57a68a32242"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúng ta là loại trung gian nào?",
+     "giai_thich": "Khi Chúa dừng lại, những người vừa quát nạt đã đổi giọng. Tài liệu đọc thêm hỏi ta thuộc loại trung gian nào: người bịt miệng hay người nói với kẻ khác rằng Chúa đang gọi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,49",
+       "doan": "gospel",
+       "trich": "Hãy vững tâm đứng dậy, Người gọi anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/074.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Chúng ta thường không nghe ai, lại còn bắt người ta im đi nữa",
+       "sha256": "564bdbbb75a1c815bb82a11c9dcddda5b17f70f90185a1a4024b17b7b24e5adf",
+       "bam_dong": "052c90522f71da0741c6a22f36b78160b9ec1daa"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,46-52) kể đám đông bảo Bartimê im rồi đổi giọng khi Chúa gọi; Bài đọc I (Gr 31,7-9) cho thấy Chúa nghe tiếng kêu của dân lưu đày; Đáp ca (Tv 125) hát niềm vui của người gieo trong lệ sầu.",
+   "su_diep": "Đừng im khi cần kêu xin, và đừng làm người bịt miệng kẻ khác kêu xin.",
+   "ap_dung": [
+    "Nhớ một người đang kêu mà không ai nghe, và tìm cách đưa họ đến gần Chúa.",
+    "Khi bị bảo im trong cầu nguyện hay việc tốt, kiên trì thưa với Chúa như Bartimê."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5300-B."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Mù mà thấy, sáng mà mù",
+   "chu_de": "Giữa đám đông sáng mắt, chỉ người ăn xin mù gọi Chúa Giêsu là Con Vua Đavít. Các bài giảng so sánh người mù thật với người tưởng mình thấy, và hỏi ta đang thấy hay đang mù trước Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,51",
+    "doan": "gospel",
+    "trich": "Lạy Thầy, xin cho tôi được thấy"
+   },
+   "luan_de": "Có thứ mù nơi đôi mắt và có thứ mù nơi lòng tin. Bartimê mù mắt nhưng thấy Chúa bằng đức tin, trong khi nhiều người sáng mắt vẫn chưa thấy. Ta cần xin được thấy như anh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Anh mù thấy điều người sáng mắt không thấy",
+     "giai_thich": "Đám đông chỉ biết có Đức Giêsu. Bartimê gọi Người là Con Vua Đavít, là Đấng Mêsia. Bài giảng nhận xét chính anh mới là người thấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,47",
+       "doan": "gospel",
+       "trich": "xin thương xót tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/053.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Anh thấy Đức Giêsu là Con Vua Đavít, là Đấng Messia",
+       "sha256": "9f244458bd7ff7455ac11d3dcae76f12bd5fc88b9ab295e1ef16d35ae20ff3ae",
+       "bam_dong": "3f33a2dfdc0f51cb19de71d747d2fd0d827eed72"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người cầm đèn tắt mà tưởng mình thấy",
+     "giai_thich": "Câu chuyện người mù cầm đèn cho thấy ta dễ tưởng mình thấy rõ trong khi đèn đã tắt. Ta cần ơn Chúa để biết mình đang mù ở đâu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,51",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin cho tôi được thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/064.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Con người thường tưởng mình thấy nhiều chuyện, nhưng lại quên hay cố ý quên nhiều cái mình không thấy",
+       "sha256": "2912cf5ae75550d2a9d56832b28103fd29dfed3b8b49dfeea335ce4028612051",
+       "bam_dong": "47605314c2f945d9380a795eec3d7fec2793563d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vô tín là bóng tối xấu hơn",
+     "giai_thich": "Bài giảng nói có một bóng tối còn xấu hơn bóng tối của Bartimê. Ánh sáng thể chất là quà tặng, nhưng ánh sáng đức tin còn lớn hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đức tin của anh đã chữa anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/065.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Có một bóng tối xấu hơn bóng tối của Báctimê, bóng tối của sự vô tín",
+       "sha256": "668d05924d76268f4a50417a2472ce95304ee5906e7b9ccb36d70eba01dccabe",
+       "bam_dong": "dd02cedce4257a57bb4027d74bdd2b25c8e2be94"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mắt anh mù nhưng đức tin của anh sáng",
+     "giai_thich": "Tác giả cho rằng người đi đón Chúa hôm ấy đều sáng mắt nhưng không ai có ánh sáng đức tin, trừ anh mù. Ta cầu xin để đức tin soi sáng những góc tối của mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "Tức thì anh ta thấy được và đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/049.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Mắt anh mù nhưng đức tin của anh sáng",
+       "sha256": "e9bf5bad66c223751a5c7e0b33340d964658f1f694f64a0d6503586e09242c00",
+       "bam_dong": "a9f1fba6c876c72972c1fcbdfcec71ee2adf5ad4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,46-52) đặt người mù thấy Đấng Thiên Sai bên cạnh đám đông sáng mắt mà chưa thấy; Bài đọc I (Gr 31,7-9) nói Chúa dẫn kẻ đui mù trở về.",
+   "su_diep": "Xin Chúa cho ta thấy bằng đức tin, nhất là nơi ta đang mù mà tưởng mình sáng.",
+   "ap_dung": [
+    "Dành vài phút xét xem mình đang mù ở điểm nào: nghi ngờ, thành kiến, thờ ơ.",
+    "Cầu nguyện bằng lời Bartimê: Lạy Thầy, xin cho tôi được thấy."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5300-B."
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vất áo choàng, đứng dậy, đi theo Chúa trên đường",
+   "chu_de": "Bartimê ngồi bên đường, rồi liệng áo choàng, đứng dậy và đi theo Chúa trên con đường lên Giêrusalem. Các bài giảng đọc cử chỉ ấy như bỏ đi sự che đậy, bỏ tình trạng bị loại trừ và nhận một chỗ ở bàn tiệc sự sống.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,50",
+    "doan": "gospel",
+    "trich": "Anh ta liệng áo choàng, đứng dậy, đến cùng Chúa Giêsu"
+   },
+   "luan_de": "Muốn đến với Chúa phải dám bỏ lại điều che chở mình. Bartimê bỏ áo choàng, bỏ chỗ ngồi bên lề để vào trong con đường. Ta cũng được mời bỏ mặt nạ và theo Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Từ bên đường vào trên đường",
+     "giai_thich": "Bài chú giải nhấn mạnh Bartimê khởi đầu bên đường, bị loại ra ngoài. Khi được Chúa gọi, anh đi vào con đường và theo Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "Tức thì anh ta thấy được và đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/045.md",
+       "dong": [
+        83,
+        83
+       ],
+       "trich": "Bị loại khỏi con đường, đó là điều đánh dấu tình trạng của Batimê ngay đầu trình thuật",
+       "sha256": "f01946bd0dcc09d48cccba9e6f2d4c44ff5a76775ef3ed8f7ba5e3f4c76cfc7a",
+       "bam_dong": "08c3bbd887226123a8e0073cf65a109bab7d4a05"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chiếc áo choàng là tất cả những gì anh có",
+     "giai_thich": "Áo choàng vừa giữ ấm vừa che sự cùng khổ nên cho anh chút phẩm giá. Anh vẫn vất nó đi để đến với Chúa như chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,50",
+       "doan": "gospel",
+       "trich": "Anh ta liệng áo choàng, đứng dậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/066.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Cái áo choàng này là vật duy nhất có giá trị mà anh có",
+       "sha256": "84dfbff988cc17cb9ef2acf06383a8f38743a68eeb7e192699660e6a87d3bc09",
+       "bam_dong": "e8c8268a09263c183fcc12a3999baef73b08156e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ mặt nạ để Chúa chữa lành",
+     "giai_thich": "Như bệnh nhân phải để bác sĩ thấy bệnh, ta phải để Chúa thấy mặt yếu của mình. Bài giảng mời bỏ sự giả vờ và các bức màn che đậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,50",
+       "doan": "gospel",
+       "trich": "Anh ta liệng áo choàng, đứng dậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/066.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúng ta phải từ bỏ sự giả vờ, che đậy, ẩn mình sau những bức màn và mặt nạ",
+       "sha256": "84dfbff988cc17cb9ef2acf06383a8f38743a68eeb7e192699660e6a87d3bc09",
+       "bam_dong": "ae46bcd193f7566920c92212b2f5c5fe795a9334"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ bên lề vào bàn tiệc sự sống",
+     "giai_thich": "Bartimê kể anh được đưa từ bên lề vào bên trong cuộc sống. Người được Chúa chữa không đi mất mà theo Người, và chia sẻ ánh sáng cho kẻ khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/067.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Người không chỉ đưa tôi từ bên lề vào bên trong cuộc sống mà còn cho tôi một chỗ danh dự ở bàn tiệc sự sống",
+       "sha256": "b56262ebe1e006af3848b8ff3e2631ec361524a5b63aa22f04278c99ea0f0258",
+       "bam_dong": "4860763941b289e9d3f05033056e42bf168eed8a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,50-52) kể Bartimê liệng áo choàng, đứng dậy và đi theo Chúa; Bài đọc II (Dt 5,1-6) nói Thượng Tế biết cảm thông nên ta dám đến gần Người.",
+   "su_diep": "Dám bỏ chiếc áo che đậy để Chúa nhìn thấy ta, rồi đứng dậy theo Người.",
+   "ap_dung": [
+    "Nhận ra một chiếc áo choàng cần bỏ: tự ái, sợ mất mặt, thói quen che đậy.",
+    "Chọn một việc cụ thể để đi theo Chúa trong tuần này."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5300-B."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Anh muốn tôi làm gì cho anh? Lời xin được thấy",
+   "chu_de": "Chúa hỏi Bartimê đúng câu Người đã hỏi Giacôbê và Gioan ở đoạn trước. Hai môn đệ xin vinh quang, người ăn xin chỉ xin được thấy. Câu hỏi của Chúa mời ta xét lại điều ta thật sự xin.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,51",
+    "doan": "gospel",
+    "trich": "Lạy Thầy, xin cho tôi được thấy"
+   },
+   "luan_de": "Cùng một câu hỏi, hai lời đáp khác nhau. Lời xin của người nghèo khiêm tốn mở ra ơn cứu độ và đưa anh vào hàng môn đệ. Ta xin Chúa điều gì đang cần nhất cho đời sống đức tin của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cùng câu hỏi Chúa hỏi hai con ông Giêbêđê",
+     "giai_thich": "Đoạn trước Chúa hỏi hai môn đệ muốn Người làm gì cho họ. Bài chú giải ghi Bartimê đáp lại đúng câu hỏi ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,51",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin cho tôi được thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/074.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Anh mù đáp lại câu hỏi của Chúa, cũng là câu mà Chúa đã hỏi hai người Con ông Giêbêđê",
+       "sha256": "564bdbbb75a1c815bb82a11c9dcddda5b17f70f90185a1a4024b17b7b24e5adf",
+       "bam_dong": "8e56ab8ec2475e15b4a73ca5f35caa5adbaeed91"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai người mù và một kẻ sáng mắt",
+     "giai_thich": "Môn đệ muốn áp đặt tham vọng, còn người ăn xin chỉ xin ánh sáng. Bài đọc thêm kết luận ở đây có hai người mù và một kẻ sáng mắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,51",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin cho tôi được thấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/074.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Các môn đệ muốn áp đặt tham vọng của mình, còn người ăn xin thì chỉ xin được nhìn thấy",
+       "sha256": "564bdbbb75a1c815bb82a11c9dcddda5b17f70f90185a1a4024b17b7b24e5adf",
+       "bam_dong": "80aa47671a140ceea4555082b7fb95009a46b895"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa kính trọng tự do của người đến với Người",
+     "giai_thich": "Câu hỏi nghe có vẻ thừa vì nhu cầu đã rõ. Bài chú giải cho rằng Chúa muốn tôn trọng tự do và để anh tự nói ra điều mình xin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đức tin của anh đã chữa anh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/057.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu luôn luôn kính trọng tự do của mọi kẻ đến gặp Ngài",
+       "sha256": "54b3c2a41fc3a6aae46dab2a63be417501442e52f47afb4986f58aaaa2106489",
+       "bam_dong": "bed92b20287219525d4f86c9b90c7ae2eb366748"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ nhu cầu đến lòng biết ơn và trung thành",
+     "giai_thich": "Sau khi được chữa, Bartimê không đi đường riêng mà theo Chúa. Bài giảng tóm lại các giai đoạn làm môn đệ: bắt đầu từ nhu cầu, tiếp tục bằng biết ơn, kết thúc bằng trung thành.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,52",
+       "doan": "gospel",
+       "trich": "đi theo Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5300-B/056.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Anh ta bắt đầu với nhu cầu, tiếp tục bằng lòng biết ơn và kết thúc bằng sự trung thành",
+       "sha256": "5e8ee22892c18adf58f9bae2773de242b26853023071410212985f432d3243aa",
+       "bam_dong": "3ea2888985148fe1f0cb92bab4661ad18619a2af"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,51-52) có câu hỏi của Chúa cũng là câu đã hỏi Giacôbê và Gioan ở Mc 10,36; Bài đọc II (Dt 5,1-6) nói Thượng Tế do Thiên Chúa gọi để cảm thông kẻ lầm lạc.",
+   "su_diep": "Xin Chúa điều cần nhất là được thấy Người, rồi đi theo Người cho đến cùng.",
+   "ap_dung": [
+    "Tự hỏi: nếu Chúa hỏi hôm nay Anh muốn tôi làm gì cho anh, tôi sẽ xin gì?",
+    "Dâng lời tạ ơn vì một ơn đã nhận, và quyết tâm trung thành hơn."
+   ],
+   "duyet": {
+    "ghi_chu": "Gợi ý rút từ các bài giảng thư mục 5300-B."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5300-B/loi-chua.json",
+  "sha256": "0d8a433685bcbd146ab265b8ea68b172176aa517c3df5722d251c6d7522df19f",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 55,
+  "so_doc_lap": 43,
+  "van_tay": "0fb3c2551bf25fd4ad9b50ebd8d132a8c6117d2d47b5ed38176a099c377b76a3"
+ },
+ "van_tay_nguon": "911fa4801dc8f97d32a67b1012b09750fbc3287788e78715fa65bc8654240eee",
+ "ghi_luc": "2026-12-22T02:06:50.059Z"
+}

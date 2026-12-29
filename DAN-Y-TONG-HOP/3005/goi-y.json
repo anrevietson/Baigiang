@@ -1,0 +1,480 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3005",
+ "celebrationCode": "3005",
+ "ten_le": "Thứ Năm sau lễ Tro",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3005/043.md",
+   "ly_do": "Bản trùng của 087"
+  },
+  {
+   "duong_dan": "3005/096.md",
+   "ly_do": "Bản trùng của 094"
+  },
+  {
+   "duong_dan": "3005/044.md",
+   "dong": [
+    41,
+    60
+   ],
+   "ly_do": "Phần từ dòng 41 là bài Thứ Sáu sau lễ Tro"
+  },
+  {
+   "duong_dan": "3005/089.md",
+   "ly_do": "Chỉ chép lại bài đọc, không giảng"
+  },
+  {
+   "duong_dan": "3005/090.md",
+   "ly_do": "Chỉ chép lại bài đọc, không giảng"
+  },
+  {
+   "duong_dan": "3005/091.md",
+   "ly_do": "Chỉ chép lại bài đọc, không giảng"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn từ 21 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Lên đường với Đấng đi về Phục Sinh",
+   "chu_de": "Ngay đầu Mùa Chay, thập giá được đặt trong ánh sáng Vượt Qua: người môn đệ đi theo một Đức Kitô chịu chết và sống lại.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,22",
+    "doan": "gospel",
+    "trich": "Con Người phải đau khổ nhiều"
+   },
+   "luan_de": "Ngày thứ hai của Mùa Chay, Hội Thánh cho nghe đích đến trước khi nói đến phần khó của đường đi. Việc khổ chế chỉ có nghĩa khi là cùng đi với Đức Kitô tới sự sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một Đấng Mêsia khác với mong đợi",
+     "giai_thich": "Sau lời tuyên xưng của Phêrô, Đức Giêsu chỉnh lại mọi ảo tưởng về quyền lực: Người “phải” chịu khổ theo thánh ý Chúa Cha, và đón nhận con đường ấy cách tự do.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,22",
+       "doan": "gospel",
+       "trich": "bị các vị Kỳ lão, các Thượng tế, và các Luật sĩ khai trừ và giết chết, nhưng ngày thứ ba Người sẽ sống lại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/015.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "This indicates a divine necessity, an obligation imposed on him by his heavenly Father.",
+       "sha256": "f1cd9e21298d79bd34cb293a591a746f70f04af10ba038f54e4643f8c8a00a32",
+       "bam_dong": "a148516a33b83ac1c90fb0352a9fb6e01ef71ed3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/016.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus freely accepted the suffering and death which his Father had willed for him.",
+       "sha256": "e86aeb082a4a4ef430a6fab8d41e06b0f9cc3fbb0bdb35c260dbd09839cb732e",
+       "bam_dong": "63c11c22c11520b30d3fa8915d8b8f178d86e888"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mùa Chay là một cuộc hành trình",
+     "giai_thich": "Bốn mươi ngày gợi cuộc đi trong hoang địa và cả đời người: đi về tự do, học biết và theo Chúa. Đích là sự sống và hạnh phúc, không phải đau khổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/022.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "the journey towards freedom, the journey of learning to know and follow the Lord",
+       "sha256": "b72f6575174a83ce106fd08045c4c2739aefce4730ee5b5c9b1a33971a4327d7",
+       "bam_dong": "bd67316adaabb202d36dc91514b44f0f6a009e2f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/044.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Mục đích. của Thiên Chúa là sự sống",
+       "sha256": "5fc243eca18da8b5ef5b8d5bad383bf4d594dea09464ef027580017a2875803a",
+       "bam_dong": "7c4934c30490191c120f24074a7078a6671f2e83"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chấp nhận thập giá trong niềm tin phục sinh",
+     "giai_thich": "Người môn đệ không cam chịu số phận mà tự nguyện theo Chúa vào các mầu nhiệm của Người, biết rằng đau khổ ấy mở tới vinh quang.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/024.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "accepting the cross is never bleak resignation to the inevitable, but the willing following of the Lord in his mysteries.",
+       "sha256": "4791373508a0be0ca4d5f8c2e389edef6e81d4b01547c25fd7f840b24054ad28",
+       "bam_dong": "59ff49b082b422bfc416125b5aafeadcfef19ecc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/017.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it will lead him to his own glorious resurrection",
+       "sha256": "7ec929ac9efa8f35c51f43ec88a9921511b2a7530bb649d14608bdf0319ddba1",
+       "bam_dong": "c9f655ed561c74e88338aaa04c89abaaa87d385d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời Chúa đến bàn thờ",
+     "giai_thich": "Theo Kim Chỉ Nam, bài giảng ngày thường ngắn gọn và dẫn vào Thánh Thể, nơi cử hành chính cuộc Vượt Qua mà ta đang chuẩn bị mừng.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I và Thánh vịnh đặt trước mặt hai con đường; Tin Mừng cho biết con đường sự sống mang dáng dấp thập giá và phục sinh.",
+   "su_diep": "Ta không vác thập giá để tìm đau khổ, mà để theo Đấng dẫn tới sự sống.",
+   "ap_dung": [
+    "Chọn một việc hy sinh Mùa Chay và thưa rõ: con làm việc này để đi cùng Chúa.",
+    "Mỗi tối nhắc lại đích đến của Mùa Chay là lễ Phục Sinh."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho ngày trong tuần; gợi ý theo nguyên tắc chung của Kim Chỉ Nam, KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thập giá hằng ngày, vừa vai hôm nay",
+   "chu_de": "Bỏ mình và vác thập giá là việc của từng ngày, trong chuyện nhỏ, nhờ sức Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 9,23",
+    "doan": "gospel",
+    "trich": "Ai muốn theo Ta, hãy bỏ mình, vác thập giá mình hằng ngày mà theo Ta."
+   },
+   "luan_de": "Điều kiện làm môn đệ không dành cho vài phút anh hùng mà cho mọi ngày: nói “không” với ý riêng, đón những trái ý nhỏ, và không vác một mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bỏ mình là mở cả căn phòng còn khóa",
+     "giai_thich": "Từ bỏ chính mình là thôi lấy ý riêng làm chủ để vâng theo Chúa. Điều thường khó trao nhất là tiếng tăm và quyền tự quyết.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,23",
+       "doan": "gospel",
+       "trich": "hãy bỏ mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/086.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Nếu ai muốn theo Chúa Giêsu thì luôn phải trả lời",
+       "sha256": "c95712880b2b9c659764b49b9913fa47d38d78295105c1011e314c5eb7d77ea3",
+       "bam_dong": "ae12efc69af4999bcdfe14a4c92cc7b77782793b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/088.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "only if we are prepared to die to our own wills and to live for him",
+       "sha256": "baee3c73a7f0d6677155784da89dc81402fb1b0b49915fef5ab69940120b9a16",
+       "bam_dong": "17ebe9f4ad085c8b703268f340d8347ac28ac76a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thập giá là những điều nhỏ",
+     "giai_thich": "Một việc đổi kế hoạch, một tính khó ưa, chiếc máy hỏng: đón nhận và dâng lên thay vì cằn nhằn, đó là trường học của nhẫn nại và bác ái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/104.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "chúng ta sẽ tìm thấy thập giá mỗi ngày nơi những điều trái ý vụn vặt",
+       "sha256": "7f64d3e7f86a1d26caff79aae9e1e0f509dbf81c9ad848ea39329301f829ed9e",
+       "bam_dong": "e88c7c7cd965d780d2f456ec63d59a4f38efc9c5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/104.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "biết mỉm cười vui vẻ dù gặp khó khăn",
+       "sha256": "7f64d3e7f86a1d26caff79aae9e1e0f509dbf81c9ad848ea39329301f829ed9e",
+       "bam_dong": "07345930904cdaa36251b117b309b68c6aaa1241"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mỗi ngày một khúc, và không bằng sức riêng",
+     "giai_thich": "Không gom thập giá hôm qua và ngày mai vào hôm nay. Ai bỏ mình thì biết cậy dựa vào Chúa, nên thập giá không còn quá sức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/087.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "chia nó ra để mỗi ngày chỉ chất lên vai ta một khúc thôi",
+       "sha256": "4dde2929883a5c8cb9da5fe01230ff390d95749fe306626796b3751f8aec2ab6",
+       "bam_dong": "32416575bdfaf0f5272d6ec1d8440f48ae02dcc5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/104.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "ấy là vì chúng ta chỉ vác nó với sức riêng của chúng ta thôi",
+       "sha256": "7f64d3e7f86a1d26caff79aae9e1e0f509dbf81c9ad848ea39329301f829ed9e",
+       "bam_dong": "eef5894b8f8ecad9b04b414e003b33eb60560bcb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mất để được",
+     "giai_thich": "Từ bỏ không có giá trị tự thân; nó tích cực vì mục đích là cứu lấy sự sống. Đời môn đệ là đời được cho đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9,24",
+       "doan": "gospel",
+       "trich": "ai muốn giữ mạng sống mình, thì sẽ mất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/044.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "con người chỉ phát triển khi tự hiến mình",
+       "sha256": "5fc243eca18da8b5ef5b8d5bad383bf4d594dea09464ef027580017a2875803a",
+       "bam_dong": "3e9e31642b5722067ab51664acfc9b25cafaca9f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/086.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đời sống của mình là để cho đi, không phải giữ lấy cho mình",
+       "sha256": "c95712880b2b9c659764b49b9913fa47d38d78295105c1011e314c5eb7d77ea3",
+       "bam_dong": "d3f9fa1351fe8ff04137c9df1b4c7dad998915ab"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý đặt trên Tin Mừng. Lựa chọn sự sống trong Bài đọc I được sống cụ thể qua từng lần bỏ mình.",
+   "su_diep": "Chúa không trao cả bó củi một lúc; Người trao khúc của hôm nay và đi cùng ta.",
+   "ap_dung": [
+    "Nhận một chuyện trái ý hôm nay mà không phàn nàn, dâng nó cho Chúa.",
+    "Chọn sẵn một việc hãm mình nhỏ có lợi cho người bên cạnh."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Hãy chọn lựa sự sống”",
+   "chu_de": "Thiên Chúa tôn trọng tự do và mời con người chọn sự sống bằng cách yêu mến, nghe lời và gắn bó với Người.",
+   "loi_chua_nen": {
+    "ref": "Ðnl 30,19",
+    "doan": "firstReading",
+    "trich": "Vậy hãy chọn lựa sự sống để anh em và dòng dõi anh em được sống."
+   },
+   "luan_de": "Mùa Chay mở đầu bằng một ngã ba đường. Chọn Chúa không xong một lần, mà được lặp lại trong những quyết định mỗi ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tự do thật là khả năng chọn điều làm cho sống",
+     "giai_thich": "Môsê gọi trời đất làm chứng: dân có thể nhận hoặc khước từ. Tự do có thể dựng nên hoặc làm tan vỡ một người.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 30,19",
+       "doan": "firstReading",
+       "trich": "tôi đã đề nghị với anh em về sự sống và sự chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/101.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Freedom can make or break a person.",
+       "sha256": "863665b5bff7981f4c45896b2b341420ddfd0ee7130a5164c8feca23692ed481",
+       "bam_dong": "9ecdd8231660522f02816541f767ef4205395be0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/095.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Israel is free to accept or reject the conditions laid down by God.",
+       "sha256": "b52baeabc342256985f5b455062440b872f478b7baecb1d576361bf2b9d3346b",
+       "bam_dong": "b0a93a7d1e34760303964a7ae0c1e8fcad835ea3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai con đường của Thánh vịnh 1",
+     "giai_thich": "Người vui thú với luật Chúa như cây trồng bên suối; đường gian ác dẫn tới diệt vong. Đây là đường sống bằng việc phụng sự Thiên Chúa như Người tỏ mình nơi Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 1,3",
+       "doan": "psalms",
+       "trich": "Họ như cây trồng bên suối nước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/102.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The first is the way of life; the way that is life and that leads to life.",
+       "sha256": "af810e3dd186f19357fc10eb1c8574ffef0c19ba422661be22644200b083bf3c",
+       "bam_dong": "c2e6891a153dc765722e9b931f2978856ec889f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/102.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the blessedness of the person who opts for God and for Christ",
+       "sha256": "af810e3dd186f19357fc10eb1c8574ffef0c19ba422661be22644200b083bf3c",
+       "bam_dong": "d11939fc2bdb7e1f3f620c317bd5fde03b65c6f6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lựa chọn căn bản đi qua lựa chọn hằng ngày",
+     "giai_thich": "Đã chọn Chúa thì lựa chọn ấy phải hiện ra trong các chọn lựa nhỏ. Tình bạn với Thiên Chúa đòi quyết tâm mới mỗi ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Ðnl 30,20",
+       "doan": "firstReading",
+       "trich": "Hãy yêu mến Chúa là Thiên Chúa anh em, hãy tuân phục lệnh Người và liên kết với Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/087.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "lựa chọn căn bản ấy phải thể hiện trong những lựa chọn hằng ngày",
+       "sha256": "4dde2929883a5c8cb9da5fe01230ff390d95749fe306626796b3751f8aec2ab6",
+       "bam_dong": "c54847330eb444251b0314fb494e2402f7ddaf04"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3005/094.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Every day we must make new resolutions to accept God's invitation to love and to love him.",
+       "sha256": "63cb5d8ef21767690060b3923356a6ae842ebd684caa48ef80afdd0a66ee3a1c",
+       "bam_dong": "b21ef8ef1f30ed1e0bbbd158a6ce6728032d0620"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đặt trên Bài đọc I và Đáp ca; Tin Mừng cho thấy chọn sự sống có khi trông như mất mạng sống.",
+   "su_diep": "Chúa là sự sống của anh em; chọn Người mỗi sáng.",
+   "ap_dung": [
+    "Đầu ngày, nói một câu ngắn: hôm nay con chọn Chúa.",
+    "Cuối ngày, nhìn lại một lựa chọn đã đưa mình gần hay xa sự sống."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3005/loi-chua.json",
+  "sha256": "27881c51ed5ae56c8cdeb4df6cbcdf956b645488aded791fa183b9ba7130440e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 19,
+  "van_tay": "67b019e0df60f04e01a349bc00831b5f1a1ccf7cd8c2902b9364ab81e4e9608d"
+ },
+ "van_tay_nguon": "f89a052c04e297d5bfbcdd4943c14a21a2634c24160cc889f2f67f33f82cd02c",
+ "ghi_luc": "2026-12-11T01:44:17.956Z"
+}

@@ -1,0 +1,1061 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4015",
+ "celebrationCode": "4015",
+ "ten_le": "Thứ Sáu tuần bát nhật Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4015/004.md",
+   "ly_do": "Trùng 91% với 035.md."
+  },
+  {
+   "duong_dan": "4015/037.md",
+   "ly_do": "Trùng 99% với 039.md."
+  },
+  {
+   "duong_dan": "4015/026.md",
+   "ly_do": "Một câu tiếng Anh về Bài đọc I, trùng một phần với 028.md."
+  },
+  {
+   "duong_dan": "4015/028.md",
+   "ly_do": "Một câu tiếng Anh về Bài đọc I, không đủ chất liệu."
+  },
+  {
+   "duong_dan": "4015/029.md",
+   "ly_do": "Một câu tiếng Anh về Bài đọc I, không đủ chất liệu."
+  },
+  {
+   "duong_dan": "4015/030.md",
+   "ly_do": "Một câu tiếng Anh về Bài đọc I, không đủ chất liệu."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ 21 bài của thư mục và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Chúa đứng trên bờ mà họ không biết",
+   "chu_de": "Sau đêm trắng, Chúa Phục Sinh đã ở trên bờ trước khi họ nhận ra; Người đến giữa việc đời thường, kể cả giữa thất bại.",
+   "loi_chua_nen": {
+    "ref": "Ga 21,4",
+    "doan": "gospel",
+    "trich": "Lúc rạng đông, Chúa Giê-su hiện đến trên bờ biển, nhưng các môn đệ không biết là Chúa Giê-su"
+   },
+   "luan_de": "Chúa không đến giữa biến cố phi thường mà giữa lưới, thuyền và đêm không kết quả. Ngày hôm sau của đức tin cũng là nơi Người hẹn gặp ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đêm trắng và lời dâng lên Chúa",
+     "giai_thich": "Thất bại là thật, nhưng ta có thể dâng cho Chúa thay vì bực dọc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,3",
+       "doan": "gospel",
+       "trich": "Nhưng đêm ấy các ông không bắt được con cá nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Không có gì, không bắt được con cá nào cả. Thất bại",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "9bde15cac0fc6a0b941a749be9d92f4c029200d9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "con không dưng lại ở đó với thái độ bực dọc, nhưng để dâng cho Chúa tất cả",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "b596376b7ec821ff7a22c6069a375c1db1b9c8db"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa đã ở đó mà họ không biết",
+     "giai_thich": "Người không đợi họ chuẩn bị nhưng hiện diện từ trước, ngay lúc họ đang thả lưới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,4",
+       "doan": "gospel",
+       "trich": "nhưng các môn đệ không biết là Chúa Giê-su"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chính lúc này đây, Chúa đã hiện diện ở đó",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "217082e00b9253b97f74f1b3281e549980780e24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/040.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Ngài không đến với họ giữa lúc họ đang chờ đợi một biến cố phi thường",
+       "sha256": "fa365536bf1b85456d68c19d0fba019d93e7634ae430bbfd57426015ee81d563",
+       "bam_dong": "17daf6268a1e0aac628cef3606f7b5a10d8bbbed"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đến kín đáo giữa đời thường",
+     "giai_thich": "Chúa chọn cảnh sống hằng ngày để tỏ mình; nhận ra Người thì việc vô danh nhất thành niềm vui.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,5",
+       "doan": "gospel",
+       "trich": "Này các con, có gì ăn không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/012.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Chúa Giêsu đến với họ một cách kín đáo nhẹ nhàng",
+       "sha256": "7fe04b388c19f4d185093ac81dd58489a3aed83bede07ccb2afee60798c66684",
+       "bam_dong": "827106261051db2d1f7f647133764bbf9e638e75"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/012.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "những công việc vô danh nhất trong cuộc sống sẽ biến thành niềm vui bất tận",
+       "sha256": "7fe04b388c19f4d185093ac81dd58489a3aed83bede07ccb2afee60798c66684",
+       "bam_dong": "6b1699dfa18d570aecb0c7ab3caf125dc6ed3902"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/040.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Ngài đến trong những sinh hoạt âm thầm hoặc vô danh nhất trong cuộc sống mỗi ngày chúng ta",
+       "sha256": "fa365536bf1b85456d68c19d0fba019d93e7634ae430bbfd57426015ee81d563",
+       "bam_dong": "0e1f40f9ffa15052833a8801ac37eea39c338d7b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngày hôm sau của đức tin",
+     "giai_thich": "Sau một kỳ tĩnh tâm hay giờ cầu nguyện sốt sắng, ta cũng quay về \"đi đánh cá\" không biết làm gì; chính lúc ấy Chúa chờ ta trên bờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,3",
+       "doan": "gospel",
+       "trich": "Tôi đi đánh cá đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Những ngày hôm sau của đức tin chúng ta cũng giống như họ",
+       "sha256": "ec8976acc9580fc04795d9376404a8ffc1260efb733309e8046928b46f8e60c3",
+       "bam_dong": "4b01a8f4656118017b63932a5fac1a64a8826afd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/007.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Những ngày hôm sau của đức tin là những ngày khó vượt qua nhất",
+       "sha256": "ec8976acc9580fc04795d9376404a8ffc1260efb733309e8046928b46f8e60c3",
+       "bam_dong": "c10f3789c8aaa5409091fd6e46ed169be1de1b33"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 4,1-12: sau phép lạ, Phêrô và Gioan lại bị bắt; cũng ngày thường của họ, cũng nơi Chúa ở bên.",
+   "su_diep": "Chúa đã đứng sẵn trên bờ của ngày thường của bạn.",
+   "ap_dung": [
+    "Cuối ngày, nhìn lại: Chúa đã đứng ở đâu trong việc tôi làm hôm nay?",
+    "Dâng một thất bại gần đây cho Chúa bằng một lời cầu nguyện ngắn."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "\"Chúa đó!\": cái nhìn của tình yêu",
+   "chu_de": "Giữa sáu bảy tông đồ, chỉ người môn đệ được Chúa yêu nhận ra Người; tình yêu làm mắt tinh hơn.",
+   "loi_chua_nen": {
+    "ref": "Ga 21,7",
+    "doan": "gospel",
+    "trich": "Người môn đệ Chúa Giê-su yêu, liền nói với Phê-rô"
+   },
+   "luan_de": "Nhận ra Chúa không chỉ cần mắt mà cần tình yêu; ai yêu thì thấy được điều người khác bỏ qua, rồi vội vàng chia sẻ cho anh em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu khám phá điều người ta không thấy",
+     "giai_thich": "Chuyện nhà truyền giáo cho thấy người yêu nhìn ra giá trị mà kẻ không yêu bỏ qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,7",
+       "doan": "gospel",
+       "trich": "Chính Chúa đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Tình yêu có thể giúp khám phá ra những gì mà bình thường, người không yêu không thể nào khám phá ra được",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "5ccbeba56c31bf9fe685d9d68f50cba3172bbe11"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ có Gioan nhìn ra",
+     "giai_thich": "Sự thật ở ngay trước mắt các tông đồ nhưng chỉ một người nhìn ra, vì người ấy yêu.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,4",
+       "doan": "gospel",
+       "trich": "nhưng các môn đệ không biết là Chúa Giê-su"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "chỉ có một mình Gioan, người môn Đệ Chúa yêu, là nhìn ra sự thật đó mà thôi",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "5d97d0b94a7555842daffc932dd1e37b6f50bd82"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Thì ra tình yêu đã làm cho Gioan nhận ra Chúa Giêsu",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "8d3d69df50b2f6d76a85f7839b3e30d814d3d6ed"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con mắt của tình yêu nhạy bén",
+     "giai_thich": "Khi yêu, từng chi tiết nhắc ta nhớ người mình yêu; mẻ cá lạ làm Gioan nhớ lại kỷ niệm với Thầy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,6",
+       "doan": "gospel",
+       "trich": "Hãy thả lưới bên hữu thuyền thì sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chính tình yêu Chúa Giêsu trong ta giúp ta nhay bén nhận ra Chúa trong cuộc đời",
+       "sha256": "c85149f1e1b048eee4d78e007232979d643474b044e68dee2b59a0e44af3b400",
+       "bam_dong": "773c74338fe71d1382cc968ba8f80518979b6c91"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Khi ta yêu nhau, chỉ cần nói nửa lời ta cũng đoán nhận ra nhau",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "99c0d3eac5edc21fe3915d44f6f31afc5da1187d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/011.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Khi đã yêu thì từng chi tiết, từng biến cố, đếu nhắc ta nhớ đến người mình yêu",
+       "sha256": "7d7f54227f1b287f3f239ebdfe9a06a5a261b9ff648119c508fba2db1ad92dd1",
+       "bam_dong": "d9090ce1ba95b24be281866471d2ccbbcc07e1c2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhận ra rồi giới thiệu",
+     "giai_thich": "Gioan lập tức báo cho Phêrô; ta cũng xin mau mắn giới thiệu Chúa, và dẹp bỏ hàng rào tội lỗi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,7",
+       "doan": "gospel",
+       "trich": "Si-mon Phê-rô nghe nói là Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Gioan giới thiệu cho Phêrô như chia sẻ niềm vui",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "c07d1603246e4f76c680f6628758072fc8b6831e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "biết mau mắn giới thiệu Ngài cho người khác",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "482eecc8fa80792e15176db4e1856c90d9ae673b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/003.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "Hàng rào ngăn cản chúng ta đến với Chúa đó là tội lỗi",
+       "sha256": "73e502e3308936ee1239667fba5865f2ba7b5c0bf9c5211cc2c688f5971b9944",
+       "bam_dong": "d8133557b57c3c88cbd479fcc43c36964c84a4d1"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lòng trong sạch thấy Thiên Chúa",
+     "giai_thich": "Gioan được nhận ra Chúa như lời Bát phúc \"lòng trong sạch\"; thánh Chrysologue nói người được yêu thấy trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,7",
+       "doan": "gospel",
+       "trich": "liền nói với Phê-rô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/008.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "phúc cho kẻ có lòng trong sạch vì họ sẽ được thấy mặt Thiên Chúa",
+       "sha256": "c00eb7bea58dba3a4906aa2e0c9429c0eb622c8401cb0e411980bce01a49aa41",
+       "bam_dong": "bf82c08390bcf5dd341613a90315e296602e65ab"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Kẻ được yêu thấy trước vì con mắt tình yêu tinh hơn",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "849b4eb671f3596b5c22310480cb350acdedc706"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 4,13: người ta nhận ra các tông đồ đã ở với Chúa Giêsu; tình yêu cũng là dấu nhận ra.",
+   "su_diep": "Yêu Chúa nhiều thì thấy Chúa nhiều.",
+   "ap_dung": [
+    "Xin Chúa cho \"con mắt của tình yêu\" khi bước vào ngày mới.",
+    "Báo cho một người thân biết điều Chúa vừa làm trong đời mình."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bữa sáng Chúa dọn sẵn",
+   "chu_de": "Chúa không trách Phêrô và các môn đệ mà nướng cá, mời họ ăn; sự tha thứ nói bằng bánh và cá.",
+   "loi_chua_nen": {
+    "ref": "Ga 21,13",
+    "doan": "gospel",
+    "trich": "Chúa Giê-su lại gần, lấy bánh trao cho các môn đệ; Người cũng cho cá như thế"
+   },
+   "luan_de": "Phục Sinh là Chúa phục vụ bữa ăn: tha thứ không lời, trao lại sứ mạng, và hình ảnh Thánh Thể nuôi dưỡng chúng ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tha thứ không cần lời",
+     "giai_thich": "Chúa không nói nửa lời trách chuyện bỏ trốn và chối Thầy; tha thứ bằng thái độ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,12",
+       "doan": "gospel",
+       "trich": "Các con hãy lại ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/011.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Chúa Giêsu không bao giờ nói nửa lời trách móc tội các ông đã bỏ Ngài hay chối Ngài",
+       "sha256": "7d7f54227f1b287f3f239ebdfe9a06a5a261b9ff648119c508fba2db1ad92dd1",
+       "bam_dong": "04820c948e5c22d2c09c8f5cce2ecde8d28bf263"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/011.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Sự tha thứ của Chúa không diễn tả bằng lời, nhưng bằng thái độ",
+       "sha256": "7d7f54227f1b287f3f239ebdfe9a06a5a261b9ff648119c508fba2db1ad92dd1",
+       "bam_dong": "084012df58a5ed4d42ae0ea2a2f9af93f2976878"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phêrô nhảy xuống biển",
+     "giai_thich": "Trong lòng Phêrô ngổn ngang hối hận và mong nhớ; Chúa ba lần hỏi để sửa ba lần chối và trao lại nhiệm vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,7",
+       "doan": "gospel",
+       "trich": "liền khoác áo vào, vì đang ở trần, rồi nhảy xuống biển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/011.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Trong lòng Phêrô ngổn ngang nhiều tình cảm",
+       "sha256": "7d7f54227f1b287f3f239ebdfe9a06a5a261b9ff648119c508fba2db1ad92dd1",
+       "bam_dong": "c14666391e8507c0202384fce2186c93b3b9af66"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ông, người đứng đầu các Tông Đồ, trở thành kẻ sám hối đầu tiên",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "6ceb2a8dea143ffdb43bad138d6ad9fdf1553422"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Kẻ mới chối Người, Người lại trao một nhiệm vụ đặc biệt trong Giáo Hội Người",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "f67390fc3a8447eee13f6838eca0f98217e6f30c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa phục vụ bữa ăn",
+     "giai_thich": "Chúa nướng cá như từng rửa chân môn đồ; bữa ăn do Người chủ động và phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,9",
+       "doan": "gospel",
+       "trich": "Khi các ông lên bờ, thấy có sẵn lửa than, trên để cá và bánh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "ngài dự bị bánh mì sẵn, nướng cá sẵn, rồi mời môn đồ tới ăn bữa sáng",
+       "sha256": "173233d2c467873b326560f9048752f74ca733bd1f35410108bd4c819240f1cb",
+       "bam_dong": "3d9975e76dcbe6a5831ded82037fe76f04cb69b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "bữa chung mà Đức Giêsu chủ động và phục vụ",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "1c66d75b8324ac5d07be7e7322bb4cf05301ce87"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bánh và cá, hình ảnh Thánh Thể",
+     "giai_thich": "Cử chỉ lấy bánh trao cho các môn đệ nhắc phép Thánh Thể; cử hành Thánh Thể nối dài điều các chứng nhân đầu tiên tin nhận.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,13",
+       "doan": "gospel",
+       "trich": "lấy bánh trao cho các môn đệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/035.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa hiện diện trong Thánh Thể, để ở giữa chúng ta và nuôi dưỡng chúng ta",
+       "sha256": "5899e122a606dd2eb3344b158ac0975b9886427d2f8d9f2db6573baf680be553",
+       "bam_dong": "c1590679ac37278d537bef31051db96e05539601"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "cử hành Thánh Thể là sự nối dài là hiện thực hoá điều mà các chứng nhân tiên khởi",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "3fdc055b93ab896ee3050d648093b0d2aedca347"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Ngồi xuống để nhận lãnh",
+     "giai_thich": "Cá các môn đệ ăn không phải cá họ bắt; ta cần học ngồi xuống nhận lương thực Chúa chuẩn bị.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,12",
+       "doan": "gospel",
+       "trich": "Không ai trong đám ngồi ăn dám hỏi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "những con cá mà các môn đệ ăn không phảì là những con mà họ bắt được",
+       "sha256": "ec8976acc9580fc04795d9376404a8ffc1260efb733309e8046928b46f8e60c3",
+       "bam_dong": "66bf2e75f3039034968bd6769fa01f318b1c256f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/007.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "chúng ta cần phải ngồi xuống để nhận lãnh",
+       "sha256": "ec8976acc9580fc04795d9376404a8ffc1260efb733309e8046928b46f8e60c3",
+       "bam_dong": "a0050f61cecd050819767c9e80d9fb2e70c99f98"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 4,10: Đấng bị đóng đinh được Thiên Chúa cho sống lại là chính Đấng đang phục vụ bữa ăn trên bờ hồ.",
+   "su_diep": "Chúa mời bạn đến mà ăn trước khi sai bạn đi.",
+   "ap_dung": [
+    "Rước Lễ với tâm tình \"nhận lãnh\" chứ không chỉ \"làm\".",
+    "Tha thứ một người bằng một cử chỉ thay vì chờ họ xin lỗi."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Mẻ cá: tin lời Chúa, cộng tác với Người",
+   "chu_de": "Mẻ cá lạ lùng là dấu chỉ sứ mạng tông đồ: tự sức không làm được, nhờ lời Chúa thì bội thu mà lưới không rách.",
+   "loi_chua_nen": {
+    "ref": "Ga 21,6",
+    "doan": "gospel",
+    "trich": "Các ông liền thả lưới và hầu không kéo nổi lưới lên, vì đầy cá"
+   },
+   "luan_de": "Họ thả lưới theo lòng tin chứ không theo kinh nghiệm. Thành công đến từ Chúa, nhưng Người muốn ta cộng tác; và một cộng đoàn khác biệt vẫn không rách.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Làm theo lòng tin chứ không theo kinh nghiệm",
+     "giai_thich": "Dân chài biết gần bờ giữa ban ngày không có cá, nhưng họ vẫn thả lưới; người tông đồ tìm ý Chúa trước khi làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,6",
+       "doan": "gospel",
+       "trich": "Hãy thả lưới bên hữu thuyền thì sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Các môn đệ đã làm theo lòng tin chứ không theo kinh nghiệm nghề nghiệp",
+       "sha256": "c85149f1e1b048eee4d78e007232979d643474b044e68dee2b59a0e44af3b400",
+       "bam_dong": "575d843c2d247356603d7f66bb3f71df3ecaa655"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/035.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Điều này đòi hỏi người tông đồ khi làm bất cứ việc gì thì tiên vàn hãy tìm ý Chúa để thực thi",
+       "sha256": "5899e122a606dd2eb3344b158ac0975b9886427d2f8d9f2db6573baf680be553",
+       "bam_dong": "285d9349df6303fc4ade60c83c5ef7d4e4f4c97b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa muốn ta cộng tác",
+     "giai_thich": "Chúa bảo mang cá mới bắt để góp vào bữa ăn; Người đòi hỏi một cử chỉ của ta rồi hoàn tất.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,10",
+       "doan": "gospel",
+       "trich": "Các con hãy mang cá mới bắt được lại đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/035.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Người muốn cho con người cộng tác phần của mình vào công việc của Chúa",
+       "sha256": "5899e122a606dd2eb3344b158ac0975b9886427d2f8d9f2db6573baf680be553",
+       "bam_dong": "a582622c526f7524735abf16db389debc8df19a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/033.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chúa hoàn tất cử chỉ chúng con khởi sự, để làm cho nó hữu hiệu hơn",
+       "sha256": "ec11048e184bfc7ddb47a594167c726dab3721bea9c3bec5015a3d958bbd2400",
+       "bam_dong": "b05359f542b22f1548275b5934304aa969798a20"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thành công đến từ Thiên Chúa",
+     "giai_thich": "Tông đồ làm với phương tiện eo hẹp để biết thành công từ đâu; hãy dành thời giờ cầu nguyện để chú ý chỉ thị của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,3",
+       "doan": "gospel",
+       "trich": "Nhưng đêm ấy các ông không bắt được con cá nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/008.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "để họ biết sự thành công đến từ đâu, từ chính Thiên Chúa",
+       "sha256": "c00eb7bea58dba3a4906aa2e0c9429c0eb622c8401cb0e411980bce01a49aa41",
+       "bam_dong": "3657e768170acbe7d5ad5ba987e490f317ff5616"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/036.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "hay tôi biết dành thời giờ, qua kinh nguyện, để chú ý đến các chỉ thị của Chúa",
+       "sha256": "6abea789a52e9a06036b749e30c23b25ff9aa93252b124d1f26e1b5722b955b8",
+       "bam_dong": "6b4e833a2445c630e0c7ebd0bdabf073cfa0bb41"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "153 con cá: mọi dân tộc",
+     "giai_thich": "Con số 153 gợi tất cả các loài, hình ảnh nước Chúa mở cho mọi dân tộc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,11",
+       "doan": "gospel",
+       "trich": "tất cả được một trăm năm mươi ba con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/008.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "nước Chúa mở rộng cho mọi tâm hồn tin nhận Chúa không phân biệt màu da chủng tộc, quê hương",
+       "sha256": "c00eb7bea58dba3a4906aa2e0c9429c0eb622c8401cb0e411980bce01a49aa41",
+       "bam_dong": "d1c4c5d17aa337140f69f0ca7f3c65635a4ea2d5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/036.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "là hình ảnh của mọi quốc gia thuộc mọi thời đại",
+       "sha256": "6abea789a52e9a06036b749e30c23b25ff9aa93252b124d1f26e1b5722b955b8",
+       "bam_dong": "725593bc46a57a3295100fa21e5eb67b18bcf360"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Lưới không rách",
+     "giai_thich": "Tự sức, tông đồ không thành công; nhờ lời Chúa họ tập hợp muôn người; lưới không rách là hình ảnh cộng đoàn hiệp thông dù khác biệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21,11",
+       "doan": "gospel",
+       "trich": "Dầu cá nhiều đến thế, nhưng lưới không rách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Các tông đồ tự sức mình, không thể thành công trong sứ mệnh",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "4fe7c03343cce88fbd302af4c3f25df93f0f0791"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/031.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Cộng đồng Kitô giáo cũng vậy. Nhiều dị biệt",
+       "sha256": "2cb5e8bfe5ae335d12bee2fbd7ffd7a051bc1c32d778f2700251c45152ea5e92",
+       "bam_dong": "70f845330f07bf5e6870b85fea10dc5689f850e4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 4,4: \"nguyên số đàn ông đã tới năm ngàn người\" — mẻ lưới của Phêrô tiếp tục sau Phục Sinh.",
+   "su_diep": "Cứ thả lưới theo lời Chúa; kết quả là của Người.",
+   "ap_dung": [
+    "Trước một việc khó, dừng một phút xin Chúa chỉ chỗ \"thả lưới\".",
+    "Nói lời cảm ơn với người khác trong cộng đoàn dù khác ý."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Không có danh nào khác: Phêrô và Gioan trước Hội đồng",
+   "chu_de": "Bị bắt vì rao giảng sự sống lại, Phêrô đầy Thánh Thần tuyên xưng: ơn cứu độ chỉ ở nơi Danh Đức Giêsu.",
+   "loi_chua_nen": {
+    "ref": "Cv 4,10",
+    "doan": "firstReading",
+    "trich": "chính nhờ danh Người mà anh này được lành mạnh như chư vị thấy đây"
+   },
+   "luan_de": "Chứng tá về sự sống lại đưa đến tù ngục, nhưng cũng đưa đến lời tuyên xưng đơn sơ: cứu độ chỉ ở nơi Đức Giêsu Kitô.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bị giam vì rao giảng sự sống lại",
+     "giai_thich": "Công vụ đầy báo động, giam giữ; Phêrô cuối đời cũng chết trong tù ở Rôma.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4,3",
+       "doan": "firstReading",
+       "trich": "Họ ra tay bắt các ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Sách công vụ các Tông đồ đầy những báo động, giam giữ tù ngục",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "4ea80ad6af506a45417376fdeb61ceffe8fb0aeb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Bị tống giam vì đã rao giảng sự sống lại",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "9f4c2ecce78764d837796b8c82c2abbd5bec72a5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mọi cuộc \"trỗi dậy\" đều là Phục Sinh",
+     "giai_thich": "Ai thắng vượt một khó khăn hay một tội đều qua cái chết mà vào sự sống; mỗi ngày ta tự hỏi mình loan truyền sự sống lại thế nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4,2",
+       "doan": "firstReading",
+       "trich": "công bố việc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "mọi người thắng vượt một khó khăn hay một tội, họ đều qua",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "ebaa2394354d02284c048daebd95cab41feeab52"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "HÔM NAY, tôi sẽ sống thế nào, và tôi sẽ loan truyền sự sống lại thế nào",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "2576e6756f7c31b9d60dfb75b4c7f3f8c5d3f9b5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thánh Thần và việc thiện giản dị",
+     "giai_thich": "Tác nhân chính của Công vụ là Thánh Thần; các tông đồ chỉ là những người để mình được tràn đầy, việc làm giản dị vừa sức mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4,8",
+       "doan": "firstReading",
+       "trich": "Phê-rô được đầy Thánh Thần đã nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Họ là những con người, những người để mình được tràn đầy",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "400d091873e52ff9ee4d2500400501da0fc42963"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "đều vừa sức mọi người trong mức độ cân xứng",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "8794fb081099a0ab1b34345822ddd9db9a9fc386"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin đơn sơ nhưng chắc",
+     "giai_thich": "Công thức \"Đức Giêsu Nadarét, Chúa chúng tôi\" gồm cả Thiên Chúa thật và người thật; đức tin còn đang nẩy nở.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4,10",
+       "doan": "firstReading",
+       "trich": "Chính nhờ Danh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi tin kính Chúa Kitô bị đóng đinh, đã sống lại hôm nay sống động trong thế giới",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "83aadfecdd31cbc1a140b18f7e260941993076ca"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đây là đức tin đang ở bước đầu nẩy nở",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "db39352ff767467984cb23a7acc10ec24a2598ae"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cứu độ chỉ ở nơi Đức Giêsu Kitô",
+     "giai_thich": "Con người không tự giải quyết các vấn đề cốt yếu; sự cứu rỗi chỉ gặp nơi Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4,12",
+       "doan": "firstReading",
+       "trich": "ơn cứu độ không gặp được ở nơi một ai khác"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4015/041.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Sự cứu rỗi chỉ tìm gặp được nơi Đức Giêsu Kitô",
+       "sha256": "79f4ac9db793987017439a860fe2181768cf3c8a05810da63258415cfa12fe04",
+       "bam_dong": "b681fab593e234f77791ffbc3f0399fc0c5443b6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý này dựa Bài đọc I (Cv 4,1-12); đặt cạnh Tin Mừng: cùng Phêrô, một bên xuống biển, một bên đứng trước Hội đồng.",
+   "su_diep": "Không có danh nào khác để được cứu độ.",
+   "ap_dung": [
+    "Một việc thiện giản dị hôm nay \"nhân danh Đức Giêsu\".",
+    "Cầu nguyện cho các Kitô hữu bị bắt bớ vì đức tin."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4015/loi-chua.json",
+  "sha256": "cf2f6e16ced9599637756e6a658e4aca83a94dd3966cbd25f8f1fdb2c16c9cf7",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 19,
+  "van_tay": "6a5b8125d9ab9b6b2789a5a7aa2abc332496555143820545143069baf6d4ba1a"
+ },
+ "van_tay_nguon": "d5946a9ce090aac9757084dd2a07fab1bef7c7efebe951eb3c1cf63228d59887",
+ "ghi_luc": "2026-12-15T10:05:24.848Z"
+}

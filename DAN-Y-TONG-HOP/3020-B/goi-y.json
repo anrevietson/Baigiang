@@ -1,0 +1,773 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "3020-B",
+ "celebrationCode": "3020",
+ "ten_le": "Chúa Nhật II Mùa Chay — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "3020-B/004.md",
+   "ly_do": "Bản trùng của 072"
+  },
+  {
+   "duong_dan": "3020-B/007.md",
+   "ly_do": "Bản trùng của 049"
+  },
+  {
+   "duong_dan": "3020-B/038.md",
+   "ly_do": "Bản trùng của 001"
+  },
+  {
+   "duong_dan": "3020-B/052.md",
+   "ly_do": "Bản trùng của 035"
+  },
+  {
+   "duong_dan": "3020-B/060.md",
+   "ly_do": "Bản trùng của 072"
+  },
+  {
+   "duong_dan": "3020-B/004-tach-05.md",
+   "ly_do": "Chuyện hai biển, không gắn bài đọc"
+  },
+  {
+   "duong_dan": "3020-B/004-tach-07.md",
+   "ly_do": "Phóng sự nêu người thật, không phải bài giảng"
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-11",
+  "ghi_chu": "Biên soạn sau khi đọc đủ 6 gói và bộ Lời Chúa của catholic-cal-vn."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vinh quang không rời thập giá",
+   "chu_de": "Trên núi, Cha cho thấy Con yêu dấu sẽ vào vinh quang qua con đường khổ nạn.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,6",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ðây là Con Ta rất yêu dấu, các ngươi hãy nghe lời Người"
+   },
+   "luan_de": "Chúa Nhật II Mùa Chay đặt cạnh nhau ngọn núi của Áp-ra-ham và ngọn núi Biến Hình: người cha tin cậy báo trước Chúa Cha không dung tha Con mình, để ai tin được chia sẻ vinh quang của Con.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sáng trước đêm tối",
+     "giai_thich": "Vừa nghe loan báo khổ nạn, các môn đệ được thấy vinh quang của Thầy. Môsê và Êlia cùng làm chứng rằng thập giá và vinh quang thuộc về nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Người biến hình trước mặt các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "64",
+       "trich": "The Gospel on the second Sunday of Lent is always the account of the Transfiguration."
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "65",
+       "trich": "Clearly, cross and glory belong together."
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/001.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Ngài chỉ sẽ hiện diện sự vinh quang sáng láng đó sau khi chịu nạn chịu chết và sống lại.",
+       "sha256": "98e9410d7f48e9230e941187b4b01e96137d2428ac4992b01ab516a5173c6565",
+       "bam_dong": "95eb8148b9376dbef65f1ccd5b3bad328e1fe451"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "554-556, 568",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người cha không từ chối điều gì",
+     "giai_thich": "Áp-ra-ham giơ tay dâng đứa con của lời hứa; sự vâng phục ấy báo trước sự vâng phục của Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "St 22,12",
+       "doan": "firstReading",
+       "trich": "Ðừng giết con trẻ và đừng động đến nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/034.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "prefigures the obedient love of Jesus who offers himself to the Father",
+       "sha256": "c78bcebf0149cd4b8634b0d7422384882bad1ec3690e3ffb15b41468e6e5492b",
+       "bam_dong": "5d7ff4eab970e19ee7280e0909243f6c7e075cda"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "59, 145-146, 2570-2572",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin khi chưa thấy hết",
+     "giai_thich": "Đức tin của Áp-ra-ham không mù quáng: nó dựa trên Đấng trung tín, ngay cả khi lệnh truyền xem ra ngược lời hứa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/022.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "một đức tin dựa trên chính Thiên Chúa, Đấng hằng trung tín",
+       "sha256": "bf2ce38525fcdc86884c53294a87cec0a7f5f636ad100a1060aba4eb4662cd5a",
+       "bam_dong": "50f84a29b247447b491f85687259bd7e777fccc9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "153-159",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tỏ vinh quang để ta biết ý Người",
+     "giai_thich": "Tiếng từ đám mây không chỉ cho biết Đức Giêsu là ai mà còn truyền phải làm gì: nghe Người, kể cả khi Người nói về thập giá.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "66",
+       "trich": "the Father’s command draws attention to the path to glory"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2059",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đức Kitô vì chúng ta",
+     "giai_thich": "Đấng sáng láng trên núi là Đấng đã chết, đã sống lại và đang chuyển cầu; vinh quang của Người là vinh quang Người muốn chia cho người đã được rửa tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,34",
+       "doan": "secondReading",
+       "trich": "đang ngự bên hữu Thiên Chúa, cũng đang biện hộ cho chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "67",
+       "trich": "a glory that he means to share with all who are baptized into his death and resurrection"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "603, 1373, 2634, 2852",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Isaac được dung tha, còn Con Một thì không; thư Rôma rút ra niềm tin cậy, Tin Mừng cho thấy trước ánh sáng Phục Sinh.",
+   "su_diep": "Đừng sợ con đường thập giá: người đi trên đó là Con yêu dấu của Cha.",
+   "ap_dung": [
+    "Đọc lại Mc 9,1-9 và dừng ở câu \"hãy nghe lời Người\".",
+    "Gọi tên một thập giá đang mang và dâng cho Chúa trong Thánh lễ.",
+    "Cầu nguyện cho các dự tòng đang chuẩn bị lãnh phép Rửa."
+   ],
+   "duyet": {
+    "ghi_chu": "Soạn theo mục CYCLE B — Second Sunday of Lent của Phụ lục I; số GLHTCG chỉ ghi, không trích văn bản."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Hãy nghe lời Người",
+   "chu_de": "Giữa mọi tiếng nói, Cha chỉ truyền một điều: nghe Con.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,6",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "các ngươi hãy nghe lời Người"
+   },
+   "luan_de": "Phêrô muốn dựng lều giữ lấy cảnh đẹp, nhưng điều được trao cho các môn đệ không phải một thị kiến để giữ mà một lời để nghe và làm theo trên đường xuống núi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe cả những lời khó nghe",
+     "giai_thich": "Lời truyền này đến ngay sau khi Chúa nói về đau khổ. Nghe Người là không gạt phần mình không thích.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/045.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Hãy nghe lời Người như lời đáp lại sự chờ mong",
+       "sha256": "f0fc88b3a7c600b560fe6da93db7cb71675b7ed8e72a5f36a3cd7ccc57b9fbd7",
+       "bam_dong": "9ab32d21d6457e1a63431c487b41dabfa1a16961"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/047.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Hãy nghe lời Ngài",
+       "sha256": "baf08a700b49dabb784e68dcd4c1f332660faf51bf2753ffb6ab1ea57614d15d",
+       "bam_dong": "e8dc49b5cbf72f080dec6ca24578b6058fbc8125"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nghe là làm theo",
+     "giai_thich": "Nghe không dừng ở tai. Ba môn đệ cũng phải học lâu mới sống được lời đã nghe, và chỉ trọn vẹn khi nhận Thánh Thần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/073.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Nghe lời Đức Giêsu không có nghĩa là nghe tiếng Người nói mà là nghe theo lời Người dạy",
+       "sha256": "002a6130ef33b1b56fd2964114d08eb83f6aa20c4a9d6111920f518e2b4b10c4",
+       "bam_dong": "0ebb9a1e80f1b3a5fa0863856ec587980bba3f77"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/004-tach-03.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "làm theo lời Người dạy",
+       "sha256": "9888f98b84076aeca0eca3bdbc26f4e6f835d7a9dabb3f4228e942e3193b7770",
+       "bam_dong": "68b68b97fb77062fe68def3ab987cdf9eb747fd6"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghe trong cầu nguyện riêng",
+     "giai_thich": "Căn tính của Đức Giêsu được Cha tỏ cho người biết lắng nghe. Mỗi ngày cần một chỗ vắng để Chúa dạy mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/050.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "nhất là trong Kinh Nguyện một mình riêng rẽ đối diện với Chúa nơi thanh vắng",
+       "sha256": "9184152233bc6a272d6cdef36bdf9f063585eee22f94477eec8cad2bb6a07b54",
+       "bam_dong": "958c8362bdb04a5db320d82c1975454b41e8aa58"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/049.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "nếu ta biết lắng nghe",
+       "sha256": "82d24310b4920582a735c8768d775f802cce31a64f04ee3dbaf46fc31935be90",
+       "bam_dong": "bae4a88abdd2a0a9eb19afa21d5a6138c6be00d2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mở sách Tin Mừng ra",
+     "giai_thich": "Muốn yêu thì phải biết. Đọc Tin Mừng hằng ngày, trong gia đình và trong lớp giáo lý, là cách nghe cụ thể nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/073.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Mỗi ngày tôi sẽ dành tối thiểu 15 phút để đọc, suy niệm Lời Chúa",
+       "sha256": "002a6130ef33b1b56fd2964114d08eb83f6aa20c4a9d6111920f518e2b4b10c4",
+       "bam_dong": "821820a0a1fe053b96e2f55a51b4f1d63c9ce5f7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/071.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "suy niệm Lời Chúa hằng ngày để sống gương mẫu cho các con cháu",
+       "sha256": "25b73573c5bb133186f1d6303dbcf314d0d0f742f2fe2268cce81ac74cd0ff59",
+       "bam_dong": "a6dcb0dbcbe31f231b47ccd61f0f6aaae5a2f6f0"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Áp-ra-ham được chúc phúc vì đã vâng lời Chúa; Tin Mừng truyền cho ta cùng một thái độ trước Con Người.",
+   "su_diep": "Bớt dựng lều, thêm lắng nghe.",
+   "ap_dung": [
+    "Dành mười lăm phút mỗi ngày đọc Tin Mừng.",
+    "Chọn một lời Chúa đã nghe trong lễ hôm nay và làm theo trong tuần.",
+    "Đọc Lời Chúa chung trong gia đình một lần trong tuần."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Dạ, con đây",
+   "chu_de": "Đức tin của Áp-ra-ham: đi tiếp khi không còn hiểu.",
+   "loi_chua_nen": {
+    "ref": "St 22,1",
+    "doan": "firstReading",
+    "trich": "Ông đáp lại: “Dạ, con đây”"
+   },
+   "luan_de": "Chúa thử Áp-ra-ham ngay nơi điều ông quý nhất. Câu \"con đây\" không xoá nỗi đau, nhưng để Thiên Chúa lo điều vượt quá sức người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lệnh truyền ngược lời hứa",
+     "giai_thich": "Đứa con của lời hứa lại bị đòi dâng. Đức tin có lúc phải đi giữa điều không hợp lý.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/076.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "xem ra là phi lý",
+       "sha256": "cef2c9519680d28166a9bfd87b7a992ac247c031e79f34b1595ae6ffc16f3e6b",
+       "bam_dong": "d847c0b6a60af36b69acdcf11d8de2fe06ceb354"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/061.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lệnh Chúa truyền như phản ngược lại với Lời Chúa hứa.",
+       "sha256": "1cf57fc5191000faa8d1f6215d1edfabc13e1f8b82b6f7adab53a06e75d12ee2",
+       "bam_dong": "698474369628ee3a79c7d65fa5637cbbb02945d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm phần mình, trao phần còn lại",
+     "giai_thich": "Ông không hết đau vì tình cha con, nhưng làm điều có thể và để cho Chúa làm điều vượt sức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/061.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "để cho Chúa làm điều vượt quá sức ông",
+       "sha256": "1cf57fc5191000faa8d1f6215d1edfabc13e1f8b82b6f7adab53a06e75d12ee2",
+       "bam_dong": "9e1d153b6b9f6e03c7c0930e108bed1210a1993c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhận lại như quà tặng",
+     "giai_thich": "Isaac được trao lại nên không còn là của riêng. Người thân trong đời ta cũng là quà tặng để biết ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/040.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "không phải như một sở hữu riêng",
+       "sha256": "9e88595561f9f1307c91c4e93c49f81422b9dfbbf6b5a9b36011a5f0f0ffc06b",
+       "bam_dong": "444014e635e57abf1441c1031150a75aba95ab19"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khi đức tin xuống thấp",
+     "giai_thich": "Có lúc gần Chúa, có lúc tưởng Chúa xa. Lúc ấy nhìn lên Áp-ra-ham, cầu nguyện nhiều hơn và đừng buông xuôi.",
+     "kinh_thanh": [
+      {
+       "ref": "St 22,18",
+       "doan": "firstReading",
+       "trich": "mọi dân tộc trên mặt đất sẽ được chúc phúc nơi miêu duệ ngươi, vì ngươi đã vâng lời Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/054.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "noi gương bắt chước tổ phụ Abraham",
+       "sha256": "99d80f2e441d93a62f4bcdc160b2ac99d3c30306823be2a3d0dce816b084ba03",
+       "bam_dong": "4db93b4dbf0ba496fe3ba4053b38763a18c3f44f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/053.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cầu nguyện nhiều hơn bình thường",
+       "sha256": "20276be242d302dd68e56b4766c0ebf817c332d024e59f6a286d8fe72b2fb23f",
+       "bam_dong": "d51ac38a3aadbb0f0fd031db2fe477798a29f308"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Núi Mô-ri-a và núi Biến Hình đều dạy rằng vâng nghe Chúa dẫn qua thử thách đến phúc lành.",
+   "su_diep": "Thưa \"con đây\" hôm nay, dù chưa thấy hết đường mai.",
+   "ap_dung": [
+    "Nói với Chúa điều mình đang khó trao nhất.",
+    "Cảm ơn Chúa về một người thân, thay vì coi sự có mặt của họ là đương nhiên."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thiên Chúa đứng về phía ta",
+   "chu_de": "Đấng đã không giữ lại Con mình thì không bỏ rơi ta.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,31",
+    "doan": "secondReading",
+    "trich": "nếu Thiên Chúa ủng hộ chúng ta, thì ai có thể chống lại chúng ta?"
+   },
+   "luan_de": "Điều Áp-ra-ham được miễn, Chúa Cha đã thực hiện: trao chính Con Một. Đó là bảo chứng cho người đang sợ, đang mang mặc cảm hay đang gặp nạn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con Một đã được trao",
+     "giai_thich": "Isaac vác củi lên núi gợi đến Đức Giêsu vác thập giá; lần này không có con cừu thay thế.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,32",
+       "doan": "secondReading",
+       "trich": "Người không dung tha chính Con mình, nhưng lại phó thác Con vì tất cả chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/048.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Thiên Chúa đã không dung tha chính Con Một yêu quí của Ngài",
+       "sha256": "a66505cea44bbfc3a0f420cf3c458ae021640ff3760a7649d7b3e7d7d9ec882a",
+       "bam_dong": "ad80845477c7e7f4011eed2839d932fc74212aae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/078.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "đã hy sinh Người Con Một yêu dấu của mình",
+       "sha256": "4be5482157197929796b4d2843b3ee561aefe662c352adb386232555db3eb3e1",
+       "bam_dong": "abf1b168c79b9a568de2297485e3cf2028870f60"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không còn ai kết án",
+     "giai_thich": "Đấng có quyền xét xử lại là Đấng biện hộ. Người đã được tha không phải sống mãi dưới lời tố cáo.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,33",
+       "doan": "secondReading",
+       "trich": "Ai sẽ tố cáo những kẻ Chúa chọn?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "such an acquittal silences any human condemnation",
+       "sha256": "e6b8d06083c517d0578c8a7469cc8e9d5f1e2dd399317f4697b08047b8d70c17",
+       "bam_dong": "5134e90f380a5c50475e693b590563efcbf30ca8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/031.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Far from being our prosecutor he is our advocate",
+       "sha256": "3865ac9d0ebfdb740d74db016851c2134d96480a53866092ee1f0d675b997cf1",
+       "bam_dong": "0c93735aebd08dc96020a707b496f16da095030e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Biết mình được yêu thì đứng dậy được",
+     "giai_thich": "Tin rằng Chúa thương chính tôi làm cho người yếu có sức đối diện với ngày mai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/058.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "bởi vì Thiên Chúa yêu thương chị và ở với chị",
+       "sha256": "0ff13b1dba2f25598cbd78ec15d6cc9b079078a910eb86e67753a2c369e4501e",
+       "bam_dong": "95f3eb9cd07dbfec7ce809ea3e36b8a55de0b055"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Còn gì phải sợ",
+     "giai_thich": "Gian truân vẫn còn, nhưng không còn là tiếng nói cuối cùng. Cha đã thương đến thế thì ta có thể phó thác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/061.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "thì hỏi có gì và có ai khiến ta phải sợ hãi nữa ?",
+       "sha256": "1cf57fc5191000faa8d1f6215d1edfabc13e1f8b82b6f7adab53a06e75d12ee2",
+       "bam_dong": "4888b614ecf1fedadc340838d096f80ea0b3b53d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/055.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cuộc sống vẫn còn tiếp tục có ý nghĩa và đáng sống",
+       "sha256": "94c1f031b4bda03c28d59eb36270b997befdcc1233ef56eb7d5fe6651267dc97",
+       "bam_dong": "cb8b07b92ce8a9b443b37aca00ef0aac79d8bd8e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II là chìa khoá nối hai ngọn núi: người con được dung tha và Người Con bị trao nộp.",
+   "su_diep": "Bạn được thương bằng giá của Con Một.",
+   "ap_dung": [
+    "Khi lo sợ, đọc chậm Rm 8,31.",
+    "Đến với bí tích Hoà giải trong Mùa Chay.",
+    "Nói một lời nâng đỡ với người đang tự kết án mình."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Lên núi rồi xuống núi",
+   "chu_de": "Gặp Chúa thì được đổi mới, và được đổi mới thì xuống với người khác.",
+   "loi_chua_nen": {
+    "ref": "Mc 9,8",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "trong lúc từ trên núi đi xuống"
+   },
+   "luan_de": "Chúa không cho các môn đệ ở lại trên núi. Ánh sáng đã thấy là để mang xuống đời thường, nơi có việc phải làm và người phải yêu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dành chỗ để lên núi",
+     "giai_thich": "Lên núi đòi bỏ lại bận bịu: Thánh lễ, giờ cầu nguyện riêng, một buổi tĩnh tâm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 9,1",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "đưa Phê-rô, Gia-cô-bê, và Gio-an đi riêng với Người lên núi cao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/004-tach-02.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "lên núi chính là những giây phút dành cho việc cầu nguyện",
+       "sha256": "f488ab7b583295c611872e680b75d2a1d2729d717057a9e528f13c6a3dbe0e19",
+       "bam_dong": "66cfc9b1f455291b38aa9cec4b5feaeba8503a79"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Để Chúa đổi mình",
+     "giai_thich": "Biến đổi bắt đầu trong tâm hồn, rồi hiện ra nơi lời nói và cách cư xử: bớt khắc nghiệt, kiêu căng, ích kỷ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/043.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Sự bao dung của Chúa sẽ mở rộng tâm hồn để ta biết đón nhận anh em.",
+       "sha256": "fd7c64fbc4a66525bfd8c2735d8fb248bd27fa581055b59e83486a61f175380c",
+       "bam_dong": "d4dfeb335ee34c48cfab7746488feccf8f9bedfa"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/075.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chết đi cho tính nói hành nói xấu",
+       "sha256": "b523f12a7cdb38449b08b2f84e207d8cac3002067cc00947eaf28586180bc093",
+       "bam_dong": "0bd1d43e3b285befa23d2e4a6a922751579ab26a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhìn người khác bằng ánh sáng ấy",
+     "giai_thich": "Mỗi người, kể cả người nghèo hèn hay lầm lỗi, đều là hình ảnh Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/072.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "đều phải coi trọng, cho dù người đó hiện ra thế nào",
+       "sha256": "aac232f8b2c686950926147dc019e7583a629eb15fe4cd998c1957beec189f22",
+       "bam_dong": "101c8a747131e9ae9502fa87017d8846d5e96a69"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/077.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Cô không thể thấy Ân sũng Thiên Chúa trong một tô cháo gà.",
+       "sha256": "4150bebc550d32c1af3b0f6d93c3ab4d213e8ac115b1282a40ae267c92ba287b",
+       "bam_dong": "7d95fe66e0856c090eaadba2ddeb648b39953fc3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xuống với anh em",
+     "giai_thich": "Con đường xuống núi là con đường phục vụ, có gian khó; vinh quang lúc này mang dung mạo người đang đau.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/067.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "con đường xuống núi, đầy đau khổ và bất trắc",
+       "sha256": "a18e8e1757dfb6c5b6a9c0d0599dc96b89f8a331e3247d240798780705f1e254",
+       "bam_dong": "e69911ebc5883bd20c8af013b9cf372232cc531f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "3020-B/042.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "xuống núi với Chúa để đi đến nơi hiến mình, nơi phục vụ",
+       "sha256": "87dac5abd599e18b7b50263736bfe2cf8ac99895c109f2670ba31655f1b6f46d",
+       "bam_dong": "97203fdc2814f781df65cc0b65212b3af8cc86ee"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh Thể là nơi ta gặp Chúa; lời giải tán Thánh lễ đưa ta xuống núi.",
+   "su_diep": "Đừng giữ ánh sáng cho mình.",
+   "ap_dung": [
+    "Chọn một giờ yên lặng cố định trong tuần.",
+    "Bỏ một lời nói hành hay một cơn gắt trong nhà.",
+    "Thăm một người đau yếu hoặc nghèo khó."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/3020-B/loi-chua.json",
+  "sha256": "0d913fb4866df29ec3a64b1870c069d1fdf939369da20517ccdbb5b25fc60963",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 55,
+  "so_doc_lap": 50,
+  "van_tay": "3a5988c65852a18c521dd82b661136f693605bbaf0f12fbb33bf5069c2817b5c"
+ },
+ "van_tay_nguon": "750c85b600e2335c41415a3e2ce93b4d0f55cc4678abbd927b3d89b0519cce93",
+ "ghi_luc": "2026-12-11T02:29:03.343Z"
+}

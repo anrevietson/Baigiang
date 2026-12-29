@@ -1,0 +1,650 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5301-I-II",
+ "celebrationCode": "5301",
+ "ten_le": "Thứ Hai tuần XXX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 25 bài giảng của thư mục. Bài đọc I năm I và năm II chủ yếu chỉ có chú giải tiếng Anh ngắn. Nhân vật cụ thể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5301-I-II/041.md",
+   "ly_do": "Trùng 66% với bài 004"
+  },
+  {
+   "duong_dan": "5301-I-II/002.md",
+   "ly_do": "Mở bằng một truyện ngắn của một tác giả cụ thể, trùng một phần với bài 007"
+  },
+  {
+   "duong_dan": "5301-I-II/007.md",
+   "ly_do": "Truyện ngắn của tác giả cụ thể, trùng bài 002 và 039"
+  },
+  {
+   "duong_dan": "5301-I-II/039.md",
+   "dong": [
+    29,
+    33
+   ],
+   "ly_do": "Truyện ngắn của tác giả cụ thể, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5301-I-II/040.md",
+   "dong": [
+    35,
+    70
+   ],
+   "ly_do": "Nội dung của Thứ Ba, không thuộc ngày này"
+  },
+  {
+   "duong_dan": "5301-I-II/003.md",
+   "dong": [
+    18,
+    30
+   ],
+   "ly_do": "Chuyện kể mở đầu, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "5301-I-II/012.md",
+   "dong": [
+    16,
+    22
+   ],
+   "ly_do": "Chuyện kể mở đầu, không dùng làm nguồn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Con người quan trọng hơn luật; bác ái là cốt lõi",
+   "chu_de": "Chúa chữa người đàn bà còng lưng ngày Sabbat để cho thấy tình yêu là tinh thần của lề luật.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,15",
+    "doan": "gospel",
+    "trich": "chớ thì trong ngày Sabbat, mỗi người trong các ông không thả bò hay lừa của mình ra khỏi chuồng mà dẫn nó đi uống nước sao"
+   },
+   "luan_de": "Luật được lập ra vì con người. Giữ luật mà khước từ một hành động bác ái là giả hình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Luật bác ái trên hình thức",
+     "giai_thich": "Chúa so sánh dắt bò đi uống nước ngày Sabbat để kết luận luật bác ái quan trọng hơn giữ hình thức ngày Sabbat.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,15",
+       "doan": "gospel",
+       "trich": "chớ thì trong ngày Sabbat, mỗi người trong các ông không thả bò hay lừa của mình ra khỏi chuồng mà dẫn nó đi uống nước sao"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/004.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "luật bác ái quan trọng hơn giữ hình thức luật ngày sa-bát",
+       "sha256": "6008d3ec666461fa9d3dcaf427140585f73a52dd74665d99518c5f2d2267447e",
+       "bam_dong": "750ea4cb240d85109cec963fa083867ecf8014bc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lề luật không hồn",
+     "giai_thich": "Tình yêu là cốt lõi của mọi luật; thiếu nó, luật chỉ là xác không hồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Không có tình yêu thương, lề luật chỉ là một cái thây ma không hồn",
+       "sha256": "5d52d5218186b1f6548f3783378f32a0c43ffe36988a119dfec8aef5be2111e7",
+       "bam_dong": "99b819697d3c7f6cfe41725d79b24c71dd9aec4d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cốt lõi của đạo là tình yêu",
+     "giai_thich": "Xung đột giữa Chúa và biệt phái là một nguyên nhân dẫn đến thập giá; đối với Chúa, cốt lõi của đạo là tình yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đối với Chúa Giêsu, cốt lõi của đạo chính là tình yêu",
+       "sha256": "9ec07166a09a78a9540f00212f935a636a9131cb7bed8467592d0d78aa9f5eca",
+       "bam_dong": "4c66fe7db94d796401ffd3818f8eea1829a8c54f"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người quan trọng hơn quy tắc",
+     "giai_thich": "Chú giải: câu chuyện chỉ có ở Luca, để nói rằng người quan trọng hơn các quy tắc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "people are more important than rules and regulations",
+       "sha256": "10c695850e4d89738449b539c9abd9c8d54e3af8d8905a0b64f06025310e3774",
+       "bam_dong": "a355af68252b39a0f5dc28c8ba314f59509c01df"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Luật làm khiên che?",
+     "giai_thich": "Chú giải: ta có dùng luật như cái khiên né trách nhiệm quan tâm đến người khác không?",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "We might well ask whether we too use the law on occasions as a shield from the responsibility of human concern",
+       "sha256": "ebdb25a2a39de7f02865ee7cd049f19bb057b6c8d1687fd707be8c26f69606b6",
+       "bam_dong": "528761db85bf1382724f3b682a550e076822ce3f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,14-16, chung cho năm I và II.",
+   "su_diep": "Luật phục vụ con người, và tình yêu phục vụ cả hai.",
+   "ap_dung": [
+    "Tìm một chỗ mình dùng “luật” để né giúp người.",
+    "Dành ngày Chúa nhật cho một việc bác ái."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chúa chủ động chữa lành",
+   "chu_de": "Chúa thấy bà, gọi bà lại và đặt tay trước khi bà kịp xin.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,12",
+    "doan": "gospel",
+    "trich": "Hỡi bà kia, bà được khỏi tật của bà"
+   },
+   "luan_de": "Tình thương của Chúa luôn đi bước trước; Ngài thấy nỗi khổ của người bị bó buộc nhìn xuống đất và giải thoát họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa có sáng kiến trước",
+     "giai_thich": "Trước khi bà đưa ra một lời xin, Chúa Giêsu đã gọi bà lại và đặt tay.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,12",
+       "doan": "gospel",
+       "trich": "Hỡi bà kia, bà được khỏi tật của bà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa Giêsu đã có sáng kiến trước",
+       "sha256": "38846490929d1b27dd5f5eaf2a0fa247723b6116345e69b257acd5ad17e4f4e7",
+       "bam_dong": "12766b4d9df9f2d3dbbfd6c90ba8c2a1180bd166"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chủ động trước",
+     "giai_thich": "Không chờ bà ngỏ lời, Chúa đặt tay trên chiếc lưng còng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/040.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Không chờ đợi bà phải ngỏ lời xin xỏ, Đức Giêsu đã chủ động trước",
+       "sha256": "e2e005c0b312c4b124b104b83fb719d081678746613b3b8de453f20d105d63ab",
+       "bam_dong": "18ed7744ea501096b8372744ff6db4f3d231fee2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình thương đi bước trước",
+     "giai_thich": "Noi gương Chúa, bác ái của Kitô hữu phải vị tha và vô vị lợi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/004.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Tình thương của Chúa bao giờ cũng đi bước trước",
+       "sha256": "6008d3ec666461fa9d3dcaf427140585f73a52dd74665d99518c5f2d2267447e",
+       "bam_dong": "02d6fa62396588690d2d2d9eabb59bf53be04ecc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nỗi khổ nhìn xuống đất",
+     "giai_thich": "Bà bị bó buộc nhìn xuống đất, không thể ngước nhìn người đối thoại: một nỗi khổ nặng nề.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/040.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Cứ bị bó buộc phải nhìn xuống đất, không thể ngóng thẳng người đối thoại với mình",
+       "sha256": "e2e005c0b312c4b124b104b83fb719d081678746613b3b8de453f20d105d63ab",
+       "bam_dong": "283b71c056aeaac18ca5605b0e2fabba7d51ee09"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Luca nhìn người phụ nữ",
+     "giai_thich": "Luca đặc biệt lưu ý đến phụ nữ, thành phần bị xã hội coi là hạng hai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "thánh Luca có một cái nhìn lưu ý đặc biệt đến giới phụ nữ",
+       "sha256": "38846490929d1b27dd5f5eaf2a0fa247723b6116345e69b257acd5ad17e4f4e7",
+       "bam_dong": "4145888e476680042ffd85c391d2f565ca01a95a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,10-13.",
+   "su_diep": "Chúa thấy bạn trước khi bạn mở lời.",
+   "ap_dung": [
+    "Chủ động hỏi thăm một người đang khép mình.",
+    "Cầu nguyện cho người bị đau lâu năm."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đứng thẳng lên và tôn vinh Thiên Chúa",
+   "chu_de": "Người đàn bà còng lưng là hình ảnh mỗi người bị tật xấu giam hãm; được chữa, bà tôn vinh Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 13,13",
+    "doan": "gospel",
+    "trich": "tức thì bà đứng thẳng lên và tôn vinh Thiên Chúa"
+   },
+   "luan_de": "Tội và tật xấu làm ta khòm lưng không nhìn lên được; ơn Chúa cho ta đứng thẳng và ngày Chúa nhật là ngày tạ ơn và giải phóng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tật xấu nào đang giam hãm tôi?",
+     "giai_thich": "Tật gù giam hãm bà 18 năm; còn tật xấu hay tội lỗi nào đang giam hãm tôi?",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 13,13",
+       "doan": "gospel",
+       "trich": "tức thì bà đứng thẳng lên và tôn vinh Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "còn tật xấu hay tội lỗi nào đang giam hãm tôi",
+       "sha256": "e156da6cdde64bda45d806f3d60284d5efd3a0e4e8275b98752e18712e5f20dc",
+       "bam_dong": "7fa8e6f2fd9d9d3ace368d29192d5a5095a79426"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không nhìn lên được",
+     "giai_thich": "Còng lưng khiến bà không nhìn lên trời; con người tội lỗi không thấy Chúa được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/004.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Còng lưng khiến bà không nhìn lên trời vì bị ma quỷ trói buộc",
+       "sha256": "6008d3ec666461fa9d3dcaf427140585f73a52dd74665d99518c5f2d2267447e",
+       "bam_dong": "61e348ac77c30bcfc6a3d5cb93f2f5b655848e2f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phẩm giá mới của con cái Chúa",
+     "giai_thich": "Ngày Sabbat trở nên ngày đề cao phẩm giá mới của con cái Thiên Chúa, ngày ca tụng và tạ ơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/040.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "ngày đề cao phẩm giá mới của con cái Thiên Chúa",
+       "sha256": "e2e005c0b312c4b124b104b83fb719d081678746613b3b8de453f20d105d63ab",
+       "bam_dong": "5ec85b461007422108a94762629e5d621f34576e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ngày giải phóng",
+     "giai_thich": "Ngày Chúa nhật là ngày giải phóng: tạ ơn Chúa và quan tâm giải phóng mình và người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/039.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngày Chúa nhựt là ngày giải phóng",
+       "sha256": "3448b5491fdc1d5410a3b413f424da8e88682334044a780c48e67024c56e887f",
+       "bam_dong": "59bd028804c0eb13d40f8b599a3917902b5c4274"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Việc vinh danh Chúa hơn cả",
+     "giai_thich": "Không việc nào làm vinh danh Chúa hơn là chặt đứt dây trói bà trong ngày Sabbat.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Còn việc nào làm vinh danh Chúa hơn trong ngày Sa-bát",
+       "sha256": "c127027b0992f4a708433c11632f6d8dd6e8cad480985abe37eadd1486266f66",
+       "bam_dong": "29910a956ec83b00a5ff7bd657395e5743af37a5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 13,11-13.17.",
+   "su_diep": "Ơn Chúa cho ta đứng thẳng, để ta tôn vinh Ngài.",
+   "ap_dung": [
+    "Xin Chúa chữa một tật xấu đã lâu năm.",
+    "Cuối ngày cảm tạ Chúa về một điều đã giải thoát tôi."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Thần Khí làm ta là con (Rm 8,12-17)",
+   "chu_de": "Ai sống theo Thánh Thần thì là con Thiên Chúa, không còn là nô lệ trong sợ hãi.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,14",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Những ai sống theo Thánh Thần Thiên Chúa, thì là con cái Thiên Chúa"
+   },
+   "luan_de": "Bài đọc I năm I nối với Tin Mừng ở chỗ giải phóng: Thánh Thần giải thoát khỏi xác thịt và cho ta kêu “Abba”. Kho có các chú giải tiếng Anh ngắn và một bài giảng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thần Khí của tình nghĩa tử",
+     "giai_thich": "Chú giải: Thần Khí của Chúa Kitô chính là Thần Khí tình nghĩa tử; nhờ Ngài ta là con Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,14",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Những ai sống theo Thánh Thần Thiên Chúa, thì là con cái Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/025.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christ's Spirit is essentially the Spirit of sonship",
+       "sha256": "01f4d0da4d1bab6f23f898eb3ca7dfa51c8583cffdca4d2c2b7d1c9291f63fb3",
+       "bam_dong": "ae642b585cd79040e22cc0848121b5ed830f3d7c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thần Khí nhận ở Rửa tội",
+     "giai_thich": "Chú giải: Thánh Thần nhận ở Rửa tội hướng khát vọng ta về trung tâm đích thực và cho ta gọi Chúa là Abba.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The Spirit, received in baptism, takes our longings and directs our course towards our true centre",
+       "sha256": "b4e2d43569197a3338b0316591a3db137c37dcef02bef3f8fbc7317ac940e638",
+       "bam_dong": "9fe0f43e723293c25fc9ac049a178eed09b10c04"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phẩm giá cao nhất",
+     "giai_thich": "Chú giải: phẩm giá cao nhất của Kitô hữu là được Thần Khí tình nghĩa tử chiếm hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/042.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "to be possessed by the Spirit of sonship",
+       "sha256": "b6e4aab48a2082589093954cf396b4413f3a08fd5ad5ca77561e995e535c9285",
+       "bam_dong": "090de59bfd7b31f75fe71bafd9b7b8b5007a49eb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giải phóng khỏi sự chết và tội",
+     "giai_thich": "Ơn cứu độ nơi Chúa Giêsu là giải phóng khỏi sự chết, tội lỗi và bệnh tật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/009.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "ơn cứu độ nơi Chúa Giêsu như là một cuộc giải phóng khỏi sự chết, khỏi tội lỗi, khỏi bệnh tật",
+       "sha256": "38846490929d1b27dd5f5eaf2a0fa247723b6116345e69b257acd5ad17e4f4e7",
+       "bam_dong": "17e38428edab9c600ca6eef0110d965e1bd693a4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 8,12-17).",
+   "su_diep": "Là con tự do, không là nô lệ.",
+   "ap_dung": [
+    "Cầu nguyện với chữ “Abba, Cha” một lần chậm rãi."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Bắt chước Chúa: tha thứ và yêu thương (Ep 4,32–5,8)",
+   "chu_de": "Thương xót, tha thứ như Chúa đã tha, sống tình thương như Đức Kitô, và là con cái sự sáng.",
+   "loi_chua_nen": {
+    "ref": "Ep 4,32",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "anh em hãy ăn ở hiền hậu với nhau, hãy thương xót và tha thứ cho nhau"
+   },
+   "luan_de": "Bài đọc I năm II đặt tình thương làm quy luật của đời Kitô hữu; kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu hiến thân",
+     "giai_thich": "Chú giải: bài đọc mời bắt chước tình yêu hiến thân của Chúa Kitô; mọi thứ vô luân là dấu của ích kỷ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 4,32",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "anh em hãy ăn ở hiền hậu với nhau, hãy thương xót và tha thứ cho nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "calls on us to imitate Christ's self-giving love",
+       "sha256": "75bd31d0511216f9c8aa5d60eb827d779b4f3899309cc27a20ca1a89870a7549",
+       "bam_dong": "d70ebc162b5b81e5ade1b8b792d06601bfc45fa2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bắt chước Chúa bằng tha thứ",
+     "giai_thich": "Chú giải: bắt chước Thiên Chúa bằng tha thứ cho người xúc phạm mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The author invites us to imitate God by forgiving those who offend us",
+       "sha256": "e6a45ab7a807d567365f8f386216a87f84a99dca5a94d18ca209e3e187634504",
+       "bam_dong": "85d93724829032fb035dbab3834186c2d34280bb"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thanh sạch và tạ ơn",
+     "giai_thich": "Chú giải: đời thanh sạch và tạ ơn gắn với tình bạn đích thực, hiểu rõ tha thứ là gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "correlating a life of purity and thanksgiving with friendship of the genuine kind",
+       "sha256": "f741ac7739efbe4a5165b44014746ae8582d68c52ff70862b29bd8294b96f1de",
+       "bam_dong": "25c970787f4f22aa8e434a3b811aed3a07085185"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đòi hỏi cho mọi người",
+     "giai_thich": "Chú giải: thanh sạch luân lý được đòi hỏi nơi mọi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5301-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Moral purity is demanded of all",
+       "sha256": "5bb638503cab0cbbb231cca81e5633bb483a6c1f467e28e584d430f6f4a5ff33",
+       "bam_dong": "1d4ccb8b9611fa51ec87b951f774899bfa201f73"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Ep 4,32–5,8); kho chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Tha thứ là cách bắt chước Chúa.",
+   "ap_dung": [
+    "Tha thứ một lỗi nhỏ ngay hôm nay."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5301-I-II/loi-chua.json",
+  "sha256": "218df3ecb0c3fb5a665460057170a98ab0650e07783e0fa86a62f8bcd56b9bf8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 25,
+  "so_doc_lap": 25,
+  "van_tay": "33ab7fd979a5ff3a6354912e881765e8db1ee0114825664199425fbc4d442e5c"
+ },
+ "van_tay_nguon": "7e9cd731c66f4e3e7cdc46459eed0787b352480a18c14b56dc11d6e00e3ab896",
+ "ghi_luc": "2026-12-21T00:20:51.811Z"
+}

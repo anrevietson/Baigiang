@@ -1,0 +1,601 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5161-I-II",
+ "celebrationCode": "5161",
+ "ten_le": "Thứ Hai Tuần XVI Mùa Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Biên soạn từ các bài giảng của thư mục và Lời Chúa hai năm I, II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5161-I-II/011.md",
+   "ly_do": "Ý trùng 007, bản văn nhiều lỗi"
+  },
+  {
+   "duong_dan": "5161-I-II/039.md",
+   "ly_do": "Trùng 046"
+  },
+  {
+   "duong_dan": "5161-I-II/047.md",
+   "ly_do": "Trùng 007"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Dấu lạ đã được ban",
+   "chu_de": "Cái chết và phục sinh của Đức Kitô là dấu lạ đủ cho đức tin.",
+   "loi_chua_nen": {
+    "ref": "Mt 12, 38-42",
+    "doan": "gospel",
+    "trich": "sẽ không cho dấu lạ nào, trừ dấu lạ tiên tri Giona"
+   },
+   "luan_de": "Thiên Chúa không ép người ta tin bằng cảnh ngoạn mục, Người tỏ mình bằng tình yêu chịu chết và sống lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đòi dấu lạ để khỏi phải đổi",
+     "giai_thich": "Đòi thêm bằng chứng có khi chỉ là cách trì hoãn việc tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 12, 38-42",
+       "doan": "gospel",
+       "trich": "chúng tôi muốn thấy Thầy làm một dấu lạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "họ ác ý khiêu khích, thách thức Người",
+       "sha256": "85134c3b22dbd29c09341336d8b528e2fe09580b8ca6f99d28821017f4f6d222",
+       "bam_dong": "592f6610baafc69d06c73ab7b3e872708c783f53"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa không cưỡng bức",
+     "giai_thich": "Người tôn trọng tự do của con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        120,
+        120
+       ],
+       "trich": "Thiên Chúa không muốn cưỡng bức con người bằng hàng loạt thị uy và dấu lạ",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "3a5cf8cabf1806e00c459dc5a7f77cdfd85a8522"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chết và sống lại",
+     "giai_thich": "Giona trong bụng cá báo trước mầu nhiệm Vượt Qua.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 12, 38-42",
+       "doan": "gospel",
+       "trich": "Con Người cũng sẽ ở trong lòng đất ba đêm ngày như vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Cái chết vì yêu thương ấy là phép lạ vĩ đại nhất",
+       "sha256": "8056ef2040c3d0c5904cd77465ddce654babd4187b6afc278b4061586e30299c",
+       "bam_dong": "095edb4ca677f00ef62f96da1d5ef576b13cd272"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đón nhận bằng đức tin và sám hối",
+     "giai_thich": "Dấu đã có, phần còn lại là đáp trả như dân Ninivê.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 12, 38-42",
+       "doan": "gospel",
+       "trich": "họ đã nghe lời tiên tri Giona mà sám hối tội lỗi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "we can only know Jesus by putting our faith in him",
+       "sha256": "8dac967ca383ca3dea5243f8d26530ff505a0c16ca99b635dea82488d1c2adc3",
+       "bam_dong": "f16e3852d440281de0d6bf490394ae4591f19b87"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I năm I kể cuộc vượt Biển Đỏ, hình bóng Vượt Qua; năm II Chúa nhắc lại ơn giải thoát; Tin Mừng đưa đến dấu lạ Giona.",
+   "su_diep": "Đừng đợi thêm dấu lạ; hãy tin vào Đấng đã sống lại.",
+   "ap_dung": [
+    "Dâng Thánh lễ hôm nay như đứng trước dấu lạ lớn nhất.",
+    "Chọn một điều cần hoán cải và bắt đầu ngay."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Xin cặp mắt biết đọc dấu chỉ",
+   "chu_de": "Chúa nói qua những điều đơn sơ hằng ngày.",
+   "loi_chua_nen": {
+    "ref": "Mt 12, 38-42",
+    "doan": "gospel",
+    "trich": "đây có Ðấng cao trọng hơn Salomon"
+   },
+   "luan_de": "Vấn đề không phải thiếu dấu chỉ mà là thiếu chú ý.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng chỉ tìm chuyện phi thường",
+     "giai_thich": "Mải chờ điều lạ, ta bỏ lỡ điều gần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "họ muốn nhìn thấy Thiên Chúa trong những gì phi thường",
+       "sha256": "3baea34ffc62e01043055ff89f83852d4d28af7bcbf30dc897c46d93cf653ee1",
+       "bam_dong": "15964727614cd9b2496eb58f24233f76ee361de5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ kín đáo",
+     "giai_thich": "Lời mời gọi của Chúa thường nhẹ nhàng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/046.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa ít khi làm dấu lạ, nhưng thích ban những dấu chỉ",
+       "sha256": "217a7018530ad3b9ae4a2aa0a5c03b6434d872cdb4a660b097d413259a6ee116",
+       "bam_dong": "abb7d7d27cbd28815199bbf338909ca26901ca6d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thinh lặng để nghe",
+     "giai_thich": "Lòng ồn ào không đọc được điều Chúa nói.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/042.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chỉ trong thinh lặng, con người mới nghe được lời của Ngài",
+       "sha256": "a40959ef462629b9d0ad122fca545909aea81e4d03e3e3a853def884b0c92d87",
+       "bam_dong": "b44702d491d26236bcb4e877aa4160c660172c83"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đọc lại đời sống",
+     "giai_thich": "Bệnh tật, thất bại, lời phê bình đều có thể là câu Chúa hỏi ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/046.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "mà là không biết đọc ý nghĩa của những dấu chỉ ấy",
+       "sha256": "217a7018530ad3b9ae4a2aa0a5c03b6434d872cdb4a660b097d413259a6ee116",
+       "bam_dong": "63ffcb8cbcfc323adb0b802ca5f060850f1d1b74"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nữ hoàng phương Nam đi xa để nghe khôn ngoan; ta có Đấng cao trọng hơn ở ngay bên.",
+   "su_diep": "Xin Chúa mở mắt cho con.",
+   "ap_dung": [
+    "Cuối ngày ghi lại một dấu Chúa đã ban.",
+    "Dành ít phút thinh lặng."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Trở thành dấu chỉ yêu thương",
+   "chu_de": "Người môn đệ làm cho tình thương của Chúa thấy được.",
+   "loi_chua_nen": {
+    "ref": "Mt 12, 38-42",
+    "doan": "gospel",
+    "trich": "dân thành Ninivê sẽ chỗi dậy cùng với thế hệ này"
+   },
+   "luan_de": "Người thời nay đòi dấu lạ; dấu họ đọc được là đời sống yêu thương.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình thương là dấu của thời đại",
+     "giai_thich": "Chuyện những công nhân hiến da cứu bạn cho thấy tình thương thuyết phục hơn lý lẽ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "Tình thương phải là dấu chỉ của thời đại chúng ta hôm nay",
+       "sha256": "82d84e406fac6ba97c8f97b3a8cbeb01e2d4b09ba225135e13e51ef7644a745c",
+       "bam_dong": "19f8775b6355865f4d5771e7d6d43bf8ac037897"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tha thứ và quên mình",
+     "giai_thich": "Không chứng từ nào mạnh hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Không có chứng từ nào có sức thuyết phục cho bằng yêu thương, tha thứ, quên mình",
+       "sha256": "8056ef2040c3d0c5904cd77465ddce654babd4187b6afc278b4061586e30299c",
+       "bam_dong": "d6773565c26acc96529ee4e7b53381969386f6aa"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cả trong đau khổ",
+     "giai_thich": "Dấu chỉ sáng nhất giữa thử thách khi người tin vẫn trung thành.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/013.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "được mời gọi để trở thành những dấu chỉ yêu thương của Ngài",
+       "sha256": "3c22bbbf86f65d02dc4c2e56515d42eb4b8ba5b5584f4f1af21a2f1e054be0f0",
+       "bam_dong": "a5914a43029b1bfada5851a1bd7cdffaff5a432f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có đạo mà không dửng dưng",
+     "giai_thich": "Nghe nhiều mà không đổi đời thì dấu chỉ bị che khuất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Có đạo mà sống dửng dưng với những đòi hỏi của Phúc âm thì cũng bằng không",
+       "sha256": "7b23d0eb632c40f04fdbff83e6175ec68ce27a8ff22e0287f74a3f4e668b9b34",
+       "bam_dong": "98d6228706a5e0bff9a2815f9dfd5cb6e9787071"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đức Giêsu lấy dân ngoại biết sám hối làm chứng; đời ta cũng có thể làm chứng cho người chưa tin.",
+   "su_diep": "Sống sao để người khác nhận ra Chúa.",
+   "ap_dung": [
+    "Làm một việc hy sinh cụ thể cho người đang cần."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Đừng sợ, hãy vững lòng",
+   "chu_de": "Năm I: đức tin trước ngõ cụt Biển Đỏ.",
+   "loi_chua_nen": {
+    "ref": "Xh 14, 5-18",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Xin anh em đừng sợ, hãy vững lòng"
+   },
+   "luan_de": "Chúa mở lối đúng lúc con người thấy không còn lối.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cám dỗ quay lại",
+     "giai_thich": "Gặp khó, dân tiếc kiếp nô lệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 14, 5-18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "còn hơn là chết trong sa mạc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "họ lại sẵn sàng trở lui",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "3e71d055c305af6bf009e45ddedcab0d52029af2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phó thác",
+     "giai_thich": "Đức tin được thanh luyện khi ta bớt cậy mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 14, 5-18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Chúa sẽ chiến đấu cho anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Phải rũ bỏ mọi tin tưởng ở mình mà phó thác hoàn toàn",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "acd88fafc044c7cbd13ce899a8cb2d549b75a183"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Noi lòng tin của Môsê",
+     "giai_thich": "Môsê không nao núng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/032.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the faith and confidence of Moses in Yahweh does not falter",
+       "sha256": "106bec5a441c8e1aa762229bf37736200eac9507a4d597130ffcba6e9d084209",
+       "bam_dong": "9ef63d0740c0831f8d08e254d67dadb9a1196a76"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa vẫn đang cứu",
+     "giai_thich": "Biển Đỏ gợi đến Phép Rửa; nơi nào có tội, Chúa còn hành động cứu chữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Xh 14, 5-18",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Hãy bảo con cái Israel cứ lên đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/040.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Nơi nào có tội lỗi nơi đó có hành động cứu chữa của Thiên Chúa",
+       "sha256": "88446cc1874912f867834f0f53cf1c748a49ffddbedca6c6177279ba13445c81",
+       "bam_dong": "3029bef2a2f7214f45ff0a7bb16b14de4710e3bc"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dấu lạ Biển Đỏ hướng đến dấu lạ Vượt Qua mà Tin Mừng loan báo.",
+   "su_diep": "Cứ lên đường, Chúa đi cùng.",
+   "ap_dung": [
+    "Trao cho Chúa một nỗi lo đang làm mình muốn bỏ cuộc."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Điều Chúa đòi nơi ta",
+   "chu_de": "Năm II: công bình, nhân lành, khiêm tốn.",
+   "loi_chua_nen": {
+    "ref": "Mk 6, 1-4. 6-8",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "tức là ngươi hãy thực hiện công bình, quý mến lòng nhân lành, và khiêm tốn bước theo Thiên Chúa ngươi"
+   },
+   "luan_de": "Trước lời than của Thiên Chúa, đáp trả đúng là đổi cách sống chứ không chỉ thêm lễ vật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một Thiên Chúa biết đau",
+     "giai_thich": "Người than trách như người yêu bị phụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mk 6, 1-4. 6-8",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Hỡi dân Ta, Ta đã làm gì cho ngươi?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "Thiên Chúa chúng ta không phải là một hữu thể trừu tượng và vô cảm",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "81c47df977c08caaf1f583607c0320325a9b7dc4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sự vô ơn",
+     "giai_thich": "Quên ơn giải thoát là gốc của bất trung.",
+     "kinh_thanh": [
+      {
+       "ref": "Mk 6, 1-4. 6-8",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "đã giải thoát ngươi khỏi nhà nô lệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        88,
+        88
+       ],
+       "trich": "Niềm đau khổ trước nhất của Thiên Chúa là sự vô ân của dân Người",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "ce74fc0a3257f85a70e857f247458534587f4ede"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hơn mọi lễ vật",
+     "giai_thich": "Nghi lễ không thay được đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        108,
+        108
+       ],
+       "trich": "trước tiên không phải là cuộc tế tự đúng nghi thức",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "23aacd22c046f572565b227ad7221d7844b279d3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trả lời hôm nay",
+     "giai_thich": "Câu hỏi của Mikha đặt cho từng người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5161-I-II/007.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "câu hỏi độc nhất Thiên Chúa luôn đặt ra cho tôi",
+       "sha256": "1e6c96e3816f096cba59a1cea29da3731390f9fbcce2c51751b6080437953900",
+       "bam_dong": "08888cbd839f6b6c98231b0216bfa3078b7256f7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh vịnh 49 cũng đặt lòng ngay thẳng trên của lễ; Tin Mừng mời sám hối như dân Ninivê.",
+   "su_diep": "Sống công bình, nhân hậu, khiêm tốn.",
+   "ap_dung": [
+    "Tạ ơn ba điều cụ thể.",
+    "Sửa một việc thiếu công bằng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5161-I-II/loi-chua.json",
+  "sha256": "26f75fb6f56f615f98126195fd7e12fd93a8d231724379a11b9e36a0be41e4e8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 21,
+  "so_doc_lap": 19,
+  "van_tay": "81de6f4d45202ce1e372cdece60e1d1ff80c086850dc167c1e142d68ac661636"
+ },
+ "van_tay_nguon": "42bc08c7ef8d5046f8a23c395114ddc169fd27cae80a05e4a0a56f8513a85788",
+ "ghi_luc": "2026-12-19T08:59:09.142Z"
+}

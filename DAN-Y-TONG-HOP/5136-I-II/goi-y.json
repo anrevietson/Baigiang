@@ -1,0 +1,576 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5136-I-II",
+ "celebrationCode": "5136",
+ "ten_le": "Thứ Bảy Tuần XIII Mùa Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ 24 bài của thư mục. Tin Mừng Mt 9,14-17 chung; Bài đọc I năm I: St 27, năm II: Am 9,11-15."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5136-I-II/011.md",
+   "ly_do": "Trùng 81% với 047"
+  },
+  {
+   "duong_dan": "5136-I-II/041.md",
+   "ly_do": "Trùng 98% với 047"
+  },
+  {
+   "duong_dan": "5136-I-II/048.md",
+   "ly_do": "Chỉ chép bản văn Am bằng tiếng Anh, không có diễn giảng"
+  },
+  {
+   "duong_dan": "5136-I-II/049.md",
+   "ly_do": "Chỉ chép bản văn Am bằng tiếng Anh, không có diễn giảng"
+  },
+  {
+   "duong_dan": "5136-I-II/050.md",
+   "ly_do": "Chỉ chép bản văn Am bằng tiếng Anh, không có diễn giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chàng rể còn ở với chúng ta",
+   "chu_de": "Đức Giêsu là chàng rể Thiên Chúa ban cho dân Người: ở với Người là thời của niềm vui.",
+   "loi_chua_nen": {
+    "ref": "Mt 9,15",
+    "doan": "gospel",
+    "trich": "Làm sao các khách dự tiệc cưới có thể buồn rầu khi tân lang đang còn ở với họ?"
+   },
+   "luan_de": "Câu hỏi về chay tịnh mở ra câu trả lời về căn tính: Đấng Israel mong đợi đã đến. Bài giảng đi từ niềm vui ấy đến bàn tiệc Thánh Thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hình ảnh chàng rể mặc khải Đức Giêsu là ai",
+     "giai_thich": "Kinh Thánh thường dùng hình ảnh chàng rể cho Thiên Chúa; Tin Mừng áp dụng cho Đức Giêsu, sự hiện diện vui tươi mới của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he is the new joyful presence of God for God's people",
+       "sha256": "c548a65da67159e336f4574a9791841095caa2c6819eb6411c7219f8ed0056ec",
+       "bam_dong": "18e4f825e41e320ac2b03714df14b7315f339785"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều mong đợi đã đến",
+     "giai_thich": "Chay tịnh thời ấy gắn với việc trông đợi Đấng Cứu Thế. Môn đệ Đức Giêsu không chay vì niềm an ủi của Israel đã ở giữa họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9,14",
+       "doan": "gospel",
+       "trich": "còn môn đệ của Ngài lại không?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/004.md",
+       "dong": [
+        84,
+        84
+       ],
+       "trich": "niềm an ủi mà Israel  trông đợi đã đến rồi",
+       "sha256": "baa25b53d177f59ff59aa352380518b8c12598d31b0ef5eaa6024562a0f852fb",
+       "bam_dong": "b7854cd35dee0662268cb3df495156b50fc58f6f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Niềm vui đi cùng thập giá",
+     "giai_thich": "Chúa cũng báo trước ngày chàng rể bị đem đi. Niềm vui Kitô giáo không ảo tưởng: nó đi qua khổ đau mà không mất.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9,15",
+       "doan": "gospel",
+       "trich": "Rồi sẽ có ngày tân lang ra đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Con đường Kitô hữu đem lại sự vui mừng nhưng cũng là con đường đầy máu, mồ hôi và nước mắt.",
+       "sha256": "71c02ea00cd85c729512bcc32cabdd869de3702618fae02e62ca88f61e5399d3",
+       "bam_dong": "d115cb7c861acf1382eedfb3d0363c9efd982072"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ Lời Chúa đến tiệc cưới bàn thờ",
+     "giai_thich": "Theo Kim Chỉ Nam, bài giảng ngày thường ngắn gọn, giúp đón nhận Lời và dẫn vào Thánh Thể, nơi cộng đoàn được dự tiệc với Chúa.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câu Tung hô xin Chúa chỉ lối: người dự tiệc cưới cũng là người bước đi trên đường của Chúa.",
+   "su_diep": "Đạo Chúa trước hết là Tin Mừng: có Người thì có lý do để vui.",
+   "ap_dung": [
+    "Bắt đầu ngày bằng một lời tạ ơn vì Chúa đang ở cùng.",
+    "Đem một chút niềm vui đến cho một người đang buồn."
+   ],
+   "duyet": {
+    "ghi_chu": "Ngày thường không có mục Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ăn chay trong tinh thần mới",
+   "chu_de": "Chay tịnh Kitô giáo không phải trình diễn hay luật suông mà là cách yêu, hoán cải và chờ đợi Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 9,15",
+    "doan": "gospel",
+    "trich": "bấy giờ họ mới giữ chay"
+   },
+   "luan_de": "Đức Giêsu không bỏ việc chay tịnh; Người đặt nó vào tương quan với chính Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không chỉ là chu toàn luật",
+     "giai_thich": "Chay tịnh bày tỏ nỗi buồn vì xa Chúa do tội, chứ không phải để được khen là đạo đức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/047.md",
+       "dong": [
+        16,
+        17
+       ],
+       "trich": "Mà là để bày tỏ nỗi buồn khi phải xa cách \"chàng rể\", nghĩa là do tội mà phải xa cách Chúa.",
+       "sha256": "6cff2cc63cb4828bfbe093530cc4435a2b23ea9fa2eb437c3a52b8ea67ba4b01",
+       "bam_dong": "c940a1729a72b335e7afda1a06f7bf53cf4ce648"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hướng vào tấm lòng",
+     "giai_thich": "Lối chay để phô trương không còn lý do tồn tại; điều Chúa nhắm đến là hoán cải và dọn dẹp tâm hồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "việc ăn chay của Tân ước phải hướng tới tấm lòng là tinh thần",
+       "sha256": "85f4360f5264e33251a8e00038d80bb8c2f656836d9af363ebb4a85a77611871",
+       "bam_dong": "b9c090d212c8a651aa85f29edc1001a7ae965ec9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chay để hy vọng",
+     "giai_thich": "Giữa lần đến thứ nhất và ngày Chúa trở lại, Hội Thánh chay tịnh như người đang chờ, không như người tang chế.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Đó là ăn chay để hy vọng và để chờ đợi.",
+       "sha256": "85f4360f5264e33251a8e00038d80bb8c2f656836d9af363ebb4a85a77611871",
+       "bam_dong": "2a0ee88309ca5efd2578af0335109c43ba3dcca3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chay mở ra cho người khác",
+     "giai_thich": "Chờ Chúa đến cũng là dấn thân cho một nếp sống mới với Chúa và anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/012.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "ăn chay đối với người Kitô hữu cũng có ý nghĩa dấn thân cho một thế giới mới",
+       "sha256": "f520cf5624064fadd302a2fbda672e512cbe936fc504abaa65f34603abc3b7f6",
+       "bam_dong": "05a76ca97416096a476dee1932e01c2905920475"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý dựa trên Tin Mừng.",
+   "su_diep": "Ta chay tịnh vì nhớ Chúa và mong Chúa, không phải để hơn người.",
+   "ap_dung": [
+    "Chọn một việc hãm mình và dành phần tiết kiệm cho người thiếu.",
+    "Chay lời phàn nàn trong một ngày."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Rượu mới, bầu da mới",
+   "chu_de": "Tin Mừng không phải miếng vá lên nếp sống cũ mà đòi một con người được đổi mới.",
+   "loi_chua_nen": {
+    "ref": "Mt 9,17",
+    "doan": "gospel",
+    "trich": "Nhưng rượu mới thì đổ vào bầu da mới, và cả hai được nguyên vẹn"
+   },
+   "luan_de": "Hai dụ ngôn ngắn đặt người nghe trước chọn lựa: đổi mới thật hay chỉ chắp vá.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thể chắp vá",
+     "giai_thich": "Giáo huấn của Đức Giêsu không phải phần thêm vào khuôn cũ; không thể vừa theo Chúa vừa thỏa hiệp.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 9,16",
+       "doan": "gospel",
+       "trich": "Không ai lấy vải mới mà vá vào áo cũ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/044.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Giáo huấn của Đức Giê-su (mới) không phải là miếng vá lên Do-thái (cũ)",
+       "sha256": "9921d280f0d93168ea3aef9a4f5571ab3a0c11ad4f5e74696501cc72d608341c",
+       "bam_dong": "daa33861d6cd19e45dd3ce23efc012fbe57f1d9b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/008.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "cần phải khước từ mọi thứ thỏa hiệp",
+       "sha256": "a56029c11cadf5584266d9e83622d0a11192a201351ec969e3f87ae38b1d0604",
+       "bam_dong": "6fde3ef5acf6dca2835a0c4551d39b7cb294a9d6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đổi từ bên trong",
+     "giai_thich": "Làm vài việc đạo đức bề ngoài chưa đủ; Lời Chúa phải đi vào lòng và ra đời sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Phải đổi mới bằng cách nội tâm hóa và thực tế hóa lời Chúa trong cuộc sống ngày thường",
+       "sha256": "e0bace3957a84954582d0d9e51bbcae38190761eed3ceb5bcde641a5dd30ae5f",
+       "bam_dong": "c57aebf69e6ebd8ed8533927417536c7992d7784"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tự do để canh tân",
+     "giai_thich": "Đức Giêsu tôn trọng truyền thống mà không làm nô lệ cho nó; người môn đệ được mời sáng tạo trong lòng tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người tôn trọng những cái cũ nhưng không để cho những cái đó trở ngại cho đời sống được canh tân",
+       "sha256": "33701e9dfdce74280e0c2dc9e94cbdf5aceaae7a4677686ca9841e3d040fba34",
+       "bam_dong": "5aa8b7be7d2ad61785873efe1d2c51808472bb4a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn cũng cần bầu da mới",
+     "giai_thich": "Có những cách làm chỉ còn vá víu; Hội Thánh cần một đầu óc cởi mở để đón sự mới mẻ của Thần Khí.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chúng ta phải nhớ rằng khi một vật sống ngưng tăng trưởng thì sẽ bắt đầu chết.",
+       "sha256": "71c02ea00cd85c729512bcc32cabdd869de3702618fae02e62ca88f61e5399d3",
+       "bam_dong": "cd7acca691548c8e1cabff729da0b7afe9679715"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý dựa trên Tin Mừng.",
+   "su_diep": "Chúa không sửa sang con người cũ; Người làm nên mới.",
+   "ap_dung": [
+    "Xác định một thói quen cũ đang làm “rách” đời sống đạo và thay bằng một việc mới.",
+    "Đón nhận một đề nghị mới trong cộng đoàn trước khi phản đối."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Năm I — Chúa viết thẳng trên những đường cong",
+   "chu_de": "Phúc lành là ân ban Thiên Chúa tự do trao; chương trình của Người vẫn tiến qua những con người bất toàn.",
+   "loi_chua_nen": {
+    "ref": "St 27,27",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Mùi thơm của con ta như mùi hương cánh đồng phì nhiêu mà Chúa đã chúc phúc."
+   },
+   "luan_de": "Trình thuật Giacóp lãnh phúc lành đầy mưu mẹo. Điều đáng chiêm ngắm không phải mưu mẹo mà là sự trung tín của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn chúc phúc do Chúa khởi xướng",
+     "giai_thich": "Giacóp không phải người đáng phục; ông được chọn vì Chúa tự do chọn.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 134,4",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Vì Chúa đã chọn Giacóp cho mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Salvation comes from God who takes the initiative and keeps it. God blesses whom he wills.",
+       "sha256": "d99b2e1b9ff457b152442b90d7fdcb20c5d02ecb0d51d9a7891118ded06d98d7",
+       "bam_dong": "4a02085f8dee4377028a0c5983c0158dd4459fd2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mưu mẹo không phải gương để theo",
+     "giai_thich": "Kinh Thánh ghi lại cả điều trái khoáy; ý thức luân lý được giáo dục dần qua lịch sử.",
+     "kinh_thanh": [
+      {
+       "ref": "St 27,19",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Con là Êsau trưởng nam của Cha."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "there was a gradual development in the understanding of human morality down the ages",
+       "sha256": "f8920dadc49496a95129f26559699e9c18890fc7ec6dc91c73f951db71ef9995",
+       "bam_dong": "39cca811d835e50bf404b38517566c809f696451"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chương trình Chúa vẫn tiến",
+     "giai_thich": "Giữa những toan tính rất con người, Thiên Chúa vẫn đưa kế hoạch của Người đi tới.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/028.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "God writes straight with humanly crooked lines.  There is real-life intrigue here but in spite of it all God's plan advances.",
+       "sha256": "d99b2e1b9ff457b152442b90d7fdcb20c5d02ecb0d51d9a7891118ded06d98d7",
+       "bam_dong": "0746387df9f804eeacdd5ddc828e07db752a9ad5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca nhắc Chúa đã chọn Giacóp. Nối với Tin Mừng: ơn mới của Chúa cũng là quà tặng, không do công trạng (liên hệ do AI đề xuất).",
+   "su_diep": "Đừng nản vì những đường cong trong đời mình; cũng đừng lấy đó làm cớ để đi cong.",
+   "ap_dung": [
+    "Tạ ơn về một ơn lành mình biết là không xứng.",
+    "Sửa lại một việc đã đạt được bằng cách không ngay thẳng."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm I. Nguồn là các đoạn chú giải ngắn tiếng Anh."
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Năm II — Chúa dựng lại điều đã đổ",
+   "chu_de": "Sau những đổ vỡ do tội, Thiên Chúa vẫn hứa phục hồi và làm cho dân sinh hoa trái.",
+   "loi_chua_nen": {
+    "ref": "Am 9,11",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ta sẽ dựng lại nhà xếp của Ðavít đã xiêu đổ"
+   },
+   "luan_de": "Sách Amos đầy lời tố cáo lại khép bằng lời hứa. Đoạn kết ấy nuôi hy vọng cho ai đang đứng giữa đống đổ nát.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời cuối không phải là án phạt",
+     "giai_thich": "Lời hứa phục hồi tương phản hẳn với sứ điệp nặng nề trước đó; theo các nhà chú giải, có thể được thêm vào sau.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 9,11",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Ta sẽ lấp những lỗ hổng nơi tường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "a promise of restoration, is in sharp contrast to the otherwise pessimistic message of the prophet",
+       "sha256": "daa133a82cbda0ecd84275a5d3e3b4dcb2654f1a28d3bc08e98a05651772b8a9",
+       "bam_dong": "11c779d89e1c1a2893bfdac4bc3058a492caa8ac"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đổi mới sau khốn khó",
+     "giai_thich": "Khốn khổ do chính tội lỗi gây ra không đóng cửa tương lai: Chúa hứa một thời sinh hoa trái và bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 9,13",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "rượu nho mới sẽ chảy tuôn tràn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the prophet promises a time of renewal and transformation",
+       "sha256": "71d0c9a5fe6a0ed7c4d9f567363c368d075b96d2d2e63335dd573ab074fc2015",
+       "bam_dong": "95c5e52dc0e9d7a0ff07cd9932ca7a59c56e024a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hy vọng rất cụ thể",
+     "giai_thich": "Nhà Đavít chỉ còn như túp lều đổ, nhưng Chúa sẽ dựng lại; thành hoang lại có người ở.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 9,14",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Họ sẽ xây lại các thành phố bị bỏ hoang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5136-I-II/039.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "there is hope that the Lord will restore it to its former greatness",
+       "sha256": "2c82b36d0d20208c58cd4f16b13b2e78c7d7a69ec90d909cfb6bb117c87d839e",
+       "bam_dong": "5e606c28c57829d29d0d95a190ca2a6025e4cfab"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rượu mới chảy tuôn trong lời hứa Amos gợi đến rượu mới của Tin Mừng (liên hệ do AI đề xuất). Đáp ca nói Chúa phán lời bình an.",
+   "su_diep": "Chúa không chỉ tha; Người còn xây lại.",
+   "ap_dung": [
+    "Trao cho Chúa một “nhà xiêu đổ” trong gia đình và làm bước sửa chữa đầu tiên.",
+    "Khích lệ một người đang nghĩ mình đã hỏng."
+   ],
+   "duyet": {
+    "ghi_chu": "Chỉ dùng cho năm II."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5136-I-II/loi-chua.json",
+  "sha256": "d9519fb316c7ebb0930c61b03404b331f2a3e26ffc48913d75e9090c3211ddda",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 24,
+  "so_doc_lap": 22,
+  "van_tay": "d452c442b430ce48962ca98b22dacfafd54bb0a1def6cd2af37095ee614decad"
+ },
+ "van_tay_nguon": "39685fc8478aefce2e4090a0f7330c9d0e3d02c70afffc4d5e7eb4d4e5f98d01",
+ "ghi_luc": "2026-12-27T23:41:53.518Z"
+}

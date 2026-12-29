@@ -1,0 +1,635 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5306-I-II",
+ "celebrationCode": "5306",
+ "ten_le": "Thứ Bảy tuần XXX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Bài đọc I năm II chỉ có chú giải tiếng Anh ngắn. Chuyện kể cụ thể không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5306-I-II/002.md",
+   "ly_do": "Trùng 85% với bài 006 và 45% với bài 008, nhiều chuyện kể"
+  },
+  {
+   "duong_dan": "5306-I-II/006.md",
+   "ly_do": "Trùng 85% với bài 002"
+  },
+  {
+   "duong_dan": "5306-I-II/008.md",
+   "ly_do": "Trùng 45% với bài 002, nhiều chuyện kể"
+  },
+  {
+   "duong_dan": "5306-I-II/034.md",
+   "ly_do": "Trùng 87% với bài 033"
+  },
+  {
+   "duong_dan": "5306-I-II/010.md",
+   "ly_do": "Ý trùng các bài khác"
+  },
+  {
+   "duong_dan": "5306-I-II/003.md",
+   "dong": [
+    16,
+    30
+   ],
+   "ly_do": "Chuyện thánh Carôlô và Gagarine"
+  },
+  {
+   "duong_dan": "5306-I-II/001.md",
+   "dong": [
+    24,
+    24
+   ],
+   "ly_do": "Chuyện ông Hội đồng giáo xứ"
+  },
+  {
+   "duong_dan": "5306-I-II/031.md",
+   "dong": [
+    25,
+    29
+   ],
+   "ly_do": "Chuyện chiếc đồng hồ"
+  },
+  {
+   "duong_dan": "5306-I-II/032.md",
+   "dong": [
+    37,
+    93
+   ],
+   "ly_do": "Nội dung của Thứ Hai tuần XXXI"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hạ mình để được Chúa nâng lên",
+   "chu_de": "Dụ ngôn chọn chỗ ngồi: địa vị thật là địa vị Chúa ban, không phải do ta giành lấy.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,11",
+    "doan": "gospel",
+    "trich": "hễ ai nhắc mình lên, sẽ phải hạ xuống, và ai hạ mình xuống, sẽ được nhắc lên"
+   },
+   "luan_de": "Ai tự nâng mình sẽ bị hạ xuống; ai hạ mình sẽ được Chúa nâng lên, vì chỉ Chúa đánh giá đúng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa hạ kẻ tự nâng mình",
+     "giai_thich": "Người khiêm tốn được Chúa tín nhiệm và cất nhắc.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,11",
+       "doan": "gospel",
+       "trich": "hễ ai nhắc mình lên, sẽ phải hạ xuống, và ai hạ mình xuống, sẽ được nhắc lên"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/004.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "kẻ tự đưa mình lên sẽ bị Chúa hạ xuống, và kẻ tự hạ mình xuống sẽ được Chúa đưa lên",
+       "sha256": "f21f583ac41d6114e3429fbcf30396c2d1e55a8e6a107b18eb45c23cbccc2c22",
+       "bam_dong": "6105d1a1ed7fc0fb7ef67071b236313d69961b5c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ Chúa đánh giá đúng",
+     "giai_thich": "Chủ nhà mời lên cho thấy chỉ Thiên Chúa đánh giá đúng về một con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,10",
+       "doan": "gospel",
+       "trich": "hãy đi ngồi vào chỗ rốt hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/004.md",
+       "dong": [
+        68,
+        68
+       ],
+       "trich": "chỉ có Thiên Chúa mới đánh giá đúng về một con người",
+       "sha256": "f21f583ac41d6114e3429fbcf30396c2d1e55a8e6a107b18eb45c23cbccc2c22",
+       "bam_dong": "0d456a06978f3c7423585c0cad0f59d35360ef06"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Địa vị do Chúa đặt",
+     "giai_thich": "Địa vị tự giành thì kém và lung lay, địa vị Chúa đặt thì đúng và vững chắc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/031.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Do chính Thiên Chúa đặt cho mình : đúng và vững chắc nhất",
+       "sha256": "82e36928778d6b0f3d5f1db1cd97b597d194562f9bcd8c186cc30506a148c361",
+       "bam_dong": "2fa0a0e4c8f00a93fa17fc3445639c72a567d4f3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cao trọng theo phán xét của Chúa",
+     "giai_thich": "Chú giải: sự cao trọng trong Nước Chúa do Chúa phán xét, không do ta tự đánh giá.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Our greatness in the Kingdom is determined not by what we think we are worth or deserve, but by God's judgement of us",
+       "sha256": "d92cacfdc62a1ebe39b4dbb43ee8a3df930e830da944ffca8c96d29cf0f7aaca",
+       "bam_dong": "786a3f5ed758b91ec03f644f1713c89afaf20a51"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đừng khiêm nhường giả tạo",
+     "giai_thich": "Chọn chỗ cuối với hy vọng được mời lên là khiêm nhường giả tạo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đó là một sự khiêm nhường giả tạo, một sự kiêu ngạo tinh tế",
+       "sha256": "edc6de1200f8ceaf20a27ab0809c5608ffa6b62255d6d53d3dac675e0fcd542d",
+       "bam_dong": "08b2553c23af6f03d8a88efb4f8cb5a2dc911722"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,7-11, chung cho năm I và II.",
+   "su_diep": "Hãy để Chúa sắp chỗ cho mình.",
+   "ap_dung": [
+    "Nhường một vị trí hay lời khen cho người khác."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Khiêm nhường là sống đúng sự thật",
+   "chu_de": "Người khiêm nhường nhận ra mình hữu hạn và mọi sự là ơn Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,10",
+    "doan": "gospel",
+    "trich": "hãy đi ngồi vào chỗ rốt hết"
+   },
+   "luan_de": "Khiêm nhường không phải thụ động hay tự hạ giả vờ, mà là nhìn đúng sự thật về mình trước Chúa và người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống đúng sự thật",
+     "giai_thich": "Người khiêm nhường nhận ra và tôn trọng sự thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 14,10",
+       "doan": "gospel",
+       "trich": "hãy đi ngồi vào chỗ rốt hết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/003.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Người khiêm nhường phải là người sống đúng sự thật, biết nhận ra sự thật và tôn trọng sự thật",
+       "sha256": "744d1f5529f5569090e7abc588eb431d4fa2030c92fed91818806815ef7e6ebf",
+       "bam_dong": "2c6ad7910a513603e6c5b971c15716a1b692eabb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhận ra giới hạn",
+     "giai_thich": "Nhận ra sự hữu hạn, tội lỗi, yếu hèn của mình trước Chúa và người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/003.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Người khiêm nhường phải là người biết nhận ra sự hữu hạn, những tội lỗi những yếu hèn",
+       "sha256": "744d1f5529f5569090e7abc588eb431d4fa2030c92fed91818806815ef7e6ebf",
+       "bam_dong": "6f281285c67fc6e044993794f8dd8a470edeb423"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mở lòng đón nhận",
+     "giai_thich": "Người khiêm nhường sẵn sàng đón nhận mọi lời chỉ bảo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/003.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Người khiêm nhường là người biết mở rộng tâm lòng, để sẵn sàng đón nhận mọi giáo huấn",
+       "sha256": "744d1f5529f5569090e7abc588eb431d4fa2030c92fed91818806815ef7e6ebf",
+       "bam_dong": "d1907277574d73feb3bb64a85352de4bd1ac725f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Mọi sự là ơn Chúa",
+     "giai_thich": "Vì mọi sự đều do Chúa ban nên sẵn sàng chia sẻ cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/003.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "đều là do Thiên Chúa ban cho",
+       "sha256": "744d1f5529f5569090e7abc588eb431d4fa2030c92fed91818806815ef7e6ebf",
+       "bam_dong": "54c0e3aee2485097cc27b100de0f3e8d027e7400"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vị trí khách quan",
+     "giai_thich": "Khiêm nhường không thất vọng mà mở lòng đón nhận ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Khiêm nhường trước hết hệ tại thái độ xác định vị trí khách quan của mình",
+       "sha256": "cb804ef07390288b867ff2cfdced064e84b0945e8487604329c234aeccb52cda",
+       "bam_dong": "95d96ce4c4121b5208b840a6126333bb4067a2c2"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,7-11.",
+   "su_diep": "Khiêm nhường là sự thật.",
+   "ap_dung": [
+    "Xét mình về một chỗ mình tự đề cao."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Phục vụ như Chúa, không phân biệt trong cộng đoàn",
+   "chu_de": "Chỗ danh dự nhất trong bàn tiệc Nước Chúa là chỗ phục vụ; Chúa rửa chân cho môn đệ.",
+   "loi_chua_nen": {
+    "ref": "Lc 14,10",
+    "doan": "gospel",
+    "trich": "hãy đi ngồi vào chỗ rốt hết"
+   },
+   "luan_de": "Chúa Giêsu thực hành điều Ngài dạy; bàn tiệc Thánh Thể không được chia theo địa vị.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỗ rốt là chỗ danh dự",
+     "giai_thich": "Trong bàn tiệc Nước Chúa, ai phục vụ nhiều là người cao trọng nhất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chỗ danh dự nhất chính là chỗ rốt hết",
+       "sha256": "bf7468b35ca6d3b58f3a53dec3f8271bb00073facef8ec839f32dc55f01e8c7b",
+       "bam_dong": "5e4499079e43074bd9a847efcd964c7f378a6788"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phục vụ là quên mình",
+     "giai_thich": "Phục vụ có tính toán hay mong đáp trả không phải là phục vụ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Phục vụ đích thực thiết yếu là quên mình",
+       "sha256": "bf7468b35ca6d3b58f3a53dec3f8271bb00073facef8ec839f32dc55f01e8c7b",
+       "bam_dong": "1233d6c0ec99fb9fc974fcc4a1786975ccffc082"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa rửa chân môn đệ",
+     "giai_thich": "Chúa làm điều Ngài dạy: quỳ xuống như một người tôi tớ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Trong bữa tiệc vượt qua, Chúa đã quì xuống rửa chân cho các môn đệ như một người tôi tớ",
+       "sha256": "485c9196157111535057710eda2cd960e9f52b32f260d4e4bfce9c50faaf9427",
+       "bam_dong": "eab989b9b438c4c24de6f94f1c6213485ff70f97"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không phân biệt đẳng cấp",
+     "giai_thich": "Trong thánh lễ Hội Thánh không muốn phân biệt giàu nghèo, sang hèn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/004.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Hội Thánh không muốn phân biệt đẳng cấp xã hội",
+       "sha256": "f21f583ac41d6114e3429fbcf30396c2d1e55a8e6a107b18eb45c23cbccc2c22",
+       "bam_dong": "df66f649b763e17a709466894cdffc0d8167bd96"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không thành câu lạc bộ khép kín",
+     "giai_thich": "Xin mọi người tham dự đều cảm thấy thoải mái, không bị loại trừ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/032.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chớ gì mọi phần tử tham dự cuộc họp mừng Chúa nhật của chúng con, đều cảm thấy thoải mái",
+       "sha256": "afad05e3e89468eaef5dbaf3297d37bbc2d59588afd4fa3230073786fbea1a89",
+       "bam_dong": "1751973b249a8765a336ad2d01a5b170823c99ac"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 14,7-11.",
+   "su_diep": "Chỗ của người môn đệ là chỗ phục vụ.",
+   "ap_dung": [
+    "Chọn một việc phục vụ nhỏ không ai thấy."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Thiên Chúa không từ bỏ dân Người (Rm 11)",
+   "chu_de": "Phaolô khẳng định Chúa không bỏ dân Israel; ơn cứu độ nhờ lòng thương xót.",
+   "loi_chua_nen": {
+    "ref": "Rm 11,1",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Thiên Chúa không từ bỏ dân Người mà Người đã chiếu cố trước"
+   },
+   "luan_de": "Sự cứng lòng của Israel nêu bật rằng con người chỉ được cứu nhờ lòng thương xót của Chúa nên phải khiêm tốn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa yêu kẻ không mến Người",
+     "giai_thich": "Chúa vẫn trung thành với dân bất trung; Người không loại trừ ai.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 11,29",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa ban ân huệ và kêu gọi ai, Người không hề hối tiếc"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/009.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "yêu thương những kẻ không mến yêu Người",
+       "sha256": "cb804ef07390288b867ff2cfdced064e84b0945e8487604329c234aeccb52cda",
+       "bam_dong": "38a3a6524f5b919cfc68f22bd80e94d9b716254e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chỉ nhờ lòng thương xót",
+     "giai_thich": "Sự cứng tin cho thấy con người không tự cứu được mình, nên phải khiêm tốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "con người chỉ có thể được cứu độ nhờ lòng thương xót của Thiên Chúa mà thôi",
+       "sha256": "cb804ef07390288b867ff2cfdced064e84b0945e8487604329c234aeccb52cda",
+       "bam_dong": "70cbe06687c9578090be06804d42fefa8c34f123"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phần còn sót lại",
+     "giai_thich": "Chú giải: Israel đích thực luôn là phần còn sót lại, và sự sa ngã của họ cũng có mục đích.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 11,1",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa không từ bỏ dân Người mà Người đã chiếu cố trước"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/024.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The authentic Israel was always a remnant, a fraction of the historical, social phenomenon",
+       "sha256": "29759dea5aff3ce0569a2c44dee11d2a74b4435e36b947dfe47dd541a14b556b",
+       "bam_dong": "af60413f04af3a64c6ee0de5b309869b469a2e9c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Rm 11,1-2a.11-12.25-29).",
+   "su_diep": "Ơn Chúa ban, Người không rút lại.",
+   "ap_dung": [
+    "Tạ ơn Chúa vì tình thương không hối tiếc."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Sống là Đức Kitô (Pl 1,18b-26)",
+   "chu_de": "Phaolô đang bị giam mà vẫn vui, sẵn sàng sống để phục vụ anh em.",
+   "loi_chua_nen": {
+    "ref": "Pl 1,18",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "đó là điều làm tôi vui mừng, và tôi sẽ còn vui mừng mãi"
+   },
+   "luan_de": "Chúa Kitô là tất cả đối với Phaolô: sống hay chết đều tôn vinh Ngài. Kho chỉ có các chú giải tiếng Anh ngắn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sống hay chết đều tôn vinh Chúa",
+     "giai_thich": "Chú giải: dù sống hay chết, Chúa Kitô vẫn được tôn vinh.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 1,18",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "đó là điều làm tôi vui mừng, và tôi sẽ còn vui mừng mãi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/028.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "No matter what happened, whether Paul lived our dies, Christ would be glorified",
+       "sha256": "655771a2351cd27ae53588e48cd9916456ec6f081c8fd7fb6e4ab51845e419db",
+       "bam_dong": "4726168e7eb50d50b98598a3344cee4fd649ce35"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa Kitô là khởi đầu và cùng đích",
+     "giai_thich": "Chú giải: Chúa Kitô là khởi đầu, tiếp diễn và cùng đích của sự sống.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Christ was the beginning of life, Christ is the continuance of life and Christ is the end of life",
+       "sha256": "50212c662d87583051edc12fbb168e639b6e9a59ad9fe85283070c4c82a59ea1",
+       "bam_dong": "9cb786dd98a50f6680abd6aa295e15bd22bb5b8d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sống để phục vụ",
+     "giai_thich": "Chú giải: Phaolô sẵn sàng sống để phục vụ những người ông đã đưa đến đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Pl 1,24",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "nhưng cứ ở lại trong xác thịt thì cần thiết cho anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5306-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he is prepared to live in order to serve his converts and thus give glory to Christ",
+       "sha256": "325731ed6f8d6cbeb071d22c1ee82ed1f0508674849e3da36f4ccd9639484bfa",
+       "bam_dong": "baaf1c20c115d9ea1037e1b3db8fb18573127b50"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm II (Pl 1,18b-26); chỉ có các chú giải tiếng Anh ngắn.",
+   "su_diep": "Sống là Đức Kitô, và vì anh em.",
+   "ap_dung": [
+    "Dâng một việc làm hôm nay để tôn vinh Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5306-I-II/loi-chua.json",
+  "sha256": "7e89427c18680ab24529f7bda020da62f62e3a9618ca74534f9a9c5d35ef5c65",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 16,
+  "van_tay": "d91c0298031f749d729a6747ccc3b89a7ae76e15b00eca14d611164618b5bf51"
+ },
+ "van_tay_nguon": "9fd6fb2ac251fab49fdec4d2d243fd61191b45ce3a06ec2aed55628a32c1e348",
+ "ghi_luc": "2026-12-21T02:34:09.170Z"
+}

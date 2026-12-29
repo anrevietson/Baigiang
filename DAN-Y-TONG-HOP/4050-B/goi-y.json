@@ -1,0 +1,929 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4050-B",
+ "celebrationCode": "4050",
+ "ten_le": "Chúa Nhật V Phục Sinh — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-18",
+  "ghi_chu": "Biên soạn từ các bài của thư mục 4050-B cùng hai bài Chúa nhật B xếp nhầm ở 4053/036.md và 4054/054.md, và bộ Lời Chúa của catholic-cal-vn. Gợi ý 01 theo Phụ lục I Kim Chỉ Nam (năm B)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4050-B/001.md",
+   "ly_do": "Trùng 88% với 4053/036.md"
+  },
+  {
+   "duong_dan": "4050-B/042.md",
+   "ly_do": "Trùng 98% với 4053/036.md"
+  },
+  {
+   "duong_dan": "4050-B/032.md",
+   "ly_do": "Trùng 100% với 011.md"
+  },
+  {
+   "duong_dan": "4050-B/059.md",
+   "ly_do": "Trùng 96% với 038.md"
+  },
+  {
+   "duong_dan": "4050-B/091.md",
+   "ly_do": "Trùng 85% với 015-tach-02.md"
+  },
+  {
+   "duong_dan": "4050-B/092.md",
+   "ly_do": "Trùng 80% với 015.md"
+  },
+  {
+   "duong_dan": "4050-B/015-tach-03.md",
+   "ly_do": "Trùng 84% với 097.md"
+  },
+  {
+   "duong_dan": "4050-B/015-tach-05.md",
+   "ly_do": "Chuyện con cừu minh họa Chúa chăn chiên, không nói về cây nho"
+  },
+  {
+   "duong_dan": "4050-B/037.md",
+   "ly_do": "Hướng dẫn cử hành bằng tiếng Anh, không phải bài giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thầy là cây nho, anh em là cành: ở lại trong Người",
+   "chu_de": "Chúa Phục Sinh không chỉ ở bên ta mà là nguồn sống của Hội Thánh: cành chỉ sinh trái khi còn gắn với cây, nhờ Lời, bí tích và đức mến.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,5",
+    "doan": "gospel",
+    "trich": "Ai ở trong Thầy và Thầy ở trong người ấy, kẻ ấy sẽ sinh nhiều trái"
+   },
+   "luan_de": "Phụ lục I Kim Chỉ Nam gắn Chúa nhật V Phục Sinh năm B với ba chủ đề giáo lý: Đức Kitô là cây nho, lời nguyện Tiệc Ly và đức mến. Bài giảng có thể đi từ nguồn sự sống (Hội Thánh bắt nguồn từ Thiên Chúa), đến cách ở lại (ơn thánh, giới răn, cầu nguyện), rồi đến hoa trái là đức mến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hội Thánh là một cây nho có nguồn từ Thiên Chúa",
+     "giai_thich": "Hình ảnh cây nho nói về nguồn gốc và sự phát triển của Hội Thánh: Cha trồng, Đức Kitô là thân, tín hữu là cành cùng chia sẻ một nhựa sống. Đó là sự hiệp thông bằng ơn thánh chứ không phải chỉ gia nhập một tổ chức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,5",
+       "doan": "gospel",
+       "trich": "vì không có Thầy, các con không thể làm được gì"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "736, 737, 755, 787, 1108, 1988, 2074",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Giáo Hội là một cộng đoàn có nguồn gốc từ nơi Thiên Chúa",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "8acaf73c26edd98a509784aba522fc4eaba65208"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/095.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "bằng ơn thánh để có thể sinh hoa kết quả thiêng liêng",
+       "sha256": "6c679cdb50d2ccddce2748886c516e9c174abb537d2dc4f9ab3c78740803a270",
+       "bam_dong": "e92f0d4868ccf83eaaed5dcd709103c4f5b36f07"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "“Ở lại” có nhiều mức độ: từ hời hợt đến thâm sâu",
+     "giai_thich": "Ai là Kitô hữu cũng ở lại trong Đức Giêsu một cách nào đó, nhưng có người chỉ ở bề ngoài. Ở lại thật là giữ giới răn của Người, và thể hiện ở ý thức, tình cảm và hành động.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,24",
+       "doan": "secondReading",
+       "trich": "Ai giữ các giới răn của Người, thì ở trong Người và Người ở trong họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "tình trạng ấy có nhiều mức độ khác nhau, từ hời hợt bên ngoài đến thâm sâu bên trong",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "6cbe79a8c5629264e34d404d1926e7ea5ef963be"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "luôn luôn ý thức Đức Giêsu ở với mình, ở trong mình",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "bde92af1dcf63e9c8800163cc2b7295a887f437f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tình yêu thúc bách ở lại: lời nguyện của Đức Giêsu đêm Tiệc Ly",
+     "giai_thich": "Đoạn Tin Mừng nằm trong diễn từ và lời nguyện của Đức Giêsu trước khi chịu nạn. Ở lại trong Chúa là sống kết hiệp với Người qua cầu nguyện, tưởng nhớ và thi hành lời Người dạy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,4",
+       "doan": "gospel",
+       "trich": "Các con ở trong Thầy, và Thầy ở trong các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2746-2751",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/036.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Muốn thế thì đương nhiên phải kết hợp chặt chẻ với Đức Kitô",
+       "sha256": "b44e3a284851d0c59a6282c024694bf49b8ab4141f5af8d9ed26d5d857fc7cd1",
+       "bam_dong": "df37c6166a22c73b592295c1529c8648a2b9c249"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/068.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Đêm trước khi chịu chết, Đức Giêsu đã ăn một bữa tối rất đặc biệt",
+       "sha256": "1d2ce85b432848d8a39e49936d6e6047744bd662551670ffcb52b917c00fd7a2",
+       "bam_dong": "026437ff30b3de2579f60a799cbf6da105080e42"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hoa trái là đức mến, không chỉ là lời nói",
+     "giai_thich": "Cành gắn với cây thì sinh trái; trái của Hội Thánh là đức mến. Thư Gioan nhấn mạnh yêu bằng việc làm, và hoa trái bác ái nào cũng mang dấu ấn của Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,18",
+       "doan": "secondReading",
+       "trich": "chúng ta đừng yêu bằng lời nói và miệng lưỡi, nhưng bằng việc làm và chân thật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "953, 1822-1829",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "Chúng ta trồng cây là để thu hoạch hoa trái",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "9b582a58de0785666f99321b1a4e9201382dc026"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "hoa trái của yêu thương, chia sẻ và cảm thông",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "58c6ed054d83d1e74c1701e9606b8f738c529625"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Ga 15,1-8) là trục. Bài đọc II (1 Ga 3,18-24) cho cách ở lại: giữ giới răn tin và yêu thương nhau. Bài đọc I (Cv 9,26-31) cho thấy Hội Thánh bình an nhờ Thánh Thần; Alleluia lặp lại Ga 15,4.",
+   "su_diep": "Không có Thầy, anh em chẳng làm gì được; ở trong Thầy, anh em sinh nhiều trái.",
+   "ap_dung": [
+    "Dành vài phút mỗi ngày đọc một đoạn Lời Chúa và xin ơn ở lại trong Người.",
+    "Chọn một việc bác ái cụ thể trong tuần để lời nói đi đôi với việc làm."
+   ],
+   "duyet": {
+    "ghi_chu": "Phần Phụ lục I chỉ ghi số GLHTCG theo Phụ lục I, chưa đối chiếu nguyên văn GLHTCG. Chưa có đoạn Kim Chỉ Nam đã đối chiếu cho Chúa nhật V Phục Sinh."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Cha cắt tỉa để cành sinh nhiều trái hơn",
+   "chu_de": "Thử thách và mất mát trong đời Kitô hữu có thể là bàn tay người trồng nho đang tỉa cành, để ta bỏ những gì vô ích và sinh trái dồi dào hơn.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,2",
+    "doan": "gospel",
+    "trich": "còn nhành nào sinh trái thì Người tỉa sạch để nó sai trái hơn"
+   },
+   "luan_de": "Nhiều người đọc “bị cắt tỉa” như một sự trừng phạt. Các bài giảng cho thấy ngược lại: người làm vườn chỉ tỉa cành đáng giữ. Gợi ý này đi từ con dao là Lời Chúa, đến những thử thách như cuộc tỉa, rồi đến gương của chính Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con dao cắt tỉa là Lời Chúa",
+     "giai_thich": "Muốn sinh hoa trái dồi dào, ta phải cắt bỏ những thói hư tật xấu; và dụng cụ cắt tỉa là Lời Chúa, sắc bén hơn gươm hai lưỡi.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,3",
+       "doan": "gospel",
+       "trich": "Các con đã được tỉa sạch nhờ lời Thầy đã nói với các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "con dao cắt tỉa đi những điều đó, chính là lời Chúa",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "b2ff8d8c7357f4d3008a5a35a60216a9554bdc50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/096.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Việc xén tỉa mà Đức Kitô đang nhắc đến chính là việc thanh tẩy trọn vẹn tất cả con người",
+       "sha256": "58873e62b26d4d6884f50be93beb5e9c21d622b01e17e6b009f70b1c0bfbc68c",
+       "bam_dong": "8f3f894f5d8bf367d53cd1133b53b67b56c133f3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thử thách như bàn tay người làm vườn",
+     "giai_thich": "Chúa Cha có thể tỉa cành bằng mất mát hay đau khổ, để ta bỏ bớt những bận tâm vô ích và tập trung vào tiến bộ thiêng liêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,2",
+       "doan": "gospel",
+       "trich": "Nhành nào trong Thầy không sinh trái thì Người chặt đi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "giúp người Kitô hữu bỏ bớt những bận tâm vô ích để có thể tập trung năng lực vào việc tiến bộ tâm linh",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "57b33f10df0d9442e3b840e9cef87f4e1a50d00c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/036.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Các ngài mất một điều nhưng được lại một điều khác quý giá hơn nhiều",
+       "sha256": "b44e3a284851d0c59a6282c024694bf49b8ab4141f5af8d9ed26d5d857fc7cd1",
+       "bam_dong": "aae540d5e8fb2bf5d27800da17dc7db5e0581af8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chính Đức Giêsu cũng được Cha “tỉa cành”",
+     "giai_thich": "Theo bài giảng, đường thập giá của Đức Giêsu cho thấy khổ nạn không loại trừ vinh quang; ai chia sẻ đau khổ với Người thì được chia sẻ vinh quang.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,8",
+       "doan": "gospel",
+       "trich": "các con sinh nhiều trái, và như thế các con trở nên môn đệ của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Đọc hạnh các thánh ta thấy hầu như vị thánh nào cũng đều có kinh nghiệm được Thiên Chúa thánh hóa bằng đau khổ",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "f60643837ded455d7393b8009f405e3b31486b96"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Còn chúng ta, Thiên Chúa cũng mời gọi chúng ta chia sẻ đau khổ với Đức Giêsu",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "aea259ab07f733a810c52819b47113e4a6882e2c"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cắt tỉa để thanh sạch, không phải để loại bỏ",
+     "giai_thich": "Việc cắt tỉa dẫn ta đến chỗ thấy cái được trong cái mất. Ai không chấp nhận, dễ biến mình thành cành khô, và điều cần là sự sửa đổi trước khi quá muộn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,6",
+       "doan": "gospel",
+       "trich": "Ai không ở trong Thầy, thì bị vứt ra ngoài như ngành nho, và sẽ khô héo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/036.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Đứng trước cánh rừng, chúng ta không nên dừng lại ở tiếng ngã đổ của cây rừng",
+       "sha256": "b44e3a284851d0c59a6282c024694bf49b8ab4141f5af8d9ed26d5d857fc7cd1",
+       "bam_dong": "53e7e6011983c9ccc024348d1c9c76abe1de6557"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "mỗi người chúng ta cần phải tự vấn mình trước mặt Chúa, để sửa đổi trước khi quá muộn",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "c1caa9743f32f7e19d01c75bc7e9634fc6db315f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Ga 15,1-8 (câu 2-3 và 6). Đáp ca Tv 21 nhắc rằng kẻ tìm Chúa sẽ được no nê.",
+   "su_diep": "Bàn tay tỉa của Cha không phá hủy mà chuẩn bị mùa trái.",
+   "ap_dung": [
+    "Nhìn lại một thử thách gần đây và hỏi: Chúa đang muốn ta bỏ điều gì để sinh trái hơn?",
+    "Cầu nguyện với Lời Chúa mỗi ngày như để Lời “tỉa” tâm hồn."
+   ],
+   "duyet": {
+    "ghi_chu": "Các ví dụ thánh Anphonxô, Inhaxiô và Hồng Y Etchegaray do bài giảng nêu, chưa kiểm chứng độc lập."
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Yêu bằng việc làm: hoa trái của người ở lại",
+   "chu_de": "Tin vào Đức Kitô và yêu thương nhau là một giới răn, và đức tin chỉ thật khi nó thành hoa trái cụ thể.",
+   "loi_chua_nen": {
+    "ref": "1 Ga 3,18",
+    "doan": "secondReading",
+    "trich": "chúng ta đừng yêu bằng lời nói và miệng lưỡi, nhưng bằng việc làm và chân thật"
+   },
+   "luan_de": "Bài đọc II nhắc rằng yêu không dừng ở môi miệng. Gợi ý này nối thư Gioan với cây nho: ai ở lại trong Chúa thì tình yêu lộ ra trong đời sống, vừa với người gần, vừa trong cộng đoàn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời nói phải đi đôi với việc làm",
+     "giai_thich": "Yêu mà chỉ nói suông thì không ai tin, và Chúa cũng không ưa sự giả dối. Đức tin vào Đức Kitô phải được thể hiện bằng đời sống bác ái.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,23",
+       "doan": "secondReading",
+       "trich": "Chúng ta phải tin vào thánh danh Con của Người là Chúa Giêsu Kitô, và phải thương yêu nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "niềm tin này không chỉ là một lời tuyên xưng trên môi miệng",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "39d811f2f4fd9cfc8db341208861a75a62691cc3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/094.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Lời nói phải đi đôi với việc làm, nếu chỉ nói suông chẳng ai tin tôi",
+       "sha256": "05aaad9971af36338a9f5420be5369d744744c56794945fc0cb0b31338f5612d",
+       "bam_dong": "158fd13551963c8427093d37c61dfa5617a1d420"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình yêu Chúa phải hiện ra nơi những hiện thân của Ngài",
+     "giai_thich": "Yêu mến Đức Giêsu cụ thể là yêu những người gần ta nhất: cha mẹ, vợ chồng, anh chị em, bạn bè. Đây là chỗ thử tình yêu của ta.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,24",
+       "doan": "secondReading",
+       "trich": "Ai giữ các giới răn của Người, thì ở trong Người và Người ở trong họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/097.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "tình yêu của ta đối với Ngài phải được thể hiện cụ thể nơi những hiện thân của Ngài",
+       "sha256": "5e530e61caa9792c56f5c7f4542233c3bddd5680920a8fdb1969fdefe02168f1",
+       "bam_dong": "51f67d14ddb2a9ebd0174974d75f8c43736efe62"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4054/054.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Tôi yêu Chúa. Nhưng tôi không luôn yêu Ngài",
+       "sha256": "d87c824d2eea1ef46711fec3c9893cb24a19f210368001651836e94ccda103ce",
+       "bam_dong": "995e787a8e015f5bfc6e4a2445861be715853bf1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hoa trái bác ái mang dấu ấn của Đức Kitô",
+     "giai_thich": "Hoa trái tốt lành là tình yêu bác ái đối với tha nhân qua lời nói và việc làm; ngôn từ nói xấu, nói hành là chướng ngại cần gọt dũa.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,18",
+       "doan": "secondReading",
+       "trich": "nhưng bằng việc làm và chân thật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/096.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hoa trái bác ái nào cũng có dấu ấn của Đức Kitô đóng trên chúng",
+       "sha256": "58873e62b26d4d6884f50be93beb5e9c21d622b01e17e6b009f70b1c0bfbc68c",
+       "bam_dong": "2ceb61c6a281ef0f68a18e37851ffee620dc2152"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/096.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nếu chúng ta sống trong Đức Kitô và Đức Kitô sống trong chúng ta",
+       "sha256": "58873e62b26d4d6884f50be93beb5e9c21d622b01e17e6b009f70b1c0bfbc68c",
+       "bam_dong": "62d80198f779d232314e97fe8977837cff5eb090"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn là gia đình, không phải đám đông",
+     "giai_thich": "Giáo hội là cộng đoàn khi các thành phần hiệp nhất trong tin, cậy, mến. Chỉ đứng cùng nơi cùng lúc thì chỉ là đám đông.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,23",
+       "doan": "secondReading",
+       "trich": "phải thương yêu nhau, như Người đã ban giới răn cho chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/095.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Người ta có thể qui tụ lại cùng nơi, cùng lúc, cùng đợi một chuyến xe",
+       "sha256": "6c679cdb50d2ccddce2748886c516e9c174abb537d2dc4f9ab3c78740803a270",
+       "bam_dong": "13777affee064e9f2b4898698c02a14b6355a28e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/096.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đức Kitô tùy thuộc vào chúng ta có trở nên đôi tay và môi miệng Người hay không",
+       "sha256": "58873e62b26d4d6884f50be93beb5e9c21d622b01e17e6b009f70b1c0bfbc68c",
+       "bam_dong": "62d80198f779d232314e97fe8977837cff5eb090"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (1 Ga 3,18-24) là trục; nối với Ga 15,8 về hoa trái làm Chúa Cha được vinh hiển.",
+   "su_diep": "Yêu bằng việc làm là dấu cho thấy ta đang ở lại trong Chúa.",
+   "ap_dung": [
+    "Chọn một người gần nhất để làm một việc cụ thể thay cho lời nói.",
+    "Giữ miệng lưỡi: tránh nói xấu người khác trong một tuần."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "“Muốn gì cứ xin”: ở trong Chúa thì ý muốn ta hướng về Cha",
+   "chu_de": "Lời hứa “muốn gì cứ xin” không phải sự nuông chiều mà là kết quả của việc ở trong Chúa và để Lời Chúa ở trong ta.",
+   "loi_chua_nen": {
+    "ref": "Ga 15,7",
+    "doan": "gospel",
+    "trich": "Nếu các con ở trong Thầy, và lời Thầy ở trong các con, thì các con muốn gì cứ xin, và sẽ được"
+   },
+   "luan_de": "Lời hứa này dễ bị hiểu như tấm séc trắng. Gợi ý này đi từ phản ứng ngờ vực, qua hình ảnh người cha biết giáo dục, đến điều kiện của lời hứa và kết quả là ý muốn ta nên giống ý Cha.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nghe thì vô lý, vì cha mẹ nuông chiều làm hư con",
+     "giai_thich": "Câu nói thoạt nghe vô lý: người cha nào cho con mọi thứ nó xin sẽ làm hư con. Cần đọc đúng điều kiện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,7",
+       "doan": "gospel",
+       "trich": "thì các con muốn gì cứ xin, và sẽ được"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "hành động muốn gì được nấy sẽ làm hư đứa trẻ",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "402d08ebed3abec03b1dc10a83103a89be69eda9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Có những lúc chiều chuộng, nhưng có những lúc nghiêm nghị",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "d58096f53187ce967ca70d154398b136c9afba7d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa vừa chiều vừa giáo dục",
+     "giai_thich": "Thiên Chúa không làm hư con người. Ngài hướng dẫn để con người lớn lên trưởng thành và có trách nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Ga 3,22",
+       "doan": "secondReading",
+       "trich": "vì chúng ta giữ giới răn Người và làm điều đẹp lòng Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Chúa không bao giờ làm hư con người, và không bao giờ nuông chiều con người",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "ac9a08f4c79ccf72f089938fe56daa15e7610f31"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Ngài muốn họ hiểu rằng, với Thiên Chúa thì",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "9b1ac5ebe3471f91f525f7326e54b3a082e91d9a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Điều kiện: ở trong Chúa và lời Chúa ở trong ta",
+     "giai_thich": "Lời hứa nằm sau điều kiện ở trong Chúa. Khi nhựa sống là Lời Chúa, mọi ý muốn của ta hướng về thánh ý Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,4",
+       "doan": "gospel",
+       "trich": "Cũng như nhành nho tự nó không thể sinh trái được, nếu không dính liền với cây nho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Muốn được mọi sự như ý mình, con người, trước hết phải ở trong Chúa",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "040793af71108aa3fd7b8c6953f4610653721c28"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/087.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "mọi ý muốn con người đều tùy thuộc và hướng trọn vẹn về Thánh Ý của Chúa Cha",
+       "sha256": "d85d591ef53064140c73e08b45ff22395fa5ca74515c485f5f533ea305c20e2a",
+       "bam_dong": "ecf5df575e7b5736ccb6e1236f03b113129fbb4f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầu nguyện nhân danh Đức Giêsu",
+     "giai_thich": "Kết hiệp với Đức Giêsu thì lời cầu nhân danh Người đẹp lòng Chúa Cha và được nhậm lời.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 15,8",
+       "doan": "gospel",
+       "trich": "Ðây là điều làm Cha Thầy được vinh hiển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/090.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Một khi đã kết hiệp với Đức Giêsu như vậy, thì lời cầu nguyện nhân danh Đức Giêsu",
+       "sha256": "a8eae1018f39757b9bd11f15d4626e53aa5b5031060dd122d85c0fb8b794dbc2",
+       "bam_dong": "01ac8ba6a4141c1a3e599a3dd0170ee149220af6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4053/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu còn hứa một điều rất tốt đẹp",
+       "sha256": "b44e3a284851d0c59a6282c024694bf49b8ab4141f5af8d9ed26d5d857fc7cd1",
+       "bam_dong": "c31decc03fe37c588e34d053f877c025d5be94eb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 15,7 trong Tin Mừng; 1 Ga 3,22 nói cùng điều: xin gì được nấy vì giữ giới răn.",
+   "su_diep": "Ở trong Chúa, điều ta xin dần trùng với điều Cha muốn.",
+   "ap_dung": [
+    "Trước khi xin, hỏi: điều này có hợp ý Chúa không?",
+    "Đọc Ga 15,7 mỗi sáng trong tuần."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Barnaba và Saolô: Hội Thánh mở cửa cho người đã từng bách hại",
+   "chu_de": "Bài đọc I cho thấy một Hội Thánh dám tin người từng là kẻ thù, nhờ lời bảo lãnh của Barnaba và công việc của Thánh Thần.",
+   "loi_chua_nen": {
+    "ref": "Cv 9,27",
+    "doan": "firstReading",
+    "trich": "Barnaba dẫn ngài đến gặp các Tông đồ"
+   },
+   "luan_de": "Cành nho ghép vào thân thì sinh trái; Saolô là ví dụ cụ thể. Gợi ý này đi từ nỗi sợ ban đầu, qua người bảo lãnh, đến sự hiệp thông và bình an Hội Thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nỗi sợ và sự ngờ vực ban đầu",
+     "giai_thich": "Danh tiếng bách hại của Saolô khiến Giáo hội Giêrusalem ngại; họ không tin ông là môn đệ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 9,26",
+       "doan": "firstReading",
+       "trich": "mọi người đều sợ ngài, không tin rằng ngài đã trở thành môn đệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/034.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "won the confidence of the Christians whom he had formerly persecuted",
+       "sha256": "ce2bebcb8fe20b71e6862cbbede00a391fcf7b1619bad9503dc5679d45e2fe4a",
+       "bam_dong": "4fb250b97d6a2563842e1e592b85f93b77a04245"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Lúc đó, các tông đồ và cộng đoàn tiên khởi vẫn còn nhiều e dè đối với con người của Saolô",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "af2cb457d615b69eb98237559ff30d90f6b44697"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Barnaba: người bảo lãnh",
+     "giai_thich": "Barnaba kể lại cuộc gặp Đấng Phục Sinh trên đường Đamát; Saolô cũng đã tuyên xưng niềm tin ngay ở Đamát.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 9,27",
+       "doan": "firstReading",
+       "trich": "ngài thuật lại cho các ông biết trên đường ngài đã thấy Chúa thế nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/093.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chính niềm tin và sự gắn bó với Đức Kitô đã làm nên cuộc đổi đời của Saolô",
+       "sha256": "60510ea2a8c471aa8f478fb38dd3d99f2a7cb37255feee83453f67b25818693e",
+       "bam_dong": "39fc97797ba858d6850a6d43f64096ae1ed87141"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "But they had known Barnabas, a generous Levite of Cypriot origin",
+       "sha256": "bd06fa90ecb20633365722816a73883e480e4bd0a502e2602ec88b2bf56f68d9",
+       "bam_dong": "c8ec1043c480ea1f0c16da7de2dfd0b42efe7872"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Độc lập mà vẫn hiệp thông",
+     "giai_thich": "Saolô được Chúa gọi trực tiếp nhưng vẫn vào hiệp thông với Hội Thánh mẹ. Ơn gọi cá nhân và Giáo hội không loại trừ nhau.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 9,28",
+       "doan": "firstReading",
+       "trich": "dạn dĩ xưng danh Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/036.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "he contacts the mother Church and enters into communion with the other apostles",
+       "sha256": "5212e305c22395e6c1e81489121de481d363ca53803266ad05d1dbc41f8cae2d",
+       "bam_dong": "f70f90b66b1535206364ef33194eb7aebe7e3702"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/033.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Paul is anxious to maintain close contact with the Jerusalem authorities",
+       "sha256": "bd06fa90ecb20633365722816a73883e480e4bd0a502e2602ec88b2bf56f68d9",
+       "bam_dong": "2258c2e661c6de87f8093509dae8556d397e2345"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bách hại Giáo hội là bách hại chính Đức Kitô",
+     "giai_thich": "Phaolô sau này hiểu rằng tín hữu là chi thể trong thân thể của Đức Kitô; như cành trong cây nho.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 9,31",
+       "doan": "firstReading",
+       "trich": "Hội Thánh được bình an trong miền Giuđêa, Galilêa và Samaria"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/095.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "bách hại người Kitô giáo là bách hại chính Đức Ki-tô vì người tín hữu là những chi thể",
+       "sha256": "6c679cdb50d2ccddce2748886c516e9c174abb537d2dc4f9ab3c78740803a270",
+       "bam_dong": "80aacae78e7ee30dd217dce87a3bc0b7e5c26585"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4050-B/033.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "the spread of the Church and the joy which filled its members is the work of the Holy Spirit",
+       "sha256": "bd06fa90ecb20633365722816a73883e480e4bd0a502e2602ec88b2bf56f68d9",
+       "bam_dong": "4559d223795d774b15620c4df8fcee7e9d685e22"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (Cv 9,26-31) nối với Tin Mừng: Saolô là cành ghép vào cây nho, sinh trái nhờ ở trong Đức Kitô.",
+   "su_diep": "Hội Thánh lớn lên khi dám đón người đã từng là kẻ thù, nhờ Thánh Thần.",
+   "ap_dung": [
+    "Làm Barnaba cho một người đang bị ngờ vực trong cộng đoàn.",
+    "Cầu nguyện cho người từng làm tổn thương mình."
+   ],
+   "duyet": {
+    "ghi_chu": "Một số nguồn bằng tiếng Anh."
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4050-B/loi-chua.json",
+  "sha256": "57bd644aac30a195253863ae52da0cddba1ef14041efc3313d39caef8a2ea6e0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 65,
+  "so_doc_lap": 57,
+  "van_tay": "ed6449cc6f2ed2fe7404fc11194d5bbd0d8356a63f982c1c129f688c891befd3"
+ },
+ "van_tay_nguon": "95653bb0bc7cc20b491fdd528afa42dc6183d024472b6f2dd5b158a181c4ac9b",
+ "ghi_luc": "2026-12-18T03:13:04.155Z"
+}

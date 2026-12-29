@@ -1,0 +1,626 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5204-I-II",
+ "celebrationCode": "5204",
+ "ten_le": "Thứ Năm tuần XX Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tin Mừng dùng chung cho năm I và II; gợi ý 4 theo bài đọc I năm I, gợi ý 5 theo năm II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5204-I-II/046.md",
+   "ly_do": "Bài về dụ ngôn mười trinh nữ, không thuộc ngày này."
+  },
+  {
+   "duong_dan": "5204-I-II/042.md",
+   "dong": [
+    32,
+    68
+   ],
+   "ly_do": "Phần sau là chú giải sách Rút và Ed 37 của ngày hôm sau."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Từ lời mời đến bàn tiệc Thánh Thể",
+   "chu_de": "Thiên Chúa là người mời trước; Thánh lễ là lúc ta đáp lại ngay hôm nay.",
+   "loi_chua_nen": {
+    "ref": "Mt 22,4",
+    "doan": "gospel",
+    "trich": "mọi sự đã sẵn sàng: xin mời các ông đến dự tiệc cưới"
+   },
+   "luan_de": "Dụ ngôn mở đầu bằng một lời mời rộng lượng. Kim Chỉ Nam nhắc bài giảng dẫn cộng đoàn đến việc cử hành Thánh Thể, nơi lời mời ấy thành bàn ăn thật.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thiên Chúa mời, không ép",
+     "giai_thich": "Sáng kiến thuộc về Chúa; con người vẫn tự do đáp lại.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thiên Chúa mời gọi mà không ép buộc ai cả",
+       "sha256": "4c083afda06bb6d3459013ea4c825df8bcee25bc89070b64d1ea0a7db31a90fb",
+       "bam_dong": "9166f0c5289a303671fbd9f4889331dae5368773"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/042.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa mời. Thiên Chúa kêu gọi.",
+       "sha256": "eed02ead2c4cbd77ab43b257e13865328e4ef5aee7518524ca2716d2205988ca",
+       "bam_dong": "57740b51892ce161be46577de8408fe9e2dabdcb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai bàn tiệc đã dọn",
+     "giai_thich": "Lời Chúa và Mình Chúa được dọn cho ta trong chính Thánh lễ này.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/061.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Chúa dọn sẵn cho ta hai bàn tiệc là Thánh Thể và Lời Chúa",
+       "sha256": "b70eaa6df9c192e75e83d30a71ca6bb37cd00ea94121b53f0fcba6c5c720dd90",
+       "bam_dong": "5632cfda2f047121a21d81dc8f1779819f1b0cdb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/036.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "it is God's invitation we are answering",
+       "sha256": "4d94c948c8209f8144281e9038256b2afe4de0e4b07f29dd4fda1e2475936ddf",
+       "bam_dong": "3f103929691ce41eb2e4b6ac34127e08fa4cb78b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tiệc của hiệp thông",
+     "giai_thich": "Ngồi chung bàn thì không thể khép lòng với người bên cạnh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "việc chia sẻ cho nhau cùng một của ăn",
+       "sha256": "7a010d4f4394580050e00aa0990f7e682b95f1e622445d62ed7c758483bed64a",
+       "bam_dong": "c9d14de323155c82e79d05e06ef27886d7284296"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "thay vì gắp thức ăn cho vào miệng mình",
+       "sha256": "9fb15f963bc6cd95d178c0abd41c91b43b322a8876b27a343248f69bf285ef55",
+       "bam_dong": "1fc4b776198766288055b329d5e2f8a18cfcf061"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả hai năm đều nói Chúa quy tụ một dân cho Người; Tin Mừng gọi cuộc quy tụ ấy là tiệc cưới.",
+   "su_diep": "Bàn đã dọn, người mời đang đợi: hãy đến.",
+   "ap_dung": [
+    "Đến nhà thờ sớm để dọn lòng trước lễ.",
+    "Mời một người lâu ngày vắng lễ cùng đi."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Những lý do nghe rất bình thường",
+   "chu_de": "Người ta ít khi chống Chúa công khai; thường là bận ruộng, bận buôn, rồi để lời mời trôi qua.",
+   "loi_chua_nen": {
+    "ref": "Mt 22,5",
+    "doan": "gospel",
+    "trich": "người thì đi thăm trại, người thì đi buôn bán"
+   },
+   "luan_de": "Khách không đến vì coi việc khác trọng hơn. Câu ấy chạm vào lịch sống của người hôm nay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Việc tốt cũng có thể thành cớ",
+     "giai_thich": "Công việc, giải trí không xấu; xấu là khi chiếm chỗ của Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/061.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chúng ta coi việc “đi thăm trại” và “buôn bán”",
+       "sha256": "b70eaa6df9c192e75e83d30a71ca6bb37cd00ea94121b53f0fcba6c5c720dd90",
+       "bam_dong": "ce72e5d63b1b2aea79aac0461aba2da5453a6a0f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/008.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "bận, không có giơ",
+       "sha256": "8087a1769fdc373a0e64216d2c55f7053a8f98bc14571b794d6d0f7c14fda938",
+       "bam_dong": "bf04e360c6dd6af50dd8e7d28d1cf78a5dc5dfc5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Từ chối qua những việc nhỏ",
+     "giai_thich": "Nói không với người cần ta cũng là nói không với lời mời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Từ chối một người nghèo khổ cần đến ta",
+       "sha256": "4770170d74e909bfce7f163b9c1a02a170df332349c94df90df5f47350bf657a",
+       "bam_dong": "0b51d37453d79515065847437160782951a65a4e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Từ chối một hy sinh cần thiết",
+       "sha256": "4770170d74e909bfce7f163b9c1a02a170df332349c94df90df5f47350bf657a",
+       "bam_dong": "b20f67e364ead23711cef2d15f4f98fe1c24fe98"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đủ đầy dễ sinh tự mãn",
+     "giai_thich": "Khi thấy mình không thiếu gì, ta không còn đói tiệc của Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/009.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "người ta sống trong giầu có dư thừa và độc lập tự mãn",
+       "sha256": "585407687afe4e31fadcd4684c6f5df82f3324049e951f2c770359d817999438",
+       "bam_dong": "266da9f4c01ceaa7f8c1f6a58964b601166d3c37"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/047.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "từ chối giáo huấn của Chúa",
+       "sha256": "6106c0d7952d37e8f58219c3c46c29f0e26010d5dd6e3e34a2474e497430d56d",
+       "bam_dong": "877959fd089a94626f0cdaecf5b22467ac67e986"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Vua sai đầy tớ đi mời lại nhiều lần: Chúa kiên nhẫn trước khi người ta mất cơ hội.",
+   "su_diep": "Đừng để việc gấp lấn mất việc quan trọng nhất.",
+   "ap_dung": [
+    "Ghi giờ cầu nguyện vào lịch như một cuộc hẹn.",
+    "Không dùng dụ ngôn để kết án người vắng lễ vì hoàn cảnh."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Chiếc áo cưới",
+   "chu_de": "Cửa mở cho mọi người, nhưng đã vào thì không thể giữ nếp sống cũ.",
+   "loi_chua_nen": {
+    "ref": "Mt 22,12",
+    "doan": "gospel",
+    "trich": "sao bạn vào đây mà lại không mặc y phục lễ cưới?"
+   },
+   "luan_de": "Được mời là ơn; mặc áo cưới là đáp lại ơn ấy bằng đời sống mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vào Hội Thánh chưa phải là đích",
+     "giai_thich": "Phép Rửa mở cửa; đời sống công chính phải tiếp theo.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/029.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Mere membership of the Church is not enough",
+       "sha256": "9696b48c398c06c377ddd3605f51bae874a8143bc4efacf9983b35b18d6e2dc0",
+       "bam_dong": "e52aacc13a7317b452fa5eb9ac8b1713f9f8903e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/043.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "các Ki-tô hữu không được khinh xuất",
+       "sha256": "db057dec08fc35827505263a6f32feae3271d0e8467d31e09be5db3cecebfb1d",
+       "bam_dong": "eca5bf5aafd08c273870577904348b074b1edabb"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Mặc lấy Đức Kitô",
+     "giai_thich": "Áo cưới là tâm tình và cách sống của Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/006.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "không thể làm môn đệ đức Kitô mà không mặc lấy tâm tư",
+       "sha256": "df036b0c74a27096fca9dff8aa2b6f7d684f89227ed68f75f5a1e72f9709c147",
+       "bam_dong": "7208515c4bddbc00a5d7661fef2467706cf38a7e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/002.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "áo cưới ở đây tượng trtíng cho nếp sống Đức tin",
+       "sha256": "4c083afda06bb6d3459013ea4c825df8bcee25bc89070b64d1ea0a7db31a90fb",
+       "bam_dong": "fad6b5b3519a411d7650335efc2cf0c5e6d08cd7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Áo của niềm vui và yêu thương",
+     "giai_thich": "Một khuôn mặt biết vui và biết chia sẻ làm chứng cho Tin Mừng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/044.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "y phục lễ cưới của chúng ta chính là niềm vui ơn cứu độ",
+       "sha256": "7c0ad40618b4f81663b968e4d870cc730dafa0a880d71ad9327a1cddf2fb32d9",
+       "bam_dong": "7f1b6918c862fdc8132a911e1992b59ed721a0dc"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/047.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "đức ái không được giả hình",
+       "sha256": "6106c0d7952d37e8f58219c3c46c29f0e26010d5dd6e3e34a2474e497430d56d",
+       "bam_dong": "f5eadfe35cec9ade6e9f30bda87242524d124319"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người được gọi từ ngả đường, xấu lẫn tốt, đều được đón; sau đó mỗi người được hỏi về chiếc áo.",
+   "su_diep": "Ơn nhưng không đòi một đời đáp lại.",
+   "ap_dung": [
+    "Xét một thói quen cũ cần cởi bỏ và xin ơn hòa giải.",
+    "Không tự cho mình quyền xét ai đã mặc áo cưới hay chưa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Lời khấn của ông Giéphtê và sự phân định",
+   "chu_de": "Một trang Kinh Thánh đau lòng: trung tín với Chúa không bao giờ biện minh cho việc hại người vô tội.",
+   "loi_chua_nen": {
+    "ref": "Tl 11,31",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "con sẽ dâng nó cho Chúa làm của lễ toàn thiêu"
+   },
+   "luan_de": "Ông Giéphtê hứa vội khi ra trận và người con gái phải trả giá. Kinh Thánh kể lại, không bảo ta bắt chước.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một thời đại còn thô lỗ",
+     "giai_thich": "Mạc khải đi từng bước; trang này phản ánh phong tục mà Chúa sẽ sửa dạy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "luân lý thời đó đôi khi quá thô lỗ",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "01e134a61b947ca180de5c8ec16b6982ad5e5ec3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "người cha đã khấn hứa thiếu khôn ngoan",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "e170892ee4caf37bc736504681f758c794462346"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng mặc cả với Chúa",
+     "giai_thich": "Đem điều không thuộc quyền mình để đổi ơn là hiểu sai về Thiên Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "chẳng hy sinh quá dễ dàng những người",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "a94a7d2c5daaccf379a1086ac8ed75fb0136f75d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "có người chê ông là ác nhân",
+       "sha256": "8087a1769fdc373a0e64216d2c55f7053a8f98bc14571b794d6d0f7c14fda938",
+       "bam_dong": "3276010e48f8cdd167386f1bacc50ad116499613"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời hứa đẹp nhất là vâng ý Chúa",
+     "giai_thich": "Đáp ca thưa: con đến để làm theo ý Chúa; điều Chúa muốn là trái tim chứ không phải lời thề vội.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "là kẻ thi hành ý muốn của Thiên Chúa",
+       "sha256": "df036b0c74a27096fca9dff8aa2b6f7d684f89227ed68f75f5a1e72f9709c147",
+       "bam_dong": "70073927661332d7741878af2c9a563bf5b31647"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/002.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chỉ có những ai thực thi ý Chúa muốn",
+       "sha256": "4c083afda06bb6d3459013ea4c825df8bcee25bc89070b64d1ea0a7db31a90fb",
+       "bam_dong": "d88efe5ce1c1c6f690c4576d3618903f9c4bbd86"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ông Giéphtê giữ lời bằng giá đau thương; khách trong dụ ngôn nhận lời mà không thay áo. Chúa muốn một sự đáp lại khôn ngoan và thật lòng.",
+   "su_diep": "Nghĩ kỹ trước khi hứa; không ai được hy sinh người khác nhân danh Chúa.",
+   "ap_dung": [
+    "Trước khi khấn hứa điều gì, hỏi ý một người hướng dẫn khôn ngoan.",
+    "Nói rõ với cộng đoàn: Hội Thánh không chấp nhận việc sát tế con người."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Quả tim mới để đến dự tiệc",
+   "chu_de": "Áo mới không phải tự may lấy: Chúa rửa sạch và ban thần trí trước.",
+   "loi_chua_nen": {
+    "ref": "Ed 36,26",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ta sẽ ban cho các ngươi quả tim mới"
+   },
+   "luan_de": "Ngôn sứ Êdêkien cho thấy việc đổi mới bắt đầu từ Thiên Chúa. Đó là cách ta nhận được chiếc áo cưới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa thanh tẩy trước",
+     "giai_thich": "Nước trong sạch Chúa rảy nhắc ta ơn Phép Rửa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/062.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God himself will cleanse his people",
+       "sha256": "fe95315643192b1c9c07912eb9f8e35ca5a771482869855e7168a1b1f8163095",
+       "bam_dong": "02146f5dd2a8f0eb0336bd0d9f6ff5a35ec56941"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Kiên trì mong đợi phép thánh tẩy",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "aff9bb687e65c8b4dc97b667da0b925224d670a1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đá thành thịt",
+     "giai_thich": "Trái tim biết đau trước nỗi đau người khác là dấu Chúa đang làm việc.",
+     "kinh_thanh": [
+      {
+       "ref": "Ed 36,26",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "cất khỏi xác các ngươi quả tim bằng đá"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "một quả tim dễ bị tổn thương và nhạy cảm",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "0c6b4d7f685831e3d989c76c2daaddcac18435c7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Trở nên \"con người mới\" không thể nào",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "fcd698d14a931e9a5941300ab6a482cf4a35d03b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đời sống làm rạng danh Chúa",
+     "giai_thich": "Người được rửa sạch thành chứng nhân giữa đời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/063.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "họ phải là chứng nhân về sự hiện diện",
+       "sha256": "db6b3f1032cdb9e33065e66c5307e0ff442e1f9c17a6dbe8542fda808a446488",
+       "bam_dong": "82f904c58b5691ba178bf38622810a5658134eeb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5204-I-II/047.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "đưa nhiều người, nhất là những người chung quanh mình",
+       "sha256": "6106c0d7952d37e8f58219c3c46c29f0e26010d5dd6e3e34a2474e497430d56d",
+       "bam_dong": "6c2c20b2b3dd2c530875cbdfa34dd77e7e1b839a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chúa quy tụ dân về đất của họ; vua quy tụ khách từ ngả đường. Trong cả hai, điều mới là ơn ban.",
+   "su_diep": "Hãy xin quả tim mới rồi để nó đổi cách mình sống.",
+   "ap_dung": [
+    "Đọc chậm Thánh vịnh 50: xin tạo cho con quả tim trong sạch.",
+    "Làm một việc cụ thể cho người lâu nay mình dửng dưng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5204-I-II/loi-chua.json",
+  "sha256": "3b28f738619df94518eab6f32caba71945425b95792736107cab3098bc48a325",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 26,
+  "so_doc_lap": 22,
+  "van_tay": "4d8d73e02e1f162723fa59d1ce30d56d1919b6556c0c77754550c03655162193"
+ },
+ "van_tay_nguon": "8dbfcd2e74533c18e89674a243c9525c6c4f04eb81ccc1b34900fc61bc75c91b",
+ "ghi_luc": "2026-12-20T08:10:43.008Z"
+}

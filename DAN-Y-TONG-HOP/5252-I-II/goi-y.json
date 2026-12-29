@@ -1,0 +1,436 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5252-I-II",
+ "celebrationCode": "5252",
+ "ten_le": "Thứ Ba Tuần XXV Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục; ngày thường không có mục riêng trong Phụ lục I. Kho chưa có bài giảng về bài đọc I năm II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5252-I-II/024.md",
+   "ly_do": "một câu chú giải, ý đã có ở 023"
+  },
+  {
+   "duong_dan": "5252-I-II/034.md",
+   "ly_do": "trùng 011"
+  },
+  {
+   "duong_dan": "5252-I-II/035.md",
+   "ly_do": "bàn về trẻ Giêsu trong đền thờ, không thuộc bài Tin Mừng này"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Gia đình mới của Đức Giêsu",
+   "chu_de": "Ai nghe Lời Thiên Chúa và đem ra thực hành thì là người nhà của Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 8, 19-21",
+    "doan": "gospel",
+    "trich": "Mẹ và anh em Ta là những người nghe lời Thiên Chúa và đem ra thực hành"
+   },
+   "luan_de": "Đức Giêsu mở gia đình mình cho mọi người, trên nền tảng đức tin chứ không phải huyết thống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Liên hệ đức tin là trên hết",
+     "giai_thich": "Chúa không chối bỏ người thân, Người nâng mọi liên hệ lên một tầm cao hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "mối liên hệ quan trọng nhất đối với Ngài là liên hệ đức tin",
+       "sha256": "8f9552c70c3fcfd0129dbdcd6dad86737a49eb38e72c45454492c5b6c5d926c9",
+       "bam_dong": "ba5a6b8c0e30f41e29586ebfc80b2453b7b2005d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quy tụ bởi Lời",
+     "giai_thich": "Sứ mạng của Chúa là rao giảng để làm nên một gia đình của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "quy tụ những ai nghe và thực hành Lời Chúa thành một gia đình của Thiên Chúa",
+       "sha256": "0d9e73b576eebb5af5f71e07ed37d250d9039e7d19a2d1d4311e228e9b2f5911",
+       "bam_dong": "13eb3c4102d6932b8c3798bec2900dcf427b7846"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nghe để sống, không chỉ để nhìn",
+     "giai_thich": "Đám người muốn thấy chưa hẳn là người muốn nghe.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ý muốn của họ chỉ là muốn “thấy” Ngài",
+       "sha256": "bcf7a80bb379d6eacca490b4a2f7d2d8c19c14d6540f79a8f93dc01111dd8b4c",
+       "bam_dong": "1217b7e8e199b2a64b61e503262167b7d561d41f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Danh hiệu chưa đủ",
+     "giai_thich": "Mang tên Kitô hữu mà không sống Lời thì vẫn đứng ở ngoài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Dấu hiệu đích thực của môn đệ Chúa Kitô không phải là danh nghĩa đạo",
+       "sha256": "8f9552c70c3fcfd0129dbdcd6dad86737a49eb38e72c45454492c5b6c5d926c9",
+       "bam_dong": "aa4ea9f5b5a70b317657c0e2c4b061fb4a4ceefe"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I: dân hồi hương vui mừng dựng lại nhà Chúa; Tin Mừng cho thấy nhà Thiên Chúa còn là một gia đình người nghe Lời. Năm II: kho chưa có bài giảng về Cn 21,1-6.10-13.",
+   "su_diep": "Chúa mời bạn vào nhà: hãy nghe và làm.",
+   "ap_dung": [
+    "Đọc chậm một đoạn Tin Mừng mỗi ngày và chọn một việc để làm.",
+    "Cầu nguyện cho gia đình cùng lắng nghe Lời Chúa."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Đức Maria, người thuộc gia đình Chúa trước nhất",
+   "chu_de": "Lời Chúa không hạ thấp Đức Mẹ mà chỉ ra điều làm Mẹ đáng được ca tụng.",
+   "loi_chua_nen": {
+    "ref": "Lc 8, 19-21",
+    "doan": "gospel",
+    "trich": "mẹ và anh em Chúa Giêsu đến tìm Người"
+   },
+   "luan_de": "Mẹ là Mẹ Đấng Cứu Thế vừa theo huyết nhục vừa vì đã tin và giữ Lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lắng nghe, ghi nhớ, thi hành",
+     "giai_thich": "Cả đời Mẹ là câu trả lời xin vâng được sống mỗi ngày.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Người là kẻ luôn luôn lắng nghe và làm theo Lời Chúa",
+       "sha256": "bcf7a80bb379d6eacca490b4a2f7d2d8c19c14d6540f79a8f93dc01111dd8b4c",
+       "bam_dong": "a11ab4884ae72b6d243868c95ee136796f1ce563"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người đầu tiên trong số những kẻ nghe Lời",
+     "giai_thich": "Câu trả lời của Chúa quy chiếu về Mẹ một cách kín đáo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/009.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đức Maria chẳng phải là người đầu tiên trong số những kẻ “nghe lời Thiên Chúa và đưa ra thực hành” đó sao",
+       "sha256": "992b19883513eaf717639d17bba370ee7c0fedd1b258cb62c27ae41dad0bf05e",
+       "bam_dong": "0cbd275e09c97393c726d865e0815c2d74ecd0c0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đi theo tới Can-vê",
+     "giai_thich": "Thực thi Lời không dừng ở lúc dễ dàng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/010.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "mẹ thân xác bà mẹ theo Đức Ki-tô tới đỉnh Can-vê",
+       "sha256": "1f15e8829672fc99afca94319782bebd869eca8db623c708f3e1a24a270cf0f9",
+       "bam_dong": "85d51fec845cc32778a723960393bf8e7f7048a8"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bí quyết cho mỗi gia đình",
+     "giai_thich": "Tin, yêu và tín thác làm nên sự vững chắc của nhà Nadarét.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/008.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "sự tín thác chính là bí quyết của gia đình Nazarét",
+       "sha256": "f23b92dd78352fc56c4d1cc0f59da7ae319c8a0ad160a7611632a5c51cc96585",
+       "bam_dong": "d5375f4e57382edd67ec706e6162a4001a7a2f4d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Alleluia chúc phúc cho người lắng nghe và tuân giữ Lời; Đức Maria là khuôn mẫu của mối phúc ấy. Năm II: kho chưa có bài giảng về Cn 21,1-6.10-13.",
+   "su_diep": "Học nơi Mẹ cách thưa xin vâng với Lời.",
+   "ap_dung": [
+    "Lần một chục Mân Côi mầu nhiệm Truyền Tin.",
+    "Giữ một câu Lời Chúa trong lòng suốt ngày."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Hoa trái của người nhà Chúa",
+   "chu_de": "Lời được thực hành lộ ra nơi cách ta đối xử với anh chị em.",
+   "loi_chua_nen": {
+    "ref": "Lc 8, 19-21",
+    "doan": "gospel",
+    "trich": "những người nghe lời Thiên Chúa và đem ra thực hành"
+   },
+   "luan_de": "Gia đình Thiên Chúa được nhận ra qua yêu thương, tha thứ và phục vụ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu thương, tha thứ, phục vụ",
+     "giai_thich": "Đó là những hoa trái chứng tỏ Lời đã bén rễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/003.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "hành động yêu thương, tha thứ, nhẫn nhụa phục vụ",
+       "sha256": "b36e327787591283190f82b32a3f9ae249dd2bb17bbc887beaf8e7da39458464",
+       "bam_dong": "c613ce4dfed6bef42eade90b30c7c6a4c29568f0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người bên cạnh là anh em thật",
+     "giai_thich": "Mỗi người mang hình ảnh Thiên Chúa, đáng được kính trọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "tôi phải đối xử với người bên cạnh như là anh em thật của tôi",
+       "sha256": "65f077e58675230cbad0b397693a85fbf6f9d038290b7968e0577e531821650a",
+       "bam_dong": "edfab7d20ae52478c595402759dd4ee055de451c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện phải thành hành động",
+     "giai_thich": "Chiêm niệm cần thiết nhưng phải đưa ta bước ra với người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chiêm niệm không thôi thì chưa đủ",
+       "sha256": "c0b85e104197a2b2a91482d4ade966a322415c28438d2f88cb306587bb916789",
+       "bam_dong": "7790e8aaf15b92ef491070eb4158e2e3cfd31687"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến với người đang buồn",
+     "giai_thich": "Một thành viên của gia đình Chúa mang tình yêu của Người đến cho kẻ nản lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/012.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Khi bạn thấy một ai buồn nản, hãy mang tình yêu của Thiên Chúa đến cho họ",
+       "sha256": "c0b85e104197a2b2a91482d4ade966a322415c28438d2f88cb306587bb916789",
+       "bam_dong": "e3e3f42b5c5f8fdf2c10061f16a2b7df23bd54e4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca xin được dẫn đi trong luật Chúa: luật ấy trọn vẹn khi thành tình huynh đệ. Năm II: kho chưa có bài giảng về Cn 21,1-6.10-13.",
+   "su_diep": "Người ta nhận ra con cái một nhà qua cách sống.",
+   "ap_dung": [
+    "Làm một việc phục vụ trong nhà mà không đợi ai nhờ.",
+    "Hỏi thăm một người trong cộng đoàn đang vắng bóng."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Cùng nhau dựng nhà cho Thiên Chúa",
+   "chu_de": "Dân hồi hương hoàn tất đền thờ và vui mừng hiến thánh; cộng đoàn hôm nay được mời xây cả nhà lẫn người.",
+   "loi_chua_nen": {
+    "ref": "Esd 6, 7-8. 12b. 14-20",
+    "doan": "firstReading",
+    "trich": "đều vui mừng hiến thánh nhà Thiên Chúa",
+    "nam": "I"
+   },
+   "luan_de": "Công trình bên ngoài có ý nghĩa khi giúp dân nghe và giữ Lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Vâng lệnh Chúa mà xây",
+     "giai_thich": "Dân kiên trì làm theo điều Chúa truyền dù đã trải qua lưu đày.",
+     "kinh_thanh": [
+      {
+       "ref": "Esd 6, 7-8. 12b. 14-20",
+       "doan": "firstReading",
+       "trich": "họ xây cất và hoàn thành theo lệnh Chúa Israel truyền dạy",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/009.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "dân Do thái theo lệnh truyền của Thiên Chúa đã nỗ lực xây cất đền thờ cho Người",
+       "sha256": "992b19883513eaf717639d17bba370ee7c0fedd1b258cb62c27ae41dad0bf05e",
+       "bam_dong": "11b54ccf6eee90bfbf701fd8c7f70bad1d0fe85d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhiều hạng người chung một việc",
+     "giai_thich": "Chúa quy tụ vua, tư tế và dân thường cho công trình của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/009.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "tạo sự hòa hợp lạ lùng giữa nhiều hạng người với nhau",
+       "sha256": "992b19883513eaf717639d17bba370ee7c0fedd1b258cb62c27ae41dad0bf05e",
+       "bam_dong": "04f0fe658b5f420aab1f87e82787976c04fb196c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hơn cả việc bề ngoài",
+     "giai_thich": "Điều Chúa mong là lòng yêu mến và việc giữ luật.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/009.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "người ta yêu mến phục vụ Người, giữ luật Người chứ không phải là làm những việc thuần tuý bề ngoài",
+       "sha256": "992b19883513eaf717639d17bba370ee7c0fedd1b258cb62c27ae41dad0bf05e",
+       "bam_dong": "0a35f2563379fbebc39a0ac603f00d053cc65d8e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn giúp nhau giữ Lời",
+     "giai_thich": "Thân thiết theo cảm tính chưa đủ; cần nâng nhau nghe và làm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5252-I-II/009.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "còn biết cùng giúp nhau “nghe và giữ lời Thiên Chúa”",
+       "sha256": "992b19883513eaf717639d17bba370ee7c0fedd1b258cb62c27ae41dad0bf05e",
+       "bam_dong": "6189098a310dfc0af67485867e32b6ff7dbd527d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca năm I: vui mừng tiến vào nhà Chúa. Tin Mừng mở rộng ngôi nhà ấy cho mọi người nghe Lời.",
+   "su_diep": "Xây nhà thờ đi đôi với xây cộng đoàn.",
+   "ap_dung": [
+    "Góp một phần công sức vào việc chung của giáo xứ.",
+    "Tham gia hoặc khởi sự một buổi chia sẻ Lời Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5252-I-II/loi-chua.json",
+  "sha256": "54ccf8e58449eece0a26a21e26566f035f1c984d1776bd632a4c91860052dfdb",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 14,
+  "so_doc_lap": 13,
+  "van_tay": "cdc0017e7e184aa2fded9136130b0973bd5557c8907c49e3c6505ef37e49b2e3"
+ },
+ "van_tay_nguon": "c43c1eb70448ff60575a158b9502d3bae7950abd3ffb9c6e60d131843aa40c0a",
+ "ghi_luc": "2026-12-29T02:53:49.040Z"
+}

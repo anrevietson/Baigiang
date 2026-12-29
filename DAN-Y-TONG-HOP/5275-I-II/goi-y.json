@@ -1,0 +1,639 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5275-I-II",
+ "celebrationCode": "5275",
+ "ten_le": "Thứ Sáu tuần XXVII Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 14/18 bài giảng độc lập (3 bài trùng, 1 bài chỉ là văn bản bài đọc). Kho không có bài giảng về Gl 3,7-14 (năm II). Bài 004 không dùng phần nói về một bộ phim và nhắc tên cá nhân."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5275-I-II/028.md",
+   "ly_do": "Trùng 85% với 5275-I-II/026.md"
+  },
+  {
+   "duong_dan": "5275-I-II/039.md",
+   "ly_do": "Trùng 99% với 5275-I-II/012.md"
+  },
+  {
+   "duong_dan": "5275-I-II/043.md",
+   "ly_do": "Trùng 85% với 5275-I-II/041.md"
+  },
+  {
+   "duong_dan": "5275-I-II/040.md",
+   "ly_do": "Chỉ là văn bản Bài đọc I tiếng Anh, không có lời giảng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhờ ngón tay Thiên Chúa, Nước Thiên Chúa đã đến giữa các ngươi",
+   "chu_de": "Việc Đức Giêsu trừ quỷ không do quyền quỷ vương mà do quyền năng Thiên Chúa, nên là dấu chỉ Nước Thiên Chúa đã đến.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,20",
+    "doan": "gospel",
+    "trich": "ắt là nước Thiên Chúa đã đến giữa các ngươi rồi"
+   },
+   "luan_de": "Trước một phép lạ, người ta phản ứng khác nhau. Đức Giêsu trả lời những kẻ vu cáo bằng lý lẽ đơn giản và rồi chỉ ra ý nghĩa thật: ngón tay Thiên Chúa đang hành động, Đấng mạnh hơn đã đến.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ba phản ứng trước một dấu lạ",
+     "giai_thich": "Sau khi trừ quỷ câm, đa số thán phục, một nhóm xuyên tạc, nhóm thứ ba nửa tin nửa ngờ đòi dấu từ trời. Bài giảng khác nhận xét dấu chỉ luôn có thể hiểu hai cách, vì Chúa tôn trọng tự do con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,16",
+       "doan": "gospel",
+       "trich": "muốn thử Người, nên xin Người một dấu lạ từ trời xuống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/012.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "dân chúng phản ứng 3 cách khác nhau",
+       "sha256": "5d7cfc3c25e7cd7dc49470a88d6e2d8170b63eb823b603121d718e5761ddf549",
+       "bam_dong": "2a0ddc783a7e7f1590f0c852812431058488d8e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/003.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "không có cách nào khác hơn là sống thân mật với Chúa qua việc cầu nguyện và lắng nghe Lời Chúa",
+       "sha256": "fc8b9d56e1888501a9ecba09553152d3883bd546b7532a5e4aaba1bb2fd45911",
+       "bam_dong": "8835f848baf4d42b4d0d95705e9e24a40d3ac8e8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lý lẽ của Đức Giêsu: nước tự chia rẽ thì diệt vong",
+     "giai_thich": "Nếu Ngài nhờ quỷ vương mà trừ quỷ thì quỷ tự đẩy mình đến diệt vong, và đệ tử của chính những người vu cáo cũng trừ quỷ nhờ ai? Vậy quyền lực mạnh hơn ma quỷ chính là Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,17",
+       "doan": "gospel",
+       "trich": "Nước nào tự chia rẽ, sẽ diệt vong"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/004.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tướng quỉ chẳng dại",
+       "sha256": "033f46456f6f1aff67e05a097464efacadccfdd40b17d42fae99cafd37e78a43",
+       "bam_dong": "e06e478ce3e9ec45b1e5b4cac95a2f93405adc6b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "do một quyền lực mạnh hơn ma quỷ, tức là Thiên Chúa",
+       "sha256": "5d7cfc3c25e7cd7dc49470a88d6e2d8170b63eb823b603121d718e5761ddf549",
+       "bam_dong": "b910d1983462685bdef9cda6aeff568d5465c9e1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ngón tay Thiên Chúa là Thần Khí",
+     "giai_thich": "Hai chữ \"ngón tay\" ám chỉ Chúa Thánh Thần; khi Thần Khí hoạt động là lúc Nước Thiên Chúa được thiết lập.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/004.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "khi Thần Khí của Thiên Chúa hoạt động chính là lúc Nước Thiên Chúa được thiết lập",
+       "sha256": "033f46456f6f1aff67e05a097464efacadccfdd40b17d42fae99cafd37e78a43",
+       "bam_dong": "678600837d305f5697f943a7863cee4066201ffb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "is sometimes used in scripture as well as in art to denote the Holy Spirit",
+       "sha256": "ce849cf928095da75d0a2da22bc9663768e81ebe10a0242ba7ebb07227222575",
+       "bam_dong": "d80be13ee580a652298c3ba6c6041abf25452959"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đấng mạnh hơn đã đến",
+     "giai_thich": "Từ trước, Satan được coi là kẻ mạnh canh giữ thế giới. Khi Chúa Giêsu đến, Ngài mạnh hơn nên thắng Satan và quản trị thế giới.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,22",
+       "doan": "gospel",
+       "trich": "có người mạnh hơn xông đến đánh bại hắn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "khi Chúa Giêsu đến, Ngài mạnh hơn, được trang bị đầy đủ hơn nên Ngài đã thắng Satan",
+       "sha256": "033f46456f6f1aff67e05a097464efacadccfdd40b17d42fae99cafd37e78a43",
+       "bam_dong": "50d49723ecb3525cebd5b55d0db27e376690b33c"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nước Thiên Chúa đang ở giữa cộng đoàn phụng vụ",
+     "giai_thich": "Nước Chúa hiện diện nơi hy lễ thập giá được cử hành trên bàn thờ; ta mở lòng đón nhận Nước ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Nước Thiên Chúa đang ở giữa cộng đoàn phụng vụ của chúng ta",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "c2bff829dfc3983dce6e0de27447cd93bead9301"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 11,15-26 là trục chung cho năm I và II. Bài đọc I các năm không dùng ở gợi ý này. Năm II: kho chưa có bài giảng về Gl 3,7-14.",
+   "su_diep": "Nước Thiên Chúa đã đến; hãy nhận ra dấu chỉ ấy và mở lòng đón nhận.",
+   "ap_dung": [
+    "Nhận ra một \"dấu lạ\" nhỏ Chúa làm trong tuần và cảm tạ.",
+    "Xin Chúa Thánh Thần hoạt động trong chính cộng đoàn mình."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Không thể đứng giữa: ai không thuận với Chúa là chống lại",
+   "chu_de": "Đức Giêsu đòi một chọn lựa dứt khoát; không có chỗ cho thái độ trung lập hay bắt cá hai tay.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,23",
+    "doan": "gospel",
+    "trich": "Ai không thuận với Ta là nghịch cùng Ta, và ai không thu góp với Ta là phân tán"
+   },
+   "luan_de": "Lời Chúa nói rất đơn giản: không thể vừa thuận vừa chống. Chọn Chúa cũng có nghĩa không phục vụ ma quỷ; chỉ không làm điều xấu cũng chưa đủ, ta phải chọn điều thiện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thể thỏa thuận giữa Thiên Chúa và ma quỷ",
+     "giai_thich": "Con người phải chọn lựa giữa Thiên Chúa và Bêelgiêbút. Thiên Chúa không thể thỏa hiệp với ma quỷ mà mời ta hợp nhất với Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "không thể có sự thỏa thuận giữa Thiên Chúa và ma quỉ được",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "5c09002ae343e45f5a776d1dde3dd70dd05d43e8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không thể vừa thuận vừa chống",
+     "giai_thich": "Bài giảng chỉ ra lý luận đơn giản: người ta không thể vừa thuận vừa chống cùng một lúc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/011.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người ta không thể vừa thuận vừa chống cùng một lúc",
+       "sha256": "1bcea8c3b34b2fcc3b404e406b4e2152442eb09c44f4c11e5316cebf0353415f",
+       "bam_dong": "d661f40de2c4afee9ab8b901ed6615a47d6b36df"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung lập chưa đủ",
+     "giai_thich": "Một chú giải: ta phải chọn Chúa một cách tích cực; chỉ chống sự dữ mà không lấp đầy đời mình bằng điều thiện thì sự dữ trở lại bám rễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/029.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "being neutral is not enough",
+       "sha256": "9a0d3473d94e7fffcca7a040f1e69259f5a855cd8e7ab79c3fe3d61e630809d0",
+       "bam_dong": "2ebcf91e21a3c5eb87b98f6662fc8792888d3c7f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xét lại thái độ sống đạo",
+     "giai_thich": "Là con cái Chúa, ta thường có tâm tình, lời nói, hành động như con cái thế gian. Lời Chúa bắt ta xét lại điều ấy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta thường có tâm tình, thái độ, lời nói và hành động như con cái thế gian",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "c31592b270cdbbaa2156d3e5d2986417406c1c18"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,23.",
+   "su_diep": "Hãy chọn Chúa dứt khoát, không bắt cá hai tay.",
+   "ap_dung": [
+    "Tìm một lĩnh vực trong đời mình mà tôi đang giữ thái độ lưng chừng.",
+    "Cầu xin ơn dứt khoát với điều thiện."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Căn nhà quét sạch mà để trống: cảnh giác và nương tựa nơi Chúa",
+   "chu_de": "Chiến thắng sự dữ không phải chỉ là đuổi nó đi; nếu không lấp đầy bằng Chúa, nó trở lại mạnh hơn.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,26",
+    "doan": "gospel",
+    "trich": "tình trạng sau cùng của người ấy trở nên tệ hại hơn trước"
+   },
+   "luan_de": "Dụ ngôn cuối Tin Mừng cảnh báo các môn đệ: ma quỷ bị đánh bại vẫn tìm cách trở lại. Phòng thủ duy nhất là sống dưới sự canh giữ của Đấng mạnh hơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ma quỷ không nản lòng, nó trở lại",
+     "giai_thich": "Ma quỷ như sư tử rảo quanh; một lần thất bại, nó sẽ trở lại mạnh hơn. Vì thế phải kiên trì cầu nguyện: xin chớ để chúng con sa chước cám dỗ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11,25",
+       "doan": "gospel",
+       "trich": "nó thấy nhà đó đã được quét sạch và sắp đặt ngăn nắp"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/013.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Một lần thất bại, nó không nản lòng, nó sẽ trở lại với một lực lượng hùng mạnh hơn",
+       "sha256": "8408c02a44ff3716d8f6f6629e687f91a8f028152368f13117de7ec20c8d858a",
+       "bam_dong": "b06fe561761a238dea43cbd7fc68693db13d3e72"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "các môn đệ chớ có lơ là cảnh giác",
+       "sha256": "5d7cfc3c25e7cd7dc49470a88d6e2d8170b63eb823b603121d718e5761ddf549",
+       "bam_dong": "275aa80fc9c4832eaf1e986c61f800866d7f7f30"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đuổi sự dữ chưa đủ, phải đặt Chúa vào chỗ đó",
+     "giai_thich": "Không đủ để bỏ sự dữ, phải có điều gì thế chỗ; đời sống chỉ vững khi đặt Đức Giêsu ở trung tâm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/030.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "it is not enough to get rid of evil; something must be put in its place",
+       "sha256": "d8ed5c6864f7352ed9860ba2093bcd7f029ec25ee5694c2f9a14088b4d9be3db",
+       "bam_dong": "d6f7cf9db07fdc9216198cfc0ab45c85bd075588"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Coi chừng tự mãn",
+     "giai_thich": "Khi nhờ ơn Chúa đã thắng một khuynh hướng xấu, hãy coi chừng tự mãn và kiêu ngạo giả, vì luôn còn việc phải quét dọn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/033.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "beware of self-satisfaction and false pride",
+       "sha256": "443cec78a421a70219020a113f8d4580b4761df3ed2e88f8245751fbf39a6dd1",
+       "bam_dong": "f51468dc738e4d193a7dd930a94edebe3c4b9c27"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nương tựa người hùng mạnh nhất",
+     "giai_thich": "Hình ảnh người vũ trang canh nhà mời ta phó thác: không ai canh giữ vững hơn Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/013.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tìm một người hùng mạnh để canh giữ cho mình được an toàn thì có ai bằng Thiên Chúa",
+       "sha256": "8408c02a44ff3716d8f6f6629e687f91a8f028152368f13117de7ec20c8d858a",
+       "bam_dong": "1bb84c998988ebe3ed3ac00fffb8a082a8b8b731"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,21-26.",
+   "su_diep": "Đừng để nhà trống: hãy để Chúa ở đó.",
+   "ap_dung": [
+    "Sau một lần xưng tội, xác định điều tốt cụ thể sẽ thay chỗ thói xấu.",
+    "Đọc Kinh Lạy Cha chậm rãi với câu \"xin chớ để chúng con sa chước cám dỗ\"."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Ma quỷ có thật, nhưng Đức Kitô đã chiến thắng bằng vâng phục",
+   "chu_de": "Đức tin Kitô giáo tuyên xưng cả sự hiện diện của ma quỷ lẫn chiến thắng của Đức Kitô, Đấng chiến thắng bằng sự vâng phục Cha.",
+   "loi_chua_nen": {
+    "ref": "Lc 11,20",
+    "doan": "gospel",
+    "trich": "nếu Ta nhờ ngón tay Thiên Chúa mà trừ quỷ"
+   },
+   "luan_de": "Một bài giảng nhắc điều dễ bị bỏ quên trong đức tin: ma quỷ không chỉ là sự dữ được nhân cách hóa. Nhưng điều quan trọng hơn là Đức Kitô đã thắng, và ta được mời bước theo con đường tự do của Ngài.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Điểm cốt lõi của đức tin hay bị chối bỏ",
+     "giai_thich": "Lời Chúa nhắc về sự hiện diện và tác động của ma quỷ, điều thường bị quên lãng; người thời Chúa cũng mù quáng không nhận ra tác động của Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/009.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Lời Chúa hôm nay nhắc nhở chúng ta về một điểm nòng cốt trong đức tin vốn thường bị quên lãng hay chối bỏ",
+       "sha256": "c8ebc2c315a871651f626f9b78f9ab65ecb34dfe0b3dfe6f739125aa05b29c18",
+       "bam_dong": "b1533a600f0bc2718a9cf09273063cd4b9d069a4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ảo tưởng tự do khỏi Đấng Tạo Hóa",
+     "giai_thich": "Khi cho ma quỷ chỉ là sản phẩm tâm lý, tự do và trách nhiệm bị chối bỏ, con người trở thành tự do tuyệt đối khỏi chính Đấng Tạo Hóa, lặp lại cơn cám dỗ nguyên tổ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/009.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "tự do khỏi chính Đấng Tạo Hóa",
+       "sha256": "c8ebc2c315a871651f626f9b78f9ab65ecb34dfe0b3dfe6f739125aa05b29c18",
+       "bam_dong": "fd1b5b22bb995fa6753d7333d406cccdc81161e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chiến thắng bằng vâng phục Chúa Cha",
+     "giai_thich": "Không thể tuyên xưng Đức Kitô mà không tuyên xưng chiến thắng của Ngài trên ma quỷ; khí giới của Ngài là sự vâng phục tuyệt đối với Chúa Cha, mẫu mực tự do đích thực.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/009.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "khí giới Chúa Giêsu dùng để chiến thắng ma quỷ chính là sự vâng phục tuyệt đối của Ngài với Chúa Cha",
+       "sha256": "c8ebc2c315a871651f626f9b78f9ab65ecb34dfe0b3dfe6f739125aa05b29c18",
+       "bam_dong": "37004152e6624b7a4dd7e80fb3c605319cf7d9c6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng sợ, hãy tin cậy Đấng đã thắng thế gian",
+     "giai_thich": "Satan vẫn hoạt động nhưng ta tin cậy Đức Kitô, Đấng đã chiến thắng; phần ta là sáng suốt đi theo Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/011.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hãy tin cậy vững mạnh vào Đức Ki-tô vì Người đã chiến thắng thế gian",
+       "sha256": "1bcea8c3b34b2fcc3b404e406b4e2152442eb09c44f4c11e5316cebf0353415f",
+       "bam_dong": "34db346307260d8db73bb786c8dcdadbb38d23ca"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dùng Tin Mừng Lc 11,15-22.",
+   "su_diep": "Chiến thắng của Đức Kitô là nền cho niềm tin và sự tự do của ta.",
+   "ap_dung": [
+    "Xin ơn vâng phục Chúa Cha trong một việc cụ thể hôm nay.",
+    "Cầu nguyện với Đức Kitô chiến thắng khi bị cám dỗ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Ngày của Chúa gần đến: kêu gọi sám hối với Gioel",
+   "chu_de": "Sách Gioel dùng tai họa cào cào để kêu gọi dân quay về; ngày của Chúa là ngày phán xét và đổi mới.",
+   "loi_chua_nen": {
+    "ref": "Ge 1,14",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Hãy công bố cuộc chay thánh"
+   },
+   "luan_de": "Bài đọc I năm I là lời báo ngày của Chúa và kêu gọi sám hối. Bài giảng đọc đây như lời giải đáp cho người hoài nghi: Thiên Chúa không bất lực, ngày ấy sẽ đổi mới và ban thưởng người trung thành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tai họa cào cào và lời kêu gọi sám hối",
+     "giai_thich": "Gioel là sách hậu lưu đày; nạn cào cào là dịp ngôn sứ kêu gọi mọi người quay về với sám hối và cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Ge 1,14",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hãy kêu cầu Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/041.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "invites all to turn to penance and prayer",
+       "sha256": "4da92725a8ec16690ae4b70ac371f90cee968235f0d0f433c14bbe9f0de4b906",
+       "bam_dong": "8db82de6d203c0e93589e5fb3685d13eaa1f53f1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ngày của Chúa: xét xử và đổi mới",
+     "giai_thich": "Qua Gioel, Thiên Chúa khẳng định ngày quang lâm Người sẽ xét xử toàn thể vũ trụ, mọi sự được đổi mới và người yêu mến Người được thưởng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ge 1,15",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "ngày của Chúa gần đến rồi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thiên Chúa sẽ đến để xét xử toàn thể vũ trụ và nhân loại",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "9d7f52da2324c9f5fa94d90351730ed59eea5865"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tai họa nhắc nhở hoán cải",
+     "giai_thich": "Các tai họa trên thế giới nhắc ta phải hoán cải không ngừng, như nạn cào cào thời Gioel là điềm báo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Các tai họa xảy ra trên thế giới, một cách nào đó nhắc nhở con người phải hoán cải không ngừng",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "47b5121ec97c161c8d3ec5e0f0a4e004fc843de2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cả đời là cuộc trở về dứt khoát",
+     "giai_thich": "Nếu đầu lễ ta đã thống hối, thì cả đời phải là cuộc trở về cùng Chúa; Lời Chúa và Mình Máu Chúa nuôi ta đủ sức theo Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5275-I-II/010.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "cả đời sống chúng ta phải là cuộc trở về cùng Chúa một cách dứt khoát",
+       "sha256": "e31abaa52396572b401b4978f983d62cc3159a63485e7353ed37bed41f282a02",
+       "bam_dong": "85f7a94c657dc863e7a86c8afb1dc992bd2fbd2b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chỉ dành cho năm I (Ge 1,13-15; 2,1-2). Liên hệ với Tin Mừng ở chủ đề Nước Thiên Chúa là cách trình bày của bài giảng 010. Năm II: kho chưa có bài giảng về Gl 3,7-14.",
+   "su_diep": "Ngày của Chúa gần; hãy trở về với Người ngay hôm nay.",
+   "ap_dung": [
+    "Dành một việc chay hay cầu nguyện đặc biệt trong tuần.",
+    "Cầu nguyện cho các nạn nhân thiên tai."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5275-I-II/loi-chua.json",
+  "sha256": "9d9ba7512eaa9f56cb2308e45dd479407bcbc22dd903f6de30251d12d0187f71",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 18,
+  "so_doc_lap": 15,
+  "van_tay": "5a36ede9c0112002730359000eb0fb0a6d9481bbc2a5bdaccf7a814d3c5f2ad6"
+ },
+ "van_tay_nguon": "f0fb689f5a845fbfd02022a6ed261f212f75c405cb7cfb6519d3df05b22521d8",
+ "ghi_luc": "2026-12-20T23:31:29.668Z"
+}

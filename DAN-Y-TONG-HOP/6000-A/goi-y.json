@@ -1,0 +1,813 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "6000-A",
+ "celebrationCode": "6000",
+ "ten_le": "Chúa Hiển Linh — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-24",
+  "ghi_chu": "Đã đọc đủ 3 gói của 6000-A (30 bài, 1 bài trùng). Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE A — The Solemnity of the Epiphany (GLHTCG 528/724; 280/529/748/1165/2466/2715; 60/442/674/755/767/774-776/781/831)."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5020-C/002.md",
+   "ly_do": "Bài về Cana (Ga 2,1-12), không thuộc Hiển Linh."
+  },
+  {
+   "duong_dan": "6000-A/005.md",
+   "ly_do": "Chỉ một câu tóm tắt tiếng Anh."
+  },
+  {
+   "duong_dan": "6000-A/039.md",
+   "ly_do": "Bảng mục lục các bài đọc, không phải bài giảng."
+  },
+  {
+   "duong_dan": "6000-A/042.md",
+   "ly_do": "Sợi chỉ đỏ Mùa Chay, xếp nhầm."
+  },
+  {
+   "duong_dan": "6000-A/043.md",
+   "ly_do": "Bản trùng 95% với 6000-A/041.md."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đức Kitô, ánh sáng của muôn dân",
+   "chu_de": "Lễ Hiển Linh: Thiên Chúa tỏ mình cho mọi dân qua các đạo sĩ; ánh sáng của Đức Kitô chiếu trên Giêrusalem mới là Hội Thánh, nơi muôn dân được quy tụ làm một thân thể.",
+   "loi_chua_nen": {
+    "ref": "Is 60,1",
+    "doan": "firstReading",
+    "nam": "A",
+    "trich": "Hãy đứng lên, hãy toả sáng ra, hỡi Giê-ru-sa-lem"
+   },
+   "luan_de": "Đức Kitô không là của riêng một dân; Người là ánh sáng cho muôn dân và Hội Thánh được sai để mang ánh sáng ấy đến cho mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hiển Linh: Chúa là của mọi người",
+     "giai_thich": "Chúa Giêsu tỏ mình cho mục đồng nghèo rồi sớm tỏ mình cho các đạo sĩ đại diện lương dân. Như mặt trời không là của riêng ai, Chúa cũng không là của riêng một dân tộc: ơn cứu độ dành cho muôn dân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,2",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "và chúng tôi đến để triều bái Người"
+      },
+      {
+       "ref": "Mt 2,2",
+       "doan": "alleluia",
+       "nam": "A",
+       "trich": "chúng tôi đã đến để triều bái Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/041.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Nếu mặt trời không phải là của riêng ai, thì Chúa Giêsu cũng là của mọi người, mọi dân.",
+       "sha256": "fa7f38bf26b6bb7d10b1d5d4765e26f43dd0b68b842bf802377d012111df65d6",
+       "bam_dong": "6f53848e55ec2d1ad8ee6bceac0defe05700d5b9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "528, 724",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ánh sáng không bóng tối nào dập tắt",
+     "giai_thich": "Is 60 loan báo ánh sáng bừng lên khi bóng tối bao phủ mặt đất. Ánh sáng ấy thành hình nơi Đức Kitô, và người lữ hành đêm tối không phải sợ vì ánh sáng đã đến trần gian.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 60,1",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Hãy đứng lên, hãy toả sáng ra, hỡi Giê-ru-sa-lem"
+      },
+      {
+       "ref": "Is 60,3",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Chư dân sẽ lần bước tìm về sự sáng của ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/041.md",
+       "dong": [
+        81,
+        81
+       ],
+       "trich": "Nhưng chúng ta đừng sợ vì Đức Kitô là ánh sáng đã đến trần gian :",
+       "sha256": "fa7f38bf26b6bb7d10b1d5d4765e26f43dd0b68b842bf802377d012111df65d6",
+       "bam_dong": "d24e7f16895d97334a465db57220b82e133baacf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "280, 529, 748, 1165, 2466, 2715",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mầu nhiệm: muôn dân đồng thừa tự",
+     "giai_thich": "Phaolô tỏ cho Êphêsô mầu nhiệm được giấu từ đời trước: nhờ Tin Mừng các dân ngoại cùng thừa kế, cùng một thân thể, cùng chia sẻ lời hứa. Ơn cứu độ phổ cập, không loại ai vì nguồn gốc hay văn hóa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 3,6",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "các dân ngoại được nên đồng thừa tự, đồng một thân thể và đồng thông phần với lời hứa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/047.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Mầu nhiệm Đức Ki-tô khẳng định tính cách phổ cập của ơn cứu độ.",
+       "sha256": "fbd1445bd4c4b056c135acd6238b2988eabcccfa35cb3e3358db66454c3e4925",
+       "bam_dong": "915f31f064c07beec138a2ff780a4622a8f47e75"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "60, 442, 674, 755, 767, 774-776, 781, 831",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Giáo Hội: nơi tụ họp mọi dân tộc",
+     "giai_thich": "Hội Thánh là Giêrusalem mới nơi các dân quy tụ, sẵn sàng đón nhận kho tàng của mọi quốc gia và đáp lại bằng kho tàng duy nhất của mình là Chúa Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 60,3",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Chư dân sẽ lần bước tìm về sự sáng của ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/024.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Giáo hội là nơi tụ họp mọi dân tộc",
+       "sha256": "8f9c48eb7a2151bda30b21d585bb8748a20e16053cb3ffad3c5a457a92eba213",
+       "bam_dong": "76f3e525a74ce2ceccd4010986f532f62a44aab0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: Giêrusalem bừng sáng, chư dân tiến về. Bài đọc II: dân ngoại đồng thừa tự. Tin Mừng: đạo sĩ đến bái lạy. Alleluia: chúng tôi đã đến để triều bái Người.",
+   "su_diep": "Ánh sáng đến không chỉ cho ta mà cho mọi người; ai đã thấy ánh sáng thì được sai đi chia sẻ.",
+   "ap_dung": [
+    "Cầu nguyện mỗi ngày tuần này cho một người chưa biết Chúa.",
+    "Đưa một người khác đạo hay xa đạo đến một sinh hoạt tử tế của giáo xứ.",
+    "Nhìn lại: tôi đang giữ Chúa cho riêng mình hay chia sẻ cho người khác?"
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lên đường theo ánh sao",
+   "chu_de": "Các đạo sĩ rời quê hương, đi theo dấu hiệu, kiên trì khi ánh sao biến mất; hành trình ấy là hình ảnh của mọi người tìm Chúa.",
+   "loi_chua_nen": {
+    "ref": "Mt 2,2",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "và chúng tôi đến để triều bái Người"
+   },
+   "luan_de": "Tìm Chúa đòi ta ra khỏi sự yên thân và kiên trì với những phương tiện thông thường khi dấu hiệu lạ đã tan.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ra khỏi chỗ an tọa",
+     "giai_thich": "Có người an tọa trong hệ thống tư tưởng, địa vị, tiện nghi. Dấu hiệu của Đức Kitô mời ta bước ra khỏi tình cảnh yên thân để khám phá điều mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,2",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "và chúng tôi đến để triều bái Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/030.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Muốn tìm Đức Kitô, ta cần phải ra khỏi tình trạng",
+       "sha256": "7a8be01136edee3891f73ffb5291f07b66912a5b9d86ac42827a8f93b3069e54",
+       "bam_dong": "a7e47a95ce73aed31c4a4e7c262969f0b8884246"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khi ánh sao biến mất",
+     "giai_thich": "Ánh sao khuất, các đạo sĩ không bỏ cuộc mà hỏi han bằng cách thông thường và được \"thưởng công\". Khi dấu lạ tan, bổn phận ta là tiếp tục tìm bằng phương tiện sẵn có.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "hãy đi điều tra cẩn thận về Hài Nhi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/030.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Lúc ấy Đức Kitô sẽ không lẫn tránh đâu.",
+       "sha256": "7a8be01136edee3891f73ffb5291f07b66912a5b9d86ac42827a8f93b3069e54",
+       "bam_dong": "ef1634485ed792a1af00a53cf67213726b6b4ace"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hành trình đức tin có thăng trầm",
+     "giai_thich": "Điều lạ khơi dậy cuộc lên đường, con đường lúc phẳng lúc gồ ghề, lúc ánh sao sáng lúc vụt tắt. Miễn là kiên trì thì cuối cùng gặp Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,10",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Lúc nhìn thấy ngôi sao, họ hết sức vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/041.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Nhưng miễn là người ta không nản lòng mà cứ kiên trì dấn bước thì cuối cùng người ta sẽ gặp được Chúa.",
+       "sha256": "fa7f38bf26b6bb7d10b1d5d4765e26f43dd0b68b842bf802377d012111df65d6",
+       "bam_dong": "e0b39d096cff69ef7bca27e2609271fc51cb873f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ra đi khỏi chính mình",
+     "giai_thich": "Niềm vui của đạo sĩ không thụ động: họ ra khỏi con người mình, ý nghĩ mình, quê hương mình để theo ngôi sao và được hưởng niềm vui đích thực.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,10",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Lúc nhìn thấy ngôi sao, họ hết sức vui mừng"
+      },
+      {
+       "ref": "Mt 2,11",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "họ đã quỳ gối xuống sụp lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/046.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "họ đã ra đi, ra đi khỏi con người mình, khỏi ý nghĩ mình, khỏi quê hương mình",
+       "sha256": "72d2c6b3522fb1d6eabbf0bf00c64043a0e53b4f4af051213e254386fc5e7e00",
+       "bam_dong": "182e22485a99f764ec1c6ca56fe91a52e3586946"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng: các đạo sĩ lên đường, ngôi sao dẫn, họ vui mừng và thờ lạy. Bài đọc I: chư dân lần bước tìm về ánh sáng.",
+   "su_diep": "Đừng ngồi yên giữ Chúa trong thói quen; hãy lên đường tìm và kiên trì.",
+   "ap_dung": [
+    "Nhận ra một \"ngôi sao\" trong đời mình tuần qua (một khó khăn, niềm vui) và theo nó đến với Chúa bằng một lời cầu nguyện.",
+    "Bỏ một thói quen \"an tọa\" trong đời sống đạo, ví dụ chỉ đi lễ cho xong.",
+    "Nếu đang nguội lạnh, hỏi một người đạo đức cách bắt đầu lại."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Biết Kinh Thánh mà không lên đường",
+   "chu_de": "Các thượng tế và kinh sư biết rõ Bêlem nhưng không đi; Hêrôđê dùng Kinh Thánh để diệt Hài Nhi; còn đạo sĩ ngoại đạo lại đến thờ lạy.",
+   "loi_chua_nen": {
+    "ref": "Mt 2,6",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "vì tự nơi ngươi sẽ xuất hiện một thủ lãnh"
+   },
+   "luan_de": "Biết Chúa là chuyện hành động: ai biết mà không đi, hoặc dùng Lời Chúa để bảo vệ quyền lợi, thì còn xa Người hơn kẻ ngoại đạo tìm kiếm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biến cái biết thành cái làm",
+     "giai_thich": "Luật sĩ đem Kinh Thánh ra dẫn giải nhưng không lên đường. Nhà thần học nói Kitô giáo thiếu praxis hơn lý thuyết; biết Chúa thật là khi biết thành làm.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,6",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vì tự nơi ngươi sẽ xuất hiện một thủ lãnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/044.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Chỉ khi nào ta dám chuyển cái biết thành cái làm, mới thực sự là biết Chúa.",
+       "sha256": "28b89f25990b2316e163a31f483eecc71beaf7dc5292efa538f37528b71fd92b",
+       "bam_dong": "468d155843905ed4567a2bca5f5f48d9039f40ed"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kinh Thánh không phải văn tự chết",
+     "giai_thich": "Lãnh đạo tinh thần trích Kinh Thánh như tài liệu cổ không thấy mình được mời gọi. Chúa Giêsu của ta có thể chỉ còn là mớ lý thuyết vô hồn nếu ta ù lì.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,6",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vì tự nơi ngươi sẽ xuất hiện một thủ lãnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/024.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "trích dẫn kinh thánh như một tài liệu cổ, một văn tự chết",
+       "sha256": "8f9c48eb7a2151bda30b21d585bb8748a20e16053cb3ffad3c5a457a92eba213",
+       "bam_dong": "7fea0c4ca5d27704078bcf4ac36533c85b3140f7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hêrôđê: tìm Hài Nhi để thủ tiêu",
+     "giai_thich": "Hêrôđê hành động nhưng ngược lại: tìm Hài Nhi không để tôn thờ mà để thủ tiêu vì sợ mất quyền lợi. Ta cũng có lúc bóp chết tiếng gọi chân lý để khỏi bị khuấy động.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,3",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vua Hê-rô-đê bối rối, và tất cả Giê-ru-sa-lem cùng với nhà vua"
+      },
+      {
+       "ref": "Mt 2,8",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "hãy đi điều tra cẩn thận về Hài Nhi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/044.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "Tìm kiếm Hài Nhi không để tôn thờ mà để thủ tiêu.",
+       "sha256": "28b89f25990b2316e163a31f483eecc71beaf7dc5292efa538f37528b71fd92b",
+       "bam_dong": "d617ba604b1ee223a15448ff1e45f43c4223ca1e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đọc Kinh Thánh để bị điều khiển",
+     "giai_thich": "Đọc kỹ chưa đủ: phải để Kinh Thánh gợi hứng cho đời ta, để thực hành. Các đạo sĩ không biết Kinh Thánh mà lên đường và gặp Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,6",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vì tự nơi ngươi sẽ xuất hiện một thủ lãnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/018.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đọc kỹ Kinh Thánh thôi chưa đủ: còn phải để Kinh Thánh gợi hứng cho đời ta",
+       "sha256": "16205f58073bfb0380efe47e8ef7fcb0e49345e49c5f921fa6722ab72ec14718",
+       "bam_dong": "1ad6c8494d8d98f0ddda75eb8ca8da0b7b4d8cc0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Vui mừng hay khó chịu?",
+     "giai_thich": "Đạo sĩ vui mừng vì tìm gặp Chúa; Hêrôđê sợ thiệt thòi. Ta có vui vì đã gặp Chúa qua đức tin hay khó chịu khi đức tin làm ta thiệt thòi?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,10",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "Lúc nhìn thấy ngôi sao, họ hết sức vui mừng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/026.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Chúng ta có vui mừng vì chúng ta đã tìm gặp Chúa qua đức tin",
+       "sha256": "ae8854fd5dd24f499c7a6776c92072a638e2c4f661b4de140e0b3f4f49e83752",
+       "bam_dong": "81e989d00e688a139f2526623e61f3b8dd48c77f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng: các thượng tế tâu đúng chỗ sinh của Đấng Kitô nhưng ở lại Giêrusalem; Hêrôđê giả vờ đi thờ lạy.",
+   "su_diep": "Biết Chúa chưa đủ; hãy đi đến Bêlem.",
+   "ap_dung": [
+    "Đọc Mt 2,1-12 và chọn một việc cụ thể để thực hành, rồi làm trong tuần.",
+    "Tự hỏi: tôi có dùng Lời Chúa để bảo vệ ý riêng không?",
+    "Chia sẻ một điều Lời Chúa đã dạy tôi làm, không chỉ biết."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Chúa tỏ mình trong sự nhỏ bé",
+   "chu_de": "Đạo sĩ nhận ra Vua nơi một hài nhi nghèo; Thiên Chúa cũng tỏ mình nơi Thánh Thể, Giáo Hội yếu đuối, người nghèo.",
+   "loi_chua_nen": {
+    "ref": "Mt 2,11",
+    "doan": "gospel",
+    "nam": "A",
+    "trich": "họ đã quỳ gối xuống sụp lạy Người"
+   },
+   "luan_de": "Thiên Chúa chọn con đường khiêm tốn; ai nhận ra Người trong sự nhỏ bé sẽ biết thờ lạy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mạnh nhất khi yếu nhất",
+     "giai_thich": "Cảnh hiển linh các ngôn sứ mô tả huy hoàng, nhưng Chúa hiển linh nơi Hài Nhi nghèo. Moltmann: lúc Thiên Chúa tỏ ra yếu nhất là lúc mạnh nhất, ở máng cỏ và thập giá.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,11",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "họ đã quỳ gối xuống sụp lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/045.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Chính lúc Thiên Chúa tỏ mình ra yếu kém nhất, lại là lúc Người mạnh mẽ nhất",
+       "sha256": "da3e4aa6f3ea62a7858e5380a7c93a28573e6b35c17d8fe0596ab607a13040f6",
+       "bam_dong": "27750929abb9cdc1b1697ef6871c29664618a9f3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thánh Thể: đơn sơ quá ta dễ lầm",
+     "giai_thich": "Chúa tỏ mình nơi tấm bánh nhỏ, Giáo Hội yếu đuối, người nghèo, nên ta dễ tìm Chúa nơi quyền lực danh vọng và bỏ qua Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,11",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "họ đã quỳ gối xuống sụp lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/046.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thiên Chúa cũng không biểu lộ trong vinh quang, không biểu lộ một cách hiển nhiên",
+       "sha256": "72d2c6b3522fb1d6eabbf0bf00c64043a0e53b4f4af051213e254386fc5e7e00",
+       "bam_dong": "ba4fd225e0cc14ee0e957eff50233470cdedf160"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Vua phục vụ",
+     "giai_thich": "Hài Nhi là vua dân Do Thái không để được phục vụ mà để phục vụ; vương quyền của Người không như Hêrôđê.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,3",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vua Hê-rô-đê bối rối, và tất cả Giê-ru-sa-lem cùng với nhà vua"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/020.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "vị vua đến không Phải để được phục vụ, nhưng để phục vụ",
+       "sha256": "080b9142d37ce3417614430b4e0b598afe482062675374eab4d7991f1770c701",
+       "bam_dong": "435c883b6fec42a4fd3430290fde52a484efb431"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Biến nơi tầm thường thành danh tiếng",
+     "giai_thich": "Bêlem nhỏ bé trở nên nổi tiếng vì Chúa sinh ở đó; với sức sống của Chúa ta cũng biến công việc nhỏ thành vĩ đại.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,6",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "vì tự nơi ngươi sẽ xuất hiện một thủ lãnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/038.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Với sức sống của Chúa, chúng ta có thể biến một nơi tầm thường",
+       "sha256": "754ce75e19b7a364e70af433b14a236a996302cb5955bb705361ea312a8a0ace",
+       "bam_dong": "3dca622743ac2beee4b44e9c2324b431fa6c8163"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhận ra Chúa nơi đời thường",
+     "giai_thich": "Như đạo sĩ nhận ra Cứu Thế nơi hài nhi, ta nhận ra sự hiện diện phi thường của Ngài trong đời sống tầm thường mỗi ngày, và thờ lạy Thánh Thể bằng thái độ cúi mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,11",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "họ đã quỳ gối xuống sụp lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/046.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "nhận ra sự hiện diện phi thường của Ngài nơi cuộc sống tầm thường của mỗi chúng ta",
+       "sha256": "72d2c6b3522fb1d6eabbf0bf00c64043a0e53b4f4af051213e254386fc5e7e00",
+       "bam_dong": "30ad649b6df5ab041bf2de4d0dc27fd58a8e1bbf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng: vào nhà thấy Hài Nhi với Mẹ Maria và sụp lạy. Bài đọc I: sự giàu sang vàng nhũ hương dâng lên một hài nhi.",
+   "su_diep": "Chúa ở trong sự nhỏ bé; hãy cúi mình.",
+   "ap_dung": [
+    "Khi rước lễ, cúi mình và thưa Amen thật rõ.",
+    "Tìm một việc nhỏ làm hôm nay vì Chúa.",
+    "Chào và giúp một người nghèo như đang gặp Hài Nhi."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Trở nên ánh sao cho anh em",
+   "chu_de": "Ngôi sao dẫn đạo sĩ hôm nay là đời sống của chính các tín hữu; Hiển Linh là con đường hai chiều, ta mở đón cả người ngoài đạo.",
+   "loi_chua_nen": {
+    "ref": "Is 60,3",
+    "doan": "firstReading",
+    "nam": "A",
+    "trich": "Chư dân sẽ lần bước tìm về sự sáng của ngươi"
+   },
+   "luan_de": "Mỗi tín hữu được sai làm ánh sao dẫn người khác đến Chúa và học nơi những người tìm kiếm chân thành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ánh sao lạ cho lương dân",
+     "giai_thich": "Ngày xưa Chúa dùng ngôi sao dẫn đạo sĩ; ngày nay Ngài muốn dùng mỗi người chúng ta như ánh sao dẫn anh em đến với Ngài, sống như một ánh sao trước mặt mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 60,1",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Hãy đứng lên, hãy toả sáng ra, hỡi Giê-ru-sa-lem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/041.md",
+       "dong": [
+        115,
+        115
+       ],
+       "trich": "Ngày nay Ngài muốn dùng mỗi người chúng ta như một ánh sao lạ dẫn đường cho anh em lương dân đến với Ngài.",
+       "sha256": "fa7f38bf26b6bb7d10b1d5d4765e26f43dd0b68b842bf802377d012111df65d6",
+       "bam_dong": "5381153a18550e98c7ec0505a01f349d20d43eab"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cây nến nhỏ",
+     "giai_thich": "Chúng ta là những cây nến nhỏ trong tay Chúa; sứ mạng chỉ là chiếu sáng, kết quả là tùy Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 60,1",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Hãy đứng lên, hãy toả sáng ra, hỡi Giê-ru-sa-lem"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/031.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúng ta là những cây nến nhỏ trong tay Chúa.",
+       "sha256": "65aa2402ee9965347d1c7254a4a9faa2db83753d1347eabd3a26f0eb272d7f16",
+       "bam_dong": "33b00a1c212d81e17404363342a2b64d8483d50c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lễ của người chưa biết Chúa",
+     "giai_thich": "Hiển Linh là lễ của tất cả người không biết Đức Giêsu; Thiên Chúa yêu mến họ và lôi kéo bằng ân điển vô hình. Còn ta có phê phán họ?",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 2,2",
+       "doan": "gospel",
+       "nam": "A",
+       "trich": "và chúng tôi đến để triều bái Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/020.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Lễ Hiển Linh là lễ của tất cả những người không biết Đức Giêsu",
+       "sha256": "080b9142d37ce3417614430b4e0b598afe482062675374eab4d7991f1770c701",
+       "bam_dong": "b234050ad56601e060706f3081f2681a00a29975"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Con đường hai chiều",
+     "giai_thich": "Lễ Hiển Linh Đức Giêsu khai trương là con đường hai chiều: người ngoài mang phần chân lý, văn hóa và cách diễn tả đức tin mới, làm tươi mới đức tin của người đạo ròng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ep 3,6",
+       "doan": "secondReading",
+       "nam": "A",
+       "trich": "các dân ngoại được nên đồng thừa tự, đồng một thân thể và đồng thông phần với lời hứa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/025.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Trái lại lễ Hiển Linh được Đức Giêsu khai trương lại là con đường hai chiều.",
+       "sha256": "2553deef39a59e726c05a95902a0fe096811d9aa12afdc3116cc38d46d6f8164",
+       "bam_dong": "8989eae4430e49cd9dbffb9a691c9e0349672e63"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Làm bừng sáng dung nhan Chúa ngay chỗ mình",
+     "giai_thich": "Tiếng gọi gửi đến mỗi người: góp phần làm bừng sáng dung nhan Thiên Chúa, bắt đầu từ môi trường nhỏ bé mình đang sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 60,3",
+       "doan": "firstReading",
+       "nam": "A",
+       "trich": "Chư dân sẽ lần bước tìm về sự sáng của ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "6000-A/044.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "để góp phần với nhau làm bừng sáng dung nhan Thiên Chúa trên quê hương mình",
+       "sha256": "28b89f25990b2316e163a31f483eecc71beaf7dc5292efa538f37528b71fd92b",
+       "bam_dong": "5960ea4f935c93c3272c8f71194af3cc8fa32d42"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I: chư dân lần bước tìm về ánh sáng. Bài đọc II: muôn dân cùng một thân thể. Tin Mừng: ngôi sao dẫn đạo sĩ.",
+   "su_diep": "Bạn là ngôi sao của ai đó; hãy sáng.",
+   "ap_dung": [
+    "Làm một việc tử tế vô điều kiện cho đồng nghiệp hoặc hàng xóm không cùng đạo.",
+    "Lắng nghe một người khác đạo mà không phê phán.",
+    "Mỗi tối cầu nguyện cho người đang tìm kiếm Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/6000-A/loi-chua.json",
+  "sha256": "53722651056784dfd5b01ac32e370e23f98c7579f2da1934b1e725df55891ca5",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 30,
+  "so_doc_lap": 29,
+  "van_tay": "0ebf420785a30f431495ea7cf23d9ee9fb4be19fc0e9ead96ed7d88da3b7e11b"
+ },
+ "van_tay_nguon": "36e8ead616d9e72d54f311daf3ee166787ba1f6bcdbf89a63501748ae76176d2",
+ "ghi_luc": "2026-12-24T03:31:59.224Z"
+}

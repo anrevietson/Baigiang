@@ -1,0 +1,640 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "81508",
+ "celebrationCode": "81508",
+ "ten_le": "Lễ Đức Mẹ Hồn Xác Lên Trời",
+ "loai_ngay": "le-trong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Biên soạn từ toàn bộ bài giảng của thư mục, bộ Lời Chúa của catholic-cal-vn và mục Phụ lục I Kim Chỉ Nam cho ngày 15 tháng 8."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "81508/023-tach-05.md",
+   "ly_do": "Bài giảng về người đàn bà Canaan, không thuộc lễ này."
+  },
+  {
+   "duong_dan": "81508/052.md",
+   "ly_do": "Bản nháp dở dang về lễ Đức Mẹ đi viếng."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Evà mới, hình ảnh của Hội Thánh được đưa về trời",
+   "chu_de": "Nơi Đức Maria ta thấy ơn cứu độ đã trọn, đích đến của Hội Thánh và một người Mẹ cùng cầu nguyện.",
+   "loi_chua_nen": {
+    "ref": "Kh 12,1",
+    "doan": "firstReading",
+    "trich": "một người nữ mặc áo mặt trời, chân đạp mặt trăng"
+   },
+   "luan_de": "Phụ lục I mở ba hướng cho ngày lễ: Đức Maria là Evà mới được đưa về trời, là hình ảnh cánh chung của Hội Thánh, và là Đấng cùng ta cầu nguyện.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Evà mới thông phần chiến thắng của Con",
+     "giai_thich": "Người nữ vâng phục được chia sẻ sự sống lại của Đức Kitô trọn cả hồn xác.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "411, 966-971, 974-975, 2853",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022-tach-04.md",
+       "dong": [
+        169,
+        169
+       ],
+       "trich": "Đức Maria tham dự cách độc đáo vào cuộc Phục Sinh của Đức Kitô",
+       "sha256": "2ea7999a418b278a3bcbb6c81793a4e2ebd9f240d804b42db3ed3c7da6f6960d",
+       "bam_dong": "d76923657643b162bc0cf515e1dd4f3de61fbc4c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023-tach-03.md",
+       "dong": [
+        90,
+        90
+       ],
+       "trich": "các giáo phụ coi Đức Maria là một Evà mới",
+       "sha256": "329727ca7eabe5612a2eb4a11f43f342091390390c2d3d2e7380e3e5706ab4d6",
+       "bam_dong": "2141d7dfc4aa565daa599c10eced79ecf5f81c3e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hội Thánh nhìn thấy đích đến của mình",
+     "giai_thich": "Điều đã hoàn tất nơi Mẹ là điều cả dân Chúa đang lữ hành hy vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 12,10ab",
+       "doan": "firstReading",
+       "trich": "Nay sự cứu độ, quyền năng, vương quyền của Thiên Chúa chúng ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "773, 829, 967, 972",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/039.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "là hình ảnh và khởi thủy của Giáo Hội",
+       "sha256": "8e2bcd784b8002d9f672a62197d501bbe948d346a49cbbffad53fe2d42ef16e3",
+       "bam_dong": "a13b73dca31ad23cf446118197ef33c2397c71bb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/045.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "dấu chỉ hy vọng cho Giáo Hội",
+       "sha256": "51e44336c5c3a990db35aa6d6c5b07412cb1115da8dbff21cb996bc0fec8f8a8",
+       "bam_dong": "259bab759081ee94d30065b5baf69158a3347126"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện cùng với Mẹ",
+     "giai_thich": "Ta thưa với Mẹ, nhất là trong Thánh lễ, để Mẹ dẫn đến Con của Mẹ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "glhtcg",
+       "so": "2673-2679",
+       "theo": "Phụ lục I Kim Chỉ Nam",
+       "nguyen_van": "chua-xac-minh"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/018.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Xin Mẹ Thiên Chúa giúp chúng ta cử hành hy lễ của con Mẹ",
+       "sha256": "7c2ab43e6306d46ceef3ae6ea0b7f60b06df183b72804119958d5993d2cedfee",
+       "bam_dong": "3a7c7294da2ea75c0ee3dc9d11e0cc5ff2f7b8a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022-tach-04.md",
+       "dong": [
+        167,
+        167
+       ],
+       "trich": "Đức Maria tha thiết cầu xin Thiên Chúa ban Chúa Thánh Thần",
+       "sha256": "2ea7999a418b278a3bcbb6c81793a4e2ebd9f240d804b42db3ed3c7da6f6960d",
+       "bam_dong": "a615ff60e19064fdf00f9d561f82e6ad7e4beb71"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sách Khải Huyền cho thấy Người Nữ, thư Côrintô cho thấy trật tự của sự sống lại, Tin Mừng cho nghe lời người được chúc phúc.",
+   "su_diep": "Nơi Mẹ, Thiên Chúa cho ta thấy trước điều Người muốn làm cho cả Hội Thánh.",
+   "ap_dung": [
+    "Đọc kinh Kính Mừng chậm rãi trong gia đình, dừng ở câu cầu cho giờ lâm tử.",
+    "Không trình bày Đức Maria như một nữ thần; vinh quang của Mẹ là ơn Chúa ban."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hoa quả đầu mùa và hy vọng cho thân xác",
+   "chu_de": "Lễ này là lễ Phục Sinh nhìn nơi một người phàm: sự chết không có tiếng nói cuối cùng.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 15,20",
+    "doan": "secondReading",
+    "trich": "Ðức Kitô đã từ cõi chết sống lại, là hoa quả đầu mùa"
+   },
+   "luan_de": "Đức Kitô sống lại trước hết, rồi đến những ai thuộc về Người. Mẹ là người thuộc về Người cách trọn vẹn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mọi sự bắt đầu từ Đức Kitô",
+     "giai_thich": "Đặc ân của Mẹ phát xuất từ cuộc Phục Sinh của Con, không tách rời Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023-tach-04.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Bởi như Chúa đã phục sinh thế nào",
+       "sha256": "add3f1e8ed9af333a39f9ee56102b8142e56be72e9e4ba1e0c08dccfa413c203",
+       "bam_dong": "7c5bdbdf40493b1cbb7c0c9d80ad14203f1cbde5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023.md",
+       "dong": [
+        126,
+        126
+       ],
+       "trich": "Hoa trái đầu mùa còn là dấu hiệu bảo đảm",
+       "sha256": "f6746b2d4553ea2cc1b4d26a5c3c6c6d45ad3d53e36034e9f42660071d002ba7",
+       "bam_dong": "a7ba3643bd2bfd8ce880cddba328be3e10148817"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Kẻ thù cuối cùng bị đánh bại",
+     "giai_thich": "Người đau yếu, tang chế được mời nhìn xa hơn cái chết.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 15,26",
+       "doan": "secondReading",
+       "trich": "Kẻ thù cuối cùng sẽ bị tiêu diệt là sự chết"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/054.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "sự dữ lớn nhất cuối cùng mà chúng ta phải đánh bại đó là sự chết",
+       "sha256": "5a6ac23d211c8fdd01f7ca5b71cb33126c7b6a4561f1bc64bd0296c337375945",
+       "bam_dong": "18aba3dd1265518ace47c8a77813fcaa9cb192e9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022-tach-04.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "tình yêu Thiên Chúa thắng sự chết và đau khổ",
+       "sha256": "2ea7999a418b278a3bcbb6c81793a4e2ebd9f240d804b42db3ed3c7da6f6960d",
+       "bam_dong": "161b23751da0e01ce321c52b6139ae459615bab8"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thân xác có giá trị đời đời",
+     "giai_thich": "Điều ta làm bằng thân xác hôm nay thuộc về đời sống đạo, không tách khỏi linh hồn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "chuyện của linh hồn và thân xác",
+       "sha256": "e45e833199eee828668e271356242fac3cf218a0d3319a6c6297628b4b75dc79",
+       "bam_dong": "1c8e709ea7948be19caad12707ef6a5be5e1fab2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023-tach-08.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "thân xác chúng ta được mời gọi để trở nên",
+       "sha256": "99048bcbc05c43c1eab3b5e08db84f6f7579a8166c365eb256d7670d4ff12929",
+       "bam_dong": "c5314fe56c63e6a66b45b40c4c9441af9159d9cf"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người Nữ sinh con trong đau đớn, sách Khải Huyền không giấu gian nan; thư Côrintô cho biết kết cục.",
+   "su_diep": "Ai thuộc về Đức Kitô thì có tương lai, cả hồn lẫn xác.",
+   "ap_dung": [
+    "Chăm sóc thân xác người bệnh, người già với lòng kính trọng.",
+    "Cẩn thận khi nói về cái chết với người đang chịu tang."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Phúc cho người đã tin",
+   "chu_de": "Vinh quang của Mẹ lớn lên từ một đức tin vâng phục đi qua cả bóng tối.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,45",
+    "doan": "gospel",
+    "trich": "Phúc cho Bà là kẻ đã tin rằng lời Chúa phán cùng Bà sẽ được thực hiện"
+   },
+   "luan_de": "Bà Elisabeth gọi đúng tên hạnh phúc của Mẹ. Đó cũng là hạnh phúc mở ra cho mọi người nghe.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tin là mối phúc đầu tiên",
+     "giai_thich": "Trước khi được tôn vinh, Mẹ là người đã tin lời Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/013.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đây là mối phúc đầu tiên của Tin Mừng",
+       "sha256": "4e7db5fc2f1d09f46858e708e598f5913c731703c432c920a958cf63826accaa",
+       "bam_dong": "608196ae011aea0e37141f97636c76fd0f0701c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/004.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Phúc thay người lắng nghe và tuân giữ lời Thiên Chúa",
+       "sha256": "7819ce0c1d888c7e7f71a6b3b8c3caabaf18c63f41476b33a9dde9cd4ffab6ee",
+       "bam_dong": "553524d9ddea22c8ff46e0edc266ebc6b1e7fe25"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tin giữa thử thách",
+     "giai_thich": "Đức tin không tránh được đau khổ nhưng giữ người ta đứng vững dưới chân thập giá.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/033.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "niềm tin của Mẹ không hề thay đổi",
+       "sha256": "0a3631a77f08019733eea47bcbd388ce3fb0c52bf0249f58537e2c8f34c28377",
+       "bam_dong": "2f77b07a1579ff1e0df4c9902ff986952a9e0f50"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/059.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Mẹ đã phải chấp nhận những đau thương xé lòng",
+       "sha256": "2e09b27049508f67cb7947940dde1bda2ac1add704763e7be0a8b2ed252ff04d",
+       "bam_dong": "d4a30cb7f841b6db52218249dcc12a92b878fa45"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tin thành việc làm",
+     "giai_thich": "Lắng nghe rồi thực hành; đó là con đường Mẹ đã đi.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "nhưng vì Mẹ đã hành động theo đức tin",
+       "sha256": "2405ccd99f452df9e055a968efc90578de852d7b79a9e24cc5b832d171a8682a",
+       "bam_dong": "1d6f0de940850b6da83ce142ef8aff85f3234445"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/040.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Mẹ đã hoàn tất niềm tin vào Thiên Chúa ngang qua nẻo đường vâng phục",
+       "sha256": "a58b65527bb3fa949568c934656a1d56aa65157e7d9f161e7eda0091f45bc658",
+       "bam_dong": "2522f88942e11b1cb40c49ba97599b7075720968"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng ca ngợi đức tin của Mẹ; bài đọc I cho thấy Thiên Chúa gìn giữ người Người chọn.",
+   "su_diep": "Hãy tin lời Chúa và làm theo; Người trung tín đến cùng.",
+   "ap_dung": [
+    "Chọn một lời Chúa trong tuần và thực hiện một việc cụ thể theo lời ấy.",
+    "Đừng hứa rằng đủ đức tin thì sẽ không gặp khổ."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Magnificat: Chúa nâng người khiêm nhường",
+   "chu_de": "Mẹ không giữ lời khen cho mình; bài ca của Mẹ nói về một Thiên Chúa đứng bên người bé nhỏ.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,52",
+    "doan": "gospel",
+    "trich": "nâng cao những người phận nhỏ"
+   },
+   "luan_de": "Người được tôn vinh hôm nay là cô thôn nữ tự xưng là tớ nữ hèn mọn. Đường lên của Mẹ đi ngược tính toán của người đời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỉ dựa vào một mình Chúa",
+     "giai_thich": "Người nghèo của Chúa không lấy tiền bạc, tài trí hay quyền thế làm chỗ tựa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023.md",
+       "dong": [
+        208,
+        208
+       ],
+       "trich": "người nghèo (anaw) là người không tìm chỗ dựa",
+       "sha256": "f6746b2d4553ea2cc1b4d26a5c3c6c6d45ad3d53e36034e9f42660071d002ba7",
+       "bam_dong": "36ae6fbcc05f03c1bc207f111d378be2936c9413"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/056.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Mẹ biết sống như một",
+       "sha256": "2a276e3d9e5c258178c95f747ba1a70d4461d50a71c1c0af4d7bb430ce1467dd",
+       "bam_dong": "cdbcc0c1ea1965ce003bd7ee84a7fb6b6b973c95"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khiêm nhường là sự thật và lòng biết ơn",
+     "giai_thich": "Nhận ơn Chúa nơi mình để tạ ơn và dùng cho người khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 1,49",
+       "doan": "gospel",
+       "trich": "Ðấng toàn năng đã làm cho tôi những sự trọng đại"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022-tach-03.md",
+       "dong": [
+        94,
+        94
+       ],
+       "trich": "sự khiêm nhường thật không phải chỉ là biết nhận ra những gì mình không có",
+       "sha256": "3b0ee65ceffd3543823a6e5f8795a64d13f7f9c7533b334b6594d6344ef1747c",
+       "bam_dong": "ef62fb2d22c40ebaaab6de55406f3bc8f6d8feeb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/023-tach-08.md",
+       "dong": [
+        121,
+        121
+       ],
+       "trich": "Chỉ khi nào ta sống trong tâm tình biết ơn",
+       "sha256": "99048bcbc05c43c1eab3b5e08db84f6f7579a8166c365eb256d7670d4ff12929",
+       "bam_dong": "d3155f164f46fb8e4293ae4c87af09a25aaeee99"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đảo ngược những bất công",
+     "giai_thich": "Ca ngợi Magnificat mà dửng dưng với người bị áp bức là hát nửa vời.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/059.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "người phát ngôn về sự đảo ngược tình thế",
+       "sha256": "2e09b27049508f67cb7947940dde1bda2ac1add704763e7be0a8b2ed252ff04d",
+       "bam_dong": "1aef5e33ce41a0af5308258f80c0a325c576e582"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/057.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Ngài cứu giúp những kẻ bé mọn",
+       "sha256": "ef9d49613176c98454a29c411563e2717b3a4f173bf8e7e66f92168e84a313c3",
+       "bam_dong": "516968db1d8c95b71efe54a321f22aa485865f45"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Con trẻ được đưa lên ngai, con rồng không thắng: bài đọc I và Magnificat cùng nói Chúa đứng về phía người yếu.",
+   "su_diep": "Thiên Chúa nâng cao ai nhận mình bé nhỏ trước Người.",
+   "ap_dung": [
+    "Mỗi tối kể ra ba ơn đã nhận và tạ ơn.",
+    "Không biến bài ca thành khẩu hiệu chống một nhóm người."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Vội vã lên đường",
+   "chu_de": "Người đầy Chúa thì ra đi phục vụ; con đường về trời đi qua nhà người cần giúp.",
+   "loi_chua_nen": {
+    "ref": "Lc 1,39",
+    "doan": "gospel",
+    "trich": "vội vã ra đi lên miền núi"
+   },
+   "luan_de": "Tin Mừng ngày lễ không tả cảnh trời cao mà tả một chuyến đi thăm. Đó là chỉ dẫn cho ai muốn theo Mẹ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thấy nhu cầu trước khi được nhờ",
+     "giai_thich": "Mẹ tự đến, quên việc riêng, ở lại giúp người chị họ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/004.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Mẹ đã thấy trước nhu cầu",
+       "sha256": "7819ce0c1d888c7e7f71a6b3b8c3caabaf18c63f41476b33a9dde9cd4ffab6ee",
+       "bam_dong": "f9c3a74bf0c03b442158b3074fece54943970a42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/033.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Mẹ vội vã ra đi là vì nhu cầu người khác",
+       "sha256": "0a3631a77f08019733eea47bcbd388ce3fb0c52bf0249f58537e2c8f34c28377",
+       "bam_dong": "ba25c2638af352e34cc0a6b4a9fb5a8c54e7f5c8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đem Chúa đến cho người khác",
+     "giai_thich": "Cuộc thăm viếng là hình ảnh Hội Thánh ra đi với Tin Mừng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/013.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "hình ảnh của Giáo hội ra đi đem Tin Mừng",
+       "sha256": "4e7db5fc2f1d09f46858e708e598f5913c731703c432c920a958cf63826accaa",
+       "bam_dong": "438c027b3627eec504c9cc41289e7823a6a2ee24"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/012.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "nhận đón để trao ban",
+       "sha256": "e45e833199eee828668e271356242fac3cf218a0d3319a6c6297628b4b75dc79",
+       "bam_dong": "980eeed908585bab0fcee6a4eb87b616f2fd3f4e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Những cuộc thăm viếng chưa chấm dứt",
+     "giai_thich": "Mẹ về trời vẫn gần con cái; ta trở thành đôi chân của lòng thương ấy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022-tach-04.md",
+       "dong": [
+        177,
+        177
+       ],
+       "trich": "những chuyến viếng thăm này sẽ không chấm dứt",
+       "sha256": "2ea7999a418b278a3bcbb6c81793a4e2ebd9f240d804b42db3ed3c7da6f6960d",
+       "bam_dong": "b2eabdc1fc98d48eb3f11c56ffbd58b5344aba71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81508/022.md",
+       "dong": [
+        72,
+        72
+       ],
+       "trich": "Mẹ là người Mẹ hiền",
+       "sha256": "b0f80b6703ba5283402b6238ccebc6cb756d9bd4a7a8a7940ddda0b35a45c6e7",
+       "bam_dong": "94480c74157e92e9b1d03006d306d21ad5a09d9d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thiên Chúa dọn chỗ cho Người Nữ; Người Nữ ấy trong Tin Mừng là người đem niềm vui đến nhà khác.",
+   "su_diep": "Theo Mẹ lên trời bằng cách bước đến với người đang cần.",
+   "ap_dung": [
+    "Tuần này thăm một người già, người bệnh hay một thai phụ khó khăn.",
+    "Thăm viếng để giúp, không để kể công."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/81508/loi-chua.json",
+  "sha256": "59e36208411aea7d6cbc9b8d7e7adcadae87f37e3ed141f35bf60648c71cca2b",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 49,
+  "so_doc_lap": 43,
+  "van_tay": "e592a0ee8d7efe56239efe0f27a6d5aebb4557046719597c6e2611ba83902c5e"
+ },
+ "van_tay_nguon": "39f6d570e037b464de32ba3b6b225c11e2ed7a468fcdda6bb4285ba14046ce49",
+ "ghi_luc": "2026-12-20T08:09:35.751Z"
+}

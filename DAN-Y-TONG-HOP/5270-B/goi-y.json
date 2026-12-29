@@ -1,0 +1,636 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5270-B",
+ "celebrationCode": "5270",
+ "ten_le": "Chúa Nhật XXVII Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Đã đọc đủ các bài trong 5 gói 5270-B. Gợi ý 01 theo Phụ lục I Kim Chỉ Nam, mục CYCLE B — Twenty-seventh Sunday in Ordinary Time. Bỏ hai bản hướng dẫn cử hành tiếng Anh (029, 032) và phần Lễ Mân Côi / Truyền Tin lẫn trong 013. Các giai thoại (Romanus, Hồ Tử, Gioan Bosco, Vasa) và số liệu trong bài giảng chỉ được nhắc lại, không khẳng định đã kiểm chứng. Gợi ý 03 dùng đoạn Mc 10,13-16 (phần in trong ngoặc nhọn của bài Tin Mừng dạng dài), nên không ghi ref vì bộ bài đọc ghi Mc 10,2-12."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5270-B/029.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn lễ, lời nguyện tín hữu) tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5270-B/032.md",
+   "ly_do": "Hướng dẫn cử hành (dẫn lễ, lời nguyện tín hữu) tiếng Anh, không phải bài giảng."
+  },
+  {
+   "duong_dan": "5270-B/013.md",
+   "dong": [
+    232,
+    241
+   ],
+   "ly_do": "Phần này là bài suy niệm về Lễ Đức Mẹ Mân Côi / Truyền Tin (Lc 1), xếp nhầm ngày."
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Điều Thiên Chúa đã kết hợp: lời thề chung thủy trọn đời",
+   "chu_de": "Từ thuở tạo dựng, Thiên Chúa muốn người nam và người nữ nên một; chung thủy vợ chồng không phải gánh nặng của luật lệ mà là ý định yêu thương của Người, và chính Người ban ơn để sống điều ấy.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,9",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "sự gì Thiên Chúa đã kết hợp, loài người không được phân rẽ"
+   },
+   "luan_de": "Hôn nhân Kitô giáo không bắt đầu từ ý muốn của hai người mà từ ý định của Đấng Tạo Dựng: hai người bình đẳng, bổ túc cho nhau, được ban ơn bí tích để trung thành như Thiên Chúa trung thành.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Con người ở một mình thì không tốt",
+     "giai_thich": "Bài đọc I kể Ađam giữa muôn loài vẫn cô đơn cho đến khi gặp người nữ, và ông reo lên “xương bởi xương tôi”. Câu chuyện cho thấy nam và nữ cùng một phẩm giá, được dựng nên để sống tương quan và bổ túc cho nhau, chứ không phải để người này sở hữu người kia. Đây là nền cho mọi lời dạy về chung thủy.",
+     "kinh_thanh": [
+      {
+       "ref": "St 2,23",
+       "doan": "firstReading",
+       "nam": "B",
+       "trich": "xương bởi xương tôi và thịt bởi thịt tôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/038.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Con người sinh ra là để sống chung với nhau",
+       "sha256": "e11683aeae07d6deb5287cd0cb99845b509d50ea74f7e028b97593fada1df42e",
+       "bam_dong": "190b1399458014f82905df4e1ab075d8d89bb9b5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/016.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Mối tương quan giữa nam và nữ là mối tương quan bình đẳng, gắn bó, hạnh phúc và bổ túc cho nhau",
+       "sha256": "92591c88cb8a54ded0e6bc0faeb09a0bbf303f84e5c5ac9ac5f4d8fdeeb49567",
+       "bam_dong": "2eca74108608d5249eb0e8573f26683cfc899c93"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1602-1617, 1643-1651, 2331-2336",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Môsê nhượng bộ, Chúa trở về thuở ban đầu",
+     "giai_thich": "Người biệt phái hỏi để thử Chúa, còn Chúa hỏi lại họ về điều Môsê truyền. Qua đó Người cho thấy luật cho phép ly dị chỉ là một nhượng bộ trước sự cứng lòng, không phải ý định đầu tiên của Thiên Chúa. Người không bước vào cuộc tranh luận của hai trường phái mà dẫn họ về công trình tạo dựng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,5",
+       "doan": "gospel",
+       "nam": "B",
+       "trich": "Chính vì sự cứng lòng của các ông, mà Môsê đã viết ra điều luật đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Người buộc những người chất vấn phải nhìn nhận công khai",
+       "sha256": "d4584b5d9a595d9ab698c7c1e3f83b00fcb131bd6a13f8bcf14b19768b6c3db9",
+       "bam_dong": "afdbbb3d4f4fe50155c47e5d557525bd7f312aae"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/047.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Việc Môsê cho phép ly dị chỉ là một nhượng bộ tạm thời.",
+       "sha256": "1aff9af52005665246609948b1cd2489af57d63923db7fcd584b6651baad52d0",
+       "bam_dong": "0c3cc5ddd54c33b588abffaaffb571ae83842c79"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2331-2336",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trung thành là hồng ân, không chỉ là bổn phận",
+     "giai_thich": "Chung thủy trọn đời vượt quá sức người, nên Hội Thánh nhìn bí tích Hôn phối như một quà tặng nhưng không để chữa căn bệnh không biết yêu như Thiên Chúa yêu. Tình yêu bền vững của Thiên Chúa là khuôn mẫu và cũng là nguồn sức mạnh. Vì thế bất khả phân ly là lời hứa sâu nhất của tình yêu, chứ không phải cớ để xét đoán người gặp khó khăn.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/054.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Bí tích hôn phối đúng là một hồng ân, một quà tặng nhưng không",
+       "sha256": "68ba4d2080743a526ca14fe3b7ed9213f2d7b87114cff5e8548906fc500895c7",
+       "bam_dong": "cbbd39977b432a813a593280fccfe68494f2a7b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/048.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Tình yêu của Thiên Chúa thì kiên nhẫn, quảng đại và luôn quan tâm.",
+       "sha256": "e5309e3f06de9daa0d4879ea4fc37a17d15b8c960330cd20e7ddf3a512afead0",
+       "bam_dong": "8ae73f317ea07a2c2257384d49e2b012e00dda53"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1832",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người đã rửa tội: trung tín với Chúa để trung tín với nhau",
+     "giai_thich": "Bài đọc II gọi những người được thánh hóa là anh em của Đức Giêsu, cùng một nguồn gốc. Người đã chịu phép rửa thuộc về Chúa trước khi thuộc về nhau, nên lòng trung thành với Chúa nuôi lòng trung thành vợ chồng. Gia đình vì thế là nền tảng của xã hội và của Hội Thánh, nơi đức tin được truyền lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 2,11",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "Người không hổ thẹn gọi họ là anh em"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/013.md",
+       "dong": [
+        307,
+        307
+       ],
+       "trich": "một đôi hôn phối, họ trung thành với Chúa, có nhiều cơ may trung thành với nhau",
+       "sha256": "ba0534ba4a6341fc18a5632b155e213157843b75d2dfb194caa8ea2f3c4f1394",
+       "bam_dong": "fd4980463a3d33c7d9a9bf361b05b598800d7fb3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/038.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Gia đình là nền tảng của xã hội và của Giáo Hội.",
+       "sha256": "e11683aeae07d6deb5287cd0cb99845b509d50ea74f7e028b97593fada1df42e",
+       "bam_dong": "4535941be5239394ed37446b712c17f52b98202a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2044, 2147, 2156, 2223, 2787",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (St 2,18-24) cho nền tảng tạo dựng; Đáp ca Tv 127 chúc phúc gia đình người kính sợ Chúa; Bài đọc II (Dt 2,9-11) nói Đức Giêsu gọi những người được thánh hóa là anh em; Tin Mừng (Mc 10,2-12) trả lời câu hỏi về ly dị bằng chính trình thuật tạo dựng.",
+   "su_diep": "Điều Thiên Chúa đã kết hợp, hãy gìn giữ bằng ơn của Người: chung thủy là ơn được ban, không chỉ là bổn phận phải gánh.",
+   "ap_dung": [
+    "Đôi vợ chồng cùng nhắc lại lời thề ngày cưới và xin ơn trung thành trong Thánh lễ hôm nay.",
+    "Người chuẩn bị kết hôn dành thời gian suy nghĩ về điều mình cam kết, không chỉ về ngày cưới.",
+    "Cộng đoàn cầu nguyện cho những gia đình đang khó khăn thay vì phán xét họ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Luật vì con người: chữa chứng sơ cứng tim bằng lòng thương xót",
+   "chu_de": "Chúa chỉ ra căn bệnh “cứng lòng” nằm sau mọi đổ vỡ, nhưng Người cũng cho thấy Thiên Chúa kiên nhẫn với sự yếu đuối của ta và không muốn ta kết án nhau.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,5",
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Chính vì sự cứng lòng của các ông, mà Môsê đã viết ra điều luật đó"
+   },
+   "luan_de": "Giữ lý tưởng của Chúa thì không nhân nhượng, nhưng cách áp dụng phải mang gương mặt của Thiên Chúa vừa đòi hỏi vừa thông cảm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Căn bệnh sơ cứng tim",
+     "giai_thich": "Chữ “cứng lòng” gợi một căn bệnh của trái tim: không còn đập nhịp với Thiên Chúa và với người bạn đời. Ly dị là triệu chứng, gốc là sự chai đá, ích kỷ, quen coi người kia như phương tiện. Nhận ra bệnh là bước đầu để xin Chúa ban một trái tim biết yêu.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/054.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Đây là một chứng bệnh tim rất phổ biến, sự chai cứng của quả tim, sự cứng lòng.",
+       "sha256": "68ba4d2080743a526ca14fe3b7ed9213f2d7b87114cff5e8548906fc500895c7",
+       "bam_dong": "1815544e6e9bd7be5eaec47615434a5849fa79d2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/013.md",
+       "dong": [
+        97,
+        97
+       ],
+       "trich": "nguồn gốc của ly hơn là lòng dạ chai đá",
+       "sha256": "ba0534ba4a6341fc18a5632b155e213157843b75d2dfb194caa8ea2f3c4f1394",
+       "bam_dong": "be10e7c5cbd4bf9a7d2924b6c63e0705d717f288"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thiên Chúa sư phạm với sự yếu đuối",
+     "giai_thich": "Một tác giả đọc việc Môsê nhượng bộ như dấu hiệu Thiên Chúa thích ứng với trình độ của con người: luật được lập vì con người, không phải con người vì luật. Cách đọc này giúp ta hiểu vì sao Chúa không nói lời kết án mà chỉ dẫn về ý định ban đầu; nó là suy tư của tác giả chứ không phải lời Hội Thánh định tín.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/061.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Môsê đã thích ứng với sự yếu đuối của con người",
+       "sha256": "5f011ec38456fd63921e72b1cb6aefa566079754d0bc4411b5a765f8ea21ee8b",
+       "bam_dong": "cbf1569878c786f7b71f297169a5b07cd3edbc60"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/061.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "bởi lề luật được lập nên vì con người, chứ không phải con người được dựng nên vì lề luật",
+       "sha256": "5f011ec38456fd63921e72b1cb6aefa566079754d0bc4411b5a765f8ea21ee8b",
+       "bam_dong": "5e2d4fd9b15ff263f9de00ff8514777425aadf82"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không kết án người đã đổ vỡ",
+     "giai_thich": "Giáo huấn về bất khả phân ly là một lý tưởng cần cậy vào Chúa Thánh Thần chứ không phải mệnh lệnh để đứng trên người khác. Chúa luôn mở rộng vòng tay với người bị khai trừ và tội nhân. Cộng đoàn được mời gương mẫu giữ lý tưởng đồng thời yêu thương người đã thất bại.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/064.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "không ai được kết án những anh chị em mà đã thất bại trong quan hệ hôn nhân",
+       "sha256": "81f1e73ecb3bffbfaf1d91f3e107ad52d8fc772c790d3720c0b076e635ad9efa",
+       "bam_dong": "5ecb1116dd2abb5538ac7c066142831003f9c0c2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/053.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ngài luôn luôn rộng mở đón nhận những kẻ bị khai trừ và những người tội lỗi",
+       "sha256": "efcd8d403cdd225c2e6b223928cd9bc91878f9d6d01a165f0c753009dc680d97",
+       "bam_dong": "b44b4aab7e67546b484ba653198fe68d7b5bdb00"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,5) là điểm xuất phát; Bài đọc I cho thấy ý định ban đầu mà Chúa trở về. Đáp ca Tv 127 và Bài đọc II chưa dùng làm nguồn trong gợi ý này.",
+   "su_diep": "Hãy xin Chúa chữa trái tim chai đá của mình và đừng dùng luật Chúa để kết án anh chị em.",
+   "ap_dung": [
+    "Mỗi người xét lại: mình đang cứng lòng với ai trong gia đình?",
+    "Khi gặp người đã ly dị hay đổ vỡ, đón tiếp họ thay vì phán xét.",
+    "Cầu nguyện cho các mục tử biết dùng cả quyền “cầm buộc” lẫn “tháo cởi” với lòng thương xót."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đón nhận Nước Thiên Chúa như trẻ nhỏ",
+   "chu_de": "Nước Thiên Chúa là quà tặng không thể chiếm lấy bằng tính toán; chỉ ai biết đón nhận như trẻ nhỏ mới vào được.",
+   "loi_chua_nen": {
+    "doan": "gospel",
+    "nam": "B",
+    "trich": "Ai không đón nhận nước Thiên Chúa như trẻ nhỏ, sẽ không được vào nước đó"
+   },
+   "luan_de": "Trẻ nhỏ không có gì để khoe, nên là hình ảnh của người sẵn sàng nhận quà; Chúa Giêsu bảo vệ chúng để dạy các môn đệ bài học khiêm nhường.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa bất bình khi môn đệ ngăn cản",
+     "giai_thich": "Thời đó trẻ nhỏ bị coi khinh, ở ngoài lề xã hội và chưa biết Luật. Các môn đệ xua chúng đi, còn Chúa bực mình, ôm chúng vào lòng và chúc lành. Cử chỉ ấy nói rằng Nước Thiên Chúa dành chỗ cho người bé nhỏ, bị gạt ra ngoài.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/053.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Vào thời Chúa Giêsu, người lớn thường có thái độ khinh thường trẻ em",
+       "sha256": "efcd8d403cdd225c2e6b223928cd9bc91878f9d6d01a165f0c753009dc680d97",
+       "bam_dong": "8892282198ad6d1371a59d39ff4dc120b6b846be"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/001.md",
+       "dong": [
+        56,
+        56
+       ],
+       "trich": "Chúa khó chịu và bất bình khi môn đệ Ngài xua trẻ nhỏ",
+       "sha256": "ab8cc5bd14495c558b6c47ddf1f42854e76711a02f8b604b54c5e36b3cb95030",
+       "bam_dong": "d626849c209181203365f208703e1f5825d67e78"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nước Trời là tặng phẩm, không thể chiếm đoạt",
+     "giai_thich": "Điều Chúa khen ở trẻ nhỏ là thái độ tiếp nhận: chúng nhận sự sống, cơm áo, sự dạy dỗ mà không đặt điều kiện. Trước mặt Thiên Chúa mọi người đều là thụ tạo, nên đón nhận ơn Người cách đơn sơ là thái độ đúng, không phải sự yếu kém. Nước Trời không thể mua bằng tính toán hay bằng việc giữ luật cho đúng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/035.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Vương Quốc Thiên Chúa không thể chiếm đoạt bằng những tính toán, bằng việc giữ đúng Lề luật",
+       "sha256": "976b646963d0123b8952ef8b0ece4a2c7f24d4d6afec90d3df6882b24a755148",
+       "bam_dong": "eeebe21f6f8868d2272a173588b580ffb33be41a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/014.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Vì Nước Thiên Chúa như là một tặng phẩm, nên con người phải tiếp nhận tặng phẩm đó bằng cách thức tiếp nhận của trẻ nhỏ",
+       "sha256": "82fd586eaecabd89ef0cf2e769bbfca5857ab67a38dc2244d9b215343cd86893",
+       "bam_dong": "683c216eda4891feb324742fb085db525191b6d3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phó thác như đứa con trong tay cha",
+     "giai_thich": "Đứa trẻ tin cha mẹ, kể cả khi nhảy xuống từ chỗ cao, vì nó biết mình được yêu. Người môn đệ cũng tin vào tình yêu của Cha trên trời, tín thác vô điều kiện và không so đo thiệt hơn. Niềm tin ấy cho ta bình an giữa thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 18,3",
+       "qua": {
+        "duong_dan": "5270-B/063.md",
+        "dong": [
+         16,
+         16
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/063.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Ki-tô hữu đích thực, như các trẻ em, tin tưởng vào tình yêu của Thiên Chúa.",
+       "sha256": "7b7dc3e6edbac16f09e07045670a2f3fe8b24f7bd066e75fc94143652129dc51",
+       "bam_dong": "73cec11c647179dcf81a95b8f3efb9c6d78bf2d3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/059.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tuổi thơ hoàn toàn tin tưởng và phó thác nơi cha mẹ",
+       "sha256": "c47cc3c186d6405c91087ba8049cbb3059040f68fac5d7c494c7110b719b364a",
+       "bam_dong": "83e7aee27db421b249875afdbda1d44b2f67abaf"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Để mọi người, nhất là người nhỏ bé, đến gần được",
+     "giai_thich": "Lời Chúa mời người lớn kiểm tra thái độ của mình: có ai ngại đến gần vì mình không? Người có quyền trong cộng đoàn dễ bị cám dỗ ngăn cản kẻ bé nhỏ. Sống sao để người yếu kém, vụng về cũng thấy thoải mái bên ta là cách thực hành lời “hãy để trẻ nhỏ đến cùng Thầy”.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/053.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "chắc chắn đang bị cám dỗ muốn",
+       "sha256": "efcd8d403cdd225c2e6b223928cd9bc91878f9d6d01a165f0c753009dc680d97",
+       "bam_dong": "150c73ba8f2aa3d10150cbcabb0207d9de734e2b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/001.md",
+       "dong": [
+        58,
+        58
+       ],
+       "trich": "Chúa bảo tôi hãy sống làm sao để tất cả mọi người đều có thể gần gũi tôi",
+       "sha256": "ab8cc5bd14495c558b6c47ddf1f42854e76711a02f8b604b54c5e36b3cb95030",
+       "bam_dong": "4b91581e7f3c010954889aa40b3151a71ac0dced"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng (Mc 10,13-16) là trọng tâm. Đáp ca Tv 127 nói con cái là phúc lộc của gia đình; Bài đọc II gọi chúng ta là anh em của Đức Giêsu, nghĩa là cùng là con của một Cha.",
+   "su_diep": "Nước Trời không phải phần thưởng cho người giỏi mà là quà cho người biết đón nhận như trẻ nhỏ.",
+   "ap_dung": [
+    "Dành thời gian lắng nghe một đứa trẻ trong gia đình hôm nay.",
+    "Xét xem trong giáo xứ có ai đang bị “xua” ra ngoài vì bé nhỏ, kém cỏi.",
+    "Mỗi tối, thưa với Chúa như đứa con thưa với cha: “Con tin vào tình yêu của Cha”."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Yêu như Đức Kitô: hy sinh và sự hiện diện của Chúa trong hôn nhân",
+   "chu_de": "Đức Giêsu được tôn vinh qua cái chết, và Người trở thành mẫu cho vợ chồng sống hy sinh, tha thứ, với Chúa là bên thứ ba trong hôn nhân.",
+   "loi_chua_nen": {
+    "ref": "Dt 2,9",
+    "doan": "secondReading",
+    "nam": "B",
+    "trich": "Người được triều thiên vinh quang và danh dự vì cuộc tử nạn của Người"
+   },
+   "luan_de": "Hôn nhân là hình ảnh tình yêu của Đức Kitô với Hội Thánh: yêu là hiến mình, và Chúa luôn ở cùng đôi vợ chồng để họ làm được điều ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Hình ảnh Đức Kitô và Hội Thánh",
+     "giai_thich": "Thư gửi tín hữu Do Thái nhắc rằng Đức Giêsu đi qua đau khổ để dẫn nhiều con cái đến vinh quang. Hôn nhân Kitô giáo mang dấu ấn đó: vợ chồng yêu nhau như Đức Kitô yêu Hội Thánh và hiến mình cho Hội Thánh. Chính Người đã thiết lập lại tương quan ban đầu giữa nam và nữ bị tội làm biến chất.",
+     "kinh_thanh": [
+      {
+       "ref": "Dt 2,10",
+       "doan": "secondReading",
+       "nam": "B",
+       "trich": "dẫn đưa nhiều con cái đến vinh quang"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/049.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "việc kết hợp vợ chồng trong hôn nhân là biểu tượng, là hình ảnh của sự kết hợp giữa Chúa Kitô và Hội Thánh",
+       "sha256": "2711d04c16d674bf9b17e791ba22bfeaff707e5b535a307277d2896d80b9584e",
+       "bam_dong": "c62f547e01e78d1b445ee795d957f1981a58d220"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/042.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Như Đức Kitô luôn hết lòng yêu thương Hội thánh và hiến mình cho hội thánh",
+       "sha256": "62a19bc9cb8007377c9b2a0d8b8e5881b4f0ea8ac60c00de1eb2c0f2dce1166b",
+       "bam_dong": "2f3ae9d02b61d0c0f8ecd882432300e9f3c74b71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/016.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Nay Chúa Giê-su Ki-tô đã thiết lập lại mối tương quan ban đầu",
+       "sha256": "92591c88cb8a54ded0e6bc0faeb09a0bbf303f84e5c5ac9ac5f4d8fdeeb49567",
+       "bam_dong": "48add0ea26445f7047436f118ea351d9077fa30b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hy sinh làm tình yêu thêm đằm thắm",
+     "giai_thich": "Sống chung thủy đòi hy sinh và từ bỏ, nhưng chính những hy sinh ấy làm tình yêu thêm sâu. Một bài giảng nhắc rằng chỉ tình yêu mới làm hy sinh trở nên có thể, và tình yêu ấy được nuôi từ hy tế của Chúa Giêsu, nhất là Thánh Thể. Vì thế vợ chồng cùng rước lễ và xin cho tình yêu mình giống tình yêu của Người.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/048.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chỉ có tình yêu mới làm cho sự hy sinh trở nên có thể.",
+       "sha256": "e5309e3f06de9daa0d4879ea4fc37a17d15b8c960330cd20e7ddf3a512afead0",
+       "bam_dong": "92dd1f1cb26abfec6cca2595ef10a54137848219"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/056.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "nhờ chính những hy sinh và từ bỏ ấy mà tình yêu của chúng ta ngày một thêm mặn nồng và đằm thắm",
+       "sha256": "abc9f02a5089890babd309d4d5554fcae570771af788cb713cb5f71b9a83b35d",
+       "bam_dong": "2684b06c5dab67c220d9e33b58c2f74bd36f762c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa có mặt trong mỗi Lễ Cưới",
+     "giai_thich": "Hôn nhân không chỉ là bản hợp đồng giữa hai người; có một bên thứ ba là Thiên Chúa phối hợp và bảo vệ tình yêu, cả khi hai người muốn bỏ cuộc. Thánh Thể là nguồn trợ lực để cả gia đình cùng nên một. Đời sống chung vì vậy cần cầu nguyện và chia sẻ bàn tiệc của Chúa.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/047.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Thiên Chúa có mặt trong mỗi Lễ Cưới, và tiếp tục bảo vệ tình yêu, cả khi hai người muốn bỏ cuộc.",
+       "sha256": "1aff9af52005665246609948b1cd2489af57d63923db7fcd584b6651baad52d0",
+       "bam_dong": "9072cf29344b10c0babfaddcfae145d145e41931"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5270-B/062.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thánh Thể là nguồn trợ lực không thể thiếu để duy trì sự bền vững của gia đình",
+       "sha256": "2969a7f8352442b21fdb792a64d56bf750e1551a9ce9bbc3601e125e18085e17",
+       "bam_dong": "db3cc0dab6a5c8be086761aa427dc62a0dfbb7d3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc II (Dt 2,9-11) là trục; Tin Mừng nêu lý tưởng, Bài đọc II cho thấy Đức Giêsu đã sống trọn lý tưởng ấy qua thập giá. Bài đọc I và Đáp ca chỉ làm bối cảnh.",
+   "su_diep": "Yêu như Đức Kitô là hiến mình mỗi ngày; và Người luôn ở cùng đôi vợ chồng để làm được điều đó.",
+   "ap_dung": [
+    "Mỗi ngày làm một việc hy sinh nhỏ cho người bạn đời mà không đòi đáp lại.",
+    "Cùng đi lễ, cùng cầu nguyện với nhau, nhất là khi bất đồng.",
+    "Khi muốn bỏ cuộc, nhớ rằng Chúa có mặt ngay trong hôn nhân của mình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5270-B/loi-chua.json",
+  "sha256": "f21dc3592e3cab273b23e2a4c035d32ef885c21edd076cdbc11faa0d15411ff8",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 46,
+  "so_doc_lap": 39,
+  "van_tay": "f3c6440ea9a527cb38ec03f2039521db8191a56798e499f3b5167dc9dcaa2f7f"
+ },
+ "van_tay_nguon": "c4d673f4eae38bfd74cb0739f23833ad1b2746eb6ee26661c79a6933e9f278f2",
+ "ghi_luc": "2026-12-21T07:10:38.461Z"
+}

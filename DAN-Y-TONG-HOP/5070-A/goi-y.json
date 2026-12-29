@@ -1,0 +1,798 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5070-A",
+ "celebrationCode": "5070",
+ "ten_le": "Chúa Nhật VII Thường Niên — Năm A",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5070-A/041.md",
+   "ly_do": "trùng 002"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Nên trọn lành như Cha",
+   "chu_de": "Đền thờ của Thánh Thần sống bằng tình yêu không loại trừ ai",
+   "loi_chua_nen": {
+    "ref": "Mt 5, 38-48",
+    "doan": "gospel",
+    "trich": "Vậy các con hãy nên trọn lành như Cha các con trên trời"
+   },
+   "luan_de": "Ơn gọi nên thánh đã trao cho mọi người chịu Phép Rửa, và được đo bằng cách đối xử với người khác, kể cả người chống lại mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mọi người được gọi nên thánh",
+     "giai_thich": "Nên trọn lành không phải dành riêng cho ít người; đó là bước theo lòng nhân hậu của Cha, từng ngày và suốt đời.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 19,1-2. 17-18",
+       "doan": "firstReading",
+       "trich": "Hãy yêu thương các bạn hữu như chính mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Các tín hữu phải yêu kẻ thù vì ơn gọi nên thánh của mình.",
+       "sha256": "fee59b2b9963175336f0ef7cfe959275a2e583c35785d1345c62e3bf62edfc9b",
+       "bam_dong": "7518d6c69af12537a85589492df6c846ac50931f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/043.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Điều này đòi hỏi ta phải làm suốt đời.",
+       "sha256": "e65058911eacc8fbb8ba681b4d247585fc1ad6004868ecfa4585f9d8bdfeeb5c",
+       "bam_dong": "8b9830f9390d55909b64e4bc6b84879ab044b814"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2012-2016",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ta là đền thờ Thiên Chúa",
+     "giai_thich": "Nhờ Phép Rửa, Thánh Thần ngự trong ta; các thánh cho thấy một đời người có thể thành nơi Chúa ở.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 3, 16-23",
+       "doan": "secondReading",
+       "trich": "Anh em không biết anh em là đền thờ của Thiên Chúa và Thánh Thần Thiên Chúa ngự trong anh em sao?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/016.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Qua Bí lích Rửa tội Kitô hữu trở thành chi thể của Giáo Hội và là đền thờ của Chúa Thánh Thần.",
+       "sha256": "5491ec51507b7daae511b23a728fd9fc59913851a3e5fc4b93b85ae5e7f56d41",
+       "bam_dong": "d605eb2b656f295a40ffee3a72eddd291e44eb35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/009.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Khi đã nhờ Người mà nên thánh, thì chính nhờ Người mà chúng ta mới có thể yêu kẻ thù.",
+       "sha256": "c4e6983d4028fde4d96cfe8ed86efedb979951804a3a3df6d916178ec2836401",
+       "bam_dong": "451683cd574d65fa040299ffb4b9d5b61043fc9d"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1265",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2684",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu tha nhân thì không còn chỗ cho thù ghét",
+     "giai_thich": "Sách Lêvi cấm giữ lòng ghét; Chúa Giêsu mở tình yêu đến mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lv 19,1-2. 17-18",
+       "doan": "firstReading",
+       "trich": "đừng nhớ lại lời mắng nhiếc của kẻ đồng hương"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/005.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "không còn ai bị loại ra khỏi tình yêu thương của đồ đệ Chúa",
+       "sha256": "bcca299d398d7910de55fe297fb96f2e8ff7d7887c150a59aaf72cb2610e36e0",
+       "bam_dong": "fd4ed98be36e09767de215e11b4b4cbeb3b911c1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/047.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "the person sinned against can soon become the sinner",
+       "sha256": "370d4486cde30816736c8456ff0a3e6e4ae411b43f91648b28a03db91a19325a",
+       "bam_dong": "53c615dbe58f83d8f4823bbbf008995ee908143a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1933, 2303",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Không làm hại người, vẫn bảo vệ điều chính đáng",
+     "giai_thich": "Đừng tự mình báo thù; việc ngăn chặn kẻ gây hại thuộc về công lý và nhằm bảo vệ, chữa trị chứ không nhằm trả thù.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/002.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Trong xứ sở chúng ta, ngành tư pháp có sứ mạng xã hội vừa bảo vệ, giáo dục vừa làm gương",
+       "sha256": "8783c044064f80a9d4bd4cc8bbe8b6b8c7a9f277cd7bd809100563fa211d8938",
+       "bam_dong": "b8fda3c84461485b468a9a780a6e9214ac034806"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/039.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "thái độ bất kháng cự tuyệt đối trước mọi hình thức bạo lực đang hoành hành trong thế giới ngày nay, chỉ tổ khuyến khích việc bóc lột kẻ cô thân yếu đuối",
+       "sha256": "74a054046258a504222822728e1621eb7dd564f0bbf6a72b3c90384b6831d290",
+       "bam_dong": "f0618bb1f12ea459bec8a735947815e9e27982b8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2262-2267",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tha thứ và cầu nguyện cho kẻ ngược đãi",
+     "giai_thich": "Lời cầu nguyện mở lòng ta trước khi cảm xúc kịp đổi; sức tha thứ là ơn phải xin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5, 38-48",
+       "doan": "gospel",
+       "trich": "cầu nguyện cho những kẻ bắt bớ và vu khống các con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/005.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Điều chúng ta cần làm là hãy xin sức mạnh.",
+       "sha256": "bcca299d398d7910de55fe297fb96f2e8ff7d7887c150a59aaf72cb2610e36e0",
+       "bam_dong": "fd99c1c036b437176c7f3f21e89e812014740ee3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/040.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Giờ đây phải cầu nguyện cho họ, nghĩa là để cho họ được hoán cải.",
+       "sha256": "6a620d504f00e656485c55765917f23b8b6b2dbe20082944fca5686712058663",
+       "bam_dong": "5c80fd59e225630cc900dc0e63a8001f55adacd7"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2842-2845",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai là người tôi khó chịu nhất lúc này, và tôi có dám nhìn họ như người Cha cũng yêu không?",
+   "su_diep": "Đền thờ của Chúa không chứa chỗ cho hận thù.",
+   "ap_dung": [
+    "Mỗi ngày cầu nguyện đích danh cho một người làm mình tổn thương.",
+    "Xét mình xem còn giữ lòng ghét ai.",
+    "Đi xưng tội và xin ơn tha thứ."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Bẻ gãy vòng trả đũa",
+   "chu_de": "Không lấy ác báo ác",
+   "loi_chua_nen": {
+    "ref": "Mt 5, 38-48",
+    "doan": "gospel",
+    "trich": "Còn Thầy, Thầy bảo các con: đừng chống cự lại với kẻ hung ác"
+   },
+   "luan_de": "Luật “mắt đền mắt” đã hạn chế báo thù; Chúa Giêsu đi xa hơn: chấm dứt nó.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Trả đũa chỉ sinh thêm bạo lực",
+     "giai_thich": "Đáp điều ác bằng điều ác là để nó vào tận lòng mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/001.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Bạo động chỉ gây thêm bạo động. Chỉ có tình yêu mới mang lại tình yêu.",
+       "sha256": "e52f6dfb9cbaae8bc116819f03e9540da6d64dc003a30b76e85751bfd474230f",
+       "bam_dong": "39e51ffcd057c27388af8da495d67f844286f860"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/016.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "bạo lực chỉ làm phát sinh ra bao lực",
+       "sha256": "5491ec51507b7daae511b23a728fd9fc59913851a3e5fc4b93b85ae5e7f56d41",
+       "bam_dong": "6ba96720b89a38cf28ab6d94d24b9986db8c43bc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Căm thù hại chính người mang nó",
+     "giai_thich": "Người bị ghét có khi không hay biết; người ghét thì mất ăn mất ngủ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/005.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "viên đạn căm thù chỉ có thể làm thương tổn kẻ thù chúng ta sau khi đã xuyên qua thân xác chúng ta trước",
+       "sha256": "bcca299d398d7910de55fe297fb96f2e8ff7d7887c150a59aaf72cb2610e36e0",
+       "bam_dong": "619731ff4318ce224d1a966033db7a2c51586faf"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/001.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Kẻ dại cư xử như người thứ hai cứ lặp đi lặp lại lời công kích đó",
+       "sha256": "e52f6dfb9cbaae8bc116819f03e9540da6d64dc003a30b76e85751bfd474230f",
+       "bam_dong": "548ef4a246598f4f7216ec2f20af34a0c8f2e195"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kìm được mình là mạnh",
+     "giai_thich": "Nhịn không phải vì sợ, mà vì tình yêu còn mạnh hơn cơn giận.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Không trả đũa, đó không phải là thái độ của kẻ yếu, mà ngược lại đó chính là thái độ của kẻ mạnh.",
+       "sha256": "e52f6dfb9cbaae8bc116819f03e9540da6d64dc003a30b76e85751bfd474230f",
+       "bam_dong": "5efa4408e487a309a14cfd885f77b31e7f3e0d7e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/042.md",
+       "dong": [
+        65,
+        65
+       ],
+       "trich": "Xung đột chỉ chấm dứt được khi một bên chịu nhường nhịn.",
+       "sha256": "cdf711e989a3f1b68acb0b3fb049be765122ae094efc8855df5438f02c033237",
+       "bam_dong": "8717ef5aaf70f729cc8f4c7ae5b02e3f671f13d3"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chờ cho bùn khô",
+     "giai_thich": "Lúc đang giận, đừng vội ra tay; về nhà, để lòng lắng xuống.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 102, 1-2. 3-4. 8 và 10. 12-13.",
+       "doan": "psalms",
+       "trich": "Người không xử với chúng tôi như chúng tôi đắc tội"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/042.md",
+       "dong": [
+        89,
+        89
+       ],
+       "trich": "Bùn được gạt sạch dễ dàng khi nó khô.",
+       "sha256": "cdf711e989a3f1b68acb0b3fb049be765122ae094efc8855df5438f02c033237",
+       "bam_dong": "21c2884869cb2723790acec113a9f747e9154a4d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Ngài đòi hỏi các môn đệ mình phải bẻ gãy vòng xích bạo lực, dù hợp pháp, và không được báo thù.",
+       "sha256": "8783c044064f80a9d4bd4cc8bbe8b6b8c7a9f277cd7bd809100563fa211d8938",
+       "bam_dong": "e03e307953f7a11f8edec598b2f37013dcbb2580"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Trong gia đình, câu nào tôi thường đáp trả ngay mà lẽ ra nên dừng lại?",
+   "su_diep": "Ai dừng trước, người ấy mở đường cho bình an.",
+   "ap_dung": [
+    "Khi bị xúc phạm, im lặng một lúc trước khi trả lời.",
+    "Không kể lại, không chia sẻ lời công kích người khác.",
+    "Chủ động kết thúc một cuộc cãi vã."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Hiền mà không nhu nhược",
+   "chu_de": "Tha thứ đi cùng sự thật và công bằng",
+   "loi_chua_nen": {
+    "ref": "Lv 19,1-2. 17-18",
+    "doan": "firstReading",
+    "trich": "Ðừng giữ lòng thù ghét anh em, nhưng hãy răn bảo họ công khai"
+   },
+   "luan_de": "Lời Chúa không bảo phải dung túng điều xấu: cùng một đoạn sách dạy đừng ghét mà vẫn răn bảo.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Yêu không phải là đồng loã",
+     "giai_thich": "Tha thứ có lúc mềm, có lúc cứng, miễn là vì ích lợi người kia.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Tuy nhiên, yêu kẻ thù không có nghĩa là đồng loã với sự ác.",
+       "sha256": "fee59b2b9963175336f0ef7cfe959275a2e583c35785d1345c62e3bf62edfc9b",
+       "bam_dong": "ef7888aa0213237c8bdd2c5c8298b1012a426897"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/007.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Tha thứ có khi là \"nhu”, có khi là “cương” để tạo sức ép giúp cho kẻ thù của mình nên tốt và hạnh phúc hơn.",
+       "sha256": "fee59b2b9963175336f0ef7cfe959275a2e583c35785d1345c62e3bf62edfc9b",
+       "bam_dong": "416d953969bbf83ac948325dd9df97792df2cd09"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa Giêsu cũng hỏi lại",
+     "giai_thich": "Bị vả, Người không đưa má kia mà hỏi vì sao đánh Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/039.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Người đã chẳng đưa má kia, song nghiêm nghị hỏi nó",
+       "sha256": "74a054046258a504222822728e1621eb7dd564f0bbf6a72b3c90384b6831d290",
+       "bam_dong": "d019ea57ddb041426c5084ba3c62ef7088144149"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "người theo Chúa có thể có một hành vi vừa thách thức vừa làm cho kẻ địch hết chống trả",
+       "sha256": "8783c044064f80a9d4bd4cc8bbe8b6b8c7a9f277cd7bd809100563fa211d8938",
+       "bam_dong": "a5c20bc6d6deef966a0e00015639c1b69f3f9489"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bênh vực người khác là bổn phận",
+     "giai_thich": "Cam chịu khi người khác bị áp bức thì trái tinh thần Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/040.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "cam chịu sự bất công, nhất là sự bất công mà những người khác là nạn nhân, hoàn toàn trái ngược với tinh thần của Đức Giêsu.",
+       "sha256": "6a620d504f00e656485c55765917f23b8b6b2dbe20082944fca5686712058663",
+       "bam_dong": "4fb11662182dcde1eb726354e5deffde3d92e402"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ghét điều ác, không ghét người",
+     "giai_thich": "Người làm sự dữ vẫn là con Thiên Chúa, cần được cứu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5, 38-48",
+       "doan": "gospel",
+       "trich": "Ðấng làm cho mặt trời mọc lên trên người lành cũng như kẻ dữ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/043.md",
+       "dong": [
+        77,
+        77
+       ],
+       "trich": "Yêu thương thù địch ở đây không có nghĩa là nuông chiều sự dữ nhưng là yêu thương con người đang làm sự dữ",
+       "sha256": "e65058911eacc8fbb8ba681b4d247585fc1ad6004868ecfa4585f9d8bdfeeb5c",
+       "bam_dong": "ef071e776a1895ad36b6caa2feceb4ea54bf5bdd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/008.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Chúng ta yêu kẻ thù vì chính Thiên Chúa đã yêu họ. Tuy nhiên, chúng ta vẫn ghê tởm điều ác họ làm.",
+       "sha256": "99472f1ddc62094368c8dd52c167ecbad44e19a10d9bfcda77816c8d7e30e7c0",
+       "bam_dong": "cb54f6c6f1da48efc9d1fa98ab76589ffabf4d26"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có điều sai nào tôi cần nói thẳng trong yêu thương thay vì im lặng rồi nuôi ghét?",
+   "su_diep": "Nói sự thật mà không nuôi thù.",
+   "ap_dung": [
+    "Góp ý riêng và nhẹ nhàng thay vì nói sau lưng.",
+    "Đứng về phía người yếu đang bị ức hiếp.",
+    "Tách việc làm sai khỏi giá trị con người."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Yêu bằng thiện chí và hành động",
+   "chu_de": "Cầu nguyện, chào hỏi, làm ơn",
+   "loi_chua_nen": {
+    "ref": "Mt 5, 38-48",
+    "doan": "gospel",
+    "trich": "hãy yêu thương thù địch các con"
+   },
+   "luan_de": "Chúa không buộc ta phải thấy dễ chịu; Người mời ta chọn muốn điều tốt và làm một việc cụ thể.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tình yêu lớn hơn thiện cảm",
+     "giai_thich": "Cảm xúc không ra lệnh được, còn thiện chí thì chọn được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/002.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "rằng tình yêu là thiện chí biết cảm thông, có tính sáng tạo, cứu độ đối với hết mọi người",
+       "sha256": "8783c044064f80a9d4bd4cc8bbe8b6b8c7a9f277cd7bd809100563fa211d8938",
+       "bam_dong": "f79c48231387808c5323d1e79aeaa23c6f4539d5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/008.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Trước tiên, hãy học cho biết tha thứ.",
+       "sha256": "99472f1ddc62094368c8dd52c167ecbad44e19a10d9bfcda77816c8d7e30e7c0",
+       "bam_dong": "2f62e1c1180446119b043ef417c1031752b50523"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bắt đầu bằng bước nhỏ nhất",
+     "giai_thich": "Chưa yêu được thì làm ơn; chưa làm được thì ít là cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/001.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Nếu như vẫn chưa làm thế được thì tối thiểu hãy cầu nguyện cho họ.",
+       "sha256": "e52f6dfb9cbaae8bc116819f03e9540da6d64dc003a30b76e85751bfd474230f",
+       "bam_dong": "7983b26fdd8ecc2c48bdf52bcec5a890570c255e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/040.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Hãy cầu nguyện, dù chỉ trên danh nghĩa cho những người làm bạn bực bội",
+       "sha256": "6a620d504f00e656485c55765917f23b8b6b2dbe20082944fca5686712058663",
+       "bam_dong": "2d974dd3945f6a76b5353821f42db6abdf177ebf"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chào hỏi cả người không ưa mình",
+     "giai_thich": "Một lời chào không kén chọn làm người môn đệ khác với thói thường.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5, 38-48",
+       "doan": "gospel",
+       "trich": "nếu các con chỉ chào hỏi anh em các con mà thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/043.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "sẵn sàng sống thân thiện với hết mọi người qua thái d89ộ chào hỏi mà không kỳ thị hạng người nào.",
+       "sha256": "e65058911eacc8fbb8ba681b4d247585fc1ad6004868ecfa4585f9d8bdfeeb5c",
+       "bam_dong": "c750ba9438988300abd5afdbc4bf4f305b92f7db"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn thấy điều tốt nơi người kia",
+     "giai_thich": "Điều xấu nhiều khi đến từ sợ hãi hay hiểu lầm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/008.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Nhìn kỹ vào kẻ thù, chúng ta sẽ khám phá ra rằng, điều xấu họ làm thường phát xuất từ sợ hãi, thiên kiến, hiểu lầm hay ngu dốt.",
+       "sha256": "99472f1ddc62094368c8dd52c167ecbad44e19a10d9bfcda77816c8d7e30e7c0",
+       "bam_dong": "777f55dd7d8d67e44d7b79c7563b2cb6b4591cc5"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Một việc tốt nhỏ nào tôi làm được cho người đang lạnh nhạt với tôi?",
+   "su_diep": "Yêu là quyết muốn điều lành cho người.",
+   "ap_dung": [
+    "Chào trước một người mình đang tránh mặt.",
+    "Giúp họ một việc khi có dịp.",
+    "Cầu nguyện cho họ trong kinh tối."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đi thêm một dặm",
+   "chu_de": "Quảng đại quá mức người ta đòi",
+   "loi_chua_nen": {
+    "ref": "Mt 5, 38-48",
+    "doan": "gospel",
+    "trich": "thì con hãy đi với nó hai dặm"
+   },
+   "luan_de": "Người môn đệ không đong đếm quyền lợi; việc bị ép cũng có thể làm với lòng tự do.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Làm hơn mức phải làm, với niềm vui",
+     "giai_thich": "Cùng một việc, làm hậm hực hay làm vui là do ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/044.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "đừng đi một dặm với hậm hực, cay đắng, hãy đi hai dặm với nhã nhặn vui vẻ!",
+       "sha256": "1de2282dc02b38a2dcaa8dbca64cd26b583691d6238315e2cd82d5826d3ebe08",
+       "bam_dong": "528484be9cbcd6b3d2f8acdfa64f3f4315133678"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Bớt bám vào quyền lợi, nhớ đến bổn phận",
+     "giai_thich": "Người bị chạm tự ái dễ sinh hận; môn đệ học bỏ qua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/044.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Kitô hữu không nghĩ đến quyền lợi nhưng nghĩ đến bổn phận",
+       "sha256": "1de2282dc02b38a2dcaa8dbca64cd26b583691d6238315e2cd82d5826d3ebe08",
+       "bam_dong": "05ea1eeea8a123ff98968b9aca30759ee5281eac"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/044.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Kitô hữu không bao giờ nghĩ đến quyền làm theo ý mình nhưng bao giờ cũng nghĩ đến bổn phận cứu giúp.",
+       "sha256": "1de2282dc02b38a2dcaa8dbca64cd26b583691d6238315e2cd82d5826d3ebe08",
+       "bam_dong": "cf751f953d1a28a9375afa577466e41c97fa11a1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cho đi mà không phân biệt",
+     "giai_thich": "Ai xin thì cho: lòng quảng đại không dừng ở người quen.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 5, 38-48",
+       "doan": "gospel",
+       "trich": "Ai xin, thì con hãy cho"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/043.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "Chúa muốn chúng ta chia sẻ của cải vật chất, giúp đỡ tha nhân mà không phân biệt đối tượng",
+       "sha256": "e65058911eacc8fbb8ba681b4d247585fc1ad6004868ecfa4585f9d8bdfeeb5c",
+       "bam_dong": "124c1cbc870e749e3477aa6e256375bf785df188"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sức ấy đến từ Thánh Thần",
+     "giai_thich": "Thấy mình không làm nổi là lúc biết cần ơn Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/039.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "chỉ ân sủng của Chúa Thánh Thần mới có thể biến đổi tâm hồn hẹp hòi của mình",
+       "sha256": "74a054046258a504222822728e1621eb7dd564f0bbf6a72b3c90384b6831d290",
+       "bam_dong": "e4648dedf789331bc8e3223f3b4a1ab8b636e2ea"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-A/005.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "Với sức riêng, chúng ta không làm  được, nhưng với ơn Chúa, chắc chắn chúng ta làm được.",
+       "sha256": "bcca299d398d7910de55fe297fb96f2e8ff7d7887c150a59aaf72cb2610e36e0",
+       "bam_dong": "889398e50bcc7faf062f3d7f6e5d9fb7a86f28f1"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Việc nào tôi đang làm cách miễn cưỡng mà có thể làm cho trọn với lòng vui?",
+   "su_diep": "Tình yêu bắt đầu ở bước đi vượt quá điều bị đòi.",
+   "ap_dung": [
+    "Làm thêm một việc trong nhà mà không kể công.",
+    "Chia sẻ với một người cần giúp mà mình không quen.",
+    "Xin Chúa Thánh Thần nới rộng lòng mình."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5070-A/loi-chua.json",
+  "sha256": "413b0da28e8febf85869b460e3edf40a0732f9063504dc4b83d21d3d54aa1306",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 19,
+  "so_doc_lap": 18,
+  "van_tay": "ad4bfd9c9e8f5f12d57431eae49f86c2b9da01eaf3bfe342800f94fceaa1d0ff"
+ },
+ "van_tay_nguon": "8cd6fcbaf4be835ff53d6fff152e01fc4fb73ba2a7960c0138ef5436ead5d72f",
+ "ghi_luc": "2026-12-29T03:15:04.817Z"
+}

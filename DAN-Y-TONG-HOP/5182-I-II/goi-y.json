@@ -1,0 +1,694 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5182-I-II",
+ "celebrationCode": "5182",
+ "ten_le": "Thứ Ba tuần XVIII Thường Niên",
+ "loai_ngay": "thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-19",
+  "ghi_chu": "Phụ lục I không có mục cho ngày thường này."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5182-I-II/009.md",
+   "ly_do": "Trùng 036"
+  },
+  {
+   "duong_dan": "5182-I-II/033.md",
+   "ly_do": "Trùng 036"
+  },
+  {
+   "duong_dan": "5182-I-II/035.md",
+   "ly_do": "Trùng 036"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Thầy đây, đừng sợ",
+   "chu_de": "Chúa đến với môn đệ giữa đêm sóng gió.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 22-36",
+    "doan": "gospel",
+    "trich": "Hãy yên tâm. Thầy đây, đừng sợ"
+   },
+   "luan_de": "Đức Giêsu không hứa biển lặng, Người hứa chính Người hiện diện và đưa tay nắm lấy kẻ đang chìm.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "“Thầy đây” của Thiên Chúa",
+     "giai_thich": "Lời trấn an gợi lại danh xưng Thiên Chúa mạc khải trong Cựu Ước.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Thầy đây, đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/005.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa Giêsu dùng một công thức như Thiên Chúa đã mạc khải chính mình cho dân lsrael",
+       "sha256": "5e7f19e346c7f5326a5566933899b958435d65b7b83fd501b357288b7d03c4ec",
+       "bam_dong": "65ff9b61f14a3d95c3a7845e65ed7c7abe57fbca"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng sợ, dù khó khăn còn đó",
+     "giai_thich": "Tin không bảo đảm khỏi nguy hiểm, nhưng bảo đảm không bị bỏ rơi.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "bị sóng đánh chập chờn vì ngược gió"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "những lúc nguy khốn, chính là lúc Chúa Giêsu bồng ẵm chúng ta trên tay",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "d702ad4d8469c5c78e6cc5389a1787619aa18960"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không phải bóng ma",
+     "giai_thich": "Người hiện diện thật và sẵn đưa tay đỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Lập tức, Chúa Giêsu giơ tay nắm lấy ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/006.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Ngài không hiện diện như một ảo ảnh hay một bóng ma. Ngài luôn sẵn sàng đưa cánh tay ra nâng đỡ",
+       "sha256": "bdf0e0b990813015c8fb64e6228a52e670a3ebb256662be4154279474311e06d",
+       "bam_dong": "bb07d93c8d78b4ae157198b2faa688b515324627"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hội Thánh không một mình",
+     "giai_thich": "Con thuyền gặp bão là hình ảnh Hội Thánh giữa thử thách.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Khi cả hai đã lên thuyền thì gió liền yên lặng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Ngài cũng không để Giáo Hội một mình chống lại thử thách",
+       "sha256": "5e7f19e346c7f5326a5566933899b958435d65b7b83fd501b357288b7d03c4ec",
+       "bam_dong": "bf89926898cca04fa104419fc65e1652c803f6d8"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I Chúa đứng về phía người tôi tớ bị chê trách; năm II Chúa hứa chữa vết thương không thuốc nào chữa được.",
+   "su_diep": "Giữa đêm tối, Chúa đang đến.",
+   "ap_dung": [
+    "Lặp lại “Thầy đây, đừng sợ” khi lo âu kéo đến.",
+    "Đến thăm một người đang gặp sóng gió."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo nguyên tắc chung của Kim Chỉ Nam, không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Nhìn Chúa hay nhìn sóng",
+   "chu_de": "Đức tin của Phêrô: bước đi, chìm, kêu cứu.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 22-36",
+    "doan": "gospel",
+    "trich": "Người hèn tin, tại sao lại nghi ngờ?"
+   },
+   "luan_de": "Đức tin yếu vẫn có thể kêu cứu; Chúa dùng cả lúc ta chìm để dạy ta bám vào Người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Còn nhìn Chúa thì còn đứng vững",
+     "giai_thich": "Sức thắng sự dữ là ơn ban, tùy vào lòng tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Phêrô xuống khỏi thuyền bước đi trên mặt nước mà đến cùng Chúa Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/003.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "bao lâu ông tập trung tâm trí vào Chúa Giê-su thì ông khống chế sóng gió và biển khơi",
+       "sha256": "d0b6f0d9b630643c75be6a29479870122262e3d4f44b6ec8668ad2a3400f4db1",
+       "bam_dong": "e7f97260662ef9b36b67cdd6bfc17e5e48e181b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng cậy mình",
+     "giai_thich": "Lòng tin còn yếu mà tự mãn thì dễ thành mồi cho đe dọa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Khi thấy gió mạnh, ông sợ hãi và sắp chìm xuống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Có lòng trông cậy, có lòng tin, nhưng quá hèn mọn, quá yếu ớt thì đừng bo bo cậy mình.",
+       "sha256": "fc96802251ee20cf917df3b0282fd764fd89cc194d8030e7aac1303aab9d2819",
+       "bam_dong": "0386abb20a19629fe524b7957cf2e1e77b3b4054"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin cứu con",
+     "giai_thich": "Lời nguyện khiêm tốn thay cho lời thách thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Lạy Thầy, xin cứu con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chỉ có thái độ khiêm tốn cầu xin: “Lạy Chúa, xin cứu con”",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "5a3a367d10a094eef6c6502decb80793f415c364"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa giáo dục đức tin",
+     "giai_thich": "Những lúc như bị bỏ mặc có thể là trường học của lòng tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Những người ở trong thuyền đến lạy Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/036.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Nhưng đó chính là cách Chúa giáo dục đức tin chúng ta.",
+       "sha256": "bcb7fcd7104b1d5af33719db18d091fdb88e66c4602baf60fe6d37618200eff8",
+       "bam_dong": "52d3c974519714ce28fe87f32e491f69d16c5e1c"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I Môsê kêu van, năm II Giêrêmia mở ra hy vọng: người tin biết kêu lên khi hết cách.",
+   "su_diep": "Chìm chưa phải là hết, nếu còn gọi tên Chúa.",
+   "ap_dung": [
+    "Gọi tên một nỗi sợ và trao nó cho Chúa bằng lời của Phêrô.",
+    "Trung thành một việc đạo đức ngay cả khi không thấy kết quả."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Lên núi cầu nguyện một mình",
+   "chu_de": "Cầu nguyện giữ sứ vụ đúng hướng.",
+   "loi_chua_nen": {
+    "ref": "Mt 14, 22-36",
+    "doan": "gospel",
+    "trich": "Giải tán họ xong, Người lên núi cầu nguyện một mình"
+   },
+   "luan_de": "Đức Giêsu rời đám đông đang hăng say để ở với Cha; người môn đệ cần những khoảng vắng như thế giữa ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cưỡng lại cơn say thành công",
+     "giai_thich": "Người ta muốn lôi Chúa đi sai sứ mạng; Người trở về với Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "trong lúc Người giải tán dân chúng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/034.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Người ta đã cố lôi cuốn Chúa làm sai sứ mệnh cốt-yếu của mình.",
+       "sha256": "450244c7273cbf5fdaea2c7db8558889f3d1cf9e7b0c4c2860ce019b7b615620",
+       "bam_dong": "0eca4704955b43dd75f846ff6032085942ce9b20"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phương tiện nào lên trước",
+     "giai_thich": "Cám dỗ của Hội Thánh mọi thời là đặt phương tiện loài người lên hàng đầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Người lên núi cầu nguyện một mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/034.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Con có tin vào giá trị của cầu nguyện không ?",
+       "sha256": "450244c7273cbf5fdaea2c7db8558889f3d1cf9e7b0c4c2860ce019b7b615620",
+       "bam_dong": "17363fc741ea64290d19810d1cc4214efedbd9a2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Sa mạc ở sát bên",
+     "giai_thich": "Những phút chờ đợi hằng ngày có thể thành giờ gặp Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 14, 22-36",
+       "doan": "gospel",
+       "trich": "Người vẫn ở đó một mình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/036.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sa mạc ở sát bên con, chỉ cần một chút cố gắng của Tình Yêu là con có thể tạo ra sa mạc",
+       "sha256": "bcb7fcd7104b1d5af33719db18d091fdb88e66c4602baf60fe6d37618200eff8",
+       "bam_dong": "09b63455eae261fc7d5318dd8a7da2151a88f403"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I Chúa đối diện trò chuyện với Môsê; Đức Giêsu lên núi ở riêng với Cha.",
+   "su_diep": "Muốn đến với người đang gặp bão, hãy ở với Chúa trước.",
+   "ap_dung": [
+    "Dành năm phút thinh lặng mỗi ngày ở một giờ cố định.",
+    "Đổi một lần sốt ruột vì chờ đợi thành một lời nguyện ngắn."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Lời chê trách và lời cầu thay",
+   "chu_de": "Thái độ với người được Chúa trao trách nhiệm.",
+   "loi_chua_nen": {
+    "ref": "Ds 12, 1-13",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "Lạy Thiên Chúa, xin Chúa cứu chữa bà ấy"
+   },
+   "luan_de": "Thay vì nói xấu vì ganh tị, người tin nâng đỡ và cầu thay, như Môsê cầu cho chính người đã chê mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ganh tị đội lốt đạo đức",
+     "giai_thich": "Chúa bênh người tôi tớ bị chê trách.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 12, 1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Thiên Chúa chỉ phán với một mình Môsê mà thôi ư?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên Chúa phạt nhãn tiền tội nói xấu ông Môisen",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "00d2a059e4bc38502956f3dba0e8282f60d1917e"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người hiền lành cầu cho kẻ xúc phạm",
+     "giai_thich": "Môsê van xin cho bà Maria được chữa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 12, 1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Môsê là người hiền lành nhất trong thiên hạ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "để xin Chúa chữa bà Maria đang phải phong cùi",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "8b511342f6d3411b4f065f465d6149ebf876e591"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bớt chỉ trích, thêm nâng đỡ",
+     "giai_thich": "Khi người có trách nhiệm yếu đuối, hãy cầu nguyện và giúp họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 12, 1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Vậy sao các ngươi dám chê trách Môsê tôi tớ của Ta?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "thay vì nói xấu chỉ trích, ta cần thiết tha cầu nguyện và chân thành nâng đỡ các vị hơn",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "33eb5bd7441de9af7b7884bb9b9c59fa1482fed9"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ai cũng là cộng sự viên",
+     "giai_thich": "Ơn Chúa không chỉ dành cho một số người, nên không cần tranh chỗ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ds 12, 1-13",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "hay Ta nói truyện với người ấy trong giấc mộng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/007.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Địa vị làm cộng sự viên của Chúa là địa vị được đề nghị với hết mọi người",
+       "sha256": "fde073949e20b01893c928ba7cf9bf20952015a78183103653b70eba1e978a77",
+       "bam_dong": "56f10868cdc068dbfe871269a273f469fdfa0600"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng cho thấy Phêrô, người đứng đầu, cũng yếu tin: người dẫn dắt cần được cầu nguyện cho.",
+   "su_diep": "Lời cầu thay mạnh hơn lời chê trách.",
+   "ap_dung": [
+    "Ngưng một câu chuyện nói xấu và đọc một kinh cho người vắng mặt.",
+    "Cầu nguyện hằng ngày trong tuần cho cha xứ."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Vết thương vô phương vẫn còn hy vọng",
+   "chu_de": "Chúa hứa phục hồi dân đã tan nát.",
+   "loi_chua_nen": {
+    "ref": "Gr 30, 1-2. 12-15. 18-22",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "Ðây Ta đem những kẻ trong nhà xếp Giacóp bị bắt trở về gia cư họ, Ta sẽ xót thương"
+   },
+   "luan_de": "Khi sức người chịu thua, Thiên Chúa vẫn xót thương và dựng lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nhìn thẳng vào vết thương",
+     "giai_thich": "Ngôn sứ phá hy vọng hão trước khi gieo hy vọng thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 30, 1-2. 12-15. 18-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "không có thuốc hay chữa ngươi bình phục"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/037.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "who has consistently demolished false hopes, now put before his disconsolate people a positive hope for the future",
+       "sha256": "e56265c103842be6d9d55182b427d4e129f98243fa87c9596f5fe6cd105b1ec7",
+       "bam_dong": "9324ae3a21001a98dbd63416f9eaa072c8d7072d"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "150",
+       "trich": "brief and timely reflections which can help the faithful to welcome the word which was proclaimed and to let it bear fruit in their lives"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều người không làm được",
+     "giai_thich": "Chúa dựng lại cả đời sống thiêng liêng lẫn vật chất.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 30, 1-2. 12-15. 18-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Thành sẽ được xây lại trên nơi cao của nó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/023.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The wounds of Israel are, humanly speaking, incurable; but Yahweh will do what is humanly impossible.",
+       "sha256": "9811ef10ad90c060eb988a5319aa7a915e92784767e092a7dc584b31df14bc05",
+       "bam_dong": "bea48fd49015c5beecf49ef8658b5a6e4f9c01eb"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phó thác vào chương trình của Người",
+     "giai_thich": "Không bắt Chúa làm theo ý mình rồi than trách.",
+     "kinh_thanh": [
+      {
+       "ref": "Gr 30, 1-2. 12-15. 18-22",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Bấy giờ các ngươi sẽ là dân Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5182-I-II/010.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Điều quan trọng không phải là chúng ta bắt Thiên Chúa làm theo ý chúng ta",
+       "sha256": "cf49f05c526e6bb1553f9d9cd33969bd45106062d0ec014a44af3031a43ecbfc",
+       "bam_dong": "859457d8bdd7353b71050fb166f1162f9ee17bc9"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng kể Đức Giêsu chữa mọi kẻ ốm đau chạm đến tua áo Người: lời hứa chữa lành đã thành hiện thực.",
+   "su_diep": "Không vết thương nào vượt quá lòng thương xót.",
+   "ap_dung": [
+    "Đem một chuyện tưởng đã hết cách vào giờ cầu nguyện.",
+    "Nói một lời hy vọng cụ thể với người đang nản."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5182-I-II/loi-chua.json",
+  "sha256": "af68c0b394f72451c9bf0e28bef5fd3dc98db03d38e04c24001389e16731edfa",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 16,
+  "so_doc_lap": 13,
+  "van_tay": "9c69a5dad3047be9472749b1a5424d9989f3f6c3f723507bf7e40137a86478f9"
+ },
+ "van_tay_nguon": "ec2626234125002b1e6e41f567bb33f7028384098e919a240227a490c9ee4f90",
+ "ghi_luc": "2026-12-19T09:21:14.718Z"
+}

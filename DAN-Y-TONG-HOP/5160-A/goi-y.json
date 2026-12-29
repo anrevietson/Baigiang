@@ -1,0 +1,693 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5160-A",
+ "celebrationCode": "5160",
+ "ten_le": "Chúa Nhật XVI Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5160-A/014.md",
+   "ly_do": "Trùng 98% với 069"
+  },
+  {
+   "duong_dan": "5160-A/032.md",
+   "ly_do": "Trùng 100% với 004"
+  },
+  {
+   "duong_dan": "5160-A/033.md",
+   "ly_do": "Trùng 99% với 005"
+  },
+  {
+   "duong_dan": "5160-A/037.md",
+   "ly_do": "Trùng 98% với 069"
+  },
+  {
+   "duong_dan": "5160-A/068.md",
+   "ly_do": "Trùng 94% với 002"
+  },
+  {
+   "duong_dan": "5160-A/058.md",
+   "ly_do": "Chú giải ngắn tiếng Anh, ý đã có ở 003"
+  },
+  {
+   "duong_dan": "5160-A/062.md",
+   "ly_do": "Gợi ý phụng vụ tiếng Anh, ý đã có"
+  },
+  {
+   "duong_dan": "5160-A/065.md",
+   "ly_do": "Lời dẫn và lời nguyện tiếng Anh"
+  },
+  {
+   "duong_dan": "5160-A/072.md",
+   "ly_do": "Trùng phần lớn với 001"
+  },
+  {
+   "duong_dan": "5160-A/080.md",
+   "ly_do": "Phần lớn là tiểu sử một vị tử đạo, ít liên hệ bài đọc"
+  },
+  {
+   "duong_dan": "5160-A/094.md",
+   "ly_do": "Một câu tiếng Anh, không triển khai"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Vì sao còn cỏ lùng?",
+   "chu_de": "Thiên Chúa quan phòng cho Nước Trời lớn lên giữa sự dữ, để Hội Thánh gồm những tội nhân còn thời gian hoán cải.",
+   "loi_chua_nen": {
+    "ref": "Mt 13,30",
+    "doan": "gospel",
+    "trich": "Hãy cứ để cả hai mọc lên cho đến mùa gặt"
+   },
+   "luan_de": "Sự dữ có thật, nhưng không có tiếng nói cuối cùng; thời chờ đợi là thời của ơn thánh.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Quan phòng giữa sự dữ",
+     "giai_thich": "Thiên Chúa không gây ra sự dữ, nhưng đủ quyền năng và nhân hậu để rút điều tốt từ điều xấu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/017.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Thiên Chúa quyền năng và nhân hậu có thể biến điều xấu nhất trở thành điều tốt nhất",
+       "sha256": "6afbb2a8143036867b88149f1e702caccdd8ab1df62e5c33d89d6b8fef1e707b",
+       "bam_dong": "7e7e6b55659b79c46fdf67064469049be00d83f8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "309-314",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nước Trời mở cho tội nhân",
+     "giai_thich": "Nước Trời đã khai mở nhưng chưa hoàn tất, và đến để cứu vớt chứ không để loại trừ kẻ tội lỗi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/073.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Nước-Trời là nguồn cứu vớt",
+       "sha256": "d9b9dd0cf67c48a09494ab51f55d6da3fab9aef527b7960507b392becf96c50f",
+       "bam_dong": "9de6baa8402fa8562c0bb1c09a51973b2a320db3"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "543-550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hội Thánh thánh mà gồm tội nhân",
+     "giai_thich": "Gương xấu trong Hội Thánh làm ta đau, nhưng Hội Thánh không phải câu lạc bộ của người hoàn hảo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/001.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Giáo Hội tự bản chất là thánh thiện nhưng lại gồm những con người tội lỗi",
+       "sha256": "478e8ffd84a0a3d91ac71f6c2d9a97769efc80813bc8f2e5b53a41764347d4ba",
+       "bam_dong": "8fa1a54b70cb45ec32e6a1f948842c4b7391d24b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "825, 827",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hoán cải không trì hoãn",
+     "giai_thich": "Chúa nhẫn nại không phải để ta yên trí ở lại trong tội; thời gian được ban là để trở về.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/089.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "không phải là lý do để chúng ta lần nữa nằm lì trong tội",
+       "sha256": "8973920a38a6fa657d0d8fe61bdf9da1d626f97540abffdea7ea61cc9798b691",
+       "bam_dong": "c9e27535facb8d9cdfe55ae2a6e6bc3230b57701"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1425-1429",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cầu xin trong yếu đuối",
+     "giai_thich": "Lời xin ơn tha thứ và ơn đổi mới của ta được chính Thánh Thần nâng đỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,26",
+       "doan": "secondReading",
+       "trich": "chính Thánh Thần cầu xin cho chúng ta bằng những tiếng than khôn tả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/066.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "transforming our inadequate groanings into prayers that are pleasing to God",
+       "sha256": "d4a27e5572cca0bfaa3d87c0ec8a7f0e2472eb3d2c751036d6f250229430e19a",
+       "bam_dong": "728c427696ee5a463bc1c701f2361c9fd8f02154"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2630",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kn 12: Thiên Chúa ban cho kẻ tội lỗi ơn sám hối; Rm 8: Thánh Thần nâng đỡ người đang trên đường hoán cải.",
+   "su_diep": "Chúa còn chờ, vậy hôm nay hãy trở về.",
+   "ap_dung": [
+    "Xét mình và xưng tội trong tuần này nếu đã lâu chưa đến tòa giải tội.",
+    "Cầu nguyện cho một người trong cộng đoàn đang gây gương xấu."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Mạnh nên mới khoan dung",
+   "chu_de": "Sự khoan dung của Thiên Chúa không phải yếu nhược mà là cách Người dùng quyền năng, và dạy ta sống nhân ái.",
+   "loi_chua_nen": {
+    "ref": "Kn 12,18",
+    "doan": "firstReading",
+    "trich": "Vì là chủ sức mạnh, nên Chúa xét xử hiền lành"
+   },
+   "luan_de": "Người thật sự mạnh không cần vội ra tay.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kẻ yếu mới vội tác oai",
+     "giai_thich": "Ai sợ mất quyền thì xử cứng tay; Đấng làm chủ sức mạnh thì có thể chờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/003.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Chỉ kẻ yếm thế mới vội vàng tác oai",
+       "sha256": "d6c4017ad83d8841d66ce8a0a141c155b11fac530ebf8d5b08eb0ce680196e20",
+       "bam_dong": "f291cb0a87b03ed99decd194dc6766b415b909d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/063.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "virtues of the strong",
+       "sha256": "e0e02c81a8ef185219727517e7b41b27bea987e7f1fb7d492069a14269f95545",
+       "bam_dong": "a65a698c14a93bf3842850dcd783a1292147e8ac"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chờ để còn đổi thay",
+     "giai_thich": "Ông chủ để đến mùa mới gặt, cho con người và hoàn cảnh còn thời gian biến đổi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/096.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "để thời gian cho sự việc thay đổi",
+       "sha256": "5dadc85e38e11bbdc26684950ebe663e1d60055d1ec4119ba34a4b2e4185ad2b",
+       "bam_dong": "5a598c28bae8af2569686611d2bb80dd655c541c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chính tôi được hưởng",
+     "giai_thich": "Nếu Chúa nhổ cỏ ngay, phần nào trong ta cũng không còn. Nhẫn nại ấy trước hết dành cho tôi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/071.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "một phần trong chúng ta cũng đã có thế bị tiêu trừ",
+       "sha256": "431d7b23560b347f49ca167859169586a2ad8b35ed58b5aa21a083c19da41205",
+       "bam_dong": "932b8bcd0319227a90ff658270b0f657a8d3fbe2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người công chính phải nhân ái",
+     "giai_thich": "Cách Chúa xử với tội nhân là bài học: mong người ta sám hối, không mong họ bị tiêu diệt.",
+     "kinh_thanh": [
+      {
+       "ref": "Kn 12,19",
+       "doan": "firstReading",
+       "trich": "Người công chính phải ăn ở nhân đạo"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "phải muốn cho tội nhân sám hối ăn năn",
+       "sha256": "d6c4017ad83d8841d66ce8a0a141c155b11fac530ebf8d5b08eb0ce680196e20",
+       "bam_dong": "142cfdc0c68ed077621cdc018387f4cd96293308"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Khoan dung không phải dung túng",
+     "giai_thich": "Chúa ghét tội và thương tội nhân; thời gian Người cho là để thức tỉnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/010.md",
+       "dong": [
+        44,
+        44
+       ],
+       "trich": "không phải để dung túng cho cho tội nhân",
+       "sha256": "06dde76d4745a890134bb2539e534d24bfc6c030a823da73a69715ffb7cc4bce",
+       "bam_dong": "3af9b3c220c45f6d76f72c33f430d35408843c3e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 85 tung hô Thiên Chúa chậm bất bình, rất mực khoan dung; Mt 13 cho thấy ông chủ bình tĩnh giữa ruộng có cỏ.",
+   "su_diep": "Kiên nhẫn là một cách mạnh mẽ.",
+   "ap_dung": [
+    "Khi muốn nổi nóng, hoãn lời nói lại một ngày.",
+    "Trong gia đình, cho người vừa lỗi thêm một cơ hội."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Ai cho tôi quyền nhổ cỏ?",
+   "chu_de": "Quyền phán xét thuộc về Thiên Chúa; ta chưa thấy đủ, người khác còn đổi được, và cỏ cũng mọc trong lòng ta.",
+   "loi_chua_nen": {
+    "ref": "Mt 13,29",
+    "doan": "gospel",
+    "trich": "kẻo khi nhổ cỏ lùng, các anh lại nhổ luôn cả lúa chăng"
+   },
+   "luan_de": "Nhiệt thành thiếu khiêm tốn có thể phá chính mùa lúa mình muốn giữ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chưa đủ bằng chứng",
+     "giai_thich": "Ta chỉ thấy bên ngoài và một đoạn đời; nhiều điều tưởng chắc lại là sai lầm đau đớn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/097.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "chưa đủ các bằng chứng để đi tới kết luận vững chãi",
+       "sha256": "7533036eedf64cbcdae037fef5ad09aad7cfc41c13730e953bf2966e1b521a1c",
+       "bam_dong": "4b5e0fc3af71080c543b9a24246f3c63761670ea"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con người còn đổi được",
+     "giai_thich": "Cỏ không thành lúa, nhưng người xấu có thể nên tốt khi có người kiên nhẫn chờ và tạo điều kiện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/069.md",
+       "dong": [
+        61,
+        61
+       ],
+       "trich": "kẻ dữ có thể cải tà quy chánh",
+       "sha256": "2fe5840de22ee0432c74f232e0fec9d5aab14fd80ebd139c138831693447809a",
+       "bam_dong": "04b7cc460f7f95f0c9452809f6f9ac27540b60ca"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ranh giới ở trong lòng",
+     "giai_thich": "Thiện ác không chia người ta thành hai phe; đường ấy chạy qua trái tim mỗi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/069.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "mà nằm ngay trong lòng mỗi người",
+       "sha256": "2fe5840de22ee0432c74f232e0fec9d5aab14fd80ebd139c138831693447809a",
+       "bam_dong": "7007cd3af95a27083c403a6f14f5fe5f4aa1949a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nhìn lại mình trước",
+     "giai_thich": "Người thiếu cảm thông thường là người chưa xét lại chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/076.md",
+       "dong": [
+        102,
+        102
+       ],
+       "trich": "họ chẳng biết nhìn lại bản thân mình",
+       "sha256": "43b74bf43064787c6aa78560e7b87151679a661d1f98b781ef509a17b817ceff",
+       "bam_dong": "0681cf92a7bbaaf8c86f8355f6b9412b4c9638de"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không dán nhãn, không nhắm mắt",
+     "giai_thich": "Chống điều xấu và bảo vệ người yếu, nhưng vẫn tôn trọng người lầm lỗi và khả năng hoán cải của họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/067.md",
+       "dong": [
+        104,
+        104
+       ],
+       "trich": "không dung túng sự dữ, song vẫn kính trọng nhân vị",
+       "sha256": "185765667a4d2ccf5a3bfe275807091c829ddbe4c9874ba1b3313b7c5f48c5fb",
+       "bam_dong": "eb09ade3e958f93db734a62956a13ffdd0dd835f"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kn 12: Chúa dạy người công chính ăn ở nhân đạo.",
+   "su_diep": "Bớt làm quan tòa, lo làm lúa tốt.",
+   "ap_dung": [
+    "Giữ lại một lời phê phán định nói hay đăng.",
+    "Tìm ra một điểm tốt nơi người mình vẫn coi là “cỏ”."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Hạt nhỏ, men ít",
+   "chu_de": "Nước Trời lớn lên từ những khởi đầu khiêm tốn, nên người tín hữu không nản mà làm men giữa đời.",
+   "loi_chua_nen": {
+    "ref": "Kn 12,19",
+    "doan": "firstReading",
+    "trich": "Người làm cho con cái Người đầy hy vọng"
+   },
+   "luan_de": "Sự dữ ồn ào, còn sức sống của Nước Trời âm thầm; hy vọng dựa trên sức sống ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sức sống bên trong",
+     "giai_thich": "Hạt cải, nắm men khác hòn sỏi ở chỗ sống; Lời và ơn Chúa trong ta cũng vậy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/101.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chính là sức sống bên trong",
+       "sha256": "482da722692b96b6c7ed4add88889bbe648bff21118e4f949984d9a4614868bc",
+       "bam_dong": "1a6ea6dc2058fd3432733612ba895278e6384146"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khởi sự âm thầm",
+     "giai_thich": "Đừng đo công việc của Chúa bằng số đông và thành công trước mắt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/102.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "thường khởi sự âm thầm, rất bé nhỏ và nghèo nàn",
+       "sha256": "d811f4098baa24a38b0eae8f6bd76d323dad2f08de62799e3df82c69bde903d8",
+       "bam_dong": "9e4fcd56c0de46362ecff4539a2b32af6ae99373"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Làm men nơi mình sống",
+     "giai_thich": "Đã thấm Lời thì không giữ cho riêng mình; gia đình, chỗ làm là thúng bột.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "chúng ta không thể giữ lại cho riêng mình",
+       "sha256": "4022d4da7604297a40db0ee1f42ca3d63b5419064587763cafa2910d706a67b4",
+       "bam_dong": "f737551bca127e5e6f2e0648e555a32d83bca043"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thắp một ngọn nến",
+     "giai_thich": "Thay vì chỉ than đời xấu, hãy cầu nguyện và làm một việc cụ thể chống lại sự ác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/005.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "không ngồi đó nguyền rủa bóng tối",
+       "sha256": "b0870fe3fd02adc0799dac0523b860b4021716587ef93f24a9a565e0e35932ea",
+       "bam_dong": "7c114cff3276fc770e13b470d890a6fe87812655"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không được thất vọng",
+     "giai_thich": "Cỏ có tràn lan trong tâm hồn, còn một bông lúa là còn tương lai; Chúa chưa bỏ cuộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/051.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Không bao giờ con người có quyền thất vọng",
+       "sha256": "6dedf3bf6950c80431ad7e000c0b4d1acfb015b11ea0d62dfd3d53e624a2e54f",
+       "bam_dong": "1fd4dbcf035d5c74fdb939e0a52adbf3ed89ebbe"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 85: các dân tộc sẽ đến thờ lạy Chúa — viễn tượng của cây lớn cho chim trời nương náu.",
+   "su_diep": "Làm việc nhỏ với hy vọng lớn.",
+   "ap_dung": [
+    "Chọn một việc bác ái nhỏ và làm đều suốt tuần.",
+    "Mở đầu ngày bằng lời xin Chúa dùng mình làm men."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Khi không biết cầu nguyện",
+   "chu_de": "Thánh Thần nâng đỡ sự yếu hèn, cầu thay cho ta và giúp ta sống như con với Cha.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,26",
+    "doan": "secondReading",
+    "trich": "chúng ta không biết cầu nguyện thế nào cho xứng hợp"
+   },
+   "luan_de": "Giữa ruộng đời lẫn lộn, ta không chiến đấu một mình bằng sức riêng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không phải tự gánh",
+     "giai_thich": "Con người không bị bỏ mặc với những lời cầu nguyện thiếu sót và gánh nặng của mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/064.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "human beings are not left to their own resources",
+       "sha256": "1960f277ec72de82debf5c75f91aea487a1f395b409b63e78ed77b98c6010a7c",
+       "bam_dong": "5efb5c880da87e2fcac1b86187aca115a7bc6144"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Gọi được tiếng Cha",
+     "giai_thich": "Lúc nản chí và quên mình là con, Thánh Thần giúp ta lại thưa “Cha ơi”.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/086.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "cố gắng nói lên được hai tiếng",
+       "sha256": "e4ae1b3d3bf0a43b120417e8b9f6df9487a9bc0b5dcc2e5ce0cf565ecbdd18b5",
+       "bam_dong": "370d11cee1c29bcbc8e7c563456ade3a9b259a34"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cầu nguyện là sống với Chúa",
+     "giai_thich": "Không chỉ xin điều này điều kia, mà là ở trong tương quan thân mật với Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/086.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "sống mối quan hệ mật thiết với Người",
+       "sha256": "e4ae1b3d3bf0a43b120417e8b9f6df9487a9bc0b5dcc2e5ce0cf565ecbdd18b5",
+       "bam_dong": "88803cd23a1f483c7e9d1a5d3da104edae4f514b"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rên siết của hy vọng",
+     "giai_thich": "Tiếng rên không chỉ là đau; đó là nỗi mong chờ ơn cứu chuộc đang đến.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/086.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "một phản ảnh của niềm hy vọng cứu chuộc",
+       "sha256": "e4ae1b3d3bf0a43b120417e8b9f6df9487a9bc0b5dcc2e5ce0cf565ecbdd18b5",
+       "bam_dong": "4edbbd7cdcf05e73cb7ff2aee2c74b8d085982c2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Kiên nhẫn với chính mình",
+     "giai_thich": "Chưa chừa được tật xấu thì đừng buông xuôi; hãy khiêm tốn trông cậy và bắt đầu lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5160-A/089.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Đừng nản lòng khi thấy mình chưa chừa ngay được một nết xấu",
+       "sha256": "8973920a38a6fa657d0d8fe61bdf9da1d626f97540abffdea7ea61cc9798b691",
+       "bam_dong": "6146dd680d5de8ebdbf15d200821e8dda1c7325e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Kn 12: Chúa ban ơn sám hối; Mt 13: thời lúa đang lớn là thời ta cần được đỡ nâng.",
+   "su_diep": "Yếu đuối không ngăn được lời cầu nguyện.",
+   "ap_dung": [
+    "Mỗi ngày dành vài phút thinh lặng và chỉ thưa “Cha ơi”.",
+    "Đọc kinh Chúa Thánh Thần trước khi cầu nguyện."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5160-A/loi-chua.json",
+  "sha256": "7dad28501781f9ac84460a53bb5fc88715788dfcb44b6d4f1a726c2c23772477",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 55,
+  "so_doc_lap": 50,
+  "van_tay": "e24c9f09066f2bd9f91bed0148fa7d24b82f8d063e0571d4441eda273d813821"
+ },
+ "van_tay_nguon": "b4239e6ed03a2e7782a1d212ffd78d3488b3eb59a8496514d4435dfd17a72910",
+ "ghi_luc": "2026-12-27T23:50:34.466Z"
+}

@@ -1,0 +1,606 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "1021",
+ "celebrationCode": "1021",
+ "ten_le": "Thứ Hai tuần II Mùa Vọng",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Biên soạn từ 24 bài của thư mục (22 bài độc lập) và bộ bài đọc ngày thường Mùa Vọng (DailySeason 1021: Is 35,1-10; Lc 5,17-26), dùng chung cho mọi năm nên Bài đọc I được dùng trong các gợi ý chung."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "1021/029.md",
+   "ly_do": "Trùng 86% với 1021/021.md (bản chính)"
+  },
+  {
+   "duong_dan": "1021/040.md",
+   "ly_do": "Trùng 98% với 1021/044.md (bản chính)"
+  },
+  {
+   "duong_dan": "1021/003.md",
+   "dong": [
+    39,
+    39
+   ],
+   "ly_do": "Đoạn lỗi mã chữ, không đọc được"
+  },
+  {
+   "duong_dan": "1021/041.md",
+   "dong": [
+    26,
+    45
+   ],
+   "ly_do": "Suy niệm của Thứ Ba tuần II Mùa Vọng (Is 40), ngày khác"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Hôm nay chúng ta đã thấy những việc lạ lùng”",
+   "chu_de": "Những dấu lạ Isaia hứa cho ngày Thiên Chúa đến được thực hiện nơi Đức Giêsu, Đấng tha tội và làm người bất toại đứng dậy; “hôm nay” ấy vẫn tiếp diễn trong các bí tích.",
+   "loi_chua_nen": {
+    "ref": "Lc 5,26",
+    "doan": "gospel",
+    "trich": "Hôm nay chúng ta đã thấy những việc lạ lùng"
+   },
+   "luan_de": "Isaia nói: khi Thiên Chúa đến, người què sẽ nhảy nhót. Tin Mừng cho thấy điều ấy xảy ra trước mắt dân chúng, và còn hơn thế: tội được tha. Mùa Vọng không chỉ chờ một tương lai xa; Chúa đang đến hôm nay trong Thánh Thể và bí tích hòa giải.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu chỉ Thiên Chúa đã đến",
+     "giai_thich": "Isaia khích lệ dân lưu đày: Thiên Chúa sẽ đến, và những việc lạ — người mù thấy, người què đi — sẽ là dấu chắc chắn Người đã đến. Lc 5 cho thấy dấu ấy nơi Đức Giêsu.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 35,6",
+       "doan": "firstReading",
+       "trich": "Bấy giờ người què sẽ nhảy nhót như nai"
+      },
+      {
+       "ref": "Lc 5,25",
+       "doan": "gospel",
+       "trich": "Tức thì anh ta chỗi dậy vác giường đi về nhà và ca tụng Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "These strange things would be the sure sign that God had come.",
+       "sha256": "e0d83410d40894c2dfeea0948c0961163a4da839392f114b45bdc8ff62297afb",
+       "bam_dong": "e089e662e0bff015c15540c8bb14784e9f21d636"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/046.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Những điều này xuất phát từ tay Chúa Giêsu.",
+       "sha256": "409db6cd8dbf45bfc6dce68f33fe5495272e76ab1d7f205a6db200e8dda46dde",
+       "bam_dong": "f3b609886f4172d8924253cbc31c979e97817d3f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "“Hôm nay” là thời Đấng Mêsia",
+     "giai_thich": "Chữ “hôm nay” của dân chúng không chỉ nói về ngày đó, mà về thời Đấng Mêsia đã đến. Đức Giêsu tha tội không cần nghi thức Đền Thờ: Người có quyền ấy nơi chính mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 5,24",
+       "doan": "gospel",
+       "trich": "để các ngươi biết Con Người có quyền tha tội ở dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/043.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "không phải ngày hôm đó mà thôi, nhưng là thời Đấng Mê-si-a đã đến",
+       "sha256": "6458be3cd3e7d1023dec4e797d2f472ca39be0c63ef1b51dd59a5124756f1ee0",
+       "bam_dong": "8fa30b1c8bc4c7c9b6c2cb69f8f87c2a8446c9d0"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/043.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Đức Giê-su chữa lành bệnh tật không cần đến nghi thức tha tội ở Đền Thờ",
+       "sha256": "6458be3cd3e7d1023dec4e797d2f472ca39be0c63ef1b51dd59a5124756f1ee0",
+       "bam_dong": "05d1ec895a3248a59b3dece68a7db2fbc1a04b42"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Cái giá của ơn tha thứ: Mầu nhiệm Vượt Qua",
+     "giai_thich": "Kim Chỉ Nam xin đọc các bài đọc dưới ánh sáng cái chết và sự phục sinh của Chúa. Lời “tội ngươi đã được tha” được bảo chứng bằng Máu Đức Kitô, Đấng hiến mình trọn vẹn trong cuộc chiến chống sự dữ.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/041.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "vì Chúa đã hiến mình trọn vẹn trong cuộc chiến đấu to lớn chống lại sự dữ",
+       "sha256": "5ce3a9e82fa8865e992bf659a46836a3c9ae6356ce504f30010c9b7f7ef15d13",
+       "bam_dong": "5e086b5279ed7ef3fef8c9752db147d0dc737bbe"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chúa đến hôm nay trong bí tích",
+     "giai_thich": "Mỗi bí tích là dấu Chúa đến, cốt yếu là Thánh Thể: Đức Giêsu đến với ta và trong ta. Bài giảng ngày thường Mùa Vọng được khuyến khích chính để giúp tín hữu nhận ra cuộc đến ấy và mang nó vào đời thường.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "151",
+       "trich": "A homily at daily Mass is encouraged particularly in the liturgical seasons of Advent/Christmas and Lent/Easter."
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/046.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Phải, Chúa Giêsu đến với ta và trong ta.",
+       "sha256": "409db6cd8dbf45bfc6dce68f33fe5495272e76ab1d7f205a6db200e8dda46dde",
+       "bam_dong": "f1b8625faa529a43d1103156a093712717efa741"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 35,4-6 (Thiên Chúa đến, người què nhảy nhót) ứng nghiệm trong Lc 5,17-26. Đáp ca: “Này đây Chúa chúng ta sẽ đến và cứu độ chúng ta”. Ngày thường không có mục Phụ lục I.",
+   "su_diep": "Việc lạ lùng nhất Chúa làm cho ta là tha thứ và cho ta đứng dậy; Mùa Vọng là lúc mở mắt để thấy điều ấy đang xảy ra hôm nay.",
+   "ap_dung": [
+    "Tối nay kể ra một “việc lạ lùng” Chúa đã làm trong ngày và tạ ơn.",
+    "Sắp xếp đi xưng tội trong tuần này như đón Chúa đến."
+   ],
+   "duyet": {
+    "ghi_chu": "Ngày thường không có mục Phụ lục I; gợi ý theo nguyên tắc chung của Kim Chỉ Nam (§12, §14, §151), KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Những người dỡ mái nhà: đức tin mang người khác đến với Chúa",
+   "chu_de": "Người bại liệt không tự đến được; đức tin của những người khiêng anh đã vượt mọi trở ngại, và Chúa Giêsu “thấy lòng tin của họ”.",
+   "loi_chua_nen": {
+    "ref": "Lc 5,20",
+    "doan": "gospel",
+    "trich": "Thấy lòng tin của họ, Người nói"
+   },
+   "luan_de": "Tin Mừng không nói đến lòng tin của người bại liệt, mà của “họ”. Có những người được cứu nhờ đức tin của bạn bè, cha mẹ, người yêu thương mình. Mỗi chúng ta được mời vừa là người được khiêng, vừa là người khiêng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đức tin vượt trở ngại",
+     "giai_thich": "Tìm lối vào, leo lên mái, dỡ ngói: đức tin mạnh đến nỗi vượt mọi khó khăn. Trở ngại của ta có thể là công việc, đam mê, nết xấu — hoặc chính con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 5,19",
+       "doan": "gospel",
+       "trich": "Nhưng không tìm được lối vào, vì dân chúng quá đông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/004.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "diễn tả một đức tin mạnh mẽ đến nỗi vượt thắng mọi trở ngại khó khăn để đến với đức Giêsu",
+       "sha256": "75469b569bfc84aeb7c0e739bef0d75d9f31fba12fb9af97c07c16b4a5c55401",
+       "bam_dong": "7c0a0b328ae79cef753f2d57b13a768464f24ade"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Được cứu nhờ lòng tin của người khác",
+     "giai_thich": "Điều lạ là một người được cứu nhờ lòng tin của bạn hữu. Điều đó vẫn xảy ra: Augustinô được cứu nhờ nước mắt và lời cầu của thánh Mônica.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/045.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Điều lạ lùng trong câu truyện này là ở đây có một người được cứu nhờ lòng tin của các bạn hữu mình",
+       "sha256": "96eabc948980972e20c8c6325e3584b81ab8686f6eafa48cc4751a5af7aa2abc",
+       "bam_dong": "5c63b66a32160fec3bd338c0720036434d9b6c4b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/045.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Không thể nào một đứa con của biết bao lời cầu nguyện và nước mắt như vậy lại có thể hư mất được.",
+       "sha256": "96eabc948980972e20c8c6325e3584b81ab8686f6eafa48cc4751a5af7aa2abc",
+       "bam_dong": "9149c4b3f924532e2fb2d34ce6ff7128ff527d08"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dám để người khác khiêng mình",
+     "giai_thich": "Khi yếu đuối, ta cần cậy nhờ sự giúp đỡ, khích lệ của người chung quanh để đến với Chúa. Ai cũng có phần nhu cầu của người bại liệt; hãy xin đức tin chủ động của các bạn anh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/004.md",
+       "dong": [
+        93,
+        93
+       ],
+       "trich": "chúng ta cậy nhờ công phúc và sự giúp đỡ, hướng dẫn, khích lệ của những người chung quanh để ta có thể đến với Chúa",
+       "sha256": "75469b569bfc84aeb7c0e739bef0d75d9f31fba12fb9af97c07c16b4a5c55401",
+       "bam_dong": "49e3d89fab0b0511c91555ec94a2ed43835f2cf7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/031.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Let us ask God for a good measure of the trusting and active faith of his friends.",
+       "sha256": "3a58c519049354ae1b5de8fb60b95827221a38bd11b3c0fded14fa72f4effb35",
+       "bam_dong": "bae093691cddef81ef42fcec191bce45714140c5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng thành đám đông chắn lối",
+     "giai_thich": "Đám đông quanh Chúa lại là trở ngại. Có lúc chính ta, bằng gương xấu hay sự khó tha thứ, chắn lối người khác đến với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Và cũng có lúc chính ta là người cản trở kẻ khác đến với Chúa",
+       "sha256": "b035713851b2151c39fba3ca9ff13ff9aef7d8fc7c213f0581bff832bb099655",
+       "bam_dong": "e0117e553a01c817c36b57947ffcba9d8476d8b4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 35,3 “Hãy nâng đỡ những bàn tay mỏi mệt” được những người khiêng cáng thực hiện cụ thể trong Lc 5,18-19.",
+   "su_diep": "Có người chỉ đến được với Chúa nhờ đôi tay của ta; và có lúc chính ta cần đôi tay của người khác.",
+   "ap_dung": [
+    "Cầu nguyện đích danh cho một người thân đang xa Chúa, như Mônica.",
+    "Đưa một người già, người bệnh đến nhà thờ hoặc mời linh mục đến thăm họ trong Mùa Vọng."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Tha tội trước, chữa lành sau",
+   "chu_de": "Đức Giêsu chữa tận gốc: trước khi cho người bại liệt đứng dậy, Người tha tội cho anh, vì tội là bại liệt sâu hơn, và khuôn mặt thật của Thiên Chúa là tình yêu tha thứ.",
+   "loi_chua_nen": {
+    "ref": "Lc 5,20",
+    "doan": "gospel",
+    "trich": "Hỡi người kia, tội ngươi đã được tha!"
+   },
+   "luan_de": "Người ta mang đến một bệnh nhân, Đức Giêsu lại tha tội. Ngày nay nhiều người lo chữa bệnh mà không quan tâm đến tội, thậm chí nghĩ mình không còn tội. Tin Mừng mời ta nhận ra những chỗ bại liệt trong lòng và để Chúa cho mình đứng dậy, kể cả sau nhiều lần ngã.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tưởng gặp lương y, lại gặp vị giải tội",
+     "giai_thich": "Đức Giêsu đi ngược mong đợi của đám đông: Người chữa tê liệt tâm hồn trước, vì đó là mục đích của Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/006.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Họ ngỡ ngàng vì tưởng đâu gặp được vị lương y cao tay, ai dè gặp phải một vị giải tội cho kẻ tê bại.",
+       "sha256": "af02559d5fe490febbbc1dc433340845b99dd3b5b598fa73b2075fd90e7efbf3",
+       "bam_dong": "cf4763c232544b14a055829931afc1b81747e0c3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tội làm ta bại liệt",
+     "giai_thich": "Ích kỷ làm ta không đến được với tha nhân; ham mê vật chất làm tê liệt tinh thần. Một người tự thú sau 21 năm mất ngủ nói mình “như được tái sinh”.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/044.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "tội ích kỷ khiến người ta bại liệt không đến được với tha nhân",
+       "sha256": "6efad5849bc3646669890ed0e975770a37c42529f1a2b306150f1257e33059fa",
+       "bam_dong": "57660686a6cafda5933c8d742bb17fb11340e4f2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/044.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tôi cảm thấy như được tái sinh",
+       "sha256": "6efad5849bc3646669890ed0e975770a37c42529f1a2b306150f1257e33059fa",
+       "bam_dong": "98456557a3f737f2499a88a958eb34822d336963"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "“Nay không có tội nữa”?",
+     "giai_thich": "Ta đã đi từ thái cực thấy tội khắp nơi đến chỗ mất ý thức về tội. Kiêu căng thầm kín — tưởng mình tự lo được — là điều ngăn ta đón nhận ơn tha thứ, như các luật sĩ trong Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/008.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "càng ngày chúng ta càng mất ý thức về mình là kẻ tội lỗi",
+       "sha256": "edead7ff0c6f10ec23bcb229fb58e551c0a7d70d62e9646b1a2f82c7105ade9f",
+       "bam_dong": "2adae38805a16fc6628827826bf96dc8516ba29e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/041.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "và một sự kiêu căng thầm kín thường ngăn cản bước chân đi tới",
+       "sha256": "5ce3a9e82fa8865e992bf659a46836a3c9ae6356ce504f30010c9b7f7ef15d13",
+       "bam_dong": "582d8ce7573ee57a50af7d0ff1eb98c35e5057d9"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiên Chúa không phải thẩm phán mà là tình yêu tha thứ",
+     "giai_thich": "Đức Giêsu mạc khải khuôn mặt thật của Thiên Chúa. Ta không tự mình chỗi dậy được, nhưng dưới ơn Chúa, người ta ngã rồi lại đứng lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 5,24",
+       "doan": "gospel",
+       "trich": "hãy chỗi dậy vác giường về nhà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/041.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Khuôn mặt đích thực của Thiên Chúa, chính là tình yêu tha thứ",
+       "sha256": "5ce3a9e82fa8865e992bf659a46836a3c9ae6356ce504f30010c9b7f7ef15d13",
+       "bam_dong": "91e8e86ef82f7f00436b167d04a7620e440ff5b8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/046.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "họ ngã lại, rồi họ lại đứng lên.",
+       "sha256": "409db6cd8dbf45bfc6dce68f33fe5495272e76ab1d7f205a6db200e8dda46dde",
+       "bam_dong": "29c070d6fdd6f5e7d4d1f824a7f5a70894017c40"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 35,10 “những kẻ được Chúa cứu thoát sẽ trở về… họ không còn đau khổ và than van” tìm thấy hình ảnh nơi người bất toại về nhà ca tụng Thiên Chúa (Lc 5,25).",
+   "su_diep": "Điều Chúa muốn chữa trước tiên nơi ta không phải là cái ta than phiền nhất, mà là cái ta ít để ý nhất: tội.",
+   "ap_dung": [
+    "Xét mình về một tội “bại liệt” lâu ngày (ích kỷ, ghen ghét, nghiện ngập) và mang đến tòa giải tội.",
+    "Khi ngã lại cùng một lỗi, đừng bỏ cuộc: đứng dậy ngay với một lời xin tha."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Can đảm lên, đừng sợ”: sa mạc sẽ nở hoa",
+   "chu_de": "Isaia nói với dân lưu đày rằng Thiên Chúa đến và sa mạc sẽ nở hoa; niềm vui ấy không chối bỏ gian khổ hiện tại nhưng đặt nó trong hành trình về tự do, và giao cho ta việc nâng đỡ người mỏi mệt.",
+   "loi_chua_nen": {
+    "ref": "Is 35,4",
+    "doan": "firstReading",
+    "trich": "Hãy nói với những tâm hồn xao xuyến: Can đảm lên, đừng sợ!"
+   },
+   "luan_de": "Cuộc hồi hương thực tế kém xa thị kiến của Isaia, nhưng lời hứa vẫn có thật: nếu không còn mơ ước, con người sẽ chết. Người Kitô hữu sống niềm hy vọng ấy giữa khó khăn, và trở thành người khích lệ cho những ai đang “thất đảm”.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không có mơ ước, con người sẽ chết",
+     "giai_thich": "Is 35 là thi ca, có phóng đại; cuộc trở về Giêrusalem không huy hoàng như thế. Nhưng lời hứa vẫn thật và vẫn hướng ta về sự hoàn tất trong Giêrusalem trên trời.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 35,1",
+       "doan": "firstReading",
+       "trich": "Sa mạc và hoang địa hãy vui mừng, đồng cỏ hoang hãy hoan hỉ và nở hoa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/021.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "If there are no dreams then man will perish.",
+       "sha256": "960e5bb3dfee3cacf5a9c6ecef0399876a54f5dee136d38830dbabe631773724",
+       "bam_dong": "0d4ea0eda14f996ce816f94bd6db15d4d2eb6aad"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Niềm vui không chối bỏ gian khổ",
+     "giai_thich": "Niềm vui của Is 35 không phủ nhận khó khăn hiện tại, mà đặt nó trong một hành trình đang tiến tới tự do. Lời hứa được lặp lại ngay trong tình trạng tội nhân của tôi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/032.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The joy permeating this passage never once denies the possibility of present hardship",
+       "sha256": "624c344422eb1145077055ce5c53df17ec59b63767a3cdf941219e1824795468",
+       "bam_dong": "47b482887104a60d66c4d6d5a2eb987067ea0ab6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/046.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chính trong tình trạng tội nhân của tôi mà một lời hứa như vậy được lập lại.",
+       "sha256": "409db6cd8dbf45bfc6dce68f33fe5495272e76ab1d7f205a6db200e8dda46dde",
+       "bam_dong": "3987c1fc031906565fec07153641935f676811e5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nâng đỡ những bàn tay mỏi mệt",
+     "giai_thich": "Lời Isaia là một nhiệm vụ: khích lệ những người quanh mình đang mất can đảm, và cầu nguyện đích danh cho họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 35,3",
+       "doan": "firstReading",
+       "trich": "Hãy nâng đỡ những bàn tay mỏi mệt, và hãy làm vững mạnh những đầu gối rã rời."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/046.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "con kể đến những người chung quanh con biết được",
+       "sha256": "409db6cd8dbf45bfc6dce68f33fe5495272e76ab1d7f205a6db200e8dda46dde",
+       "bam_dong": "ade2f871c1723a10c7656b75826f0d2ee8e77b30"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tin lại vào khả năng chữa lành",
+     "giai_thich": "Mùa Vọng mở lòng ta trước vinh quang Thiên Chúa, cho ta tin lại vào công lý và chữa lành. Mọi biến cố, vui hay buồn, đều có thể làm đức tin lớn lên.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 35,4",
+       "doan": "firstReading",
+       "trich": "Chính Người sẽ đến và cứu thoát các ngươi."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/036.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "We believe again in the possibility of justice and healing",
+       "sha256": "a640c0fa0267ae92f9bb6235c81a789138e07490d552fa00ceb1fdfed72ce8cc",
+       "bam_dong": "fae92073db69bcf555af5f96be59c4051f41ded6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "1021/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Những gì xảy ra trong cuộc sống dù vui hay buồn, đều có giá trị tăng thêm đức tin đối với người Kitô hữu",
+       "sha256": "b035713851b2151c39fba3ca9ff13ff9aef7d8fc7c213f0581bff832bb099655",
+       "bam_dong": "ce43ad77cff35e2222eeff00aeaad9462cebeae4"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Is 35,1-10 (dùng chung mọi năm ở ngày thường Mùa Vọng); Đáp ca Tv 84 “Này đây Chúa chúng ta sẽ đến và cứu độ chúng ta”; Lc 5 cho thấy lời hứa bắt đầu được thực hiện.",
+   "su_diep": "Thiên Chúa đến không xóa ngay mọi sa mạc, nhưng làm cho chúng có thể nở hoa — và cần ta làm bàn tay nâng đỡ.",
+   "ap_dung": [
+    "Gửi một lời khích lệ cụ thể cho một người đang nản lòng.",
+    "Khi gặp khó khăn trong tuần, thầm đọc: “Can đảm lên, đừng sợ! Chính Người sẽ đến.”"
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/1021/loi-chua.json",
+  "sha256": "8f2434f0808b8a463f6d84fcdee32b38af4ab9357e84aedca64934edc586124c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 24,
+  "so_doc_lap": 22,
+  "van_tay": "37493a861b7b7158999ca40a01a8d225bf0c7d83cc4dc1f20897e59b975caea1"
+ },
+ "van_tay_nguon": "fa1a57ace6abbf6678eef76d4c5faf70579333f399989a6bf3fcc87dcebdb398",
+ "ghi_luc": "2026-12-02T12:56:33.409Z"
+}

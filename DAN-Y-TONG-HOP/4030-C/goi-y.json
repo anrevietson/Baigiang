@@ -1,0 +1,596 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4030-C",
+ "celebrationCode": "4030",
+ "ten_le": "Chúa Nhật III Phục Sinh",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4030-C/042.md",
+   "ly_do": "Trùng 038"
+  },
+  {
+   "duong_dan": "4030-C/074.md",
+   "ly_do": "Trùng 059"
+  },
+  {
+   "duong_dan": "4030-C/046.md",
+   "ly_do": "Lời dẫn phụng vụ và lời nguyện"
+  },
+  {
+   "duong_dan": "4030-C/070.md",
+   "ly_do": "Chỉ một câu tóm bài đọc"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Chứng nhân bên bờ hồ",
+   "chu_de": "Gặp Đấng Phục Sinh, được sai làm chứng và thờ lạy Chiên Con",
+   "loi_chua_nen": {
+    "ref": "Ga 21, 1-14",
+    "doan": "gospel",
+    "trich": "Chính Chúa đó"
+   },
+   "luan_de": "Đấng Phục Sinh tỏ mình cho các môn đệ, trao cho Phêrô việc chăn dắt, và sai các ông làm chứng. Lời chứng ấy hoà vào bài ca trên trời dâng Chiên Con.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời chứng của các Tông đồ",
+     "giai_thich": "Các ông không rao một ý tưởng: các ông làm chứng về điều đã gặp, cùng với Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5, 27b-32. 40b-41",
+       "doan": "firstReading",
+       "trich": "Chúng tôi là nhân chứng các lời đó cùng với Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/073.md",
+       "dong": [
+        96,
+        96
+       ],
+       "trich": "tất cả mọi công cuộc rao giảng Đức Ki-tô Phục Sinh đều liên kết chặt chẽ với chứng từ của các Tông Đồ",
+       "sha256": "a1fdf831a49c13cb7bf52066a33251049904c05b9955fdea8aa4fafe43d1818c",
+       "bam_dong": "eae3d5c05c556d9e5fbff3de935733a515e00985"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "642-644, 857, 995-996",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phêrô, người sám hối được trao đoàn chiên",
+     "giai_thich": "Ba câu hỏi về tình yêu đi trước ba lần trao phó.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21, 1-14",
+       "doan": "gospel",
+       "trich": "Con hãy chăn dắt các chiên con của Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/003.md",
+       "dong": [
+        62,
+        62
+       ],
+       "trich": "Kẻ mới chối Người, Người lại trao một nhiệm vụ đặc biệt trong Giáo Hội Người",
+       "sha256": "bfa26308c21ce07a1f1228746e8dda1e4ed403468317c08447af3bfce0913d67",
+       "bam_dong": "987d63239d805e515f0327697b8d044718ada8a2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "553, 641, 881, 1429",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Phụng vụ trên trời",
+     "giai_thich": "Việc thờ phượng dưới đất phản chiếu triều thần đang tung hô Chiên Con.",
+     "kinh_thanh": [
+      {
+       "ref": "Kh 5, 11-14",
+       "doan": "secondReading",
+       "trich": "Chiên Con đã bị giết, xứng đáng lãnh nhận quyền năng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/045.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "a heavenly liturgy, of which the earthly worship of the Church is a reflection",
+       "sha256": "58dbdbc5d4ff59e12edc22a85cb5638c0ce0d9015ee3953fbd1a715c0cf096af",
+       "bam_dong": "e3c11fc0f7ba0a269198adad5387148ed9e5d443"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1090, 1137-1139, 1326",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rao giảng dẫn đến tôn thờ",
+     "giai_thich": "Sứ mạng chưa xong khi người ta mới biết mà chưa thờ lạy.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/008.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Để sứ mạng của các tông đồ được hoàn thành, việc rao giảng phải đưa đến việc tôn thờ.",
+       "sha256": "41ba727585c6a2077288b632cc5295889a65ec5593c3a43d6fc65d3e101e92e4",
+       "bam_dong": "5f59ae9fb32495fdeffd3df879025b302ea9e4b3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Công vụ cho thấy lời chứng trước Thượng Hội Đồng; Tin Mừng cho thấy nguồn của lời chứng ấy; Khải Huyền cho thấy đích đến là tôn thờ Chiên Con.",
+   "su_diep": "Ai gặp Đấng Phục Sinh thì yêu mến, làm chứng và thờ lạy Người.",
+   "ap_dung": [
+    "Đọc lại một biến cố trong tuần để nhận ra: Chúa đó.",
+    "Tham dự Thánh lễ như hợp vào bài ca chúc tụng Chiên Con."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vâng lời Thiên Chúa hơn người phàm",
+   "chu_de": "Can đảm làm chứng giữa áp lực",
+   "loi_chua_nen": {
+    "ref": "Cv 5, 27b-32. 40b-41",
+    "doan": "firstReading",
+    "trich": "Phải vâng lời Thiên Chúa hơn là vâng lời người ta"
+   },
+   "luan_de": "Những người từng sợ hãi nay đứng trước công nghị mà không lùi. Sức mạnh ấy đến từ Đấng Phục Sinh và Thánh Thần, và được trao cho cả chúng ta.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một thứ tự ưu tiên",
+     "giai_thich": "Khi mệnh lệnh đi ngược lương tâm, người tin chọn Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/072.md",
+       "dong": [
+        80,
+        80
+       ],
+       "trich": "Khi một quyền bính nào đó tách rời khỏi nguồn mạch của nó và chống lại luật Thiên Chúa, thì không ai được tuân phục.",
+       "sha256": "e0fb4db1962615e3b35c23a559b99bb316ddf22f1b41d0d0ecd225fc1aa3634b",
+       "bam_dong": "091e7065950e8c3db84ed75cb80e0e24e402b5d4"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Không phải nổi loạn",
+     "giai_thich": "Câu trả lời nhắm bảo vệ sự tự do làm chứng, không kích động chống đối chính trị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/060.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chớ không phải là một lời kêu gọi dân chúng nổi loạn",
+       "sha256": "54691254de6551513b806cf20c0dbc4182360074b01c6d0f919c97f385488bc5",
+       "bam_dong": "7ad8bdaa047e15edc445d0cb10a310b7fd213e8a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không làm chứng một mình",
+     "giai_thich": "Thánh Thần ở cùng người chứng và làm nên can đảm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/055.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Ngài đã lãnh nhận từ nơi Chúa Thánh Thần và sự nâng đỡ từ các tông đồ đồng môn của ngài.",
+       "sha256": "2b6b99a6ce7b835a8ce704cdc0070514f7e7e757eef816b776baa53ba7b6c5bd",
+       "bam_dong": "8d5eec4cf3f8344aeaea7dba2d23e0a9b2c0009f"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Niềm vui trong sỉ nhục",
+     "giai_thich": "Chịu thiệt vì Danh Chúa là được thông phần với chính Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 5, 27b-32. 40b-41",
+       "doan": "firstReading",
+       "trich": "lòng hân hoan vì thấy mình xứng đáng chịu sỉ nhục vì Danh Ðức Giêsu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/047.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "dishonour, suffering, and death lead to honour, glory, and life when accepted in the Lord's name",
+       "sha256": "20599151512dc63a9fe76d1fdd1ea51a465a0e6010ef868e1a2b4edd9ef55dab",
+       "bam_dong": "3cf1bdb7d7e345088256b5a60fa0329461a21657"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 29 tạ ơn vì được cứu khỏi mồ; Kh 5 tôn vinh Chiên Con đã bị giết mà nay toàn thắng, điểm tựa cho người chịu bách hại.",
+   "su_diep": "Đức tin có lúc đòi chọn; Chúa không để người chọn Người phải đứng một mình.",
+   "ap_dung": [
+    "Nhận ra một chỗ mình đang sợ người đời hơn sợ mất lòng Chúa.",
+    "Nâng đỡ một người đang chịu thiệt vì sống ngay thẳng."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Con có yêu mến Thầy không?",
+   "chu_de": "Tha thứ, gọi lại và trao phó",
+   "loi_chua_nen": {
+    "ref": "Ga 21, 1-14",
+    "doan": "gospel",
+    "trich": "Simon, con ông Gioan, con có yêu mến Thầy hơn những người này không?"
+   },
+   "luan_de": "Chúa không xét lại quá khứ của Phêrô mà hỏi về tình yêu. Ai được tha thì được gọi lại và được trao việc chăm sóc người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không xoá sổ người đã ngã",
+     "giai_thich": "Chúa không nhắc tội, không giáng chức người môn đệ đã chối mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/054.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Nhưng Chúa Giêsu đã không loại trừ ông. Thậm chí Người không giáng chức ông.",
+       "sha256": "9a64f45d74b35c222f6963ee9ece8736fcd29b8249224c2a986182f2a346414c",
+       "bam_dong": "e4cd5ee4d1f3e09ee7c3224de7c4442c141593a1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tiếng gọi được đáp nhiều lần",
+     "giai_thich": "Ơn gọi không xong trong một lần thưa vâng; sau vấp ngã vẫn có tiếng gọi mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21, 1-14",
+       "doan": "gospel",
+       "trich": "Con hãy theo Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/056.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Tiếng gọi phải được nghe và được đáp lại nhiều lần.",
+       "sha256": "73948c08a80865fee6016405788b0456591701cf86d2bd80e8729029ef43031f",
+       "bam_dong": "d8a3a04a9d8ae56118489847b28a20e7d67b37b1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu rồi mới chăn dắt",
+     "giai_thich": "Tình yêu với Chúa thanh tẩy ý hướng phục vụ, giữ người lãnh đạo khỏi tìm mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/002.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Tình yêu với Đức Kitô thanh tẩy ý hướng phục vụ tha nhân của ông.",
+       "sha256": "693a94de72adf71c1cf7e1bd2a40af7117b380f3359ee78e4fc3a7fcf6c35a1e",
+       "bam_dong": "003c223804a26eea540a3b8b0623a97fc28716a7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yếu đuối trở thành cảm thông",
+     "giai_thich": "Biết mình yếu giúp người có trách nhiệm hiểu cái yếu của người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/049.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Kinh nghiệm sa ngã đã giúp Phêrô thoát khỏi tính tự phụ",
+       "sha256": "a2705bd0c9e73190f72006155342d9bf25b99b91e706717bcb63694a9260e2a7",
+       "bam_dong": "3676c20c4d7a8dd10ec0e1cc440f54b57f7e28ee"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Người trả lời ba lần bên bờ hồ chính là người đứng trước công nghị trong bài đọc I; tình yêu được tha trở thành can đảm.",
+   "su_diep": "Chúa hỏi tình yêu hôm nay, không đóng khung ta trong lỗi hôm qua.",
+   "ap_dung": [
+    "Đặt tên mình vào câu hỏi và trả lời Chúa trong thinh lặng.",
+    "Cho một người đã làm mình thất vọng thêm một cơ hội."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đêm trắng và bình minh",
+   "chu_de": "Chúa hiện diện giữa công việc thường ngày",
+   "loi_chua_nen": {
+    "ref": "Ga 21, 1-14",
+    "doan": "gospel",
+    "trich": "Hãy thả lưới bên hữu thuyền thì sẽ được"
+   },
+   "luan_de": "Một đêm làm việc không được gì, rồi một lời trên bờ đổi tất cả. Đấng Phục Sinh gặp ta ngay chỗ ta lao nhọc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người đến giữa việc làm ăn",
+     "giai_thich": "Không chỉ trong nhà thờ: bờ hồ, con thuyền và đêm thất bại đều là nơi gặp gỡ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21, 1-14",
+       "doan": "gospel",
+       "trich": "đêm ấy các ông không bắt được con cá nào"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/057.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Chính tại nơi đó mà Chúa Giêsu muốn hiện ra với họ",
+       "sha256": "9e193a7316f61828299f6c5d8f3da4ebd77977a96a0e4b369cc01358f641a9e2",
+       "bam_dong": "ca540ba68402186805c40692b9aba1188b7067b3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Làm theo lời Người",
+     "giai_thich": "Kinh nghiệm nghề không đủ; nghe lời Chúa mà làm mới sinh hoa trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "người tông đồ khi làm bất cứ việc gì thì tiên vàn hãy tìm ý Chúa để thực thi",
+       "sha256": "cd8b236b79760d4f065527c0f06e4e9f45ab9797afd72fd7b555c738634e62d4",
+       "bam_dong": "0e59c7a0f804c95e3d932c2bb18a6f55a30f91c9"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Mắt của tình yêu",
+     "giai_thich": "Người môn đệ được yêu nhận ra trước, rồi chỉ cho anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/051.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nhận biết một người, chính là một công việc của tình yêu.",
+       "sha256": "708301ccecd5f384fdafbdf670ed30d50d1956d88a71c66703cfb3bcf6010cdf",
+       "bam_dong": "57fdc8b393c567e95a4d53ecd8edfb3c32a849e4"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lưới đầy mà không rách",
+     "giai_thich": "Sứ mạng quy tụ nhiều người khác nhau, đòi giữ hiệp nhất.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21, 1-14",
+       "doan": "gospel",
+       "trich": "Dầu cá nhiều đến thế, nhưng lưới không rách"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/053.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Giáo hội đa diện, nhưng Giáo hội phải luôn luôn gìn giữ sự hiệp nhất",
+       "sha256": "78a2abe17c6b0b215b2180a19cee9ac081eb810e2282c3c2ca266c0862701725",
+       "bam_dong": "3313ff2378e4b6e59ba9f6130f5ad69679638204"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Mẻ cá báo trước việc rao giảng mà bài đọc I cho thấy đang diễn ra, giữa chống đối nhưng không dừng lại.",
+   "su_diep": "Đừng bỏ lưới sau một đêm trắng: Chúa đang đứng trên bờ.",
+   "ap_dung": [
+    "Trước một việc khó, cầu xin trước khi bắt tay làm lại.",
+    "Cộng tác với một người có cách làm khác mình."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Các con hãy lại ăn",
+   "chu_de": "Bữa ăn Chúa dọn và cánh tay nối dài",
+   "loi_chua_nen": {
+    "ref": "Ga 21, 1-14",
+    "doan": "gospel",
+    "trich": "Các con hãy lại ăn"
+   },
+   "luan_de": "Chúa dọn sẵn bữa ăn cho những người mệt và đói. Được Người nuôi, ta trở thành người chăm sóc anh chị em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Người dọn bữa và phục vụ",
+     "giai_thich": "Đấng được triều thần thờ lạy lại nhóm lửa, nướng cá cho bạn hữu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/053.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Người là Chúa tể vinh quang, nhưng vẫn muốn hiện diện giữa loài người như một người tôi tớ.",
+       "sha256": "78a2abe17c6b0b215b2180a19cee9ac081eb810e2282c3c2ca266c0862701725",
+       "bam_dong": "85f7ed33d9efd686027fe8e8653899951f1d85f1"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Dấu chỉ bánh được bẻ ra",
+     "giai_thich": "Bữa ăn bên hồ gợi Thánh Thể, nơi Chúa Phục Sinh nuôi Hội Thánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 21, 1-14",
+       "doan": "gospel",
+       "trich": "lấy bánh trao cho các môn đệ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/051.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "việc bẻ bánh và chia bánh luôn là một dấu chỉ đặc biệt sự hiện diện của Chúa Phục sinh",
+       "sha256": "708301ccecd5f384fdafbdf670ed30d50d1956d88a71c66703cfb3bcf6010cdf",
+       "bam_dong": "edc192283a3ffbb3a3b68983ef5e0d3ae8641353"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Múc lấy sức để không bỏ cuộc",
+     "giai_thich": "Khi muốn lui về nếp cũ, bàn tiệc ấy trả lại sức làm chứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/060.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "mời cử hành bí lích thánh Thể để múc lấy từ đó sức mạnh, để làm chứng cho Chúa",
+       "sha256": "54691254de6551513b806cf20c0dbc4182360074b01c6d0f919c97f385488bc5",
+       "bam_dong": "51ebbeeff31aef73b23bac2c07856d9f40aae5ff"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đôi tay của Chúa hôm nay",
+     "giai_thich": "Người vẫn dọn bữa cho người khác qua việc tốt của ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4030-C/005.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Chúa Kitô đang sử dụng đôi cánh tay của Hội thánh và của chúng ta để tiếp tục công cuộc cứu rỗi loài người",
+       "sha256": "26210c24347499b03938a383888cfb2298c59086dad533bc1efaea4e09891a4f",
+       "bam_dong": "bf536f0dda6b8fb6600d072c94fb47096ed2954b"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bữa ăn trong Tin Mừng và lời chúc tụng Chiên Con trong Kh 5 gặp nhau trong mỗi Thánh lễ.",
+   "su_diep": "Được Chúa dọn bữa, ta đi dọn bữa cho người khác.",
+   "ap_dung": [
+    "Dự lễ Chúa nhật với ý thức chính Chúa đang mời.",
+    "Chuẩn bị một bữa ăn hay một việc đỡ đần cho người đang mệt."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4030-C/loi-chua.json",
+  "sha256": "963968fee8f7300775c3894650c3d30ff1af17f38e22d00cd8a238a42c101fd3",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 34,
+  "so_doc_lap": 32,
+  "van_tay": "8b206b06c027be6a4ea9abb0898b952f12b960c7684ab798bbfca819045f1963"
+ },
+ "van_tay_nguon": "153d0392d4917b5379de970698424e8a0d16a54427ac70db525899b229863013",
+ "ghi_luc": "2026-12-28T02:11:19.174Z"
+}

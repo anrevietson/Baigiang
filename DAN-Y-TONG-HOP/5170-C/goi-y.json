@@ -1,0 +1,644 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5170-C",
+ "celebrationCode": "5170",
+ "ten_le": "Chúa Nhật XVII Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5170-C/003.md",
+   "ly_do": "Trùng 006-tach-03"
+  },
+  {
+   "duong_dan": "5170-C/004.md",
+   "ly_do": "Trùng 006-tach-06"
+  },
+  {
+   "duong_dan": "5170-C/024.md",
+   "ly_do": "Trùng 006"
+  },
+  {
+   "duong_dan": "5170-C/049-tach-02.md",
+   "ly_do": "Trùng 006-tach-02"
+  },
+  {
+   "duong_dan": "5170-C/049-tach-03.md",
+   "ly_do": "Trang rỗng"
+  },
+  {
+   "duong_dan": "5170-C/049.md",
+   "ly_do": "Trùng 006"
+  },
+  {
+   "duong_dan": "5170-C/052.md",
+   "ly_do": "Nội dung Chúa Nhật XVI, bản chữ lỗi"
+  },
+  {
+   "duong_dan": "5170-C/055.md",
+   "ly_do": "Trùng 006-tach-04"
+  },
+  {
+   "duong_dan": "5170-C/056.md",
+   "ly_do": "Trùng 006-tach-05"
+  },
+  {
+   "duong_dan": "5170-C/066.md",
+   "ly_do": "Trùng 065"
+  },
+  {
+   "duong_dan": "5170-C/069.md",
+   "ly_do": "Trùng 067"
+  },
+  {
+   "duong_dan": "5170-C/071.md",
+   "ly_do": "Trùng 006-tach-02"
+  },
+  {
+   "duong_dan": "5170-C/072.md",
+   "ly_do": "Trùng 006-tach-07"
+  },
+  {
+   "duong_dan": "5170-C/038.md",
+   "dong": [
+    14,
+    38
+   ],
+   "ly_do": "Lời nguyện và nghi thức"
+  },
+  {
+   "duong_dan": "5170-C/050.md",
+   "dong": [
+    99,
+    111
+   ],
+   "ly_do": "Lời nguyện chung và phụng vụ"
+  },
+  {
+   "duong_dan": "5170-C/059.md",
+   "dong": [
+    30,
+    42
+   ],
+   "ly_do": "Lời nguyện chung"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Vào trường cầu nguyện của Đức Giêsu",
+   "chu_de": "Từ lời nài xin của Abraham đến tiếng Abba của người đã được tái sinh",
+   "loi_chua_nen": {
+    "ref": "Lc 11, 1-13",
+    "doan": "gospel",
+    "trich": "xin dạy chúng con cầu nguyện như Gioan đã dạy môn đệ ông"
+   },
+   "luan_de": "Ta đã đọc Kinh Lạy Cha rất nhiều lần, nhưng đã học cầu nguyện chưa?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đứng trước Chúa thay cho người khác",
+     "giai_thich": "Abraham chuyển cầu cho thành tội lỗi; Đức Kitô là Đấng hoàn tất lời cầu thay ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "St 18, 20-32",
+       "doan": "firstReading",
+       "trich": "Abraham vẫn còn đứng trước mặt Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/054.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Abraham, người đứng ra cầu thay cho dân thành Sodoma ở đây, chỉ mới là hình bóng",
+       "sha256": "bb7e02f22cc98d03117ac9cbb4ce6adcd1df5282e941bef0666d97d79a1f1cae",
+       "bam_dong": "89ae6ad2f1f6223faf84f8ff31884276ea45299a"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2634-2636",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khát khao Chúa đặt sẵn trong lòng",
+     "giai_thich": "Chúa gọi trước, con người đáp lại; lắng nghe Lời và gõ cửa bằng lời nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "xin dạy chúng con cầu nguyện"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/007.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "nỗi khao khát tìm về Chúa không bao giờ dập tắt trong tâm hồn con người",
+       "sha256": "78f404b100bc4cc027beb2e74bff14f5acc9fc0361023d973b07277f38f18409",
+       "bam_dong": "498a2d46e1ce206082132f322055822b05e68d06"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2566-2567",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2654",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Kinh Lạy Cha, bản tóm Tin Mừng",
+     "giai_thich": "Lời kinh Chúa trao vừa dạy xin gì vừa dạy sống thế nào.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "Khi các con cầu nguyện, hãy nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/057.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "kinh Lạy Cha là bản tóm lược trong sáng nhất và hàm súc nhất",
+       "sha256": "020ae4251a14841e0cf06e8339dda9f64faa2fe540bf2be4ca3d733115a15715",
+       "bam_dong": "334aa2cb70872e9f76424e20cf2bb4b5b1e22eb4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2761-2772",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đến với một người Cha",
+     "giai_thich": "Lòng tin con thảo cho phép xin mạnh dạn và bền lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "phương chi Cha các con trên trời sẽ ban Thánh Thần cho những kẻ xin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/060.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "chúng ta không đến với một Đấng phải miễn cưỡng ban ơn cho chúng ta, nhưng đến với một Cha",
+       "sha256": "f96cba7a92502814855927b56741896e1c6243c2ec90d69e839672a4ab5e19a8",
+       "bam_dong": "8670f0ac49e342515cd17234973ce03df81d5db8"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2609-2610, 2613, 2777-2785",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Cầu nguyện từ nguồn phép rửa",
+     "giai_thich": "Được mai táng và sống lại với Đức Kitô, ta mới dám thưa Cha trong Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cl 2, 12-14",
+       "doan": "secondReading",
+       "trich": "anh em đã được mai táng làm một với Ðức Kitô"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/020.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "là mai táng tội lỗi mình trong sự chết và phục sinh của Chúa Giêsu",
+       "sha256": "2384f19340e40f1b1d9b1f111e28f2f6da59ab0dc54f5219f7f409e75a73cafd",
+       "bam_dong": "6afe9063c3dd84e9b1b70f31ae4dcc2af27544be"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "537, 628, 1002, 1227",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham dám thưa dù chỉ là tro bụi; người đã chịu phép rửa còn được thưa như con, theo lời Đức Giêsu dạy.",
+   "su_diep": "Cầu nguyện là học ở với Cha cùng với Con.",
+   "ap_dung": [
+    "Đọc Kinh Lạy Cha thật chậm, dừng ở mỗi lời xin.",
+    "Mỗi tối cầu cho một người ngoài gia đình mình."
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Cứ gõ, cửa sẽ mở",
+   "chu_de": "Kiên trì cầu xin và để chính mình được biến đổi",
+   "loi_chua_nen": {
+    "ref": "Lc 11, 1-13",
+    "doan": "gospel",
+    "trich": "Các con hãy xin thì sẽ được, hãy tìm thì sẽ gặp, hãy gõ thì sẽ mở cho"
+   },
+   "luan_de": "Lời xin nào ta đã bỏ dở vì chờ mãi không thấy?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Kiên trì làm lớn lòng ước muốn",
+     "giai_thich": "Thời gian chờ đợi dạy ta biết mình thật sự cần gì.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "vì sự quấy rầy của người kia mà cho anh ta tất cả những gì anh ta cần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/050.md",
+       "dong": [
+        73,
+        73
+       ],
+       "trich": "Phải kiên trì khi cầu xin là để tăng thêm ước muốn của chúng ta",
+       "sha256": "d22a99b0c5e260391c4b854bcdc48608f415e1f349c13a3f3d965d497e3b68fb",
+       "bam_dong": "8215a8e955f85ee065fb4cf2a99bea291b079e7e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Xin, tìm, gõ đều là hành động",
+     "giai_thich": "Đức tin không ngồi chờ mà chủ động đi đến trước cửa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/050.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "đức tin của chúng ta phải là một hành động tích cực",
+       "sha256": "d22a99b0c5e260391c4b854bcdc48608f415e1f349c13a3f3d965d497e3b68fb",
+       "bam_dong": "3069e21cf852a50ee51428138ee592b13428c9ee"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Khi điều xin không đến",
+     "giai_thich": "Cha từ chối một điều vẫn là trả lời bằng tình thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/060.md",
+       "dong": [
+        42,
+        42
+       ],
+       "trich": "không phải vì Thiên Chúa không sẵn lòng ban ơn cho ta, nhưng vì Ngài có ơn phúc tốt hơn",
+       "sha256": "f96cba7a92502814855927b56741896e1c6243c2ec90d69e839672a4ab5e19a8",
+       "bam_dong": "abed00c621974dc4e85a327cca3a5bb4b6ecdf80"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Người cầu nguyện đổi thay",
+     "giai_thich": "Lời nguyện không uốn ý Chúa theo ta, mà uốn lòng ta theo ý Người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/006-tach-07.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "không phải là một hành động để biến đổi Thiên Chúa, mà ngược lại thay đổi chính con người chúng ta",
+       "sha256": "e8effa83c33f29cb164abbb9b22540865a08f69e9aedec4275a231cd35c4b20c",
+       "bam_dong": "85d493d630658d58a877df92c804007fedf8fe27"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Quà tặng lớn nhất là Thánh Thần",
+     "giai_thich": "Xin bánh, xin cá, và nhận được Đấng làm mới cách nghĩ cách sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "ban Thánh Thần cho những kẻ xin Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/017.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "Chúa Thánh Thần sẽ biến đổi cách nghĩ, cách sống của chúng ta",
+       "sha256": "eceb5439b777c579a9e7af456b1c1d77dce41bce585080b9273016cc4b778f61",
+       "bam_dong": "2db0cee4153d544baf508bbf52db83cb02a3b4b7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Abraham xin đi xin lại, người bạn gõ giữa đêm, đáp ca tạ ơn Chúa đã nhậm lời: cả ba mời ta đừng bỏ cuộc.",
+   "su_diep": "Cửa mở cho người bền lòng, và người bền lòng cũng được mở ra.",
+   "ap_dung": [
+    "Viết lại một ý nguyện đã bỏ và cầu tiếp suốt tuần.",
+    "Kết mỗi lời xin bằng câu: xin cho ý Cha."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Sống hai tiếng \"chúng con\"",
+   "chu_de": "Kinh Lạy Cha đưa ta đến với Cha cùng mọi anh chị em",
+   "loi_chua_nen": {
+    "ref": "Lc 11, 1-13",
+    "doan": "gospel",
+    "trich": "Xin Cha cho chúng con hôm nay lương thực hằng ngày"
+   },
+   "luan_de": "Khi đọc \"chúng con\", ta đang nghĩ đến ai ngoài mình?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lời kinh ở số nhiều",
+     "giai_thich": "Không ai đến với Cha mà bỏ anh em lại ngoài cửa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/058.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "toàn bộ kinh Lạy Cha được trải dài trong văn phong số nhiều",
+       "sha256": "74ea36359d7ad2e132e94642baca30eb3ebeaee9254f6dc9d2a00f22df0443e1",
+       "bam_dong": "11db4eb573c10387a0f5e932baf615028803106f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Việc của Cha trước",
+     "giai_thich": "Người con hiếu thảo hỏi đến danh và Nước Cha trước nhu cầu riêng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "nguyện xin danh Cha cả sáng. Nước Cha trị đến"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/006-tach-05.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Thưa về Cha trước là tỏ ra con luôn luôn quan tâm đến Cha",
+       "sha256": "40564c68afb105f17cea1e72e2a1294a4810ba2e5a05d293ca950907c0ad91fa",
+       "bam_dong": "5c3778dc7d1959c259319fa7a8d6dd69a7fe1e5a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bánh xin cho cả người đói",
+     "giai_thich": "Xin cơm mỗi ngày thì cũng phải sẵn lòng bẻ cơm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/051.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "nó phải khiến tôi chia sẻ lương thực với những người đang đói",
+       "sha256": "f1947203d2c3c01b38253a5556f94891fc945419699faa8687a756a09fcdd93e",
+       "bam_dong": "c4dff888a2055299c87a374da50eca3001beb5c5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Xin ơn tha, mở lòng tha",
+     "giai_thich": "Bàn tay đã tha mới mở ra nhận được ơn tha.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 11, 1-13",
+       "doan": "gospel",
+       "trich": "như chúng con cũng tha mọi kẻ có nợ chúng con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/057.md",
+       "dong": [
+        52,
+        52
+       ],
+       "trich": "sẵn sàng tha thứ một cách nào đó là đã đưa tay ra xin TC tha thứ",
+       "sha256": "020ae4251a14841e0cf06e8339dda9f64faa2fe540bf2be4ca3d733115a15715",
+       "bam_dong": "2af5968497257793840ac4804506f11134414acf"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Xin rồi làm",
+     "giai_thich": "Lời kinh trở thành lòng tin khi đôi tay cùng góp sức.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/006-tach-04.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "không thể xin cho cơm bánh hằng ngày dùng đủ mà lại cứ ngồi há miệng chờ sung",
+       "sha256": "c1f7b9dfc08997e3e9c338cdeb67b17f4b776e3eabffa8cd298ba295543871f5",
+       "bam_dong": "cbc17b18205ddc899506eb1f0b40c51f0b87f682"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thiên Chúa đã huỷ văn tự buộc tội ta trên thập giá; vì thế người được tha đọc \"chúng con\" với lòng tha thứ.",
+   "su_diep": "Có một Cha chung thì không ai là người dưng.",
+   "ap_dung": [
+    "Tha một chuyện cũ trước khi đọc kinh tối.",
+    "Góp một phần cơm cho người đang thiếu."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Đứng trước mặt Chúa cho người khác",
+   "chu_de": "Noi gương Abraham chuyển cầu bằng lòng tin và đức ái",
+   "loi_chua_nen": {
+    "ref": "St 18, 20-32",
+    "doan": "firstReading",
+    "trich": "Vì mười người đó, Ta sẽ không tàn phá"
+   },
+   "luan_de": "Nếu cả thành phố chỉ trông vào vài người biết cầu nguyện, ta có ở trong số đó không?",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Xin cho người không thân thích",
+     "giai_thich": "Lời chuyển cầu vượt khỏi vòng gia đình và cả những người đáng được thương.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/050.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Ông không cầu xin cho bản thân mình, mà cho người khác",
+       "sha256": "d22a99b0c5e260391c4b854bcdc48608f415e1f349c13a3f3d965d497e3b68fb",
+       "bam_dong": "6318846a62b3ce356bf1589c9594c1feeb8ce1b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chúa chịu lui trước lời nguyện",
+     "giai_thich": "Lòng thương của Người sẵn sàng nghe người bền bỉ nài xin.",
+     "kinh_thanh": [
+      {
+       "ref": "St 18, 20-32",
+       "doan": "firstReading",
+       "trich": "Ta sẽ vì họ mà tha thứ cho cả thành"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/006-tach-03.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Thiên Chúa luôn vui lòng lui bước trước lời nguyện cầu chân thành",
+       "sha256": "8505ca556cc145a6d72d199417e8f7d21d9d89ed7e9f2b3f1489c39bb464184a",
+       "bam_dong": "3d840b8fb0c3fdfabc4c5e0cb5ba9a817ceda3e3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bền lòng nhiều năm",
+     "giai_thich": "Một cộng đoàn nữ tu cầu cho một người chưa từng gặp suốt mười sáu năm.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/017.md",
+       "dong": [
+        71,
+        71
+       ],
+       "trich": "đã 16 năm nay, các chị em trong Dòng chúng tôi vẫn đang cầu nguyện cho một người",
+       "sha256": "eceb5439b777c579a9e7af456b1c1d77dce41bce585080b9273016cc4b778f61",
+       "bam_dong": "26acb27da371d6bc0e780d98dd601bde76927984"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời nguyện đi cùng tình thương",
+     "giai_thich": "Người cầu cho kẻ khác cũng phải sẵn lòng chạm đến nỗi khổ của họ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5170-C/007.md",
+       "dong": [
+        110,
+        110
+       ],
+       "trich": "nếu chúng ta khước từ tình thương đối với tha nhân",
+       "sha256": "78f404b100bc4cc027beb2e74bff14f5acc9fc0361023d973b07277f38f18409",
+       "bam_dong": "35485ce01205d3dcb7bad77282e395abd6f1eaeb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thành Sôđôma thiếu mười người công chính; Đức Kitô, Đấng công chính đã đóng đinh văn tự vào thập giá, cho lời chuyển cầu của ta niềm hy vọng.",
+   "su_diep": "Yêu ai thì đem tên người ấy đến trước mặt Chúa.",
+   "ap_dung": [
+    "Lập danh sách ba người cần cầu nguyện và đọc tên họ mỗi ngày.",
+    "Thăm một người mình đang cầu cho."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5170-C/loi-chua.json",
+  "sha256": "e703570d61b8aff5d965d64abd05393692daeaa78b248d2d981666dde0dbc1c9",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 44,
+  "so_doc_lap": 33,
+  "van_tay": "66af2950124f329da10b071643b9b3929f1bf912b558fcb47883619f8d83b29d"
+ },
+ "van_tay_nguon": "4503ce663c17757833467326322b878e80e86c9f1b56ceb7cd5dbaefc2927393",
+ "ghi_luc": "2026-12-29T02:10:24.435Z"
+}

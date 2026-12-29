@@ -1,0 +1,251 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80158",
+ "celebrationCode": "80158",
+ "ten_le": "Tết Trung Thu (cầu cho thiếu nhi)",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-20",
+  "ghi_chu": "Tư liệu chỉ có 2 bài, trong đó 008.md bị cụt giữa chừng, nên chỉ soạn 2 gợi ý."
+ },
+ "khong_dung": [],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Hãy để trẻ nhỏ đến cùng Thầy",
+   "chu_de": "Chúa đón nhận trẻ em; người lớn được mời dẫn các em đến với Người và học lấy lòng đơn sơ.",
+   "loi_chua_nen": {
+    "ref": "Mc 10,14",
+    "doan": "gospel",
+    "trich": "Hãy để các trẻ nhỏ đến cùng Thầy, đừng ngăn cản chúng"
+   },
+   "luan_de": "Đêm Trung Thu dành cho trẻ thơ cũng là dịp xem ta đang mở đường hay chắn lối các em đến với Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa bênh vực các em",
+     "giai_thich": "Người bất bình khi trẻ bị xua đi, rồi ôm lấy và chúc lành.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/008.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "chỉ mình Marcô ghi nhận Đức Giêsu bất bình",
+       "sha256": "c8fee3832e617a33b1ab83378ee8b60fd1d04cb29cc98321b6b26a252659bb97",
+       "bam_dong": "925bc5168ec50586d3824885305411b6ba36f256"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Chúa còn ôm các thiếu nhi vào lòng và chúc lành",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "a60aae6ad646f56d2684c4a721a8207b5a79dccf"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tình thương qua tay người lớn",
+     "giai_thich": "Cha mẹ, giáo lý viên và người tổ chức là cách Chúa chăm sóc các em.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "qua sự quan tâm của cha mẹ, người lớn",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "4ca2baa33d7801e6c56c130eeb482ae26cf34506"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "để dẫn đưa các thiếu nhi đến với Chúa",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "6a0bb27a7b3d52cf50cc90b14d2e9e1f1a5a0d06"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đón Nước Trời như trẻ nhỏ",
+     "giai_thich": "Nước Thiên Chúa dành cho người biết nhận lãnh với lòng tin cậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 10,15",
+       "doan": "gospel",
+       "trich": "Ai không đón nhận Nước Thiên Chúa như trẻ nhỏ, sẽ không được vào nước đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        76,
+        76
+       ],
+       "trich": "thuộc về những ai giống trẻ thơ",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "d1ba92330f50a5e41f0c959c6d12fd13aeab23d1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Xin Chúa ban cho con ơn lúc nào cũng tươi cười",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "fe69e381eb8e72ebeb6ae567dcfe9ade99322083"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phúc lành cuối lễ là vòng tay Chúa vẫn đặt trên con cái Người.",
+   "su_diep": "Đừng ngăn cản; hãy dẫn các em đến với Chúa.",
+   "ap_dung": [
+    "Cha mẹ chúc lành và cầu nguyện cùng con tối nay.",
+    "Chia bánh Trung Thu cho một em thiếu thốn."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Sáng như vầng trăng rằm",
+   "chu_de": "Trăng không tự phát sáng; thiếu nhi và cả cộng đoàn phản chiếu tình thương nhận được từ Chúa.",
+   "loi_chua_nen": {
+    "ref": "Hc 43,6",
+    "doan": "firstReading",
+    "trich": "Còn mặt trăng, vẫn luôn đúng hẹn"
+   },
+   "luan_de": "Công trình tạo dựng gợi lời tạ ơn và chỉ cho ta cách làm chứng rất vừa tầm trẻ em.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ngước nhìn và tạ ơn",
+     "giai_thich": "Vầng trăng tròn nhắc ta rằng Đấng dựng nên trời đất đang ở gần.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "trong đó có vầng trăng tròn thật dễ thương",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "cc857e73a6a5babf78e2efb79365ca54089f7103"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "cảm thấy Chúa ở gần chúng ta",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "6bbf0ec2cb2e4d142a032568caa8625da48e46e8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhận ánh sáng rồi trao lại",
+     "giai_thich": "Đời sống hiền lành, tha thứ, giúp đỡ là cách truyền giáo của tuổi nhỏ.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "mặt trăng tự nó không toả sáng",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "b594597124c09f864d822ba11d85b93dcc38998a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhớ đến bạn nhỏ khổ đau",
+     "giai_thich": "Ánh trăng cũng phải đến với các em đau ốm, mồ côi, sống trong chiến tranh.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "nhất là cho các bạn thiếu nhi đang gặp nguy hiểm",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "f192fae1eeaa3e8249b70463c004bf820de0d9b1"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80158/001.md",
+       "dong": [
+        74,
+        74
+       ],
+       "trich": "Xin cho các bạn mồ côi, khuyết tật",
+       "sha256": "bb48f1101a53707aecdb534e9d04d5a0dccc3a2a8d42986c9f0e8780f649e27a",
+       "bam_dong": "650320d1acf12fbc81f8ef1700edc765908355db"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thánh lễ Tạ ơn dâng lên Cha mọi vẻ đẹp Người đã dựng nên.",
+   "su_diep": "Đời mình là tấm gương cho người khác thấy Chúa.",
+   "ap_dung": [
+    "Rủ một bạn ít được chú ý cùng chơi.",
+    "Cùng gia đình đọc một lời tạ ơn dưới trăng."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80158/loi-chua.json",
+  "sha256": "108f65433ec0b704b0f48646b8d9a6ecdbbc8903ff9564254d2a260075eef3b2",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 2,
+  "so_doc_lap": 2,
+  "van_tay": "00fee988231d16d73964c4b8ff48128ce8fb748743a585b01220b9bcdd4d9237"
+ },
+ "van_tay_nguon": "a53fc36a4dba6a37bcdc9990492d097e00d75c49dbec010a699bb80161e329e7",
+ "ghi_luc": "2026-12-20T10:00:44.010Z"
+}

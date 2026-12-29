@@ -1,0 +1,638 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4021",
+ "celebrationCode": "4021",
+ "ten_le": "Thứ Hai tuần II Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "AI-DAN-Y, theo HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-27",
+  "ghi_chu": "Đã đọc đủ 1 gói. Mã không có trong Phụ lục I nên gợi ý 01 theo nguyên tắc Kim Chỉ Nam. Bỏ các bài tiếng Anh và bài trùng."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "4021/039.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/041.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/043.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/047.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/048.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/049.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/050.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/051.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/052.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/053.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/054.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/062.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/065.md",
+   "ly_do": "Bài tiếng Anh"
+  },
+  {
+   "duong_dan": "4021/066.md",
+   "ly_do": "Bài tiếng Anh"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Được sinh lại bởi nước và Thánh Thần",
+   "chu_de": "Bí tích Rửa tội đọc dưới ánh sáng Phục Sinh",
+   "loi_chua_nen": {
+    "ref": "Ga 3, 1-8",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "nếu không tái sinh bởi nước và Thánh Thần, thì không ai được vào nước Thiên Chúa."
+   },
+   "luan_de": "Đấng Phục Sinh cho ta một lần sinh mới qua Rửa tội; mùa Phục Sinh là lúc nhận lại và sống ơn ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự sống mới là việc Thiên Chúa làm",
+     "giai_thich": "Nicôđêmô hỏi theo lối tự nhiên, Chúa trả lời bằng quyền năng của Thần Khí. Không ai tự sinh ra mình, cũng không ai tự làm mình nên con Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Một người đã già, làm sao có thể tái sinh?"
+      },
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Sự gì sinh bởi huyết nhục, thì là huyết nhục; và sự gì sinh bởi Thần Linh, thì là thần linh."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/004.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tái sinh là một điều con người không thể thực hiện được, mà đó là việc làm của Đấng Sáng Tạo.",
+       "sha256": "bdb6a5c4d39c1f1bc39068b422056479749ed65828384ab463483f8a0e399cac",
+       "bam_dong": "138c40fe7f5b7dfe297eb46ee266aff7d99b9264"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/015.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "chỉ có Thiên Chúa là Đấng dựng nên con người và đổi mới con người và đưa con người vào cuộc sống vĩnh cửu.",
+       "sha256": "ae6253f75181479489037a1aa878f856ebdddfb95a88da1a3b1bf5fa33db05b0",
+       "bam_dong": "071a24314edb589cedd3245e869d0d5fcd1553c9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Rửa tội là cửa vào Nước Thiên Chúa",
+     "giai_thich": "Nước và Thần Khí chỉ về phép Rửa, nơi con người được tha tội và trở nên con Chúa. Từ đó ta thuộc về Hội Thánh và được nuôi bằng các bí tích.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "nếu không tái sinh bởi nước và Thánh Thần, thì không ai được vào nước Thiên Chúa."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/006.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "Muốn nuôi dưỡng, bảo tồn sự sống thiêng liêng do ơn thánh sủng, phải gia nhập Hội Thánh để hưởng dùng những phương tiện siêu nhiên Chúa Giêsu thiết lập, đó là các bí tích. Mà điều kiện để vào Hội Thánh là sinh lại bởi phép Thánh Tẩy.",
+       "sha256": "eb51ee62effabeea7a6e0fa0a52c5c73fa89a53d144513a26927c28d9b793085",
+       "bam_dong": "60b8c440a5df9d283043e88f321cf0c6a343ef42"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Với phép rửa tội, con người được sinh lại trong Thần Khí. Đây là một cuộc tạo dựng mới.",
+       "sha256": "d0fa31efe420f94835dd8e8a40c407eaa8d8ede4e18299a2ff2d90ca6bbd2dcf",
+       "bam_dong": "9eaf3788243dae746f94df7e2d493a0e07594e39"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Ơn đã nhận cần được vun trồng",
+     "giai_thich": "Làm con Chúa khởi đầu như hạt giống, dễ bị lối sống thế gian chèn ép. Vì thế người đã rửa tội vẫn phải sinh lại mỗi ngày.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "nếu không tái sinh bởi trời, thì chẳng ai được thấy Nước Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/017.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Bí tích Rửa tội đã sinh lại tôi thành người con Chúa. Nhưng “làm con Chúa” chỉ mới là một hạt giống, tôi cần phải vun trồng cho phát triển thành cây. Huống chi người “con của Chúa”  ấy với thời gian đã bị người “con của thế gian” chèn ép khiến trở nên èo uột, méo mó. Bởi vậy tôi cần phải sinh lại lần nữa.",
+       "sha256": "97265097a34a045406feb42cc2dd3dd6e85c4c228a94ca8414a5c4398f91cfb3",
+       "bam_dong": "dfdc6e0c22467a8fdf185902bc635cf78dee729d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/004.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Nhưng nếu chúng ta chưa được tái sinh, nghĩa là chưa được quyền năng của Thánh Thần tái tạo, thì chúng ta vẫn chưa được cứu rỗi, vẫn chưa đủ điều kiện để vào Nước Trời.",
+       "sha256": "bdb6a5c4d39c1f1bc39068b422056479749ed65828384ab463483f8a0e399cac",
+       "bam_dong": "1654c94cd3619a998462dcfa33f33c4c9bafd080"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nhiều người nhớ ngày sinh nhưng không biết ngày mình được rửa tội.",
+   "su_diep": "Bạn đã được sinh lại: hãy sống như con Thiên Chúa.",
+   "ap_dung": [
+    "Tìm và ghi nhớ ngày mình chịu phép Rửa.",
+    "Làm dấu Thánh Giá với nước phép và nhắc lại lời hứa Rửa tội.",
+    "Xưng tội để làm mới lại ơn Rửa tội."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Để Thần Khí thổi vào đời mình",
+   "chu_de": "Ngoan ngoãn với hoạt động âm thầm của Thánh Thần",
+   "loi_chua_nen": {
+    "ref": "Ga 3, 1-8",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Gió muốn thổi đâu thì thổi, ông nghe tiếng gió, nhưng chẳng biết gió từ đâu đến và đi đâu: mọi kẻ sinh bởi Thần Linh cũng vậy"
+   },
+   "luan_de": "Thánh Thần hành động ngoài tầm kiểm soát của ta; việc của ta là mở lòng, cộng tác và nhận ra Người qua hoa trái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thấy gió, chỉ thấy dấu của gió",
+     "giai_thich": "Hoạt động của Thánh Thần vô hình nhưng để lại hiệu quả nơi đời người. Đừng vì không thấy mà chối là không có.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Gió muốn thổi đâu thì thổi, ông nghe tiếng gió, nhưng chẳng biết gió từ đâu đến và đi đâu: mọi kẻ sinh bởi Thần Linh cũng vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/006.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "Người ta không thấy gió, chỉ thấy được hiệu quả của gió. Gió lại không lệ thuộc con người.",
+       "sha256": "eb51ee62effabeea7a6e0fa0a52c5c73fa89a53d144513a26927c28d9b793085",
+       "bam_dong": "ca1a5618b36f18353b8382f53fc2b1253f900a15"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/035.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "sự hoạt động của Chúa Thánh Thần trong con người chúng ta dường như là một sự bí ẩn mà lắm lúc chúng ta không thể thấu hiểu và nắm bắt tường tận được.",
+       "sha256": "a863717ab53156204ca5f910d17056d57c86271294b3acf8dc9bfd00634f1c0e",
+       "bam_dong": "2c87a2bfbc3dff71f07e8c51f2e331bae31b2162"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người biến đổi từng bước, không máy móc",
+     "giai_thich": "Đời mới lớn dần trong sự gắn bó với Đức Kitô. Ơn ấy đòi ta kiên nhẫn để Người uốn nắn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Sự gì sinh bởi huyết nhục, thì là huyết nhục; và sự gì sinh bởi Thần Linh, thì là thần linh."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thần Khí sẽ từng bước biến hình cho cuộc sống chúng ta và củng cố cho sự gắn bó của chúng ta với Chúa Kitô.",
+       "sha256": "1bfa5920b26938375b94083a28a535840fafb024edeba06b38c99b4b9a175d12",
+       "bam_dong": "ec5344453bb954d35084eee8af232b9a6a5f0cb9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/002.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Thần Khí đang đến đe đổi mới cuộc đời chúng ta, nhưng ta có cộng tác tích cực với Thần Khí hay không lại là chuyện khác.",
+       "sha256": "d0fa31efe420f94835dd8e8a40c407eaa8d8ede4e18299a2ff2d90ca6bbd2dcf",
+       "bam_dong": "40defbae09d8df5f2d2e423f87dc1c5546a94756"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bỏ đời sống mặt tiền",
+     "giai_thich": "Khi quy mọi sự về mình, ta lo vẻ ngoài và thành tích mà bên trong trống rỗng. Thần Khí kéo ta về việc xây đền thờ trong tâm hồn.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Sự gì sinh bởi huyết nhục, thì là huyết nhục; và sự gì sinh bởi Thần Linh, thì là thần linh."
+      },
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Gió muốn thổi đâu thì thổi, ông nghe tiếng gió, nhưng chẳng biết gió từ đâu đến và đi đâu: mọi kẻ sinh bởi Thần Linh cũng vậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/035.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "dễ bị lôi cuốn vào đời sống “mặt tiền” chỉ lo bề ngoài, lo tô đẹp mình, lo tìm cách cho mọi người ca ngợi mình, lo cho những thành tích, lo tổ chức thật oách, thật kêu mà tất cả bên trong chỉ là trống rỗng.",
+       "sha256": "a863717ab53156204ca5f910d17056d57c86271294b3acf8dc9bfd00634f1c0e",
+       "bam_dong": "c8bb5602333ee7b7f7fc59c525f7ca7d0a8d91c8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Giáo xứ dễ bận rộn tổ chức mà quên cầu xin Thánh Thần.",
+   "su_diep": "Mở cửa cho Thánh Thần và đừng đòi Người theo kế hoạch của mình.",
+   "ap_dung": [
+    "Mỗi sáng đọc kinh Chúa Thánh Thần.",
+    "Lắng nghe lương tâm trước một quyết định.",
+    "Làm một việc tốt âm thầm không cho ai biết."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nicôđêmô và can đảm bắt đầu lại",
+   "chu_de": "Khiêm tốn tìm Chúa dù còn đêm tối",
+   "loi_chua_nen": {
+    "ref": "Ga 3, 1-8",
+    "doan": "gospel",
+    "nam": null,
+    "trich": "Ông đến thăm Chúa Giê-su ban đêm và thưa rằng: “Lạy Thầy, chúng tôi nhận biết Thầy là một vị tôn sư Thiên Chúa ủy phái đến."
+   },
+   "luan_de": "Chúa đón người tìm đến trong e dè và dẫn họ đi xa hơn hiểu biết sẵn có, nếu họ chịu trở nên bé nhỏ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sau địa vị vẫn là một khao khát",
+     "giai_thich": "Người học thức và thành đạt vẫn đi tìm ý nghĩa sau cùng. Cơn khát ấy là cửa để Chúa bước vào.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Ông đến thăm Chúa Giê-su ban đêm và thưa rằng: “Lạy Thầy, chúng tôi nhận biết Thầy là một vị tôn sư Thiên Chúa ủy phái đến."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/061.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "khao khát sâu xa nơi tâm hồn ông về ý nghĩa cuối cùng của cuộc đời, và về chính Thiên Chúa.",
+       "sha256": "9800631b3b69e68469224297323d97166e69d9bd3faff844664951c9e6c29aac",
+       "bam_dong": "2efc37bfbe0294e8409e8c5bc5ef3982009cc6a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/002.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Việc ông Nicôđêmô đến ban đêm cho thấy ông rất dè dặt, sợ những người Pharisiêu khác biết.",
+       "sha256": "d0fa31efe420f94835dd8e8a40c407eaa8d8ede4e18299a2ff2d90ca6bbd2dcf",
+       "bam_dong": "c512e7b69d3a1df3df3bb7e89f6b87ed7227ab8a"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiểu biết có thể thành rào cản",
+     "giai_thich": "Muốn nắm hết mọi sự thì chưa sẵn sàng đón mầu nhiệm. Đơn sơ và dễ dạy mở đường cho ơn mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "Một người đã già, làm sao có thể tái sinh?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/061.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "muốn hiểu biết mọi sự, cho nên Nicôđêmô chưa được chuẩn bị để đón nhận mầu nhiệm.",
+       "sha256": "9800631b3b69e68469224297323d97166e69d9bd3faff844664951c9e6c29aac",
+       "bam_dong": "b664ed6b5cd54d53eee3083a46a2e7c4ea812881"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/006.md",
+       "dong": [
+        99,
+        99
+       ],
+       "trich": "chúng ta phải có tâm hồn siêu thoát, trở nên như trẻ bé: đơn sơ, dễ dạy và khiêm nhường.",
+       "sha256": "eb51ee62effabeea7a6e0fa0a52c5c73fa89a53d144513a26927c28d9b793085",
+       "bam_dong": "56c9d2e4def30af7b5ac01d5072b076920d4b467"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa kiên nhẫn giải thích lại",
+     "giai_thich": "Khi ông chưa hiểu, Người không nản mà nói rõ hơn. Ai dạy đức tin cho con cháu cũng cần sự kiên trì ấy.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 3, 1-8",
+       "doan": "gospel",
+       "nam": null,
+       "trich": "nếu không tái sinh bởi nước và Thánh Thần, thì không ai được vào nước Thiên Chúa."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/006.md",
+       "dong": [
+        69,
+        69
+       ],
+       "trich": "Chúa nhiệt tình giảng dạy, nhưng khi thấy Nicôđêmô không hiểu và tỏ ra nghi ngờ mình ... Người không thất vọng và tự ái, nhưng nhẫn nại và kiên trì giải thích.",
+       "sha256": "eb51ee62effabeea7a6e0fa0a52c5c73fa89a53d144513a26927c28d9b793085",
+       "bam_dong": "8f506d66c2b9a692b206d8c564f1a71a611eaab6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/016.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức tin không phải là tột đỉnh của suy luận, cũng không phải thần hứng chóng qua, nhưng là sự tìm tòi, phấn đấu chân thành lâu dài mà một người phải chấp nhận luôn luôn khởi sự lại tất cả.",
+       "sha256": "66e951e543837ed194a90b20703c905f5d1f6716ed7bb7475414526291552cda",
+       "bam_dong": "8d6cecc08a15d18d44e4f0e9e4cffab10d5fb668"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Có người lâu năm xa nhà thờ, muốn trở lại nhưng ngại người khác nhìn.",
+   "su_diep": "Cứ đến với Chúa dù đang là ban đêm; Người cho bạn khởi sự lại.",
+   "ap_dung": [
+    "Dành một giờ yên tĩnh buổi tối nói chuyện với Chúa.",
+    "Hỏi một người hiểu đạo về điều mình chưa rõ.",
+    "Đón tiếp người trở lại mà không soi mói."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Cầu nguyện rồi mạnh dạn lên tiếng",
+   "chu_de": "Cộng đoàn bị đe doạ được đầy Thánh Thần",
+   "loi_chua_nen": {
+    "ref": "Cv 4, 23-31",
+    "doan": "firstReading",
+    "nam": null,
+    "trich": "Khi họ cầu nguyện xong, thì nơi họ đang tập họp liền chuyển động, mọi người được tràn đầy Thánh Thần và tin tưởng rao giảng lời Thiên Chúa."
+   },
+   "luan_de": "Trước đe doạ, Hội Thánh không xin được yên thân mà xin được can đảm, và Thánh Thần đáp lời.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Phản ứng đầu tiên là cầu nguyện",
+     "giai_thich": "Nghe tin bị cấm đoán, họ cùng đặt biến cố dưới ánh Lời Chúa. Cộng đoàn mạnh vì biết quay về với Chúa trước khi tính toán.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4, 23-31",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "họ đồng thanh cất tiếng nguyện cùng Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/067.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Phản ứng đầu tiên của “cộng đoàn huynh đệ” này là cầu nguyện.",
+       "sha256": "02c28aca6db47a43f93589d0937372810d7d282570656931fc0d419ef9b04238",
+       "bam_dong": "0d8d5ccdae33a5948f8a8111965da9d3d4b2a2dd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/067.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Biến cố họ sống được đem ra đối chất với lời này.",
+       "sha256": "02c28aca6db47a43f93589d0937372810d7d282570656931fc0d419ef9b04238",
+       "bam_dong": "7d8237982b07e016b0f15911fd46d7798245f41e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ơn can đảm đổi người run sợ",
+     "giai_thich": "Phêrô mới đó còn sợ, nay vững vàng làm chứng. Đó không do tài riêng nhưng do Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4, 23-31",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "xin ban cho các tôi tớ Chúa được đầy lòng tin tưởng rao giảng lời Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/067.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Mới chỉ ít ngày trước, ông Phêrô đã run sợ trước mặt các đầy tớ của thượng tế. Và giờ đây, ông đầy lòng tin tưởng.",
+       "sha256": "02c28aca6db47a43f93589d0937372810d7d282570656931fc0d419ef9b04238",
+       "bam_dong": "a77edd72f3aeb070ed237f2fd3a6d55f10197eb8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/035.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "để từ một kẻ nhút nhát, từ tâm trạng của một ngày nào là sợ người Do Thái, thì hôm nay, nhờ Thánh Thần các ngài đã can đảm làm chứng cho Chúa Kitô",
+       "sha256": "a863717ab53156204ca5f910d17056d57c86271294b3acf8dc9bfd00634f1c0e",
+       "bam_dong": "68d0d85c7bf4ef4689578f35ec5c4fe5b44f7a2c"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ lời kinh sang việc loan báo",
+     "giai_thich": "Nơi họ không có xung đột giữa chiêm niệm và hoạt động. Việc tông đồ chảy ra từ cầu nguyện.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 4, 23-31",
+       "doan": "firstReading",
+       "nam": null,
+       "trich": "Khi họ cầu nguyện xong, thì nơi họ đang tập họp liền chuyển động, mọi người được tràn đầy Thánh Thần và tin tưởng rao giảng lời Thiên Chúa."
+      },
+      {
+       "ref": "Tv 2, 1-3. 4-6. 7-9",
+       "doan": "psalms",
+       "nam": null,
+       "trich": "Phúc cho tất cả những ai tin tưởng nơi Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/067.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Họ đi qua không có gián đoạn từ kinh nguyện đến việc loan báo Tin Mừng.",
+       "sha256": "02c28aca6db47a43f93589d0937372810d7d282570656931fc0d419ef9b04238",
+       "bam_dong": "403a3a8ec6b8c6d1372115abbd411cb465542324"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4021/035.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Mỗi chúng ta qua bí tích Rửa tội và Thêm sức đã lãnh nhận ơn Chúa Thánh Thần, và mặc dù chỉ lãnh được một lần duy nhất, nhưng không vì thế mà chúng ta tự mãn với ơn Chúa Thánh Thần là đầy đủ, mà chúng ta phải biết làm mới lại, biết để cho Chúa Thánh Thần tác tạo và biến đổi chúng ta luôn mãi.",
+       "sha256": "a863717ab53156204ca5f910d17056d57c86271294b3acf8dc9bfd00634f1c0e",
+       "bam_dong": "5ec095f83dfdc26dbc76956a69fe33437bacb6d8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nơi làm việc, trường học, ta thường ngại để người khác biết mình có đạo.",
+   "su_diep": "Đừng chỉ xin hết khó; hãy xin được can đảm.",
+   "ap_dung": [
+    "Cầu nguyện chung trước một việc khó trong gia đình.",
+    "Làm dấu Thánh Giá trước bữa ăn nơi công cộng.",
+    "Cầu cho các Kitô hữu đang bị bách hại."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4021/loi-chua.json",
+  "sha256": "e12cf8e8776f5ad8b9bf994842a34be9a9d358420f4399a740ddc09a9f8559bc",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 30,
+  "so_doc_lap": 27,
+  "van_tay": "56d170799d9fa131cf107e722d7e8f279518a0bc6ce4022d6f7fe8ed0c72918d"
+ },
+ "van_tay_nguon": "2de22f399fb002358a68da58b5f2f557008f0f6c1110872091176f1f2862d65f",
+ "ghi_luc": "2026-12-27T02:03:35.080Z"
+}

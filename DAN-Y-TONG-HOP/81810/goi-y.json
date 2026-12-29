@@ -1,0 +1,466 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "81810",
+ "celebrationCode": "81810",
+ "ten_le": "Thánh Luca, tác giả sách Tin Mừng",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-21",
+  "ghi_chu": "Biên soạn từ 2 bài giảng của thư mục. Chuyện kể và giai thoại không dùng làm nguồn."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "81810/002.md",
+   "dong": [
+    13,
+    19
+   ],
+   "ly_do": "Giai thoại mở đầu, không dùng làm nguồn"
+  },
+  {
+   "duong_dan": "81810/003.md",
+   "dong": [
+    38,
+    45
+   ],
+   "ly_do": "Các chuyện kể và lời nguyện kèm, không dùng làm nguồn"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Được sai đi: mọi tín hữu cùng làm thợ gặt",
+   "chu_de": "Chúa sai bảy mươi hai người từng đôi đi trước; việc loan Tin Mừng là của mọi tín hữu và bắt đầu bằng lời cầu xin.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,2",
+    "doan": "gospel",
+    "trich": "Lúa chín đầy đồng mà thợ gặt thì ít; vậy các con hãy xin chủ ruộng sai thợ đến gặt lúa của Người"
+   },
+   "luan_de": "Luca nhấn mạnh Chúa sai không riêng nhóm Mười Hai mà cả đoàn môn đệ; sứ mạng ấy là của cộng đoàn và là ơn của Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không riêng các tông đồ",
+     "giai_thich": "Con số bảy mươi hai là số các dân trên đất: mọi người đều được sai đi rao giảng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,1",
+       "doan": "gospel",
+       "trich": "Chúa chọn thêm bảy mươi hai người nữa và sai các ông cứ từng hai người đi trước Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "tất cả mọi người đều được Chúa Giêsu sai đi rao giảng Tin Mừng",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "7e3f21e76ffa1cc81311e1f6596d46f687ddcded"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sứ mạng của cộng đoàn",
+     "giai_thich": "Đi từng nhóm hai người nói rằng loan Tin Mừng không phải việc của cá nhân riêng lẻ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Việc loan Tin mừng không phải là việc của một cá nhân riêng lẻ, mà là việc của cộng đoàn",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "167087a34e551fe104ce31ea721f4d046f4606db"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Xin chủ mùa gặt sai thợ",
+     "giai_thich": "Việc đầu tiên là cầu xin, vì nhận ai vào Nước Chúa là quyền và ân của Ngài.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,2",
+       "doan": "gospel",
+       "trich": "Lúa chín đầy đồng mà thợ gặt thì ít; vậy các con hãy xin chủ ruộng sai thợ đến gặt lúa của Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Thiên Chúa là chủ mùa gặt, nhận ai vào Nước Thiên Chúa là quyền của Ngài và là ơn của Ngài",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "e0f473f56e12c4db63af1fd23dbab46ce43d3507"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bổn phận của mọi tín hữu",
+     "giai_thich": "Truyền giáo là bổn phận của tất cả, không trừ ai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Truyền giáo là bổn phận của tất cả mọi tín hữu không trừ ai",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "7704ae7faeb459c07bc5840b991fbdcb34bb7879"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,1-2.",
+   "su_diep": "Bạn được sai, và được cầu xin cho người khác cũng được sai.",
+   "ap_dung": [
+    "Cầu nguyện cho ơn gọi và người làm việc Tin Mừng.",
+    "Cùng một người khác làm một việc phục vụ."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Bình an cho nhà này”",
+   "chu_de": "Người được sai mang bình an của Chúa vào từng nhà; nếu có con cái sự bình an thì lời chúc đậu lại.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,5-6",
+    "doan": "gospel",
+    "trich": "Nếu ở đấy có con cái sự bình an, thì sự bình an của các con sẽ đến trên người ấy"
+   },
+   "luan_de": "Bình an của Đức Kitô là hòa với Thiên Chúa, với người khác và với chính mình; ta hưởng nó trong thánh lễ rồi mang đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bình an theo nghĩa tôn giáo",
+     "giai_thich": "Kinh Thánh dùng “bình an” để chỉ liên hệ giữa Thiên Chúa và con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,5-6",
+       "doan": "gospel",
+       "trich": "Nếu ở đấy có con cái sự bình an, thì sự bình an của các con sẽ đến trên người ấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/002.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "để chỉ một sự liên hệ giữa Thiên Chúa và chúng ta",
+       "sha256": "d4d18b688e42b7f20c98dd4b777832889f97fef33344e0509f68645a2af309d8",
+       "bam_dong": "5131174bf9244f71ca7b5c3bdf83aa02145330ce"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "An hòa ba chiều",
+     "giai_thich": "Bình an của Đức Kitô là mọi người an hòa với Chúa, với người xung quanh và với chính mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/002.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "mọi người được an hòa với Thiên Chúa, với những người chung quanh và với chính mình",
+       "sha256": "d4d18b688e42b7f20c98dd4b777832889f97fef33344e0509f68645a2af309d8",
+       "bam_dong": "66dda9efca7d04f3b8660f97a12d1164cbaa8c5b"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Có bình an mới ban được bình an",
+     "giai_thich": "Người rao giảng phải có bình an trong mình rồi mới ban lại cho người khác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Họ phải có bình an trong mình và sau đó đem bình an ấy ban lại cho người khác",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "d102f8c39b4929bd5275d16cec0a68d0513d6abb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hưởng bình an trong thánh lễ",
+     "giai_thich": "Giữa bão tố thế giới, thánh lễ cho ta hưởng bình an của Đức Kitô.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/002.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "chúng ta được vui hưởng sự bình an của Đức Kitô",
+       "sha256": "d4d18b688e42b7f20c98dd4b777832889f97fef33344e0509f68645a2af309d8",
+       "bam_dong": "daf606da2089fdf9a90b0d4b596d763e7eaad00e"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không ở lại trong tâm bão",
+     "giai_thich": "Sau thánh lễ, Chúa muốn ta dấn thân vào giông tố và chia sẻ bình an.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/002.md",
+       "dong": [
+        49,
+        49
+       ],
+       "trich": "Chúa muốn cho chúng ta dấn thân vào trong giông tố, chia sẻ sự bình an của Chúa",
+       "sha256": "d4d18b688e42b7f20c98dd4b777832889f97fef33344e0509f68645a2af309d8",
+       "bam_dong": "707e47185f0acec48053d487b4732387feb578da"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,5-6.",
+   "su_diep": "Nhận bình an để trao bình an.",
+   "ap_dung": [
+    "Chúc bình an và thật lòng cầu cho một người đang bất hòa với mình.",
+    "Mang bình an sau thánh lễ vào gia đình."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Nghèo và nhẹ bước trên đường sai đi",
+   "chu_de": "Không túi tiền, bao bị, giày dép: điều người môn đệ cần là ơn Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 10,4",
+    "doan": "gospel",
+    "trich": "Các con đừng mang theo túi tiền, bao bị, giày dép"
+   },
+   "luan_de": "Người được sai không dựa vào phương tiện hay tiện nghi, nhưng vào Chúa, và việc chính là xoa dịu đau khổ của người khác.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cần ơn Chúa hơn phương tiện",
+     "giai_thich": "Điều người truyền giáo cần hơn cả là ơn Chúa chứ không phải phương tiện vật chất.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 10,4",
+       "doan": "gospel",
+       "trich": "Các con đừng mang theo túi tiền, bao bị, giày dép"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "cái họ cần có hơn là ơn Chúa chứ không phải là những phương tiện vật chất",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "b237c04e3237caef5169b89be515c863a3cfc60b"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tinh thần nghèo",
+     "giai_thich": "Người truyền giáo không trang bị nhiều, không so đo nơi ăn chốn ở.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Người truyền giáo phải có tinh thần nghèo",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "1d6986a8f4f82d92a62224d2eea89aed4cf2ba96"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tiện nghi không phải điều quan trọng",
+     "giai_thich": "Điều quan trọng là loan báo Nước Chúa, không phải tiện nghi hay cách người ta tiếp mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Điều quan trọng là loan báo Tin mừng Nước Thiên Chúa chứ không phải tiện nghi cho mình",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "a646c4aa3e51deff842ee36a85e99fdfa71aee92"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Việc chính là chữa lành",
+     "giai_thich": "Chữa lành bệnh nhân là làm giảm đau khổ tinh thần và vật chất.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "làm giảm bớt đi những đau khổ tinh thần và vật chất của người ta",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "3520a28e45c8b43ea741ec5cf9b0e9a8e1dde962"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng Lc 10,4.",
+   "su_diep": "Đi nhẹ để mang được Chúa.",
+   "ap_dung": [
+    "Bỏ bớt một thứ mình cứ phải mang theo.",
+    "Làm bớt một nỗi đau của một người gần mình."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Thánh Luca: nhân từ và người đồng hành",
+   "chu_de": "Luca ở bên Phaolô trong những ngày cuối, và viết Tin Mừng nhấn mạnh lòng nhân từ của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "2 Tm 4,11",
+    "doan": "firstReading",
+    "trich": "Chỉ còn một mình Luca ở với cha"
+   },
+   "luan_de": "Thánh sử vừa là người đồng hành trung thành, vừa là người cho thấy Chúa nhân từ với người nghèo và tội nhân.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lương y bên cạnh Phaolô",
+     "giai_thich": "Luca được nhắc là lương y và người đi theo Phaolô.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Tm 4,11",
+       "doan": "firstReading",
+       "trich": "Chỉ còn một mình Luca ở với cha"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Theo Cl 4,14 ngài là lương y",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "330367430d0876f8216ce4ddf5ba33790df701e8"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tin Mừng của lòng nhân từ",
+     "giai_thich": "Luca nhấn mạnh lòng nhân từ của Chúa và tình yêu của Chúa Giêsu đối với người nghèo và tội nhân.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Ngài nhấn mạnh đến lòng nhân từ của Thiên Chúa và tình yêu của Chúa Giêsu đối với người nghèo và tội nhân",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "5137e2c73dfbfaade05d191e03abc194ad7aba5a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nhân chứng đồng hành",
+     "giai_thich": "Luca ghi lại như nhân chứng vì Phaolô đem ngài theo trong các cuộc truyền giáo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "81810/003.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "ngài ghi lại như nhân chứng, chỉ vì thánh Phaolô đã đem ngài theo",
+       "sha256": "c64e7a2f65d9a72daf9353323d0a3215a4668dd7bc2ae03b4d135de960c4fef5",
+       "bam_dong": "5570aaa928bd0afc07a83a336ec220b7aa5cbdfd"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I 2 Tm 4,9-17a.",
+   "su_diep": "Ở lại bên người cần mình.",
+   "ap_dung": [
+    "Đồng hành với một người đang cô đơn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/81810/loi-chua.json",
+  "sha256": "98b8d48c52822ea5f5f8f4e13e1cbae2aa301bb82ff0f5ab6c4105a6d3d1ccf0",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 2,
+  "so_doc_lap": 2,
+  "van_tay": "1e94c6f2d265bc1979deb4d74717bc37c744aa5e74caadeec82ed81afdb0c0de"
+ },
+ "van_tay_nguon": "528864f039acf1d0e1c98983a111ba83f4cbb1fc201dda47bd581ff691709f48",
+ "ghi_luc": "2026-12-20T23:58:46.416Z"
+}

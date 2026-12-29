@@ -1,0 +1,523 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "80312",
+ "celebrationCode": "80312",
+ "ten_le": "Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12)",
+ "loai_ngay": "le-thanh",
+ "chu_ky": [
+  null
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-opus-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-02",
+  "ghi_chu": "Biên soạn từ 4/4 bài của thư mục (3 bài độc lập; 004 trùng 98% với 003) và bộ bài đọc riêng của lễ (saintsReading 80312). Các bài nguồn có vài dữ kiện lịch sử không khớp nhau (năm thụ phong, giáo hoàng phong thánh) nên không dùng các chi tiết ấy."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "80312/004.md",
+   "ly_do": "Trùng 98% với 80312/003.md (bản chính)"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Anh em hãy đi”: lệnh truyền cuối cùng và người đã đi đến tận cùng",
+   "chu_de": "Lệnh truyền giáo của Đấng Phục Sinh không phải là một công tác của con người, mà là cuộc Vượt Qua của Đức Kitô tiếp tục nơi những ai được sai đi; Thánh Phanxicô Xaviê là chứng tá sống động của điều ấy.",
+   "loi_chua_nen": {
+    "ref": "Mc 16,15",
+    "doan": "gospel",
+    "trich": "Anh em hãy đi khắp tứ phương thiên hạ, loan báo Tin mừng cho mọi loài thọ tạo"
+   },
+   "luan_de": "Tin Mừng hôm nay là lời cuối cùng của Đức Giêsu trước khi lên trời: một mệnh lệnh và một lời hứa. Phanxicô Xaviê đã sống đúng đoạn Tin Mừng ấy. Thánh Thể chúng ta cử hành là nguồn của mọi cuộc ra đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mệnh lệnh của Đấng Phục Sinh và lời hứa đồng hành",
+     "giai_thich": "Đoạn Mc 16 ghi lại chỉ thị cuối cùng trước khi Chúa lên trời. Người không chỉ sai đi mà còn hứa “cùng hoạt động” với các sứ giả. Các dấu lạ là bảo đảm Chúa trợ giúp họ chiến thắng mọi thế lực gian tà, chứ không phải để phô trương.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 16,20",
+       "doan": "gospel",
+       "trich": "Còn các Tông đồ thì ra đi rao giảng khắp nơi, có Chúa cùng hoạt động với các ông"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        23,
+        25
+       ],
+       "trich": "ghi lại chỉ thị cuối cùng của Chúa Giêsu trước khi lên trời",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "7a0ed26efc055e4c84679f37e19b735a629f84bd"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "là bảo đảm có Chúa Giêsu trợ giúp các ông để chiến thắng mọi thế lực gian tà",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "e2548d38f04dd4fe4b1b75120750dcfcfcbb4a8c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phanxicô Xaviê: người thực hiện đúng Tin Mừng hôm nay",
+     "giai_thich": "Hội Thánh đặt ngài làm bổn mạng các xứ truyền giáo vì đời ngài là lời chú giải sống cho Mc 16. Trong mười năm, ngài đi cả trăm ngàn cây số, từ Goa đến Nhật Bản, và chính ngài nói mình thấy lại “phép lạ thời Giáo hội sơ khai”.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Ngài là người thực hiện đúng đoạn Tin Mừng hôm nay.",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "64a5f1df4ce82d9e62ca459bf6fd749d6e2215a5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Mọi ngày tôi đều thấy tái diễn những phép lạ thời Giáo hội sơ khai",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "bf906a98577143d19cb8ccc2045b911c33ad3404"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Truyền giáo là loan báo Mầu nhiệm Vượt Qua",
+     "giai_thich": "Kim Chỉ Nam xin đọc các bài đọc dưới ánh sáng cái chết và sự phục sinh của Chúa. Lệnh “hãy đi” được ban sau Phục Sinh, ngay trước khi Chúa lên trời: điều được loan báo là chính Đức Kitô đã chết và sống lại. Phanxicô chết trong cô đơn trên một hòn đảo trước cửa ngõ Trung Hoa, như hạt giống gieo vào lòng đất.",
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "ngài ngã bệnh và qua đời trong một chòi tranh chỉ có anh thanh niên trẻ thông dịch viên bên cạnh",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "157489a0277a8f707db8408f70563ff0b117b152"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ bàn thờ ra đi",
+     "giai_thich": "Lời hứa ở câu Alleluia, “Ta ở với các con mọi ngày”, được thực hiện cách đặc biệt trong Thánh Thể. Được Thánh Thể biến đổi, cộng đoàn cộng tác với Thiên Chúa, Đấng muốn muôn dân đến với Người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 28,20 (Alleluia)",
+       "doan": "alleluia",
+       "trich": "Ta ở với các con mọi ngày cho đến tận thế"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "kim-chi-nam",
+       "so": "14",
+       "trich": "suggests how the members of the community, transformed by the Eucharist, can carry the Gospel into the world in their daily lives"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Phần chúng ta, hãy cộng tác với Người : hãy đi đến muôn dân rao giảng Tin Mừng cho họ.",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "11565107974105f6ec620350ee426315fad579d3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lễ có bài đọc riêng (Kim Chỉ Nam §153: phải dùng). 1 Cr 9 cho thấy tâm hồn người tông đồ được sai đi theo lệnh truyền Mc 16; Đáp ca “Hãy tường thuật phép lạ Chúa giữa muôn dân” nối hai bài. Không có mục Phụ lục I cho lễ này.",
+   "su_diep": "Đấng sai đi cũng là Đấng cùng đi; ai đã gặp Đức Kitô Phục Sinh thì không thể giữ Tin Mừng cho riêng mình.",
+   "ap_dung": [
+    "Cầu nguyện và hy sinh cho các nhà truyền giáo, nhất là ở những nơi Tin Mừng còn mới mẻ.",
+    "Tuần này, nói về Chúa cho một người cụ thể trong gia đình hay nơi làm việc."
+   ],
+   "duyet": {
+    "ghi_chu": "Không có mục Phụ lục I cho lễ này; gợi ý theo nguyên tắc chung của Kim Chỉ Nam (§12, §14, §153), KHÔNG phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Được cả thế gian mà mất sự sống thì ích gì?",
+   "chu_de": "Một giáo sư trẻ đầy tham vọng được biến đổi nhờ một câu Tin Mừng và một người bạn kiên nhẫn; từ bỏ đã làm cho ngài tự do để loan báo Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 9,19",
+    "doan": "firstReading",
+    "trich": "Phải, tôi là một người tự do, không lệ thuộc vào ai, nhưng tôi đã trở thành nô lệ của mọi người, hầu chinh phục thêm được nhiều người."
+   },
+   "luan_de": "Phanxicô không sinh ra là thánh: ngài mơ danh vọng và chế nhạo đời nghèo của bạn. Lời Chúa được nhắc đi nhắc lại đã mở mắt ngài. Tự do thật không phải là giữ mọi thứ cho mình, mà là trở nên “nô lệ của mọi người” vì Tin Mừng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một người trẻ thành đạt và đầy tham vọng",
+     "giai_thich": "Từ học trò mẫn cán, Phanxicô trở thành giáo sư triết học ở Paris. Thành công làm ngài tham vọng, đến mức khinh bỉ đời sống nghèo tự nguyện mà Inhaxiô đề nghị.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Thành công làm cho Ngài thành con người tham vọng.",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "5d8df79b14b5368cf602761cd56045658cf27791"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một câu Tin Mừng và một người bạn kiên nhẫn",
+     "giai_thich": "Inhaxiô vui vẻ chịu những lời châm biếm và chỉ lặp lại câu hỏi của Đức Kitô. Phanxicô không đổi ngay; chính sự liên lỉ của người bạn đã chiếm được ngài cho Đức Kitô. Ơn hoán cải thường đi qua một người bạn biết kiên nhẫn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mt 16,26",
+       "qua": {
+        "duong_dan": "80312/001.md",
+        "dong": [
+         11,
+         11
+        ]
+       }
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Lời lãi cả thế gian mà mất linh hồn nào ích lợi gì",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "961e06e1a8bbb7b58540783e3255cfc1a8f06dbe"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/001.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "nhờ ở người bạn tốt, là Ignatius Loyola, đã liên lỉ thuyết phục và sau cùng đã chiếm được người thanh niên ấy cho Đức Kitô",
+       "sha256": "d313134cfab859ba116f3759e6dda84f6bc055ba167c475671e9ee95f96512d2",
+       "bam_dong": "706fdb0d3602f7ce14d6a6dba3dd3aa40e8db362"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thấy cái hư không và chọn của cải vĩnh cửu",
+     "giai_thich": "Hoán cải là đổi hướng nhìn: điều trước kia hấp dẫn nay thành mây khói, và chỉ còn một mối bận tâm là phần rỗi các linh hồn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "PHANXICÔ bắt đầu thấy được cái hư không của những sự cao trọng của thế nhân và hướng vọng tới của cải vĩnh cửu.",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "28451ed10de15ef00319e78c9eba5f35f2a01881"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Từ bỏ để được tự do",
+     "giai_thich": "Chính nhờ hy sinh, từ bỏ những gì của riêng mình mà Phanxicô có tự do đem Tin Mừng đến cho người khác. Đó là điều Phaolô nói: người tự do trở nên nô lệ của mọi người.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 9,19",
+       "doan": "firstReading",
+       "trich": "Phải, tôi là một người tự do, không lệ thuộc vào ai"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/001.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Chính nhờ sự hy sinh, từ bỏ tất cả những gì của riêng mình, mà Thánh Phanxicô Xaviê mới có tự do để đem Tin Mừng đến cho người khác.",
+       "sha256": "d313134cfab859ba116f3759e6dda84f6bc055ba167c475671e9ee95f96512d2",
+       "bam_dong": "f0f8b2d752c73a787aa1c7fb81b0f3b1631f5e1e"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Câu hỏi “được cả thế gian mà mất sự sống” (Mt 16,26) không thuộc bộ bài đọc; các bài nguồn 001 và 002 nêu như lời đã biến đổi thánh nhân. Bài đọc I (1 Cr 9,19) cho thấy hoa trái của cuộc hoán cải: tự do để phục vụ.",
+   "su_diep": "Điều ta bám giữ có thể là điều ngăn ta tự do; điều ta từ bỏ vì Chúa trở thành chỗ cho Tin Mừng đi qua.",
+   "ap_dung": [
+    "Tự hỏi: tham vọng nào đang chiếm chỗ của Chúa trong đời tôi?",
+    "Kiên nhẫn đồng hành với một người bạn đang xa Chúa, như Inhaxiô với Phanxicô."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "“Còn nữa, lạy Chúa, còn nữa”: lửa nhiệt thành cứu các linh hồn",
+   "chu_de": "Nhiệt tâm truyền giáo của Thánh Phanxicô Xaviê là tình yêu không biết dừng, sống nghèo giữa người nghèo và trở nên tất cả cho mọi người.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 9,22",
+    "doan": "firstReading",
+    "trich": "Tôi đã trở nên tất cả cho mọi người, để bằng mọi cách cứu được một số người."
+   },
+   "luan_de": "“Khốn thân tôi nếu tôi không rao giảng Tin mừng” của Phaolô trở thành tiếng kêu “còn nữa” của Phanxicô. Nhiệt tâm ấy không ồn ào: ngài săn sóc bệnh nhân, học tiếng mới, rung chuông gọi trẻ em, và kêu gọi người khác cùng ra đi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Một sự cần thiết bắt buộc",
+     "giai_thich": "Với Phanxicô, rao giảng không phải lý do để tự hào mà là điều không thể không làm. Ngài ước được chịu khổ hơn nữa vì vinh danh Đức Kitô.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 9,16",
+       "doan": "firstReading",
+       "trich": "Khốn thân tôi nếu tôi không rao giảng Tin mừng."
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Còn nữa, lạy Chúa, còn nữa",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "efade64f636c3cf2b315db19eeca277f831b6177"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Tôi sẽ chịu khổ gấp ngàn lần để cứu lấy một linh hồn thôi",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "78eaa77f5a60fad03095f235cf14e2496bdf57ae"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Sống nghèo giữa người nghèo",
+     "giai_thich": "Ngài hòa nhập vào dân mình muốn mang Tin Mừng đến, chia sẻ thức ăn với người nghèo, săn sóc người bệnh, người cùi, và dù không có giờ ngủ vẫn tràn ngập niềm vui.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Tôi khấn sống nghèo khó, tôi muốn sống và chết giữa người nghèo",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "993510596fc518b6c4ad29ae82cd0e8f277759e6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/001.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "ngài luôn luôn tràn ngập niềm vui",
+       "sha256": "d313134cfab859ba116f3759e6dda84f6bc055ba167c475671e9ee95f96512d2",
+       "bam_dong": "69f994922f27ab9bb796b45e9621c47d3e7eda80"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trở nên tất cả cho mọi người",
+     "giai_thich": "Ngài học tiếng một cách khó khăn, làm thầy thuốc, thẩm phán, giáo viên; rung chuông gọi trẻ em và nô lệ, và chính các em trở thành nhà truyền giáo cho cha mẹ mình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Rảo qua đường phố, Ngài rung chuông tập họp trẻ em và dân nô lệ lại",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "a0dd4c384d953a3fb6d46ca081792fdfbd459cd7"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thiếu người làm cho họ nên người có đạo",
+     "giai_thich": "Trong thư gửi Thánh I Nhã, ngài muốn kêu lên ở các đại học châu Âu để những người chỉ biết lý thuyết dấn thân vào việc tông đồ. Lời ấy vẫn đặt câu hỏi cho chúng ta hôm nay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "chỉ vì thiếu người làm cho họ nên người có đạo",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "d7adbccb934a2b934f93b2abeab67ae57579ccb6"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Bài đọc I (1 Cr 9,16-19.22-23) là nền cho gợi ý này; Tin Mừng Mc 16 là lệnh truyền mà nhiệt tâm ấy đáp lại.",
+   "su_diep": "Nhiệt tâm truyền giáo không phải là năng lực đặc biệt, mà là tình yêu không chịu dừng lại khi còn có người chưa biết Chúa.",
+   "ap_dung": [
+    "Cầu nguyện cho ơn gọi truyền giáo trong giáo xứ, nhất là nơi người trẻ.",
+    "Làm một việc cụ thể cho người nghèo hay người bệnh trong tuần này."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    null
+   ],
+   "tieu_de": "Dấu lạ đi kèm hôm nay: một đời sống “lạ lùng” theo Tin Mừng",
+   "chu_de": "Ngày nay, dấu lạ xác nhận lời rao giảng là đời sống người Kitô hữu khác lạ trước mắt người đời nhưng đúng với Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "Mc 16,20",
+    "doan": "gospel",
+    "trich": "dùng những dấu lạ kèm theo mà xác nhận lời các ông rao giảng"
+   },
+   "luan_de": "Không phải ai cũng được sai đến Ấn Độ hay Nhật Bản, nhưng ai cũng được sai đi. Dấu lạ thuyết phục nhất không phải là điều phi thường, mà là đức tin và lòng can đảm sống Tin Mừng ngay nơi mình đang sống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu lạ thời nay",
+     "giai_thich": "Bài giảng 003 đọc “những dấu lạ kèm theo” trong bối cảnh hôm nay: một cuộc sống lạ lùng trước mắt người đời nhưng đúng với Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "“những dấu lạ kèm theo” là một cuộc sống “lạ lùng” trước con mắt người đời nhưng đúng với Tin Mừng",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "46eeb0f3e9d4efce145c27dce92252140c4cf824"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Điều đánh động người ta hơn phép lạ",
+     "giai_thich": "Ở Nhật Bản, phép lạ có củng cố lời giảng, nhưng dân chúng bị đánh động nhiều hơn bởi đức tin và lòng can đảm của người đã từ xa đến vì họ. Cộng đoàn ấy đứng vững nhiều thế kỷ dù không có linh mục (theo bài nguồn).",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/002.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "dân chúng bị đánh động nhiều hơn bởi đức tin và lòng can đảm của người ngoại quốc này",
+       "sha256": "5d9f21bb804edf65edb3abcbb5738c6f552adaa1fdfe4801c9ad39e31e7aa294",
+       "bam_dong": "6c1a201b0c1f7ceb3a527aa2d34c6d25987c6c39"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Không ai được miễn",
+     "giai_thich": "Câu chuyện người tín hữu viện cớ người trộm lành để khỏi đến nhà thờ, khỏi nói về Chúa, khỏi truyền giáo nhắc rằng người còn sống thì còn được sai đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "anh ta là một tên trộm đang hấp hối, còn anh là một tên trộm còn sống nhăn",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "cf4a5c19e952b9cfed3c43b2e7e97a692d379175"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Nói về Chúa cho người quanh mình, nói về người quanh mình với Chúa",
+     "giai_thich": "Truyền giáo bắt đầu ngay với những người quanh mình: nói về Chúa cho họ, và mang họ đến với Chúa trong lời cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "80312/003.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Hãy nói về Chúa cho những người quanh bạn nghe ; và hãy nói về những người quanh bạn cho Chúa nghe",
+       "sha256": "bcdb1ebfbdc63bd78756ef4c492ce57660bdef3f1246ad7bc8e0ff6222967e74",
+       "bam_dong": "57558f2840c7c06097667986c45a11bcceaa8f10"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Dựa trên Tin Mừng Mc 16,15-20 (câu 20). Đáp ca “Hãy tường thuật phép lạ Chúa giữa muôn dân” hợp với ý dấu lạ được loan báo.",
+   "su_diep": "Đời sống người Kitô hữu, khi thật sự theo Tin Mừng, chính là dấu lạ Chúa dùng để xác nhận lời rao giảng hôm nay.",
+   "ap_dung": [
+    "Chọn một điều trong tuần này để sống “khác lạ” vì Tin Mừng: tha thứ, chia sẻ, trung thực.",
+    "Mỗi tối, kể tên với Chúa một người quanh mình đang cần Người."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/80312/loi-chua.json",
+  "sha256": "23794e4996fec61b3872b60ec0506e7b2edf87eff3b394d9e0f392f8a0455329",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 4,
+  "so_doc_lap": 3,
+  "van_tay": "6d603c515afe2907388ac566f49393bb50f6675d535564cbee1eece11fb9d20f"
+ },
+ "van_tay_nguon": "5513ae1a9030a27abea5e449857f3d93d2a49c3af20f62b8e4cea72d6ccdfa81",
+ "ghi_luc": "2026-12-02T12:46:01.625Z"
+}

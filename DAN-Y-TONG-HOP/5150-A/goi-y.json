@@ -1,0 +1,593 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5150-A",
+ "celebrationCode": "5150",
+ "ten_le": "Chúa Nhật XV Thường Niên",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "A"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-28",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5150-A/003.md",
+   "ly_do": "Trùng 93% với 071"
+  },
+  {
+   "duong_dan": "5150-A/033.md",
+   "ly_do": "Trùng 99% với 018"
+  },
+  {
+   "duong_dan": "5150-A/053.md",
+   "ly_do": "Trùng 93% với 090"
+  },
+  {
+   "duong_dan": "5150-A/057.md",
+   "ly_do": "Trùng 100% với 013"
+  },
+  {
+   "duong_dan": "5150-A/069.md",
+   "ly_do": "Chỉ lời dẫn lễ và lời nguyện tiếng Anh"
+  },
+  {
+   "duong_dan": "5150-A/075.md",
+   "ly_do": "Nội dung đã có ở 002"
+  },
+  {
+   "duong_dan": "5150-A/076.md",
+   "ly_do": "Trùng 82% với 075"
+  },
+  {
+   "duong_dan": "5150-A/084.md",
+   "ly_do": "Trùng 98% với 072"
+  },
+  {
+   "duong_dan": "5150-A/088.md",
+   "ly_do": "Một câu tiếng Anh, không triển khai"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lời được gieo cho người tự do",
+   "chu_de": "Dụ ngôn mời con người tự do đón nhận, suy niệm và cộng tác, để cùng thụ tạo hướng tới đời mới.",
+   "loi_chua_nen": {
+    "ref": "Mt 13,9",
+    "doan": "gospel",
+    "trich": "Ai có tai thì hãy nghe"
+   },
+   "luan_de": "Chúa nói bằng dụ ngôn không để áp đặt mà để khơi lên lời đáp tự do và có hoa trái.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dụ ngôn mời tìm kiếm",
+     "giai_thich": "Mầu nhiệm Nước Trời không bị áp đặt; người muốn hiểu phải tìm và ước muốn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/073.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Đó là một bí mật chỉ được bày tỏ cho những tấm lòng sẵn sàng lắng nghe.",
+       "sha256": "049fb27e5999fa9286427f81f22f10cd75f5b14f16751cf65c83ec874a65cb18",
+       "bam_dong": "e43b011e3432ae82de283b44c8b18e2009fde58f"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "546",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tự do và trách nhiệm",
+     "giai_thich": "Lời đủ sức đảo lộn đời người nhưng không tự động; Thiên Chúa tôn trọng tự do con người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/093.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "hiệu năng của nó không phải là tự động, máy móc",
+       "sha256": "201fda5a8d80d5cb6ce2446a6a2a562f80dd489c50569836d7b5d730e789b7ba",
+       "bam_dong": "8ddea57afc5dfccb5139cb155bc8fd3b6b47bbf9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1703-1709",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Giữ Lời trong tim",
+     "giai_thich": "Suy niệm là ghi Lời vào lòng và hỏi cách đem áp dụng, kéo dài suốt tuần sau Thánh lễ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/018.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "ghi sâu vào lòng lời ta vừa nghe",
+       "sha256": "679f5cb7e864a9f01a270c477d4bc5a4cf52aff705e5a83ee7b854a4351925ea",
+       "bam_dong": "ac6002c728cfb09e3480f285ecdc0672479c9caf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2707",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng tác với ơn",
+     "giai_thich": "Ta làm phần của mình, còn Thiên Chúa đầy lòng thương xót; hoa trái là ơn được đón nhận và cộng tác.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/086.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Hai phía cần phải cộng tác với nhau",
+       "sha256": "273a7a197c53762a4bbe88ae0b45b5ea73f1171391e12e4b3705c7dbe00cff65",
+       "bam_dong": "5c2920ef8c25a5280855e92ffca4a84d13ae1d66"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2006-2011",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hướng tới thụ tạo mới",
+     "giai_thich": "Hoa trái của Lời không dừng ở đời riêng: con người và thụ tạo cùng được mời vào tự do vinh hiển.",
+     "kinh_thanh": [
+      {
+       "ref": "Rm 8,21",
+       "doan": "secondReading",
+       "trich": "để được thông phần vào sự tự do vinh hiển của con cái Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/086.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "bao gồm luôn cả vũ trụ",
+       "sha256": "273a7a197c53762a4bbe88ae0b45b5ea73f1171391e12e4b3705c7dbe00cff65",
+       "bam_dong": "6b6d94ca6eb3536f6d0654385dca2f3fb8d9abaa"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1046-1047",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 55: Lời không trở lại mà không sinh kết quả; dụ ngôn cho thấy kết quả ấy đi qua sự đón nhận của con người.",
+   "su_diep": "Lời đã gieo; phần đáp trả đang chờ ta.",
+   "ap_dung": [
+    "Chọn một câu Tin Mừng hôm nay để nhớ suốt tuần.",
+    "Dành mười phút mỗi ngày đọc lại và hỏi: áp dụng thế nào?"
+   ],
+   "duyet": {
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Người gieo không tính toán",
+   "chu_de": "Thiên Chúa gieo rộng rãi trên mọi loại đất; môn đệ cũng được mời gieo như thế.",
+   "loi_chua_nen": {
+    "ref": "Mt 13,3",
+    "doan": "gospel",
+    "trich": "có người gieo giống đi gieo lúa"
+   },
+   "luan_de": "Sự “phung phí” của người gieo là tình yêu không loại trừ ai.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lòng quảng đại của Thiên Chúa",
+     "giai_thich": "Chúa biết sẽ có lãng phí mà vẫn vung tay ban phát, không rút lại tình yêu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/007.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ngài vẫn cứ vung tay phân phát thật rộng rãi",
+       "sha256": "5973d931449358d4b124956fd96c2656b3f50955abbcf5fc0d5a2e70be4ed5d0",
+       "bam_dong": "6a7dc8269381abe4ac2ff13621bd07f95cf2f8b3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng chỉ dành hạt cho đất tốt",
+     "giai_thich": "Cám dỗ của người loan báo là phân loại trước ai đáng nghe. Hãy gieo với lòng can đảm và hào phóng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/071.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Hạt giống không chỉ dành riêng cho đất tốt",
+       "sha256": "d0ec4007366420cb64c7230f635b01f3e1beeb7bf8640e4d10f4b5c5e1eb7c96",
+       "bam_dong": "0add5ecd98ff0d51703939275efd92ab855d9321"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Gieo tình yêu",
+     "giai_thich": "Ai cũng là người gieo: gieo yêu thương cả khi không được đáp lại.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/094.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "dù không được đáp trả bằng yêu thương, chúng ta vẫn kiên trì gieo",
+       "sha256": "5e777fb99583f0e3a52007a85c99748f2deed34dc7f1ef788d823ebf21a59155",
+       "bam_dong": "9359db92881cb3de9d782deefa1835cfc534042a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Kết quả ta không thấy hết",
+     "giai_thich": "Một người dạy giáo lý có thể không bao giờ biết điều mình đã gieo; phần còn lại hãy để cho Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/077.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Cụ thọ hơn bạn bè của cụ nên không còn ai biết cụ nữa",
+       "sha256": "f2572810bdff7e50cdb7eea1a8683064b45b5808cad2fbf0088ab154a0dc1c98",
+       "bam_dong": "6307f0e5f883f10ecbd18f0d99fd7983e58d195a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tv 64: Chúa viếng thăm và tưới gội ruộng đất, làm cho đất trở nên phong phú.",
+   "su_diep": "Cứ gieo, vì Thiên Chúa đã gieo cho ta như thế.",
+   "ap_dung": [
+    "Làm một việc tốt cho người mình thấy khó ưa.",
+    "Cám ơn một người đã gieo đức tin cho mình."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Đất lòng tôi là đất nào?",
+   "chu_de": "Vệ đường, sỏi đá, bụi gai và đất tốt đều có thể có trong cùng một người, và đất có thể được dọn.",
+   "loi_chua_nen": {
+    "ref": "Mt 13,8",
+    "doan": "gospel",
+    "trich": "Có hạt rơi xuống đất tốt và sinh hoa kết quả"
+   },
+   "luan_de": "Dụ ngôn không để dán nhãn người khác mà để xét mình và dọn đất.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Bận rộn làm nghẹt",
+     "giai_thich": "Không chỉ điều xấu: cả việc tốt chồng chất cũng có thể đẩy việc cầu nguyện và học Lời Chúa ra ngoài.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/077.md",
+       "dong": [
+        50,
+        50
+       ],
+       "trich": "điều hơi tốt luôn luôn là kẻ thù số một của điều tốt nhất",
+       "sha256": "f2572810bdff7e50cdb7eea1a8683064b45b5808cad2fbf0088ab154a0dc1c98",
+       "bam_dong": "7880b3488f70dce4523ff5e785cc55564a897171"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/073.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Đức tin dần dần xanh xao vì thiếu hơi thở",
+       "sha256": "049fb27e5999fa9286427f81f22f10cd75f5b14f16751cf65c83ec874a65cb18",
+       "bam_dong": "b9b9b53c2dfa4c0a4ce82eb5b260e980ada24744"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người làm vườn kiên nhẫn",
+     "giai_thich": "Đất chưa tốt thì nhổ gai, lượm đá, bền bỉ như Chúa bền bỉ gieo.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/093.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Họ phải cần cù nhỗ đi những cây gai, lượm đi những hòn đá.",
+       "sha256": "201fda5a8d80d5cb6ce2446a6a2a562f80dd489c50569836d7b5d730e789b7ba",
+       "bam_dong": "de70d0af82d413681835a831245faa95b080674e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Một câu thôi mà bền",
+     "giai_thich": "Không cần nhiều: một câu được suy kỹ và sống bền sẽ sinh trái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/072.md",
+       "dong": [
+        82,
+        82
+       ],
+       "trich": "được suy gẫm kỹ và được kiên trì thực hiện",
+       "sha256": "567c8159f3566351d8cccee276f915abd935601ade67502d666205274194f778",
+       "bam_dong": "53ee5949f06c5ad75cc09f09a1b175fd3aea7478"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống Lời thì hiểu thêm",
+     "giai_thich": "Khiêm tốn sống điều đã biết, dù còn ít, mở ra kinh nghiệm sâu hơn về Thiên Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/024.md",
+       "dong": [
+        70,
+        70
+       ],
+       "trich": "Nhờ dấn thân sống những hiểu biết dù ít ỏi đó",
+       "sha256": "35ba22f468ea98644fdd9f3f163e543b5cc4321d04d4a4a3cab130d14e784edb",
+       "bam_dong": "6e5533a0beea593576aae6455e22b0b2d05e8cac"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gợi ý dựa trên Tin Mừng.",
+   "su_diep": "Đất có thể được cải tạo; đừng tự kết án mình.",
+   "ap_dung": [
+    "Gọi tên một “bụi gai” đang chiếm giờ của Chúa.",
+    "Bỏ bớt một việc không cần để có giờ đọc Lời Chúa."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Lời không trở về vô hiệu",
+   "chu_de": "Giữa những thất bại nhìn thấy, Thiên Chúa vẫn đưa mùa gặt đến.",
+   "loi_chua_nen": {
+    "ref": "Is 55,11",
+    "doan": "firstReading",
+    "trich": "lời từ miệng Ta phán ra sẽ không trở lại với Ta mà không sinh kết quả"
+   },
+   "luan_de": "Người tín hữu kiên trì vì tin Thiên Chúa trung tín, không vì thấy thành công trước mắt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đường lối cao hơn",
+     "giai_thich": "Con người bi quan giữa thử thách; Thiên Chúa thấy công trình sẽ thành tựu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/005.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "Loài người thấy bi quan trong gian truân thử thách",
+       "sha256": "ff6f20a4d0adc3af077ea1e061f085bc609ee2867f97b2cab197b9ba56fc2ad2",
+       "bam_dong": "4b2fde5ea1200d7c3a079b07575420e1a66987b2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thành công qua thất bại",
+     "giai_thich": "Đấng gieo đã trải qua khước từ; Nước Trời được thiết lập qua những điều tưởng là thua.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/070.md",
+       "dong": [
+        60,
+        60
+       ],
+       "trich": "Đấng Messia chỉ thành công sau khi đã gặp thất bại",
+       "sha256": "9b9bdc4967a886b21051b95ddb56e370a287525c7e065d66996ad70c99ab498b",
+       "bam_dong": "a132f9772560c16ca9deb36a522dceecf6eb7549"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng bỏ gieo",
+     "giai_thich": "Cha mẹ lo cho con, người trẻ chưa thành công: đừng ngưng gieo vì nản.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/073.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "xin các ông bà chớ từ chối gieo hạt",
+       "sha256": "049fb27e5999fa9286427f81f22f10cd75f5b14f16751cf65c83ec874a65cb18",
+       "bam_dong": "34dd291ec4db78d6bbf6ee371de85e7dfa93196d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Hàng ngay từ chữ xiêu",
+     "giai_thich": "Chúa làm việc xuyên qua những điều tầm thường và cả lộn xộn của đời ta.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/093.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Thiên Chúa viết nên những hàng ngay ngắn qua những chữ xiêu lệch",
+       "sha256": "201fda5a8d80d5cb6ce2446a6a2a562f80dd489c50569836d7b5d730e789b7ba",
+       "bam_dong": "978c1a8533b830679c95b23a4b8bf4740d86ae76"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tin Mừng: hạt rơi đất tốt sinh trăm, sáu mươi, ba mươi, vượt những mất mát.",
+   "su_diep": "Thất bại hôm nay chưa phải mùa gặt.",
+   "ap_dung": [
+    "Cầu nguyện lại cho một người mà mình đã nản.",
+    "Nhìn lại một thất bại và xin Chúa cho thấy mầm mới."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "A"
+   ],
+   "tieu_de": "Rên siết như sắp sinh",
+   "chu_de": "Đau khổ hiện tại được Phaolô nhìn như cơn chuyển dạ hướng tới vinh quang của con cái Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "Rm 8,22",
+    "doan": "secondReading",
+    "trich": "mọi tạo vật đều rên siết và đau đớn như người đàn bà trong lúc sinh con"
+   },
+   "luan_de": "Hy vọng Kitô giáo không nhắm mắt trước đau khổ và cũng không dừng ở đau khổ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Cả thụ tạo liên đới",
+     "giai_thich": "Con người và thế giới chung một số phận: tội làm thương tổn, ơn cứu độ giải thoát cả hai.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/068.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "We are all part of one great unity.",
+       "sha256": "bc57439f1057b0816e186d3d3e2d62d7334c7f20bc55e32b98c3bc8b3542721f",
+       "bam_dong": "0e8742fc63500cad280b309586ec6d1b5f2dc1cc"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đã là con mà còn chờ",
+     "giai_thich": "Ta đã được gọi Thiên Chúa là Cha nhưng còn sống trong giằng co của một thế giới chưa được giải phóng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/086.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "sống với niềm hy vọng chắc chắn",
+       "sha256": "273a7a197c53762a4bbe88ae0b45b5ea73f1171391e12e4b3705c7dbe00cff65",
+       "bam_dong": "f0608f9c2240fe59a6623e52f95f99d50aedb7d5"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đau đớn sinh người mới",
+     "giai_thich": "Cuộc tái sinh nào cũng có đớn đau; hiểu vậy ta không nản khi Lời bị khước từ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5150-A/040.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Cũng thế, những cuộc đau đớn trong cuộc tái sinh của Kitô hữu cần thiết",
+       "sha256": "ce62ad0bb0092a1b574b315c8dab73bb9ddf2a8f17480ef620f887679b3409da",
+       "bam_dong": "d5d9dcaa79e699540616842ac247a4eb51b5e64c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Is 55 và dụ ngôn: như mưa thấm đất, Thiên Chúa vẫn đang làm cho sự sống nảy mầm.",
+   "su_diep": "Rên siết có đích đến là tự do.",
+   "ap_dung": [
+    "Dâng một nỗi đau đang chịu cùng Chúa trong Thánh lễ.",
+    "Chăm sóc môi trường quanh nhà như một việc của con cái Chúa."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5150-A/loi-chua.json",
+  "sha256": "d6fc52632572c7f73153e05023277f602d05817c2843a2e63497f843db0c06e6",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 47,
+  "so_doc_lap": 41,
+  "van_tay": "6afd59018ece50b7a10181fade4a4dc619db7703cdde7e24a59bece25a6fce09"
+ },
+ "van_tay_nguon": "bf378948fcd1ffa30ad8c340b89889224d9f2fea9fffdabcc2bf4f94a4d9b83d",
+ "ghi_luc": "2026-12-27T23:48:20.553Z"
+}

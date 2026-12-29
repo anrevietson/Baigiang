@@ -1,0 +1,751 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5062-I-II",
+ "celebrationCode": "5062",
+ "ten_le": "Thứ Ba tuần 6 Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude",
+  "luc": "2026-12-26",
+  "ghi_chu": "Gợi ý 1–3 dùng chung cho cả hai năm (chỉ bám Tin Mừng); gợi ý 4 cho năm I, gợi ý 5 cho năm II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5062-I-II/030.md",
+   "ly_do": "Trùng 91% với 027"
+  },
+  {
+   "duong_dan": "5062-I-II/044.md",
+   "ly_do": "Trùng 87% với 006"
+  },
+  {
+   "duong_dan": "5062-I-II/047.md",
+   "ly_do": "Trùng 97% với 048"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Trên thuyền chỉ một chiếc bánh, mà đủ",
+   "chu_de": "Lo thiếu bánh, môn đệ quên Đấng đang ở với mình.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,14-21",
+    "doan": "gospel",
+    "trich": "các môn đệ quên mang bánh và chỉ còn một chiếc bánh trong thuyền"
+   },
+   "luan_de": "Đấng đã bẻ bánh cho đám đông, đã chết và sống lại, vẫn nuôi Hội Thánh bằng Thánh Thể; có Người là có điều cốt yếu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Mải lo cơm bánh",
+     "giai_thich": "Bận tâm vật chất che mất Đấng ban sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,14-21",
+       "doan": "gospel",
+       "trich": "Tại mình không có bánh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/027.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "prevents them from seeing that Jesus is the one",
+       "sha256": "c9c804081fc48c813944ab715c39a8e5637ec0240b05f00eef40dd8303e35b4d",
+       "bam_dong": "038adc054d5b1f6d67bc2db28e89e780aa90702c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/012.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "ra khỏi những bận tâm vật chất",
+       "sha256": "285630839b364d82c6639b07b5270fdf9b09d09e352bd6f9c77b7e79f9631c69",
+       "bam_dong": "fdc0b8b57bcb027be6378a39b9915b7b2683352e"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phép lạ trỏ tới Thánh Thể",
+     "giai_thich": "Hội Thánh đọc ra ý nghĩa ẩn trong hai lần hoá bánh.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,14-21",
+       "doan": "gospel",
+       "trich": "Khi Thầy bẻ năm chiếc bánh cho năm ngàn người ăn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/038.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "This hidden meaning is the Eucharist",
+       "sha256": "6f6826e486d8524497391e3f1946cad91991ae1b130f43c66c831313718f83ea",
+       "bam_dong": "68343704cde848c54a8c6d8691444077f49ed74a"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa lo đủ cho mọi người",
+     "giai_thich": "Không sợ thiếu lương thực thiêng liêng.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/035.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "The lord provides enough for all",
+       "sha256": "b5334180f03b63e1e5b92d4320c392666cfa61145800d83a130b5982ff602a4c",
+       "bam_dong": "2a97ee8617780e3afd7a2fb5b9f9bfe4440236c6"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Có Chúa là có cái chính",
+     "giai_thich": "Điều ta thiếu nhất là đức tin sống động rằng Người đang ở đó.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/045.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "sự thật cần thiết để giải quyết các vấn đề của chúng ta là có Chúa Giêsu với chúng ta",
+       "sha256": "e92bd25b313fe1596fb90042e8fdc11c45b356a57c62f7f48b47cd4e0ae05f6b",
+       "bam_dong": "4cf72866de08f10b63b3a1122cfbf3abeab667f7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm II, mọi ơn lành đều từ trời; bánh trên bàn thờ là ơn cao nhất.",
+   "su_diep": "Đừng đói khi đang ở cùng thuyền với Đấng là Bánh.",
+   "ap_dung": [
+    "Rước lễ với một lời phó thác cụ thể.",
+    "Đọc kinh trước bữa ăn như lời tạ ơn thật."
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Coi chừng men",
+   "chu_de": "Một chút men giả hình và ham quyền làm hư cả khối bột.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,14-21",
+    "doan": "gospel",
+    "trich": "Các con hãy coi chừng và giữ mình cho khỏi men biệt phái và men Hêrôđê"
+   },
+   "luan_de": "Ảnh hưởng xấu len vào âm thầm; người môn đệ phải tỉnh thức và trở thành men tốt.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Giả hình và thành kiến",
+     "giai_thich": "Kính màu nào thấy màu ấy.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/009.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "là sự giả hình",
+       "sha256": "396129f6b56b5038eb20e0295c605c31d3c101033f3f88bb9f44b918a4d70b41",
+       "bam_dong": "5df69f32be9c6db8413e79b1315c00f1ffc5e463"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/048.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Thành kiến làm cho người ta ra mù quáng",
+       "sha256": "3225ee0600b90cf5a964876b3e18421b572c284372fa37dd12ced615b2fd8a7d",
+       "bam_dong": "2fe44f2d7dbe87656672520ae9f381e0af9ec044"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giấc mộng quyền lực, tiền của",
+     "giai_thich": "Muốn Nước Trời theo kiểu trần gian.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/046.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "muốn Nước Thiên Chúa là một vương quốc trần gian",
+       "sha256": "94a4eeeb28a8faa202b5891bc1b3f9a28deec197d6f7823691a207d89dc9083a",
+       "bam_dong": "7215c3ab160139f2599f20ed8ba88b139b9a0f4a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/001.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "Đam mê của cải là một đam mê nổi bật nhất",
+       "sha256": "026d01bc4971fc181116ab912d03f6ca5cc9d6abe1788e0ad32ac8bf4fea8bbf",
+       "bam_dong": "8cc7ea69d8c2bdbc549c88ef56ba9af06dbf5613"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Men lãnh đạm",
+     "giai_thich": "Thỏa hiệp nhỏ dần làm lương tâm chai.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/048.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "làm cho lương tâm ra chai lì",
+       "sha256": "3225ee0600b90cf5a964876b3e18421b572c284372fa37dd12ced615b2fd8a7d",
+       "bam_dong": "ecea06ff3ae61a6f3b2d5443658b17b649da8835"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sống Tin Mừng và làm men tốt",
+     "giai_thich": "Đề phòng bằng đời sống đạo đức thật.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "sống theo Phúc âm mới tránh được những thứ men đó",
+       "sha256": "026d01bc4971fc181116ab912d03f6ca5cc9d6abe1788e0ad32ac8bf4fea8bbf",
+       "bam_dong": "1510553b657305f2b7eda18f5269d6b35afdb41e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/009.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiên Chúa đang cần chúng ta là men tốt giữa gia đình, xóm ngõ",
+       "sha256": "396129f6b56b5038eb20e0295c605c31d3c101033f3f88bb9f44b918a4d70b41",
+       "bam_dong": "be30370f3604dfdee9f2ec3aed7fda5996bd58b8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm II, thánh Giacôbê chỉ gốc của cám dỗ nằm trong lòng ta: men phải được tẩy từ bên trong.",
+   "su_diep": "Tẩy men cũ.",
+   "ap_dung": [
+    "Chỉ ra một thói thỏa hiệp và bỏ nó.",
+    "Nói thật trong một việc đang giấu."
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "\"Các con không nhớ sao?\"",
+   "chu_de": "Quên ơn cũ nên lo lắng mới; trí nhớ đức tin chữa sự mù loà.",
+   "loi_chua_nen": {
+    "ref": "Mc 8,14-21",
+    "doan": "gospel",
+    "trich": "các con không nhớ sao?"
+   },
+   "luan_de": "Chúa nhắc lại những lần Người đã nuôi để dạy ta đọc dấu chỉ, tín thác và tạ ơn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ở gần mà vẫn chưa hiểu",
+     "giai_thich": "Cả Nhóm Mười Hai cũng cần được chữa mắt.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,14-21",
+       "doan": "gospel",
+       "trich": "có mắt mà không xem, có tai mà không nghe"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        106,
+        106
+       ],
+       "trich": "Sự không hiểu biết đó sẽ còn kéo dài mãi",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "a0ca141e3aea3b3567e4b7716c22a92f5db20f99"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/004.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "Chúng ta cứ tưởng rằng chúng ta thông hiểu tất cả",
+       "sha256": "c49b37a898f768b1ae793cc30d3cf763f6fe395720725e74f0a67117b67be7d1",
+       "bam_dong": "01bfbbdf46e54272a637ff411993c368e3e8eba3"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Học từ kinh nghiệm được cứu",
+     "giai_thich": "Đã vượt qua nhiều lần thì đừng tuyệt vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,14-21",
+       "doan": "gospel",
+       "trich": "các con đã thu được bao nhiêu thúng đầy miếng bánh dư"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/003.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "đến bây giờ Chúa đã đưa chúng ta vượt thoát tất cả",
+       "sha256": "17b66ee6ac0dd5c9a5db39742194a0ba7917e1be78f709f9defcf9cb3e52cfe3",
+       "bam_dong": "42618a6ab2c0f9237182b361abf2a7e9b63680be"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Từ ơn ban đến Đấng ban",
+     "giai_thich": "Đừng chỉ nhớ quà.",
+     "kinh_thanh": [],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/048.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "đó là những dấu chỉ về tình thương của Ngài",
+       "sha256": "3225ee0600b90cf5a964876b3e18421b572c284372fa37dd12ced615b2fd8a7d",
+       "bam_dong": "2fcd86ef20d8e37985eb301420f32cfc03a9d255"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/007.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "được mời gọi nhận ra dấu vết kín đáo của Ngài",
+       "sha256": "69c84a0a66ad597932c39c3ae070352ac7d7cf0a8f7390176be7254c70821f5d",
+       "bam_dong": "dea978827a3d266c1e357eba962b11a059d8a570"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Tín thác và cảm tạ",
+     "giai_thich": "Tin để nhận ra mọi sự là hồng ân.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 8,14-21",
+       "doan": "gospel",
+       "trich": "Vậy mà các con vẫn chưa hiểu sao?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/012.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Tất cả đều là hồng ân của Chúa",
+       "sha256": "285630839b364d82c6639b07b5270fdf9b09d09e352bd6f9c77b7e79f9631c69",
+       "bam_dong": "cd0097ad0cb2fd02e61ab8e4d7a6b4757f6650a5"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/004.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Hãy cầu xin Chúa đến trợ giúp lòng tin yếu kém của chúng ta",
+       "sha256": "c49b37a898f768b1ae793cc30d3cf763f6fe395720725e74f0a67117b67be7d1",
+       "bam_dong": "de1fd46191578f953366d54a97207f995bdf8064"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ngay sau đoạn này Chúa mở mắt người mù: mắt đức tin cũng cần Người chạm đến.",
+   "su_diep": "Nhớ ơn để hết lo.",
+   "ap_dung": [
+    "Viết ra ba lần Chúa đã gỡ khó cho mình.",
+    "Dâng lời tạ ơn khi đang lo."
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Chúa đau lòng, và khởi đầu lại",
+   "chu_de": "Lụt hồng thuỷ cho thấy sự dữ nặng nề và lòng muốn cứu của Thiên Chúa.",
+   "loi_chua_nen": {
+    "ref": "St 6,5-8;7,1-5.10",
+    "doan": "firstReading",
+    "nam": "I",
+    "trich": "nên Chúa lấy làm tiếc vì đã tạo dựng loài người trên mặt đất"
+   },
+   "luan_de": "Tội lan khắp làm Chúa đau, nhưng Người giữ lại một người công chính để làm lại, hình bóng Đức Kitô và phép Rửa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sự dữ làm Chúa đau",
+     "giai_thich": "Người không dửng dưng.",
+     "kinh_thanh": [
+      {
+       "ref": "St 6,5-8;7,1-5.10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Người đau lòng mà nói"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/042.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "God grieved over this",
+       "sha256": "95927796cb56c4584af6e7f32bb9ab3c6f05c88288b7a597acc79c240f19e985",
+       "bam_dong": "87b4d4b81f4a06c2dfb93495588d556652ad73e8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Thiên Chúa đau những nỗi đau của loài người",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "4baf05325d4f68986699c48d9166ffac89e40370"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một người công chính giữa thế hệ",
+     "giai_thich": "Hy vọng nằm nơi gia đình dám sống khác.",
+     "kinh_thanh": [
+      {
+       "ref": "St 6,5-8;7,1-5.10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ta chỉ thấy có ngươi là công chính trước mặt Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/050.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "one just family in whom the hope of humanity now rests",
+       "sha256": "38095bdf8c28073c1fee3f8626326260192dde31f57fdd701cca03698bdc6a69",
+       "bam_dong": "e613fd9c0b981958a2f1d9f8cdfc8de61d83185f"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/051.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "make a new beginning through one good man",
+       "sha256": "b75d83e15a59d4b6c594b9d8a32f5195a46c85818c1e93c3c601a4daa302bf79",
+       "bam_dong": "ca8f42a464a7c5b022428abb0eb2b810d90be152"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Con tàu và dòng nước cứu độ",
+     "giai_thich": "Phép Rửa dìm tội trong cái chết của Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "St 6,5-8;7,1-5.10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Ngươi và cả nhà ngươi hãy vào trong tàu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phép rửa nuốt chửng tội lỗi chúng ta trong cái chết của Chúa Giêsu",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "8d856ffd67dd3faf69caf2258609859c26fffba7"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "12",
+       "trich": "The preacher speaks about the readings and prayers of the celebration in such a way that their meaning is found in the death and Resurrection of the Lord."
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng tác với Đấng cứu",
+     "giai_thich": "Thi hành điều Chúa dạy như Noe.",
+     "kinh_thanh": [
+      {
+       "ref": "St 6,5-8;7,1-5.10",
+       "doan": "firstReading",
+       "nam": "I",
+       "trich": "Vậy Noe thi hành mọi điều Chúa đã truyền dạy"
+      },
+      {
+       "ref": "Tv 28,1a và 2.3ac-4.3b và 9b-10",
+       "doan": "psalms",
+       "nam": "I",
+       "trich": "Chúa sẽ chúc phúc cho dân Người trong cảnh thái bình"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "Loài người tham dự bằng sự tự do và cộng tác của mình",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "0d03c139e1b770b4afc9c4b073ea86ccc0d7f66d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Môn đệ trên thuyền cũng như gia đình trong tàu: an toàn vì có Chúa.",
+   "su_diep": "Hãy là người Chúa có thể bắt đầu lại.",
+   "ap_dung": [
+    "Sống khác đi một điều mà ai cũng cho là thường.",
+    "Làm mới lời hứa Rửa tội."
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "II"
+   ],
+   "tieu_de": "Ơn lành từ trời, cám dỗ từ lòng mình",
+   "chu_de": "Chúa không gài bẫy; Người là Cha sáng láng ban mọi ơn.",
+   "loi_chua_nen": {
+    "ref": "Gc 1,12-18",
+    "doan": "firstReading",
+    "nam": "II",
+    "trich": "mọi ơn lành và mọi phúc lộc hoàn hảo đều do tự trời"
+   },
+   "luan_de": "Người chịu thử thách được triều thiên; đừng đổ cho Chúa điều phát sinh từ ham muốn của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng đổ cho Chúa",
+     "giai_thich": "Người không cám dỗ ai.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,12-18",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Khi bị cám dỗ, đừng ai nói rằng bị Thiên Chúa cám dỗ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        64,
+        64
+       ],
+       "trich": "Người chỉ ban sự lành",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "2f305ca8ce30d3d084e6d1c7dc55564e9f824f22"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nhận gốc trong lòng mình",
+     "giai_thich": "Dục vọng thai nghén sinh tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,12-18",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "mỗi người bị tình dục cám dỗ, bị nó xúi giục và dụ dỗ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "bởi thị dục của con người bất toàn",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "49d1b86469547f6160684268f370924fad0399f7"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Bền đỗ được triều thiên",
+     "giai_thich": "Thử thách tinh luyện niềm trông cậy.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,12-18",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "sẽ lãnh nhận triều thiên sự sống"
+      },
+      {
+       "ref": "Tv 93,12-13a.14-15.18-19",
+       "doan": "psalms",
+       "nam": "II",
+       "trich": "ân sủng Ngài nâng đỡ thân con"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/006.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "con người sẽ lãnh triều thiên sụ sống",
+       "sha256": "0c7eeee86faa8a28d3f181937c8565d65526c2bd9c3e75ca9288ab53046b1b3b",
+       "bam_dong": "bf9d0af925cea9ddb648c7396c6800edc50e57b2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cảm tạ Đấng rộng ban",
+     "giai_thich": "Được sinh ra bằng lời chân thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Gc 1,12-18",
+       "doan": "firstReading",
+       "nam": "II",
+       "trich": "Người đã muốn sinh ra chúng ta bằng lời chân thật"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5062-I-II/007.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "Đấng thi ân dồi dào hơn cả sự chờ đợi của chúng ta",
+       "sha256": "69c84a0a66ad597932c39c3ae070352ac7d7cf0a8f7390176be7254c70821f5d",
+       "bam_dong": "1b11e9dbc0aa095b34362a04c9031f150d25ad73"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Men Chúa Giêsu cảnh báo cũng nảy từ bên trong, như ham muốn thánh Giacôbê nói.",
+   "su_diep": "Nhận lỗi về mình, nhận ơn từ Chúa.",
+   "ap_dung": [
+    "Xét mình tìm gốc một cám dỗ hay gặp.",
+    "Kêu xin Chúa ngay lúc bị lôi kéo."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5062-I-II/loi-chua.json",
+  "sha256": "e7839c3902bbbd8ac9f3a0b4ec6eb5d1b59b873295b429db8102e7cb981cbe3e",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 20,
+  "so_doc_lap": 17,
+  "van_tay": "84457991eef9894019781410c620f98a2f08657136e1f94536563c546c6b1519"
+ },
+ "van_tay_nguon": "79c40e66318263262c2f6b66d39f79a4d50cf9dc0acac479687ed496ae760388",
+ "ghi_luc": "2026-12-26T02:44:49.605Z"
+}

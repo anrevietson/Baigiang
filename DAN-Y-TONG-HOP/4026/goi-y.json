@@ -1,0 +1,1161 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "4026",
+ "celebrationCode": "4026",
+ "ten_le": "Thứ Bảy tuần II Phục Sinh",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "4026/001.md",
+   "ly_do": "Trùng 81% với 058.md."
+  },
+  {
+   "duong_dan": "4026/052.md",
+   "ly_do": "Trùng 98% với 058.md."
+  },
+  {
+   "duong_dan": "4026/005.md",
+   "ly_do": "Trùng 98% với 006.md."
+  },
+  {
+   "duong_dan": "4026/046.md",
+   "ly_do": "Ghi chú tiếng Anh ngắn, trùng một phần 63% với 045.md."
+  },
+  {
+   "duong_dan": "4026/056.md",
+   "ly_do": "Trùng một phần 61% với 007.md, cùng nội dung."
+  },
+  {
+   "duong_dan": "4026/057.md",
+   "dong": [
+    15,
+    15
+   ],
+   "ly_do": "Tiêu đề bài giảng của ngày kế tiếp."
+  },
+  {
+   "duong_dan": "4026/058.md",
+   "dong": [
+    32,
+    32
+   ],
+   "ly_do": "Ghi chú tuần khác (tuần III Phục Sinh)."
+  },
+  {
+   "duong_dan": "4026/059.md",
+   "dong": [
+    16,
+    16
+   ],
+   "ly_do": "Ghi chú tuần khác (tuần III)."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-15",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 4026 và bộ Lời Chúa của catholic-cal-vn (Cv 6,1-7; Tv 32; Ga 6,16-21)."
+ },
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Chính Thầy đây, đừng sợ",
+   "chu_de": "Giữa bão táp cuộc đời, Chúa đến với ta và nói: có Thầy đây rồi, đừng sợ gì cả.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,20",
+    "doan": "gospel",
+    "trich": "Chính Thầy đây, đừng sợ"
+   },
+   "luan_de": "Điều quan trọng không phải biển lặng hay động mà là có Chúa hiện diện trong thuyền đời mình; ta chỉ cần rước Người vào.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Biển cả cuộc đời làm ta sợ",
+     "giai_thich": "Đứng giữa biển, con người thấy mình nhỏ bé và mong manh; nhiều người, nhất là người trẻ, mang nỗi lo âu ăn sâu trong lòng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,18",
+       "doan": "gospel",
+       "trich": "Bỗng cuồng phong thổi lên, biển động mạnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/006.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "con người cảm thấy mình quả là nhỏ bé, không nghĩa lý gì",
+       "sha256": "c54b97c360598c827fc34b670d318efb12615ddff1f56b908482a19baccf625f",
+       "bam_dong": "77b11ef63b522027f2597ef13f3629965eec5b78"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/035.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "a gnawing anxiety",
+       "sha256": "58dfdf6074d958a0410bcf140df23d49c68b6389f6223a6e2098f2976cfef942",
+       "bam_dong": "c794569db287643c2d6397e4de764b79a81b694d"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/033.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Jesus came to his disciples over the stormy waters",
+       "sha256": "d174af2c084186e9246e20d59ca26169a7feb4b61369e95f9e90ab4351f04036",
+       "bam_dong": "b2ed45e408163a605518eb111276eac4d1146976"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Có Thầy đây rồi",
+     "giai_thich": "\"Thầy đây, đừng sợ\" nghĩa là có Thầy rồi, không còn gì để sợ; điều quan trọng là có Chúa trong cuộc đời hay không.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,20",
+       "doan": "gospel",
+       "trich": "Chính Thầy đây, đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/006.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "có nghĩa là có Thầy đây rồi, đừng sợ gì cả",
+       "sha256": "c54b97c360598c827fc34b670d318efb12615ddff1f56b908482a19baccf625f",
+       "bam_dong": "22415ef9be18f5e1ae2ea1d60602065cfaaf4db9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/006.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Điều quan trọng là chúng ta có Chúa hiện diện trong cuộc đời của chúng ta hay không",
+       "sha256": "c54b97c360598c827fc34b670d318efb12615ddff1f56b908482a19baccf625f",
+       "bam_dong": "ec83d7de5dc23c2440466b17f8d2f56b52ea9b59"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chúa đến bất ngờ trong lúc đen tối",
+     "giai_thich": "Chúa đến với ta nhất là lúc ta thất vọng nhất, nên ta không có quyền thất vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,17",
+       "doan": "gospel",
+       "trich": "Trời đã tối, mà Chúa Giê-su vẫn chưa đến với họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/002.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Chúa đến với ta trong cuộc đời một cách bất ngờ",
+       "sha256": "f577e08b3702f463215da41c5661be102964ad7ebfe8ac6747b3848b2fff722a",
+       "bam_dong": "bd8041bb5bfa2586b3c717d3e81f89bec9acf0b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/002.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "tôi không có quyền thất vọng, vì Chúa luôn ở với tôi",
+       "sha256": "f577e08b3702f463215da41c5661be102964ad7ebfe8ac6747b3848b2fff722a",
+       "bam_dong": "633ff5abaeb74dd3639bcb616ecc7df2de894c92"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/038.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Into the dark and the storm came the comforting presence of Jesus",
+       "sha256": "b214b27fc422bfe05b541fae7201564788662bacfce6e974a042a8be186bd764",
+       "bam_dong": "eea100d1309fea7e2d88a7a06641c17fbd8a919e"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Rước Chúa lên thuyền",
+     "giai_thich": "Điều kiện để sống đức tin là mỗi ngày rước Chúa vào đời mình; lòng muốn rước Người là dấu chỉ đức tin.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,21",
+       "doan": "gospel",
+       "trich": "Họ định rước Người lên thuyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/002.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "biết hằng ngày rước Chúa vào cuộc đời của mình",
+       "sha256": "f577e08b3702f463215da41c5661be102964ad7ebfe8ac6747b3848b2fff722a",
+       "bam_dong": "61ffa479228d315705e4dc8f686da7cb439f42e4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Thái độ muốn rước Người lên thuyền là dấu chỉ lòng tin",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "f3a480310c11c63f3c1e02a089bff3e69867566f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Đến bến bờ bình an",
+     "giai_thich": "Tin tưởng vào sự hiện diện quyền năng và yêu thương của Chúa, ta an tâm đi trọn hành trình; Chúa biến lo lắng thành bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,21",
+       "doan": "gospel",
+       "trich": "thuyền đã đến nơi họ định tới"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/010.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "tin tưởng vào sự hiện diện quyền năng và yêu thương của Chúa, nhờ đó chúng ta an tâm đi trọn cuộc hành trình",
+       "sha256": "55702802b5006bcef36bcc4812e243fa5c11f7d475595c2aaa3c5e0c1fc04d11",
+       "bam_dong": "5f16d699ec54ebb9f84c6de5d5abffd6af5dd635"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/028.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Chúa sẽ biến đổi tối tăm thành ánh sáng, nước mắt thành châu ngọc, lo lắng thành bình an",
+       "sha256": "f861ce411fc6865b1d57d7f0c43e63a146571424504b4999317302350e5aa876",
+       "bam_dong": "5ee70c7dcb7371c2c07f9b327e3e528b11912036"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "13",
+       "trich": "The second part of the homily prepares the community to celebrate the Eucharist"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 16,28 (tung hô): Thầy bởi Cha mà ra, đã đến thế gian — Đấng ấy đến với ta giữa bão táp.",
+   "su_diep": "Có Chúa trên thuyền thì bão táp cũng đưa ta tới bến bình an.",
+   "ap_dung": [
+    "Khi lo sợ, thầm thưa với Chúa: \"Có Chúa đây rồi\".",
+    "Mỗi sáng mời Chúa vào ngày sống của mình."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chúa để các môn đệ ra đi một mình",
+   "chu_de": "Sau bữa tiệc bánh, các môn đệ phải chèo thuyền trong đêm tối khi chưa có Chúa; đó là cách Chúa huấn luyện tự do và trách nhiệm.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,17",
+    "doan": "gospel",
+    "trich": "Trời đã tối, mà Chúa Giê-su vẫn chưa đến với họ"
+   },
+   "luan_de": "Đức tin không san bằng bão táp; Chúa để ta tự quyết định và nỗ lực, rồi hiện diện trong chính quyết định ấy.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Sau Bánh Hằng Sống lại ra đi cô đơn",
+     "giai_thich": "Sau một kinh nghiệm đức tin mạnh, ta lại phải bắt tay vào việc chẳng tiến triển; vì sao Chúa không đồng hành?",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,16",
+       "doan": "gospel",
+       "trich": "Chiều đến, các môn đệ Chúa Giê-su xuống bờ biển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Sau khi được dưỡng nuôi bằng Bánh Hằng Sống",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "966dbad006ce8b0dc0dd16e4d2b84e0a88de5e20"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Vì sao Ngài không đồng hành với chúng ta",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "17356f45d206b9b47aaeeb4bc0624d786e338e63"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/058.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "con người rất yếu ớt mỏng dòn, con người cần có Chúa che chở",
+       "sha256": "562590a13a1c0941077d77e66985639a2ea0930f2caaf467a4174880b071520c",
+       "bam_dong": "efe4eac16b5de0dfc01a9a754340c21456802e77"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tự do và trách nhiệm",
+     "giai_thich": "Đức tin không xóa mọi cạm bẫy; ta nên chúc tụng vì Chúa dựng ta thành người tự do và có trách nhiệm.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,17",
+       "doan": "gospel",
+       "trich": "Rồi lên thuyền, sang bên kia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Đức tin vào Ngài không san bàng được mọi khó khăn, mọi bão táp",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "23676df6291c533841ee5504ce79f8afb6be6b35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "Thiên Chúa đã tác tạo chúng ta thành những con người tự do và có trách nhiệm",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "41bdbedc2cac6db6eb18abd524b2e6d65d4a0713"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Có những bước phải tự đi",
+     "giai_thich": "Bệnh tật, thử việc, làm cha mẹ hay vợ chồng: không ai thay ta được; đó là quyết tâm cá nhân.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,19",
+       "doan": "gospel",
+       "trich": "Khi chèo đi được chừng hai mươi lăm hay ba mươi dặm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "có những hành động, những bước đi, những nỗ lực mà con người phải tự thực hiện một mình",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "489701d26a3875f560876acc3502666b33062fa7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/026.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "bệnh tật thì chỉ có ta đau, thử việc thì phải chính chúng ta thử",
+       "sha256": "c46faae819672f6e4e1dcf34f389119e46c651967f493d5b1700f6e3d965314c",
+       "bam_dong": "42a84e66a1dfee8f5b6b33538895501436887971"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phấn đấu nhưng đừng ỷ vào sức mình",
+     "giai_thich": "Phải chèo chống đến cùng, nhưng \"không có Thầy các con chẳng làm gì được\"; hãy hỏi ý Chúa trước.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,18",
+       "doan": "gospel",
+       "trich": "biển động mạnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/028.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "đừng ỷ lại vào sức mình mà thôi",
+       "sha256": "f861ce411fc6865b1d57d7f0c43e63a146571424504b4999317302350e5aa876",
+       "bam_dong": "5fccb893b7f97daf6194958ce1112e8f421d38d8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/028.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Trước hết chúng ta hãy chạy đến hỏi ý kiến Chúa trước, Ngài sẽ giúp chúng ta đúng lúc",
+       "sha256": "f861ce411fc6865b1d57d7f0c43e63a146571424504b4999317302350e5aa876",
+       "bam_dong": "131438d53dd5433dc4f835f2e2f44aad38af66da"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Để Chúa hiện diện trong thử thách",
+     "giai_thich": "Đón ý Thiên Chúa vào thử thách thì sẽ đến nơi cần đến; ta xin Chúa gặp lại mình ở bờ bên kia.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,21",
+       "doan": "gospel",
+       "trich": "thuyền đã đến nơi họ định tới"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/026.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "hãy để Thiên Chúa, ý Thiên Chúa được thực hiện trong những thử thách của chúng ta",
+       "sha256": "c46faae819672f6e4e1dcf34f389119e46c651967f493d5b1700f6e3d965314c",
+       "bam_dong": "5114714b3c23e239660af273838c354a3afcf0b2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/026.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Tôi đã biết để Thiên Chúa đến trong sự thử thách đó chưa",
+       "sha256": "c46faae819672f6e4e1dcf34f389119e46c651967f493d5b1700f6e3d965314c",
+       "bam_dong": "aec8ef23f15f42d213edf23a9b798c785efa6a4c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/012.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "xin Thiên Chúa gặp lại chúng ta ở bờ bên kia",
+       "sha256": "4868f0757100e8404e5991118e5b2025c173f3247f859d1fcb53ecb4a985c8af",
+       "bam_dong": "10819601706e86dc3a989a1f0f4fb90d80e38ed7"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 6,3-4: Mười Hai cũng tự chọn chuyên lo cầu nguyện — mỗi người có phần trách nhiệm riêng.",
+   "su_diep": "Chúa trao ta tự do để ta lớn lên, và vẫn chờ ta ở bờ bên kia.",
+   "ap_dung": [
+    "Nêu ra một thử thách mình đang một mình đối diện và dâng lên Chúa.",
+    "Hỏi ý Chúa trước khi quyết định điều quan trọng."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Chính Ta đây: Đức Giêsu mạc khải mình là Thiên Chúa",
+   "chu_de": "Đi trên mặt nước và nói \"Chính Thầy đây\", Đức Giêsu hành động như Thiên Chúa trong Cựu ước.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,19",
+    "doan": "gospel",
+    "trich": "thì họ thấy Chúa Giê-su đi trên mặt biển, tiến lại gần thuyền"
+   },
+   "luan_de": "Chỉ Thiên Chúa mới đi trên nước và làm chủ hỗn mang; \"Ta đây\" là cách Gioan nói về thần tính của Đức Giêsu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đêm tối là lúc Thiên Chúa mặc khải",
+     "giai_thich": "Trong Thánh Kinh đêm tối là thời mặc khải; Chúa tỏ uy quyền trên thiên nhiên và sự dữ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,17",
+       "doan": "gospel",
+       "trich": "Trời đã tối"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/058.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "đêm tối là thời gian thuận tiện để Thiên Chúa mặc khải",
+       "sha256": "562590a13a1c0941077d77e66985639a2ea0930f2caaf467a4174880b071520c",
+       "bam_dong": "956cb6c1210e7dcdfb94257b71ac1cbdf6f28347"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "tỏ bày uy quyền của Người trên thiên nhiên và sự dữ",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "a3c0c90a1b87dc800a791d01c3ad687dabcb4df5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "\"Ta đây\" là danh Thiên Chúa",
+     "giai_thich": "Trong ngôn ngữ Gioan \"Ta đây, Thầy đây\" diễn tả thực thể Thiên Chúa, bổ sung các câu \"Ta là\" khác.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,20",
+       "doan": "gospel",
+       "trich": "Chính Thầy đây, đừng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/059.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "cách nói: ta đây, Thầy đây diễn tả thực thể Thiên Chúa",
+       "sha256": "9d00c774820315ad2cb8782b93014e44249969ac26c42c1816f345460bfca3a8",
+       "bam_dong": "f41ce32b47aa3fdac1634dd30ac1c54ff5ea73b4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/039.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it is clearly meant to complement the other 'I am' statements",
+       "sha256": "ea22e805f2ec712fa41b948c5783a6e56c006aabb57b890487e3eef5fffcb889",
+       "bam_dong": "3e837abad7ca8abc18c71d1c5718ffdecc0a0216"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Êlia mới, Môsê mới",
+     "giai_thich": "Chỉ Thiên Chúa và người Ngài ban quyền mới đi trên nước; Đức Giêsu có uy quyền Thiên Chúa như Biển Đỏ được khống chế.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,19",
+       "doan": "gospel",
+       "trich": "đi trên mặt biển, tiến lại gần thuyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/058.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chỉ có Thiên Chúa và những người được Thiên Chúa ban quyền đặc biệt mới có thể đi trên mặt nước",
+       "sha256": "562590a13a1c0941077d77e66985639a2ea0930f2caaf467a4174880b071520c",
+       "bam_dong": "21751171972901f94b89ffa44067d5be6b675a22"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Thiên-Chúa khống chế Biển Đỏ",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "72f044e985b10b6c7b01302d80b2b09d6c41bb46"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "con đường ngài nằm trên sóng biển",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "87ff42d1e99968b728daa5c52803073fce1adf26"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chủ trên hỗn mang",
+     "giai_thich": "Như Thiên Chúa dựng nên trời đất từ hỗn mang, Đức Giêsu làm chủ nước và chiến thắng sự chết.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,18",
+       "doan": "gospel",
+       "trich": "biển động mạnh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Thiên-Chúa tỏ uy quyền trên hổn mang nguyên thuỷ để tạo dựng trời đất",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "37d3de1f86a9fb912546fa176dd987323c904683"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/040.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "it is Yahweh who has power over water and chaos",
+       "sha256": "da6ab0bdf71dce15279971839b8ab6c7dbdd35949bb961980f5849c81b930355",
+       "bam_dong": "b1018c6250bd07864d30b9494fd632a8965861e2"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Biển là trần gian, thuyền là Hội Thánh",
+     "giai_thich": "Mỗi Kitô hữu vượt biển trần gian về quê trời; sức riêng không vượt nổi nên phải kêu cầu Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,17",
+       "doan": "gospel",
+       "trich": "trẩy về hướng Ca-phác-na-um"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Biển là trần gian, con thuyền là Hội Thánh",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "45a678fb774aa6c82903fed46a303c162fc36905"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "nếu lấy sức riêng mình thì không thể nào vượt nổi, phải kêu cầu Chúa",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "945750081a13dee0213fbcf6356bf66f644d016d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 16,28 (tung hô): Thầy bởi Cha mà ra — Đấng đi trên nước là Đấng từ Cha đến.",
+   "su_diep": "Đấng đi trên nước là chính Thiên Chúa ở cùng ta.",
+   "ap_dung": [
+    "Đọc lại Tin Mừng hôm nay và thưa: \"Lạy Chúa, Chúa là Thiên Chúa của con\".",
+    "Mỗi khi gặp việc vượt sức, dâng lên Chúa trước."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Sau bánh hóa nhiều: Chúa lánh làm vua, dẫn tới Bánh Hằng Sống",
+   "chu_de": "Hai phép lạ liền nhau chuẩn bị bài giảng về Bánh Hằng Sống; Chúa tránh quan niệm vương quyền trần thế.",
+   "loi_chua_nen": {
+    "ref": "Ga 6,16",
+    "doan": "gospel",
+    "trich": "Chiều đến, các môn đệ Chúa Giê-su xuống bờ biển"
+   },
+   "luan_de": "Chúa dạy phục vụ không phải để được danh vọng; ai tin Người là Thiên Chúa thì đón nhận được Thánh Thể và sức mạnh để vượt khó.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tránh quan niệm vương quyền trần thế",
+     "giai_thich": "Chúa thúc các môn đệ đi để tránh lối tôn làm vua kiểu trần thế và dạy phục vụ không phải để được danh vọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,16",
+       "doan": "gospel",
+       "trich": "các môn đệ Chúa Giê-su xuống bờ biển"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Chúa Giê-su muốn tránh quan niệm sai lầm của dân chúng muốn tôn người lên làm vua theo kiểu trần thế",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "640682a687df8c9941f092591af78738cd929287"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "phục vụ không phải được danh vọng, quyền uy",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "2ccab0a55195b5abb244aec8fd5d534a00a5cb88"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hai phép lạ cùng một chủ đề",
+     "giai_thich": "Cả hai phép lạ đều tỏ quyền năng của Chúa và cả hai lần các môn đệ đều sợ; Chúa ban lương thực lẫn sức mạnh tinh thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,19",
+       "doan": "gospel",
+       "trich": "họ hoảng sợ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/010.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Cả hai phép lạ đều có chung một chủ đề là quyền năng của Chúa Giêsu",
+       "sha256": "55702802b5006bcef36bcc4812e243fa5c11f7d475595c2aaa3c5e0c1fc04d11",
+       "bam_dong": "3c7d6eb0e93147c30c9c8599301b29a35781cb71"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/058.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "chẳng những có thể ban lương thực cho dân chúng ăn, mà còn ban sức mạnh tinh thần",
+       "sha256": "562590a13a1c0941077d77e66985639a2ea0930f2caaf467a4174880b071520c",
+       "bam_dong": "27e365543cd4d03f016e3d6c850173d97591dbd1"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chuẩn bị cho Bánh Hằng Sống",
+     "giai_thich": "Gioan kể vắn để không chen ngang giáo lý Thánh Thể; tin Chúa là Thiên Chúa dẫn tới tin Thánh Thể.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,20",
+       "doan": "gospel",
+       "trich": "Chính Thầy đây"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Để chuẩn bị tinh thần cũng như sự đón nhận của các môn đệ",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "3db0a19c368a2aa128aa293499028a3c696fc6b7"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/057.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Gio-an chỉ kể rất vắn",
+       "sha256": "6dd6efa1bc23b829be29452236130626f64b3bed88f91dc69aa9d635967ab8ed",
+       "bam_dong": "f05ca5bcfc619064feacd4b3a2d701d8a6d028b3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/059.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "tin vào Chúa Giêsu là Thiên Chúa sẽ đưa ta đến việc tin nhận bí tích Thánh Thể",
+       "sha256": "9d00c774820315ad2cb8782b93014e44249969ac26c42c1816f345460bfca3a8",
+       "bam_dong": "17312ea0884e20e7d045972518222fa3e2637180"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lên núi cầu nguyện",
+     "giai_thich": "Chúa lui lên núi hiệp thông với Chúa Cha; người tông đồ cũng cần cầu nguyện, tĩnh tâm trước việc quan trọng.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,4",
+       "doan": "firstReading",
+       "trich": "chuyên lo cầu nguyện và phục vụ lời Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "Người lên núi một mình để cầu nguyện và hiệp thông với Chúa Cha",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "9b806a87e7e6d4d2b2787e86fcfa79769e5f1582"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/007.md",
+       "dong": [
+        57,
+        57
+       ],
+       "trich": "biết hiệp nhất với Chúa qua những giây phút cầu nguyện, tĩnh tâm",
+       "sha256": "df7ab0986e7f9806310ff81d6aeddbe12886f4b8625d4df82ffbe5fb05c49d5c",
+       "bam_dong": "b191d01c855d0d225e430901cd0815fd8ee86de4"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Không có Chúa thì ta làm được gì?",
+     "giai_thich": "Không có Chúa các môn đệ chỉ biết giải tán dân và chèo ngược gió; có Chúa mọi sự dễ dàng, họ tới bến bình an.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 6,21",
+       "doan": "gospel",
+       "trich": "Họ định rước Người lên thuyền"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "các môn đệ sẽ ra sao và sẽ làm được gì nếu không có Chúa Giê-su",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "b74e9163273496883ace8406a0a9f2fb300923ec"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/054.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "có Chúa Giê-su, mọi sự sẽ dễ dàng",
+       "sha256": "91c1acce806270117fee4682920d5b98c3d374489e2e3f8d9d2b8eaff5df2a9c",
+       "bam_dong": "c3de7758d4fc7d259294320c7f6c1b48dfd41351"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cv 6,2-4: các tông đồ cũng chọn chuyên lo cầu nguyện và Lời Chúa trước mọi việc.",
+   "su_diep": "Phục vụ không để được tôn vinh, nhưng vì có Chúa ở cùng.",
+   "ap_dung": [
+    "Dành vài phút \"lên núi\" cầu nguyện trước một việc quan trọng.",
+    "Làm một việc phục vụ âm thầm không cần ai biết."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Bảy người được chọn: phục vụ bàn tiệc và phục vụ Lời",
+   "chu_de": "Căng thẳng giữa người Hy Lạp và người Do Thái dẫn Hội Thánh sơ khai đến một tác vụ mới để giữ hiệp thông.",
+   "loi_chua_nen": {
+    "ref": "Cv 6,2",
+    "doan": "firstReading",
+    "trich": "Chúng tôi bỏ việc rao giảng lời Chúa mà lo đi giúp bàn, thì không phải lẽ"
+   },
+   "luan_de": "Hội Thánh lớn lên thì nảy sinh va chạm; nhờ cầu nguyện và lắng nghe nhau, va chạm trở thành nguồn của tác vụ mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Căng thẳng ngay từ đầu",
+     "giai_thich": "Cộng đoàn sơ khai không phải lúc nào cũng lý tưởng; ngay từ đầu đã có tranh chấp giữa các nhóm.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,1",
+       "doan": "firstReading",
+       "trich": "các người Hy-lạp kêu trách các người Do-thái"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "Từ đầu đã nổ ra một căng thẳng, một cuộc tranh chấp",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "21680e6e437a474c0e951ac8d598c1e3300f3282"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/049.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "there was tension in the early community",
+       "sha256": "b2c5f157182d11b902e6ee17cb8713ede9c124dff7291befb350bc71ff7818b7",
+       "bam_dong": "486c4c771cfcc6c7a309af4c03517ca24c239b51"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hiệp nhất không đồng loạt",
+     "giai_thich": "Đối xử như anh em trong bình đẳng và tôn trọng thật khó, cần ơn Chúa; hiệp nhất không là đồng loạt.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,1",
+       "doan": "firstReading",
+       "trich": "khinh miệt các bà goá trong nhóm họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Muốn đối xử như anh em, trong sự bình đẳng và tôn trọng lẫn nhau thật khó",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "3deeea734738dad3cf6ca70c5c4d888547b21f0e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "những người lưu giữ các truyền thống cổ xưa nhất",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "67bfe786372bbebf475ba7100727ee1f43ddfca3"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Chuyên lo cầu nguyện và Lời Chúa",
+     "giai_thich": "Các tông đồ khám phá lại vai trò cốt yếu: cầu nguyện với Thiên Chúa và rao giảng cho con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,4",
+       "doan": "firstReading",
+       "trich": "chuyên lo cầu nguyện và phục vụ lời Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Cầu nguyện... nghĩa là liên hệ với Thiên Chúa, nghe lời Người",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "6edce107128a97288305e4fa6c49434165b68706"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/050.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The apostles emphasize evangelization as the major dimension of their ministry",
+       "sha256": "5588da55682692f0cc1ed3f482bb8fa715ccfe1b6fc5115f7f686cab6a7fe12b",
+       "bam_dong": "d6a76b67b5db7a0c9603bc40b3ee6e96a0e36709"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cộng đoàn chọn, các tông đồ đặt tay",
+     "giai_thich": "Bảy người do cộng đoàn chọn và được đặt tay; Hội Thánh lớn thì cần thêm người phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,6",
+       "doan": "firstReading",
+       "trich": "Các ngài cầu nguyện và đặt tay trên các vị đó"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/051.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Seven, chosen by the community, were designated by imposition of hands",
+       "sha256": "108bd512ba6dc65073e09d7e74da54bf74a34b0d80f1a44718b3272220fb9a6d",
+       "bam_dong": "ad88868d6fb0c16df2ad1059d71967a94856ec79"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/045.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "as the Church grows, more ministers are required to serve its needs",
+       "sha256": "5c22794fe74c2c51acdbb8e983c6db3a5ce7dd217b4f552eb78b6bd5f50d145f",
+       "bam_dong": "fb2e0a0bb81c8f4a0668e1e1398436a4ed54cc21"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Tranh chấp dẫn đến hiệp thông",
+     "giai_thich": "Cuộc tranh chấp có thể chia Hội Thánh làm hai nhưng đã sinh ra tổ chức mới để hiệp thông; ta tự hỏi về căng thẳng hôm nay.",
+     "kinh_thanh": [
+      {
+       "ref": "Cv 6,7",
+       "doan": "firstReading",
+       "trich": "Lời Chúa lan tràn, và số môn đồ ở Giêrusalem gia tăng rất nhiều"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Cuộc tranh chấp này đưa tới một tổ chức mới nhằm sự hiệp thông",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "c4c1a83eb1f6768f461a40a619047060b02148df"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "4026/062.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Đâu là những căng thẳng hiện thời trong Giáo Hội",
+       "sha256": "b672229db03b719445885793d64ba6ec618f9d740f93970be5c28022466b798f",
+       "bam_dong": "f32ab3153cacc30e963709442275424a83fcc848"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ga 6,15: Chúa tránh được tôn làm vua — quyền bính trong Hội Thánh là phục vụ.",
+   "su_diep": "Va chạm có thể trở thành cơ hội để Hội Thánh phục vụ tốt hơn nếu ta cầu nguyện và lắng nghe.",
+   "ap_dung": [
+    "Gỡ một hiểu lầm đang có trong gia đình hoặc giáo xứ.",
+    "Cầu nguyện cho các phó tế và những người phục vụ trong giáo xứ."
+   ],
+   "ap_dung_nam": [
+    null
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/4026/loi-chua.json",
+  "sha256": "fafd9e2424c031fac514e541b619e2765575f53ce7bdd935017b4816a7fda26c",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 26,
+  "so_doc_lap": 23,
+  "van_tay": "0be2c47c74a6dc789131b29e108b8b4a8657781fd085f0ccd09662740c56a7f8"
+ },
+ "van_tay_nguon": "3c5900b681966808a8de9f5fbb8d811bc99565d167a918f525ef4159074bb044",
+ "ghi_luc": "2026-12-15T10:34:23.778Z"
+}

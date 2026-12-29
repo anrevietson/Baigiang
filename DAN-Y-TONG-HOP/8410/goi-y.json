@@ -1,0 +1,333 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "8410",
+ "celebrationCode": "8410",
+ "ten_le": "Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn)",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  null
+ ],
+ "khong_dung": [
+  {
+   "duong_dan": "8410/020.md",
+   "ly_do": "Trùng một phần 76% với 011.md."
+  }
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-5), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-17",
+  "ghi_chu": "Biên soạn từ gói bài giảng thư mục 8410 (bài tiếng Anh nhiều) và bộ Lời Chúa (Xh 19,3-8a.16-20b; Tv 103; Rm 8,22-27; Ga 7,37-39)."
+ },
+ "goi_y": [
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "tieu_de": "Ai khát hãy đến cùng Ta mà uống",
+   "chu_de": "Giữa lễ Lều, Chúa Giêsu đứng lên mời kẻ khát đến cùng Người.",
+   "loi_chua_nen": {
+    "ref": "Ga 7,37-39",
+    "doan": "gospel",
+    "trich": "Ai khát nước hãy đến cùng Ta và uống"
+   },
+   "luan_de": "Lời mời ấy gắn với nghi thức nước Si-loam và là lời hứa Thánh Thần của Chúa, chuẩn bị Hiện Xuống.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tiết Thánh Mạc và nước Si-loam",
+     "giai_thich": "Ngày chót lễ Lều, có nghi lễ rửa tế đàn bằng nước suối Si-loam.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "Vào ngày cuối cùng và trọng đại của dịp lễ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/019.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "có lễ Rửa tế đàn bằng nước suối Si-loam",
+       "sha256": "9c534c55228a56aad05c157266dfa7a99c159e34634b160e4949324e9c3cff4e",
+       "bam_dong": "34f6631797d50cc14ad189a07185eede45547df0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Nước từ tảng đá hoang địa",
+     "giai_thich": "Lễ nhắc việc Thiên Chúa thương cho nước vọt ra từ đá qua Môisen và xin mưa.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "Ai khát nước hãy đến cùng Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/019.md",
+       "dong": [
+        13,
+        13
+       ],
+       "trich": "Thiên Chúa động lòng thương, mới dặn bảo Moi-sen lấy chiếc gậy",
+       "sha256": "9c534c55228a56aad05c157266dfa7a99c159e34634b160e4949324e9c3cff4e",
+       "bam_dong": "2ee48d46e5fc25c59963fc037f9047dc8cbfd133"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Nước kéo từ Si-loam vào Đền thờ",
+     "giai_thich": "Thành Giêrusalem khô cạn nên người ta dẫn nước từ suối Giakhôn, và mỗi sáng vị tư tế rước bình vàng nước vào Đền thờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "đứng lên giảng lớn tiếng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/019.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "vị tư tế cầm một chiếc bình vàng",
+       "sha256": "9c534c55228a56aad05c157266dfa7a99c159e34634b160e4949324e9c3cff4e",
+       "bam_dong": "1083909ff96605473469adb092a84d22efc36e5c"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/019.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Tại sao có nước ở Si-loam",
+       "sha256": "9c534c55228a56aad05c157266dfa7a99c159e34634b160e4949324e9c3cff4e",
+       "bam_dong": "910f89d736add54539f49e2cdb2c9fc887f4aadc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Lời hứa Thánh Thần chuẩn bị Hiện Xuống",
+     "giai_thich": "Chúa hứa sai Thánh Thần khi hoàn tất công việc bằng chết và sống lại. Đây là suy niệm theo bài đọc, không phải dàn ý chính thức.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "Người nói điều ấy về Chúa Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/009.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "It is Jesus' promise of the Spirit",
+       "sha256": "85e86bd326d7fe97ca8bd73d6310f0650dfcd1d5360e304a26a3316293ffc263",
+       "bam_dong": "1a886c4a82a50c11d9d9127c0ae7cb60739c5d24"
+      },
+      {
+       "loai": "kim-chi-nam",
+       "so": "15",
+       "trich": "it reflects on the meaning of the readings and prayers of a given celebration in light of the Paschal Mystery"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Xh 19: Thiên Chúa ngự xuống Sinai; Rm 8,22-27: Thánh Thần nâng đỡ chúng ta.",
+   "su_diep": "Ai khát hãy đến cùng Chúa.",
+   "ap_dung": [
+    "Dọn lòng chờ Hiện Xuống bằng cầu nguyện.",
+    "Nhận ra mình khát điều gì nơi Chúa."
+   ]
+  },
+  {
+   "ap_dung_nam": [
+    null
+   ],
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "tieu_de": "Dòng sông Thần Khí từ lòng người tin",
+   "chu_de": "Ai tin Chúa sẽ có nước hằng sống chảy từ lòng; đó là Thánh Thần Chúa ban sau khi Người được tôn vinh.",
+   "loi_chua_nen": {
+    "ref": "Ga 7,37-39",
+    "doan": "gospel",
+    "trich": "từ lòng họ nước hằng sống sẽ chảy ra như giòng sông"
+   },
+   "luan_de": "Thánh Thần là nước trường sinh, là Thần Khí của Chúa Giêsu và nâng đỡ chúng ta trong yếu hèn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Nước trường sinh ám chỉ Thánh Linh",
+     "giai_thich": "Chúa xưng mình ban nước trường sinh, nghĩa là ân điển của Thánh Thần.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "ai tin nơi Ta"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/019.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Chúa Giê-su xưng mình có phép ban nước trường sinh",
+       "sha256": "9c534c55228a56aad05c157266dfa7a99c159e34634b160e4949324e9c3cff4e",
+       "bam_dong": "0f4b4cabe6881fc2bac1250407d966b9b27608e5"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Tín hữu là sông nước hằng sống",
+     "giai_thich": "Người có Thánh Thần như con sông tuôn sự sống trên vùng đất khô cằn quanh mình.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "từ lòng họ nước hằng sống"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/011.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Christian people possessing the Spirit would be like rivers of living water",
+       "sha256": "ab2b03c60f0b4469e33f3f18932a1f67ea4b06309573eb1b5293e383f7424ca6",
+       "bam_dong": "6a1a4b187be58b99b7e8dd74b40d53ec92744956"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thần Khí của Chúa Giêsu",
+     "giai_thich": "Nghi lễ đổ nước ngày chót lễ Lều là biểu tượng cho thời Thiên sai; Thánh Thần chỉ được tuôn đổ sau chết và sống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "vì bởi Chúa Giêsu chưa được tôn vinh"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/015.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "For John the Spirit is the Spirit of Jesus",
+       "sha256": "c9e6aa666f6e980ea6429cfc5f8d2669c44f46bd1bb7cecf84e7e0d39bd3dda5",
+       "bam_dong": "711624dbd6ff5415bbdd91662bbf7dc3204e2490"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sau khi hoàn tất công việc",
+     "giai_thich": "Chúa sai Thánh Thần trên môn đệ sau khi hoàn tất công việc bằng chết và sống lại.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "mà các kẻ tin nơi Người sẽ lãnh lấy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/010.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "a Spirit Jesus would send on his disciples after he had completed his work",
+       "sha256": "2c0e5920e74120e84d69222a55be2b5407f0fb9d67319ff8abac85e162ef1455",
+       "bam_dong": "2c5b2eaffebcb047f34371ea2b2cb9686ac7cddb"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thần Khí nâng đỡ sự yếu hèn",
+     "giai_thich": "Tạo vật và con người rên siết, chỉ tiếng rên của Thánh Thần mới mang hy vọng, và Ngài giúp ta cầu nguyện đúng cách.",
+     "kinh_thanh": [
+      {
+       "ref": "Ga 7,37-39",
+       "doan": "gospel",
+       "trich": "Người nói điều ấy về Chúa Thánh Thần"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/014.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "Creation groans; humanity groans but it is only the groaning of the Spirit which gives hope to both",
+       "sha256": "e821b63b9f1463bc3d9a4f7f0f64f1ad630cbc2495c04eff6381f918d517c7f8",
+       "bam_dong": "a19f25f10cc7b2ee0ae8873276c212ef226c9d7a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "8410/021.md",
+       "dong": [
+        11,
+        11
+       ],
+       "trich": "The Spirit given to us helps our weakness and enables us to pray as we ought",
+       "sha256": "672689455bc3fa3d6fd13746171faa0c2d069e06d243ad2c7084edd808cb8e30",
+       "bam_dong": "55e8453e126dc5058aad1a1e26b0d87335c04f94"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Rm 8,22-27: Thánh Thần cầu xin cho chúng ta; Xh 19: giao ước Sinai.",
+   "su_diep": "Xin Thánh Thần làm dòng sông sự sống trong tôi.",
+   "ap_dung": [
+    "Cầu xin Chúa Thánh Thần mỗi ngày.",
+    "Mang sự sống đến nơi khô cằn."
+   ]
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/8410/loi-chua.json",
+  "sha256": "66d8a70b8994f4b773f441093003e4dca8f667aa53c1c73024af38cc736cebde",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 8,
+  "so_doc_lap": 8,
+  "van_tay": "72e0f58b70c9079b6f7f7debfe92d8e876fc38d800f4ab2558160be75f15912f"
+ },
+ "van_tay_nguon": "13fa710b55a21e1cefcd033ec998859a8a4e1fff0a3cca32cb0ad63676e86215",
+ "ghi_luc": "2026-12-17T02:15:15.441Z"
+}
