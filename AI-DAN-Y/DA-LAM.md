@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T04:51:41.757Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T04:54:06.848Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 589 · ⬜ Chưa làm 1 · 🛠️ Đang làm 2.
+Tổng 592 thư mục mã lễ: ✅ Xong 590 · ⬜ Chưa làm 1 · 🛠️ Đang làm 1.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -487,7 +487,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5336-I-II | Thứ Bảy tuần XXXIII Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5340-A | Chúa Nhật XXXIV Thường Niên — Chúa Kitô Vua Vũ Trụ — Năm A | ✅ Xong | 5 | 18 | 61 | da-duyet: 5 | 2026-12-29 |
 | 5340-B | Chúa nhật XXXIV Thường niên B – Chúa Giêsu Kitô, Vua vũ trụ | ✅ Xong | 5 | 20 | 58 | da-duyet: 5 | 2026-12-22 |
-| 5340-C |  | 🛠️ Đang làm |  |  |  |  |  |
+| 5340-C | Chúa Nhật XXXIV Thường Niên — Chúa Kitô Vua Vũ Trụ — Năm C | ✅ Xong | 5 | 17 | 38 | draft: 5 | 2026-12-29 |
 | 5341-I-II | Thứ Hai tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5342-I-II | Thứ Ba tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-21 |
 | 5343-I-II | Thứ Tư tuần XXXIV Thường Niên | ✅ Xong | 4 | 16 | 25 | draft: 4 | 2026-12-29 |
