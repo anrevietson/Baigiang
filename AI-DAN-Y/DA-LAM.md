@@ -1,8 +1,8 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T04:36:42.143Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T04:49:53.421Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
-Tổng 592 thư mục mã lễ: ✅ Xong 584 · ⬜ Chưa làm 8.
+Tổng 592 thư mục mã lễ: ✅ Xong 585 · ⬜ Chưa làm 1 · 🛠️ Đang làm 6.
 
 Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (thêm `--lam-lai` nếu thật sự muốn làm lại).
 
@@ -487,8 +487,10 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5336-I-II | Thứ Bảy tuần XXXIII Thường Niên | ✅ Xong | 5 | 23 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5340-A | Chúa Nhật XXXIV Thường Niên — Chúa Kitô Vua Vũ Trụ — Năm A | ✅ Xong | 5 | 18 | 61 | da-duyet: 5 | 2026-12-29 |
 | 5340-B | Chúa nhật XXXIV Thường niên B – Chúa Giêsu Kitô, Vua vũ trụ | ✅ Xong | 5 | 20 | 58 | da-duyet: 5 | 2026-12-22 |
+| 5340-C |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5341-I-II | Thứ Hai tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 16 | da-duyet: 5 | 2026-12-21 |
 | 5342-I-II | Thứ Ba tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-21 |
+| 5343-I-II |  | 🛠️ Đang làm |  |  |  |  |  |
 | 5344-I-II | Thứ Năm tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 26 | da-duyet: 5 | 2026-12-21 |
 | 5345-I-II | Thứ Sáu tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 19 | da-duyet: 5 | 2026-12-21 |
 | 5346-I-II | Thứ Bảy tuần XXXIV Thường Niên | ✅ Xong | 5 | 25 | 23 | da-duyet: 5 | 2026-12-21 |
@@ -520,6 +522,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80111 | Lễ Các Thánh Nam Nữ (1/11) | ✅ Xong | 5 | 22 | 45 | da-duyet: 5 | 2026-12-22 |
 | 80158 | Tết Trung Thu (cầu cho thiếu nhi) | ✅ Xong | 2 | 6 | 2 | da-duyet: 2 | 2026-12-20 |
 | 80202 | Lễ Dâng Chúa Giêsu trong Đền Thánh (Lễ Nến) | ✅ Xong | 4 | 14 | 20 | da-duyet: 4 | 2026-12-11 |
+| 80204 | Thánh Phanxicô Paola, ẩn tu | ✅ Xong | 2 | 6 | 1 | draft: 2 | 2026-12-29 |
 | 80208 | Thánh Êusêbiô Vercelli, giám mục | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
 | 80210 | Các Thiên Thần Hộ Thủ (2/10) | ✅ Xong | 4 | 14 | 3 | da-duyet: 4 | 2026-12-20 |
 | 80211 | Cầu nguyện cho các tín hữu qua đời (2/11) | ✅ Xong | 5 | 24 | 20 | da-duyet: 5 | 2026-12-22 |
@@ -552,18 +555,21 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 81509 | Đức Mẹ Sầu Bi | ✅ Xong | 3 | 9 | 8 | da-duyet: 3 | 2026-12-20 |
 | 81511 | Thánh Albertô Cả, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 81607 | Đức Mẹ núi Camêlô | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-19 |
+| 81710 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 81810 | Thánh Luca, tác giả sách Tin Mừng | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
 | 81811 | Cung hiến thánh đường thánh Phêrô và thánh đường thánh Phaolô | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-11-13 |
 | 81903 | Thánh Giuse, bạn trăm năm Đức Maria (19/3) | ✅ Xong | 5 | 21 | 17 | da-duyet: 5 | 2026-12-11 |
 | 81908 | Thánh Gioan Êuđê, linh mục | ✅ Xong | 2 | 6 | 1 | da-duyet: 2 | 2026-12-20 |
 | 82102 | Thánh Phêrô Đamianô, giám mục, tiến sĩ Hội Thánh | ✅ Xong | 2 | 8 | 1 | da-duyet: 2 | 2026-12-26 |
 | 82109 | Thánh Mát-thêu, tông đồ, tác giả sách Tin Mừng | ✅ Xong | 3 | 10 | 2 | da-duyet: 3 | 2026-12-20 |
+| 82111 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 82112 | Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12) | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82202 | Lập Tông Tòa thánh Phêrô (22/02) | ✅ Xong | 3 | 12 | 9 | da-duyet: 3 | 2026-12-11 |
 | 82207 | Thánh nữ Maria Mađalêna | ✅ Xong | 2 | 8 | 2 | da-duyet: 2 | 2026-12-19 |
 | 82311 | Thánh Clêmentê I, Giáo hoàng, tử đạo | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 82406 | Sinh nhật thánh Gioan Tẩy Giả (24/6) | ✅ Xong | 5 | 22 | 24 | da-duyet: 5 | 2026-12-18 |
 | 82408 | Thánh Bartôlômêô Tông Đồ | ✅ Xong | 3 | 9 | 2 | da-duyet: 3 | 2026-12-20 |
+| 82410 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 82411 | Các Thánh Tử đạo Việt Nam (24/11) | ✅ Xong | 5 | 20 | 20 | da-duyet: 5 | 2026-12-22 |
 | 82501 | Thánh Phaolô Tông đồ trở lại | ✅ Xong | 4 | 12 | 13 | da-duyet: 4 | 2026-12-04 |
 | 82503 | Lễ Truyền Tin (25/3) | ✅ Xong | 5 | 25 | 21 | da-duyet: 5 | 2026-12-15 |
@@ -587,6 +593,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 8410 | Chiều: Lễ vọng Chúa Thánh Thần Hiện Xuống (lễ tùy chọn) | ✅ Xong | 2 | 9 | 8 | da-duyet: 2 | 2026-12-17 |
 | 92406 | Lễ vọng Sinh nhật Thánh Gioan Tẩy Giả | ✅ Xong | 1 | 4 | 4 | da-duyet: 1 | 2026-12-19 |
 | 92412 | Lễ Vọng Giáng Sinh (chiều 24 tháng 12) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-03 |
+| 92512 |  | 🛠️ Đang làm |  |  |  |  |  |
 | 92906 | Lễ vọng Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 2 | 7 | 2 | da-duyet: 2 | 2026-12-19 |
 | 95001-A | Chúa Giêsu chịu phép rửa | ✅ Xong | 5 | 20 | 75 | da-duyet: 5 | 2026-12-26 |
 | 95001-B | Lễ Chúa Giêsu Chịu Phép Rửa — Năm B | ✅ Xong | 4 | 17 | 61 | da-duyet: 4 | 2026-12-11 |

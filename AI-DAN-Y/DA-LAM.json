@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-29T04:36:42.143Z",
+ "cap_nhat": "2026-12-29T04:49:53.421Z",
  "tong_thu_muc": 592,
  "dem": {
-  "xong": 584,
-  "chua": 8
+  "xong": 585,
+  "chua": 1,
+  "dang-lam": 6
  },
  "da_lam": [
   {
@@ -6234,6 +6235,15 @@
    }
   },
   {
+   "thu_muc": "5340-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5341-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai tuần XXXIV Thường Niên",
@@ -6257,6 +6267,15 @@
    "van_tay_nguon": "5de0f58a48853672466d5159eed871a8fb602f4e8aa9a5f814072bf1f2a7bb42",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5343-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -6660,6 +6679,19 @@
    "van_tay_nguon": "081d93b032e639f5a2610cc840fea10f043326e2f4a25a1a84e6aafae471c580",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "80204",
+   "trang_thai": "xong",
+   "ten_le": "Thánh Phanxicô Paola, ẩn tu",
+   "so_goi_y": 2,
+   "so_luan_diem": 6,
+   "so_bai_da_doc": 1,
+   "ghi_luc": "2026-12-29T04:49:38.354Z",
+   "van_tay_nguon": "6d47c6bb7cd3cd5f3a8b60ff88027b2a35a8c44eedbb221693241d21ea3da7d3",
+   "duyet": {
+    "draft": 2
    }
   },
   {
@@ -7079,6 +7111,15 @@
    }
   },
   {
+   "thu_muc": "81710",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
+   }
+  },
+  {
    "thu_muc": "81810",
    "trang_thai": "xong",
    "ten_le": "Thánh Luca, tác giả sách Tin Mừng",
@@ -7157,6 +7198,15 @@
    }
   },
   {
+   "thu_muc": "82111",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
+   }
+  },
+  {
    "thu_muc": "82112",
    "trang_thai": "xong",
    "ten_le": "Thánh Phêrô Canisiô, linh mục, tiến sĩ Hội Thánh (21/12)",
@@ -7232,6 +7282,15 @@
    "van_tay_nguon": "124424760f1b8d20cbd223bcb96da03177295639dcd68db1aa5e4330e27b381b",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "82410",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": true,
+    "ban_nhap": true
    }
   },
   {
@@ -7531,6 +7590,15 @@
    "van_tay_nguon": "d77484c10c7f1d8fa70cfc383698b246de42043cd027f90e1ec5401bb09fd85e",
    "duyet": {
     "da-duyet": 3
+   }
+  },
+  {
+   "thu_muc": "92512",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 12,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
