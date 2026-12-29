@@ -1,0 +1,760 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5050-B",
+ "celebrationCode": "5050",
+ "ten_le": "Chúa Nhật V Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5050-B/001-tach-04.md",
+   "ly_do": "truyện kể về việc chậm trễ, ít gắn bản văn"
+  },
+  {
+   "duong_dan": "5050-B/017.md",
+   "ly_do": "trùng bài 008"
+  },
+  {
+   "duong_dan": "5050-B/043.md",
+   "ly_do": "trùng bài 030"
+  },
+  {
+   "duong_dan": "5050-B/047.md",
+   "ly_do": "trùng bài 001-tach-03"
+  },
+  {
+   "duong_dan": "5050-B/048.md",
+   "ly_do": "đổi mới bản thân, ít gắn bản văn"
+  },
+  {
+   "duong_dan": "5050-B/056.md",
+   "ly_do": "trùng bài 001-tach-02"
+  },
+  {
+   "duong_dan": "5050-B/057.md",
+   "ly_do": "phần lớn lặp bài 001-tach-02"
+  },
+  {
+   "duong_dan": "5050-B/059.md",
+   "ly_do": "gần trùng bài 051"
+  },
+  {
+   "duong_dan": "5050-B/064.md",
+   "ly_do": "phần lớn trùng bài 062"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Bàn tay chữa lành của Đấng được sai",
+   "chu_de": "Chúa Giêsu chữa bệnh như dấu Nước Trời đã đến và đi khắp nơi loan Tin Mừng.",
+   "loi_chua_nen": {
+    "ref": "Mc 1, 29-39",
+    "doan": "gospel",
+    "trich": "Tiến lại gần, Người cầm tay bà, và nâng đỡ dậy"
+   },
+   "luan_de": "Một ngày ở Caphácnaum cho thấy Đấng Cứu Thế đến làm gì cho con người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Dấu chỉ thời cứu độ",
+     "giai_thich": "Phép lạ cho thấy Thiên Chúa đang hành động nơi Người, và còn mời khám phá sâu hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Người chữa nhiều người đau ốm những chứng bệnh khác nhau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/030.md",
+       "dong": [
+        55,
+        55
+       ],
+       "trich": "thời đại cánh chung hay thiên sai đã đến trong bản thân Chúa Giêsu",
+       "sha256": "9cc105fd012106447e726c50d934f6c702d90e2d877ed0950ef2579a033d7a27",
+       "bam_dong": "0c9847a288cd6e03ff30e78abdd88ca0fb9bb077"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "547-550",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Thầy thuốc hôm nay",
+     "giai_thich": "Người vẫn chạm đến bệnh nhân qua bí tích Hòa giải và Xức Dầu.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 146, 1-2. 3-4. 5-6",
+       "doan": "psalms",
+       "trich": "Chính Người chữa những kẻ giập nát tâm can"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/053.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "chữa lành và tăng sức con người đau yếu bằng bí tích xức dầu",
+       "sha256": "94c3e2f37ac557c973aabc53e6ad790e0098ee99cb941e4c4e3e626f99c92127",
+       "bam_dong": "a7d3d39128e86e45d0e926ec9dfe3975b33319b9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1502-1505",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Loan báo không thể hoãn",
+     "giai_thich": "Thành công ở một nơi không giữ chân Người; còn bao làng đang chờ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Chúng ta hãy đi đến những làng, những thành lân cận"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/030.md",
+       "dong": [
+        138,
+        138
+       ],
+       "trich": "Tin mừng để thỏa mãn cho tôi thôi",
+       "sha256": "9cc105fd012106447e726c50d934f6c702d90e2d877ed0950ef2579a033d7a27",
+       "bam_dong": "cb73759e26a136731e837c0a453dcdef38226d3b"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "875, 1122",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cầm lấy từng người",
+     "giai_thich": "Con Thiên Chúa làm người để có đôi tay nâng đỡ riêng từng ai.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "lập tức người ta nói cho Người biết bệnh tình của bà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/037.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Chúa cầm lấy tay loài người",
+       "sha256": "4f9b3ed4cf2e7fc5e894073d26bd3ebc73b4a298074e8117460bea3129da04fe",
+       "bam_dong": "ca00e17ae37a3a5933227c6611aaa62e8aa19f63"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Gióp kêu lên vì kiếp khổ; Tin Mừng đáp bằng bàn tay nâng dậy; Phaolô đem tin ấy đến mọi người.",
+   "su_diep": "Nước Trời đến gần nơi ai để Chúa chạm vào đời mình.",
+   "ap_dung": [
+    "Đưa cho Chúa một \"cơn sốt\" của mình: giận, ham, lo.",
+    "Báo cho cha xứ khi trong nhà có người cần Xức Dầu."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Sớm tinh sương nơi thanh vắng",
+   "chu_de": "Giữa bao việc, Chúa Giêsu vẫn dậy sớm gặp Cha và từ đó lên đường.",
+   "loi_chua_nen": {
+    "ref": "Mc 1, 29-39",
+    "doan": "gospel",
+    "trich": "đi đến một nơi thanh vắng và cầu nguyện tại đó"
+   },
+   "luan_de": "Ai cũng bận; câu hỏi là ta lấy sức ở đâu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gặp gỡ Cha",
+     "giai_thich": "Điều người môn đệ đầu tiên khám phá là Thầy coi việc ở với Cha là cốt yếu.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Sáng sớm tinh sương, Người chỗi dậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/052.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "điều quan trọng là",
+       "sha256": "e739be31841d56535f0a6549d204ea266f78c2a73902262d29802fa9059002c2",
+       "bam_dong": "67b82d75cfd16a49b653f7cd3c42bf70cf7afcc7"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Vẫn tìm ra giờ",
+     "giai_thich": "Đám đông vây suốt ngày, Người vẫn có cách tìm chỗ yên.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "và cả thành tụ họp trước cửa nhà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/035.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Chúa Giêsu vẫn dành thời giờ đề cầu nguyện",
+       "sha256": "5bd0bf8c1a795bcc925b56c3b65c566225b56ab35e763e8b5a6e82f56f426154",
+       "bam_dong": "ee29331d315cfb028ef35ed9f11b081205fb0707"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Một góc riêng",
+     "giai_thich": "Một chỗ yên trong nhà hay nhà thờ giúp ta mở lòng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/042.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "một nhà nguyện nhỏ bé, một không gian của riêng mình",
+       "sha256": "7c08a0420eb8c4b7fbe33ccdda5ae135f912fa54cb682ab03c83518597ff13d9",
+       "bam_dong": "a5d7ef3d90760876bcb9a4b718b00a8f2dc70950"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Cội nguồn sứ vụ",
+     "giai_thich": "Muốn đem Chúa cho người khác thì trước hết phải lắng nghe ý Cha.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Simon và các bạn chạy đi tìm Người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/031.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "Đó cũng là điều kiện phải có của mọi sứ vụ",
+       "sha256": "e413f12897b529b3503e4fd012c8a4b04db75020ea4bc1de150b3f88e1582f8e",
+       "bam_dong": "c76b1d9a0bfbc24e8ef084ede1e356397a63c99f"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Hai nhịp một lòng",
+     "giai_thich": "Cầu nguyện không phải trốn việc mà là trở lại với người ta mạnh hơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Mọi người đều đi tìm Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/041.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "cách kết hợp giữa hoạt động và chiêm niệm",
+       "sha256": "d57821764ce0ee371c1fee9c8382c8119c2424cca6a12750b663e1fd1fa31cb8",
+       "bam_dong": "04a20878d873969af3efb4cbd512b1d8c9f994b0"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Sức rao giảng không mệt của Phaolô và của Chúa cùng phát xuất từ sự kết hiệp ấy.",
+   "su_diep": "Không quỳ xuống thì khó đứng lâu để phục vụ.",
+   "ap_dung": [
+    "Dậy sớm hơn mười phút để cầu nguyện.",
+    "Tắt điện thoại trong giờ kinh."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Được nâng dậy để phục vụ",
+   "chu_de": "Bà mẹ vợ ông Simon vừa khỏi liền phục vụ: ơn lành nhận được là để trao đi.",
+   "loi_chua_nen": {
+    "ref": "Mc 1, 29-39",
+    "doan": "gospel",
+    "trich": "Bà liền khỏi cảm sốt và đi tiếp đãi các ngài"
+   },
+   "luan_de": "Một chi tiết ngắn mà nói cả đời người Kitô hữu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chỗi dậy với Đấng Phục Sinh",
+     "giai_thich": "Chữ \"đỡ dậy\" gợi đến sống lại: Người cho ta đứng lên để phục vụ.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Người cầm tay bà, và nâng đỡ dậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/030.md",
+       "dong": [
+        59,
+        59
+       ],
+       "trich": "Chúa Kitô cũng đến cho ta chỗi dậy",
+       "sha256": "9cc105fd012106447e726c50d934f6c702d90e2d877ed0950ef2579a033d7a27",
+       "bam_dong": "c75248440a0e19c1f4c3a404b8c73e9aaf6a85d2"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Phục vụ Hội Thánh",
+     "giai_thich": "Ai nếm được sức sống mới thì muốn góp tay cho cộng đoàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "đi tiếp đãi các ngài"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/050.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Không muốn phục vụ hội thánh là dấu chỉ",
+       "sha256": "3fb00ba3c82d221afeb37d1512899efc86fc65170bd24d99bf6e5cb9bfc34837",
+       "bam_dong": "8333709318acbedea17ab344015641727cbb16f0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Dùng ơn thế nào",
+     "giai_thich": "Sức khỏe được trả lại có thể phung phí hay đem giúp người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/001-tach-02.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "phục vụ một cách mới mẻ",
+       "sha256": "c74c2b2b5b3660f34f8176e9ed7caa6263c0f0d7a294136472dbe44403ef4c40",
+       "bam_dong": "938dfa044821dab0e6d815c89cf78082818a406d"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Bắt đầu từ lòng thương",
+     "giai_thich": "Thiếu tài không đáng lo bằng thiếu tình.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/001-tach-03.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "tình thương ấy sẽ thúc đẩy chúng ta hành động",
+       "sha256": "df4ae04d77030eabc3c19f6cade053b86d9c2a3976b7a500a9f306139f5f188e",
+       "bam_dong": "5ee730aa16a03701805a2ffd1c6122c8e89422bd"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Thăm người đau yếu",
+     "giai_thich": "Không làm phép lạ được, ta vẫn đến ngồi nghe với lòng cảm thông.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "người ta dẫn đến Người tất cả những bệnh nhân"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/045.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "lắng nghe họ tỏ lộ tâm sự",
+       "sha256": "b1d19fa4d0a9c3bcc96eb473b045d391be11d9bc2ad727abf4bc71cdfbe02cc8",
+       "bam_dong": "2643c93e8b8f9b74f9947c784e4684162b379a6d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô cũng được cứu rồi trở nên tôi tớ mọi người như người phụ nữ được khỏi.",
+   "su_diep": "Khỏe lại là để yêu nhiều hơn.",
+   "ap_dung": [
+    "Nhận một việc nhỏ trong giáo xứ.",
+    "Thăm một người già neo đơn trong xóm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Một hơi thở trước mặt Chúa",
+   "chu_de": "Lời than của Gióp được đón nhận; Chúa không giảng về đau khổ mà đến gần người đau khổ.",
+   "loi_chua_nen": {
+    "ref": "G 7, 1-4. 6-7",
+    "doan": "firstReading",
+    "trich": "đời sống tôi chỉ là một hơi thở"
+   },
+   "luan_de": "Sách Thánh không giấu nỗi ê chề của kiếp người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đừng vội trách Chúa",
+     "giai_thich": "Đau khổ không tự nhiên là hình phạt; Người là nguồn sự sống.",
+     "kinh_thanh": [
+      {
+       "ref": "G 7, 1-4. 6-7",
+       "doan": "firstReading",
+       "trich": "Khổ dịch là đời sống của con người trên trái đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/036.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chúng ta đừng vội kêu trách Thiên Chúa",
+       "sha256": "a59999010a55bf701abfa327040b7557bd131b25b2c24c20703dd2f87ab954cb",
+       "bam_dong": "e717a9392b890086f80c67093dd611c27b5bbc8f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Hỏi phải làm gì",
+     "giai_thich": "Chúa dạy hành động trước đau khổ hơn là cắt nghĩa nó.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Người chữa nhiều người đau ốm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/008.md",
+       "dong": [
+        188,
+        188
+       ],
+       "trich": "Ngài dạy phải làm gì trước đau khổ",
+       "sha256": "bf94b40a452802568aeb3d468eaac4796b581bd1f3566fab15ad935737bcd393",
+       "bam_dong": "d6ab2edd1a9c1abb2f73256706cb33ea2183dd2f"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đau khổ có ý nghĩa",
+     "giai_thich": "Người không xóa hết khổ đau nhưng làm cho nó mang ơn cứu độ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/038.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "đem lại cho đau khổ một ý nghĩa cứu độ",
+       "sha256": "41b246bc3d046fb60a22bf0e50be3ba0ab6f8066000c616ef980fa0ac9e7f685",
+       "bam_dong": "7bb5ff239ebc7c4394910bac28faf5ae5fc39f3a"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Phó thác làm chứng",
+     "giai_thich": "Người tín hữu vẫn vui sống trong thiếu thốn là lời giảng mạnh.",
+     "kinh_thanh": [
+      {
+       "ref": "Tv 146, 1-2. 3-4. 5-6",
+       "doan": "psalms",
+       "trich": "Chúa nâng cao những kẻ khiêm cung"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/062.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "chính thái độ vui lòng chấp nhận",
+       "sha256": "4038bb542ca5a9b21273df067a38c55f80ca4c69b999b7c8b759ce265baac3fb",
+       "bam_dong": "758ade31aeaf6c0e6265c01c6f2bece5c8a0c1b0"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Nhịp cầu đến với nhau",
+     "giai_thich": "Nỗi khổ của người này gọi người kia đến an ủi, giúp đỡ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/036.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "cơ hội để con người đến với nhau",
+       "sha256": "a59999010a55bf701abfa327040b7557bd131b25b2c24c20703dd2f87ab954cb",
+       "bam_dong": "a75304194a0d930b70be2a0d9c8fd75ebf3c13c9"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca ca tụng Đấng băng bó vết thương, điều Tin Mừng cho thấy nơi Chúa Giêsu.",
+   "su_diep": "Người đau khổ không bị bỏ rơi: có một bàn tay đang đưa ra.",
+   "ap_dung": [
+    "Dâng một nỗi đau đang mang trong Thánh lễ.",
+    "Đừng giảng giải cho người đang khổ; hãy ở bên họ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Vô phúc nếu tôi không rao giảng",
+   "chu_de": "Tin Mừng là nhu cầu thúc bách; người rao giảng nên mọi sự cho mọi người.",
+   "loi_chua_nen": {
+    "ref": "1 Cr 9, 16-19. 22-23",
+    "doan": "secondReading",
+    "trich": "Vô phúc cho tôi, nếu tôi không rao giảng Tin Mừng"
+   },
+   "luan_de": "Phaolô coi việc loan báo không phải để được vinh quang mà là bổn phận của tình yêu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Gần gũi mọi hạng người",
+     "giai_thich": "Tự làm nô lệ cho Tin Mừng nghĩa là chịu khó bước vào cảnh người nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 9, 16-19. 22-23",
+       "doan": "secondReading",
+       "trich": "Tôi đã nên mọi sự đối với tất cả mọi người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/018.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "tự biến mình thành người nô lệ cho Tin Mừng",
+       "sha256": "e97bad94d15d910bd84a7b2b021bdfdd748fc8641c78f1b8191e0fb509c96b92",
+       "bam_dong": "c32825a91b5bbce0fca6b725f5dd78414cc29fea"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Lời đi đôi với việc",
+     "giai_thich": "Yêu thương và kính trọng làm cho lời nói có sức thuyết phục.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 1, 29-39",
+       "doan": "gospel",
+       "trich": "Và Người đi rao giảng trong các hội đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/040.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Tin Mừng phải chứng tỏ bằng yêu thương",
+       "sha256": "5617f1a967b1197f6421ba70bc4141b7f11db6ab0326d14aa09a0335147864c2",
+       "bam_dong": "055abd907b03c9135b51bc16b61adb02609c5807"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Múc nguồn từ Cha",
+     "giai_thich": "Hoạt động truyền giáo cạn kiệt nếu không được nuôi bằng cầu nguyện.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/040.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "múc lấy nguồn sức mạnh cho hoạt động truyền giáo",
+       "sha256": "5617f1a967b1197f6421ba70bc4141b7f11db6ab0326d14aa09a0335147864c2",
+       "bam_dong": "40bea7a8ce6a0ff154e89987979a123f3c1f6a15"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đau với người đau",
+     "giai_thich": "Người nhà sa sút đức tin cần lời cầu, lời nhắc và sự gần gũi.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Cr 9, 16-19. 22-23",
+       "doan": "secondReading",
+       "trich": "Tôi đã ăn ở như người yếu đau đối với những kẻ yếu đau"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5050-B/063.md",
+       "dong": [
+        40,
+        40
+       ],
+       "trich": "sa sút đức tin nơi anh chị em",
+       "sha256": "af7dcb79e824ffdeb755126f676907528dbbc5b1e5b2bb2a927e390ad311cdb4",
+       "bam_dong": "14711fa36030c7c51e7ebfd2c68cbb9465314ecb"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Lời \"Ta cũng rao giảng ở đó nữa\" của Chúa trở thành nỗi thao thức của Phaolô.",
+   "su_diep": "Đã nhận Tin Mừng không công thì đem biếu không.",
+   "ap_dung": [
+    "Mời một người quen lâu không đi lễ cùng đi.",
+    "Chia sẻ một câu Lời Chúa với người trong nhà."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5050-B/loi-chua.json",
+  "sha256": "4788729ec086503f929cfd7e2d82c3fe552a1c7fff28c843d722c6de2ef94c93",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 41,
+  "so_doc_lap": 37,
+  "van_tay": "78f795b944747487c4934cdc1e77ba25a8bede1b37daa7c67ceea4c165dfb260"
+ },
+ "van_tay_nguon": "fc76489388a6d28a55d8ff8fcb32c597b99e4ebd74c8f5a4df624b7a25f9ba84",
+ "ghi_luc": "2026-12-29T03:12:20.583Z"
+}
