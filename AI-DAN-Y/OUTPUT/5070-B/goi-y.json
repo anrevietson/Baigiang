@@ -1,0 +1,861 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5070-B",
+ "celebrationCode": "5070",
+ "ten_le": "Chúa Nhật VII Thường Niên — Năm B",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "B"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5070-B/039.md",
+   "ly_do": "trùng 001"
+  },
+  {
+   "duong_dan": "5070-B/043.md",
+   "ly_do": "chỉ là một đoạn dẫn ngắn"
+  },
+  {
+   "duong_dan": "5070-B/054.md",
+   "ly_do": "trùng 033"
+  },
+  {
+   "duong_dan": "5070-B/060.md",
+   "ly_do": "trùng 004-tach-02"
+  },
+  {
+   "duong_dan": "5070-B/067.md",
+   "ly_do": "trùng 011"
+  },
+  {
+   "duong_dan": "5070-B/074.md",
+   "ly_do": "trùng 022"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Thầy thuốc của hồn và xác",
+   "chu_de": "Đức Kitô chữa lành, tha tội và là lời “Có” của Thiên Chúa",
+   "loi_chua_nen": {
+    "ref": "Mc 2, 1-12",
+    "doan": "gospel",
+    "trich": "Hỡi con, tội lỗi con được tha"
+   },
+   "luan_de": "Người ta đem đến một thân xác bất toại; Đức Giêsu chữa cả con người, bắt đầu từ chỗ sâu nhất là tội lỗi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chúa chăm sóc con người toàn diện",
+     "giai_thich": "Đức Giêsu thấy nhu cầu thể xác nhưng không dừng ở đó; Ngài không bỏ rơi phần nào của con người.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 2, 1-12",
+       "doan": "gospel",
+       "trich": "hãy chỗi dậy, vác chõng mà về nhà"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/011.md",
+       "dong": [
+        92,
+        92
+       ],
+       "trich": "Khi thấy người ta khiêng người bất toại đến, Đức Giêsu biết ngay là bệnh nhân này cần được chăm sóc về thể xác.",
+       "sha256": "7c0cc0bad0087ebc3b6419aad6c0363b8dd6e80e810b1b4b02fa0a75e357e9d0",
+       "bam_dong": "9c81d9206931b801c7e84da242af3a833af7d4b9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/049.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "Đức Giêsu đã đến để cứu con người toàn diện, hồn và xác.",
+       "sha256": "d62e2b4af70e97fae6a764727755bc8ddff49840e13d467588186f7fcea79ea2",
+       "bam_dong": "77c95bca3fcc4dbec7786c42540ddc383d0c2470"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1421, 1441-1442",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Con Người có quyền tha tội",
+     "giai_thich": "Chỉ Thiên Chúa tha được tội; phép lạ cho thấy lời tha của Đức Giêsu có hiệu lực thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 2, 1-12",
+       "doan": "gospel",
+       "trich": "để các ông biết Con Người có quyền tha tội dưới đất"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/001.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Quyền tha tội là độc quyền của Thiên Chúa.",
+       "sha256": "f3ca19dc0f6c0845ba45627f0032520cc232e5b1f9893f1124682afe1c34175c",
+       "bam_dong": "878bd21f26623726fbd01dfedd7f35cc89f4f4a4"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/004.md",
+       "dong": [
+        45,
+        45
+       ],
+       "trich": "ơn được tha tội thì lớn lao hơn ơn được chữa lành bội phần",
+       "sha256": "08ad817a483f7742569056d32c4ce6a0098cff8166db2dcfa7026faea12fedf2",
+       "bam_dong": "4c3bf694a7b57806d072ece153ef1ca3b91193b9"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "987, 1441, 1741",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Lời tha thứ vẫn được nói trong bí tích Hoà Giải",
+     "giai_thich": "Người đã chịu Phép Rửa còn sa ngã vẫn có đường trở về qua toà giải tội, với lòng khiêm tốn nhận tội.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/050.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "Quyền tha tội nhân danh Người là một ơn rất lớn mà Đức Giêsu để lại cho Giáo hội Người, và chủ yếu được thực thi qua Bí tích Giải tội.",
+       "sha256": "f5d60e16a005bfd7bf7f5e174950dadb038692a6bdcf1c4d2532b38a0fff25ea",
+       "bam_dong": "2398910c4a77dfced191c6683e038974061e538a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/044.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "muốn được giải thoát thì điều kiện đầu tiên là phải khiêm nhường chấp nhận tội lỗi mình",
+       "sha256": "4db6dd61f87be8e5b0ff2923f5421f12d96bc56bddf2c7aa7c75d9278d533536",
+       "bam_dong": "27a3b9c149871c813e32ebe8a3c20a00f081e9d2"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1425-1426",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức Kitô là lời “Có” để ta thưa “Amen”",
+     "giai_thich": "Mọi lời hứa tha thứ và cứu độ được thực hiện nơi Người; đáp lại bằng tiếng “Amen” trong đời sống.",
+     "kinh_thanh": [
+      {
+       "ref": "2 Cr 1, 18-22",
+       "doan": "secondReading",
+       "trich": "nơi Người chỉ là “Có” mà thôi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/021.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Có yêu thương, có tha thứ, có cứu độ, có quan phòng, có ban ơn phù trợ, có giữ lời hứa",
+       "sha256": "8ed888ca4432a0caad26652a8cff94c2d062e03832c86d53b24fdcfa7f471c72",
+       "bam_dong": "90d9cd81a7fdbc9f9bd2c5a657a0a33633e1b4a2"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/068.md",
+       "dong": [
+        54,
+        54
+       ],
+       "trich": "trong Đức Kitô Thiên Chúa không chỉ yêu thương đón nhận, mà còn sẵn sàng tha thứ, giao hòa",
+       "sha256": "827f0d47e599151a199f1c9ee046f084de8e5ade55e2ed24279e359c9d2cce79",
+       "bam_dong": "84d33fdf12ff862852311f0c775d817ce3d24815"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1065",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi lo chữa bệnh thân xác kỹ thế nào, còn bệnh của linh hồn thì sao?",
+   "su_diep": "Chúa muốn chữa cả con người bạn, không chỉ nỗi đau bạn thấy được.",
+   "ap_dung": [
+    "Dọn mình đi xưng tội.",
+    "Khi đau bệnh, cầu xin cả ơn chữa lành tâm hồn.",
+    "Thưa “Amen” khi rước lễ với trọn ý thức."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Khiêng nhau đến với Chúa",
+   "chu_de": "Đức tin thành việc làm vì người khác",
+   "loi_chua_nen": {
+    "ref": "Mc 2, 1-12",
+    "doan": "gospel",
+    "trich": "Thấy lòng tin của họ"
+   },
+   "luan_de": "Người bất toại không tự đến được; bốn người khiêng đã mở đường, và Chúa thấy lòng tin của họ.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Lòng tin không lùi trước trở ngại",
+     "giai_thich": "Đám đông chắn cửa thì tìm lối khác; người tin không vội bỏ cuộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/004-tach-02.md",
+       "dong": [
+        39,
+        39
+       ],
+       "trich": "Đức Tin đơn sơ trong sáng không lùi bước trước khó khăn.",
+       "sha256": "424ad38619d6b532b7af0eceff682d6e69f7d59546c81b5889567354d3a2309d",
+       "bam_dong": "5cc73b771b8adc9758ecf1d6f84d5958d8301985"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/058.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Lòng tin không chịu lùi bước trước khó khăn: phải vượt qua đám đông chật cứng trước cửa.",
+       "sha256": "430a52d02aaf72c7ee53bbe047fa5c1f010771b9d8b85fb42c7f85dc00efcebb",
+       "bam_dong": "721b6de8eb30d62de28e72a164200106d348b5ee"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Một việc không ai làm một mình được",
+     "giai_thich": "Bốn người cùng ý, cùng sức; tin chung thì gánh chung.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/004-tach-02.md",
+       "dong": [
+        37,
+        37
+       ],
+       "trich": "Đức Tin đơn sơ trong sáng giúp họ đồng tâm nhất trí với nhau.",
+       "sha256": "424ad38619d6b532b7af0eceff682d6e69f7d59546c81b5889567354d3a2309d",
+       "bam_dong": "7e9d34ab5c440a70ce49172177ac8397c6b22cfb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/058.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "người bại liệt cần bốn người bạn khiêng mình",
+       "sha256": "430a52d02aaf72c7ee53bbe047fa5c1f010771b9d8b85fb42c7f85dc00efcebb",
+       "bam_dong": "d53a199ef09e003eb947c1eedab8946509f04a6d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đức tin được nâng nhờ người bên cạnh",
+     "giai_thich": "Gương sống và lời cầu nguyện của người thân có thể đưa một người về với Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/051.md",
+       "dong": [
+        19,
+        19
+       ],
+       "trich": "nhiều khi lòng tin được tiếp nhận và nuôi dưỡng do các chứng tá chung quanh",
+       "sha256": "3eb55c2b9dc3f8735bb6f26696673100067513f7ed7875c83d543188bffad0a5",
+       "bam_dong": "1a978415a5c4a4569468addceee64c0dfc45d187"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/056.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Nếu không có những lời cầu nguyện và hy sinh của bà Monica, liệu thánh Augustinô có được ơn trở lại và làm thánh không?",
+       "sha256": "51ffcfe74b4ab6644a56c07b18522f39397a882cd05d2473082be3cffe31c263",
+       "bam_dong": "fbf9e241de80e9d5d5c106c076f9a71ce097e7fb"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đừng nói “không phải việc của tôi”",
+     "giai_thich": "Có người đang nằm chờ ai đó khiêng mình đến gặp Chúa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/056.md",
+       "dong": [
+        27,
+        27
+       ],
+       "trich": "Ai có sáng kiến leo lên mái nhà của căn phòng bệnh tật, u tối của chúng ta mà khoét trần nhà đưa ta đến với Đức Giêsu Kitô.",
+       "sha256": "51ffcfe74b4ab6644a56c07b18522f39397a882cd05d2473082be3cffe31c263",
+       "bam_dong": "9aff543da25fedd738db062475ed63548048ae35"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/001.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Ước gì ai cũng biết tích cực lo chữa bệnh linh hồn cho thân nhân mình như vậy.",
+       "sha256": "f3ca19dc0f6c0845ba45627f0032520cc232e5b1f9893f1124682afe1c34175c",
+       "bam_dong": "6b926a7122ddb7b0a48a998ea63fd8d2e6420e92"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ai đang cần tôi “khiêng” đến với Chúa?",
+   "su_diep": "Đức tin của bạn có thể là lối vào cho một người khác.",
+   "ap_dung": [
+    "Cầu nguyện đích danh cho một người đã xa Chúa.",
+    "Mời hoặc đưa một người già, người bệnh đi lễ.",
+    "Cùng nhóm thăm một bệnh nhân trong tuần."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Đừng nhớ đến dĩ vãng",
+   "chu_de": "Ơn tha thứ mở một đường mới trong hoang địa",
+   "loi_chua_nen": {
+    "ref": "Is 43, 18-19. 21-22. 24b-25",
+    "doan": "firstReading",
+    "trich": "Các ngươi đừng nhớ đến dĩ vãng"
+   },
+   "luan_de": "Thiên Chúa không giam ta trong lỗi lầm cũ; Ngài xoá tội và làm điều mới.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn tha là quà nhưng không",
+     "giai_thich": "Dân chẳng kêu cầu, lại làm cực lòng Chúa; vậy mà Ngài tự mình đi bước trước xoá tội.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 43, 18-19. 21-22. 24b-25",
+       "doan": "firstReading",
+       "trich": "Chính Ta đây, chính vì Ta mà Ta xoá bỏ sự gian ác của ngươi"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/031.md",
+       "dong": [
+        15,
+        15
+       ],
+       "trich": "Pardon for sins is a free gift of God.",
+       "sha256": "2ba90b3bdb611b5a298b392a2589c1ce37f1dd987dddcff44da4b17889077423",
+       "bam_dong": "be0ed17f37e9277b312e89bda90edcd5efb6b8de"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/011.md",
+       "dong": [
+        66,
+        66
+       ],
+       "trich": "Thiên Chúa cũng không nhớ đến những tội lỗi quá khứ của con người",
+       "sha256": "7c0cc0bad0087ebc3b6419aad6c0363b8dd6e80e810b1b4b02fa0a75e357e9d0",
+       "bam_dong": "0c02d3ed8b03a1bedd24124437792780ecf822b0"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Quá khứ không định đoạt con người",
+     "giai_thich": "Người đã ăn năn được Chúa nhìn như con người mới.",
+     "kinh_thanh": [
+      {
+       "ref": "Is 43, 18-19. 21-22. 24b-25",
+       "doan": "firstReading",
+       "trich": "sẽ không còn nhớ đến tội lỗi của ngươi nữa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/001.md",
+       "dong": [
+        48,
+        48
+       ],
+       "trich": "Điều gì không có trước mặt Chúa thì cha không nghĩ đến.",
+       "sha256": "f3ca19dc0f6c0845ba45627f0032520cc232e5b1f9893f1124682afe1c34175c",
+       "bam_dong": "cc1cc022999ea701719bc6dc3b02afc6e0931f4a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/069.md",
+       "dong": [
+        12,
+        12
+       ],
+       "trich": "should not look back to former glories, but look forward to a new deliverance",
+       "sha256": "7c664800cfc3be5007b5dc2e53235d9ee8c974293abb4ba47ed4ecb4e6d1961e",
+       "bam_dong": "7b30618a668b588f90a170abce86b5cf9913a71a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Trút gánh để đứng dậy",
+     "giai_thich": "Khi được tha, người ta bước đi nhẹ nhàng, không còn bị mặc cảm trói buộc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/011.md",
+       "dong": [
+        118,
+        118
+       ],
+       "trich": "Gánh nặng đã nhẹ đi đương nhiên phải biết.",
+       "sha256": "7c0cc0bad0087ebc3b6419aad6c0363b8dd6e80e810b1b4b02fa0a75e357e9d0",
+       "bam_dong": "d1ae268759076d3a63a9e62f40d4e28df1adce14"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/050.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Người được tha thứ không còn bị cảm thức tội lỗi làm tê liệt.",
+       "sha256": "f5d60e16a005bfd7bf7f5e174950dadb038692a6bdcf1c4d2532b38a0fff25ea",
+       "bam_dong": "e0dd5864474f3d8fa4149096f909f66839694260"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Được tha thì tha cho nhau",
+     "giai_thich": "Ai đã được Chúa bỏ qua cũng được mời đừng giữ sổ nợ của anh em.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/063.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Thiên Chúa đã tha thứ cho tôi bằng cái chết của con Ngài. Tôi cũng thế.",
+       "sha256": "cd0f63623082b804ec17fc6159ab9fe47738eed27cb3cd458f1d6b6ac3e757ba",
+       "bam_dong": "d642af43129559c439f7ed8d5b4ced20fd60e854"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/048.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Đã được Chúa tha thứ, chúng ta cũng phải biết tha thứ cho anh em và nhất là đừng phạm tội nữa.",
+       "sha256": "202a3548c5bc32eb92a7720361e0e0e865f803c47ebbd763b8bc434441b28bb7",
+       "bam_dong": "22c5507bff6d98350ac3470ee8d34acc0ca4912d"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Chuyện cũ nào tôi vẫn ôm, của mình hay của người khác?",
+   "su_diep": "Chúa đã mở đường mới; đừng quay lại nằm trên chõng cũ.",
+   "ap_dung": [
+    "Xưng tội rồi tin mình đã được tha.",
+    "Thôi nhắc lại lỗi cũ của một người trong nhà.",
+    "Đọc lại Is 43 và tạ ơn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Ai mới là người bại liệt?",
+   "chu_de": "Tội lỗi và định kiến làm tê cứng tâm hồn",
+   "loi_chua_nen": {
+    "ref": "Mc 2, 1-12",
+    "doan": "gospel",
+    "trich": "Tại sao lòng các ông nghĩ như thế?"
+   },
+   "luan_de": "Người nằm chõng đứng dậy ra về; các luật sĩ ngồi đó vẫn khép lòng.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tội làm tê liệt cả con người",
+     "giai_thich": "Nó làm yếu sức yêu, ý chí và niềm hy vọng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/049.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "Tội lỗi có thể được xem như một bệnh liệt thiêng liêng ảnh hưởng đến toàn bộ chúng ta.",
+       "sha256": "d62e2b4af70e97fae6a764727755bc8ddff49840e13d467588186f7fcea79ea2",
+       "bam_dong": "ea6c54f3c4cc541c996c1e9b34a4c19d4bfc92a8"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/004-tach-02.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Tâm hồn chai đá hoàn toàn mất hết khả năng ước muốn điều lành",
+       "sha256": "424ad38619d6b532b7af0eceff682d6e69f7d59546c81b5889567354d3a2309d",
+       "bam_dong": "316019afef310fbf9639aa2f21a16427ce38b2a6"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Định kiến giữ người ta ngồi yên",
+     "giai_thich": "Giữ một nguyên tắc đúng mà không chịu nhìn điều Chúa đang làm cũng là tê cứng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/058.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "Họ bị khô cứng, kẹt cứng trong một nguyên tắc đúng.",
+       "sha256": "430a52d02aaf72c7ee53bbe047fa5c1f010771b9d8b85fb42c7f85dc00efcebb",
+       "bam_dong": "6cf2cd652d621a4c3ea58125e4ae58f9cd8aeb8a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/057.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Họ không bại liệt về thể xác, nhưng họ lại bại liệt về tinh thần.",
+       "sha256": "fd4809697864b731ccfba31ca499ce5ff1d63f5376d11cb160f435c1d230afeb",
+       "bam_dong": "3fac93f1aee14af3e3fd48d5d6f63ce2c326755e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Để Chúa làm ta ngạc nhiên",
+     "giai_thich": "Trước khi trách các luật sĩ, hãy hỏi mình phản ứng ra sao khi Chúa đến theo cách không ngờ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/045.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "Vào địa vị họ khi đó, chúng ta đã phản ứng thế nào?",
+       "sha256": "5997ae06a32d63698ff687f8d0277ad0e30ca090b0b5974126f7ac0d92307fda",
+       "bam_dong": "156541ab41c43b9486053f55625ea1548b6c94e3"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/059.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Thiên Chúa có thể mặc lấy hình dạng mà trí tưởng tượng ta không ngờ tới được.",
+       "sha256": "53e58af94403d4a8a387cd8ca2bfca0731ab291f5f8c5fa37b14434dade25a58",
+       "bam_dong": "d00316aa532c122fae5574be8a54f033d5616922"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Chỗi dậy ngay",
+     "giai_thich": "Lời truyền “hãy chỗi dậy” cần người nghe muốn đứng lên thật.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 2, 1-12",
+       "doan": "gospel",
+       "trich": "Ta truyền cho con hãy chỗi dậy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/070.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Thật là ngốc nghếch dại dột nếu chúng ta cứ nằm lỳ trong chiếc chõng ọp ẹp của tâm hồn",
+       "sha256": "1e17797900950286b06258c7d2ae9dd5e014ab0748668748ffbdce4e9016b7b5",
+       "bam_dong": "748ac17523fb224baf780b50806d769b4e78835a"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/058.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Nếu ta thực sự muốn và thực sự tin vào Chúa, thì ta đã có thể ra khỏi sự bại liệt của mình từ lâu.",
+       "sha256": "430a52d02aaf72c7ee53bbe047fa5c1f010771b9d8b85fb42c7f85dc00efcebb",
+       "bam_dong": "0b715b606f5136225462f2ab878b142e03037af8"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Điều gì đang giữ tôi “ngồi đó” mà xét đoán?",
+   "su_diep": "Xin Chúa chữa cái tê liệt mà chính ta không nhận ra.",
+   "ap_dung": [
+    "Chọn một thói xấu và bắt đầu bỏ ngay tuần này.",
+    "Ngưng một lời phán xét vội.",
+    "Xin ơn biết chạnh lòng trước nỗi đau người khác."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "B"
+   ],
+   "tieu_de": "Xin một, Chúa ban hai",
+   "chu_de": "Chúa ban điều ta cần hơn điều ta xin",
+   "loi_chua_nen": {
+    "ref": "Mc 2, 1-12",
+    "doan": "gospel",
+    "trich": "Chúng tôi chưa từng thấy như thế bao giờ"
+   },
+   "luan_de": "Người ta mong một phép chữa bệnh; Đức Giêsu ban thêm ơn tha tội.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ơn Chúa vượt điều mong đợi",
+     "giai_thich": "Anh bất toại nhận được cả hai, và ơn lớn hơn là ơn không ai xin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/011.md",
+       "dong": [
+        150,
+        150
+       ],
+       "trich": "Vui mừng vì cuối cùng chẳng những được tha tội mà còn được hết bệnh nữa.",
+       "sha256": "7c0cc0bad0087ebc3b6419aad6c0363b8dd6e80e810b1b4b02fa0a75e357e9d0",
+       "bam_dong": "f6fcc487cd8345d6e81731be5a1f9a0c326bf28b"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/048.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "Họ muốn một, Chúa cho hai.",
+       "sha256": "202a3548c5bc32eb92a7720361e0e0e865f803c47ebbd763b8bc434441b28bb7",
+       "bam_dong": "2677d8bf761852d5cc9a4e5af30f793fc211e21d"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Khi chưa thấy được nhậm lời",
+     "giai_thich": "Bên ngoài chưa đổi không có nghĩa Chúa không làm gì.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/053.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Ta nài xin Chúa giải gỡ. Nhưng bề ngoài, mọi sự vẫn như trước.",
+       "sha256": "68d1cadb4ecea5f9590383529fbd7e9bfdc8500c47b74be12079e11835fd3c8d",
+       "bam_dong": "8dbaa0b1d07d48e17f09df9aff6eae55640215b6"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/011.md",
+       "dong": [
+        152,
+        152
+       ],
+       "trich": "khi ta xin Chúa điều gì mà ta chưa thấy Chúa ban thì ta chớ vội thất vọng",
+       "sha256": "7c0cc0bad0087ebc3b6419aad6c0363b8dd6e80e810b1b4b02fa0a75e357e9d0",
+       "bam_dong": "01365353f293bb3f1de3e86c432568d751f6703d"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng bỏ lỡ Lời Người",
+     "giai_thich": "Trước khi chữa lành, Đức Giêsu giảng; đến với Chúa trước hết là để nghe.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 2, 1-12",
+       "doan": "gospel",
+       "trich": "Người giảng dạy họ"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/053.md",
+       "dong": [
+        21,
+        21
+       ],
+       "trich": "Thiên Chúa nói, thế mà họ lại không hiện diện ở đó!",
+       "sha256": "68d1cadb4ecea5f9590383529fbd7e9bfdc8500c47b74be12079e11835fd3c8d",
+       "bam_dong": "3b37073a06cef58ff25dc14a14861b8ab071a24e"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/004.md",
+       "dong": [
+        35,
+        35
+       ],
+       "trich": "Đức Giê-su luôn nói lời của Thiên Chúa. Đó cũng là điều mà dân chúng khát khao mong chờ nhất.",
+       "sha256": "08ad817a483f7742569056d32c4ce6a0098cff8166db2dcfa7026faea12fedf2",
+       "bam_dong": "52e397b364111fbd8dafc893d1def3e05a2f90e2"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Trở về trong lời ngợi khen",
+     "giai_thich": "Người được chữa đứng dậy, cả đám đông tôn vinh Chúa; ơn nhận được trở thành tạ ơn.",
+     "kinh_thanh": [
+      {
+       "ref": "Mc 2, 1-12",
+       "doan": "gospel",
+       "trich": "khiến ai nấy sửng sốt và ngợi khen Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/075.md",
+       "dong": [
+        14,
+        14
+       ],
+       "trich": "Không những Chúa ban cho người bất toại điều anh ta xin, nhưng còn ban cho anh ta điều anh ta cần",
+       "sha256": "2cc8d05c4535ebf0cce7672379604616a992d0ffd8855ebb1b142e99adfb4381",
+       "bam_dong": "e9c9352c2e3ffd9ce810d50bd3425eb2feec8cf9"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5070-B/044.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "chàng hết sức vui mừng và dâng lời ngợi khen Thiên Chúa",
+       "sha256": "4db6dd61f87be8e5b0ff2923f5421f12d96bc56bddf2c7aa7c75d9278d533536",
+       "bam_dong": "e650b71cd0a94be0cecb521fc432c708e815e828"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Tôi đến với Chúa để xin gì, và có để Ngài cho điều khác không?",
+   "su_diep": "Chúa biết bạn cần gì hơn chính bạn.",
+   "ap_dung": [
+    "Sau mỗi lời xin, thêm một lời phó thác.",
+    "Đến lễ sớm để nghe trọn Lời Chúa.",
+    "Kể ra ba ơn đã nhận mà mình không xin."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5070-B/loi-chua.json",
+  "sha256": "43821c62457d7a944e3705540a248bbe1aa66f833ab4afbd548a2c022e3d9a84",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 44,
+  "so_doc_lap": 39,
+  "van_tay": "9650fcd0a8cb4bd99001a335101b50bd3e3b5e7719923c53f491dff2ae66e3ea"
+ },
+ "van_tay_nguon": "47cc9c54b71a8c2cbe100198a0d03eb5bf3253beca26f56ae882292ae4f39f11",
+ "ghi_luc": "2026-12-29T03:17:08.086Z"
+}
