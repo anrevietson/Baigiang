@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-28T02:23:38.400Z",
+ "cap_nhat": "2026-12-29T02:00:30.107Z",
  "tong_thu_muc": 592,
  "dem": {
-  "chua": 68,
-  "xong": 524
+  "chua": 58,
+  "xong": 525,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -3426,6 +3427,15 @@
    }
   },
   {
+   "thu_muc": "5120-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5121-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai tuần XII Thường niên",
@@ -3527,6 +3537,15 @@
    "van_tay_nguon": "c8e0340730e2f84e217ec4a99fd1ece1435e394c07508b88e2fe1af000690290",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5130-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -3634,6 +3653,15 @@
    }
   },
   {
+   "thu_muc": "5140-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5141-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XIV Mùa Thường Niên",
@@ -3735,6 +3763,15 @@
    "van_tay_nguon": "b917eba6110810b3abaaf7039b3dff9c94664c94d328930c563f8eee2fdbc417",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5150-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -3842,6 +3879,15 @@
    }
   },
   {
+   "thu_muc": "5160-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5161-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XVI Mùa Thường Niên",
@@ -3943,6 +3989,15 @@
    "van_tay_nguon": "757888ebf8c23a20075fc09c204beb0153ff13b51a06f0395332429b56e1f32d",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5170-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -4154,6 +4209,15 @@
    }
   },
   {
+   "thu_muc": "5190-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5191-I-II",
    "trang_thai": "xong",
    "ten_le": "Thứ Hai Tuần XIX Mùa Thường Niên",
@@ -4242,6 +4306,15 @@
    "van_tay_nguon": "9dfc04979aa3d0513dc57825c54f2815317c21b8733d3af08e2ae56fa7882e50",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "5200-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 5,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -5304,11 +5377,10 @@
    "so_goi_y": 5,
    "so_luan_diem": 20,
    "so_bai_da_doc": 20,
-   "ghi_luc": "2026-12-28T02:23:32.685Z",
+   "ghi_luc": "2026-11-13T04:28:10.131Z",
    "van_tay_nguon": "dfdb827140b2d8d1edfd44949852bf7e159e2f07c1412ad13437b43367345867",
    "duyet": {
-    "draft": 1,
-    "da-duyet": 4
+    "da-duyet": 5
    }
   },
   {
@@ -5647,6 +5719,19 @@
    "van_tay_nguon": "7877f36dfa574c70ba39798164ad4648ef1475a04c90330abe32beb30e179d5d",
    "duyet": {
     "da-duyet": 4
+   }
+  },
+  {
+   "thu_muc": "5440-C",
+   "trang_thai": "xong",
+   "ten_le": "Lễ Thánh Tâm Chúa Giêsu — Năm C",
+   "so_goi_y": 4,
+   "so_luan_diem": 14,
+   "so_bai_da_doc": 8,
+   "ghi_luc": "2026-12-29T02:00:16.964Z",
+   "van_tay_nguon": "0b28fb7092095eff7505547b6abc6504136ae0bbadfe82e90b072365053e6de7",
+   "duyet": {
+    "draft": 4
    }
   },
   {
@@ -6050,6 +6135,15 @@
    "van_tay_nguon": "3ac0570e7c7a061515f7862a87a7f12485a6bbcfcdc500a05fdfd5dccebbab65",
    "duyet": {
     "da-duyet": 2
+   }
+  },
+  {
+   "thu_muc": "80608-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 1,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
