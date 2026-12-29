@@ -1,6 +1,6 @@
 # Tiến độ ngân hàng gợi ý bài giảng
 
-Cập nhật: 2026-12-29T04:59:50.474Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
+Cập nhật: 2026-12-29T08:02:38.706Z — tạo tự động bởi `node AI-DAN-Y/CONG-CU/tien-do.mjs`, không sửa tay.
 
 Tổng 592 thư mục mã lễ: ✅ Xong 591 · ⬜ Chưa làm 1.
 
@@ -299,11 +299,11 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 5130-A | Chúa Nhật XIII Thường Niên A | ✅ Xong | 4 | 18 | 33 | da-duyet: 4 | 2026-12-27 |
 | 5130-B | Chúa nhật XIII Thường niên — Năm B | ✅ Xong | 5 | 24 | 38 | da-duyet: 5 | 2026-12-18 |
 | 5130-C | Chúa Nhật XIII Thường Niên — Năm C | ✅ Xong | 4 | 17 | 41 | da-duyet: 4 | 2026-12-29 |
-| 5131-I-II | Thứ Hai tuần XIII Thường niên | ✅ Xong | 5 | 22 | 20 | draft: 5 | 2026-12-18 |
+| 5131-I-II | Thứ Hai tuần XIII Thường niên | ✅ Xong | 5 | 22 | 20 | da-duyet: 5 | 2026-12-18 |
 | 5132-I-II | Thứ Ba Tuần XIII Mùa Thường Niên | ✅ Xong | 5 | 17 | 16 | da-duyet: 5 | 2026-12-27 |
-| 5133-I-II | Thứ Tư tuần XIII Thường niên | ✅ Xong | 5 | 24 | 24 | draft: 5 | 2026-12-18 |
-| 5134-I-II | Thứ Năm tuần XIII Thường niên | ✅ Xong | 5 | 25 | 24 | draft: 5 | 2026-12-18 |
-| 5135-I-II | Thứ Sáu tuần XIII Thường niên | ✅ Xong | 5 | 25 | 22 | draft: 5 | 2026-12-18 |
+| 5133-I-II | Thứ Tư tuần XIII Thường niên | ✅ Xong | 5 | 24 | 24 | da-duyet: 5 | 2026-12-18 |
+| 5134-I-II | Thứ Năm tuần XIII Thường niên | ✅ Xong | 5 | 25 | 24 | da-duyet: 5 | 2026-12-18 |
+| 5135-I-II | Thứ Sáu tuần XIII Thường niên | ✅ Xong | 5 | 25 | 22 | da-duyet: 5 | 2026-12-18 |
 | 5136-I-II | Thứ Bảy Tuần XIII Mùa Thường Niên | ✅ Xong | 5 | 18 | 24 | da-duyet: 5 | 2026-12-27 |
 | 5140-A | Chúa Nhật XIV Thường Niên | ✅ Xong | 5 | 19 | 47 | da-duyet: 5 | 2026-12-27 |
 | 5140-B | Chúa nhật XIV Thường niên — Năm B | ✅ Xong | 5 | 16 | 50 | da-duyet: 5 | 2026-12-19 |
@@ -527,7 +527,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 80210 | Các Thiên Thần Hộ Thủ (2/10) | ✅ Xong | 4 | 14 | 3 | da-duyet: 4 | 2026-12-20 |
 | 80211 | Cầu nguyện cho các tín hữu qua đời (2/11) | ✅ Xong | 5 | 24 | 20 | da-duyet: 5 | 2026-12-22 |
 | 80305 | Thánh Philipphê và Giacôbê, Tông Đồ (3/5) | ✅ Xong | 3 | 13 | 5 | da-duyet: 3 | 2026-12-17 |
-| 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | draft: 3 | 2026-12-18 |
+| 80307 | Thánh Tôma, Tông đồ | ✅ Xong | 3 | 14 | 7 | da-duyet: 3 | 2026-12-18 |
 | 80311 | Thánh Martinô Porres, tu sĩ | ✅ Xong | 1 | 5 | 1 | da-duyet: 1 | 2026-12-21 |
 | 80312 | Thánh Phanxicô Xaviê, linh mục, bổn mạng các xứ truyền giáo (3/12) | ✅ Xong | 4 | 16 | 4 | da-duyet: 4 | 2026-12-02 |
 | 80410 | Thánh Phanxicô Assisi, linh mục (4/10) | ✅ Xong | 4 | 16 | 2 | da-duyet: 4 | 2026-12-20 |
@@ -582,7 +582,7 @@ Mã đã **Xong** thì không làm lại; `chuan-bi.mjs` sẽ tự bỏ qua (th�
 | 82801 | Thánh Tôma Aquinô, linh mục, tiến sĩ Hội Thánh | ✅ Xong | 1 | 4 | 1 | da-duyet: 1 | 2026-12-04 |
 | 82810 | Thánh Simon và Thánh Giuđa, Tông đồ | ✅ Xong | 3 | 12 | 1 | da-duyet: 3 | 2026-12-21 |
 | 82812 | Lễ Các Thánh Anh Hài, tử đạo (28 tháng 12) | ✅ Xong | 4 | 19 | 12 | da-duyet: 4 | 2026-12-03 |
-| 82906 | Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 5 | 24 | 22 | draft: 5 | 2026-12-18 |
+| 82906 | Thánh Phêrô và Thánh Phaolô Tông đồ | ✅ Xong | 5 | 24 | 22 | da-duyet: 5 | 2026-12-18 |
 | 82907 | Thánh Mácta, Maria và Ladarô | ✅ Xong | 1 | 3 | 2 | da-duyet: 1 | 2026-12-19 |
 | 82908 | Thánh Gioan Tẩy Giả bị trảm quyết | ✅ Xong | 3 | 12 | 3 | da-duyet: 3 | 2026-12-28 |
 | 82909 | Các Tổng Lãnh Thiên Thần Micae, Gabriel và Raphael (29/9) | ✅ Xong | 4 | 12 | 8 | da-duyet: 4 | 2026-12-20 |
