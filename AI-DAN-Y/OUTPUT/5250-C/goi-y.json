@@ -1,0 +1,644 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5250-C",
+ "celebrationCode": "5250",
+ "ten_le": "Chúa Nhật XXV Thường Niên — Năm C",
+ "loai_ngay": "chua-nhat",
+ "chu_ky": [
+  "C"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Số GLHTCG theo Phụ lục I; chưa đối chiếu nguyên văn Giáo lý."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5250-C/044.md",
+   "ly_do": "chỉ một câu tóm bài đọc I, không có ý riêng"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-phu-luc",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Một Chúa duy nhất và người anh em nghèo",
+   "chu_de": "Chọn Thiên Chúa làm chủ thì tiền của phải phục vụ công bằng và tình thương.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 10-13 {hoặc 1-13}",
+    "doan": "gospel",
+    "trich": "Không đầy tớ nào có thể làm tôi hai chủ"
+   },
+   "luan_de": "Lời Chúa hôm nay nối liền việc thờ phượng với cách cân đong, mua bán và cầu nguyện cho mọi người.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Không thể phục vụ hai chủ",
+     "giai_thich": "Thiên Chúa không nhận một chỗ chia đôi trong tim; tiền của dễ thành ngẫu tượng.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 10-13 {hoặc 1-13}",
+       "doan": "gospel",
+       "trich": "hoặc nó ghét chủ này và mến chủ kia"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/036.md",
+       "dong": [
+        46,
+        46
+       ],
+       "trich": "chúng ta hoặc thuộc trọn về Chúa hay không thuộc về Ngài chút nào",
+       "sha256": "80327b52ff008b4336b07fb6f859f52c62ef6829044c873eceb142ba8a70edb8",
+       "bam_dong": "a020f84dbf208498d1f732ca5d25b831bc8452bd"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2113, 2424, 2848",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Công bằng với của cải người khác",
+     "giai_thich": "Đong thiếu, cân gian là xúc phạm cả người anh em lẫn Thiên Chúa.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 8, 4-7",
+       "doan": "firstReading",
+       "trich": "Chúng tôi sẽ giảm lường đong, tăng giá và làm cân giả"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/012.md",
+       "dong": [
+        32,
+        32
+       ],
+       "trich": "bóp nhỏ đấu đong lại",
+       "sha256": "9b7ea4b8a263bb4474fb6734ca54b5b17e6952c03580968b010036b8f63d1163",
+       "bam_dong": "6cf5d81cbcce44d5b3b75dacbe3fdc0a2c94b5af"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2407-2414",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Yêu thương người nghèo",
+     "giai_thich": "Chúa nghe tiếng người bị chà đạp và không quên điều người ta làm cho họ.",
+     "kinh_thanh": [
+      {
+       "ref": "Am 8, 4-7",
+       "doan": "firstReading",
+       "trich": "Ta sẽ không bao giờ lãng quên tất cả các việc chúng làm"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/040.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "Thiên Chúa là Đấng luôn đứng về phía những người nghèo khổ",
+       "sha256": "c18a90e6fa16c90f8692d04a0b8f441228ad488348889346b0edb4be241abec0",
+       "bam_dong": "763792e9cff0bd816a3621d9d31cd592f2a4ff05"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2443-2449",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức Kitô, Đấng trung gian duy nhất",
+     "giai_thich": "Người hiến mình chuộc mọi người, nên giàu nghèo đều được gọi đến ơn cứu độ.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 2, 1-8",
+       "doan": "secondReading",
+       "trich": "chỉ có một Thiên Chúa, và một Ðấng Trung Gian giữa Thiên Chúa và loài người"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/040.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "Chúa Giê-su Ki-tô là Đấng trung gian duy nhất giữa Thiên Chúa và loài người",
+       "sha256": "c18a90e6fa16c90f8692d04a0b8f441228ad488348889346b0edb4be241abec0",
+       "bam_dong": "d633bea78199ca918face8bc19c9bfab0f4e3eaf"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "65-67, 480, 667",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    },
+    {
+     "so": 5,
+     "tieu_de": "Chuyển cầu cho mọi người và người cầm quyền",
+     "giai_thich": "Cầu nguyện vượt khỏi lợi ích riêng, xin cho người có quyền biết lo cho người yếu.",
+     "kinh_thanh": [
+      {
+       "ref": "1 Tm 2, 1-8",
+       "doan": "secondReading",
+       "trich": "cho vua chúa, và tất cả những bậc vị vọng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/050.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "thúc giục tín hữu cầu nguyện cho hết mọi người, nhất là các cấp lãnh đạo",
+       "sha256": "4e0a1fcfd1e4f075e39774ed40b1c81619bdf3cc3c8d49c05ebd27aeab395843",
+       "bam_dong": "ee8db0b9692ee902e820df9bc7071d865940f0d4"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "1900, 2636",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      },
+      {
+       "loai": "glhtcg",
+       "so": "2635",
+       "theo": "Phụ lục I Kim Chỉ Nam"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Amos tố cáo việc bóc lột; Thánh vịnh 112 ca ngợi Chúa nâng kẻ túng thiếu; thư Timôthê mở lời cầu cho mọi người.",
+   "su_diep": "Thờ Chúa thật thì không thể gian dối với người nghèo.",
+   "ap_dung": [
+    "Xét lại một thói quen tính toán không sòng phẳng.",
+    "Cầu nguyện đích danh cho những người đang cầm quyền nơi mình sống."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": "Theo Phụ lục I; không phải dàn ý chính thức."
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Quản lý, không phải ông chủ",
+   "chu_de": "Tiền bạc, thời giờ, tài năng và con người đều được Chúa gửi gắm và sẽ có ngày tính sổ.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 10-13 {hoặc 1-13}",
+    "doan": "gospel",
+    "trich": "Anh hãy tính sổ công việc quản lý của anh"
+   },
+   "luan_de": "Dụ ngôn đặt mỗi người vào vị trí người được giao phó chứ không phải chủ sở hữu.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chủ đích thực là Thiên Chúa",
+     "giai_thich": "Dùng của cải theo ý chủ, không theo ý riêng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/001.md",
+       "dong": [
+        36,
+        36
+       ],
+       "trich": "chúng ta chỉ là người quản lý thôi, chính Thiên Chúa mới là chủ",
+       "sha256": "7ed7ce0bc81f37ee10702f6b06a733cf8ffc20916f653728c8c81def8e22eb88",
+       "bam_dong": "c67a083e552672e13d003d57f9f5081b6012c25f"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Của Chúa giao cho ta lo cho nhau",
+     "giai_thich": "Quyền tư hữu đi kèm trách nhiệm với mọi người.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/032.md",
+       "dong": [
+        17,
+        17
+       ],
+       "trich": "chỉ là những \"người quản lý\" của cải vốn vẫn thuộc về tất cả mọi người",
+       "sha256": "c5c0edcb355abf72cb1286c96710cbededa2f2e15bf0090f4cf54a8877684209",
+       "bam_dong": "52ffe71aa70a7243caca3f2ae3b4628e0669666e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Đừng phung phí",
+     "giai_thich": "Đồ ăn bỏ đi, tài năng bỏ xó trong khi người khác đang thiếu là một bất công.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/037.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Hoang phí chúng là phạm tội bất công, bất lương",
+       "sha256": "997b359eb49e4c65d6bf4966c7df706686a2431f148fd81cad650a6c5aeddd4f",
+       "bam_dong": "ee56e581e9b70916e2219ff9348b67e9e7dee576"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Sẽ đến lúc trao lại",
+     "giai_thich": "Đời người ngắn; của đang cầm sớm muộn cũng rời tay.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/031.md",
+       "dong": [
+        34,
+        34
+       ],
+       "trich": "những của cải ấy sẽ được cất khỏi chúng ta cách gấp rút",
+       "sha256": "213a6d6407ec0fdb4f202eab3539de4ba8f795a3a3f0c34fb1b7794f0d6aeca3",
+       "bam_dong": "f5e86c20b6391699e12276b74aa8984767f1173a"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô tự nhận được đặt làm người rao giảng: cả ơn gọi và sứ vụ cũng là điều được giao phó.",
+   "su_diep": "Tất cả là của Chúa; ta được tin cậy trao cho coi giữ.",
+   "ap_dung": [
+    "Ghi lại những gì mình đang được giao và hỏi Chúa muốn dùng thế nào.",
+    "Bớt một khoản lãng phí trong tuần để chia sẻ."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Khôn khéo và mau lẹ vì Nước Trời",
+   "chu_de": "Chúa không khen sự gian lận, mà đòi môn đệ tỉnh táo, quyết đoán cho đời đời.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 10-13 {hoặc 1-13}",
+    "doan": "gospel",
+    "trich": "con cái đời này khi đối xử với đồng loại thì khôn khéo hơn con cái sự sáng"
+   },
+   "luan_de": "Người đời xoay xở hết mình cho tương lai ngắn ngủi; người tin càng phải thế cho phần rỗi.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Khen sự nhanh trí, không khen gian dối",
+     "giai_thich": "Mục đích tốt không biện minh cho phương tiện xấu.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/048.md",
+       "dong": [
+        31,
+        31
+       ],
+       "trich": "không bao giờ được bắt chước cách làm gian tham, biển lận và bất lương",
+       "sha256": "d9706ebf557fc8c66fb52db410cff9c24f8be3aa1554d1f9b377590341debb6a",
+       "bam_dong": "f2436f51398cd0b775a73bf3e74f8d52f4427cad"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Giờ tính sổ đã gần",
+     "giai_thich": "Biết mình phải trả lẽ giúp ta quyết định ngay, không khất lần.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 10-13 {hoặc 1-13}",
+       "doan": "gospel",
+       "trich": "Tôi phải làm thế nào, vì chủ tôi cất chức quản lý của tôi?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/047.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "ý nghĩa chính của dụ ngôn không nằm ở từ bất lương mà ở từ phải tính sổ",
+       "sha256": "868d47c852540dfbbbed3f8a2dfa80ae3d8adf14b3a5123aa8cadccf5886e352",
+       "bam_dong": "54eb32c672fac825fe99d9e9ab16ed12039b92a2"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Hăng hái như người đời lo làm ăn",
+     "giai_thich": "Thời giờ và công sức cho linh hồn thường thua xa cho công việc.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/036.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "Nếu người ta chú tâm đến linh hồn cũng như việc buôn bán làm ăn thì họ đã tốt hơn nhiều",
+       "sha256": "80327b52ff008b4336b07fb6f859f52c62ef6829044c873eceb142ba8a70edb8",
+       "bam_dong": "abc1465bf4b6de0ed72948cd0c636a989ff703c1"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Khoảnh khắc thất bại có thể là giờ cứu độ",
+     "giai_thich": "Khi sự thật bị phơi ra, vẫn còn cơ hội đổi đời.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/034.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "đó cũng có thể là khoảnh khắc của sự cứu độ",
+       "sha256": "10a18aefc3c99dfeb84c2b1e4b80d7723c6010f9aed3814b0eb141fe88fb1179",
+       "bam_dong": "fb9a87e114939c8ae2f127c83273d0d09c02ef41"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Thiên Chúa muốn mọi người được cứu rỗi (bài đọc II); việc đáp lại lời mời ấy không nên trì hoãn.",
+   "su_diep": "Hãy lo cho sự sống đời đời ít là bằng lo cho ngày mai.",
+   "ap_dung": [
+    "Chọn một việc thiêng liêng đã hoãn lâu và làm ngay trong tuần.",
+    "Dành mỗi tối vài phút xét mình."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Dùng tiền của mà tạo lấy bạn hữu",
+   "chu_de": "Của chóng qua trở nên giá trị bền lâu khi được dùng để yêu thương.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 10-13 {hoặc 1-13}",
+    "doan": "gospel",
+    "trich": "Hãy dùng tiền của gian dối mà mua lấy bạn hữu"
+   },
+   "luan_de": "Chia sẻ là cách khôn khéo mà Tin Mừng dạy đối với tiền bạc.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Tiền để chia sẻ và kết tình",
+     "giai_thich": "Của cải đem lại niềm vui khi được trao đi.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/032.md",
+       "dong": [
+        33,
+        33
+       ],
+       "trich": "Cách sử dụng tốt sự giàu có là dùng nó để tạo lấy bạn bè",
+       "sha256": "c5c0edcb355abf72cb1286c96710cbededa2f2e15bf0090f4cf54a8877684209",
+       "bam_dong": "00210be604bf40646deb95ae3ec368e56d76a341"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Người nghèo là bạn đón ta",
+     "giai_thich": "Giúp người túng thiếu là kết bạn với những người được Nước Trời ưu ái.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/051.md",
+       "dong": [
+        41,
+        41
+       ],
+       "trich": "nhất là những bạn hữu có khả năng đón tiếp ta vào nước trời, tức những người nghèo",
+       "sha256": "c672c0931fc055bee922d8ee9cdd1656c534e1d40b6d9caa941f33a5a2203753",
+       "bam_dong": "fae1f2d532be06e542a336744df6803999e2430e"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Người giàu là thủ quỹ của người nghèo",
+     "giai_thich": "Ta giàu có nhờ điều trao ban hơn là điều nhận được.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/030.md",
+       "dong": [
+        85,
+        85
+       ],
+       "trich": "người giàu chỉ là viên thủ quĩ của người nghèo",
+       "sha256": "2d6f5e0ea368f1d1b72846e06db711b8f11d3abbb8f2cb594fa63efc47f3883f",
+       "bam_dong": "a8bf7e897899b26510b781f96bff76443212f5bc"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Những việc cụ thể trong tầm tay",
+     "giai_thich": "Việc làm cho người thất nghiệp, học phí cho trẻ nghèo, thuốc cho người bệnh.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/050.md",
+       "dong": [
+        29,
+        29
+       ],
+       "trich": "tìm việc làm cho các lao động thất nghiệp, hỗ trợ các học sinh nghèo",
+       "sha256": "4e0a1fcfd1e4f075e39774ed40b1c81619bdf3cc3c8d49c05ebd27aeab395843",
+       "bam_dong": "610419fe1156b689c99fc511a7b010d62c155e57"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Đáp ca: Chúa cất nhắc người cơ bần cho ngồi với bậc quân vương; người môn đệ góp tay vào việc ấy.",
+   "su_diep": "Điều cho đi là điều còn lại.",
+   "ap_dung": [
+    "Trích một phần thu nhập tuần này giúp một người đang thiếu.",
+    "Kết thân, không chỉ bố thí, với một gia đình nghèo."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 5,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "C"
+   ],
+   "tieu_de": "Trung tín từ việc nhỏ",
+   "chu_de": "Cách ta xử sự với những khoản nhỏ mỗi ngày quyết định con người ta và điều Chúa giao thêm.",
+   "loi_chua_nen": {
+    "ref": "Lc 16, 10-13 {hoặc 1-13}",
+    "doan": "gospel",
+    "trich": "Ai trung tín trong việc nhỏ, thì cũng trung tín trong việc lớn"
+   },
+   "luan_de": "Tính lương thiện được xây bằng những chọn lựa nhỏ lặp đi lặp lại.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Thói quen làm nên con người",
+     "giai_thich": "Một việc tốt nhỏ làm cho việc tốt kế tiếp dễ hơn.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/033.md",
+       "dong": [
+        23,
+        23
+       ],
+       "trich": "Mỗi hành động nhỏ bé của đời thường có thể góp phần hình thành hoặc phá huỷ tính cách của một con người",
+       "sha256": "da9caac892b494f8623809eb86753b137842e8bcb9d20bf9e56e8a033660a7cc",
+       "bam_dong": "be45dc2b161e8dc55cf333eaa9e101cca98411d9"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đừng bắt đầu dù chỉ một lần",
+     "giai_thich": "Gian tham lớn khởi từ những khoản rất nhỏ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 10-13 {hoặc 1-13}",
+       "doan": "gospel",
+       "trich": "ai gian dối trong việc nhỏ, thì cũng gian dối trong việc lớn"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/030.md",
+       "dong": [
+        75,
+        75
+       ],
+       "trich": "đừng bao giờ bắt đầu một hành vi gian tham dù rất nhỏ nhặt",
+       "sha256": "2d6f5e0ea368f1d1b72846e06db711b8f11d3abbb8f2cb594fa63efc47f3883f",
+       "bam_dong": "49c4c7cffeb08df8008ac7f1acb4590329b09827"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Thiên Chúa không chỉ của Chúa nhật",
+     "giai_thich": "Lòng trung tín phải theo ta vào sáu ngày còn lại trong tuần.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/032.md",
+       "dong": [
+        43,
+        43
+       ],
+       "trich": "Thiên Chúa ngày Chúa nhật cho phần rỗi của chúng ta",
+       "sha256": "c5c0edcb355abf72cb1286c96710cbededa2f2e15bf0090f4cf54a8877684209",
+       "bam_dong": "71bc7e075d40800d1234e790bc4676f5404fbe24"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Đức tin sống trong việc thường ngày",
+     "giai_thich": "Nước Trời được xây giữa những điều bé mọn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 16, 10-13 {hoặc 1-13}",
+       "doan": "gospel",
+       "trich": "thì ai sẽ giao phó của chân thật cho các con?"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5250-C/049.md",
+       "dong": [
+        47,
+        47
+       ],
+       "trich": "Chính trong những cái bé mọn, nhỏ nhặt thường ngày chúng con tìm kiếm và xây dựng những giá trị của Nước Trời",
+       "sha256": "dbcddc21c917000b3fe31f9a3e6f832e9ad0dd9c43d60de91a13142f88934146",
+       "bam_dong": "3ca5955dc20558bb9fab2acf8f6a2da96e50a548"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Phaolô xin giơ lên những bàn tay thanh sạch khi cầu nguyện: tay ấy được giữ sạch từ những việc nhỏ.",
+   "su_diep": "Đồng bạc nhỏ cũng là nơi thử lòng trung tín.",
+   "ap_dung": [
+    "Trả lại hoặc bù lại một điều đã lấy không đúng.",
+    "Làm chu đáo một việc nhỏ không ai kiểm tra."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5250-C/loi-chua.json",
+  "sha256": "6bb5dd925ed40363aa6b9d483a40ad2fb175d330bf7ae6e64e9e1aee001ab833",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 26,
+  "so_doc_lap": 26,
+  "van_tay": "592028e0dfaf5b67bc12ec6dae1f95ba47be1d92e4fec6629921da0e31d93440"
+ },
+ "van_tay_nguon": "a69724a8b0f453146d155f105ff128604c4e116f219a5b5ed1ab4e2233d53182",
+ "ghi_luc": "2026-12-29T02:52:57.027Z"
+}
