@@ -1,9 +1,10 @@
 {
- "cap_nhat": "2026-12-29T03:37:00.649Z",
+ "cap_nhat": "2026-12-29T03:59:35.944Z",
  "tong_thu_muc": 592,
  "dem": {
-  "xong": 564,
-  "chua": 28
+  "xong": 565,
+  "chua": 18,
+  "dang-lam": 9
  },
  "da_lam": [
   {
@@ -5155,6 +5156,19 @@
    }
   },
   {
+   "thu_muc": "5250-A",
+   "trang_thai": "xong",
+   "ten_le": "Chúa Nhật XXV Thường Niên — Năm A",
+   "so_goi_y": 5,
+   "so_luan_diem": 18,
+   "so_bai_da_doc": 44,
+   "ghi_luc": "2026-12-29T03:59:28.067Z",
+   "van_tay_nguon": "47650165d8e7a270b5e696a5c8d62abefa108e93a06f31bb3b87501df00c6a53",
+   "duyet": {
+    "draft": 5
+   }
+  },
+  {
    "thu_muc": "5250-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXV Thường Niên năm B",
@@ -5256,6 +5270,15 @@
    "van_tay_nguon": "50755e0d2fb5a2689ba1c80458c9207ef7c8207a7c6fd0421d335d305f1f8518",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5260-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -5363,6 +5386,15 @@
    }
   },
   {
+   "thu_muc": "5270-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5270-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXVII Thường Niên — Năm B",
@@ -5467,6 +5499,15 @@
    }
   },
   {
+   "thu_muc": "5280-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5280-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXVIII Thường Niên — Năm B",
@@ -5477,6 +5518,15 @@
    "van_tay_nguon": "3f3f819be33154d4c08a1460f74469425b3e42198c3f6348d76495d2fff53076",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5280-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -5558,6 +5608,15 @@
    }
   },
   {
+   "thu_muc": "5290-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 6,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5290-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXIX Thường Niên — Năm B",
@@ -5568,6 +5627,24 @@
    "van_tay_nguon": "b5bf07c3adfc59684f8b01046da1729224912114d74011504f13d144a4623e51",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5290-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
+   "thu_muc": "5291-I-II",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 2,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
@@ -5636,6 +5713,15 @@
    }
   },
   {
+   "thu_muc": "5300-A",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 7,
+    "trich_y": false,
+    "ban_nhap": false
+   }
+  },
+  {
    "thu_muc": "5300-B",
    "trang_thai": "xong",
    "ten_le": "Chúa Nhật XXX Thường Niên — Năm B",
@@ -5646,6 +5732,15 @@
    "van_tay_nguon": "911fa4801dc8f97d32a67b1012b09750fbc3287788e78715fa65bc8654240eee",
    "duyet": {
     "da-duyet": 5
+   }
+  },
+  {
+   "thu_muc": "5300-C",
+   "trang_thai": "dang-lam",
+   "co": {
+    "goi_doc": 4,
+    "trich_y": false,
+    "ban_nhap": false
    }
   },
   {
