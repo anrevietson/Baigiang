@@ -1,0 +1,518 @@
+{
+ "schema": "goi-y/1",
+ "thu_muc": "5263-I-II",
+ "celebrationCode": "5263",
+ "ten_le": "Thứ Tư Tuần XXVI Thường Niên",
+ "loai_ngay": "ngay-thuong",
+ "chu_ky": [
+  "I",
+  "II"
+ ],
+ "bien_soan": {
+  "boi": "Claude Code (claude-sonnet-5-6), theo AI-DAN-Y/HUONG-DAN/quy-tac-bien-soan.md",
+  "luc": "2026-12-29",
+  "ghi_chu": "Soạn từ các bài trong thư mục. Ngày thường, không có Phụ lục I. Kho chưa có bài giảng về bài đọc I năm II."
+ },
+ "khong_dung": [
+  {
+   "duong_dan": "5263-I-II/028.md",
+   "ly_do": "một đoạn ngắn tiếng Anh"
+  },
+  {
+   "duong_dan": "5263-I-II/029.md",
+   "ly_do": "chú giải ngắn tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "5263-I-II/030.md",
+   "ly_do": "chú giải ngắn tiếng Anh, ý đã có trong bài tiếng Việt"
+  },
+  {
+   "duong_dan": "5263-I-II/032.md",
+   "ly_do": "nói về cuối năm phụng vụ, lạc đề"
+  },
+  {
+   "duong_dan": "5263-I-II/033.md",
+   "ly_do": "chú giải ngắn tiếng Anh, ý đã có trong bài tiếng Việt"
+  }
+ ],
+ "goi_y": [
+  {
+   "so": 1,
+   "loai_nguon": "kim-chi-nam-nguyen-tac",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Theo Thầy trên đường",
+   "chu_de": "Làm môn đệ là chấp nhận bấp bênh, đặt Nước Trời lên trước và không ngó lại.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 57-62",
+    "doan": "gospel",
+    "trich": "Con chồn có hang, chim trời có tổ, Con Người không có nơi gối đầu"
+   },
+   "luan_de": "Ba cuộc đối thoại bên đường cho thấy theo Chúa là một chọn lựa trọn vẹn.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Chia sẻ phận bấp bênh của Thầy",
+     "giai_thich": "Theo Người không kèm lời hứa tiện nghi hay an toàn.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "Dù Thầy đi đâu, tôi cũng sẽ theo Thầy"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/005.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "chia sẻ cuộc sống nay đây mai đó với Chúa Giêsu",
+       "sha256": "0c300a4b20fd89abe98b48acd636734007dc7dd5ecc073bde9392d838ab04418",
+       "bam_dong": "7d42d40d313fe87e98a36fb80c7580c1ca91ed89"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Ưu tiên cho Nước Thiên Chúa",
+     "giai_thich": "Bổn phận gia đình vẫn quý, nhưng không được giữ chân người được sai đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "phần con, hãy đi rao giảng Nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/048.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "dành ưu tiên cho bổn phận đối với Nước Thiên Chúa",
+       "sha256": "61b80c2c51009b076b3bc4b311f24f7ebef334370791174ad87e32adfde05d0d",
+       "bam_dong": "4e04d8a0bac0fc7d45ee15804b09cdde51978734"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Tra tay vào cày, nhìn về phía trước",
+     "giai_thich": "Luyến tiếc điều đã bỏ làm đường cày đi lệch.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "Ai đã tra tay vào cày mà còn ngó lại sau lưng"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/050.md",
+       "dong": [
+        16,
+        16
+       ],
+       "trich": "luôn hướng nhìn về phía trước",
+       "sha256": "5056bd67a299217350936a25ab02e321ae56eaf5bd21d97f912cac79df8819b2",
+       "bam_dong": "dca3fbed5f328ef5c1ccc009741f1ce8ca2f9847"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Thầy đã sống trước điều Người đòi",
+     "giai_thich": "Đấng gọi ta không ở yên nơi êm ấm, nên lời mời của Người đáng tin.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/006.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "Ngài đã chọn lấy cuộc sống nay đây mai đó, không nhà không cửa",
+       "sha256": "d783b6ded6fa108ba16b3c6913583fe9f13c9918d18fe5cd99b4f80298681b87",
+       "bam_dong": "5760bc20606a3988f7e9a9bcbc89b153d08abeb3"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Năm I: ông Nơkhemia xin rời triều đình để xây lại quê hương. Năm II: kho chưa có bài giảng về G 9,1-12.14-16.",
+   "su_diep": "Chúa không giấu cái giá, để ai theo thì theo thật.",
+   "ap_dung": [
+    "Nêu tên một điều đang giữ mình lại và bớt nó đi một chút.",
+    "Làm việc của Chúa đã định, không hoãn."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 2,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Từ nhiệt tình đến tín thác",
+   "chu_de": "Lòng hăng hái cần được thanh luyện thành sự bền đỗ cậy vào ơn Chúa.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 57-62",
+    "doan": "gospel",
+    "trich": "Dù Thầy đi đâu, tôi cũng sẽ theo Thầy"
+   },
+   "luan_de": "Lời hứa dễ nói; đi đến cùng thì cần Chúa đỡ nâng từng ngày.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Coi chừng ảo tưởng",
+     "giai_thich": "Chúa cho người ta biết thực tế trước khi nhận lời theo.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "Con Người không có nơi gối đầu"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/002.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "sợ người kia đang có một ảo tưởng về việc đi theo Ngài",
+       "sha256": "cae95066727ac2b7092cac0a840b93b99b71b1aaeda7a081150db0cbb02d277b",
+       "bam_dong": "81f90d29e4275ea89505e9346976ec554dcd7e44"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Cậy sức Chúa hơn sức mình",
+     "giai_thich": "Nhiệt thành là khởi đầu tốt nhưng chưa đủ.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/049.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "con chỉ có thể theo Chúa, nếu Chúa ban sức mạnh cho con",
+       "sha256": "2d6cec793a20af602995247ed3b8853181f8227435d3413e47c87c11a2607722",
+       "bam_dong": "d3aa58a7159efaf2c7c8aff8e7d36de0dbffee0a"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Quyết tâm mỗi ngày",
+     "giai_thich": "Sự dứt khoát được làm lại hằng ngày, không xong trong một lần khấn hứa.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/001.md",
+       "dong": [
+        22,
+        22
+       ],
+       "trich": "hứa kiên trì quyết tâm hằng ngày",
+       "sha256": "e030f3b4dd3c23514a73be1587d3a66973835539958975fcbd563b232aaac286",
+       "bam_dong": "932d8f284638d7dffa2a69fb7f643ed14a0ed7be"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Ký thác cả quá khứ và tương lai",
+     "giai_thich": "Giao cho Chúa cả những gì chưa biết và những gì còn day dứt.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/002.md",
+       "dong": [
+        38,
+        38
+       ],
+       "trich": "ký thác đời ta hoàn toàn cho Chúa",
+       "sha256": "cae95066727ac2b7092cac0a840b93b99b71b1aaeda7a081150db0cbb02d277b",
+       "bam_dong": "cb66c5520f2c4573e2b7556574e0928a0ccf22fb"
+      },
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/048.md",
+       "dong": [
+        25,
+        25
+       ],
+       "trich": "quá khứ mà Chúa dạy tôi phải quên đi là những quyến luyến tình cảm thế phàm",
+       "sha256": "61b80c2c51009b076b3bc4b311f24f7ebef334370791174ad87e32adfde05d0d",
+       "bam_dong": "5885f4a72dfb1d6235a7861f706a089aea871729"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Ông Gióp (năm II) thú nhận con người không thể cãi lẽ với Chúa; năm II: kho chưa có bài giảng về G 9,1-12.14-16.",
+   "su_diep": "Theo Chúa bền được là nhờ tín thác.",
+   "ap_dung": [
+    "Mỗi sáng dâng lại ngày sống cho Chúa.",
+    "Thú thật với Chúa điều mình còn sợ khi theo Người."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 3,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I",
+    "II"
+   ],
+   "tieu_de": "Môn đệ giữa đời thường",
+   "chu_de": "Lời gọi theo Chúa dành cho mọi Kitô hữu, không riêng linh mục, tu sĩ.",
+   "loi_chua_nen": {
+    "ref": "Lc 9, 57-62",
+    "doan": "gospel",
+    "trich": "Hãy theo Ta"
+   },
+   "luan_de": "Mỗi người sống lời Chúa gọi trong bậc sống và hoàn cảnh của mình.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Ai cũng là môn đệ",
+     "giai_thich": "Danh xưng môn đệ không dành cho một nhóm ưu tuyển.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/011.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "Mỗi kitô hữu là một môn đệ của Chúa Kitô",
+       "sha256": "c6bc8a8a7ba6d3df03a90f3b3bb9161d39828eb4751791105947b8740babe707",
+       "bam_dong": "642b8a49008df2e612ca71afc974288581ccc00c"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Đức tin chấp nhận bấp bênh",
+     "giai_thich": "Người giáo dân cũng gặp những lúc không có bảo đảm và vẫn bước đi.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "đang lúc Chúa Giêsu và các môn đệ đi đường"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/008.md",
+       "dong": [
+        18,
+        18
+       ],
+       "trich": "Sống đời Kitô hữu là sống đức tin",
+       "sha256": "733c6fcccb3417e648ffd442b3582b397791d3f947bf5c3e6a231ef011677131",
+       "bam_dong": "0f0fcccab4ba12bef4dc35351ddbd34c8fe923d0"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Loan báo bằng chứng tích đời sống",
+     "giai_thich": "Nói về Nước Trời trước hết qua cách mình sống.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "phần con, hãy đi rao giảng Nước Thiên Chúa"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/008.md",
+       "dong": [
+        20,
+        20
+       ],
+       "trich": "ít ra bằng chứng tích đời sống",
+       "sha256": "733c6fcccb3417e648ffd442b3582b397791d3f947bf5c3e6a231ef011677131",
+       "bam_dong": "49cf6055e453fd41ab1183c6c3b74b6120e680a5"
+      }
+     ]
+    },
+    {
+     "so": 4,
+     "tieu_de": "Yêu gia đình trong đức tin",
+     "giai_thich": "Theo Chúa không phải là hết thương người thân mà là thương họ đúng chỗ.",
+     "kinh_thanh": [
+      {
+       "ref": "Lc 9, 57-62",
+       "doan": "gospel",
+       "trich": "cho phép tôi về từ giã gia đình trước đã"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/009.md",
+       "dong": [
+        24,
+        24
+       ],
+       "trich": "hy sinh vì Ngài là chứng tỏ đã yêu mến họ đầy đủ rồi",
+       "sha256": "6da8c282fb3a31489b01555169ef30df3f8a23dfb0fcfcdae84deab8318d633a",
+       "bam_dong": "faa4ecdd570b15a1acfe13363ea6673cb6fa5d07"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Cả ba người bên đường đều được mời bước ra khỏi nhịp sống cũ. Năm II: kho chưa có bài giảng về G 9,1-12.14-16.",
+   "su_diep": "Theo Chúa bắt đầu ngay nơi mình đang sống.",
+   "ap_dung": [
+    "Chọn một việc nhỏ làm chứng cho Tin Mừng ở chỗ làm hay ở nhà.",
+    "Cầu nguyện cùng gia đình để Chúa ở trọng tâm."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  },
+  {
+   "so": 4,
+   "loai_nguon": "bai-giang",
+   "ap_dung_nam": [
+    "I"
+   ],
+   "tieu_de": "Rời chỗ an toàn để xây lại nhà Chúa",
+   "chu_de": "Gắn bó với nhà Chúa giúp ông Nơkhemia dám bỏ sự an nhàn.",
+   "loi_chua_nen": {
+    "ref": "Nkm 2, 1-8",
+    "doan": "firstReading",
+    "trich": "xin hãy sai thần về Giuđêa",
+    "nam": "I"
+   },
+   "luan_de": "Ông Nơkhemia là một mẫu gương từ bỏ để phục vụ công trình của Thiên Chúa.",
+   "luan_diem": [
+    {
+     "so": 1,
+     "tieu_de": "Đau vì quê hương, cầu nguyện rồi xin đi",
+     "giai_thich": "Ơn gọi bắt đầu từ một nỗi buồn không giấu được; ông thưa với Chúa trước khi thưa với vua.",
+     "kinh_thanh": [
+      {
+       "ref": "Nkm 2, 1-8",
+       "doan": "firstReading",
+       "trich": "Tôi cầu nguyện cùng Chúa Trời",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/008.md",
+       "dong": [
+        26,
+        26
+       ],
+       "trich": "ông đã xin được về phục vụ tại quê nhà",
+       "sha256": "733c6fcccb3417e648ffd442b3582b397791d3f947bf5c3e6a231ef011677131",
+       "bam_dong": "799e1cd0e6900ca1aaecf737e31e6b08fbff8f80"
+      }
+     ]
+    },
+    {
+     "so": 2,
+     "tieu_de": "Chịu vất vả cùng đồng bào",
+     "giai_thich": "Phục vụ thật là cùng gánh, lâu dài, không chỉ một lúc hăng hái.",
+     "kinh_thanh": [
+      {
+       "ref": "Nkm 2, 1-8",
+       "doan": "firstReading",
+       "trich": "thần sẽ xây cất lại",
+       "nam": "I"
+      }
+     ],
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/008.md",
+       "dong": [
+        28,
+        28
+       ],
+       "trich": "phải đồng lao cộng khổ với người đồng hương",
+       "sha256": "733c6fcccb3417e648ffd442b3582b397791d3f947bf5c3e6a231ef011677131",
+       "bam_dong": "49cfe03416dbba2f02fcce8f5109e5a17c703633"
+      }
+     ]
+    },
+    {
+     "so": 3,
+     "tieu_de": "Câu hỏi cho tôi hôm nay",
+     "giai_thich": "Tấm gương cũ gặp lời mời theo Chúa trong Tin Mừng.",
+     "nguon": [
+      {
+       "loai": "bai-giang",
+       "duong_dan": "5263-I-II/008.md",
+       "dong": [
+        30,
+        30
+       ],
+       "trich": "tôi có dám hy sinh mọi sự để phục vụ chương trình của Thiên Chúa",
+       "sha256": "733c6fcccb3417e648ffd442b3582b397791d3f947bf5c3e6a231ef011677131",
+       "bam_dong": "77c9253597c58d51fc2c79e294a63301ea343a8c"
+      }
+     ]
+    }
+   ],
+   "lien_he_bai_doc": "Nơkhemia rời triều vua để lên đường, như người môn đệ được gọi trong Tin Mừng.",
+   "su_diep": "Ai yêu nhà Chúa sẽ không tiếc sự yên ổn riêng.",
+   "ap_dung": [
+    "Nhận một phần việc còn thiếu người trong giáo xứ.",
+    "Cầu nguyện trước khi đề nghị một việc chung."
+   ],
+   "duyet": {
+    "trang_thai": "draft",
+    "nguoi": null,
+    "luc": null,
+    "ghi_chu": null
+   }
+  }
+ ],
+ "loi_chua": {
+  "file": "AI-DAN-Y/OUTPUT/5263-I-II/loi-chua.json",
+  "sha256": "dd8915e59931773b21877b696fc8d1e836db54188a3223b2ac3df6e2ed49a66a",
+  "lich_commit": "a97f481d27d66d804fff76358eca965fff6fcc9d"
+ },
+ "nguon_bai_giang": {
+  "so_bai": 15,
+  "so_doc_lap": 15,
+  "van_tay": "1dd1c6ab8de8d97b27d1480283060eb388ecafc51cb2631eb9a514893e0a8e6d"
+ },
+ "van_tay_nguon": "b527d1310f5816eecddc9d8d3e60bcf9f4a18c0b30d59094e1c951368fadef52",
+ "ghi_luc": "2026-12-29T02:57:07.842Z"
+}
